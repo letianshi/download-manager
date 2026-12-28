@@ -1,0 +1,11 @@
+<!doctype html><!-- Copyright (⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE. --><meta charset="utf-8"><style>
+body{width:340px;margin:18px;color:#152841;font:14px system-ui}header,footer{display:flex;justify-content:space-between;align-items:center}strong{font-size:20px}article{border-top:1px solid #ddd;padding:12px 0;overflow-wrap:anywhere}p,small{color:#586a80}button{background:#1465de;color:white;border:0;border-radius:7px;padding:6px 10px;cursor:pointer}footer{margin-top:8px}input{accent-color:#1465de}
+</style><header><strong><img src="flux32.png" width="23" style="vertical-align:middle"> Flux</strong><label><input type="checkbox" id="auto">自动接管常见文件</label></header>
+<p><label><input type="checkbox" id="overlay">在网页播放器上显示视频下载面板</label></p><p><label><input type="checkbox" id="selectPanel">选中多个链接时显示下载按钮</label></p><p><label><input type="checkbox" id="panelMini">视频面板迷你模式</label>　<button id="resetPos">重置位置</button></p><p><label><input type="checkbox" id="sessionSingle">浏览器会话只用一个连接</label></p><details><summary>自定义视频下载面板</summary>
+<p><label>显示的格式 <input id="panelFormats" placeholder="留空显示全部"></label></p>
+<small>空格分隔，例如 mp4 webm hls dash。流媒体也支持 m3u8 和 mpd。</small>
+<p><label>隐藏小于 <input type="number" min="0" max="1048576" id="panelMinKB" style="width:90px"> KB 的普通视频</label></p>
+<small>未知大小的文件仍显示。</small>
+<p><label>位置 <select id="panelCorner"><option value="right">右上角</option><option value="left">左上角</option></select></label></p>
+<button id="savePanel">保存并应用</button> <span id="saved" role="status"></span></details>
+<section id="authTasks"></section><p id="status">正在连接…</p><h3>当前页面的视频</h3><main></main><script src="quality.js"></script><script src="popup.js"></script>

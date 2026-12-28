@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleExecutable</key>
+	<string>Flux</string>
+	<key>CFBundleIconFile</key>
+	<string>Flux.icns</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.flux.macdownload</string>
+	<key>CFBundleName</key>
+	<string>Flux</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.12.0</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>Flux</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>fluxlocal</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleVersion</key>
+	<string>12</string>
+</dict>
+</plist>

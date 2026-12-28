@@ -1,0 +1,100 @@
+# Copyright ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠(c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
+"""启动 yt-dlp，并拆开套在 PNG 图片里的分段视频。
+部分网站把 HLS 清单和 TS 分段放进 PNG 的 roUd 数据块（首字节最低位为 1 时再经 zlib 压缩），本身未加密。
+只处理图片类型且确有该数据块的响应，其余响应原样返回。"""
+import io,re,struct,sys,zlib
+import yt_dlp
+from yt_dlp.networking import Response
+revision='6c7473fb00aff6741f8c'
+
+LIMIT=256*1024*1024
+def unwrap(data):
+    if data[:8]!=b'\x89PNG\r\n\x1a\n':
+        return tail(data,1) if data[:3]==b'\xff\xd8\xff' or data[:4] in(b'GIF8',b'RIFF') or data[:2]==b'BM' else None
+    pos=8
+    while pos+12<=len(data):
+        size,tag=struct.unpack_from('>I4s',data,pos)
+        if pos+12+size>len(data):return None
+        if tag==b'roUd' and size:
+            body=data[pos+9:pos+8+size]
+            if not data[pos+8]&1:return body
+            z=zlib.decompressobj();out=z.decompress(body,LIMIT)
+            if not z.eof:raise ValueError('分段数据不完整')
+            return out
+        pos+=size+12
+        if tag==b'IEND':break
+    return tail(data,pos)
+
+def tail(data,start):
+    """图片数据后面直接接着的清单、TS 分段或 MP4 分段；找不到返回 None。"""
+    at=data.find(b'#EXTM3U',start,start+262144)
+    if at>=0:return data[at:]
+    for i in range(start,min(start+262144,len(data)-564)):
+        if data[i]==0x47 and data[i+188]==0x47 and data[i+376]==0x47 and data[i+564]==0x47:return data[i:]
+        if data[i+4:i+8] in(b'ftyp',b'styp',b'moof') and i:return data[i:]
+
+original=yt_dlp.YoutubeDL.urlopen
+def urlopen(self,req):
+    r=original(self,req)
+    if not (r.headers.get('Content-Type') or '').lower().startswith('image/'):return r
+    start=0
+    if r.status==206:
+        # 续传的字节⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠位置按拆壳后的内容计算，需取回完整分段再截取
+        m=re.fullmatch(r'bytes=(\d+)-',req.headers.get('Range') or '') if hasattr(req,'headers') else None
+        if not m:return r
+        start=int(m[1]);r.close();req=req.copy();req.headers.pop('Range',None);r=original(self,req)
+    data=r.read(LIMIT+1)
+    if len(data)>LIMIT:raise ValueError('分段过大')
+    body=unwrap(data);headers=dict(r.headers.items());status=r.status
+    if body is None:body=data
+    else:
+        for k in list(headers):
+            if k.lower() in('content-type','content-length','content-encoding','content-range','accept-ranges'):del headers[k]
+        headers['Content-Type']='application/vnd.apple.mpegurl' if body.lstrip().startswith(b'#EXTM3U') else 'video/mp2t'
+        if start and start<len(body):
+            headers['Content-Range']=f'bytes {start}-{len(body)-1}/{len(body)}';body=body[start:];status=206
+        headers['Content-Length']=str(len(body))
+    return Response(io.BytesIO(body),r.url,headers,status=status)
+yt_dlp.YoutubeDL.urlopen=urlopen
+
+BLOCK=8*1024*1024
+def track(urls,referer):
+    """返回第一个可用地址和它的大小。必须支持按范围读取，否则不能分块。"""
+    import urllib.request
+    last=None
+    for url in urls:
+        try:
+            req=urllib.request.Request(url,headers={'Range':'bytes=0-0','Referer':referer,'User-Agent':'Mozilla/5.0'})
+            with urllib.request.urlopen(req,timeout=15) as r:
+                m=re.fullmatch(r'bytes 0-0/(\d+)',r.headers.get('Content-Range') or '')
+                if r.status==206 and m and int(m[1])>0:return url,int(m[1])
+                last=ValueError('server ignored range')
+        except OSError as e:last=e
+    raise last or ValueError('no track')
+def playlist(url,size):
+    """用字节范围清单描述一个完整文件：各块依次拼接即原文件。"""
+    rows=['#EXTM3U','#EXT-X-VERSION:4','#EXT-X-TARGETDURATION:1']
+    for at in range(0,size,BLOCK):rows+=['#EXTINF:1,',f'#EXT-X-BYTERANGE:{min(BLOCK,size-at)}@{at}',url]
+    return '\n'.join([*rows,'#EXT-X-ENDLIST',''])
+def load_tracks(path):
+    """把播放器已取得的画面、声音地址写成引擎的输入，返回要替换的参数。"""
+    import json,os
+    with open(path) as f:job=json.load(f)
+    formats=[];total=0
+    for kind in('video','audio'):
+        if not job.get(kind):continue
+        url,size=track(job[kind],job['referer']);total+=size
+        f=dict(format_id=kind,url=url,ext='mp4' if kind=='video' else 'm4a',protocol='m3u8_native',hls_media_playlist_data=playlist(url,size),http_headers={'Referer':job['referer']},filesize=size)
+        f.update(dict(vcodec='hevc' if job.get('hevc') else 'h264',acodec='none') if kind=='video' else dict(vcodec='none',acodec='aac'))
+        formats.append(f)
+    print('FLUXSIZE',total,flush=True)
+    info=path+'.info'
+    with open(os.open(info,os.O_WRONLY|os.O_CREAT|os.O_TRUNC,0o600),'w') as f:json.dump(dict(id='media',title='media',extractor='flux',extractor_key='Flux',formats=formats),f)
+    both=len(formats)>1
+    return ['-f','video+audio' if both else 'video','--fixup','never',*(['--postprocessor-args',('Merger' if both else 'VideoRemuxer')+':-tag:v hvc1'] if job.get('hevc') else []),'--load-info-json',info]
+if __name__=='__main__':
+    if '--flux-tracks' in sys.argv:
+        i=sys.argv.index('--flux-tracks')
+        try:sys.argv[i:i+2]=load_tracks(sys.argv[i+1])
+        except Exception as e:sys.exit(f'ERROR: {type(e).__name__}: {e}')
+    yt_dlp.main()

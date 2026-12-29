@@ -2,7 +2,7 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Download Manager
+# Download Manager <sub>for macOS</sub>
 
 <span dir="rtl">**مدیر بارگیری رایگان برای Mac.**<br>ویدیوهای وب را با کیفیت دلخواه ذخیره کنید و بارگیری‌های بزرگ را از همان جا که متوقف شده ادامه دهید.</span>
 

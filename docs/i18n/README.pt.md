@@ -2,7 +2,7 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Download Manager
+# Download Manager <sub>for macOS</sub>
 
 **Um gerenciador de downloads gratuito para Mac.**<br>Salve vídeos da web na qualidade que escolher e retome downloads grandes de onde pararam.
 

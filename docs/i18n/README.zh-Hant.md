@@ -2,7 +2,7 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Download Manager
+# Download Manager <sub>for macOS</sub>
 
 **Mac 上的免費下載管理程式。**<br>用想要的畫質存下網頁影片，大檔案中斷了也能接著下載。
 

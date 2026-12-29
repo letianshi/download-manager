@@ -2,7 +2,7 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Download Manager
+# Download Manager <sub>for macOS</sub>
 
 **Bezplatný správce stahování pro Mac.**<br>Ukládejte videa z webu ve zvolené kvalitě a navazujte ve velkých stahováních tam, kde skončila.
 

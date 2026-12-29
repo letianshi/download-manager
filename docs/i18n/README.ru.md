@@ -2,7 +2,7 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Download Manager
+# Download Manager <sub>for macOS</sub>
 
 **Бесплатный менеджер загрузок для Mac.**<br>Сохраняйте видео с сайтов в нужном качестве и продолжайте большие загрузки с того места, где они прервались.
 

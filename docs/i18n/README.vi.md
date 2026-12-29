@@ -2,7 +2,7 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Download Manager
+# Download Manager <sub>for macOS</sub>
 
 **Trình quản lý tải xuống miễn phí cho Mac.**<br>Lưu video trên web với chất lượng bạn chọn, và tải tiếp các tệp lớn từ chỗ đang dở.
 

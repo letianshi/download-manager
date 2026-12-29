@@ -2,7 +2,7 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Download Manager
+# Download Manager <sub>for macOS</sub>
 
 **Pengurus muat turun percuma untuk Mac.**<br>Simpan video web dalam kualiti pilihan anda, dan sambung semula muat turun besar dari tempat ia terhenti.
 

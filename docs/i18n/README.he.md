@@ -2,7 +2,7 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Download Manager
+# Download Manager <sub>for macOS</sub>
 
 <span dir="rtl">**מנהל הורדות חינמי ל-Mac.**<br>שמרו סרטונים מהרשת באיכות שתבחרו והמשיכו הורדות גדולות מהמקום שבו נעצרו.</span>
 

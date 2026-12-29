@@ -2,7 +2,7 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Download Manager
+# Download Manager <sub>for macOS</sub>
 
 **Bezpłatny menedżer pobierania na Maca.**<br>Zapisuj filmy z sieci w wybranej jakości i wznawiaj duże pobierania tam, gdzie się zatrzymały.
 

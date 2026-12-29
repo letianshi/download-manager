@@ -2,7 +2,7 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Download Manager
+# Download Manager <sub>for macOS</sub>
 
 **Mac கணினிக்கான இலவசப் பதிவிறக்க மேலாளர்.**<br>இணைய வீடியோக்களை விரும்பிய தரத்தில் சேமியுங்கள்; பெரிய பதிவிறக்கங்களை நின்ற இடத்திலிருந்தே தொடருங்கள்.
 

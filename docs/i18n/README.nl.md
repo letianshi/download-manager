@@ -2,7 +2,7 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Download Manager
+# Download Manager <sub>for macOS</sub>
 
 **Een gratis downloadmanager voor de Mac.**<br>Bewaar video’s van het web in de kwaliteit die je kiest en ga bij grote downloads verder waar ze stopten.
 

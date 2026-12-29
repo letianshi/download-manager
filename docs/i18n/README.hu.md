@@ -2,7 +2,7 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Download Manager
+# Download Manager <sub>for macOS</sub>
 
 **Ingyenes letöltéskezelő Macre.**<br>Mentsen webes videókat a kívánt minőségben, és folytassa a nagy letöltéseket ott, ahol abbamaradtak.
 

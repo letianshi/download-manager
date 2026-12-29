@@ -2,7 +2,7 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Download Manager
+# Download Manager <sub>for macOS</sub>
 
 **En gratis hämtningshanterare för Mac.**<br>Spara webbvideor i den kvalitet du väljer och fortsätt stora hämtningar där de stannade.
 

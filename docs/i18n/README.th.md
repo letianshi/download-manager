@@ -2,7 +2,7 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Download Manager
+# Download Manager <sub>for macOS</sub>
 
 **โปรแกรมจัดการดาวน์โหลดฟรีสำหรับ Mac**<br>บันทึกวิดีโอจากเว็บด้วยความคมชัดที่คุณเลือก และดาวน์โหลดไฟล์ใหญ่ต่อจากจุดที่ค้างไว้
 

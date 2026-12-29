@@ -2,7 +2,7 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Download Manager
+# Download Manager <sub>for macOS</sub>
 
 <span dir="rtl">**Mac کے لیے مفت ڈاؤن لوڈ مینیجر۔**<br>ویب ویڈیوز اپنی پسند کی کوالٹی میں محفوظ کریں، اور بڑے ڈاؤن لوڈ وہیں سے جاری رکھیں جہاں وہ رکے تھے۔</span>
 

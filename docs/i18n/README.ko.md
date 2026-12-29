@@ -2,7 +2,7 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Download Manager
+# Download Manager <sub>for macOS</sub>
 
 **Mac용 무료 다운로드 관리자.**<br>웹 동영상을 원하는 화질로 저장하고, 큰 다운로드는 멈춘 곳부터 이어받으세요.
 

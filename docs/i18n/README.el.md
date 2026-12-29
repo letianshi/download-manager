@@ -2,7 +2,7 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Download Manager
+# Download Manager <sub>for macOS</sub>
 
 **Ένας δωρεάν διαχειριστής λήψεων για Mac.**<br>Αποθηκεύετε βίντεο από τον ιστό στην ποιότητα που θέλετε και συνεχίζετε τις μεγάλες λήψεις από εκεί που σταμάτησαν.
 

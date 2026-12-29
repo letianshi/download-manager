@@ -2,7 +2,7 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Download Manager
+# Download Manager <sub>for macOS</sub>
 
 **Un manager de descărcări gratuit pentru Mac.**<br>Salvează videoclipuri de pe web la calitatea dorită și reia descărcările mari de unde au rămas.
 

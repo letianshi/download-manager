@@ -2,7 +2,7 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Download Manager
+# Download Manager <sub>for macOS</sub>
 
 **Mac için ücretsiz bir indirme yöneticisi.**<br>Web videolarını seçtiğiniz kalitede kaydedin, büyük indirmeleri kaldıkları yerden sürdürün.
 

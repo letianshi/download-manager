@@ -2,7 +2,7 @@
 
 <img src="docs/images/icon.png" width="112" alt="">
 
-# Download Manager
+# Download Manager <sub>for macOS</sub>
 
 **Mac 上的免费下载管理器。**<br>网页视频选好清晰度就能保存，大文件断了可以接着下。
 

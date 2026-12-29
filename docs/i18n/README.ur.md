@@ -6,15 +6,33 @@
 
 <span dir="rtl">**Mac کے لیے مفت ڈاؤن لوڈ مینیجر۔**<br>ویب ویڈیوز اپنی پسند کی کوالٹی میں محفوظ کریں، اور بڑے ڈاؤن لوڈ وہیں سے جاری رکھیں جہاں وہ رکے تھے۔</span>
 
+<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="../images/buttons/download-ur.webp" height="60" alt="ڈاؤن لوڈ برائے Mac"></a>
+
 [![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[آپ اس سے کیا کر سکتے ہیں](#use) · [Mac Download Manager انسٹال کریں](#install) · [خصوصیات](#features) · [حدود](#limits) · [دستاویزات](#documentation)
+<details>
+<summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
+
+<br>
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · **اردو** · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
+
+</details>
 
 <img src="../images/demo-video-en.gif" width="900" alt="جو ویڈیو دیکھ رہے ہیں اسے محفوظ کریں">
 
 <sub><span dir="rtl">ایپ میں ایک نمونہ فلم کے ساتھ ریکارڈ کیا گیا۔ ڈاؤن لوڈ کا حصہ تیز کر کے دکھایا گیا ہے۔</span></sub>
+
+<table dir="rtl">
+<tr>
+<td align="center" valign="top" width="25%"><img src="../images/number-connections.svg" height="48" alt="32"><br>کنکشن ایک فائل کے لیے</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-accounts.svg" height="48" alt="0"><br>اکاؤنٹ، اشتہار اور ٹریکر</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-languages.svg" height="48" alt="32"><br>زبانیں</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-price.svg" height="48" alt="0"><br><b>مفت</b><br>غیر تجارتی استعمال کے لیے</td>
+</tr>
+</table>
+
+[آپ اس سے کیا کر سکتے ہیں](#use) · [Mac Download Manager انسٹال کریں](#install) · [خصوصیات](#features) · [حدود](#limits) · [اکثر پوچھے گئے سوالات](#faq) · [دستاویزات](#documentation)
 
 </div>
 
@@ -46,6 +64,25 @@
 - **صرف آواز یا ایک منظر رکھیں۔** یہ M4A یا MP3 میں محفوظ کرتی ہے، کلپ کاٹتی ہے اور آواز سے سب ٹائٹل بناتی ہے۔
 - **فائلیں GitHub، Hugging Face یا Google Drive سے منتخب کریں۔** لنک پیسٹ کریں اور اپنی پسند کی فائلوں پر نشان لگائیں۔
 - **اپنا فون یا AI معاون استعمال کریں۔** دونوں ڈاؤن لوڈ شامل کر سکتے ہیں۔
+
+<a id="look"></a>
+
+## دیکھیں یہ کیسی ہے
+
+<table dir="rtl">
+<tr>
+<td width="50%" valign="top"><img src="../images/progress-en.webp" alt=""><br><b>ہر کنکشن دیکھیں</b>، رفتار اور باقی وقت کے ساتھ</td>
+<td width="50%" valign="top"><img src="../images/video-en.webp" alt=""><br><b>کوالٹی چنیں</b>، ویڈیو ہی پر</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../images/pick-en.webp" alt=""><br><b>صرف ضروری فائلیں لیں</b>، GitHub، Hugging Face اور دوسری جگہوں سے</td>
+<td width="50%" valign="top"><img src="../images/feeds-en.webp" alt=""><br><b>پوڈکاسٹ اور چینلز فالو کریں</b>، نئی قسطیں خود آ جائیں گی</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../images/phone-en.webp" alt=""><br><b>فون سے لنک بھیجیں</b>، اپنے ہی Wi-Fi پر</td>
+<td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>دیکھیں آپ نے کیا ڈاؤن لوڈ کیا</b>، ڈیٹا صرف آپ کے Mac پر رہتا ہے</td>
+</tr>
+</table>
 
 <a id="install"></a>
 
@@ -109,6 +146,45 @@ curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh
 - ‏DRM سے محفوظ مواد، جیسے Netflix اور Spotify، معاون نہیں۔ ایپ ادائیگی، سائن اِن یا انسانی تصدیق کو نظرانداز نہیں کرتی۔
 - سائٹیں اکثر بدلتی ہیں، اس لیے ہر سائٹ کام نہیں کرے گی۔ ایپ اب تک صرف ایک Mac پر آزمائی گئی ہے اور ترجمے اہلِ زبان نے نہیں دیکھے۔
 
+<a id="faq"></a>
+
+## اکثر پوچھے گئے سوالات
+
+<details>
+<summary><b>کیا یہ واقعی مفت ہے؟</b></summary>
+
+جی ہاں، غیر تجارتی استعمال کے لیے۔ نہ آزمائشی مدت ہے، نہ ایکٹیویشن کوڈ، نہ اکاؤنٹ۔
+
+</details>
+
+<details>
+<summary><b>مجھے macOS خبردار کیوں کرتا ہے؟</b></summary>
+
+ایپ کی تصدیق Apple نے نہیں کی، کیونکہ اس کے لیے ادائیگی والا ڈویلپر اکاؤنٹ چاہیے۔ سورس کوڈ عوامی ہے اور ہر ورژن کا چیک سم ہے۔
+
+</details>
+
+<details>
+<summary><b>کیا یہ ہر سائٹ پر کام کرتی ہے؟</b></summary>
+
+نہیں۔ سائٹس اکثر بدلتی ہیں، اور محفوظ مواد، جیسے Netflix اور Spotify کا، معاون نہیں۔
+
+</details>
+
+<details>
+<summary><b>کیا میں کوئی بھی ویڈیو ڈاؤن لوڈ کر سکتا ہوں؟</b></summary>
+
+نہیں۔ صرف وہی محفوظ کریں جو آپ کا ہو، جس کی آپ کو اجازت ہو یا جس کی قانون اجازت دے۔ سائٹ کی شرائط بھی لاگو ہیں۔
+
+</details>
+
+<details>
+<summary><b>اسے کیسے ہٹاؤں؟</b></summary>
+
+ایکسٹینشن ہٹائیں، ایپ حذف کریں، پھر Library/Application Support/FluxLocal فولڈر حذف کریں۔
+
+</details>
+
 <a id="documentation"></a>
 
 ## دستاویزات
@@ -119,6 +195,8 @@ curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh
 - [Command line, AI assistants and phone](../automation.md)
 - [Plug-ins](../plugins.md)
 - [Development](../development.md)
+- [Contributing](../../CONTRIBUTING.md)
+- [Security](../../SECURITY.md)
 
 <a id="license"></a>
 

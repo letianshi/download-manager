@@ -6,15 +6,35 @@
 
 **A free download manager for Mac.**<br>Save web videos in the quality you choose, and pick up big downloads where they stopped.
 
+<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="docs/images/buttons/download-en.webp" height="60" alt="Download for Mac"></a>
+
+or [install it with one line in Terminal](#install)
+
 [![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](LICENSE)
 
-[What you can do](#what-you-can-do-with-it) · [Install](#install) · [All features](#all-features) · [Documentation](#documentation) · [FAQ](docs/faq.md)
+<details>
+<summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
+
+<br>
 
 <sub>**English** · [简体中文](README.zh-CN.md) · [繁體中文](docs/i18n/README.zh-Hant.md) · [Español](docs/i18n/README.es.md) · [Français](docs/i18n/README.fr.md) · [Deutsch](docs/i18n/README.de.md) · [Italiano](docs/i18n/README.it.md) · [Português](docs/i18n/README.pt.md) · [Nederlands](docs/i18n/README.nl.md) · [Svenska](docs/i18n/README.sv.md) · [Polski](docs/i18n/README.pl.md) · [Čeština](docs/i18n/README.cs.md) · [Magyar](docs/i18n/README.hu.md) · [Română](docs/i18n/README.ro.md) · [Ελληνικά](docs/i18n/README.el.md) · [Русский](docs/i18n/README.ru.md) · [Українська](docs/i18n/README.uk.md) · [Türkçe](docs/i18n/README.tr.md) · [العربية](docs/i18n/README.ar.md) · [فارسی](docs/i18n/README.fa.md) · [עברית](docs/i18n/README.he.md) · [اردو](docs/i18n/README.ur.md) · [हिन्दी](docs/i18n/README.hi.md) · [বাংলা](docs/i18n/README.bn.md) · [தமிழ்](docs/i18n/README.ta.md) · [ไทย](docs/i18n/README.th.md) · [Tiếng Việt](docs/i18n/README.vi.md) · [Bahasa Indonesia](docs/i18n/README.id.md) · [Bahasa Melayu](docs/i18n/README.ms.md) · [Filipino](docs/i18n/README.fil.md) · [日本語](docs/i18n/README.ja.md) · [한국어](docs/i18n/README.ko.md)</sub>
+
+</details>
 
 <img src="docs/images/demo-video-en.gif" width="900" alt="Demo: choosing a video quality on a web page, starting the download in the app and watching it finish">
 
 <sub>Recorded in the app with a sample film. The download itself is sped up.</sub>
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><img src="docs/images/number-connections.svg" height="48" alt="32"><br>connections for one file</td>
+<td align="center" valign="top" width="25%"><img src="docs/images/number-accounts.svg" height="48" alt="0"><br>accounts, ads or trackers</td>
+<td align="center" valign="top" width="25%"><img src="docs/images/number-languages.svg" height="48" alt="32"><br>languages</td>
+<td align="center" valign="top" width="25%"><img src="docs/images/number-price.svg" height="48" alt="0"><br><b>Free</b> for noncommercial use</td>
+</tr>
+</table>
+
+[What you can do](#what-you-can-do-with-it) · [Screenshots](#see-how-it-looks) · [Install](#install) · [All features](#all-features) · [Privacy](#privacy-and-security) · [Questions](#questions-and-answers) · [Documentation](#documentation)
 
 </div>
 
@@ -46,11 +66,31 @@ Wi-Fi dropped, or the Mac went to sleep? Mac Download Manager continues by itsel
 | **Add a download from your phone** | Open the page your Mac shows on your own network and paste the link |
 | **Let an AI assistant do it** | Connect one through MCP, or use the `mdm` command |
 
-Only down⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠load what you have the right to save.
+> [!IMPORTANT]
+> Only download what you have the right to save.
+
+## See how it looks
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="docs/images/progress-en.webp" alt=""><br><b>See every connection</b>, with speed and time left</td>
+<td width="50%" valign="top"><img src="docs/images/video-en.webp" alt=""><br><b>Choose the quality</b> right on the video</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="docs/images/pick-en.webp" alt=""><br><b>Pick only the files you need</b> from GitHub, Hugging Face and more</td>
+<td width="50%" valign="top"><img src="docs/images/feeds-en.webp" alt=""><br><b>Follow podcasts and channels</b> and get new episodes automatically</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="docs/images/phone-en.webp" alt=""><br><b>Send links from your phone</b> over your own Wi‑Fi</td>
+<td width="50%" valign="top"><img src="docs/images/stats-en.webp" alt=""><br><b>See what you've downloaded</b>, with the data only on your Mac</td>
+</tr>
+</table>
+
+<sub>Names, sites and numbers in the pictures are examples.</sub>
 
 ## Install
 
-Requires macOS 14 or later and a Mac with Apple silicon (M1 or later).
+Requires ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠macOS 14 or later and a Mac with Apple silicon (M1 or later).
 
 ### Terminal
 
@@ -58,9 +98,9 @@ Requires macOS 14 or later and a Mac with Apple silicon (M1 or later).
 curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh | bash
 ```
 
-The scrip⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠t downloads the latest release, checks its SHA-256 and installs it to Applications. It needs no administrator password and changes no system settings. To update, quit the app and run the same line again.
+The script downloads the latest release, checks its SHA-256 and installs it to Applications. It needs no administrator password and changes no system settings. To update, quit the app and run the same line again.
 
-Installing this way usually skips the check macOS makes on apps downloaded from the internet, so you may want to read [install.sh](install.sh) first.
+Installin⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠g this way usually skips the check macOS makes on apps downloaded from the internet, so you may want to read [install.sh](install.sh) first.
 
 ### Disk image
 
@@ -68,13 +108,13 @@ Installing this way usually skips the check macOS makes on apps downloaded from 
 2. Open the app. It isn't notarized by Apple, so macOS says it can't verify the developer. Click **Done**.
 3. Go to **System Settings → Privacy & Security**, scroll down to Mac Download Manager and click **Open Anyway**. You only do this once.
 
-The disk ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠image includes an install guide in 32 languages. To update, quit the app and replace the copy in Applications. Your downloads and settings are kept.
+The disk image includes an install guide in 32 languages. To update, quit the app and replace the copy in Applications. Your downloads and settings are kept.
 
 ### Connect your browser
 
-On first launch, follow **Connect a Browser**: turn on Developer mode on Chrome's extensions page, then drag in the folder the app shows you. Leave Developer mode on. The extension isn't in the Chrome Web Store.
+On first ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠launch, follow **Connect a Browser**: turn on Developer mode on Chrome's extensions page, then drag in the folder the app shows you. Leave Developer mode on. The extension isn't in the Chrome Web Store.
 
-Microsoft⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ Edge, Brave, Vivaldi, Opera, Arc and Chromium can use the same extension, but haven't been fully tested. Safari and Firefox aren't supported.
+Microsoft Edge, Brave, Vivaldi, Opera, Arc and Chromium can use the same extension, but haven't been fully tested. Safari and Firefox aren't supported.
 
 ## All features
 
@@ -112,6 +152,45 @@ Microsoft⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​�
 - The daily version check is off by default. It only tells you about a new version, and never installs anything.
 - Every release includes `SHA256SUMS.txt`, and you can [build the app yourself](docs/development.md).
 
+## Questions and answers
+
+<details>
+<summary><b>Is it really free?</b></summary>
+
+Yes, for ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠noncommercial use. There's no trial, activation code or account.
+
+</details>
+
+<details>
+<summary><b>Why does macOS warn me?</b></summary>
+
+The app isn't notarized by Apple, because that needs a paid developer account. The source code is public and every version has a checksum.
+
+</details>
+
+<details>
+<summary><b>Does it work with every site?</b></summary>
+
+No. Sites⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ change often, and protected content such as that of Netflix and Spotify isn't supported.
+
+</details>
+
+<details>
+<summary><b>Can I download any video?</b></summary>
+
+No. Save only what is yours, what you have permission for or what the law allows. The site's terms apply too.
+
+</details>
+
+<details>
+<summary><b>How do I remove it?</b></summary>
+
+Remove th⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠e browser extension, delete the app, then delete the folder Library/Application Support/FluxLocal.
+
+</details>
+
+More answers are in [Common questions](docs/faq.md).
+
 ## Documentation
 
 | Guide | Contents |
@@ -120,23 +199,28 @@ Microsoft⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​�
 | [Command line, AI assistants and phone](docs/automation.md) | `mdm` commands, MCP, aria2 and phone control |
 | [Writing a plug-in](docs/plugins.md) | Add support for a site |
 | [Development](docs/development.md) | Build, tests and source layout |
+| [Contributing](CONTRIBUTING.md) | Sending changes, and the rights you give |
+| [Security](SECURITY.md) | Reporting a security problem privately |
+| [Terms of use](TERMS.md) and [privacy policy](PRIVACY.md) | What you may do, what is stored and which connections are made |
 
 <details>
 <summary><b>Languages</b></summary>
 
 <br>
 
-English, 简体中文, 繁體中文, Español, Français, Deutsch, Italiano, Português, Nederlands, Svenska, Polski, Čeština, Magyar, Română, Ελληνικά, Русский, Українська, Türkçe, العربية, فارسی, עברית, اردو, हिन्दी, বাংলা, தமிழ், ไทย, Tiếng Việt, Bahasa Indonesia, Bahasa Melayu, Filipino, 日本語, 한국어
+English, ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠简体中文, 繁體中文, Español, Français, Deutsch, Italiano, Português, Nederlands, Svenska, Polski, Čeština, Magyar, Română, Ελληνικά, Русский, Українська, Türkçe, العربية, فارسی, עברית, اردو, हिन्दी, বাংলা, தமிழ், ไทย, Tiếng Việt, Bahasa Indonesia, Bahasa Melayu, Filipino, 日本語, 한국어
 
-Choose a ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠language the first time you open the app, or later under **View → 🌐 Choose a language…**. The extension follows the browser's language. Chrome has no Urdu, so the extension shows English instead.
+Choose a language the first time you open the app, or later under **View → 🌐 Choose a language…**. The extension follows the browser's language. Chrome has no Urdu, so the extension shows English instead.
 
-The app, the install guide, the [terms of use](TERMS.md) and the [privacy policy](PRIVACY.md) come in all of these languages. The translations haven't been proofread by native speakers.
+The app, ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠the install guide, the [terms of use](TERMS.md) and the [privacy policy](PRIVACY.md) come in all of these languages. The translations haven't been proofread by native speakers.
 
 </details>
 
 ## Contributing
 
-[Open an issue](https://github.com/letianshi/mac-download-manager/issues/new/choose) to report a problem or suggest something. Issues are public, so leave out passwords and signed links. Translation fixes are especially welcome: see [Development](docs/development.md#translations).
+[Open an issue](https://github.com/letianshi/mac-download-manager/issues/new/choose) to report a problem or suggest something. Issues are public, so leave out passwords and signed links. Translation fixes are especially welcome.
+
+Before you send code or a translation, read [CONTRIBUTING.md](CONTRIBUTING.md). It explains which rights you give. Report security problems privately, as described in [SECURITY.md](SECURITY.md).
 
 ## License
 
@@ -148,6 +232,6 @@ Mac Downl⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​�
 
 ## Legal
 
-Read the [terms of use](TERMS.md) before using the app. Only download content you own or are allowed to download, and follow local law and each site's terms. The software is provided as is, without warranty.
+Read the [terms of use](TERMS.md) and the [privacy policy](PRIVACY.md) before using the app. Only download content you own or are allowed to download, and follow local law and each site's terms. The software is provided as is, without warranty.
 
 This proj⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ect is not affiliated with any site or software mentioned here, or with Apple Inc. Mac and macOS are trademarks of Apple Inc.

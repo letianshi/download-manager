@@ -86,4 +86,10 @@ Mac Download Manager 可以先下载开头和结尾，但不能严格按顺序�
 
 ### 怎么卸载
 
-在 Chrome 的扩展页面移除 Mac Download Manager，退出并删除“应用程序”里的 Mac Download Manager。要清除下载记录和设置，再删除“资源库/Application Support/FluxLocal”文件夹。
+1. 如果保存过站点登录，先在“选项 → 站点登录”里删除，钥匙串里的密码会一起删除。
+2. 在 Chrome 的扩展页面移除 Mac Download Manager。
+3. 退出 Mac Download Manager，再从“应用程序”里删除它。
+4. 要清除下载记录和设置，删除个人文件夹里的 `Library/Application Support/FluxLocal` 文件夹。
+5. 要清除所有痕迹，再删除 `Library/Preferences` 里的 `local.flux.macdownload.plist`，以及每个浏览器的 `NativeMessagingHosts` 文件夹里的 `local.flux.bridge.json`。Chrome 的这个文件夹在 `Library/Application Support/Google/Chrome`。
+
+下载好的文件不受影响。

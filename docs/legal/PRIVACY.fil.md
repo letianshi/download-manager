@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Petsa ng bisa: 2026-12-30
+Petsa ng bisa: 2026-12-31
 
 ## Sa madaling salita
 
@@ -19,9 +19,18 @@ Petsa ng bisa: 2026-12-30
 
 Saklaw ng patakarang ito ang Mac Download Manager (“ang app”) at ang extension nito sa browser.
 
-## 1. Ang nananatili sa Mac mo
+## 1. Sino ang may pananagutan sa data mo
+
+- Tumatakbo ang app sa Mac mo at nasa kontrol mo. Hindi kailanman natatanggap ng may-akda ang data na hinahawakan nito, at hindi niya ito makikita, mababago, o maibibigay kaninuman. Kung hingin ito ng awtoridad o kompanya, walang maibibigay.
+- Ikaw ang nagpapasya kung ano ang ise-save, gaano katagal, at sino ang makakakuha nito. Kung ginagamit mo lang ang app para sa sarili o sambahayan mo, karaniwang walang tungkuling ibinibigay sa iyo ang mga batas sa proteksiyon ng data. Kung organisasyon ang gumagamit, ito ang may pananagutan sa personal na data na pinoproseso nito gamit ang app.
+- Ang mga site at serbisyong naaabot mo sa pamamagitan ng app ang may pananagutan sa data na natatanggap nila. Sinasabi ng seksiyon 5 hanggang 8 kung alin ang mga ito.
+- Hindi saklaw ng patakarang ito ang mga bersyon ng app na binago ng iba, mga plug-in na gawa ng iba, o ang browser mo at ang macOS.
+
+## 2. Ang nananatili sa Mac mo
 
 - Mga download, link, address ng pinagmulang pahina, setting, hindi pa tapos na file, subscription, plug-in, at pagkakakilanlan ng mga SFTP server. Nananatili ang mga ito sa folder na Library/Application Support/FluxLocal hanggang burahin mo.
+- Layunin: kailangan ng app ang listahang ito para ipakita ang mga download mo, ituloy ang mga ito pagkatapos maputol, iwasang ma-download nang dalawang beses ang isang bagay, at patakbuhin ang mga patakaran at iskedyul mo.
+- Mga teknikal na detalye ng bawat gawain, tulad ng kung aling bahagi ang dumating at ano ang isinagot ng server. Maaaring nasa mga ito ang buong link. Nabubura ang mga ito kapag binura mo ang gawain.
 - Mga account na sine-save mo sa Mga Opsyon → Mga Login sa Site. Nasa keychain ng macOS ang mga password at ginagamit lang para sa mga site na pinili mo. Nasa memory lang ang user name at password na inilagay para sa iisang download, hanggang isara mo ang app.
 - Mga password ng archive na sine-save mo. Ang Mac account mo lang ang makakabasa sa file, pero hindi ito naka-encrypt.
 - Estadistika: kung gaano karami ang natapos bawat araw mula sa bawat site, hanggang 400 araw. Puwede mo itong i-clear sa pahina nito.
@@ -29,8 +38,16 @@ Saklaw ng patakarang ito ang Mac Download Manager (“ang app”) at ang extensi
 - Mga backup ng setting, na sine-save lang kung saan mo pinili. Nakalista rito ang mga subscription, patakaran sa site, at folder mo, kaya ituring itong pribado.
 - Binabasa lang ang clipboard kung i-on mo ang “Bantayan ang clipboard para sa mga link ng download”.
 - Kung pumili ka ng shortcut na tatakbo pagkatapos ng bawat download, ipapasa rito ang natapos na file.
+- Kapag nagko-convert o nagpuputol ka ng file, gumagawa ang app ng mga pansamantalang file at saka binubura ang mga ito. Kung maputol ito, aalisin ng macOS ang mga ito kalaunan.
 
-## 2. Extension sa browser
+## 3. Ang itinatago ng macOS at ng browser mo
+
+- Nagtatabi ang macOS ng maliit na settings file para sa app na may wika at posisyon ng mga window nito. Kung bubuksan mo ang mga abiso, ipinapakita ng macOS sa Notification Center ang pangalan ng mga natapos na file. Kung hahayaan mong bumukas ang app pag-log in, tinatandaan iyon ng macOS.
+- Para maabot ng extension ang app, naglalagay ang app ng maliit na file na local.flux.bridge.json sa settings folder ng bawat suportadong browser. Kung nasaan lang ang app at aling extension ang puwedeng gumamit nito ang laman niyon.
+- May sariling history at listahan ng download ang browser mo na hindi nililinis ng app. Maaaring may mga kopya ng folder na FluxLocal ang mga backup mo, halimbawa sa Time Machine.
+- Makikita ng sinumang nakagagamit ng Mac account mo ang mga download mo. Kung maraming gumagamit sa Mac, bigyan ng sariling account ang bawat isa. Kung mawala ang Mac, pinoprotektahan ng FileVault ang data.
+
+## 4. Extension sa browser
 
 Para makahanap ng mga video at hawakan ang mga download, kailangan ng extension ng access sa mga pahinang binubuksan mo sa Chrome o sa ibang browser na batay sa Chromium.
 
@@ -38,20 +55,36 @@ Para makahanap ng mga video at hawakan ang mga download, kailangan ng extension 
 - Ipinapasa nito sa app sa Mac mo ang link, pangalan, laki, address ng pinagmulang pahina, o laman ng pinili mong i-download.
 - Para sa mga file na nangangailangan ng pag-sign in, hinahayaan nitong kunin ng browser ang mga ito gamit ang kasalukuyan mong session. Hindi ito nagbabasa o nag-iimbak ng cookies o password.
 - Iniimbak nito ang mga setting gaya ng posisyon ng button, at isang random na numerong ginagamit para ipagpatuloy ang mga download.
+- Kasama sa mga setting na ito ang mga pangalan ng site kung saan mo inilipat o itinago ang button. Nananatili ang mga ito sa browser at nawawala kapag inalis mo ang extension. Nabubura ang itinatala nito tungkol sa mga bukas na video kapag isinara mo ang browser.
+- Kapag nagse-save ka ng video habang tumutugtog ito, binabasa ng extension ang hindi naka-encrypt na data ng video at tunog na natatanggap ng pahina at ipinapasa ito sa app. Ginagawa lang nito iyon para sa pinili mong video, at humihinto kapag pinahinto mo o isinara mo ang pahina.
+
+Para saan ang bawat pahintulot:
+
+- Access sa lahat ng site at web request: para makilala ang mga file at video sa anumang pahinang bubuksan mo. Tinitingnan ng extension ang mga address at uri ng tugon, at binabasa ang tugon o ang data ng player sa pahina para lang mahanap ang video at ang mga kalidad nito.
+- Mga download: para pigilin ang download ng browser, ipasa ito sa app, at ibalik ito kung hindi ito makuha ng app.
+- Lokal na pakikipag-usap sa app: para makausap ang app sa Mac mo. Hindi gumagamit ng network ang koneksiyong ito.
+- Mga menu, storage, navigation, at alarm: para sa mga opsiyon sa right-click menu, mga setting mo, pagpansin kapag nagbago ang pahina, at pagsuri minsan bawat minuto kung maitutuloy ang naputol na download.
+- Pagbabago ng mga request header: para ipadala ang address ng pinagmulang pahina sa mga site na nangangailangan nito. Sa mga request lang na ipinapadala mismo ng extension ito may epekto.
 
 Hindi ipinapadala ng extension ang alinman dito sa may-akda, hindi ginagamit sa pag-aanunsiyo, at hindi ibinebenta. Sinusunod nito ang mga kinakailangan sa Limited Use ng User Data Policy ng Chrome Web Store. Inilalagay lang ng “Kopyahin ang Diagnostics” sa clipboard mo ang bersyon ng extension, oras, pangalan ng site, at estado ng player, nang walang buong link. Ikaw ang magpapasya kung ibabahagi ito.
 
-## 3. Mga site na pinagda-download-an mo
+Hindi tumatakbo ang extension sa mga pribadong window maliban kung papayagan mo sa mga setting ng browser. Kahit payagan, hindi nito sinasalo ang mga download doon.
+
+## 5. Mga site na pinagda-download-an mo
 
 - Direktang kumokonekta ang app sa site na nagho-host ng file o video at sa mga content server nito. Makikita nila ang IP address mo at kung minsan ang address ng pinagmulang pahina, gaya kapag gumagamit ka ng browser. Maaaring nasa ibang bansa sila, at umiiral ang sarili nilang mga patakaran sa privacy.
+- Nakikita rin nila ang mga teknikal na detalye tulad ng oras, hinihinging file, bilang ng koneksiyon, at maikling tekstong may pangalan ng app o ng isang browser. Kung naka-sign in ka, puwede nilang iugnay ang download sa account mo.
+- Kung maglalagay ka ng ilang address para sa isang file, o kung may binabanggit na ibang server ang plug-in o listahan, kumokonekta rin ang app sa mga iyon.
 - Kung mag-set ka ng proxy, dadaan dito ang mga karaniwang pag-download ng file. Hindi ito ginagamit ng mga video, site grabber, listahan ng file, subscription, plug-in, SFTP, at BitTorrent.
+- Nagsisimula sa http sa halip na https ang ilang address. Hindi naka-encrypt ang data na ipinapadala roon, kaya makikita ito ng nagpapatakbo ng network mo.
 
-## 4. BitTorrent
+## 6. BitTorrent
 
 - **Sa BitTorrent, makikita ng ibang tao ang IP address mo at ang dina-download mo.** Para sa torrent o magnet link, kumokonekta ang app sa mga tracker nito, sa mga taong nagbabahagi ng parehong content, at sa pampublikong BitTorrent network (DHT), na sinasalihan nito sa pamamagitan ng dht.transmissionbt.com.
 - Hindi gumagamit ng DHT ang mga pribadong torrent. Itinatago sa folder na FluxLocal ang mga kamakailang DHT address. Kung i-on mo ang patuloy na pagbabahagi, ina-upload ang natapos na torrent hanggang maabot ang ratio na pinili mo, hanggang 24 na oras o hanggang isara mo ang app. Kung hindi ka kailanman gumagamit ng torrent o magnet link, wala sa mga koneksyong ito ang nangyayari.
+- Walang makababawi sa nakita o natanggap ng iba sa ganitong paraan. Puwedeng nasaan man sa mundo ang mga kapalitan mo ng data at walang patakaran sa privacy na sumasaklaw sa kanila.
 
-## 5. Mga serbisyong pinili mong gamitin
+## 7. Mga serbisyong pinili mong gamitin
 
 - Kapag pumipili ng mga file mula sa link, hinihingi ang listahan ng file sa GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain, o sa server na inilagay mo.
 - Kapag inaalis ang mga bahaging may sponsor, ipinapadala sa sponsor.ajay.app ang unang apat na character ng fingerprint (SHA-256) ng ID ng video sa YouTube. Hinahanap ng app ang video mo sa mismong Mac mo.
@@ -59,28 +92,58 @@ Hindi ipinapadala ng extension ang alinman dito sa may-akda, hindi ginagamit sa 
 - Kung i-on mo ang pampublikong listahan ng tracker, dina-download ito mula sa GitHub nang isang beses kada araw. Hindi ito ginagamit ng mga pribadong torrent.
 - Kung i-on mo ang pagsuri ng bersyon, tinatanong ng app sa GitHub ang numero ng pinakabagong bersyon nang isang beses kada araw.
 - Puwedeng kumontak ang mga plug-in sa mga site na idineklara nila. Ipinapakita ng app ang mga site na ito bago ka magdagdag ng plug-in.
+- Nakikita ng bawat isa sa mga serbisyong ito ang IP address mo at ang oras ng request. Hindi nagpapadala ang app ng pangalan, email address, o numero ng device kasama nito. Kung hindi mo ginagamit ang isang feature, hindi kinokontak ang serbisyo nito.
 
-## 6. Telepono, command line, at mga AI assistant
+## 8. Telepono, command line, at mga AI assistant
 
 - Naka-off ang lahat ng ito sa simula. Sa Mac na ito lang gumagana ang command line at ang aria2 interface. Ang Mac mo mismo ang nagbibigay ng pahina para sa telepono sa lokal mong network, hindi sa pamamagitan ng ibang server.
 - May lagda pero hindi naka-encrypt ang mga request ng telepono, kaya maaaring makita ng iba sa parehong network ang mga pangalan ng file at link. Nasa folder na FluxLocal ang mga key, at puwede mong bawiin ang access ng lahat ng telepono anumang oras.
+- Sine-save ng browser ng telepono ang sarili nitong key para hindi mo na kailangang i-scan ulit ang code. Para alisin ito, burahin ang data ng pahinang iyon sa browser. Gamitin lang ang feature na ito sa mga network na pinagkakatiwalaan mo.
 - Makikita ng AI assistant na ikinokonekta mo ang listahan ng download mo. Umiiral ang patakaran sa privacy ng nagbibigay nito sa kung ano ang gagawin nito rito.
 
-## 7. Ang iyong mga karapatan
+## 9. Ang hindi ginagawa ng app
+
+- Hindi ito nagpapakita ng ad, hindi gumagawa ng profile, at hindi ka sinusundan sa iba't ibang site o app. Wala itong advertising identifier at hindi gumagamit ng sariling cookie. Dahil walang sinusubaybayan, hindi nito kailangang tumugon sa “Do Not Track” o katulad na mga signal.
+- Hindi ito nagpapadala sa may-akda ng crash report o data ng paggamit. Maaaring mag-alok ang macOS na magpadala ng crash report sa Apple. Setting iyon ng macOS.
+- Hindi ginagamit ang data mo para sanayin ang artificial intelligence.
+- Hindi nito ginagamit ang lokasyon, contact, larawan, camera, o mikropono mo.
+- Hindi ito gumagawa ng mga pasya tungkol sa iyo.
+
+## 10. Paano pinoprotektahan ang data mo
+
+- Kaunti lang hangga't maaari ang ipinapadala ng app, at nakasara ang karamihan ng koneksiyon hanggang gamitin mo ang feature. Sinusuri nito ang mga certificate ng naka-encrypt na koneksiyon at tinatanggihan ang SFTP server na nagbago ang pagkakakilanlan.
+- Hiwalay na tumatakbo ang mga plug-in at walang access sa mga file, setting, o sign-in mo. Kailangan ng key ng mga telepono at ibang programa, at hindi sila makakabura ng gawain, makakabasa ng mga file mo, o makakapagbago ng setting.
+- Walang software na ganap na ligtas. Panatilihing updated ang macOS, ang browser mo, at ang app. Ipinaliliwanag ng SECURITY.md sa proyekto kung paano pribadong mag-ulat ng problema sa seguridad.
+- Dahil walang data ang may-akda tungkol sa iyo, hindi mailalantad ng pagpasok sa sistema ng may-akda ang mga download mo. Kung tumagas ang data mula sa isang site na ginamit mo, ang site na iyon ang dapat magsabi sa iyo.
+
+## 11. Ang iyong mga karapatan
 
 - Binibigyan ka ng mga batas sa privacy ng mga karapatan sa personal mong data, gaya ng pagtingin, pagtatama, pagbura, at paglilipat nito, o pagtutol sa paggamit o pagbebenta nito. Halimbawa nito ang GDPR sa European Union at United Kingdom, CCPA sa California, LGPD sa Brazil, PIPL sa China, APPI sa Japan, PIPA sa South Korea, at DPDP Act sa India.
 - Walang hawak na data tungkol sa iyo ang may-akda at hindi siya gumagawa ng mga automated na desisyon tungkol sa iyo. Ikaw mismo ang makakakita, makakabago, makakakopya, at makakabura ng lahat sa Mac mo, nang hindi nagpapaalam kaninuman. Wala ring kinokolektang data mula sa mga bata.
 - Para sa data na hawak ng site o serbisyong ginamit mo, makipag-ugnayan sa site o serbisyong iyon. Puwede ka ring magreklamo sa awtoridad sa proteksyon ng data sa lugar kung saan ka nakatira.
+- European Union, European Economic Area, Switzerland, at United Kingdom: hindi pinoproseso ng may-akda ang personal na data mo sa pamamagitan ng app, kaya sa panig niya ay walang legal na batayan, panahon ng pagtatabi, o paglilipat sa ibang bansa na kailangang banggitin.
+- California at iba pang estado ng US: hindi ibinebenta ng may-akda ang personal na impormasyon mo at hindi ito ibinabahagi para sa pag-aanunsiyo, at hindi pa niya ito nagawa noon. Walang tinatratong mas masama dahil gumamit ng karapatan sa privacy.
+- Mainland China: hindi pinoproseso ng may-akda ang personal na impormasyon mo at hindi ito ipinapadala sa ibang bansa. Kapag nag-download ka mula sa site sa ibang bansa, direktang kumokonekta roon ang Mac mo dahil hiniling mo.
+- Ibang bansa: marami pang bansa ang may ganitong batas, kasama ang Canada, Australia, South Africa, Türkiye, Thailand, Vietnam, at Indonesia. Pareho ang sagot kahit saan: walang data ang may-akda tungkol sa iyo.
 
-## 8. Pagbura ng data mo
+## 12. Mga bata
+
+Hindi para sa mga bata ang app, at walang kinokolekta ang may-akda mula kaninuman, anuman ang edad. Dapat magpasya ang magulang o tagapag-alaga kung puwede itong gamitin ng bata. Maaaring may sariling limitasyon sa edad ang mga site na naaabot ng bata sa pamamagitan nito at maaaring mangolekta ng data ang mga iyon.
+
+## 13. Pagbura ng data mo
 
 1. Alisin ang mga naka-save na account sa Mga Opsyon → Mga Login sa Site. Kasamang mabubura ang mga password nila sa keychain.
 2. Alisin ang extension sa pahina ng mga extension ng browser mo.
 3. Isara at burahin ang app, saka burahin ang folder na FluxLocal.
+4. Para maalis ang bawat bakas, burahin din ang local.flux.macdownload.plist sa Library/Preferences at ang local.flux.bridge.json sa folder na NativeMessagingHosts ng bawat browser.
 
 Hindi maaapektuhan ang mga file na na-download mo.
 
-## 9. GitHub at mga pagbabago
+Puwede ka ring magbura ng bahagi lang anumang oras: isa-isang gawain mula sa listahan, at mga subscription, patakaran sa site, istatistika, at plug-in sa kani-kanilang pahina. Hindi nabubura sa mga backup mo o sa site ang gawaing binura mo.
+
+## 14. GitHub at mga pagbabago
 
 - Kung ida-download mo ang app mula sa GitHub o susulat ka sa proyekto roon, umiiral ang patakaran sa privacy ng GitHub. Pampubliko ang ipo-post mo roon, kaya huwag magsama ng mga pribadong link at password.
+- Ipinapakita ng GitHub sa may-akda kung ilang beses na-download ang bawat file, pero hindi kung sino. Kung susulat ka sa proyekto, nakikita ng may-akda ang pangalan mo sa GitHub at ang isinulat mo, at ginagamit lang ang mga ito para sumagot at pagandahin ang app. Puwede mong i-edit o burahin ang mga post mo sa GitHub.
+- Naglo-load sa mga server mismo ng GitHub ang mga larawan at button sa pahina ng proyekto.
 - Kung magbago nang mahalaga ang patakarang ito, hihilingin ng bagong bersyon ng app na basahin mo ulit ito. Kung magkaiba ang isang salin at ang tekstong Ingles, ang tekstong Ingles ang umiiral, maliban kung iba ang sinasabi ng batas sa lugar kung saan ka nakatira.

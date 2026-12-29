@@ -14,7 +14,7 @@ case "unpack":print(try FileTools.unpack(u).path)
 case "audio":print(try FileTools.audio(u,URL(fileURLWithPath:a[3])).path)
 case "keep":print(try FileTools.keep(u,a[4].split(separator:",").map{let p=$0.split(separator:"-",omittingEmptySubsequences:false);return (Double(p[0])!,Double(p[1]))},URL(fileURLWithPath:a[3])).path)
 case "cover":FileTools.cover(u,URL(fileURLWithPath:a[3]),URL(fileURLWithPath:a[4]));print("done")
-case "pure":print(FileTools.rest([(10,20),(0,3),(15,25),(40,41)]).map{"\\($0.0)-\\($0.1 ?? -1)"},["https://www.youtube.com/watch?v=dQw4w9WgXcQ&t=1","https://youtu.be/dQw4w9WgXcQ","https://m.youtube.com/shorts/dQw4w9WgXcQ","https://notyoutube.com/watch?v=dQw4w9WgXcQ","https://youtube.com/watch?v=../x"].map{FileTools.youtube(URL(string:$0)!) ?? "-"},["1:30","1:02:03","90","","x","1::2"].map{VideoOptions.seconds($0) ?? -1},[("",""),("5","3"),("1:00",""),("","2:00")].map{VideoOptions.range($0.0,$0.1).map{"\\($0.0)/\\($0.1 ?? -1)"} ?? "bad"},VideoOptions(from:"",to:"",lang:"en;x").valid)
+case "pure":print(FileTools.rest([(10,20),(0,3),(15,25),(40,41)]).map{"\\($0.0)-\\($0.1 ?? -1)"},["https://www.youtube.com/watch?v=aqz-KE-bpKQ&t=1","https://youtu.be/aqz-KE-bpKQ","https://m.youtube.com/shorts/aqz-KE-bpKQ","https://notyoutube.com/watch?v=aqz-KE-bpKQ","https://youtube.com/watch?v=../x"].map{FileTools.youtube(URL(string:$0)!) ?? "-"},["1:30","1:02:03","90","","x","1::2"].map{VideoOptions.seconds($0) ?? -1},[("",""),("5","3"),("1:00",""),("","2:00")].map{VideoOptions.range($0.0,$0.1).map{"\\($0.0)/\\($0.1 ?? -1)"} ?? "bad"},VideoOptions(from:"",to:"",lang:"en;x").valid)
 case "mp3":print(try FileTools.mp3(u,URL(fileURLWithPath:a[3])).path)
 case "subs":print(try FileTools.subtitles(URL(string:a[3])!,nil,u,e).map(\\.lastPathComponent).joined(separator:"|"))
 default:for x in FileTools.playlist(URL(string:a[3])!,e){print(x.url,x.title)}
@@ -61,7 +61,7 @@ with tempfile.TemporaryDirectory() as d:
     raw=lambda p:subprocess.run([FF,'-v','error','-i',p,'-c','copy','-map','0:a','-f','data','-'],capture_output=True,check=True).stdout
     assert raw(two)[-20000:]==raw(o)[-20000:],'MP3 被重新压缩'
     subprocess.run([FF,'-v','error','-f','lavfi','-i','testsrc=d=1:s=160x90',d/'mute.mp4'],check=True);assert go('mp3',d/'mute.mp4',A/'MacOS/ffmpeg').startswith('ERR') and not (d/'mute.mp3').exists();assert go('audio',d/'mute.mp4',A/'MacOS/ffmpeg').startswith('ERR') and not list(d.glob('.*.m4a'))
-    o=go('pure',d);assert o=="[\"3.0-10.0\", \"25.0-40.0\", \"41.0--1.0\"] [\"dQw4w9WgXcQ\", \"dQw4w9WgXcQ\", \"dQw4w9WgXcQ\", \"-\", \"-\"] [90.0, 3723.0, 90.0, -1.0, -1.0, -1.0] [\"0.0/-1.0\", \"bad\", \"60.0/-1.0\", \"0.0/120.0\"] false",o
+    o=go('pure',d);assert o=="[\"3.0-10.0\", \"25.0-40.0\", \"41.0--1.0\"] [\"aqz-KE-bpKQ\", \"aqz-KE-bpKQ\", \"aqz-KE-bpKQ\", \"-\", \"-\"] [90.0, 3723.0, 90.0, -1.0, -1.0, -1.0] [\"0.0/-1.0\", \"bad\", \"60.0/-1.0\", \"0.0/120.0\"] false",o
     # 截取片段、去掉中间一段、写封面。每秒一个关键帧，时长误差应在一秒内
     c=d/"clip 'x.mp4";subprocess.run([FF,'-v','error','-f','lavfi','-i','testsrc=d=12:s=160x90:r=25','-f','lavfi','-i','sine=d=12','-c:v','libx264','-g','25','-c:a','aac',c],check=True);subprocess.run(['xattr','-w','com.apple.quarantine',mark,c],check=True);was=c.read_bytes()
     def length(p):

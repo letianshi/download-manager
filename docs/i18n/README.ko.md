@@ -6,15 +6,33 @@
 
 **Mac용 무료 다운로드 관리자.**<br>웹 동영상을 원하는 화질로 저장하고, 큰 다운로드는 멈춘 곳부터 이어받으세요.
 
+<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="../images/buttons/download-ko.webp" height="60" alt="Mac용 다운로드"></a>
+
 [![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[할 수 있는 일](#use) · [Mac Download Manager 설치](#install) · [기능](#features) · [제한 사항](#limits) · [문서](#documentation)
+<details>
+<summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
+
+<br>
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · **한국어**</sub>
+
+</details>
 
 <img src="../images/demo-video-en.gif" width="900" alt="보고 있는 동영상 저장하기">
 
 <sub>샘플 영상을 사용해 앱에서 직접 녹화했습니다. 다운로드 과정은 빠르게 재생됩니다.</sub>
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><img src="../images/number-connections.svg" height="48" alt="32"><br>개의 연결로 파일 하나를 다운로드</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-accounts.svg" height="48" alt="0"><br>계정, 광고, 추적</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-languages.svg" height="48" alt="32"><br>개 언어 지원</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-price.svg" height="48" alt="0"><br><b>무료</b><br>비상업적 사용</td>
+</tr>
+</table>
+
+[할 수 있는 일](#use) · [Mac Download Manager 설치](#install) · [기능](#features) · [제한 사항](#limits) · [자주 묻는 질문](#faq) · [문서](#documentation)
 
 </div>
 
@@ -44,6 +62,25 @@ Wi-Fi가 끊기거나 Mac이 잠자기에 들어갔나요? 앱이 알아서 이�
 - **소리만, 또는 한 장면만 남기기.** M4A나 MP3로 저장하고, 클립을 자르고, 음성으로 자막을 만듭니다.
 - **GitHub, Hugging Face, Google Drive에서 파일 고르기.** 링크를 붙여 넣고 원하는 파일을 선택하세요.
 - **휴대폰이나 AI 도우미 사용하기.** 둘 다 다운로드를 추가할 수 있습니다.
+
+<a id="look"></a>
+
+## 화면 살펴보기
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="../images/progress-en.webp" alt=""><br><b>모든 연결이 보입니다.</b> 속도와 남은 시간도 함께 표시됩니다</td>
+<td width="50%" valign="top"><img src="../images/video-en.webp" alt=""><br><b>화질을 고르세요.</b> 동영상 위에서 바로 선택합니다</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../images/pick-en.webp" alt=""><br><b>필요한 파일만 받으세요.</b> GitHub, Hugging Face 등에서 선택합니다</td>
+<td width="50%" valign="top"><img src="../images/feeds-en.webp" alt=""><br><b>팟캐스트와 채널을 구독하세요.</b> 새 에피소드가 자동으로 도착합니다</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../images/phone-en.webp" alt=""><br><b>휴대폰에서 링크를 보내세요.</b> 내 Wi-Fi를 통해 전송됩니다</td>
+<td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>무엇을 받았는지 확인하세요.</b> 데이터는 Mac에만 남습니다</td>
+</tr>
+</table>
 
 <a id="install"></a>
 
@@ -103,6 +140,45 @@ Mac Download Manager의 안내에 따라 Chrome을 연결하세요:
 - Netflix, Spotify처럼 DRM으로 보호된 콘텐츠는 지원하지 않습니다. 결제, 로그인, 사람 확인을 우회하지 않습니다.
 - 사이트는 자주 바뀌므로 모든 사이트가 되지는 않습니다. 지금까지 Mac 한 대에서만 시험했으며, 번역은 원어민이 검토하지 않았습니다.
 
+<a id="faq"></a>
+
+## 자주 묻는 질문
+
+<details>
+<summary><b>정말 무료인가요?</b></summary>
+
+네, 비상업적 사용은 무료입니다. 체험 기간, 활성화 코드, 계정이 없습니다.
+
+</details>
+
+<details>
+<summary><b>macOS가 왜 경고하나요?</b></summary>
+
+Apple의 공증을 받지 않았기 때문입니다. 공증에는 유료 개발자 계정이 필요합니다. 소스 코드는 공개되어 있고 모든 버전에 체크섬이 있습니다.
+
+</details>
+
+<details>
+<summary><b>모든 사이트에서 작동하나요?</b></summary>
+
+아니요. 사이트는 자주 바뀌며, Netflix나 Spotify 같은 보호된 콘텐츠는 지원하지 않습니다.
+
+</details>
+
+<details>
+<summary><b>아무 동영상이나 받아도 되나요?</b></summary>
+
+아니요. 내 것이거나, 허락을 받았거나, 법이 허용하는 것만 저장하세요. 사이트의 약관도 적용됩니다.
+
+</details>
+
+<details>
+<summary><b>어떻게 삭제하나요?</b></summary>
+
+확장 프로그램을 제거하고 앱을 삭제한 다음 Library/Application Support/FluxLocal 폴더를 삭제하세요.
+
+</details>
+
 <a id="documentation"></a>
 
 ## 문서
@@ -113,6 +189,8 @@ Mac Download Manager의 안내에 따라 Chrome을 연결하세요:
 - [Command line, AI assistants and phone](../automation.md)
 - [Plug-ins](../plugins.md)
 - [Development](../development.md)
+- [Contributing](../../CONTRIBUTING.md)
+- [Security](../../SECURITY.md)
 
 <a id="license"></a>
 

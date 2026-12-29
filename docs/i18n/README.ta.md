@@ -6,15 +6,33 @@
 
 **Mac கணினிக்கான இலவசப் பதிவிறக்க மேலாளர்.**<br>இணைய வீடியோக்களை விரும்பிய தரத்தில் சேமியுங்கள்; பெரிய பதிவிறக்கங்களை நின்ற இடத்திலிருந்தே தொடருங்கள்.
 
+<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="../images/buttons/download-ta.webp" height="60" alt="Mac பதிப்பைப் பதிவிறக்கு"></a>
+
 [![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[இதைக் கொண்டு என்ன செய்யலாம்](#use) · [Mac Download Manager ஐ நிறுவவும்](#install) · [அம்சங்கள்](#features) · [வரம்புகள்](#limits) · [ஆவணங்கள்](#documentation)
+<details>
+<summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
+
+<br>
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · **தமிழ்** · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
+
+</details>
 
 <img src="../images/demo-video-en.gif" width="900" alt="நீங்கள் பார்க்கும் வீடியோவைச் சேமியுங்கள்">
 
 <sub>செயலியில் ஒரு மாதிரித் திரைப்படத்துடன் பதிவு செய்யப்பட்டது. பதிவிறக்கப் பகுதி வேகப்படுத்தப்பட்டுள்ளது.</sub>
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><img src="../images/number-connections.svg" height="48" alt="32"><br>இணைப்புகள் ஒரு கோப்புக்கு</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-accounts.svg" height="48" alt="0"><br>கணக்குகள், விளம்பரங்கள், கண்காணிப்புகள்</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-languages.svg" height="48" alt="32"><br>மொழிகள்</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-price.svg" height="48" alt="0"><br><b>இலவசம்</b><br>வணிகமற்ற பயன்பாட்டிற்கு</td>
+</tr>
+</table>
+
+[இதைக் கொண்டு என்ன செய்யலாம்](#use) · [Mac Download Manager ஐ நிறுவவும்](#install) · [அம்சங்கள்](#features) · [வரம்புகள்](#limits) · [அடிக்கடி கேட்கப்படும் கேள்விகள்](#faq) · [ஆவணங்கள்](#documentation)
 
 </div>
 
@@ -44,6 +62,25 @@ Wi-Fi துண்டிக்கப்பட்டதா, அல்லது Ma
 - **ஒலியை மட்டும் அல்லது ஒரு காட்சியை மட்டும் வைத்திருங்கள்.** M4A அல்லது MP3 ஆகச் சேமிக்கும், துண்டுகளை வெட்டும், பேச்சிலிருந்து வசனங்களை உருவாக்கும்.
 - **GitHub, Hugging Face அல்லது Google Drive இலிருந்து கோப்புகளைத் தேர்ந்தெடுங்கள்.** இணைப்பை ஒட்டி, வேண்டியவற்றைத் தேர்ந்தெடுங்கள்.
 - **தொலைபேசி அல்லது AI உதவியாளரைப் பயன்படுத்துங்கள்.** இரண்டிலிருந்தும் பதிவிறக்கங்களைச் சேர்க்கலாம்.
+
+<a id="look"></a>
+
+## எப்படி இருக்கும் என்று பாருங்கள்
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="../images/progress-en.webp" alt=""><br><b>ஒவ்வோர் இணைப்பையும் பாருங்கள்</b>, வேகமும் மீதி நேரமும் சேர்த்து</td>
+<td width="50%" valign="top"><img src="../images/video-en.webp" alt=""><br><b>தரத்தைத் தேர்ந்தெடுங்கள்</b>, வீடியோவின் மீதே</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../images/pick-en.webp" alt=""><br><b>தேவையான கோப்புகளை மட்டும் எடுங்கள்</b>, GitHub, Hugging Face மற்றும் பிற இடங்களிலிருந்து</td>
+<td width="50%" valign="top"><img src="../images/feeds-en.webp" alt=""><br><b>பாட்காஸ்ட்களையும் சேனல்களையும் பின்தொடருங்கள்</b>, புதிய பகுதிகள் தானாக வரும்</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../images/phone-en.webp" alt=""><br><b>தொலைபேசியிலிருந்து இணைப்புகளை அனுப்புங்கள்</b>, உங்கள் சொந்த Wi-Fi வழியாக</td>
+<td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>என்ன பதிவிறக்கினீர்கள் என்று பாருங்கள்</b>, தரவு உங்கள் Mac கணினியில் மட்டுமே</td>
+</tr>
+</table>
 
 <a id="install"></a>
 
@@ -103,6 +140,45 @@ Chrome ஐ இணைக்க Mac Download Manager இல் உள்ள பட
 - Netflix, Spotify போன்ற DRM பாதுகாப்புள்ள உள்ளடக்கம் ஆதரிக்கப்படாது. கட்டணம், உள்நுழைவு, மனிதர் சரிபார்ப்பு ஆகியவற்றைச் செயலி தவிர்க்காது.
 - தளங்கள் அடிக்கடி மாறுவதால் எல்லாத் தளங்களும் இயங்காது. இதுவரை ஒரே ஒரு Mac-இல் மட்டுமே சோதிக்கப்பட்டது; மொழிபெயர்ப்புகளைத் தாய்மொழியாளர்கள் சரிபார்க்கவில்லை.
 
+<a id="faq"></a>
+
+## அடிக்கடி கேட்கப்படும் கேள்விகள்
+
+<details>
+<summary><b>உண்மையிலேயே இலவசமா?</b></summary>
+
+ஆம், வணிகமற்ற பயன்பாட்டிற்கு. சோதனைக் காலம், செயல்படுத்தும் குறியீடு, கணக்கு எதுவும் இல்லை.
+
+</details>
+
+<details>
+<summary><b>macOS ஏன் எச்சரிக்கிறது?</b></summary>
+
+செயலி Apple நிறுவனத்தால் சரிபார்க்கப்படவில்லை, ஏனெனில் அதற்குக் கட்டண உருவாக்குநர் கணக்கு தேவை. மூலக் குறியீடு பொதுவில் உள்ளது, ஒவ்வொரு பதிப்புக்கும் சரிபார்ப்புத் தொகை உண்டு.
+
+</details>
+
+<details>
+<summary><b>எல்லாத் தளங்களிலும் இயங்குமா?</b></summary>
+
+இல்லை. தளங்கள் அடிக்கடி மாறுகின்றன, Netflix, Spotify போன்றவற்றின் பாதுகாக்கப்பட்ட உள்ளடக்கம் ஆதரிக்கப்படுவதில்லை.
+
+</details>
+
+<details>
+<summary><b>எந்த வீடியோவையும் பதிவிறக்கலாமா?</b></summary>
+
+இல்லை. உங்களுடையதையோ, அனுமதி உள்ளதையோ, சட்டம் அனுமதிப்பதையோ மட்டுமே சேமியுங்கள். தளத்தின் விதிமுறைகளும் பொருந்தும்.
+
+</details>
+
+<details>
+<summary><b>எப்படி நீக்குவது?</b></summary>
+
+நீட்டிப்பை நீக்குங்கள், செயலியை அழியுங்கள், பின்னர் Library/Application Support/FluxLocal கோப்புறையை அழியுங்கள்.
+
+</details>
+
 <a id="documentation"></a>
 
 ## ஆவணங்கள்
@@ -113,6 +189,8 @@ Chrome ஐ இணைக்க Mac Download Manager இல் உள்ள பட
 - [Command line, AI assistants and phone](../automation.md)
 - [Plug-ins](../plugins.md)
 - [Development](../development.md)
+- [Contributing](../../CONTRIBUTING.md)
+- [Security](../../SECURITY.md)
 
 <a id="license"></a>
 

@@ -1,0 +1,33 @@
+name: Complaint from a rights holder or site / 权利人或网站投诉
+description: The project infringes your rights, or the app causes your site problems / 项目侵犯了你的权利，或应用给你的网站带来问题
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This page is public, so leave out anything confidential. The project doesn't store what people download and can't remove content from other sites. For a formal copyright notice, use [GitHub's form](https://support.github.com/contact/dmca-takedown).
+        这里的内容所有人都能看到，请不要填写机密信息。本项目不存储用户下载的内容，也无法删除其他网站上的内容。正式的版权通知请使用 [GitHub 的表单](https://support.github.com/contact/dmca-takedown)。
+  - type: input
+    id: who
+    attributes:
+      label: Who you are / 你是谁
+      description: The company, site or person you speak for / 你代表的公司、网站或个人
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Which file or feature it is about / 涉及哪个文件或功能
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Which right is affected, or what happens to your site / 哪项权利受到影响，或网站出现了什么情况
+    validations:
+      required: true
+  - type: textarea
+    id: ask
+    attributes:
+      label: What you ask for / 你的要求
+    validations:
+      required: true

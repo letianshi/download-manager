@@ -6,15 +6,33 @@
 
 **Mac के लिए मुफ़्त डाउनलोड मैनेजर।**<br>वेब वीडियो अपनी पसंद की गुणवत्ता में सहेजें, और बड़े डाउनलोड वहीं से जारी रखें जहाँ वे रुके थे।
 
+<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="../images/buttons/download-hi.webp" height="60" alt="Mac के लिए डाउनलोड करें"></a>
+
 [![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[आप इससे क्या कर सकते हैं](#use) · [Mac Download Manager इंस्टॉल करें](#install) · [सुविधाएँ](#features) · [सीमाएँ](#limits) · [दस्तावेज़](#documentation)
+<details>
+<summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
+
+<br>
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · **हिन्दी** · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
+
+</details>
 
 <img src="../images/demo-video-en.gif" width="900" alt="जो वीडियो देख रहे हैं उसे सहेजें">
 
 <sub>ऐप में एक नमूना फ़िल्म के साथ रिकॉर्ड किया गया। डाउनलोड वाला हिस्सा तेज़ करके दिखाया गया है।</sub>
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><img src="../images/number-connections.svg" height="48" alt="32"><br>कनेक्शन एक फ़ाइल के लिए</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-accounts.svg" height="48" alt="0"><br>खाते, विज्ञापन और ट्रैकर</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-languages.svg" height="48" alt="32"><br>भाषाएँ</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-price.svg" height="48" alt="0"><br><b>मुफ़्त</b><br>ग़ैर-व्यावसायिक उपयोग के लिए</td>
+</tr>
+</table>
+
+[आप इससे क्या कर सकते हैं](#use) · [Mac Download Manager इंस्टॉल करें](#install) · [सुविधाएँ](#features) · [सीमाएँ](#limits) · [अक्सर पूछे जाने वाले सवाल](#faq) · [दस्तावेज़](#documentation)
 
 </div>
 
@@ -44,6 +62,25 @@ Wi-Fi चला गया, या Mac स्लीप में चला गय
 - **केवल आवाज़ या एक दृश्य रखें।** M4A या MP3 में सहेजता है, क्लिप काटता है और बोली से उपशीर्षक बनाता है।
 - **GitHub, Hugging Face या Google Drive से फ़ाइलें चुनें।** लिंक पेस्ट करें और अपनी पसंद की फ़ाइलें चुनें।
 - **अपना फ़ोन या AI सहायक इस्तेमाल करें।** दोनों से डाउनलोड जोड़े जा सकते हैं।
+
+<a id="look"></a>
+
+## देखें यह कैसा दिखता है
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="../images/progress-en.webp" alt=""><br><b>हर कनेक्शन देखें</b>, रफ़्तार और बचे समय के साथ</td>
+<td width="50%" valign="top"><img src="../images/video-en.webp" alt=""><br><b>क्वालिटी चुनें</b>, सीधे वीडियो पर</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../images/pick-en.webp" alt=""><br><b>केवल ज़रूरी फ़ाइलें लें</b>, GitHub, Hugging Face और दूसरी जगहों से</td>
+<td width="50%" valign="top"><img src="../images/feeds-en.webp" alt=""><br><b>पॉडकास्ट और चैनल फ़ॉलो करें</b>, नए एपिसोड अपने आप आ जाएँगे</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../images/phone-en.webp" alt=""><br><b>फ़ोन से लिंक भेजें</b>, अपने ही Wi-Fi पर</td>
+<td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>देखें कि आपने क्या डाउनलोड किया</b>, डेटा केवल आपके Mac पर रहता है</td>
+</tr>
+</table>
 
 <a id="install"></a>
 
@@ -103,6 +140,45 @@ Chrome को जोड़ने के लिए Mac Download Manager में
 - Netflix और Spotify जैसी DRM वाली सामग्री समर्थित नहीं है। ऐप भुगतान, साइन-इन या मानव सत्यापन को नहीं लाँघता।
 - साइटें अक्सर बदलती हैं, इसलिए हर साइट काम नहीं करेगी। ऐप अब तक सिर्फ़ एक Mac पर जाँचा गया है और अनुवाद मूल भाषियों ने नहीं देखे हैं।
 
+<a id="faq"></a>
+
+## अक्सर पूछे जाने वाले सवाल
+
+<details>
+<summary><b>क्या यह सच में मुफ़्त है?</b></summary>
+
+हाँ, ग़ैर-व्यावसायिक उपयोग के लिए। न परीक्षण अवधि है, न एक्टिवेशन कोड, न खाता।
+
+</details>
+
+<details>
+<summary><b>macOS मुझे चेतावनी क्यों देता है?</b></summary>
+
+ऐप को Apple ने सत्यापित नहीं किया है, क्योंकि इसके लिए पैसे वाला डेवलपर खाता चाहिए। सोर्स कोड सार्वजनिक है और हर संस्करण का चेकसम है।
+
+</details>
+
+<details>
+<summary><b>क्या यह हर साइट पर काम करता है?</b></summary>
+
+नहीं। साइटें अक्सर बदलती हैं, और Netflix और Spotify जैसी सुरक्षित सामग्री समर्थित नहीं है।
+
+</details>
+
+<details>
+<summary><b>क्या मैं कोई भी वीडियो डाउनलोड कर सकता हूँ?</b></summary>
+
+नहीं। केवल वही सहेजें जो आपका है, जिसकी आपको अनुमति है या जिसकी क़ानून अनुमति देता है। साइट की शर्तें भी लागू होती हैं।
+
+</details>
+
+<details>
+<summary><b>इसे कैसे हटाऊँ?</b></summary>
+
+एक्सटेंशन हटाएँ, ऐप हटाएँ, फिर Library/Application Support/FluxLocal फ़ोल्डर हटाएँ।
+
+</details>
+
 <a id="documentation"></a>
 
 ## दस्तावेज़
@@ -113,6 +189,8 @@ Chrome को जोड़ने के लिए Mac Download Manager में
 - [Command line, AI assistants and phone](../automation.md)
 - [Plug-ins](../plugins.md)
 - [Development](../development.md)
+- [Contributing](../../CONTRIBUTING.md)
+- [Security](../../SECURITY.md)
 
 <a id="license"></a>
 

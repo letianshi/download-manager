@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Geldig vanaf: 2026-12-30
+Geldig vanaf: 2026-12-31
 
 ## In het kort
 
@@ -19,9 +19,18 @@ Geldig vanaf: 2026-12-30
 
 Dit beleid geldt voor Mac Download Manager (‘de app’) en de bijbehorende browserextensie.
 
-## 1. Wat op je Mac blijft
+## 1. Wie verantwoordelijk is voor je gegevens
+
+- De app werkt op je Mac, onder jouw controle. De auteur ontvangt de gegevens die de app verwerkt nooit en kan ze niet zien, wijzigen of aan iemand geven. Als een instantie of bedrijf erom zou vragen, viel er niets te geven.
+- Jij bepaalt wat er wordt bewaard, hoelang en wie het krijgt. Gebruik je de app alleen voor jezelf of je huishouden, dan legt het gegevensbeschermingsrecht je meestal geen plichten op. Gebruikt een organisatie de app, dan is die verantwoordelijk voor de persoonsgegevens die ze ermee verwerkt.
+- Sites en diensten die je via de app bereikt, zijn verantwoordelijk voor de gegevens die ze ontvangen. In artikel 5 tot en met 8 staat welke dat zijn.
+- Dit beleid geldt niet voor versies van de app die anderen hebben aangepast, voor plug-ins van anderen, of voor je browser en macOS.
+
+## 2. Wat op je Mac blijft
 
 - Downloads, links, adressen van bronpagina’s, instellingen, onvoltooide bestanden, abonnementen, plug-ins en de identiteit van SFTP-servers. Ze blijven in de map Library/Application Support/FluxLocal tot je ze verwijdert.
+- Doel: de app heeft deze lijst nodig om je downloads te tonen, ze na een onderbreking voort te zetten, te voorkomen dat je iets dubbel downloadt en je regels en planningen uit te voeren.
+- Technische details van elke taak, zoals welke delen binnen zijn en wat de server antwoordde. Ze kunnen de volledige link bevatten. Ze worden verwijderd als je de taak verwijdert.
 - Accounts die je bewaart via Opties → Sitelogins. De wachtwoorden staan in de sleutelhanger van macOS en worden alleen gebruikt voor de sites die je hebt gekozen. Een gebruikersnaam en wachtwoord voor één download blijven alleen in het geheugen, tot je de app afsluit.
 - Wachtwoorden voor archieven die je bewaart. Alleen je Mac-account kan dat bestand lezen, maar het is niet versleuteld.
 - Statistieken: hoeveel er per dag van elke site klaar was, maximaal 400 dagen lang. Je kunt ze wissen op hun pagina.
@@ -29,8 +38,16 @@ Dit beleid geldt voor Mac Download Manager (‘de app’) en de bijbehorende bro
 - Reservekopieën van de instellingen, alleen op de plek die je kiest. Er staan je abonnementen, siteregels en mappen in, dus behandel ze als privé.
 - Het klembord wordt alleen gelezen als je ‘Klembord controleren op downloadlinks’ aanzet.
 - Als je een opdracht kiest die na elke download wordt uitgevoerd, krijgt die het voltooide bestand.
+- Als je een bestand omzet of knipt, maakt de app tijdelijke bestanden en verwijdert die daarna. Wordt de app onderbroken, dan ruimt macOS ze later op.
 
-## 2. Browserextensie
+## 3. Wat macOS en je browser bewaren
+
+- macOS bewaart een klein instellingenbestand voor de app met de taal en de positie van de vensters. Als je meldingen inschakelt, toont macOS de namen van voltooide bestanden in Berichtencentrum. Laat je de app bij het inloggen openen, dan onthoudt macOS dat.
+- Om de extensie de app te laten bereiken, zet de app een klein bestand met de naam local.flux.bridge.json in de instellingenmap van elke ondersteunde browser. Daarin staat alleen waar de app zich bevindt en welke extensie die mag gebruiken.
+- Je browser houdt een eigen geschiedenis en downloadlijst bij, die de app niet wist. Je reservekopieën, bijvoorbeeld met Time Machine, kunnen kopieën van de map FluxLocal bevatten.
+- Iedereen die je Mac-account kan gebruiken, kan je downloads zien. Gebruiken meer mensen de Mac, geef dan iedereen een eigen account. FileVault beschermt de gegevens als de Mac zoekraakt.
+
+## 4. De browserextensie
 
 Om video’s te vinden en downloads over te nemen, heeft de extensie toegang nodig tot de pagina’s die je opent in Chrome of een andere browser op basis van Chromium.
 
@@ -38,20 +55,36 @@ Om video’s te vinden en downloads over te nemen, heeft de extensie toegang nod
 - De extensie geeft de link, de naam, de grootte, het adres van de bronpagina of de inhoud van wat je wilt downloaden door aan de app op je Mac.
 - Bestanden waarvoor je moet inloggen, laat de extensie door de browser ophalen met je huidige sessie. Cookies en wachtwoorden worden niet gelezen of bewaard.
 - De extensie bewaart instellingen zoals de plaats van de knop, en een willekeurig getal om downloads te hervatten.
+- Bij deze instellingen horen de namen van sites waar je de knop hebt verplaatst of verborgen. Ze blijven in de browser en verdwijnen als je de extensie verwijdert. Wat ze over geopende video's noteert, wordt gewist als je de browser sluit.
+- Als je een video tijdens het afspelen bewaart, leest de extensie de onversleutelde video- en geluidsgegevens die de pagina ontvangt en geeft ze door aan de app. Dat gebeurt alleen voor de video die je hebt gekozen en stopt als je het stopt of de pagina sluit.
+
+Waar elke toestemming voor dient:
+
+- Toegang tot alle sites en webverzoeken: om bestanden en video's te herkennen op elke pagina die je opent. De extensie kijkt naar adressen en soorten antwoorden, en leest een antwoord of de spelergegevens van de pagina alleen om de video en de kwaliteiten te vinden.
+- Downloads: om een download van de browser te pauzeren, aan de app te geven en terug te geven als de app die niet kan overnemen.
+- Native messaging: om met de app op je Mac te communiceren. Deze verbinding gebruikt het netwerk niet.
+- Menu's, opslag, navigatie en alarmen: voor de opties in het contextmenu, voor je instellingen, om te merken dat een pagina verandert en om eens per minuut te controleren of een onderbroken download verder kan.
+- Verzoekheaders wijzigen: om het adres van de bronpagina te sturen naar sites die dat vereisen. Dit geldt alleen voor verzoeken die de extensie zelf doet.
 
 De extensie stuurt niets hiervan naar de maker, gebruikt het niet voor advertenties en verkoopt het niet. De extensie voldoet aan de eisen voor beperkt gebruik in het beleid voor gebruikersgegevens van de Chrome Web Store. ‘Kopieer diagnose’ zet alleen de versie van de extensie, de tijd, de naam van de site en de status van de speler op je klembord, zonder volledige links. Jij bepaalt of je dat deelt.
 
-## 3. Sites waarvan je downloadt
+De extensie werkt niet in privévensters, tenzij je dat in de browserinstellingen toestaat. Zelfs dan neemt ze daar geen downloads over.
+
+## 5. Sites waarvan je downloadt
 
 - De app maakt rechtstreeks verbinding met de site waar het bestand of de video staat en met de inhoudsservers daarvan. Die kunnen je IP-adres zien en soms het adres van de bronpagina, net als wanneer je een browser gebruikt. Ze kunnen in andere landen staan en hun eigen privacybeleid geldt.
+- Ze zien ook technische details zoals het tijdstip, het gevraagde bestand, het aantal verbindingen en een korte tekst die de app of een browser noemt. Als je bent aangemeld, kunnen ze de download aan je account koppelen.
+- Als je meer adressen voor één bestand invoert, of als een plug-in of lijst andere servers noemt, maakt de app ook met die servers verbinding.
 - Als je een proxy instelt, lopen gewone bestandsdownloads daarlangs. Video’s, de grabber, bestandslijsten, abonnementen, plug-ins, SFTP en BitTorrent gebruiken die niet.
+- Sommige adressen beginnen met http en niet met https. Gegevens die daarheen gaan zijn niet versleuteld, dus je netwerkbeheerder kan ze zien.
 
-## 4. BitTorrent
+## 6. BitTorrent
 
 - **Met BitTorrent kunnen anderen je IP-adres zien en wat je downloadt.** Voor een torrent of magnetlink maakt de app verbinding met de trackers, met mensen die dezelfde inhoud delen en met het openbare BitTorrent-netwerk (DHT), waaraan de app deelneemt via dht.transmissionbt.com.
 - Privétorrents gebruiken geen DHT. Recente DHT-adressen staan in de map FluxLocal. Als je kiest om te blijven delen, wordt een voltooide torrent geüpload tot de gekozen verhouding is bereikt, maximaal 24 uur of tot je de app afsluit. Als je nooit torrents of magnetlinks gebruikt, wordt geen van deze verbindingen gemaakt.
+- Niemand kan terughalen wat anderen op deze manier hebben gezien of ontvangen. De mensen met wie je gegevens uitwisselt, kunnen overal ter wereld zijn en zijn aan geen enkel privacybeleid gebonden.
 
-## 5. Diensten die je zelf kiest
+## 7. Diensten die je zelf kiest
 
 - Als je bestanden uit een link kiest, wordt de bestandslijst opgevraagd bij GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain of de server die je hebt ingevoerd.
 - Als je gesponsorde stukken verwijdert, worden de eerste vier tekens van een vingerafdruk (SHA-256) van de YouTube-video-ID naar sponsor.ajay.app gestuurd. De app zoekt jouw video op je Mac op.
@@ -59,28 +92,58 @@ De extensie stuurt niets hiervan naar de maker, gebruikt het niet voor advertent
 - Als je de openbare trackerlijst aanzet, wordt die één keer per dag van GitHub gedownload. Privétorrents gebruiken die niet.
 - Als je de versiecontrole aanzet, vraagt de app GitHub één keer per dag naar het nieuwste versienummer.
 - Plug-ins kunnen verbinding maken met de sites die ze opgeven. De app toont die sites voordat je een plug-in toevoegt.
+- Elk van deze diensten ziet je IP-adres en het tijdstip van het verzoek. De app stuurt geen naam, e-mailadres of apparaatnummer mee. Gebruik je een functie niet, dan wordt er geen contact gemaakt met de dienst erachter.
 
-## 6. Telefoon, opdrachtregel en AI-assistenten
+## 8. Telefoon, opdrachtregel en AI-assistenten
 
 - Dit staat allemaal standaard uit. De opdrachtregel en de aria2-koppeling werken alleen op deze Mac. Je Mac levert de telefoonpagina zelf aan je lokale netwerk, niet via een andere server.
 - Verzoeken van de telefoon zijn ondertekend maar niet versleuteld, dus anderen op hetzelfde netwerk kunnen bestandsnamen en links zien. De sleutels staan in de map FluxLocal en je kunt alle telefoons op elk moment intrekken.
+- De browser van de telefoon bewaart zijn sleutel, zodat je de code niet opnieuw hoeft te scannen. Wis de browsergegevens van die pagina om de sleutel te verwijderen. Gebruik deze functie alleen op netwerken die je vertrouwt.
 - Een AI-assistent die je koppelt, kan je downloadlijst zien. Voor wat die ermee doet, geldt het privacybeleid van de aanbieder.
 
-## 7. Je rechten
+## 9. Wat de app niet doet
+
+- De app toont geen advertenties, maakt geen profielen en volgt je niet over sites of apps heen. Er is geen advertentie-ID en de app gebruikt geen eigen cookies. Omdat er niets wordt gevolgd, hoeft de app niet te reageren op “Do Not Track” of vergelijkbare signalen.
+- De app stuurt geen crashrapporten of gebruiksgegevens naar de auteur. macOS kan aanbieden crashrapporten naar Apple te sturen. Dat is een instelling van macOS.
+- Je gegevens worden niet gebruikt om kunstmatige intelligentie te trainen.
+- De app gebruikt je locatie, contacten, foto's, camera of microfoon niet.
+- De app neemt geen beslissingen over jou.
+
+## 10. Hoe je gegevens worden beschermd
+
+- De app verstuurt zo weinig mogelijk, en de meeste verbindingen staan uit tot je de functie gebruikt. De app controleert certificaten bij versleutelde verbindingen en weigert een SFTP-server waarvan de identiteit is veranderd.
+- Plug-ins draaien apart, zonder toegang tot je bestanden, instellingen of aanmeldingen. Telefoons en andere programma's hebben een sleutel nodig en kunnen geen taken verwijderen, je bestanden niet lezen en geen instellingen wijzigen.
+- Geen enkele software is volledig veilig. Houd macOS, je browser en de app bijgewerkt. SECURITY.md in het project legt uit hoe je een beveiligingsprobleem vertrouwelijk meldt.
+- Omdat de auteur geen gegevens over je heeft, kan een inbraak bij de auteur je downloads niet blootleggen. Is er een datalek bij een site die je hebt gebruikt, dan moet die site je informeren.
+
+## 11. Je rechten
 
 - Privacywetten geven je rechten over je persoonsgegevens, zoals inzien, verbeteren, verwijderen en overdragen, of bezwaar maken tegen het gebruik of de verkoop ervan. Voorbeelden zijn de GDPR (AVG) in de Europese Unie en het Verenigd Koninkrijk, de CCPA in Californië, de LGPD in Brazilië, de PIPL in China, de APPI in Japan, de PIPA in Zuid-Korea en de DPDP Act in India.
 - De maker heeft geen gegevens over jou en neemt geen geautomatiseerde beslissingen over jou. Je kunt alles zelf op je Mac bekijken, wijzigen, kopiëren en verwijderen, zonder het iemand te vragen. Ook van kinderen worden geen gegevens verzameld.
 - Voor gegevens bij een site of dienst die je hebt gebruikt, neem je contact op met die site of dienst. Je kunt ook een klacht indienen bij de gegevensbeschermingsautoriteit in jouw woonplaats.
+- Europese Unie, Europese Economische Ruimte, Zwitserland en Verenigd Koninkrijk: de auteur verwerkt via de app geen persoonsgegevens van jou. Aan de kant van de auteur is er dus geen rechtsgrond, bewaartermijn of doorgifte naar een ander land te vermelden.
+- Californië en andere Amerikaanse staten: de auteur verkoopt je persoonlijke informatie niet en deelt die niet voor reclame, en heeft dat ook nooit gedaan. Niemand wordt slechter behandeld omdat hij een privacyrecht gebruikt.
+- Vasteland van China: de auteur verwerkt je persoonlijke informatie niet en stuurt die niet naar het buitenland. Als je van een site in een ander land downloadt, maakt je Mac rechtstreeks verbinding met die site omdat jij dat vroeg.
+- Andere landen: veel meer landen hebben zulke wetten, waaronder Canada, Australië, Zuid-Afrika, Turkije, Thailand, Vietnam en Indonesië. Het antwoord is overal hetzelfde: de auteur heeft geen gegevens over jou.
 
-## 8. Je gegevens verwijderen
+## 12. Kinderen
+
+De app is niet bedoeld voor kinderen en de auteur verzamelt van niemand iets, ongeacht de leeftijd. Een ouder of voogd hoort te bepalen of een kind de app mag gebruiken. Sites die een kind via de app bereikt, kunnen eigen leeftijdsgrenzen hebben en gegevens verzamelen.
+
+## 13. Je gegevens verwijderen
 
 1. Verwijder bewaarde accounts via Opties → Sitelogins. Hun wachtwoorden in de sleutelhanger worden meteen verwijderd.
 2. Verwijder de extensie op de extensiepagina van je browser.
 3. Sluit de app af en verwijder hem, en verwijder daarna de map FluxLocal.
+4. Wil je elk spoor verwijderen, verwijder dan ook local.flux.macdownload.plist in Library/Preferences en local.flux.bridge.json in de map NativeMessagingHosts van elke browser.
 
 Bestanden die je hebt gedownload, blijven staan.
 
-## 9. GitHub en wijzigingen
+Je kunt ook op elk moment een deel verwijderen: losse taken uit de lijst, en abonnementen, siteregels, statistieken en plug-ins op hun eigen pagina's. Een taak verwijderen haalt die niet weg uit je reservekopieën of van de site.
+
+## 14. GitHub en wijzigingen
 
 - Als je de app van GitHub downloadt of daar een bericht aan het project schrijft, geldt het privacybeleid van GitHub. Wat je daar plaatst is openbaar, dus laat privélinks en wachtwoorden weg.
+- GitHub laat de auteur zien hoe vaak elk bestand is gedownload, maar niet door wie. Schrijf je naar het project, dan ziet de auteur je GitHub-naam en wat je schreef, en gebruikt die alleen om te antwoorden en de app te verbeteren. Je kunt je berichten op GitHub bewerken of verwijderen.
+- De afbeeldingen en knoppen op de projectpagina worden via de servers van GitHub geladen.
 - Als dit beleid op een belangrijk punt verandert, vraagt de nieuwe versie van de app je om het opnieuw te lezen. Als een vertaling afwijkt van de Engelse tekst, geldt de Engelse tekst, tenzij de wet in jouw woonplaats iets anders bepaalt.

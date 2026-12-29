@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Ngày có hiệu lực: 2026-12-30
+Ngày có hiệu lực: 2026-12-31
 
 ## Tóm tắt
 
@@ -19,9 +19,18 @@ Ngày có hiệu lực: 2026-12-30
 
 Chính sách này áp dụng cho Mac Download Manager (“ứng dụng”) và tiện ích trình duyệt của ứng dụng.
 
-## 1. Những gì ở lại trên máy Mac của bạn
+## 1. Ai chịu trách nhiệm về dữ liệu của bạn
+
+- Ứng dụng chạy trên máy Mac của bạn và do bạn kiểm soát. Tác giả không bao giờ nhận được dữ liệu mà ứng dụng xử lý, và không thể xem, sửa hay đưa cho ai. Nếu cơ quan hay công ty nào yêu cầu, sẽ không có gì để đưa.
+- Bạn quyết định lưu gì, trong bao lâu và ai nhận được. Nếu chỉ dùng ứng dụng cho mình hoặc gia đình, luật bảo vệ dữ liệu thường không đặt ra nghĩa vụ cho bạn. Nếu một tổ chức dùng ứng dụng, tổ chức đó chịu trách nhiệm về dữ liệu cá nhân mà họ xử lý bằng ứng dụng.
+- Các trang web và dịch vụ bạn truy cập qua ứng dụng chịu trách nhiệm về dữ liệu họ nhận được. Mục 5 đến 8 cho biết đó là những bên nào.
+- Chính sách này không bao gồm các phiên bản ứng dụng do người khác sửa đổi, phần bổ trợ do người khác làm, hay trình duyệt của bạn và macOS.
+
+## 2. Những gì ở lại trên máy Mac của bạn
 
 - Các mục tải xuống, liên kết, địa chỉ trang nguồn, cài đặt, tệp chưa xong, mục đăng ký theo dõi, phần bổ trợ và thông tin nhận dạng của máy chủ SFTP. Chúng nằm trong thư mục Library/Application Support/FluxLocal cho đến khi bạn xóa.
+- Mục đích: ứng dụng cần danh sách này để hiển thị lượt tải của bạn, tiếp tục sau khi gián đoạn, tránh tải trùng và chạy các quy tắc và lịch của bạn.
+- Chi tiết kỹ thuật của từng tác vụ, như những phần nào đã về và máy chủ trả lời gì. Chúng có thể chứa liên kết đầy đủ. Chúng bị xóa khi bạn xóa tác vụ.
 - Các tài khoản bạn lưu trong Tùy chọn → Đăng nhập trang. Mật khẩu nằm trong chuỗi khóa của macOS và chỉ được dùng cho các trang web bạn đã chọn. Tên người dùng và mật khẩu nhập cho một lần tải chỉ nằm trong bộ nhớ, cho đến khi bạn thoát ứng dụng.
 - Mật khẩu tệp nén bạn lưu. Chỉ tài khoản Mac của bạn đọc được tệp này, nhưng tệp không được mã hóa.
 - Thống kê: mỗi ngày tải xong bao nhiêu từ từng trang web, tối đa 400 ngày. Bạn có thể xóa trên trang thống kê.
@@ -29,8 +38,16 @@ Chính sách này áp dụng cho Mac Download Manager (“ứng dụng”) và t
 - Bản sao lưu cài đặt, chỉ được lưu ở nơi bạn chọn. Chúng chứa các mục đăng ký theo dõi, quy tắc trang web và thư mục của bạn, vì vậy hãy giữ riêng tư.
 - Bảng nhớ tạm chỉ được đọc nếu bạn bật “Theo dõi liên kết tải trong bộ nhớ tạm”.
 - Nếu bạn chọn một phím tắt để chạy sau mỗi lần tải, tệp đã tải xong sẽ được chuyển cho phím tắt đó.
+- Khi bạn chuyển đổi hoặc cắt tệp, ứng dụng tạo tệp tạm rồi xóa đi. Nếu bị gián đoạn, macOS sẽ dọn chúng sau.
 
-## 2. Tiện ích trình duyệt
+## 3. macOS và trình duyệt của bạn lưu gì
+
+- macOS giữ một tệp thiết lập nhỏ cho ứng dụng, gồm ngôn ngữ và vị trí cửa sổ. Nếu bạn bật thông báo, macOS hiển thị tên các tệp đã xong trong Trung tâm thông báo. Nếu bạn cho ứng dụng mở khi đăng nhập, macOS ghi nhớ điều đó.
+- Để tiện ích liên lạc được với ứng dụng, ứng dụng đặt một tệp nhỏ tên local.flux.bridge.json trong thư mục thiết lập của mỗi trình duyệt được hỗ trợ. Tệp chỉ chứa vị trí của ứng dụng và tiện ích nào được dùng nó.
+- Trình duyệt của bạn giữ lịch sử và danh sách tải riêng, ứng dụng không xóa chúng. Các bản sao lưu của bạn, ví dụ bằng Time Machine, có thể chứa bản sao của thư mục FluxLocal.
+- Bất kỳ ai dùng được tài khoản Mac của bạn đều xem được lượt tải của bạn. Nếu nhiều người dùng chung máy Mac, hãy tạo cho mỗi người một tài khoản riêng. Nếu mất máy, FileVault bảo vệ dữ liệu.
+
+## 4. Tiện ích trình duyệt
 
 Để tìm video và tiếp nhận việc tải xuống, tiện ích cần quyền truy cập các trang bạn mở trong Chrome hoặc trình duyệt khác dựa trên Chromium.
 
@@ -38,20 +55,36 @@ Chính sách này áp dụng cho Mac Download Manager (“ứng dụng”) và t
 - Tiện ích chuyển liên kết, tên, kích thước, địa chỉ trang nguồn hoặc nội dung của mục bạn chọn tải cho ứng dụng trên máy Mac của bạn.
 - Với các tệp cần đăng nhập, tiện ích để trình duyệt lấy tệp bằng phiên hiện có của bạn. Tiện ích không đọc hay lưu cookie hoặc mật khẩu.
 - Tiện ích lưu các cài đặt như vị trí của nút, và một số ngẫu nhiên dùng để tiếp tục tải xuống.
+- Các thiết lập này gồm tên những trang web nơi bạn đã di chuyển hoặc ẩn nút. Chúng nằm trong trình duyệt và biến mất khi bạn gỡ tiện ích. Những gì tiện ích ghi nhận về video đang mở bị xóa khi bạn đóng trình duyệt.
+- Khi bạn lưu video trong lúc phát, tiện ích đọc dữ liệu hình và tiếng không mã hóa mà trang nhận được rồi chuyển cho ứng dụng. Nó chỉ làm vậy với video bạn đã chọn, và dừng khi bạn dừng hoặc đóng trang.
+
+Mỗi quyền dùng để làm gì:
+
+- Truy cập mọi trang web và yêu cầu web: để nhận ra tệp và video trên bất kỳ trang nào bạn mở. Tiện ích xem địa chỉ và loại phản hồi, và chỉ đọc phản hồi hoặc dữ liệu trình phát của trang để tìm video và các mức chất lượng.
+- Tải xuống: để tạm giữ một lượt tải của trình duyệt, chuyển cho ứng dụng và trả lại nếu ứng dụng không nhận được.
+- Nhắn tin nội bộ với ứng dụng: để liên lạc với ứng dụng trên máy Mac của bạn. Kết nối này không dùng mạng.
+- Menu, lưu trữ, điều hướng và hẹn giờ: cho các mục trong menu chuột phải, thiết lập của bạn, nhận biết khi trang thay đổi và kiểm tra mỗi phút một lần xem lượt tải bị gián đoạn có thể tiếp tục không.
+- Thay đổi tiêu đề yêu cầu: để gửi địa chỉ trang gốc cho những trang web cần đến. Việc này chỉ ảnh hưởng đến các yêu cầu do chính tiện ích gửi.
 
 Tiện ích không gửi bất kỳ thông tin nào trong số này cho tác giả, không dùng cho quảng cáo và không bán. Tiện ích tuân thủ yêu cầu Sử dụng hạn chế trong Chính sách dữ liệu người dùng của Chrome Web Store. “Sao chép chẩn đoán” chỉ đặt phiên bản tiện ích, thời gian, tên trang web và trạng thái trình phát vào bảng nhớ tạm, không kèm liên kết đầy đủ. Bạn quyết định có chia sẻ hay không.
 
-## 3. Các trang web bạn tải xuống
+Tiện ích không chạy trong cửa sổ riêng tư, trừ khi bạn cho phép trong thiết lập trình duyệt. Ngay cả khi đó, nó cũng không tiếp nhận lượt tải ở đó.
+
+## 5. Các trang web bạn tải xuống
 
 - Ứng dụng kết nối trực tiếp với trang web lưu trữ tệp hoặc video và với các máy chủ nội dung của trang đó. Họ có thể thấy địa chỉ IP của bạn và đôi khi cả địa chỉ trang nguồn, giống như khi bạn dùng trình duyệt. Họ có thể ở nước khác, và chính sách quyền riêng tư của họ được áp dụng.
+- Họ cũng thấy các chi tiết kỹ thuật như thời gian, tệp được yêu cầu, số kết nối và một đoạn chữ ngắn nêu tên ứng dụng hoặc một trình duyệt. Nếu bạn đã đăng nhập, họ có thể gắn lượt tải với tài khoản của bạn.
+- Nếu bạn nhập nhiều địa chỉ cho một tệp, hoặc phần bổ trợ hay danh sách nêu các máy chủ khác, ứng dụng cũng kết nối tới chúng.
 - Nếu bạn đặt proxy, các tệp tải thông thường sẽ đi qua đó. Video, tính năng thu thập trang web, danh sách tệp, mục đăng ký theo dõi, phần bổ trợ, SFTP và BitTorrent không dùng proxy.
+- Một số địa chỉ bắt đầu bằng http thay vì https. Dữ liệu gửi tới đó không được mã hóa, nên người vận hành mạng của bạn có thể xem được.
 
-## 4. BitTorrent
+## 6. BitTorrent
 
 - **Với BitTorrent, người khác có thể thấy địa chỉ IP của bạn và những gì bạn đang tải.** Với một torrent hoặc liên kết magnet, ứng dụng kết nối với các tracker của nó, với những người chia sẻ cùng nội dung và với mạng BitTorrent công cộng (DHT) mà ứng dụng tham gia qua dht.transmissionbt.com.
 - Torrent riêng tư không dùng DHT. Các địa chỉ DHT gần đây được giữ trong thư mục FluxLocal. Nếu bạn bật chế độ tiếp tục chia sẻ, torrent đã xong được tải lên cho đến khi đạt tỷ lệ bạn chọn, tối đa 24 giờ hoặc cho đến khi bạn thoát. Nếu bạn không bao giờ dùng torrent hay liên kết magnet thì không có kết nối nào trong số này.
+- Không ai thu hồi được những gì người khác đã thấy hoặc nhận theo cách này. Những người bạn trao đổi dữ liệu có thể ở bất cứ đâu trên thế giới và không bị chính sách quyền riêng tư nào ràng buộc.
 
-## 5. Các dịch vụ bạn chọn dùng
+## 7. Các dịch vụ bạn chọn dùng
 
 - Khi bạn chọn tệp từ một liên kết, danh sách tệp được yêu cầu từ GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain hoặc máy chủ bạn đã nhập.
 - Khi bỏ các đoạn tài trợ, bốn ký tự đầu của dấu vân tay (SHA-256) tạo từ ID video YouTube được gửi đến sponsor.ajay.app. Ứng dụng tìm video của bạn ngay trên máy Mac của bạn.
@@ -59,28 +92,58 @@ Tiện ích không gửi bất kỳ thông tin nào trong số này cho tác gi�
 - Nếu bạn bật danh sách tracker công khai, danh sách được tải từ GitHub mỗi ngày một lần. Torrent riêng tư không dùng danh sách này.
 - Nếu bạn bật kiểm tra phiên bản, ứng dụng hỏi GitHub số phiên bản mới nhất mỗi ngày một lần.
 - Phần bổ trợ có thể kết nối với các trang web mà chúng khai báo. Ứng dụng hiển thị các trang web này trước khi bạn thêm phần bổ trợ.
+- Mỗi dịch vụ này thấy địa chỉ IP của bạn và thời điểm yêu cầu. Ứng dụng không gửi kèm tên, địa chỉ email hay số hiệu thiết bị. Nếu bạn không dùng một tính năng, dịch vụ của nó không được liên hệ.
 
-## 6. Điện thoại, dòng lệnh và trợ lý AI
+## 8. Điện thoại, dòng lệnh và trợ lý AI
 
 - Tất cả đều tắt lúc đầu. Dòng lệnh và giao diện aria2 chỉ hoạt động trên máy Mac này. Máy Mac của bạn tự cung cấp trang dành cho điện thoại trong mạng cục bộ, không qua máy chủ nào khác.
 - Yêu cầu từ điện thoại được ký nhưng không được mã hóa, nên người khác trong cùng mạng có thể thấy tên tệp và liên kết. Các khóa nằm trong thư mục FluxLocal, và bạn có thể thu hồi quyền của tất cả điện thoại bất cứ lúc nào.
+- Trình duyệt trên điện thoại lưu khóa của mình để bạn không phải quét mã lại. Muốn xóa, hãy xóa dữ liệu của trang đó trong trình duyệt. Chỉ dùng tính năng này trong mạng bạn tin tưởng.
 - Trợ lý AI bạn kết nối có thể thấy danh sách tải xuống của bạn. Chính sách quyền riêng tư của nhà cung cấp trợ lý áp dụng cho những gì trợ lý làm với danh sách đó.
 
-## 7. Quyền của bạn
+## 9. Những gì ứng dụng không làm
+
+- Ứng dụng không hiện quảng cáo, không lập hồ sơ và không theo dõi bạn qua các trang web hay ứng dụng. Nó không có mã định danh quảng cáo và không dùng cookie riêng. Vì không theo dõi gì, nó không cần phản hồi “Do Not Track” hay các tín hiệu tương tự.
+- Ứng dụng không gửi báo cáo sự cố hoặc dữ liệu sử dụng cho tác giả. macOS có thể đề nghị bạn gửi báo cáo sự cố cho Apple. Đó là một thiết lập của macOS.
+- Dữ liệu của bạn không được dùng để huấn luyện trí tuệ nhân tạo.
+- Ứng dụng không dùng vị trí, danh bạ, ảnh, camera hay micrô của bạn.
+- Ứng dụng không đưa ra quyết định về bạn.
+
+## 10. Dữ liệu của bạn được bảo vệ thế nào
+
+- Ứng dụng gửi đi ít nhất có thể, và phần lớn kết nối đều tắt cho đến khi bạn dùng tính năng đó. Nó kiểm tra chứng chỉ của kết nối mã hóa và từ chối máy chủ SFTP có danh tính đã thay đổi.
+- Phần bổ trợ chạy riêng biệt, không truy cập được tệp, thiết lập hay thông tin đăng nhập của bạn. Điện thoại và chương trình khác cần có khóa, và không thể xóa tác vụ, đọc tệp của bạn hay thay đổi thiết lập.
+- Không phần mềm nào an toàn tuyệt đối. Hãy cập nhật macOS, trình duyệt và ứng dụng. SECURITY.md trong dự án giải thích cách báo riêng một vấn đề bảo mật.
+- Vì tác giả không có dữ liệu về bạn, việc tác giả bị xâm nhập không thể làm lộ lượt tải của bạn. Nếu một trang web bạn từng dùng bị rò rỉ dữ liệu, chính trang đó phải thông báo cho bạn.
+
+## 11. Quyền của bạn
 
 - Luật về quyền riêng tư trao cho bạn các quyền đối với dữ liệu cá nhân, chẳng hạn xem, sửa, xóa và chuyển dữ liệu, hoặc phản đối việc sử dụng hay bán dữ liệu. Ví dụ là GDPR ở Liên minh Châu Âu và Vương quốc Anh, CCPA ở California, LGPD ở Brazil, PIPL ở Trung Quốc, APPI ở Nhật Bản, PIPA ở Hàn Quốc và DPDP Act ở Ấn Độ.
 - Tác giả không giữ dữ liệu nào về bạn và không đưa ra quyết định tự động nào về bạn. Bạn có thể tự xem, thay đổi, sao chép và xóa mọi thứ trên máy Mac của mình mà không cần hỏi ai. Dữ liệu của trẻ em cũng không được thu thập.
 - Với dữ liệu do trang web hoặc dịch vụ bạn đã dùng nắm giữ, hãy liên hệ với trang web hoặc dịch vụ đó. Bạn cũng có thể khiếu nại với cơ quan bảo vệ dữ liệu nơi bạn sống.
+- Liên minh châu Âu, Khu vực Kinh tế châu Âu, Thụy Sĩ và Vương quốc Anh: tác giả không xử lý dữ liệu cá nhân của bạn qua ứng dụng, nên phía tác giả không có cơ sở pháp lý, thời hạn lưu giữ hay việc chuyển sang nước khác nào cần nêu.
+- California và các bang khác của Hoa Kỳ: tác giả không bán thông tin cá nhân của bạn, không chia sẻ để quảng cáo và trước đây cũng chưa từng làm vậy. Không ai bị đối xử tệ hơn vì sử dụng quyền riêng tư.
+- Trung Quốc đại lục: tác giả không xử lý thông tin cá nhân của bạn và không gửi ra nước ngoài. Khi bạn tải từ một trang web ở nước khác, máy Mac của bạn kết nối trực tiếp tới đó vì bạn yêu cầu.
+- Các nước khác: nhiều nước khác cũng có luật như vậy, trong đó có Canada, Úc, Nam Phi, Thổ Nhĩ Kỳ, Thái Lan, Việt Nam và Indonesia. Câu trả lời ở đâu cũng như nhau: tác giả không có dữ liệu về bạn.
 
-## 8. Xóa dữ liệu của bạn
+## 12. Trẻ em
+
+Ứng dụng không dành cho trẻ em, và tác giả không thu thập gì từ bất kỳ ai, ở bất kỳ độ tuổi nào. Cha mẹ hoặc người giám hộ nên quyết định trẻ có được dùng hay không. Các trang web mà trẻ truy cập qua ứng dụng có thể có giới hạn tuổi riêng và có thể thu thập dữ liệu.
+
+## 13. Xóa dữ liệu của bạn
 
 1. Xóa các tài khoản đã lưu trong Tùy chọn → Đăng nhập trang. Mật khẩu của chúng trong chuỗi khóa cũng bị xóa theo.
 2. Gỡ tiện ích trong trang tiện ích của trình duyệt.
 3. Thoát và xóa ứng dụng, sau đó xóa thư mục FluxLocal.
+4. Để xóa mọi dấu vết, hãy xóa cả local.flux.macdownload.plist trong Library/Preferences và local.flux.bridge.json trong thư mục NativeMessagingHosts của từng trình duyệt.
 
 Các tệp bạn đã tải xuống không bị ảnh hưởng.
 
-## 9. GitHub và các thay đổi
+Bạn cũng có thể chỉ xóa một phần bất cứ lúc nào: từng tác vụ trong danh sách, và đăng ký theo dõi, quy tắc theo trang web, thống kê, phần bổ trợ trên trang riêng của chúng. Xóa một tác vụ không xóa nó khỏi bản sao lưu của bạn hay khỏi trang web.
+
+## 14. GitHub và các thay đổi
 
 - Nếu bạn tải ứng dụng từ GitHub hoặc viết cho dự án tại đó, chính sách quyền riêng tư của GitHub được áp dụng. Những gì bạn đăng ở đó là công khai, vì vậy đừng đưa vào liên kết riêng tư hay mật khẩu.
+- GitHub cho tác giả biết mỗi tệp được tải bao nhiêu lần, nhưng không cho biết ai tải. Nếu bạn viết cho dự án, tác giả thấy tên GitHub và nội dung của bạn, và chỉ dùng để trả lời và cải thiện ứng dụng. Bạn có thể sửa hoặc xóa bài đăng của mình trên GitHub.
+- Hình ảnh và nút trên trang dự án được tải qua máy chủ của chính GitHub.
 - Nếu chính sách này thay đổi đáng kể, phiên bản mới của ứng dụng sẽ yêu cầu bạn đọc lại. Nếu bản dịch khác với văn bản tiếng Anh, văn bản tiếng Anh được áp dụng, trừ khi pháp luật nơi bạn sống quy định khác.

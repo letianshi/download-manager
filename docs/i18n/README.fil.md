@@ -6,15 +6,33 @@
 
 **Libreng download manager para sa Mac.**<br>I-save ang mga video sa web sa kalidad na gusto mo, at ituloy ang malalaking download kung saan natigil.
 
+<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="../images/buttons/download-fil.webp" height="60" alt="I-download para sa Mac"></a>
+
 [![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[Ang puwede mong gawin](#use) · [I-install ang Mac Download Manager](#install) · [Mga feature](#features) · [Mga limitasyon](#limits) · [Dokumentasyon](#documentation)
+<details>
+<summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
+
+<br>
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · **Filipino** · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
+
+</details>
 
 <img src="../images/demo-video-en.gif" width="900" alt="I-save ang video na pinapanood mo">
 
 <sub>Ni-record sa app gamit ang halimbawang pelikula. Pinabilis ang mismong pag-download.</sub>
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><img src="../images/number-connections.svg" height="48" alt="32"><br>koneksiyon para sa isang file</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-accounts.svg" height="48" alt="0"><br>account, ad, at tracker</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-languages.svg" height="48" alt="32"><br>wika</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-price.svg" height="48" alt="0"><br><b>Libre</b><br>para sa hindi komersiyal na gamit</td>
+</tr>
+</table>
+
+[Ang puwede mong gawin](#use) · [I-install ang Mac Download Manager](#install) · [Mga feature](#features) · [Mga limitasyon](#limits) · [Mga madalas itanong](#faq) · [Dokumentasyon](#documentation)
 
 </div>
 
@@ -44,6 +62,25 @@ Nawala ang Wi-Fi, o natulog ang Mac? Kusang nagpapatuloy ang app. Puwede mo ring
 - **Itago ang tunog lang, o isang eksena.** Nagse-save ng M4A o MP3, pumuputol ng mga clip, at gumagawa ng subtitle mula sa pananalita.
 - **Pumili ng file mula sa GitHub, Hugging Face, o Google Drive.** I-paste ang link at i-tsek ang gusto mo.
 - **Gamitin ang telepono o isang AI assistant.** Parehong puwedeng magdagdag ng download.
+
+<a id="look"></a>
+
+## Tingnan ang itsura nito
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="../images/progress-en.webp" alt=""><br><b>Makita ang bawat koneksiyon</b>, kasama ang bilis at natitirang oras</td>
+<td width="50%" valign="top"><img src="../images/video-en.webp" alt=""><br><b>Pumili ng kalidad</b> sa mismong video</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../images/pick-en.webp" alt=""><br><b>Kunin lang ang mga file na kailangan mo</b> mula sa GitHub, Hugging Face, at iba pa</td>
+<td width="50%" valign="top"><img src="../images/feeds-en.webp" alt=""><br><b>Subaybayan ang mga podcast at channel</b> para kusang dumating ang mga bagong episode</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../images/phone-en.webp" alt=""><br><b>Magpadala ng link mula sa telepono</b> gamit ang sarili mong Wi-Fi</td>
+<td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Tingnan kung ano ang na-download mo</b>, nasa Mac mo lang ang data</td>
+</tr>
+</table>
 
 <a id="install"></a>
 
@@ -103,6 +140,45 @@ Sundin ang mga hakbang sa Mac Download Manager para ikonekta ang Chrome:
 - Hindi suportado ang nilalamang may DRM, gaya ng Netflix at Spotify. Hindi nilalampasan ng app ang bayad, pag-sign in, o pagpapatunay na tao ka.
 - Madalas magbago ang mga site kaya hindi lahat ay gagana. Sa isang Mac pa lang nasubukan ang app, at hindi pa nasuri ng mga katutubong tagapagsalita ang mga salin.
 
+<a id="faq"></a>
+
+## Mga madalas itanong
+
+<details>
+<summary><b>Libre ba talaga?</b></summary>
+
+Oo, para sa hindi komersiyal na gamit. Walang trial, activation code, o account.
+
+</details>
+
+<details>
+<summary><b>Bakit ako binabalaan ng macOS?</b></summary>
+
+Hindi pinatunayan ng Apple ang app, dahil kailangan niyon ng bayad na developer account. Publiko ang source code at may checksum ang bawat bersyon.
+
+</details>
+
+<details>
+<summary><b>Gumagana ba ito sa lahat ng site?</b></summary>
+
+Hindi. Madalas magbago ang mga site, at hindi suportado ang protektadong nilalaman tulad ng sa Netflix at Spotify.
+
+</details>
+
+<details>
+<summary><b>Puwede ko bang i-download ang kahit anong video?</b></summary>
+
+Hindi. I-save lang ang sa iyo, ang may pahintulot ka, o ang pinapayagan ng batas. Umiiral din ang mga tuntunin ng site.
+
+</details>
+
+<details>
+<summary><b>Paano ito aalisin?</b></summary>
+
+Alisin ang extension, burahin ang app, saka burahin ang folder na Library/Application Support/FluxLocal.
+
+</details>
+
 <a id="documentation"></a>
 
 ## Dokumentasyon
@@ -113,6 +189,8 @@ Nasa Ingles at Tsino ang mga detalyadong gabay:
 - [Command line, AI assistants and phone](../automation.md)
 - [Plug-ins](../plugins.md)
 - [Development](../development.md)
+- [Contributing](../../CONTRIBUTING.md)
+- [Security](../../SECURITY.md)
 
 <a id="license"></a>
 

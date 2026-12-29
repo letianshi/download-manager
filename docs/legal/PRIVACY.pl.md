@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Data wejścia w życie: 2026-12-30
+Data wejścia w życie: 2026-12-31
 
 ## W skrócie
 
@@ -19,9 +19,18 @@ Data wejścia w życie: 2026-12-30
 
 Ta polityka dotyczy programu Mac Download Manager („aplikacja”) i jego rozszerzenia do przeglądarki.
 
-## 1. Co pozostaje na twoim Macu
+## 1. Kto odpowiada za twoje dane
+
+- Aplikacja działa na twoim Macu i pod twoją kontrolą. Autor nigdy nie otrzymuje danych, które ona przetwarza, i nie może ich zobaczyć, zmienić ani nikomu przekazać. Gdyby poprosił o nie urząd lub firma, nie byłoby czego przekazać.
+- To ty decydujesz, co jest zapisywane, jak długo i kto to otrzymuje. Jeśli używasz aplikacji tylko dla siebie lub domowników, przepisy o ochronie danych zwykle nie nakładają na ciebie obowiązków. Jeśli używa jej organizacja, odpowiada ona za dane osobowe, które w ten sposób przetwarza.
+- Strony i usługi, z którymi łączysz się przez aplikację, odpowiadają za dane, które otrzymują. Sekcje od 5 do 8 mówią, które to są.
+- Ta polityka nie obejmuje wersji aplikacji zmienionych przez innych, wtyczek stworzonych przez innych ani twojej przeglądarki i macOS.
+
+## 2. Co pozostaje na twoim Macu
 
 - Pobrane pliki, linki, adresy stron źródłowych, ustawienia, nieukończone pliki, subskrypcje, wtyczki i tożsamości serwerów SFTP. Pozostają w folderze Library/Application Support/FluxLocal, dopóki ich nie usuniesz.
+- Cel: aplikacja potrzebuje tej listy, aby pokazywać pobierania, wznawiać je po przerwie, unikać podwójnego pobierania oraz wykonywać twoje reguły i harmonogramy.
+- Szczegóły techniczne każdego zadania, na przykład które części już dotarły i co odpowiedział serwer. Mogą zawierać pełny link. Są usuwane razem z zadaniem.
 - Konta zapisane w Opcje → Loginy do witryn. Hasła są w pęku kluczy macOS i służą tylko do wybranych przez ciebie witryn. Nazwa użytkownika i hasło podane dla jednego pobierania pozostają tylko w pamięci do zamknięcia aplikacji.
 - Zapisane hasła do archiwów. Ten plik może odczytać tylko twoje konto na Macu, ale nie jest on zaszyfrowany.
 - Statystyki: ile ukończono każdego dnia z każdej witryny, przez maksymalnie 400 dni. Możesz je wyczyścić na ich stronie.
@@ -29,8 +38,16 @@ Ta polityka dotyczy programu Mac Download Manager („aplikacja”) i jego rozsz
 - Kopie zapasowe ustawień, zapisywane tylko tam, gdzie wybierzesz. Zawierają subskrypcje, reguły witryn i foldery, więc traktuj je jako prywatne.
 - Schowek jest odczytywany tylko po włączeniu „Obserwuj schowek w poszukiwaniu odnośników”.
 - Jeśli wybierzesz skrót uruchamiany po każdym pobraniu, otrzyma on ukończony plik.
+- Gdy konwertujesz lub przycinasz plik, aplikacja tworzy pliki tymczasowe, a potem je usuwa. Jeśli jej praca zostanie przerwana, macOS usunie je później.
 
-## 2. Rozszerzenie do przeglądarki
+## 3. Co przechowują macOS i przeglądarka
+
+- macOS przechowuje mały plik ustawień aplikacji z jej językiem i położeniem okien. Jeśli włączysz powiadomienia, macOS pokazuje nazwy ukończonych plików w Centrum powiadomień. Jeśli pozwolisz otwierać aplikację przy logowaniu, macOS to zapamięta.
+- Aby rozszerzenie mogło połączyć się z aplikacją, umieszcza ona mały plik o nazwie local.flux.bridge.json w folderze ustawień każdej obsługiwanej przeglądarki. Zawiera on tylko położenie aplikacji i to, które rozszerzenie może jej używać.
+- Przeglądarka ma własną historię i listę pobranych plików, których aplikacja nie czyści. Twoje kopie zapasowe, na przykład z Time Machine, mogą zawierać kopie folderu FluxLocal.
+- Każdy, kto może używać twojego konta na Macu, widzi twoje pobierania. Jeśli z Maca korzysta kilka osób, daj każdej osobne konto. FileVault chroni dane w razie utraty Maca.
+
+## 4. Rozszerzenie przeglądarki
 
 Aby znajdować filmy i przejmować pobieranie, rozszerzenie potrzebuje dostępu do stron otwieranych w Chrome lub innej przeglądarce opartej na Chromium.
 
@@ -38,20 +55,36 @@ Aby znajdować filmy i przejmować pobieranie, rozszerzenie potrzebuje dostępu 
 - Przekazuje aplikacji na twoim Macu link, nazwę, rozmiar, adres strony źródłowej lub zawartość tego, co chcesz pobrać.
 - Pliki wymagające logowania pobiera przeglądarka w ramach bieżącej sesji. Rozszerzenie nie odczytuje ani nie zapisuje plików cookie i haseł.
 - Zapisuje ustawienia, takie jak położenie przycisku, oraz losową liczbę służącą do wznawiania pobierania.
+- Te ustawienia obejmują nazwy stron, na których przycisk został przesunięty lub ukryty. Pozostają w przeglądarce i znikają po usunięciu rozszerzenia. To, co rozszerzenie notuje o otwartych filmach, jest usuwane po zamknięciu przeglądarki.
+- Gdy zapisujesz film podczas odtwarzania, rozszerzenie odczytuje niezaszyfrowane dane obrazu i dźwięku, które odbiera strona, i przekazuje je aplikacji. Robi to tylko dla wybranego filmu i kończy, gdy to zatrzymasz lub zamkniesz stronę.
+
+Do czego służy każde uprawnienie:
+
+- Dostęp do wszystkich stron i żądań sieciowych: rozpoznawanie plików i filmów na każdej otwartej stronie. Rozszerzenie patrzy na adresy i typy odpowiedzi, a odpowiedź lub dane odtwarzacza na stronie odczytuje tylko po to, by znaleźć film i jego jakości.
+- Pobieranie: wstrzymanie pobierania w przeglądarce, przekazanie go aplikacji i zwrócenie, jeśli aplikacja nie może go przejąć.
+- Komunikacja natywna: łączność z aplikacją na twoim Macu. To połączenie nie używa sieci.
+- Menu, pamięć, nawigacja i alarmy: polecenia w menu kontekstowym, twoje ustawienia, zauważanie zmian strony i sprawdzanie raz na minutę, czy przerwane pobieranie może być kontynuowane.
+- Zmiana nagłówków żądań: wysyłanie adresu strony źródłowej do stron, które go wymagają. Dotyczy to tylko żądań wysyłanych przez samo rozszerzenie.
 
 Rozszerzenie nie wysyła niczego z tego autorowi, nie używa tego do reklam i tego nie sprzedaje. Spełnia wymagania ograniczonego użycia z zasad Chrome Web Store dotyczących danych użytkowników. „Kopiuj diagnostykę” umieszcza w schowku tylko wersję rozszerzenia, godzinę, nazwę witryny i stan odtwarzacza, bez pełnych linków. Ty decydujesz, czy je udostępnić.
 
-## 3. Witryny, z których pobierasz
+Rozszerzenie nie działa w oknach prywatnych, chyba że pozwolisz na to w ustawieniach przeglądarki. Nawet wtedy nie przejmuje tam pobrań.
+
+## 5. Witryny, z których pobierasz
 
 - Aplikacja łączy się bezpośrednio z witryną, na której znajduje się plik lub film, oraz z jej serwerami treści. Mogą one widzieć twój adres IP, a czasem adres strony źródłowej, tak jak przy korzystaniu z przeglądarki. Mogą znajdować się w innych krajach i obowiązują ich własne zasady prywatności.
+- Widzą też szczegóły techniczne, takie jak godzina, żądany plik, liczba połączeń i krótki tekst z nazwą aplikacji lub przeglądarki. Jeśli korzystasz z konta, mogą powiązać z nim pobieranie.
+- Jeśli podasz kilka adresów jednego pliku albo wtyczka lub lista wskaże inne serwery, aplikacja połączy się także z nimi.
 - Jeśli ustawisz proxy, zwykłe pobieranie plików będzie przez nie przechodzić. Filmy, pobieranie witryn, listy plików, subskrypcje, wtyczki, SFTP i BitTorrent go nie używają.
+- Niektóre adresy zaczynają się od http zamiast https. Wysyłane tam dane nie są szyfrowane, więc operator twojej sieci może je zobaczyć.
 
-## 4. BitTorrent
+## 6. BitTorrent
 
 - **W sieci BitTorrent inne osoby mogą widzieć twój adres IP i to, co pobierasz.** W przypadku torrenta lub linku magnet aplikacja łączy się z jego trackerami, z osobami udostępniającymi te same treści i z publiczną siecią BitTorrent (DHT), do której dołącza przez dht.transmissionbt.com.
 - Prywatne torrenty nie używają DHT. Ostatnie adresy DHT są w folderze FluxLocal. Jeśli włączysz dalsze udostępnianie, ukończony torrent jest wysyłany do osiągnięcia wybranego współczynnika, maksymalnie przez 24 godziny lub do zamknięcia aplikacji. Jeśli nigdy nie używasz torrentów ani linków magnet, żadne z tych połączeń nie powstaje.
+- Nikt nie może cofnąć tego, co inni w ten sposób zobaczyli lub otrzymali. Osoby, z którymi wymieniasz dane, mogą być w dowolnym miejscu na świecie i nie wiąże ich żadna polityka prywatności.
 
-## 5. Usługi, których chcesz używać
+## 7. Usługi, których chcesz używać
 
 - Przy wybieraniu plików z linku lista plików jest pobierana z GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain lub z podanego przez ciebie serwera.
 - Przy usuwaniu fragmentów sponsorowanych pierwsze cztery znaki odcisku (SHA-256) identyfikatora filmu z YouTube są wysyłane do sponsor.ajay.app. Aplikacja odnajduje twój film na twoim Macu.
@@ -59,28 +92,58 @@ Rozszerzenie nie wysyła niczego z tego autorowi, nie używa tego do reklam i te
 - Jeśli włączysz publiczną listę trackerów, jest ona pobierana z GitHub raz dziennie. Prywatne torrenty jej nie używają.
 - Jeśli włączysz sprawdzanie wersji, aplikacja raz dziennie pyta GitHub o numer najnowszej wersji.
 - Wtyczki mogą łączyć się z witrynami, które deklarują. Aplikacja pokazuje te witryny przed dodaniem wtyczki.
+- Każda z tych usług widzi twój adres IP i czas żądania. Aplikacja nie dołącza imienia, adresu e-mail ani numeru urządzenia. Jeśli nie używasz danej funkcji, jej usługa nie jest kontaktowana.
 
-## 6. Telefon, wiersz poleceń i asystenci AI
+## 8. Telefon, wiersz poleceń i asystenci AI
 
 - Wszystko to jest domyślnie wyłączone. Wiersz poleceń i interfejs aria2 działają tylko na tym Macu. Stronę dla telefonu udostępnia w sieci lokalnej twój Mac, bez żadnego innego serwera.
 - Żądania z telefonu są podpisane, ale nie zaszyfrowane, więc inne osoby w tej samej sieci mogą zobaczyć nazwy plików i linki. Klucze są w folderze FluxLocal i w każdej chwili możesz unieważnić wszystkie telefony.
+- Przeglądarka telefonu zapisuje swój klucz, aby nie trzeba było ponownie skanować kodu. Aby go usunąć, wyczyść w przeglądarce dane tej strony. Używaj tej funkcji tylko w sieciach, którym ufasz.
 - Podłączony asystent AI widzi twoją listę pobierania. Do tego, co z nią zrobi, stosuje się polityka prywatności jego dostawcy.
 
-## 7. Twoje prawa
+## 9. Czego aplikacja nie robi
+
+- Nie wyświetla reklam, nie tworzy profili i nie śledzi cię między stronami lub aplikacjami. Nie ma identyfikatora reklamowego i nie używa własnych plików cookie. Ponieważ nic nie jest śledzone, nie musi reagować na „Do Not Track” ani podobne sygnały.
+- Nie wysyła autorowi raportów o awariach ani danych o użyciu. macOS może zaproponować wysłanie raportów o awariach do Apple. To ustawienie macOS.
+- Twoje dane nie służą do uczenia sztucznej inteligencji.
+- Nie używa twojego położenia, kontaktów, zdjęć, kamery ani mikrofonu.
+- Nie podejmuje decyzji na twój temat.
+
+## 10. Jak chronione są twoje dane
+
+- Aplikacja wysyła jak najmniej, a większość połączeń jest wyłączona, dopóki nie użyjesz danej funkcji. Sprawdza certyfikaty połączeń szyfrowanych i odrzuca serwer SFTP, którego tożsamość się zmieniła.
+- Wtyczki działają oddzielnie, bez dostępu do twoich plików, ustawień i logowania. Telefony i inne programy potrzebują klucza i nie mogą usuwać zadań, czytać twoich plików ani zmieniać ustawień.
+- Żadne oprogramowanie nie jest całkowicie bezpieczne. Aktualizuj macOS, przeglądarkę i aplikację. SECURITY.md w projekcie wyjaśnia, jak prywatnie zgłosić problem z bezpieczeństwem.
+- Autor nie ma danych o tobie, więc włamanie do niego nie mogłoby ujawnić twoich pobrań. Jeśli dojdzie do wycieku danych ze strony, z której korzystasz, to ta strona powinna cię o tym poinformować.
+
+## 11. Twoje prawa
 
 - Przepisy o prywatności dają ci prawa do twoich danych osobowych, takie jak wgląd, poprawianie, usuwanie i przenoszenie albo sprzeciw wobec ich użycia lub sprzedaży. Przykłady to GDPR (RODO) w Unii Europejskiej i Wielkiej Brytanii, CCPA w Kalifornii, LGPD w Brazylii, PIPL w Chinach, APPI w Japonii, PIPA w Korei Południowej i DPDP Act w Indiach.
 - Autor nie ma żadnych danych o tobie i nie podejmuje wobec ciebie zautomatyzowanych decyzji. Wszystko możesz samodzielnie przejrzeć, zmienić, skopiować i usunąć na swoim Macu, nie pytając nikogo. Nie są też zbierane żadne dane od dzieci.
 - W sprawie danych przechowywanych przez witrynę lub usługę, z której korzystasz, skontaktuj się z tą witryną lub usługą. Możesz też złożyć skargę do organu ochrony danych w miejscu zamieszkania.
+- Unia Europejska, Europejski Obszar Gospodarczy, Szwajcaria i Wielka Brytania: autor nie przetwarza twoich danych osobowych przez aplikację, więc po jego stronie nie ma podstawy prawnej, okresu przechowywania ani przekazywania do innego kraju, które trzeba by wskazać.
+- Kalifornia i inne stany USA: autor nie sprzedaje twoich danych osobowych ani nie udostępnia ich na potrzeby reklamy i nie robił tego w przeszłości. Nikt nie jest gorzej traktowany za skorzystanie z prawa do prywatności.
+- Chiny kontynentalne: autor nie przetwarza twoich danych osobowych i nie wysyła ich za granicę. Gdy pobierasz ze strony w innym kraju, twój Mac łączy się z nią bezpośrednio na twoje polecenie.
+- Inne kraje: takie przepisy ma znacznie więcej państw, w tym Kanada, Australia, Republika Południowej Afryki, Turcja, Tajlandia, Wietnam i Indonezja. Odpowiedź wszędzie jest taka sama: autor nie ma danych o tobie.
 
-## 8. Usuwanie danych
+## 12. Dzieci
+
+Aplikacja nie jest skierowana do dzieci, a autor nie zbiera niczego od nikogo, bez względu na wiek. O tym, czy dziecko może jej używać, powinien zdecydować rodzic lub opiekun. Strony, z którymi dziecko się przez nią łączy, mogą mieć własne ograniczenia wiekowe i zbierać dane.
+
+## 13. Usuwanie danych
 
 1. Usuń zapisane konta w Opcje → Loginy do witryn. Razem z nimi zostaną usunięte ich hasła z pęku kluczy.
 2. Usuń rozszerzenie na stronie rozszerzeń przeglądarki.
 3. Zamknij i usuń aplikację, a następnie usuń folder FluxLocal.
+4. Jeśli chcesz usunąć każdy ślad, usuń też local.flux.macdownload.plist w Library/Preferences oraz local.flux.bridge.json w folderze NativeMessagingHosts każdej przeglądarki.
 
 Pobrane pliki pozostają bez zmian.
 
-## 9. GitHub i zmiany
+W każdej chwili możesz też usunąć tylko część: pojedyncze zadania z listy oraz subskrypcje, reguły stron, statystyki i wtyczki na ich stronach. Usunięcie zadania nie usuwa go z kopii zapasowych ani ze strony.
+
+## 14. GitHub i zmiany
 
 - Jeśli pobierasz aplikację z GitHub lub piszesz tam do projektu, obowiązuje polityka prywatności GitHub. To, co tam publikujesz, jest publiczne, więc nie podawaj prywatnych linków ani haseł.
+- GitHub pokazuje autorowi, ile razy pobrano każdy plik, ale nie kto to zrobił. Jeśli napiszesz do projektu, autor widzi twoją nazwę na GitHub i treść wiadomości, i używa ich tylko do odpowiedzi i ulepszania aplikacji. Swoje wpisy możesz na GitHub edytować lub usunąć.
+- Obrazy i przyciski na stronie projektu wczytują się przez serwery GitHub.
 - Jeśli ta polityka zmieni się w istotny sposób, nowa wersja aplikacji poprosi o ponowne jej przeczytanie. Jeśli tłumaczenie różni się od tekstu angielskiego, obowiązuje tekst angielski, chyba że prawo w miejscu zamieszkania stanowi inaczej.

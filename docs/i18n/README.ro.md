@@ -6,15 +6,33 @@
 
 **Un manager de descărcări gratuit pentru Mac.**<br>Salvează videoclipuri de pe web la calitatea dorită și reia descărcările mari de unde au rămas.
 
+<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="../images/buttons/download-ro.webp" height="60" alt="Descarcă pentru Mac"></a>
+
 [![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[Ce poți face cu el](#use) · [Instalați Mac Download Manager](#install) · [Funcții](#features) · [Limite](#limits) · [Documentație](#documentation)
+<details>
+<summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
+
+<br>
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · **Română** · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
+
+</details>
 
 <img src="../images/demo-video-en.gif" width="900" alt="Salvează videoclipul la care te uiți">
 
 <sub>Înregistrat în aplicație cu un film de exemplu. Descărcarea este accelerată.</sub>
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><img src="../images/number-connections.svg" height="48" alt="32"><br>conexiuni pentru un singur fișier</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-accounts.svg" height="48" alt="0"><br>conturi, reclame și urmărire</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-languages.svg" height="48" alt="32"><br>limbi</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-price.svg" height="48" alt="0"><br><b>Gratuit</b><br>pentru uz necomercial</td>
+</tr>
+</table>
+
+[Ce poți face cu el](#use) · [Instalați Mac Download Manager](#install) · [Funcții](#features) · [Limite](#limits) · [Întrebări frecvente](#faq) · [Documentație](#documentation)
 
 </div>
 
@@ -44,6 +62,25 @@ A căzut Wi-Fi-ul sau Mac-ul a intrat în repaus? Aplicația continuă singură.
 - **Păstrează doar sunetul sau o scenă.** Salvează M4A sau MP3, decupează fragmente și face subtitrări din vorbire.
 - **Alege fișiere de pe GitHub, Hugging Face sau Google Drive.** Lipește linkul și bifează ce vrei.
 - **Folosește telefonul sau un asistent AI.** Amândoi pot adăuga descărcări.
+
+<a id="look"></a>
+
+## Vezi cum arată
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="../images/progress-en.webp" alt=""><br><b>Toate conexiunile la vedere</b>, cu viteza și timpul rămas</td>
+<td width="50%" valign="top"><img src="../images/video-en.webp" alt=""><br><b>Alege calitatea</b> direct pe videoclip</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../images/pick-en.webp" alt=""><br><b>Ia doar fișierele de care ai nevoie</b> de pe GitHub, Hugging Face și altele</td>
+<td width="50%" valign="top"><img src="../images/feeds-en.webp" alt=""><br><b>Urmărește podcasturi și canale</b> și primește automat episoadele noi</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../images/phone-en.webp" alt=""><br><b>Trimite linkuri de pe telefon</b> prin propria rețea Wi-Fi</td>
+<td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Vezi ce ai descărcat</b>, cu date păstrate doar pe Mac-ul tău</td>
+</tr>
+</table>
 
 <a id="install"></a>
 
@@ -103,6 +140,45 @@ Urmați pașii din Mac Download Manager pentru a conecta Chrome:
 - Conținutul protejat cu DRM, precum Netflix și Spotify, nu este acceptat. Aplicația nu ocolește plata, autentificarea sau verificarea umană.
 - Site-urile se schimbă des și nu toate vor funcționa. Aplicația a fost testată până acum pe un singur Mac, iar traducerile nu au fost revizuite de vorbitori nativi.
 
+<a id="faq"></a>
+
+## Întrebări frecvente
+
+<details>
+<summary><b>Chiar este gratuită?</b></summary>
+
+Da, pentru uz necomercial. Nu există perioadă de probă, cod de activare sau cont.
+
+</details>
+
+<details>
+<summary><b>De ce mă avertizează macOS?</b></summary>
+
+Aplicația nu este notarizată de Apple, pentru că asta cere un cont de dezvoltator plătit. Codul sursă este public, iar fiecare versiune are o sumă de control.
+
+</details>
+
+<details>
+<summary><b>Funcționează cu orice site?</b></summary>
+
+Nu. Site-urile se schimbă des, iar conținutul protejat, ca cel de la Netflix și Spotify, nu este acceptat.
+
+</details>
+
+<details>
+<summary><b>Pot descărca orice videoclip?</b></summary>
+
+Nu. Salvează doar ce este al tău, ce ai permisiunea să salvezi sau ce permite legea. Se aplică și termenii site-ului.
+
+</details>
+
+<details>
+<summary><b>Cum o elimin?</b></summary>
+
+Elimină extensia, șterge aplicația, apoi dosarul Library/Application Support/FluxLocal.
+
+</details>
+
 <a id="documentation"></a>
 
 ## Documentație
@@ -113,6 +189,8 @@ Ghidurile detaliate sunt în engleză și chineză:
 - [Command line, AI assistants and phone](../automation.md)
 - [Plug-ins](../plugins.md)
 - [Development](../development.md)
+- [Contributing](../../CONTRIBUTING.md)
+- [Security](../../SECURITY.md)
 
 <a id="license"></a>
 

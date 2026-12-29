@@ -6,15 +6,33 @@
 
 **Mac için ücretsiz bir indirme yöneticisi.**<br>Web videolarını seçtiğiniz kalitede kaydedin, büyük indirmeleri kaldıkları yerden sürdürün.
 
+<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="../images/buttons/download-tr.webp" height="60" alt="Mac için indir"></a>
+
 [![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[Neler yapabilirsiniz](#use) · [Mac Download Manager’ı yükleyin](#install) · [Özellikler](#features) · [Sınırlar](#limits) · [Belgeler](#documentation)
+<details>
+<summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
+
+<br>
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · **Türkçe** · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
+
+</details>
 
 <img src="../images/demo-video-en.gif" width="900" alt="İzlediğiniz videoyu kaydedin">
 
 <sub>Uygulamada örnek bir filmle kaydedildi. İndirme bölümü hızlandırılmıştır.</sub>
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><img src="../images/number-connections.svg" height="48" alt="32"><br>tek dosya için bağlantı</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-accounts.svg" height="48" alt="0"><br>hesap, reklam ve izleyici</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-languages.svg" height="48" alt="32"><br>dil</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-price.svg" height="48" alt="0"><br><b>Ücretsiz</b><br>ticari olmayan kullanım için</td>
+</tr>
+</table>
+
+[Neler yapabilirsiniz](#use) · [Mac Download Manager’ı yükleyin](#install) · [Özellikler](#features) · [Sınırlar](#limits) · [Sık sorulan sorular](#faq) · [Belgeler](#documentation)
 
 </div>
 
@@ -44,6 +62,25 @@ Wi-Fi koptu veya Mac uykuya mı geçti? Uygulama kendiliğinden devam eder. Dura
 - **Yalnızca sesi veya tek bir sahneyi saklayın.** M4A veya MP3 olarak kaydeder, bölüm keser ve konuşmadan altyazı oluşturur.
 - **GitHub, Hugging Face veya Google Drive’dan dosya seçin.** Bağlantıyı yapıştırıp istediklerinizi işaretleyin.
 - **Telefonunuzu veya bir yapay zekâ asistanını kullanın.** İkisi de indirme ekleyebilir.
+
+<a id="look"></a>
+
+## Nasıl göründüğüne bakın
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="../images/progress-en.webp" alt=""><br><b>Tüm bağlantıları görün</b>, hız ve kalan süreyle birlikte</td>
+<td width="50%" valign="top"><img src="../images/video-en.webp" alt=""><br><b>Kaliteyi seçin</b>, doğrudan videonun üzerinde</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../images/pick-en.webp" alt=""><br><b>Yalnızca gereken dosyaları alın</b>; GitHub, Hugging Face ve daha fazlası</td>
+<td width="50%" valign="top"><img src="../images/feeds-en.webp" alt=""><br><b>Podcast ve kanalları izleyin</b>, yeni bölümler kendiliğinden gelsin</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../images/phone-en.webp" alt=""><br><b>Telefonunuzdan bağlantı gönderin</b>, kendi Wi-Fi ağınız üzerinden</td>
+<td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Ne indirdiğinizi görün</b>, veriler yalnızca Mac'inizde kalır</td>
+</tr>
+</table>
 
 <a id="install"></a>
 
@@ -103,6 +140,45 @@ Chrome’u bağlamak için Mac Download Manager’daki adımları izleyin:
 - Netflix ve Spotify gibi DRM korumalı içerikler desteklenmez. Uygulama ödeme, oturum açma veya insan doğrulamasını aşmaz.
 - Siteler sık değişir, bu yüzden hepsi çalışmaz. Uygulama şimdiye kadar tek bir Mac’te denendi ve çevirileri ana dili konuşanlar gözden geçirmedi.
 
+<a id="faq"></a>
+
+## Sık sorulan sorular
+
+<details>
+<summary><b>Gerçekten ücretsiz mi?</b></summary>
+
+Evet, ticari olmayan kullanım için. Deneme süresi, etkinleştirme kodu veya hesap yoktur.
+
+</details>
+
+<details>
+<summary><b>macOS neden uyarı veriyor?</b></summary>
+
+Uygulama Apple tarafından onaylanmamıştır, çünkü bunun için ücretli bir geliştirici hesabı gerekir. Kaynak kod herkese açıktır ve her sürümün bir sağlama toplamı vardır.
+
+</details>
+
+<details>
+<summary><b>Her siteyle çalışır mı?</b></summary>
+
+Hayır. Siteler sık sık değişir. Netflix ve Spotify gibi hizmetlerin korumalı içeriği desteklenmez.
+
+</details>
+
+<details>
+<summary><b>Her videoyu indirebilir miyim?</b></summary>
+
+Hayır. Yalnızca size ait olanı, kaydetme izniniz olanı veya yasanın izin verdiğini kaydedin. Sitenin koşulları da geçerlidir.
+
+</details>
+
+<details>
+<summary><b>Nasıl kaldırırım?</b></summary>
+
+Uzantıyı kaldırın, uygulamayı silin, ardından Library/Application Support/FluxLocal klasörünü silin.
+
+</details>
+
 <a id="documentation"></a>
 
 ## Belgeler
@@ -113,6 +189,8 @@ Ayrıntılı kılavuzlar İngilizce ve Çincedir:
 - [Command line, AI assistants and phone](../automation.md)
 - [Plug-ins](../plugins.md)
 - [Development](../development.md)
+- [Contributing](../../CONTRIBUTING.md)
+- [Security](../../SECURITY.md)
 
 <a id="license"></a>
 

@@ -6,15 +6,33 @@
 
 **Mac 上的免費下載管理程式。**<br>用想要的畫質存下網頁影片，大檔案中斷了也能接著下載。
 
+<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="../images/buttons/download-zh-Hant.webp" height="60" alt="下載 Mac 版"></a>
+
 [![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[你可以用它做什麼](#use) · [安裝 Mac Download Manager](#install) · [功能](#features) · [限制](#limits) · [文件](#documentation)
+<details>
+<summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
+
+<br>
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · **繁體中文** · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
+
+</details>
 
 <img src="../images/demo-video-zh.gif" width="900" alt="存下正在看的影片">
 
 <sub>以示範影片在 App 中實際錄製，下載過程經過加速。</sub>
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><img src="../images/number-connections.svg" height="48" alt="32"><br>條連線同時下載一個檔案</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-accounts.svg" height="48" alt="0"><br>個帳號、廣告和追蹤器</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-languages.svg" height="48" alt="32"><br>種語言</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-price.svg" height="48" alt="0"><br><b>免費</b><br>僅限非商業用途</td>
+</tr>
+</table>
+
+[你可以用它做什麼](#use) · [安裝 Mac Download Manager](#install) · [功能](#features) · [限制](#limits) · [常見問題](#faq) · [文件](#documentation)
 
 </div>
 
@@ -44,6 +62,25 @@ Wi-Fi 斷了，或 Mac 睡眠了？App 會自己接著下載。你也可以先�
 - **只要聲音，或只要一段。** 存成 M4A 或 MP3，剪出片段，也能把語音轉成字幕。
 - **從 GitHub、Hugging Face 或 Google Drive 挑檔案。** 貼上連結，勾選想要的檔案。
 - **用手機或 AI 助理。** 兩者都能加入下載項目。
+
+<a id="look"></a>
+
+## 看看實際畫面
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="../images/progress-zh.webp" alt=""><br><b>每條連線都看得見</b>，還有速度和剩餘時間</td>
+<td width="50%" valign="top"><img src="../images/video-zh.webp" alt=""><br><b>直接在影片上選擇畫質</b></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../images/pick-zh.webp" alt=""><br><b>只挑需要的檔案</b>，支援 GitHub、Hugging Face 等</td>
+<td width="50%" valign="top"><img src="../images/feeds-zh.webp" alt=""><br><b>追蹤 Podcast 和頻道</b>，新內容自動下載</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../images/phone-zh.webp" alt=""><br><b>用手機傳送連結</b>，只經過你自己的 Wi-Fi</td>
+<td width="50%" valign="top"><img src="../images/stats-zh.webp" alt=""><br><b>看看下載了什麼</b>，記錄只留在你的 Mac 上</td>
+</tr>
+</table>
 
 <a id="install"></a>
 
@@ -103,6 +140,45 @@ curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh
 - 不支援受 DRM 保護的內容，例如 Netflix 與 Spotify，也不會繞過付費、登入或真人驗證。
 - 網站經常變動，不保證每個網站都能使用。目前只在一台 Mac 上測試過，譯文未經母語人士校對。
 
+<a id="faq"></a>
+
+## 常見問題
+
+<details>
+<summary><b>真的免費嗎？</b></summary>
+
+非商業用途免費。沒有試用期、啟用碼或帳號。
+
+</details>
+
+<details>
+<summary><b>macOS 為什麼會警告？</b></summary>
+
+本 App 沒有經過 Apple 公證，公證需要付費的開發者帳號。原始碼是公開的，每個版本都附有校驗值。
+
+</details>
+
+<details>
+<summary><b>每個網站都能用嗎？</b></summary>
+
+不能。網站經常變化，Netflix、Spotify 等受保護的內容也不支援。
+
+</details>
+
+<details>
+<summary><b>什麼影片都可以下載嗎？</b></summary>
+
+不可以。只儲存你擁有的、已獲許可的或法律允許儲存的內容，也要遵守網站的條款。
+
+</details>
+
+<details>
+<summary><b>如何移除？</b></summary>
+
+移除擴充功能，刪除 App，再刪除 Library/Application Support/FluxLocal 檔案夾。
+
+</details>
+
 <a id="documentation"></a>
 
 ## 文件
@@ -113,6 +189,8 @@ curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh
 - [命令列、AI 助理與手機](../automation.zh-CN.md)
 - [外掛程式（英文）](../plugins.md)
 - [開發說明](../development.zh-CN.md)
+- [參與貢獻](../contributing.zh-CN.md)
+- [安全性政策](../security.zh-CN.md)
 
 <a id="license"></a>
 

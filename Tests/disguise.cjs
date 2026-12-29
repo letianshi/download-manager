@@ -13,7 +13,7 @@ const chrome=wrap({webRequest:wrap({onHeadersReceived:{addListener:f=>heads.push
 vm.runInContext(fs.readFileSync(path.join(__dirname,'../Chrome/worker.js'),'utf8'),vm.createContext({chrome,URL,URLSearchParams,console,setTimeout,clearTimeout,setInterval,clearInterval,crypto,TextEncoder,TextDecoder,AbortController,AbortSignal,navigator:{},fetch:async()=>{throw Error('no net')}}))
 const hit=(url,type,mime,id='1')=>{for(const f of heads)f({tabId:3,frameId:0,url,type,statusCode:200,method:'GET',requestId:id,responseHeaders:[{name:'content-type',value:mime}]})}
 ;(async()=>{
- const u='https://rou.video/api/hls/cmxyeydzy0004mup826jisadc'
+ const u='https://video.example/api/hls/demo0001'
  // 实际网站：固定地址先 302 到另一域名的 index.png；LIVE=1 时用网站真实的跳转和类型
  const hop=(url,redirectUrl,id)=>{for(const f of hops)f({tabId:3,frameId:0,url,redirectUrl,type:'xmlhttprequest',statusCode:302,method:'GET',requestId:id})}
  let to='https://cdn.example.org/hls/a/a-720/index.png?v=6&exp=1&auth=x',mime='image/png'
@@ -28,10 +28,10 @@ const hit=(url,type,mime,id='1')=>{for(const f of heads)f({tabId:3,frameId:0,url
  hit('https://example.org/hls/cover','image','image/png')
  await new Promise(r=>setTimeout(r,50))
  assert.equal((session.v3||[]).map(x=>x.kind+' '+x.url).join(),'HLS '+u)
- const page='https://rou.video/v/cmxyeydzy0004mup826jisadc',sender={tab:{id:3,url:page,incognito:false},frameId:0,url:page}
+ const page='https://video.example/v/demo0001',sender={tab:{id:3,url:page,incognito:false},frameId:0,url:page}
  const ok=await new Promise(res=>{for(const f of msgs)if(f({video:true,url:u,kind:'HLS'},sender,res)===true)return;res()})
  assert.equal(ok,true);const p=posted.at(-1)
- assert.equal(p.url,u);assert.equal(p.stream,true);assert.equal(p.session,false);assert.equal(p.name,'cmxyeydzy0004mup826jisadc.mp4')
+ assert.equal(p.url,u);assert.equal(p.stream,true);assert.equal(p.session,false);assert.equal(p.name,'demo0001.mp4')
  fs.writeFileSync(process.env.OUT||'/dev/null',JSON.stringify(p))
  console.log('PASS image-disguised playlist detected and sent as stream');process.exit(0)
 })().catch(e=>{console.error(e);process.exit(1)})

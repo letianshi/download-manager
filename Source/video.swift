@@ -21,7 +21,7 @@ extension Model{
  @ViewBuilder func videoMenu(_ x:Item)->some View{
   Button("截取片段…"){self.cut(x)}
   convertMenu(x)
-  if let id=FileTools.youtube(x.url){Button("去掉标记的广告片段"){self.process(x){[try FileTools.keep($0,FileTools.rest(try FileTools.sponsors(id)),ffmpegTool)]}}}
+  if let id=FileTools.youtube(x.url){Button(tr("去掉标记的广告片段")+" (SponsorBlock)"){self.process(x){[try FileTools.keep($0,FileTools.rest(try FileTools.sponsors(id)),ffmpegTool)]}}}
  }
  // 播放已下⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠载的部分：克隆一份再打开，不影响正在进行的下载
  func partial(_ x:Item)->URL?{

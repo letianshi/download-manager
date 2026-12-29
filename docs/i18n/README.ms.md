@@ -6,15 +6,33 @@
 
 **Pengurus muat turun percuma untuk Mac.**<br>Simpan video web dalam kualiti pilihan anda, dan sambung semula muat turun besar dari tempat ia terhenti.
 
+<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="../images/buttons/download-ms.webp" height="60" alt="Muat turun untuk Mac"></a>
+
 [![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[Apa yang boleh anda lakukan](#use) · [Pasang Mac Download Manager](#install) · [Ciri](#features) · [Had](#limits) · [Dokumentasi](#documentation)
+<details>
+<summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
+
+<br>
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · **Bahasa Melayu** · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
+
+</details>
 
 <img src="../images/demo-video-en.gif" width="900" alt="Simpan video yang sedang anda tonton">
 
 <sub>Dirakam dalam aplikasi dengan filem contoh. Bahagian muat turun dipercepatkan.</sub>
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><img src="../images/number-connections.svg" height="48" alt="32"><br>sambungan untuk satu fail</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-accounts.svg" height="48" alt="0"><br>akaun, iklan dan penjejak</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-languages.svg" height="48" alt="32"><br>bahasa</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-price.svg" height="48" alt="0"><br><b>Percuma</b><br>untuk kegunaan bukan komersial</td>
+</tr>
+</table>
+
+[Apa yang boleh anda lakukan](#use) · [Pasang Mac Download Manager](#install) · [Ciri](#features) · [Had](#limits) · [Soalan lazim](#faq) · [Dokumentasi](#documentation)
 
 </div>
 
@@ -44,6 +62,25 @@ Wi-Fi terputus, atau Mac tidur? Aplikasi menyambungnya sendiri. Anda juga boleh 
 - **Simpan bunyinya sahaja, atau satu babak.** Menyimpan M4A atau MP3, memotong klip dan membuat sari kata daripada pertuturan.
 - **Pilih fail daripada GitHub, Hugging Face atau Google Drive.** Tampal pautan dan tandai yang dikehendaki.
 - **Gunakan telefon atau pembantu AI.** Kedua-duanya boleh menambah muat turun.
+
+<a id="look"></a>
+
+## Lihat rupanya
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="../images/progress-en.webp" alt=""><br><b>Lihat setiap sambungan</b>, bersama kelajuan dan masa yang tinggal</td>
+<td width="50%" valign="top"><img src="../images/video-en.webp" alt=""><br><b>Pilih kualiti</b> terus pada video</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../images/pick-en.webp" alt=""><br><b>Ambil hanya fail yang anda perlukan</b> dari GitHub, Hugging Face dan lain-lain</td>
+<td width="50%" valign="top"><img src="../images/feeds-en.webp" alt=""><br><b>Ikuti podcast dan saluran</b> supaya episod baharu tiba sendiri</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../images/phone-en.webp" alt=""><br><b>Hantar pautan dari telefon</b> melalui Wi-Fi anda sendiri</td>
+<td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Lihat apa yang anda muat turun</b>, datanya hanya ada pada Mac anda</td>
+</tr>
+</table>
 
 <a id="install"></a>
 
@@ -103,6 +140,45 @@ Ikut langkah dalam Mac Download Manager untuk menyambungkan Chrome:
 - Kandungan dengan DRM, seperti Netflix dan Spotify, tidak disokong. Aplikasi tidak memintas bayaran, log masuk atau pengesahan manusia.
 - Laman web kerap berubah, jadi tidak semuanya akan berfungsi. Setakat ini aplikasi diuji pada satu Mac sahaja, dan terjemahan belum disemak oleh penutur asli.
 
+<a id="faq"></a>
+
+## Soalan lazim
+
+<details>
+<summary><b>Betulkah percuma?</b></summary>
+
+Ya, untuk kegunaan bukan komersial. Tiada tempoh percubaan, kod pengaktifan atau akaun.
+
+</details>
+
+<details>
+<summary><b>Mengapa macOS memberi amaran?</b></summary>
+
+Aplikasi tidak disahkan oleh Apple, kerana itu memerlukan akaun pembangun berbayar. Kod sumbernya terbuka kepada umum dan setiap versi mempunyai hasil tambah semak.
+
+</details>
+
+<details>
+<summary><b>Adakah ia berfungsi di semua laman?</b></summary>
+
+Tidak. Laman sering berubah, dan kandungan terlindung seperti dari Netflix dan Spotify tidak disokong.
+
+</details>
+
+<details>
+<summary><b>Bolehkah saya memuat turun apa-apa video?</b></summary>
+
+Tidak. Simpan hanya yang milik anda, yang dibenarkan atau yang dibolehkan undang-undang. Terma laman juga terpakai.
+
+</details>
+
+<details>
+<summary><b>Bagaimana membuangnya?</b></summary>
+
+Buang sambungan pelayar, padamkan aplikasi, kemudian padamkan folder Library/Application Support/FluxLocal.
+
+</details>
+
 <a id="documentation"></a>
 
 ## Dokumentasi
@@ -113,6 +189,8 @@ Panduan terperinci tersedia dalam bahasa Inggeris dan Cina:
 - [Command line, AI assistants and phone](../automation.md)
 - [Plug-ins](../plugins.md)
 - [Development](../development.md)
+- [Contributing](../../CONTRIBUTING.md)
+- [Security](../../SECURITY.md)
 
 <a id="license"></a>
 

@@ -6,15 +6,35 @@
 
 **Mac 上的免费下载管理器。**<br>网页视频选好清晰度就能保存，大文件断了可以接着下。
 
+<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="docs/images/buttons/download-zh-Hans.webp" height="60" alt="下载 Mac 版"></a>
+
+或者[在终端里用一行命令安装](#安装)
+
 [![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=版本&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/语言-32-2e7d32) [![License](https://img.shields.io/badge/许可-PolyForm%20Noncommercial-8a6d3b)](LICENSE)
 
-[能做什么](#你可以用它做什么) · [安装](#安装) · [全部功能](#全部功能) · [文档](#文档) · [常见问题](docs/faq.zh-CN.md)
+<details>
+<summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
+
+<br>
 
 <sub>[English](README.md) · **简体中文** · [繁體中文](docs/i18n/README.zh-Hant.md) · [Español](docs/i18n/README.es.md) · [Français](docs/i18n/README.fr.md) · [Deutsch](docs/i18n/README.de.md) · [Italiano](docs/i18n/README.it.md) · [Português](docs/i18n/README.pt.md) · [Nederlands](docs/i18n/README.nl.md) · [Svenska](docs/i18n/README.sv.md) · [Polski](docs/i18n/README.pl.md) · [Čeština](docs/i18n/README.cs.md) · [Magyar](docs/i18n/README.hu.md) · [Română](docs/i18n/README.ro.md) · [Ελληνικά](docs/i18n/README.el.md) · [Русский](docs/i18n/README.ru.md) · [Українська](docs/i18n/README.uk.md) · [Türkçe](docs/i18n/README.tr.md) · [العربية](docs/i18n/README.ar.md) · [فارسی](docs/i18n/README.fa.md) · [עברית](docs/i18n/README.he.md) · [اردو](docs/i18n/README.ur.md) · [हिन्दी](docs/i18n/README.hi.md) · [বাংলা](docs/i18n/README.bn.md) · [தமிழ்](docs/i18n/README.ta.md) · [ไทย](docs/i18n/README.th.md) · [Tiếng Việt](docs/i18n/README.vi.md) · [Bahasa Indonesia](docs/i18n/README.id.md) · [Bahasa Melayu](docs/i18n/README.ms.md) · [Filipino](docs/i18n/README.fil.md) · [日本語](docs/i18n/README.ja.md) · [한국어](docs/i18n/README.ko.md)</sub>
+
+</details>
 
 <img src="docs/images/demo-video-zh.gif" width="900" alt="演示：在网页上选择视频清晰度，在应用里开始下载，直到完成">
 
 <sub>用示例影片在应用里录制，下载过程加快了播放速度。</sub>
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><img src="docs/images/number-connections.svg" height="48" alt="32"><br>条连接同时下载一个文件</td>
+<td align="center" valign="top" width="25%"><img src="docs/images/number-accounts.svg" height="48" alt="0"><br>个账号、广告和跟踪器</td>
+<td align="center" valign="top" width="25%"><img src="docs/images/number-languages.svg" height="48" alt="32"><br>种语言</td>
+<td align="center" valign="top" width="25%"><img src="docs/images/number-price.svg" height="48" alt="0"><br><b>免费</b><br>仅限非商业用途</td>
+</tr>
+</table>
+
+[能做什么](#你可以用它做什么) · [界面](#看看实际画面) · [安装](#安装) · [全部功能](#全部功能) · [隐私](#隐私和安全) · [常见问题](#常见问题) · [文档](#文档)
 
 </div>
 
@@ -46,7 +66,27 @@
 | **用手机添加下载** | 在同一网络里打开 Mac 提供的网页，粘贴链接 |
 | **让 AI 助手来做** | 用 MCP 连接助手，或者用 `mdm` 命令 |
 
-请只下载你有权保存的内容。
+> [!IMPORTANT]
+> 请只下载你有权保存的内容。
+
+## 看看实际画面
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="docs/images/progress-zh.webp" alt=""><br><b>每条连接都看得见</b>，还有速度和剩余时间</td>
+<td width="50%" valign="top"><img src="docs/images/video-zh.webp" alt=""><br><b>直接在视频上选择清晰度</b></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="docs/images/pick-zh.webp" alt=""><br><b>只挑需要的文件</b>，支持 GitHub、Hugging Face 等</td>
+<td width="50%" valign="top"><img src="docs/images/feeds-zh.webp" alt=""><br><b>订阅播客和频道</b>，新内容自动下载</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="docs/images/phone-zh.webp" alt=""><br><b>用手机发送链接</b>，只经过你自己的 Wi‑Fi</td>
+<td width="50%" valign="top"><img src="docs/images/stats-zh.webp" alt=""><br><b>看看下载了什么</b>，记录只留在你的 Mac 上</td>
+</tr>
+</table>
+
+<sub>图中的名称、网站和数字都是示例。</sub>
 
 ## 安装
 
@@ -112,6 +152,45 @@ Microsoft Edge、Brave、Vivaldi、Opera、Arc 和 Chromium 可以使用同一�
 - 每天检查新版本默认关闭。它只提示，不会自动安装。
 - 每个版本都附有 `SHA256SUMS.txt`，也可以[自己构建](docs/development.zh-CN.md)。
 
+## 常见问题
+
+<details>
+<summary><b>真的免费吗？</b></summary>
+
+是的，非商业用途免费。没有试用期、激活码，也不用注册账号。
+
+</details>
+
+<details>
+<summary><b>为什么 macOS 会弹出警告？</b></summary>
+
+应用没有经过 Apple 公证，因为这需要付费的开发者账号。源代码全部公开，每个版本都附有校验值。
+
+</details>
+
+<details>
+<summary><b>所有网站都能用吗？</b></summary>
+
+不能。网站经常变化，Netflix、Spotify 等受保护的内容不支持。
+
+</details>
+
+<details>
+<summary><b>什么视频都可以下载吗？</b></summary>
+
+不可以。只保存你自己的、得到许可的或法律允许的内容，同时要遵守网站的条款。
+
+</details>
+
+<details>
+<summary><b>怎么卸载？</b></summary>
+
+先移除浏览器扩展，再删除应用，最后删除 Library/Application Support/FluxLocal 文件夹。
+
+</details>
+
+更多解答见[完整的常见问题](docs/faq.zh-CN.md)。
+
 ## 文档
 
 | 文档 | 内容 |
@@ -120,6 +199,9 @@ Microsoft Edge、Brave、Vivaldi、Opera、Arc 和 Chromium 可以使用同一�
 | [命令行、AI 助手和手机](docs/automation.zh-CN.md) | `mdm` 命令、MCP、aria2 和手机控制 |
 | [编写插件](docs/plugins.md) | 增加对某个网站的支持 |
 | [开发说明](docs/development.zh-CN.md) | 构建、测试和代码结构 |
+| [参与贡献](docs/contributing.zh-CN.md) | 怎样提交修改，以及你授予的权利 |
+| [安全政策](docs/security.zh-CN.md) | 怎样私下报告安全问题 |
+| [用户协议](docs/legal/TERMS.zh-Hans.md)和[隐私政策](docs/legal/PRIVACY.zh-Hans.md) | 可以做什么、保存哪些内容、会建立哪些连接 |
 
 <details>
 <summary><b>支持的语言</b></summary>
@@ -136,7 +218,9 @@ English、简体中文、繁體中文、Español、Français、Deutsch、Italian
 
 ## 参与
 
-遇到问题或有建议，欢迎[提交 Issue](https://github.com/letianshi/mac-download-manager/issues/new/choose)。Issue 是公开的，不要填写密码或带签名的链接。也特别欢迎改进译文，方法见[开发说明](docs/development.zh-CN.md#翻译)。
+遇到问题或有建议，欢迎[提交 Issue](https://github.com/letianshi/mac-download-manager/issues/new/choose)。Issue 是公开的，不要填写密码或带签名的链接。也特别欢迎改进译文。
+
+提交代码或译文之前，请先阅读[贡献规则](docs/contributing.zh-CN.md)，里面写明了你会授予哪些权利。安全问题请按[安全政策](docs/security.zh-CN.md)私下报告。
 
 ## 许可
 
@@ -148,6 +232,6 @@ Mac Download Manager 使用了 [yt-dlp](https://github.com/yt-dlp/yt-dlp)、[FFm
 
 ## 使用须知
 
-使用前请阅读[用户协议](docs/legal/TERMS.zh-Hans.md)。只下载你拥有权利或已获授权的内容，并遵守当地法律和网站条款。软件按现状提供，没有任何担保。
+使用前请阅读[用户协议](docs/legal/TERMS.zh-Hans.md)和[隐私政策](docs/legal/PRIVACY.zh-Hans.md)。只下载你拥有权利或已获授权的内容，并遵守当地法律和网站条款。软件按现状提供，没有任何担保。
 
 本项目与文中提到的网站和软件没有关联，也与 Apple Inc. 没有关联。Mac 和 macOS 是 Apple Inc. 的商标。

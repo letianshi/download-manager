@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Hatályos: 2026-12-30
+Hatályos: 2026-12-31
 
 ## Röviden
 
@@ -19,9 +19,18 @@ Hatályos: 2026-12-30
 
 Ez a tájékoztató a Mac Download Manager appra („az app”) és annak böngészőbővítményére vonatkozik.
 
-## 1. Ami az Ön Macjén marad
+## 1. Ki felel az adataiért
+
+- Az app az Ön Macjén, az Ön irányítása alatt működik. A szerző soha nem kapja meg az általa kezelt adatokat, nem láthatja, nem módosíthatja és nem adhatja át senkinek. Ha egy hatóság vagy cég kérné őket, nem lenne mit átadni.
+- Ön dönti el, mi kerül mentésre, mennyi időre, és ki kapja meg. Ha csak magának vagy a háztartásának használja az appot, az adatvédelmi törvények általában nem rónak Önre kötelezettséget. Ha szervezet használja, az felel az appal kezelt személyes adatokért.
+- Az appon keresztül elért webhelyek és szolgáltatások felelnek a kapott adatokért. Az 5. és a 8. szakasz közötti részek sorolják fel őket.
+- Ez a tájékoztató nem vonatkozik az app mások által módosított változataira, a mások által készített bővítményekre, sem a böngészőjére és a macOS rendszerre.
+
+## 2. Ami az Ön Macjén marad
 
 - Letöltések, linkek, a forrásoldalak címei, beállítások, befejezetlen fájlok, feliratkozások, bővítmények és az SFTP-kiszolgálók azonosítói. A Library/Application Support/FluxLocal mappában maradnak, amíg nem törli őket.
+- Cél: az appnak erre a listára van szüksége, hogy megjelenítse a letöltéseket, megszakítás után folytassa őket, ne töltsön le valamit kétszer, és végrehajtsa a szabályait és ütemezéseit.
+- Az egyes feladatok műszaki adatai, például mely részek érkeztek már meg, és mit válaszolt a kiszolgáló. A teljes hivatkozást is tartalmazhatják. A feladat törlésekor ezek is törlődnek.
 - Az itt mentett fiókok: Beállítások → Webhely-bejelentkezések. A jelszavak a macOS kulcskarikáján vannak, és csak az Ön által választott webhelyekhez használja őket az app. Az egyetlen letöltéshez megadott felhasználónév és jelszó csak a memóriában marad, amíg ki nem lép az appból.
 - A mentett archívumjelszavak. Ezt a fájlt csak az Ön Mac-fiókja olvashatja, de nincs titkosítva.
 - Statisztikák: naponta mennyi letöltés fejeződött be az egyes webhelyekről, legfeljebb 400 napig. A saját oldalukon törölheti őket.
@@ -29,8 +38,16 @@ Ez a tájékoztató a Mac Download Manager appra („az app”) és annak böng�
 - A beállítások biztonsági másolatai, amelyek csak oda kerülnek, ahová Ön választja. Tartalmazzák a feliratkozásokat, a webhelyszabályokat és a mappákat, ezért kezelje őket bizalmasan.
 - Az app csak akkor olvassa a vágólapot, ha bekapcsolja ezt: „Letöltési linkek figyelése a vágólapon”.
 - Ha olyan parancsot választ, amely minden letöltés után lefut, az megkapja a kész fájlt.
+- Fájl átalakításakor vagy vágásakor az app ideiglenes fájlokat hoz létre, majd törli őket. Ha közben megszakad, a macOS később eltávolítja őket.
 
-## 2. Böngészőbővítmény
+## 3. Mit tárol a macOS és a böngésző
+
+- A macOS egy kis beállításfájlt őriz az apphoz a nyelvvel és az ablakok helyével. Ha bekapcsolja az értesítéseket, a macOS az Értesítési központban megjeleníti a kész fájlok nevét. Ha engedi, hogy az app bejelentkezéskor megnyíljon, a macOS ezt megjegyzi.
+- Hogy a böngészőbővítmény elérje az appot, az app egy local.flux.bridge.json nevű kis fájlt tesz minden támogatott böngésző beállításmappájába. Csak az van benne, hol található az app, és melyik böngészőbővítmény használhatja.
+- A böngésző saját előzményeket és letöltési listát vezet, ezeket az app nem törli. A biztonsági mentései, például a Time Machine mentései, tartalmazhatják a FluxLocal mappa másolatait.
+- Aki használhatja a Mac-fiókját, láthatja a letöltéseit. Ha többen használják a Macet, mindenkinek adjon külön fiókot. A FileVault megvédi az adatokat, ha a Mac elvész.
+
+## 4. A böngészőbővítmény
 
 A videók megtalálásához és a letöltések átvételéhez a bővítménynek hozzá kell férnie a Chrome-ban vagy más, Chromium alapú böngészőben megnyitott oldalakhoz.
 
@@ -38,20 +55,36 @@ A videók megtalálásához és a letöltések átvételéhez a bővítménynek 
 - Átadja az Ön Macjén lévő appnak annak linkjét, nevét, méretét, forrásoldalának címét vagy tartalmát, amit le szeretne tölteni.
 - A bejelentkezést igénylő fájlokat a böngészővel tölteti le a meglévő munkamenetben. Nem olvas és nem tárol sütiket vagy jelszavakat.
 - Olyan beállításokat tárol, mint a gomb helye, valamint egy véletlen számot, amely a letöltések folytatásához kell.
+- E beállítások között vannak azoknak a webhelyeknek a nevei, ahol áthelyezte vagy elrejtette a gombot. A böngészőben maradnak, és a böngészőbővítmény eltávolításakor eltűnnek. Amit a megnyitott videókról feljegyez, a böngésző bezárásakor törlődik.
+- Amikor lejátszás közben ment videót, a böngészőbővítmény beolvassa az oldal által fogadott titkosítatlan kép- és hangadatokat, és átadja az appnak. Ezt csak a kiválasztott videónál teszi, és leáll, ha megállítja vagy bezárja az oldalt.
+
+Mire szolgálnak az engedélyek:
+
+- Hozzáférés minden webhelyhez és webes kéréshez: hogy bármely megnyitott oldalon felismerje a fájlokat és videókat. A címeket és a választípusokat nézi, és egy választ vagy az oldal lejátszójának adatait csak azért olvassa el, hogy megtalálja a videót és a minőségeit.
+- Letöltések: hogy szüneteltesse a böngésző letöltését, átadja az appnak, és visszaadja, ha az app nem tudja átvenni.
+- Natív üzenetküldés: hogy kommunikáljon a Macen lévő appal. Ez a kapcsolat nem használja a hálózatot.
+- Menük, tárhely, navigáció és időzítők: a helyi menü elemeihez, a beállításaihoz, az oldal változásának észleléséhez, és hogy percenként egyszer ellenőrizze, folytatható-e egy megszakadt letöltés.
+- Kérésfejlécek módosítása: hogy elküldje a forrásoldal címét azoknak a webhelyeknek, amelyek kérik. Ez csak a böngészőbővítmény saját kéréseit érinti.
 
 A bővítmény ezekből semmit sem küld a szerzőnek, nem használja hirdetéshez és nem adja el. Megfelel a Chrome Web Store felhasználói adatokra vonatkozó szabályzata korlátozott felhasználási követelményeinek. A(z) „Diagnosztika másolása” csak a bővítmény verzióját, az időt, a webhely nevét és a lejátszó állapotát teszi a vágólapra, teljes linkek nélkül. Ön dönti el, hogy megosztja-e.
 
-## 3. Webhelyek, ahonnan letölt
+A böngészőbővítmény privát ablakban nem működik, hacsak nem engedi a böngésző beállításaiban. Ott akkor sem vesz át letöltést.
+
+## 5. Webhelyek, ahonnan letölt
 
 - Az app közvetlenül csatlakozik a fájlt vagy videót tároló webhelyhez és annak tartalomkiszolgálóihoz. Ezek láthatják az IP-címét és néha a forrásoldal címét, ugyanúgy, mint amikor böngészőt használ. Más országokban is lehetnek, és a saját adatvédelmi szabályzatuk érvényes.
+- Műszaki adatokat is látnak, például az időpontot, a kért fájlt, a kapcsolatok számát és egy rövid szöveget, amely az appot vagy egy böngészőt nevez meg. Ha be van jelentkezve, a letöltést a fiókjához köthetik.
+- Ha egy fájlhoz több címet ad meg, vagy egy bővítmény vagy lista más kiszolgálókat nevez meg, az app azokhoz is csatlakozik.
 - Ha proxyt állít be, a szokásos fájlletöltések azon keresztül mennek. A videók, a letöltő, a fájllisták, a feliratkozások, a bővítmények, az SFTP és a BitTorrent nem használják.
+- Egyes címek https helyett http előtaggal kezdődnek. Az oda küldött adatok nincsenek titkosítva, ezért a hálózat üzemeltetője láthatja őket.
 
-## 4. BitTorrent
+## 6. BitTorrent
 
 - **BitTorrent esetén mások láthatják az IP-címét és azt, hogy mit tölt le.** Torrent vagy magnet link esetén az app csatlakozik annak trackereihez, az ugyanazt a tartalmat megosztókhoz és a nyilvános BitTorrent-hálózathoz (DHT), amelyhez a dht.transmissionbt.com címen keresztül kapcsolódik.
 - A privát torrentek nem használnak DHT-t. A legutóbbi DHT címek a FluxLocal mappában vannak. Ha bekapcsolja a további megosztást, a kész torrent feltöltése a választott arány eléréséig tart, legfeljebb 24 órán át vagy a kilépésig. Ha soha nem használ torrentet vagy magnet linket, ezek a kapcsolatok nem jönnek létre.
+- Senki nem vonhatja vissza, amit mások így láttak vagy megkaptak. Akikkel adatot cserél, bárhol lehetnek a világon, és semmilyen adatvédelmi tájékoztató nem köti őket.
 
-## 5. Szolgáltatások, amelyeket használni szeretne
+## 7. Szolgáltatások, amelyeket használni szeretne
 
 - Amikor egy linkből választ fájlokat, az app a GitHub, a Hugging Face, az Internet Archive, a Google Drive, a pixeldrain vagy a megadott kiszolgáló fájllistáját kéri le.
 - A szponzorált részek eltávolításakor a YouTube-videó azonosítójából képzett ujjlenyomat (SHA-256) első négy karaktere kerül a sponsor.ajay.app címre. Az app az Ön Macjén keresi ki a megfelelő videót.
@@ -59,28 +92,58 @@ A bővítmény ezekből semmit sem küld a szerzőnek, nem használja hirdetésh
 - Ha bekapcsolja a nyilvános trackerlistát, az naponta egyszer letöltődik a GitHub webhelyéről. A privát torrentek nem használják.
 - Ha bekapcsolja a verzióellenőrzést, az app naponta egyszer lekérdezi a legújabb verziószámot a GitHub webhelyéről.
 - A bővítmények az általuk megadott webhelyekhez csatlakozhatnak. Az app a bővítmény hozzáadása előtt megmutatja ezeket.
+- Ezek a szolgáltatások mind látják az IP-címét és a kérés időpontját. Az app nem küld mellé nevet, e-mail-címet vagy eszközszámot. Ha egy funkciót nem használ, az app nem lép kapcsolatba a szolgáltatásával.
 
-## 6. Telefon, parancssor és MI-asszisztensek
+## 8. Telefon, parancssor és MI-asszisztensek
 
 - Ezek alapértelmezés szerint ki vannak kapcsolva. A parancssor és az aria2 felület csak ezen a Macen működik. A telefonos oldalt az Ön Macje szolgáltatja a helyi hálózaton, más kiszolgáló nélkül.
 - A telefon kérései alá vannak írva, de nincsenek titkosítva, ezért az azonos hálózaton lévők láthatják a fájlneveket és a linkeket. A kulcsok a FluxLocal mappában vannak, és bármikor visszavonhatja az összes telefon hozzáférését.
+- A telefon böngészője elmenti a saját kulcsát, hogy ne kelljen újra beolvasni a kódot. Az eltávolításához törölje az oldal adatait a böngészőben. Ezt a funkciót csak megbízható hálózaton használja.
 - A csatlakoztatott MI-asszisztens láthatja a letöltési listát. Arra, hogy mit tesz vele, a szolgáltatója adatvédelmi szabályzata vonatkozik.
 
-## 7. Az Ön jogai
+## 9. Amit az app nem tesz
+
+- Nem mutat hirdetést, nem készít profilt, és nem követi Önt webhelyek vagy appok között. Nincs hirdetési azonosítója, és nem használ saját sütiket. Mivel semmit nem követ, nem kell reagálnia a „Do Not Track” vagy hasonló jelzésekre.
+- Nem küld a szerzőnek összeomlási jelentést vagy használati adatot. A macOS felajánlhatja, hogy az összeomlási jelentéseket elküldi az Apple cégnek. Ez a macOS beállítása.
+- Az adatait nem használják mesterséges intelligencia betanítására.
+- Nem használja a tartózkodási helyét, névjegyeit, fotóit, kameráját vagy mikrofonját.
+- Nem hoz döntéseket Önről.
+
+## 10. Hogyan védjük az adatait
+
+- Az app a lehető legkevesebbet küldi, és a legtöbb kapcsolat ki van kapcsolva, amíg nem használja a funkciót. Ellenőrzi a titkosított kapcsolatok tanúsítványát, és elutasítja azt az SFTP-kiszolgálót, amelynek megváltozott az azonossága.
+- A bővítmények elkülönítve futnak, nem férnek hozzá a fájljaihoz, beállításaihoz és bejelentkezéseihez. A telefonoknak és más programoknak kulcs kell, és nem törölhetnek feladatot, nem olvashatják a fájljait, és nem módosíthatnak beállítást.
+- Egyetlen szoftver sem teljesen biztonságos. Tartsa naprakészen a macOS rendszert, a böngészőt és az appot. A projektben lévő SECURITY.md elmagyarázza, hogyan jelenthet bizalmasan biztonsági hibát.
+- Mivel a szerzőnek nincsenek adatai Önről, egy nála történt betörés nem fedhetné fel a letöltéseit. Ha egy Ön által használt webhelyen adatszivárgás történik, annak a webhelynek kell értesítenie Önt.
+
+## 11. Az Ön jogai
 
 - Az adatvédelmi törvények jogokat adnak a személyes adataival kapcsolatban, például megtekintheti, helyesbítheti, törölheti és áthelyezheti őket, vagy tiltakozhat a felhasználásuk vagy eladásuk ellen. Ilyen a GDPR az Európai Unióban és az Egyesült Királyságban, a CCPA Kaliforniában, az LGPD Brazíliában, a PIPL Kínában, az APPI Japánban, a PIPA Dél-Koreában és a DPDP törvény Indiában.
 - A szerzőnek nincs adata Önről, és nem hoz Önről automatizált döntéseket. Mindent saját maga megnézhet, módosíthat, másolhat és törölhet a saját Macjén, anélkül hogy bárkit megkérdezne. Gyermekektől sem gyűjt adatot.
 - Az Ön által használt webhely vagy szolgáltatás által tárolt adatokkal kapcsolatban forduljon az adott webhelyhez vagy szolgáltatáshoz. A lakóhelye szerinti adatvédelmi hatóságnál is panaszt tehet.
+- Európai Unió, Európai Gazdasági Térség, Svájc és Egyesült Királyság: a szerző az appon keresztül nem kezeli a személyes adatait, ezért a szerző oldalán nincs megnevezendő jogalap, megőrzési idő vagy más országba történő továbbítás.
+- Kalifornia és más amerikai államok: a szerző nem adja el a személyes adatait, és nem osztja meg őket hirdetési célra, és a múltban sem tette. Senkit nem ér hátrány azért, mert élt egy adatvédelmi jogával.
+- Kína szárazföldi része: a szerző nem kezeli a személyes adatait, és nem küldi őket külföldre. Ha más országban lévő webhelyről tölt le, a Mac közvetlenül ahhoz csatlakozik, mert Ön ezt kérte.
+- Más országok: sok más helyen is van ilyen törvény, például Kanadában, Ausztráliában, a Dél-afrikai Köztársaságban, Törökországban, Thaiföldön, Vietnámban és Indonéziában. A válasz mindenhol ugyanaz: a szerzőnek nincsenek adatai Önről.
 
-## 8. Adatainak törlése
+## 12. Gyermekek
+
+Az app nem gyermekeknek szól, és a szerző senkitől nem gyűjt semmit, életkortól függetlenül. Szülőnek vagy gondviselőnek kell eldöntenie, hogy egy gyermek használhatja-e. Az appon át elért webhelyeknek saját korhatáraik lehetnek, és adatot gyűjthetnek.
+
+## 13. Adatainak törlése
 
 1. Távolítsa el a mentett fiókokat itt: Beállítások → Webhely-bejelentkezések. A kulcskarikán lévő jelszavaik is törlődnek.
 2. Távolítsa el a bővítményt a böngésző bővítményoldalán.
 3. Lépjen ki az appból és törölje, majd törölje a FluxLocal mappát.
+4. Ha minden nyomot el szeretne távolítani, törölje a local.flux.macdownload.plist fájlt is a Library/Preferences mappából, valamint a local.flux.bridge.json fájlt minden böngésző NativeMessagingHosts mappájából.
 
 A letöltött fájlokat ez nem érinti.
 
-## 9. GitHub és változások
+Bármikor törölhet csak egy részt is: egyes feladatokat a listából, valamint a feliratkozásokat, webhelyszabályokat, statisztikát és bővítményeket a saját oldalukon. A feladat törlése nem törli azt a biztonsági mentéseiből vagy a webhelyről.
+
+## 14. GitHub és változások
 
 - Ha az appot a GitHub webhelyéről tölti le, vagy ott ír a projektnek, a GitHub adatvédelmi szabályzata érvényes. Amit ott közzétesz, nyilvános, ezért ne adjon meg privát linkeket és jelszavakat.
+- A GitHub megmutatja a szerzőnek, hányszor töltöttek le egy fájlt, de azt nem, hogy ki. Ha ír a projektnek, a szerző látja a GitHub-nevét és az üzenetét, és csak válaszadásra és az app javítására használja. A bejegyzéseit a GitHub oldalán szerkesztheti vagy törölheti.
+- A projektoldal képei és gombjai a GitHub saját kiszolgálóin keresztül töltődnek be.
 - Ha ez a tájékoztató lényegesen megváltozik, az app új verziója kéri, hogy olvassa el újra. Ha egy fordítás eltér az angol szövegtől, az angol szöveg érvényes, kivéve, ha a lakóhelyén érvényes jog másként rendelkezik.

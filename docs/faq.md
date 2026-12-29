@@ -86,4 +86,10 @@ It contains your settings, categories, site rules and subscriptions, but no pass
 
 ### Uninstall
 
-Remove Mac Download Manager on Chrome's extensions page, quit Mac Download Manager and delete it from Applications. To remove the downloads list and settings too, delete the Library/Application Support/FluxLocal folder.
+1. If you saved site logins, delete them first under Options → Site logins. That removes their passwords from the keychain.
+2. Remove Mac Download Manager on Chrome's extensions page.
+3. Quit Mac Download Manager and delete it from Applications.
+4. To remove the downloads list and settings too, delete the folder `Library/Application Support/FluxLocal` in your home folder.
+5. To remove every trace, also delete `local.flux.macdownload.plist` in `Library/Preferences` and `local.flux.bridge.json` in the `NativeMessagingHosts` folder of each browser. For Chrome, that folder is in `Library/Application Support/Google/Chrome`.
+
+The files you downloaded stay where they are.

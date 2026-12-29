@@ -20,7 +20,7 @@ function send(msg,s=sender){
  return new Promise(resolve=>{for(const f of listeners){if(f(msg,s,resolve)===true)return}resolve(undefined)})
 }
 ;(async()=>{
- const hls='https://hv-h.phncdn.com/hls/c6251/videos/202605/19/49397695/720P_4000K_49397695.mp4/index-v1-a1.m3u8?h=x&e=1&f=1'
+ const hls='https://hv-h.phncdn.com/hls/demo/videos/000000/00/1/720P_4000K_1.mp4/index-v1-a1.m3u8?h=x&e=1&f=1'
  session.v7=[{frameId:0,url:hls,kind:'HLS'}]
  assert.equal(await send({video:true,url:hls,kind:'HLS'}),true)
  let p=posted.at(-1)

@@ -1,0 +1,15 @@
+name: Suggest an idea / 提出建议
+description: A feature, a translation fix or another improvement / 新功能、译文修正或其他改进
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What you want to do / 你想做什么
+      description: Describe the situation, not only the solution / 请说明使用场景，不只是做法
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea / 你的想法
+      description: For a translation, give the language, the current text and your text / 译文请写明语言、现在的文字和建议的文字

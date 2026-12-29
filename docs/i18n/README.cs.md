@@ -6,15 +6,33 @@
 
 **Bezplatný správce stahování pro Mac.**<br>Ukládejte videa z webu ve zvolené kvalitě a navazujte ve velkých stahováních tam, kde skončila.
 
+<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="../images/buttons/download-cs.webp" height="60" alt="Stáhnout pro Mac"></a>
+
 [![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[Co s ním můžete dělat](#use) · [Instalace Mac Download Manager](#install) · [Funkce](#features) · [Omezení](#limits) · [Dokumentace](#documentation)
+<details>
+<summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
+
+<br>
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Polski](README.pl.md) · **Čeština** · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
+
+</details>
 
 <img src="../images/demo-video-en.gif" width="900" alt="Uložte si video, na které se díváte">
 
 <sub>Nahráno v aplikaci s ukázkovým filmem. Samotné stahování je zrychlené.</sub>
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><img src="../images/number-connections.svg" height="48" alt="32"><br>připojení pro jeden soubor</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-accounts.svg" height="48" alt="0"><br>účtů, reklam a sledování</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-languages.svg" height="48" alt="32"><br>jazyků</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-price.svg" height="48" alt="0"><br><b>Zdarma</b><br>pro nekomerční použití</td>
+</tr>
+</table>
+
+[Co s ním můžete dělat](#use) · [Instalace Mac Download Manager](#install) · [Funkce](#features) · [Omezení](#limits) · [Časté otázky](#faq) · [Dokumentace](#documentation)
 
 </div>
 
@@ -44,6 +62,25 @@ Vypadla Wi-Fi nebo se Mac uspal? Aplikace sama pokračuje. Můžete také stahov
 - **Nechte si jen zvuk nebo jednu scénu.** Uloží M4A nebo MP3, vystřihne úseky a vytvoří titulky z řeči.
 - **Vybírejte soubory z GitHubu, Hugging Face nebo Google Drive.** Vložte odkaz a zaškrtněte ty, které chcete.
 - **Použijte telefon nebo asistenta AI.** Oba mohou přidávat stahování.
+
+<a id="look"></a>
+
+## Podívejte se, jak vypadá
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="../images/progress-en.webp" alt=""><br><b>Všechna připojení na očích</b>, i s rychlostí a zbývajícím časem</td>
+<td width="50%" valign="top"><img src="../images/video-en.webp" alt=""><br><b>Vyberte kvalitu</b> přímo na videu</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../images/pick-en.webp" alt=""><br><b>Stáhněte jen soubory, které potřebujete</b>, z GitHub, Hugging Face a dalších</td>
+<td width="50%" valign="top"><img src="../images/feeds-en.webp" alt=""><br><b>Sledujte podcasty a kanály</b> a nové díly dostanete automaticky</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../images/phone-en.webp" alt=""><br><b>Posílejte odkazy z telefonu</b> přes vlastní Wi-Fi</td>
+<td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Podívejte se, co jste stáhli</b>, údaje jsou jen na vašem Macu</td>
+</tr>
+</table>
 
 <a id="install"></a>
 
@@ -103,6 +140,45 @@ Podle kroků ve Mac Download Manager připojte Chrome:
 - Obsah chráněný DRM, například Netflix a Spotify, není podporován. Aplikace neobchází platby, přihlášení ani ověření člověka.
 - Weby se často mění, takže nebudou fungovat všechny. Aplikace byla zatím vyzkoušena na jednom Macu a překlady nezkontrolovali rodilí mluvčí.
 
+<a id="faq"></a>
+
+## Časté otázky
+
+<details>
+<summary><b>Je opravdu zdarma?</b></summary>
+
+Ano, pro nekomerční použití. Není tu zkušební doba, aktivační kód ani účet.
+
+</details>
+
+<details>
+<summary><b>Proč mě macOS varuje?</b></summary>
+
+Aplikace není ověřena společností Apple, protože to vyžaduje placený vývojářský účet. Zdrojový kód je veřejný a každá verze má kontrolní součet.
+
+</details>
+
+<details>
+<summary><b>Funguje s každým webem?</b></summary>
+
+Ne. Weby se často mění a chráněný obsah, jako je ten z Netflix a Spotify, není podporován.
+
+</details>
+
+<details>
+<summary><b>Můžu stáhnout jakékoli video?</b></summary>
+
+Ne. Ukládejte jen to, co je vaše, k čemu máte svolení nebo co dovoluje zákon. Platí i podmínky webu.
+
+</details>
+
+<details>
+<summary><b>Jak ji odstraním?</b></summary>
+
+Odeberte rozšíření, smažte aplikaci a potom složku Library/Application Support/FluxLocal.
+
+</details>
+
 <a id="documentation"></a>
 
 ## Dokumentace
@@ -113,6 +189,8 @@ Podrobné návody jsou v angličtině a čínštině:
 - [Command line, AI assistants and phone](../automation.md)
 - [Plug-ins](../plugins.md)
 - [Development](../development.md)
+- [Contributing](../../CONTRIBUTING.md)
+- [Security](../../SECURITY.md)
 
 <a id="license"></a>
 

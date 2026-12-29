@@ -6,15 +6,33 @@
 
 **Un gestionnaire de téléchargement gratuit pour Mac.**<br>Enregistrez les vidéos du web dans la qualité de votre choix et reprenez les gros téléchargements là où ils se sont arrêtés.
 
+<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="../images/buttons/download-fr.webp" height="60" alt="Télécharger pour Mac"></a>
+
 [![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[Ce que vous pouvez faire](#use) · [Installer Mac Download Manager](#install) · [Fonctions](#features) · [Limites](#limits) · [Documentation](#documentation)
+<details>
+<summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
+
+<br>
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
+
+</details>
 
 <img src="../images/demo-video-en.gif" width="900" alt="Enregistrez la vidéo que vous regardez">
 
 <sub>Enregistré dans l’app avec un film de démonstration. Le téléchargement est accéléré.</sub>
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><img src="../images/number-connections.svg" height="48" alt="32"><br>connexions pour un seul fichier</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-accounts.svg" height="48" alt="0"><br>compte, publicité ou traceur</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-languages.svg" height="48" alt="32"><br>langues</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-price.svg" height="48" alt="0"><br><b>Gratuit</b><br>pour un usage non commercial</td>
+</tr>
+</table>
+
+[Ce que vous pouvez faire](#use) · [Installer Mac Download Manager](#install) · [Fonctions](#features) · [Limites](#limits) · [Questions fréquentes](#faq) · [Documentation](#documentation)
 
 </div>
 
@@ -44,6 +62,25 @@ Le Wi-Fi a coupé ou le Mac s’est mis en veille ? L’app continue toute seule
 - **Gardez seulement le son, ou une scène.** Enregistre en M4A ou MP3, découpe des extraits et crée des sous-titres à partir de la voix.
 - **Choisissez des fichiers sur GitHub, Hugging Face ou Google Drive.** Collez le lien et cochez ceux que vous voulez.
 - **Utilisez votre téléphone ou un assistant IA.** Les deux peuvent ajouter des téléchargements.
+
+<a id="look"></a>
+
+## Voir l'app en images
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="../images/progress-en.webp" alt=""><br><b>Toutes les connexions visibles</b>, avec la vitesse et le temps restant</td>
+<td width="50%" valign="top"><img src="../images/video-en.webp" alt=""><br><b>Choisissez la qualité</b> directement sur la vidéo</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../images/pick-en.webp" alt=""><br><b>Prenez seulement les fichiers voulus</b> sur GitHub, Hugging Face et d'autres</td>
+<td width="50%" valign="top"><img src="../images/feeds-en.webp" alt=""><br><b>Suivez des podcasts et des chaînes</b> et recevez les nouveaux épisodes sans rien faire</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../images/phone-en.webp" alt=""><br><b>Envoyez des liens depuis le téléphone</b> sur votre propre réseau Wi-Fi</td>
+<td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Voyez ce que vous avez téléchargé</b>, avec des données qui restent sur votre Mac</td>
+</tr>
+</table>
 
 <a id="install"></a>
 
@@ -103,6 +140,45 @@ Suivez les étapes dans Mac Download Manager pour connecter Chrome :
 - Les contenus protégés par DRM, comme Netflix et Spotify, ne sont pas pris en charge. L’app ne contourne ni paiement, ni connexion, ni vérification humaine.
 - Les sites changent souvent et tous ne fonctionneront pas. L’app n’a été testée que sur un seul Mac, et les traductions n’ont pas été relues par des locuteurs natifs.
 
+<a id="faq"></a>
+
+## Questions fréquentes
+
+<details>
+<summary><b>C'est vraiment gratuit ?</b></summary>
+
+Oui, pour un usage non commercial. Il n'y a ni période d'essai, ni code d'activation, ni compte.
+
+</details>
+
+<details>
+<summary><b>Pourquoi macOS m'avertit-il ?</b></summary>
+
+L'app n'est pas notariée par Apple, ce qui exige un compte de développeur payant. Le code source est public et chaque version a sa somme de contrôle.
+
+</details>
+
+<details>
+<summary><b>Est-ce que tous les sites fonctionnent ?</b></summary>
+
+Non. Les sites changent souvent, et les contenus protégés comme ceux de Netflix et Spotify ne sont pas pris en charge.
+
+</details>
+
+<details>
+<summary><b>Puis-je télécharger n'importe quelle vidéo ?</b></summary>
+
+Non. N'enregistrez que ce qui vous appartient, ce que vous avez l'autorisation d'enregistrer ou ce que la loi permet. Les conditions du site s'appliquent aussi.
+
+</details>
+
+<details>
+<summary><b>Comment la supprimer ?</b></summary>
+
+Retirez l'extension, supprimez l'app, puis le dossier Library/Application Support/FluxLocal.
+
+</details>
+
 <a id="documentation"></a>
 
 ## Documentation
@@ -113,6 +189,8 @@ Les guides détaillés sont en anglais et en chinois :
 - [Command line, AI assistants and phone](../automation.md)
 - [Plug-ins](../plugins.md)
 - [Development](../development.md)
+- [Contributing](../../CONTRIBUTING.md)
+- [Security](../../SECURITY.md)
 
 <a id="license"></a>
 

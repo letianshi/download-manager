@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Platí od: 2026-12-30
+Platí od: 2026-12-31
 
 ## Ve zkratce
 
@@ -19,9 +19,18 @@ Platí od: 2026-12-30
 
 Tyto zásady se vztahují na Mac Download Manager („aplikace“) a jeho rozšíření pro prohlížeč.
 
-## 1. Co zůstává na vašem Macu
+## 1. Kdo odpovídá za vaše data
+
+- Aplikace běží na vašem Macu a pod vaší kontrolou. Autor nikdy nedostane data, se kterými pracuje, a nemůže je vidět, změnit ani nikomu předat. Kdyby o ně požádal úřad nebo firma, nebylo by co předat.
+- Vy rozhodujete, co se uloží, na jak dlouho a kdo to dostane. Pokud aplikaci používáte jen pro sebe nebo svou domácnost, zákony o ochraně údajů vám obvykle neukládají povinnosti. Pokud ji používá organizace, odpovídá za osobní údaje, které s ní zpracovává.
+- Weby a služby, ke kterým se přes aplikaci dostanete, odpovídají za data, která dostanou. Které to jsou, uvádějí oddíly 5 až 8.
+- Tyto zásady se nevztahují na verze aplikace upravené jinými, na doplňky vytvořené jinými ani na váš prohlížeč a macOS.
+
+## 2. Co zůstává na vašem Macu
 
 - Stažené soubory, odkazy, adresy zdrojových stránek, nastavení, nedokončené soubory, odběry, doplňky a identity serverů SFTP. Zůstávají ve složce Library/Application Support/FluxLocal, dokud je nesmažete.
+- Účel: aplikace tento seznam potřebuje, aby zobrazila vaše stahování, pokračovala v nich po přerušení, nestahovala totéž dvakrát a plnila vaše pravidla a plány.
+- Technické údaje o každé úloze, například které části už dorazily a co odpověděl server. Mohou obsahovat celý odkaz. Smažou se, když smažete úlohu.
 - Účty uložené v Možnosti → Přihlášení k webům. Hesla jsou v klíčence macOS a používají se jen pro weby, které jste vybrali. Uživatelské jméno a heslo zadané pro jedno stahování zůstávají jen v paměti, dokud aplikaci neukončíte.
 - Uložená hesla k archivům. Tento soubor může číst jen váš účet na Macu, není však zašifrovaný.
 - Statistiky: kolik se každý den dokončilo z každého webu, nejvýše za 400 dní. Můžete je vymazat na jejich stránce.
@@ -29,8 +38,16 @@ Tyto zásady se vztahují na Mac Download Manager („aplikace“) a jeho rozš�
 - Zálohy nastavení, které se ukládají jen tam, kam určíte. Obsahují vaše odběry, pravidla webů a složky, proto s nimi zacházejte jako se soukromými.
 - Schránka se čte, jen když zapnete „Sledovat odkazy ke stažení ve schránce“.
 - Pokud vyberete zkratku, která se má spustit po každém stažení, předá se jí dokončený soubor.
+- Když soubor převádíte nebo stříháte, aplikace vytvoří dočasné soubory a potom je smaže. Pokud je přerušena, odstraní je později macOS.
 
-## 2. Rozšíření pro prohlížeč
+## 3. Co si ukládá macOS a váš prohlížeč
+
+- macOS uchovává pro aplikaci malý soubor nastavení s jejím jazykem a polohou oken. Pokud zapnete oznámení, zobrazí macOS názvy dokončených souborů v Oznamovacím centru. Pokud aplikaci povolíte otevírání při přihlášení, macOS si to zapamatuje.
+- Aby se rozšíření mohlo s aplikací spojit, vloží aplikace do složky nastavení každého podporovaného prohlížeče malý soubor s názvem local.flux.bridge.json. Je v něm jen to, kde se aplikace nachází a které rozšíření ji smí používat.
+- Prohlížeč si vede vlastní historii a seznam stahování, které aplikace nemaže. Vaše zálohy, například pomocí Time Machine, mohou obsahovat kopie složky FluxLocal.
+- Každý, kdo může používat váš účet na Macu, vidí vaše stahování. Pokud Mac používá víc lidí, dejte každému vlastní účet. FileVault chrání data, když se Mac ztratí.
+
+## 4. Rozšíření prohlížeče
 
 Aby rozšíření našlo videa a převzalo stahování, potřebuje přístup ke stránkám, které otevíráte v Chromu nebo jiném prohlížeči založeném na Chromium.
 
@@ -38,20 +55,36 @@ Aby rozšíření našlo videa a převzalo stahování, potřebuje přístup ke 
 - Předává aplikaci na vašem Macu odkaz, název, velikost, adresu zdrojové stránky nebo obsah toho, co se rozhodnete stáhnout.
 - Soubory, které vyžadují přihlášení, nechá stáhnout prohlížeč s vaší stávající relací. Nečte ani neukládá soubory cookie ani hesla.
 - Ukládá nastavení, například polohu tlačítka, a náhodné číslo, které slouží k obnovení stahování.
+- Tato nastavení zahrnují názvy webů, na kterých jste tlačítko přesunuli nebo skryli. Zůstávají v prohlížeči a zmizí, když rozšíření odstraníte. Co si poznamená o otevřených videích, se smaže po zavření prohlížeče.
+- Když ukládáte video během přehrávání, čte rozšíření nešifrovaná obrazová a zvuková data, která stránka přijímá, a předává je aplikaci. Dělá to jen u videa, které jste vybrali, a skončí, když ukládání zastavíte nebo stránku zavřete.
+
+K čemu slouží jednotlivá oprávnění:
+
+- Přístup ke všem webům a webovým požadavkům: k rozpoznání souborů a videí na kterékoli stránce, kterou otevřete. Rozšíření se dívá na adresy a typy odpovědí a odpověď nebo data přehrávače na stránce čte jen proto, aby našlo video a jeho kvality.
+- Stahování: k pozastavení stahování v prohlížeči, jeho předání aplikaci a vrácení, pokud ho aplikace nemůže převzít.
+- Nativní zprávy: ke komunikaci s aplikací na vašem Macu. Toto spojení nepoužívá síť.
+- Nabídky, úložiště, navigace a budíky: pro položky v místní nabídce, pro vaše nastavení, ke zjištění, že se stránka změnila, a ke kontrole jednou za minutu, zda může přerušené stahování pokračovat.
+- Změna hlaviček požadavků: k odeslání adresy zdrojové stránky webům, které ji vyžadují. Týká se to jen požadavků, které posílá samo rozšíření.
 
 Rozšíření nic z toho neposílá autorovi, nepoužívá k reklamě ani neprodává. Dodržuje požadavky na omezené použití ze zásad Chrome Web Store pro uživatelská data. „Kopírovat diagnostiku“ pouze vloží do schránky verzi rozšíření, čas, název webu a stav přehrávače, bez úplných odkazů. O jejich sdílení rozhodujete vy.
 
-## 3. Weby, ze kterých stahujete
+V anonymních oknech rozšíření nefunguje, pokud to nepovolíte v nastavení prohlížeče. Ani potom tam nepřebírá stahování.
+
+## 5. Weby, ze kterých stahujete
 
 - Aplikace se připojuje přímo k webu, kde je soubor nebo video, a k jeho serverům s obsahem. Ty mohou vidět vaši adresu IP a někdy adresu zdrojové stránky, stejně jako při použití prohlížeče. Mohou být v jiných zemích a platí jejich vlastní zásady ochrany soukromí.
+- Vidí také technické údaje, jako je čas, požadovaný soubor, počet připojení a krátký text s názvem aplikace nebo prohlížeče. Pokud jste přihlášeni, mohou stahování spojit s vaším účtem.
+- Pokud pro jeden soubor zadáte víc adres nebo doplněk či seznam uvede další servery, aplikace se připojí i k nim.
 - Pokud nastavíte proxy, běžné stahování souborů jde přes ni. Videa, stahovač webů, seznamy souborů, odběry, doplňky, SFTP a BitTorrent ji nepoužívají.
+- Některé adresy začínají http místo https. Data, která se tam posílají, nejsou šifrovaná, takže je provozovatel vaší sítě může vidět.
 
-## 4. BitTorrent
+## 6. BitTorrent
 
 - **U BitTorrentu mohou ostatní vidět vaši adresu IP a to, co stahujete.** U torrentu nebo odkazu magnet se aplikace připojuje k jeho trackerům, k lidem, kteří sdílejí stejný obsah, a k veřejné síti BitTorrent (DHT), do které vstupuje přes dht.transmissionbt.com.
 - Soukromé torrenty DHT nepoužívají. Poslední adresy DHT jsou ve složce FluxLocal. Pokud zapnete další sdílení, dokončený torrent se odesílá, dokud nedosáhne zvoleného poměru, nejdéle 24 hodin nebo do ukončení aplikace. Pokud torrenty ani odkazy magnet nikdy nepoužijete, žádné z těchto připojení nevznikne.
+- Nikdo nemůže vzít zpět to, co jiní takto viděli nebo dostali. Lidé, se kterými si vyměňujete data, mohou být kdekoli na světě a žádné zásady ochrany soukromí je nezavazují.
 
-## 5. Služby, které se rozhodnete používat
+## 7. Služby, které se rozhodnete používat
 
 - Při výběru souborů z odkazu se seznam souborů vyžádá od služby GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain nebo ze serveru, který jste zadali.
 - Při odstranění sponzorovaných částí se první čtyři znaky otisku (SHA-256) identifikátoru videa na YouTube odešlou na sponsor.ajay.app. Vaše video aplikace dohledá na vašem Macu.
@@ -59,28 +92,58 @@ Rozšíření nic z toho neposílá autorovi, nepoužívá k reklamě ani neprod
 - Pokud zapnete veřejný seznam trackerů, stahuje se jednou denně z GitHubu. Soukromé torrenty ho nepoužívají.
 - Pokud zapnete kontrolu verze, aplikace se jednou denně zeptá GitHubu na číslo nejnovější verze.
 - Doplňky se mohou připojovat k webům, které uvádějí. Aplikace tyto weby ukáže, než doplněk přidáte.
+- Každá z těchto služeb vidí vaši IP adresu a čas požadavku. Aplikace k němu nepřikládá jméno, e-mailovou adresu ani číslo zařízení. Pokud funkci nepoužíváte, její služba se nekontaktuje.
 
-## 6. Telefon, příkazový řádek a asistenti AI
+## 8. Telefon, příkazový řádek a asistenti AI
 
 - Vše je ve výchozím stavu vypnuté. Příkazový řádek a rozhraní aria2 fungují jen na tomto Macu. Stránku pro telefon poskytuje do místní sítě váš Mac, ne jiný server.
 - Požadavky z telefonu jsou podepsané, ale nešifrované, takže ostatní ve stejné síti mohou vidět názvy souborů a odkazy. Klíče jsou ve složce FluxLocal a přístup všech telefonů můžete kdykoli zrušit.
+- Prohlížeč telefonu si ukládá svůj klíč, abyste kód nemuseli skenovat znovu. Odstraníte ho vymazáním dat této stránky v prohlížeči. Funkci používejte jen v sítích, kterým důvěřujete.
 - Asistent AI, kterého připojíte, vidí váš seznam stahování. Na to, co s ním udělá, se vztahují zásady ochrany soukromí jeho poskytovatele.
 
-## 7. Vaše práva
+## 9. Co aplikace nedělá
+
+- Nezobrazuje reklamy, nevytváří profily a nesleduje vás mezi weby ani aplikacemi. Nemá reklamní identifikátor a nepoužívá vlastní soubory cookie. Protože se nic nesleduje, nemusí reagovat na „Do Not Track“ ani podobné signály.
+- Neposílá autorovi hlášení o pádech ani údaje o používání. macOS vám může nabídnout odeslání hlášení o pádech společnosti Apple. To je nastavení macOS.
+- Vaše data se nepoužívají k trénování umělé inteligence.
+- Nepoužívá vaši polohu, kontakty, fotografie, kameru ani mikrofon.
+- Nedělá o vás žádná rozhodnutí.
+
+## 10. Jak jsou vaše data chráněna
+
+- Aplikace posílá co nejméně a většina připojení je vypnutá, dokud danou funkci nepoužijete. Kontroluje certifikáty šifrovaných připojení a odmítne server SFTP, jehož totožnost se změnila.
+- Doplňky běží odděleně, bez přístupu k vašim souborům, nastavení a přihlášením. Telefony a jiné programy potřebují klíč a nemohou mazat úlohy, číst vaše soubory ani měnit nastavení.
+- Žádný software není úplně bezpečný. Udržujte macOS, prohlížeč i aplikaci aktuální. SECURITY.md v projektu vysvětluje, jak bezpečnostní problém nahlásit soukromě.
+- Protože autor o vás nemá žádná data, průnik k němu by nemohl odhalit vaše stahování. Pokud dojde k úniku dat na webu, který jste použili, měl by vás informovat tento web.
+
+## 11. Vaše práva
 
 - Zákony o ochraně soukromí vám dávají práva k osobním údajům, například je vidět, opravit, smazat a přenést nebo vznést námitku proti jejich použití či prodeji. Příkladem jsou GDPR v Evropské unii a Spojeném království, CCPA v Kalifornii, LGPD v Brazílii, PIPL v Číně, APPI v Japonsku, PIPA v Jižní Koreji a zákon DPDP v Indii.
 - Autor o vás nemá žádná data a nečiní o vás automatizovaná rozhodnutí. Vše si můžete na svém Macu sami prohlédnout, změnit, zkopírovat a smazat, aniž byste někoho žádali. Neshromažďují se ani data dětí.
 - Ohledně dat, která má web nebo služba, kterou jste použili, se obraťte na tento web nebo službu. Můžete si také stěžovat u úřadu pro ochranu osobních údajů v místě, kde žijete.
+- Evropská unie, Evropský hospodářský prostor, Švýcarsko a Spojené království: autor prostřednictvím aplikace nezpracovává vaše osobní údaje, takže na jeho straně není žádný právní základ, doba uchování ani předání do jiné země, které by bylo třeba uvést.
+- Kalifornie a další státy USA: autor neprodává vaše osobní údaje ani je nesdílí pro reklamu a nedělal to ani v minulosti. S nikým se nezachází hůř proto, že uplatnil právo na soukromí.
+- Pevninská Čína: autor nezpracovává vaše osobní údaje a neposílá je do zahraničí. Když stahujete z webu v jiné zemi, váš Mac se k němu připojí přímo, protože jste o to požádali.
+- Další země: takové zákony má mnoho dalších zemí, například Kanada, Austrálie, Jihoafrická republika, Turecko, Thajsko, Vietnam a Indonésie. Odpověď je všude stejná: autor o vás nemá žádná data.
 
-## 8. Smazání vašich dat
+## 12. Děti
+
+Aplikace není určena dětem a autor od nikoho nic nesbírá bez ohledu na věk. O tom, zda ji dítě smí používat, má rozhodnout rodič nebo opatrovník. Weby, ke kterým se dítě přes aplikaci dostane, mohou mít vlastní věkové hranice a sbírat data.
+
+## 13. Smazání vašich dat
 
 1. Odeberte uložené účty v Možnosti → Přihlášení k webům. Jejich hesla v klíčence se smažou s nimi.
 2. Odeberte rozšíření na stránce rozšíření v prohlížeči.
 3. Ukončete a smažte aplikaci a potom smažte složku FluxLocal.
+4. Chcete-li odstranit všechny stopy, smažte také local.flux.macdownload.plist v Library/Preferences a local.flux.bridge.json ve složce NativeMessagingHosts každého prohlížeče.
 
 Stažených souborů se to netýká.
 
-## 9. GitHub a změny
+Kdykoli můžete smazat i jen část: jednotlivé úlohy v seznamu a odběry, pravidla webů, statistiky a doplňky na jejich stránkách. Smazáním úlohy se neodstraní z vašich záloh ani z webu.
+
+## 14. GitHub a změny
 
 - Pokud aplikaci stahujete z GitHubu nebo tam projektu píšete, platí zásady ochrany soukromí GitHubu. Co tam zveřejníte, je veřejné, proto neuvádějte soukromé odkazy ani hesla.
+- GitHub ukazuje autorovi, kolikrát byl každý soubor stažen, ale ne kým. Pokud do projektu napíšete, autor uvidí vaše jméno na GitHub a váš text a použije je jen k odpovědi a zlepšení aplikace. Své příspěvky můžete na GitHub upravit nebo smazat.
+- Obrázky a tlačítka na stránce projektu se načítají přes servery GitHub.
 - Pokud se tyto zásady podstatně změní, nová verze aplikace vás požádá, abyste si je znovu přečetli. Pokud se překlad liší od anglického znění, platí anglické znění, pokud právo v místě, kde žijete, nestanoví jinak.

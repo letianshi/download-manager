@@ -6,15 +6,33 @@
 
 **โปรแกรมจัดการดาวน์โหลดฟรีสำหรับ Mac**<br>บันทึกวิดีโอจากเว็บด้วยความคมชัดที่คุณเลือก และดาวน์โหลดไฟล์ใหญ่ต่อจากจุดที่ค้างไว้
 
+<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="../images/buttons/download-th.webp" height="60" alt="ดาวน์โหลดสำหรับ Mac"></a>
+
 [![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[ใช้ทำอะไรได้บ้าง](#use) · [ติดตั้ง Mac Download Manager](#install) · [คุณสมบัติ](#features) · [ข้อจำกัด](#limits) · [เอกสาร](#documentation)
+<details>
+<summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
+
+<br>
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · **ไทย** · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
+
+</details>
 
 <img src="../images/demo-video-en.gif" width="900" alt="บันทึกวิดีโอที่กำลังดู">
 
 <sub>บันทึกในแอปด้วยภาพยนตร์ตัวอย่าง ช่วงดาวน์โหลดเร่งความเร็วไว้</sub>
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><img src="../images/number-connections.svg" height="48" alt="32"><br>การเชื่อมต่อต่อหนึ่งไฟล์</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-accounts.svg" height="48" alt="0"><br>บัญชี โฆษณา และตัวติดตาม</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-languages.svg" height="48" alt="32"><br>ภาษา</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-price.svg" height="48" alt="0"><br><b>ฟรี</b><br>สำหรับการใช้ที่ไม่ใช่เชิงพาณิชย์</td>
+</tr>
+</table>
+
+[ใช้ทำอะไรได้บ้าง](#use) · [ติดตั้ง Mac Download Manager](#install) · [คุณสมบัติ](#features) · [ข้อจำกัด](#limits) · [คำถามที่พบบ่อย](#faq) · [เอกสาร](#documentation)
 
 </div>
 
@@ -44,6 +62,25 @@ Wi-Fi หลุดหรือ Mac หลับไป แอปจะทำต�
 - **เก็บเฉพาะเสียงหรือฉากเดียว** บันทึกเป็น M4A หรือ MP3 ตัดคลิป และสร้างคำบรรยายจากเสียงพูด
 - **เลือกไฟล์จาก GitHub, Hugging Face หรือ Google Drive** วางลิงก์แล้วเลือกไฟล์ที่ต้องการ
 - **ใช้โทรศัพท์หรือผู้ช่วย AI** เพิ่มรายการดาวน์โหลดได้ทั้งสองทาง
+
+<a id="look"></a>
+
+## ดูหน้าตาแอป
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="../images/progress-en.webp" alt=""><br><b>เห็นทุกการเชื่อมต่อ</b> พร้อมความเร็วและเวลาที่เหลือ</td>
+<td width="50%" valign="top"><img src="../images/video-en.webp" alt=""><br><b>เลือกคุณภาพ</b> ได้บนวิดีโอเลย</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../images/pick-en.webp" alt=""><br><b>เอาเฉพาะไฟล์ที่ต้องการ</b> จาก GitHub, Hugging Face และอื่น ๆ</td>
+<td width="50%" valign="top"><img src="../images/feeds-en.webp" alt=""><br><b>ติดตามพอดแคสต์และช่อง</b> ตอนใหม่จะมาเองอัตโนมัติ</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../images/phone-en.webp" alt=""><br><b>ส่งลิงก์จากโทรศัพท์</b> ผ่าน Wi-Fi ของคุณเอง</td>
+<td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>ดูว่าดาวน์โหลดอะไรไปบ้าง</b> ข้อมูลอยู่บน Mac ของคุณเท่านั้น</td>
+</tr>
+</table>
 
 <a id="install"></a>
 
@@ -103,6 +140,45 @@ curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh
 - ไม่รองรับเนื้อหาที่มี DRM เช่น Netflix และ Spotify แอปไม่หลีกเลี่ยงการจ่ายเงิน การลงชื่อเข้า หรือการยืนยันว่าเป็นมนุษย์
 - เว็บไซต์เปลี่ยนบ่อย จึงใช้ไม่ได้ทุกเว็บ ตอนนี้ทดสอบแอปบน Mac เพียงเครื่องเดียว และคำแปลยังไม่ได้ให้เจ้าของภาษาตรวจ
 
+<a id="faq"></a>
+
+## คำถามที่พบบ่อย
+
+<details>
+<summary><b>ฟรีจริงหรือ</b></summary>
+
+ใช่ สำหรับการใช้ที่ไม่ใช่เชิงพาณิชย์ ไม่มีช่วงทดลอง รหัสเปิดใช้งาน หรือบัญชี
+
+</details>
+
+<details>
+<summary><b>ทำไม macOS ถึงเตือน</b></summary>
+
+แอปไม่ได้ผ่านการรับรองจาก Apple เพราะต้องมีบัญชีนักพัฒนาแบบเสียเงิน ซอร์สโค้ดเปิดเผยและทุกเวอร์ชันมีค่าตรวจสอบ
+
+</details>
+
+<details>
+<summary><b>ใช้ได้กับทุกเว็บไซต์ไหม</b></summary>
+
+ไม่ เว็บไซต์เปลี่ยนบ่อย และไม่รองรับเนื้อหาที่มีการป้องกัน เช่น ของ Netflix และ Spotify
+
+</details>
+
+<details>
+<summary><b>ดาวน์โหลดวิดีโออะไรก็ได้ไหม</b></summary>
+
+ไม่ บันทึกเฉพาะสิ่งที่เป็นของคุณ สิ่งที่คุณได้รับอนุญาต หรือสิ่งที่กฎหมายอนุญาต ข้อกำหนดของเว็บไซต์ก็มีผลเช่นกัน
+
+</details>
+
+<details>
+<summary><b>ลบแอปอย่างไร</b></summary>
+
+นำส่วนขยายออก ลบแอป แล้วลบโฟลเดอร์ Library/Application Support/FluxLocal
+
+</details>
+
 <a id="documentation"></a>
 
 ## เอกสาร
@@ -113,6 +189,8 @@ curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh
 - [Command line, AI assistants and phone](../automation.md)
 - [Plug-ins](../plugins.md)
 - [Development](../development.md)
+- [Contributing](../../CONTRIBUTING.md)
+- [Security](../../SECURITY.md)
 
 <a id="license"></a>
 

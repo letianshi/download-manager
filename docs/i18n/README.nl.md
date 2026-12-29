@@ -6,15 +6,33 @@
 
 **Een gratis downloadmanager voor de Mac.**<br>Bewaar video’s van het web in de kwaliteit die je kiest en ga bij grote downloads verder waar ze stopten.
 
+<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="../images/buttons/download-nl.webp" height="60" alt="Download voor Mac"></a>
+
 [![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[Wat je ermee kunt doen](#use) · [Mac Download Manager installeren](#install) · [Functies](#features) · [Beperkingen](#limits) · [Documentatie](#documentation)
+<details>
+<summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
+
+<br>
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · **Nederlands** · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
+
+</details>
 
 <img src="../images/demo-video-en.gif" width="900" alt="Bewaar de video die je kijkt">
 
 <sub>Opgenomen in de app met een voorbeeldfilm. De download zelf is versneld.</sub>
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><img src="../images/number-connections.svg" height="48" alt="32"><br>verbindingen voor één bestand</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-accounts.svg" height="48" alt="0"><br>accounts, advertenties en trackers</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-languages.svg" height="48" alt="32"><br>talen</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-price.svg" height="48" alt="0"><br><b>Gratis</b><br>voor niet-commercieel gebruik</td>
+</tr>
+</table>
+
+[Wat je ermee kunt doen](#use) · [Mac Download Manager installeren](#install) · [Functies](#features) · [Beperkingen](#limits) · [Veelgestelde vragen](#faq) · [Documentatie](#documentation)
 
 </div>
 
@@ -44,6 +62,25 @@ Wifi weggevallen of de Mac in sluimerstand? De app gaat vanzelf verder. Je kunt 
 - **Bewaar alleen het geluid of één scène.** Bewaart M4A of MP3, knipt fragmenten en maakt ondertitels van spraak.
 - **Kies bestanden van GitHub, Hugging Face of Google Drive.** Plak de link en vink aan wat je wilt.
 - **Gebruik je telefoon of een AI-assistent.** Beide kunnen downloads toevoegen.
+
+<a id="look"></a>
+
+## Zo ziet het eruit
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="../images/progress-en.webp" alt=""><br><b>Alle verbindingen in beeld</b>, met snelheid en resterende tijd</td>
+<td width="50%" valign="top"><img src="../images/video-en.webp" alt=""><br><b>Kies de kwaliteit</b> op de video zelf</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../images/pick-en.webp" alt=""><br><b>Haal alleen de bestanden die je nodig hebt</b> van GitHub, Hugging Face en meer</td>
+<td width="50%" valign="top"><img src="../images/feeds-en.webp" alt=""><br><b>Volg podcasts en kanalen</b> en krijg nieuwe afleveringen vanzelf</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../images/phone-en.webp" alt=""><br><b>Stuur links vanaf je telefoon</b> via je eigen wifi</td>
+<td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Zie wat je hebt gedownload</b>, met gegevens die alleen op je Mac staan</td>
+</tr>
+</table>
 
 <a id="install"></a>
 
@@ -103,6 +140,45 @@ Volg de stappen in Mac Download Manager om Chrome te verbinden:
 - Inhoud met DRM, zoals Netflix en Spotify, wordt niet ondersteund. De app omzeilt geen betaling, inlog of menselijke verificatie.
 - Sites veranderen vaak, dus niet elke site werkt. De app is tot nu toe op één Mac getest en de vertalingen zijn niet door moedertaalsprekers nagekeken.
 
+<a id="faq"></a>
+
+## Veelgestelde vragen
+
+<details>
+<summary><b>Is de app echt gratis?</b></summary>
+
+Ja, voor niet-commercieel gebruik. Er is geen proefperiode, activeringscode of account.
+
+</details>
+
+<details>
+<summary><b>Waarom waarschuwt macOS me?</b></summary>
+
+De app is niet genotariseerd door Apple, want daarvoor is een betaald ontwikkelaarsaccount nodig. De broncode is openbaar en elke versie heeft een controlesom.
+
+</details>
+
+<details>
+<summary><b>Werkt de app met elke site?</b></summary>
+
+Nee. Sites veranderen vaak, en beveiligde media zoals van Netflix en Spotify worden niet ondersteund.
+
+</details>
+
+<details>
+<summary><b>Mag ik elke video downloaden?</b></summary>
+
+Nee. Bewaar alleen wat van jou is, wat je mag bewaren of wat de wet toestaat. Ook de voorwaarden van de site gelden.
+
+</details>
+
+<details>
+<summary><b>Hoe verwijder ik de app?</b></summary>
+
+Verwijder de extensie, gooi de app weg en daarna de map Library/Application Support/FluxLocal.
+
+</details>
+
 <a id="documentation"></a>
 
 ## Documentatie
@@ -113,6 +189,8 @@ De uitgebreide handleidingen zijn in het Engels en Chinees:
 - [Command line, AI assistants and phone](../automation.md)
 - [Plug-ins](../plugins.md)
 - [Development](../development.md)
+- [Contributing](../../CONTRIBUTING.md)
+- [Security](../../SECURITY.md)
 
 <a id="license"></a>
 

@@ -6,15 +6,33 @@
 
 **Bezpłatny menedżer pobierania na Maca.**<br>Zapisuj filmy z sieci w wybranej jakości i wznawiaj duże pobierania tam, gdzie się zatrzymały.
 
+<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="../images/buttons/download-pl.webp" height="60" alt="Pobierz na Maca"></a>
+
 [![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[Co możesz z nim zrobić](#use) · [Zainstaluj Mac Download Manager](#install) · [Funkcje](#features) · [Ograniczenia](#limits) · [Dokumentacja](#documentation)
+<details>
+<summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
+
+<br>
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · **Polski** · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
+
+</details>
 
 <img src="../images/demo-video-en.gif" width="900" alt="Zapisz film, który oglądasz">
 
 <sub>Nagrano w aplikacji na przykładowym filmie. Samo pobieranie jest przyspieszone.</sub>
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><img src="../images/number-connections.svg" height="48" alt="32"><br>połączenia dla jednego pliku</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-accounts.svg" height="48" alt="0"><br>kont, reklam i śledzenia</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-languages.svg" height="48" alt="32"><br>języki</td>
+<td align="center" valign="top" width="25%"><img src="../images/number-price.svg" height="48" alt="0"><br><b>Za darmo</b><br>do użytku niekomercyjnego</td>
+</tr>
+</table>
+
+[Co możesz z nim zrobić](#use) · [Zainstaluj Mac Download Manager](#install) · [Funkcje](#features) · [Ograniczenia](#limits) · [Częste pytania](#faq) · [Dokumentacja](#documentation)
 
 </div>
 
@@ -44,6 +62,25 @@ Zniknęło Wi-Fi albo Mac się uśpił? Aplikacja sama kontynuuje. Możesz też 
 - **Zachowaj sam dźwięk lub jedną scenę.** Zapisuje M4A lub MP3, wycina fragmenty i tworzy napisy z mowy.
 - **Wybieraj pliki z GitHub, Hugging Face lub Google Drive.** Wklej link i zaznacz te, które chcesz.
 - **Używaj telefonu lub asystenta AI.** Oba mogą dodawać pobierania.
+
+<a id="look"></a>
+
+## Zobacz, jak wygląda
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="../images/progress-en.webp" alt=""><br><b>Wszystkie połączenia na widoku</b>, z prędkością i pozostałym czasem</td>
+<td width="50%" valign="top"><img src="../images/video-en.webp" alt=""><br><b>Wybierz jakość</b> bezpośrednio na filmie</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../images/pick-en.webp" alt=""><br><b>Pobierz tylko potrzebne pliki</b> z GitHub, Hugging Face i innych</td>
+<td width="50%" valign="top"><img src="../images/feeds-en.webp" alt=""><br><b>Śledź podcasty i kanały</b> i dostawaj nowe odcinki automatycznie</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="../images/phone-en.webp" alt=""><br><b>Wysyłaj linki z telefonu</b> przez własną sieć Wi-Fi</td>
+<td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Zobacz, co zostało pobrane</b>, dane są tylko na twoim Macu</td>
+</tr>
+</table>
 
 <a id="install"></a>
 
@@ -103,6 +140,45 @@ Wykonaj kroki podane we Mac Download Manager, aby połączyć Chrome:
 - Treści chronione DRM, takie jak Netflix i Spotify, nie są obsługiwane. Aplikacja nie omija płatności, logowania ani weryfikacji człowieka.
 - Witryny często się zmieniają, więc nie każda zadziała. Aplikację sprawdzono dotąd na jednym Macu, a tłumaczeń nie przejrzeli rodzimi użytkownicy języka.
 
+<a id="faq"></a>
+
+## Częste pytania
+
+<details>
+<summary><b>Czy naprawdę jest za darmo?</b></summary>
+
+Tak, do użytku niekomercyjnego. Nie ma okresu próbnego, kodu aktywacyjnego ani konta.
+
+</details>
+
+<details>
+<summary><b>Dlaczego macOS mnie ostrzega?</b></summary>
+
+Aplikacja nie jest notaryzowana przez Apple, bo wymaga to płatnego konta dewelopera. Kod źródłowy jest publiczny, a każda wersja ma sumę kontrolną.
+
+</details>
+
+<details>
+<summary><b>Czy działa z każdą stroną?</b></summary>
+
+Nie. Strony często się zmieniają, a chronione treści, takie jak te z Netflix i Spotify, nie są obsługiwane.
+
+</details>
+
+<details>
+<summary><b>Czy mogę pobrać każdy film?</b></summary>
+
+Nie. Zapisuj tylko to, co jest twoje, na co masz zgodę lub na co pozwala prawo. Obowiązują też warunki strony.
+
+</details>
+
+<details>
+<summary><b>Jak ją usunąć?</b></summary>
+
+Usuń rozszerzenie, potem aplikację, a na końcu folder Library/Application Support/FluxLocal.
+
+</details>
+
 <a id="documentation"></a>
 
 ## Dokumentacja
@@ -113,6 +189,8 @@ Szczegółowe poradniki są po angielsku i chińsku:
 - [Command line, AI assistants and phone](../automation.md)
 - [Plug-ins](../plugins.md)
 - [Development](../development.md)
+- [Contributing](../../CONTRIBUTING.md)
+- [Security](../../SECURITY.md)
 
 <a id="license"></a>
 

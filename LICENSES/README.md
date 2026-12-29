@@ -32,6 +32,6 @@ yt-dlp 2026.12.12
 Python 3.12.16
   PSF License. 许可全文 / License text: python
   包含以下组件 / Includes:
-  OpenSSL 3.5.10 (Apache License 2.0), SQLite 3.55.0 (public domain), zlib 1.2.12 (zlib License),
+  OpenSSL 3.5.10 (Apache License 2.0), zlib 1.2.12 (zlib License),
   Expat 2.11.0 (MIT License), libffi (MIT License), bzip2 (bzip2 License), XZ Utils liblzma (0BSD), mpdecimal (BSD 2-Clause),
   ncurses (MIT-style License), libedit (BSD License).

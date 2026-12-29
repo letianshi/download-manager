@@ -27,12 +27,13 @@ cp vendor/ffmpeg vendor/aria2c "$APP/Contents/MacOS/";rsync -a --exclude /bin --
 cp Remote/remote.html Remote/mdm Remote/askpass Source/cli.py Source/listing.py Source/feeds.py Source/unlock.py "$R/";chmod 755 "$R/mdm" "$R/askpass"
 cp Source/transfer.py Source/grabber.py Source/engine.py Source/bridge.py Source/bridge-host LICENSE THIRD_PARTY.md TERMS.md PRIVACY.md "$R/";cp -R LICENSES "$R/";cp vendor/python/lib/python3.12/LICENSE.txt "$R/LICENSES/python.txt"
 $PY -I Locale/build.py "$R";cp -R Chrome "$R/Extension";find "$R" -name .DS_Store -delete;chmod 755 "$R/bridge-host"
-# Python 只带运行需要的部分
+# Python 只带运行需要的部分。python3.12 已包含解释器本身，不需要 libpython；应用不读浏览器 Cookie，不需要 sqlite
 rsync -a --exclude '/include' --exclude '/share' --exclude '/lib/tcl*' --exclude '/lib/tk*' --exclude '/lib/itcl*' --exclude '/lib/thread*' --exclude '/lib/libtcl*' --exclude '/lib/pkgconfig' --exclude '*.tbd.in' \
- --exclude '/lib/python3.12/site-packages/*' --exclude='/lib/python3.12/'{ensurepip,idlelib,tkinter,turtledemo,lib2to3,pydoc_data,test,config-3.12-darwin} --exclude '_tkinter*.so' --exclude '__pycache__' \
+ --exclude '/lib/python3.12/site-packages/*' --exclude='/lib/python3.12/'{ensurepip,idlelib,tkinter,turtledemo,lib2to3,pydoc_data,test,config-3.12-darwin} --exclude '/lib/libpython*' --exclude='/lib/python3.12/'{unittest,doctest.py,pydoc.py,turtle.py,curses,sqlite3,wsgiref,dbm} --exclude='/lib/python3.12/lib-dynload/'{_sqlite3,_curses,_curses_panel,_dbm,_xxtestfuzz,xxsubtype}'.*' --exclude '_tkinter*.so' --exclude '__pycache__' \
  --include '/bin/python3' --include '/bin/python3.12' --exclude '/bin/*' vendor/python/ "$R/python/"
-# 运行时不写缓存，所以在签名前预先编译，路径不写入本机目录
-"$R/python/bin/python3" -I -m compileall -q -j 0 --invalidation-mode unchecked-hash -s "$R/" "$R/modules" "$R/python/lib"
+# 运行时不写缓存，所以在签名前预先编译，路径不写入本机目录；编译后的文件直接放在原位，不再另带一份源码
+"$R/python/bin/python3" -I -B -m compileall -q -b -j 0 --invalidation-mode unchecked-hash -s "$R/" "$R/modules" "$R/python/lib"
+find "$R/modules" "$R/python/lib" -name "*.py" -delete
 swiftc -module-cache-path build/cache Source/icons.swift -o build/draw
 build/draw build/art
 cp build/art/*.png "$R/"
@@ -50,6 +51,8 @@ swiftc -O -target arm64-apple-macos14.0 -module-name Flux -module-cache-path bui
 cp -R Remote/Metadata.appintents "$R/";S="$APP/Contents/PlugIns/Share.appex";mkdir -p "$S/Contents/MacOS";cp Remote/Share.plist "$S/Contents/Info.plist"
 for k in CFBundleShortVersionString CFBundleVersion;do plutil -replace $k -string "$V" "$S/Contents/Info.plist";done
 swiftc -O -target arm64-apple-macos14.0 -module-cache-path build/cache -module-name Share -application-extension -parse-as-library Source/share.swift -Xlinker -e -Xlinker _NSExtensionMain -o "$S/Contents/MacOS/Share"
+# 去掉只供调试用的本地符号
+strip -x "$APP/Contents/MacOS/MacDownloadMgr" "$S/Contents/MacOS/Share" 2>/dev/null
 # 从内到外签名；没有开发者证书，使用临时签名
 find "$R" "$APP/Contents/MacOS" -type f | while IFS= read -r f;do if file -b "$f" | grep -q Mach-O;then codesign --force --sign - "$f" 2>/dev/null;fi;done
 codesign --force --sign - --entitlements Remote/share.entitlements "$S" 2>/dev/null

@@ -1,0 +1,631 @@
+1. 设置起始页	1. Startpagina instellen
+2. 选择保存位置	2. Kies waar je wilt bewaren
+3. 设置页面和文件过滤器	3. Pagina- en bestandsfilters instellen
+4. 选择要下载的文件	4. Selecteer bestanden om te downloaden
+Chrome 自动接管的扩展名（空格分隔）	Bestandstypen overnemen van Chrome (gescheiden door spaties)
+Mac Download Manager	Mac Download Manager
+Mac Download Manager 是一款适用于 macOS 的下载管理器，支持多连接下载、断点续传、视频合并和站点抓取。	Mac Download Manager is een downloadmanager voor macOS met meerdere verbindingen, hervatten, samenvoegen van video en een sitegrabber.
+FTP 使用被动模式（PASV）	Passieve modus (PASV) gebruiken voor FTP
+http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
+上一步	Terug
+下一步	Volgende
+下载	Downloads
+下载失败	Download mislukt
+下载完成	Download voltooid
+下载状态	Downloadstatus
+下载队列	Downloadwachtrij
+下载限额	Downloadlimiet
+下载顺序（上方先开始）	Downloadvolgorde (bovenste eerst)
+不再显示此对话框	Dit venster niet meer tonen
+不接管以下网站及子域名	Downloads van deze sites en hun subdomeinen niet overnemen
+不限速	Geen limiet
+临时文件目录（仅对之后新建的普通任务生效）	Tijdelijke map (alleen voor nieuwe gewone downloads)
+仅 HTTPS 普通文件，Basic 授权仅用于此任务，退出后清除。	Alleen gewone HTTPS-bestanden. Basic-autorisatie geldt alleen voor deze download en wordt gewist bij het stoppen.
+仅作用于扩展支持的常用类型，浏览器安全检查保持启用。	Alleen voor gangbare typen die de extensie ondersteunt. Veiligheidscontroles van de browser blijven aan.
+仅使用单连接的域名，空格分隔	Domeinen met maximaal één verbinding, gescheiden door spaties
+仅在服务器没有 ETag 时生效。文件内容变化但长度不变时可能拼接出错误文件，默认关闭。	Geldt alleen als de server geen ETag stuurt. Als een bestand verandert maar even groot blijft, kan het resultaat beschadigd zijn. Standaard uit.
+仅检查起始页同源的公开链接，遵守 robots.txt。项目设置会保存在本机。	Controleert alleen openbare links op dezelfde site als de startpagina en volgt robots.txt. Projectinstellingen worden op deze Mac bewaard.
+从文本导入链接…	Links uit tekst importeren…
+从队列移除	Uit wachtrij verwijderen
+以下站点通过浏览器登录会话接入 Mac Download Manager	Sites die je browserlogin met Mac Download Manager gebruiken
+任务	Taken
+优先下载	Eerst downloaden
+优先使用各分类记住的目录	Onthouden map per categorie gebruiken
+传输速度	Snelheid
+使用小图标工具栏	Kleine symbolen in de knoppenbalk
+使用授权	Autorisatie gebruiken
+使用系统代理设置	Proxy-instellingen van het systeem gebruiken
+使用说明	Handleiding
+例如 example.org example.net	Bijvoorbeeld: example.org example.net
+例如 example.org 包括其子域名。请先在 Chrome 登录。Mac Download Manager 只接收文件内容，不保存浏览器的登录凭据。	Bijvoorbeeld: example.org omvat ook de subdomeinen. Log eerst in met Chrome. Mac Download Manager ontvangt alleen de bestandsinhoud en bewaart je browserlogin niet.
+保存到	Bewaar in
+保存项目…	Project bewaren…
+保留站点目录结构	Mapstructuur van de site behouden
+停止	Stop
+停止下载	Download stoppen
+停止时间	Stoptijd
+停止队列	Wachtrij stoppen
+全选	Alles selecteren
+全部停止	Alles stoppen
+共 %lld 个文件	Bestanden: %lld
+关于 Mac Download Manager	Over Mac Download Manager
+关闭	Sluiten
+分段视频没有固定大小，总大小按已下载的分段估算	Gesegmenteerde video’s hebben geen vaste grootte. Het totaal wordt geschat op basis van de gedownloade segmenten.
+分段进度    %lld 个分片    最多 %lld 个连接	Segmenten: %lld    Max. verbindingen: %lld
+分类	Categorie
+分类名称	Naam van categorie
+删除	Verwijderen
+刷新	Vernieuwen
+剩余时间	Resterende tijd
+加入队列	Aan wachtrij toevoegen
+动态分段    活动连接 %lld    已拆分 %lld 次    重试 %lld 次    平均 %@/秒	Dynamische segmenten    Actief: %lld    Splitsingen: %lld    Pogingen: %lld    Gemiddeld: %@/s
+参数	Argumenten
+取消	Annuleer
+另存为	Bewaar als
+只把以下网站的文件放入此分类（空格分隔，留空表示所有网站）	Alleen bestanden van deze sites (gescheiden door spaties, leeg voor alle)
+合并 HLS / DASH 视频为 MP4	HLS-/DASH-video samenvoegen tot MP4
+同时下载    %lld 个文件	Bestanden tegelijk: %lld
+同时下载的文件数    %lld	Bestanden tegelijk: %lld
+同时下载视频分片数    %lld	Videosegmenten tegelijk: %lld
+在指定时间停止队列	Wachtrij op een vaste tijd stoppen
+在指定时间开始所选队列	Geselecteerde wachtrij op een vaste tijd starten
+在队列中上移	Omhoog in wachtrij
+在队列中下移	Omlaag in wachtrij
+地址	Adres
+地址无效，请勿在代理地址中填写密码。	Ongeldig adres. Zet geen wachtwoord in het proxyadres.
+地址，如 example.org/files	Adres, bijv. example.org/files
+域名，用空格分隔	Domeinen, gescheiden door spaties
+复制介绍	Kopieer tekst
+复制链接	Kopieer link
+大小	Grootte
+完成	Gereed
+完成后保留下载完成窗口	Toon een venster als een download klaar is
+完成后检查文件	Voltooide bestanden controleren met
+密码	Wachtwoord
+导出链接…	Links exporteren…
+小时最多	uur maximaal
+属性	Eigenschappen
+工具栏	Knoppenbalk
+已下载	Gedownload
+已选 %lld 项	Geselecteerd: %lld
+已选择 %lld 个	Geselecteerd: %lld
+已选择本次授权。如需视频合并，请取消并重新添加无授权链接。	Autorisatie staat aan voor deze download. Annuleer en voeg de link opnieuw toe zonder autorisatie om een video samen te voegen.
+帮助	Help
+应用需保持打开。只安排标为 Q 的任务。失败的文件每 30 秒移到队尾重试，最多 5 次。	Houd de app open. Alleen downloads met Q worden gepland. Mislukte bestanden gaan elke 30 seconden naar het einde van de wachtrij en worden maximaal 5 keer opnieuw geprobeerd.
+开启限速器	Snelheidsbegrenzer aanzetten
+开始下载	Download starten
+开始下载时的进度窗口	Voortgangsvenster bij start van een download
+开始抓取	Grabben starten
+开始抓取会直接在所选目录创建独立文件夹，保存页面、图片和样式，重写站内链接。其他文件仍需从结果中选择。	Er wordt een aparte map gemaakt op de gekozen plek. Pagina’s, afbeeldingen en stijlen worden bewaard en interne links herschreven. Andere bestanden selecteer je in de resultaten.
+开始时间	Starttijd
+开始队列	Wachtrij starten
+恢复系统下载目录	Downloadsmap van het systeem gebruiken
+恢复默认	Standaard herstellen
+恢复默认布局	Standaardindeling herstellen
+恢复默认设置	Standaardinstellingen herstellen
+手动添加的下载使用的 User-Agent（留空为默认）	User-Agent voor handmatig toegevoegde downloads (leeg voor standaard)
+打开	Open
+打开分类目录	Open categoriemap
+打开文件夹	Open map
+打开方式…	Open met…
+打开离线首页	Open offline startpagina
+打开项目…	Open project…
+扩展名，以空格分隔	Bestandsextensies, gescheiden door spaties
+扩展名，用空格分隔	Bestandsextensies, gescheiden door spaties
+批量下载…	Batchdownload…
+抓取时另存离线网站	Ook een offline kopie van de site bewaren
+排除含有以下文字的地址	Adressen met deze tekst uitsluiten
+描述	Beschrijving
+搜索文件名	Zoek bestandsnamen
+播放提示音	Geluiden afspelen
+改用 Chrome 下载	Downloaden met Chrome
+文件	Bestand
+文件名	Bestandsnaam
+文件大小	Bestandsgrootte
+断点续传	Hervatbaar
+新建抓取项目…	Nieuw grabberproject…
+新建队列…	Nieuwe wachtrij…
+显示下载进度	Downloadvoortgang tonen
+显示分类	Categorieën tonen
+显示分类树	Categorielijst tonen
+显示文字	Tekst tonen
+显示浏览器下载文件信息时立即开始下载	Meteen beginnen met downloaden terwijl het infovenster open is
+显示详情 ≫	Toon details ≫
+普通任务限速	Snelheidslimiet voor gewone downloads
+普通文件代理	Proxy voor gewone bestanden
+暂停	Pauzeer
+最多访问    %lld 页	Maximaal te bezoeken pagina’s: %lld
+最大连接数	Max. verbindingen
+来源	Bron
+查看	Weergave
+每	Elke
+每个任务的速度上限	Snelheidslimiet per download
+每行一个 HTTP、HTTPS 或 FTP 链接	Eén HTTP-, HTTPS- of FTP-link per regel
+浏览…	Blader…
+浏览器接管前显示下载文件信息	Bestandsinfo tonen voordat een browserdownload wordt overgenomen
+添加	Voeg toe
+添加 URL…	URL toevoegen…
+添加分类	Categorie toevoegen
+添加分类…	Categorie toevoegen…
+清空	Wissen
+点「稍后下载」时选择队列	Naar de wachtrij vragen als ik op ‘Later downloaden’ klik
+状态	Status
+用户名	Gebruikersnaam
+留空使用默认网络。代理不用于视频合并和抓取器。	Laat leeg om het standaardnetwerk te gebruiken. De proxy geldt niet voor samenvoegen van video of de grabber.
+登录	Login
+监视剪贴板中的下载链接	Klembord controleren op downloadlinks
+目录	Map
+确定	OK
+确认前只写入临时目录。取消或稍后下载会丢弃临时内容。	Tot je bevestigt, gaan gegevens alleen naar de tijdelijke map. Annuleren of later downloaden verwijdert ze.
+移除分类，保留文件	Categorie verwijderen, bestanden behouden
+移除队列，任务转入主队列	Wachtrij verwijderen en downloads naar de hoofdwachtrij verplaatsen
+程序路径，例如 /usr/local/bin/clamscan	Programmapad, bijv. /usr/local/bin/clamscan
+稍后下载	Later downloaden
+站点抓取器…	Sitegrabber…
+继续	Hervat
+继续下载	Download hervatten
+续传时忽略文件修改时间变化	Gewijzigde bestandsdatum negeren bij hervatten
+编辑分类…	Categorie wijzigen…
+网页文件	Bestand van webpagina
+自动拆分剩余区间并复用 HTTP 连接	Resterende delen automatisch splitsen en HTTP-verbindingen hergebruiken
+计划任务	Planner
+计划任务…	Planner…
+记住此分类的保存目录	Deze map onthouden voor de categorie
+账号登录（默认 HTTPS，仅匹配指定主机和端口。子域用 *.example.org，明文 FTP 需写 ftp://）	Sitelogins (standaard HTTPS, alleen exacte host en poort. *.example.org voor subdomeinen, ftp:// voor gewone FTP)
+跟随链接深度    %lld	Te volgen linkdiepte: %lld
+跟随限速器（%lld MiB/s）	Gebruik begrenzer (%lld MiB/s)
+连接超时    %lld 秒	Time-out verbinding: %lld s
+选择列	Kies kolommen
+选项	Opties
+重新连接	Probeer opnieuw
+重试次数    %lld	Pogingen: %lld
+队列名称	Naam van wachtrij
+队列完成后	Als de wachtrij klaar is
+限速	Snelheidslimiet
+限速器	Snelheidsbegrenzer
+隐藏详情 ≪	Verberg details ≪
+默认下载目录	Standaard downloadmap
+等待中	Wacht
+已暂停	Gepauzeerd
+连接中	Verbinden
+连接中…	Verbinden…
+下载中	Downloaden
+已完成	Voltooid
+未完成	Niet voltooid
+确认	Bevestig
+正在合并	Samenvoegen
+正在合并 {}%	Samenvoegen {}%
+正在检查	Controleren
+{} 连接	Verbindingen: {}
+检查程序报告异常（退出码 {}）	Controleprogramma meldt een probleem (afsluitcode {})
+主下载队列	Hoofdwachtrij
+约 {}	Ongeveer {}
+未知	Onbekend
+请先把 Mac Download Manager 移到「应用程序」文件夹	Verplaats Mac Download Manager eerst naar de map Apps
+从那里打开后，才能连接浏览器扩展。	Open de app van daaruit, zodat de browserextensie verbinding kan maken.
+需要登录，请在 Chrome 中继续	Inloggen vereist. Ga verder in Chrome.
+无权访问，请检查登录状态	Toegang geweigerd. Controleer of je bent ingelogd.
+文件版本、区间或等待时间异常，请稍后重试	De bestandsversie, het bereik of de wachttijd is ongeldig. Probeer het later opnieuw.
+磁盘空间不足，请清理后继续，已保留分段	Onvoldoende schijfruimte. Maak ruimte vrij en hervat. Gedownloade delen blijven bewaard.
+传输中断，已保留分段，请重试	Overdracht onderbroken. Gedownloade delen blijven bewaard. Probeer het opnieuw.
+分段不完整	Onvolledige segmenten
+浏览器文件大小不匹配	Bestandsgrootte komt niet overeen met die van de browser
+Mac Download Manager 项目.json	Mac Download Manager-project.json
+站点抓取器	Sitegrabber
+正在保存静态页面和资源…	Pagina’s en bronnen bewaren…
+正在分析页面…	Pagina’s analyseren…
+未能读取页面	Kan de pagina niet lezen
+已检查 {} 页，找到 {} 个文件，跳过 {} 个异常页面	Gecontroleerde pagina’s: {}. Gevonden bestanden: {}. Overgeslagen pagina’s: {}
+。已保存 {} 份离线资源，未保存 {} 份。	. Offline bronnen bewaard: {}. Niet bewaard: {}.
+离线首页	Offline startpagina
+离线网站	Offline site
+没有可保存的 HTML 页面	Er zijn geen HTML-pagina’s om te bewaren
+请输入有效的 HTTP 或 HTTPS 起始页	Voer een geldige HTTP- of HTTPS-startpagina in
+常规	Algemeen
+文档	Documenten
+压缩文件	Gecomprimeerd
+音乐	Muziek
+程序	Programma’s
+视频	Video
+文件类型	Bestandstypen
+连接	Verbinding
+保存至	Bewaar in
+代理	Proxy
+站点登录	Sitelogins
+显示	Toon
+最小化	Geminimaliseerd
+不显示	Niet tonen
+授权下载需要 HTTPS	Downloads met autorisatie vereisen HTTPS
+网络错误	Netwerkfout
+会话中断，已保存断点	Sessie onderbroken. Voortgang bewaard.
+请在原网页重新发起此下载	Start deze download opnieuw vanaf de oorspronkelijke webpagina
+登录已失效，请在 Chrome 重新登录后从 Mac Download Manager 扩展继续	Je login is verlopen. Log opnieuw in met Chrome en ga verder vanuit de Mac Download Manager-extensie.
+无法读取会话文件，请登录后重新点击下载	Kan het bestand niet lezen. Log in en klik opnieuw op de download.
+是（验证文件版本）	Ja (bestandsversie gecontroleerd)
+是（FTP REST）	Ja (FTP REST)
+是	Ja
+否	Nee
+会话文件长度不一致	De bestandslengte komt niet overeen
+视频页对 Mac Download Manager 返回跳转，请在网页播放后从浮窗选择画质	De videopagina stuurde Mac Download Manager door. Speel de video af op de pagina en kies een kwaliteit in het videopaneel.
+视频地址已失效或被站点拒绝，请回到网页重新点击下载	De videolink is verlopen of geweigerd door de site. Ga terug naar de pagina en klik opnieuw op downloaden.
+站点限流，请稍后继续	De site beperkt het aantal verzoeken. Hervat later.
+视频合并失败，请检查链接、访问权限或媒体格式	Kan de video niet samenvoegen. Controleer de link, je toegang of het formaat.
+FTP 文件长度不一致，已保留已下载部分	De lengte van het FTP-bestand komt niet overeen. Het gedownloade deel blijft bewaard.
+拒绝访问，请检查授权	Toegang geweigerd. Controleer de autorisatie.
+服务器繁忙，请稍后继续	De server is bezet. Hervat later.
+服务器返回了网页而不是文件，链接可能已过期或需要登录	De server stuurde een webpagina in plaats van het bestand. De link is mogelijk verlopen of vereist inloggen.
+服务器分段响应异常，请重新开始	De server stuurde een ongeldig bereikantwoord. Begin opnieuw.
+文件长度异常	Onverwachte bestandslengte
+合并长度错误	Het samengevoegde bestand heeft een verkeerde lengte
+无法写入下载安全标记	Kan het veiligheidskenmerk van de download niet schrijven
+编辑分类	Categorie wijzigen
+Mac Download Manager 下载列表.txt	Mac Download Manager-links.txt
+批量下载	Batchdownload
+请输入有效的 HTTPS 域名或 ftp:// 地址，账号密码不能含控制字符	Voer een geldig HTTPS-domein of ftp://-adres in. Gebruikersnaam en wachtwoord mogen geen stuurtekens bevatten.
+钥匙串保存失败，站点设置未更改	Bewaren in de sleutelhanger is mislukt. Site-instellingen zijn niet gewijzigd.
+已接收 {}	Ontvangen: {}
+已接收 {}，等待确认	Ontvangen: {}, wacht op bevestiging
+下载文件信息	Info over downloadbestand
+正在获取…	Grootte ophalen…
+{}（{} 字节）	{} ({} bytes)
+已达到下载限额，{} 自动继续	Downloadlimiet bereikt. Hervat automatisch: {}
+稍后	later
+无法读取系统代理设置	Kan de proxy-instellingen van het systeem niet lezen
+已读取系统 HTTPS 代理	HTTPS-proxy van het systeem geladen
+已读取系统 HTTP 代理	HTTP-proxy van het systeem geladen
+已读取系统 SOCKS 代理	SOCKS-proxy van het systeem geladen
+系统未设置手动代理（自动配置脚本不支持），已清空	Er is geen handmatige proxy ingesteld in het systeem (automatische scripts worden niet ondersteund). Gewist.
+无	Niets doen
+队列“{}”已完成	Wachtrij ‘{}’ klaar
+60 秒后将{}。	Over 60 seconden: {}.
+立即执行	Nu uitvoeren
+退出 Mac Download Manager	Stop Mac Download Manager
+关闭计算机	Zet de computer uit
+添加 URL	URL toevoegen
+文件属性	Bestandseigenschappen
+此链接已在下载列表中	Deze link staat al in de downloadlijst
+以编号文件名添加	Toevoegen met genummerde naam
+显示已有文件	Toon bestaand bestand
+继续已有任务	Bestaande download hervatten
+加入哪个下载队列？	Welke downloadwachtrij?
+删除 {} 条下载记录？	Geselecteerde downloads uit de lijst verwijderen ({})?
+未完成的分片会一并移除。已保存的文件将保留。	Onvoltooide delen worden ook verwijderd. Bewaarde bestanden blijven staan.
+{}/秒	{}/s
+检测中	Controleren
+新建队列	Nieuwe wachtrij
+告诉朋友	Vertel een vriend
+删除已完成	Voltooide verwijderen
+站点抓取	Grabber
+最后尝试日期	Laatste poging
+添加日期	Toegevoegd op
+全部下载	Alle downloads
+队列	Wachtrijen
+抓取项目	Grabber
+打开 Mac Download Manager	Open Mac Download Manager
+欢迎使用 Mac Download Manager	Welkom bij Mac Download Manager
+用户协议	Gebruiksvoorwaarden
+隐私政策	Privacybeleid
+第三方许可	Licenties van derden
+复制诊断信息	Kopieer diagnose
+版本 %@	Versie %@
+连接浏览器	Browser verbinden
+连接浏览器…	Browser verbinden…
+装上扩展后，在 Chrome 里点下载会交给 Mac Download Manager，网页视频上会出现下载按钮。只需要设置一次。	Met de extensie gaan downloads die je in Chrome aanklikt naar Mac Download Manager en krijgen webvideo’s een downloadknop. Je stelt dit maar één keer in.
+打开 Chrome，把地址 chrome://extensions 粘贴到地址栏并按回车。	Open Chrome, plak chrome://extensions in de adresbalk en druk op Return.
+复制地址	Kopieer adres
+打开 Chrome	Open Chrome
+没有找到 Chrome，请先安装。	Chrome is niet gevonden. Installeer het eerst.
+打开页面右上角的“开发者模式”，之后请保持打开。	Zet rechtsboven op de pagina ‘Ontwikkelaarsmodus’ aan en laat die aan staan.
+把访达里的 Mac Download Manager Extension 文件夹拖到这个页面上。	Sleep de map Mac Download Manager Extension vanuit de Finder naar die pagina.
+在访达中显示文件夹	Toon map in Finder
+已连接，扩展版本 {}	Verbonden, extensieversie {}
+以前连接过，现在没有收到扩展的消息。请打开 Chrome，确认“开发者模式”仍开着，再等一分钟。	De extensie was eerder verbonden, maar reageert nu niet. Open Chrome, controleer of de ontwikkelaarsmodus nog aan staat en wacht een minuut.
+正在等待扩展连接…	Wachten op de extensie…
+自动接管常见文件	Gangbare bestanden overnemen
+在网页播放器上显示视频下载面板	Downloadpaneel tonen op webvideo’s
+选中多个链接时显示下载按钮	Downloadknop tonen als meerdere links zijn geselecteerd
+视频面板迷你模式	Mini-videopaneel
+重置位置	Positie herstellen
+浏览器会话只用一个连接	Eén verbinding voor browsersessies
+自定义视频下载面板	Videopaneel aanpassen
+显示的格式	Te tonen formaten
+留空显示全部	Leeg toont alles
+空格分隔，例如 mp4 webm hls dash。流媒体也支持 m3u8 和 mpd。	Scheid met spaties, bijv. mp4 webm hls dash. Voor streams ook m3u8 en mpd.
+隐藏小于	Gewone video’s verbergen onder
+KB 的普通视频	KB
+未知大小的文件仍显示。	Bestanden met onbekende grootte worden nog getoond.
+位置	Positie
+右上角	Rechtsboven
+左上角	Linksboven
+保存并应用	Bewaar en pas toe
+正在连接…	Verbinden…
+当前页面的视频	Video’s op deze pagina
+请检查格式名称	Controleer de formaatnamen
+已保存	Bewaard
+本机桥接正常 · 按 Option 点击可绕过接管	Verbonden met Mac Download Manager · Option-klik op een link om met Chrome te downloaden
+在此网站恢复视频面板	Videopaneel weer tonen op deze site
+已恢复，刷新页面后生效	Hersteld. Laad de pagina opnieuw.
+网页提供下载	Aangeboden door de pagina
+已发送至 Mac Download Manager	Verstuurd naar Mac Download Manager
+链接已变化或发送失败，请重新打开面板	De link is gewijzigd of versturen is mislukt. Open dit paneel opnieuw.
+媒体受保护，无法独立下载。	Deze media is beveiligd en kan niet worden gedownload.
+独立下载	Aparte download
+无需播放。请在 Mac Download Manager 接收任务后关闭网页。	Afspelen is niet nodig. Je kunt de pagina sluiten zodra Mac Download Manager de download heeft.
+请刷新视频页后重试。	Laad de videopagina opnieuw en probeer het nog eens.
+查询独立下载画质	Beschikbare kwaliteiten zoeken
+正在查询…	Controleren…
+{} 点击重试	{} Klik om opnieuw te proberen.
+自动选择最高画质	Beste kwaliteit
+发送至 Mac Download Manager	Stuur naar Mac Download Manager
+已发送	Verstuurd
+发送失败，请重试	Versturen mislukt. Probeer het opnieuw.
+请刷新页面并播放视频，再打开此面板。	Laad de pagina opnieuw, speel de video af en open dit paneel weer.
+向网站查询清晰度	Kwaliteiten opvragen bij de site
+合并为 MP4	samengevoegd tot MP4
+已复制	Gekopieerd
+视频清晰度	Videokwaliteit
+发送失败，点击重试	Versturen mislukt. Probeer het opnieuw.
+浏览器	Browser
+由 Chrome 使用当前登录状态下载	Downloaden met Chrome en je huidige login
+未保存	Niet bewaard
+{} 未设置	{} niet ingesteld
+请在原网站重新登录 {}，然后继续。断点已保留。	Log opnieuw in bij {} en ga verder. De voortgang blijft bewaard.
+已重新登录，继续下载	Ik ben ingelogd, ga verder
+正在验证文件版本…	Bestandsversie controleren…
+请重新打开面板再试	Open dit paneel opnieuw en probeer het nog eens
+清晰度未知	Onbekende kwaliteit
+站点要求登录或验证，Mac Download Manager 未获取可下载的画质。	De site vraagt om inloggen of verificatie. Geen downloadbare kwaliteit gevonden.
+视频页面发生跳转，链接可能失效或需要登录。	De videopagina is doorgestuurd. De link is mogelijk verlopen of vereist inloggen.
+站点拒绝访问视频。	De site weigerde toegang tot de video.
+请求过于频繁，请稍后重试。	Te veel verzoeken. Probeer het later opnieuw.
+下载引擎没有适配这个网页。	Deze pagina wordt niet ondersteund.
+此视频受版权保护，Mac Download Manager 不会下载。	Deze video is tegen kopiëren beveiligd. Mac Download Manager downloadt hem niet.
+画质查询超时，请稍后重试。	Kwaliteiten controleren duurde te lang. Probeer het later opnieuw.
+未找到可合并的音视频格式。	Geen audio- en videoformaten gevonden die kunnen worden samengevoegd.
+未获取完整视频画质，请检查链接及站点访问权限。	Kan de videokwaliteiten niet ophalen. Controleer de link en je toegang tot de site.
+{} 60 帧	{} 60 fps
+{} 高码率	{} hoge bitrate
+播放器视频流	Videostream van speler
+{} 流	{}-stream
+仅画面，刷新网页可取完整视频	Alleen beeld. Laad de pagina opnieuw voor de volledige video.
+时长 {}	Duur {}
+Mac Download Manager：下载此视频	Mac Download Manager: Download deze video
+下载此视频	Download deze video
+隐藏面板	Verberg paneel
+已发送到 Mac Download Manager	Verstuurd naar Mac Download Manager
+发送失败，请检查 Mac Download Manager	Versturen mislukt. Controleer Mac Download Manager.
+无法启动，请重试	Kan niet starten. Probeer het opnieuw.
+边播边存	Bewaren tijdens afspelen
+静音快进，存完自动停	Speelt snel en zonder geluid, stopt als alles bewaard is
+当前播放 {}	Speelt nu {}
+正在检查播放器来源…	Speler controleren…
+无需保持播放	afspelen niet nodig
+正在检查可选画质…	Kwaliteiten controleren…
+视频已切换，请重新选择	De video is veranderd. Kies opnieuw.
+完整视频	Volledige video
+可能只有画面或声音	Mogelijk alleen beeld of geluid
+正在向网站查询清晰度…	Kwaliteiten opvragen bij de site…
+网页上的主视频和正在播放的不是同一段，可能在播广告。	De hoofdvideo van deze pagina wordt niet afgespeeld. Mogelijk speelt er een advertentie.
+Mac Download Manager 检测不到完整文件或可用画质清单。	Mac Download Manager vond geen volledig bestand of kwaliteitenlijst.
+重新查询画质	Kwaliteiten opnieuw controleren
+当前格式或大小设置已过滤所有来源。	Je formaat- of grootte-instellingen verbergen alle bronnen.
+没有检测到可下载的视频地址。请先播放视频，或刷新页面后重试。	Geen downloadbare video gevonden. Speel de video eerst af of laad de pagina opnieuw.
+查询更多清晰度	Meer kwaliteiten zoeken
+向网站查询	Vraag de site
+不含 Cookie 和链接	Zonder cookies en links
+复制失败	Kopiëren mislukt
+已保存 {}	Bewaard {}
+还缺 {} 到 {}，稍后会自动回到这一段补上。	{} tot {} ontbreekt. Mac Download Manager haalt dit deel later automatisch op.
+正在快进取数据，请不要关闭或刷新页面。	Video ophalen. Sluit of herlaad de pagina niet.
+停止保存	Stop met bewaren
+不保留已保存的部分	Verwijdert wat is bewaard
+边播边存 {}	Bewaren {}
+退出全屏	Schermvullende weergave uit
+全屏播放	Schermvullend
+不可用时铺满网页	Vult de pagina als dit niet beschikbaar is
+恢复完整面板	Volledig paneel gebruiken
+使用迷你面板	Minipaneel gebruiken
+所有网站	Alle sites
+隐藏此面板	Verberg dit paneel
+仅本页	Alleen deze pagina
+在此网站不再显示	Nooit tonen op deze site
+用 Mac Download Manager 下载所选的 {} 个链接	Geselecteerde links downloaden met Mac Download Manager ({})
+视频受版权保护，已停止且未保存	De video is tegen kopiëren beveiligd. Gestopt, niets bewaard.
+视频超过 2 GB，已停止	De video is groter dan 2 GB. Gestopt.
+页面已切换到别的视频，已停止	De pagina ging naar een andere video. Gestopt.
+已停止	Gestopt
+保存失败，请重试	Bewaren mislukt. Probeer het opnieuw.
+正在发送到 Mac Download Manager	Versturen naar Mac Download Manager
+已发送，请在 Mac Download Manager 确认保存	Verstuurd. Bevestig de download in Mac Download Manager.
+@name	Mac Download Manager · Downloads en video
+@description	Neemt downloads van gangbare bestanden over, vindt video’s op de huidige pagina en stuurt ze naar de Mac Download Manager-app op je Mac.
+@force	Stuur de volgende download naar Mac Download Manager (15 seconden)
+@bypass	Laat Chrome de volgende download doen (15 seconden)
+@menuLink	Downloaden met Mac Download Manager
+@menuSingle	Downloaden met Mac Download Manager in één verzoek (eenmalige links)
+@menuSelected	Geselecteerde links downloaden met Mac Download Manager
+@menuAll	Alle links downloaden met Mac Download Manager
+macOS 下载管理器，免费，仅限非商业用途。	Een downloadmanager voor macOS. Gratis, alleen voor niet-commercieel gebruik.
+查看新版本	Zoek nieuwe versies
+反馈问题	Meld een probleem
+我已阅读并同意用户协议和隐私政策	Ik heb de voorwaarden en het privacybeleid gelezen en ga akkoord
+同意并继续	Akkoord en ga door
+不同意并退出	Weiger en stop
+分段取数据失败，改为单段重试	Ophalen in delen mislukt. Opnieuw proberen in één keer.
+找不到 Mac Download Manager 应用，请重新安装	De Mac Download Manager-app is niet gevonden. Installeer hem opnieuw.
+没有连上 Mac Download Manager，请先打开一次 Mac Download Manager 应用	Niet verbonden met Mac Download Manager. Open de Mac Download Manager-app één keer.
+没有连上 Mac Download Manager，请先打开一次 Mac Download Manager 应用。	Niet verbonden met Mac Download Manager. Open de Mac Download Manager-app één keer.
+分段快取	Snel, in delen
+小播放器数量：{} 个	Kleine spelers: {}
+点此更改	Klik om te wijzigen
+在页面左下角分段取，存完在 Mac Download Manager 确认。	Haalt op in kleine spelers linksonder. Bevestig daarna in Mac Download Manager.
+YouTube 要求登录，独立下载不可用。请用上面的「边播边存」。	YouTube vraagt om inloggen, dus een aparte download kan niet. Gebruik hierboven ‘Bewaren tijdens afspelen’.
+{} 个	{}
+✓ {} 个	✓ {}
+默认	Standaard
+网速够时，开得越多通常越快，但更占内存和网速。如果画质下降、反复重取，请调少。短视频会自动少开。	Met een snelle verbinding zijn meer spelers meestal sneller, maar ze gebruiken meer geheugen en bandbreedte. Kies er minder als de kwaliteit daalt of delen opnieuw worden opgehaald. Korte video’s gebruiken er automatisch minder.
+等待广告结束	wacht op het einde van de advertentie
+Mac Download Manager 连接已断开，请检查下载列表后重试	De verbinding met Mac Download Manager is verbroken. Controleer de downloadlijst en probeer het opnieuw.
+已结束传输，请在 Mac Download Manager 查看结果	Overdracht klaar. Bekijk het resultaat in Mac Download Manager.
+选择语言	Taal kiezen
+退出并重新打开 Mac Download Manager 后生效	Wordt van kracht nadat u Mac Download Manager hebt afgesloten en opnieuw geopend
+核对文件…	Bestand controleren…
+粘贴网站给出的 MD5、SHA-1、SHA-256 或 SHA-512 校验值	Plak de MD5-, SHA-1-, SHA-256- of SHA-512-waarde van de website
+文件与校验值一致	Het bestand komt overeen
+文件与校验值不一致，请重新下载	Het bestand komt niet overeen. Download het opnieuw.
+校验值格式不对	Dit is geen geldige controlesom
+解压	Uitpakken
+解压失败，文件可能已损坏或有密码	Uitpakken mislukt. Het archief is mogelijk beschadigd of beveiligd met een wachtwoord.
+另存为音频（M4A）	Bewaar als audio (M4A)
+没有可保存的声音	Er is geen geluid om te bewaren
+下载完成后自动解压	Archieven uitpakken na het downloaden
+导入播放列表…	Afspeellijst importeren…
+粘贴播放列表网址	Plak het adres van de afspeellijst
+没有找到可导入的视频	Geen video’s gevonden om te importeren
+下载字幕	Ondertitels downloaden
+没有找到字幕	Geen ondertitels gevonden
+正在处理…	Bezig met verwerken…
+BT 下载	BitTorrent-download
+打开种子文件…	Torrentbestand openen…
+正在获取种子信息	Torrentgegevens ophalen
+无法读取种子文件	Het torrentbestand kan niet worden gelezen
+下载时会向其他用户上传已下载的部分，对方能看到你的 IP 地址。BT 不使用代理。	Tijdens het downloaden uploadt Mac Download Manager de delen die je al hebt naar anderen. Zij kunnen je IP-adres zien. BitTorrent gebruikt de proxy niet.
+BT 上传上限	Uploadlimiet voor BitTorrent
+暂时没有人提供此文件，已保留进度，请稍后再试	Niemand deelt dit bestand op dit moment. Je voortgang is bewaard. Probeer het later opnieuw.
+BT 下载失败，请稍后再试	BitTorrent-download mislukt. Probeer het later opnieuw.
+其他地址	Andere adressen
+可不填。同一文件的其他下载地址，用空格分隔	Optioneel. Andere links naar hetzelfde bestand, gescheiden door spaties
+更换下载地址…	Downloadadres wijzigen…
+列表里有一个未完成的同名文件，要用新地址接着下载吗？	Er is een onvoltooide download met dezelfde naam. Doorgaan met het nieuwe adres?
+Mac Download Manager 会先核对内容，一致才接着下载。	Mac Download Manager controleert eerst de inhoud en gaat alleen door als die overeenkomt.
+接着下载	Doorgaan met die download
+作为新任务添加	Toevoegen als nieuwe download
+这个地址的文件与已下载的部分不一致，原来的进度已保留	Het bestand op dit adres komt niet overeen met wat al is gedownload. Je voortgang is behouden.
+新地址不支持续传，原来的进度已保留	Het nieuwe adres ondersteunt hervatten niet. Je voortgang is behouden.
+正在核对	Controleren
+使用中	In gebruik
+已停用	Niet gebruikt
+外观	Weergave
+跟随系统	Zoals systeem
+浅色	Licht
+深色	Donker
+正在录制直播	Livestream wordt opgenomen
+停止录制并保存	Opname stoppen en bewaren
+网站规则	Regels per website
+网站规则…	Regels per website…
+分时段限速	Geplande snelheidslimiet
+分时段限速…	Geplande snelheidslimiet…
+手机和命令行	Telefoon en opdrachtregel
+手机和命令行…	Telefoon en opdrachtregel…
+从链接选择文件	Bestanden uit een link kiezen
+从链接选择文件…	Bestanden uit een link kiezen…
+插件	Plug-ins
+插件…	Plug-ins…
+悬浮小窗	Zwevend neerzetvenster
+预览已下载的部分	Gedownload deel bekijken
+正在做种	Wordt gedeeld
+停止做种	Stoppen met delen
+先下载开头和结尾，方便预览	Eerst begin en einde downloaden voor een voorvertoning
+BT 下载完成后做种	Delen nadat een torrent klaar is
+不做种	Niet delen
+到分享率 %@	Tot verhouding %@
+每天更新公共 Tracker 列表	Openbare trackerlijst dagelijks bijwerken
+请在 Mac 上重新扫描二维码	Scan de QR-code op je Mac opnieuw
+允许用手机控制 Mac Download Manager	Telefoons Mac Download Manager laten bedienen
+手机和 Mac 连同一个 Wi-Fi，扫码后可以查看、添加、暂停和继续下载。同一网络里的人可能看到文件名，请只在信任的网络使用。	Verbind je telefoon met hetzelfde wifi-netwerk en scan de code om downloads te bekijken, toe te voegen, te pauzeren en te hervatten. Anderen op dat netwerk kunnen mogelijk bestandsnamen zien. Gebruik dit alleen op netwerken die je vertrouwt.
+取消所有手机的权限	Toegang voor alle telefoons intrekken
+用手机相机扫描二维码	Scan met de camera van je telefoon
+请先连接 Wi-Fi	Maak eerst verbinding met wifi
+允许命令行和 AI 助手控制 Mac Download Manager	Opdrachtregel en AI-assistenten Mac Download Manager laten bedienen
+只对这台 Mac 上的程序开放，可以查看、添加、暂停和继续下载，不能删除。	Alleen voor programma’s op deze Mac. Ze kunnen downloads bekijken, toevoegen, pauzeren en hervatten, maar niet verwijderen.
+对这些网站和它们的子域名，使用单独的连接数、限速和保存目录。	Gebruik aparte verbindingen, snelheidslimieten en mappen voor deze websites en hun subdomeinen.
+域名，例如 example.org	Domein, bijvoorbeeld example.org
+每天在这个时段限速	Snelheid elke dag tijdens deze uren beperken
+把链接拖到这里下载	Sleep een link hierheen om te downloaden
+下载时不让 Mac 自动睡眠	Mac actief houden tijdens het downloaden
+下载完成或失败时发系统通知	Melding tonen als een download klaar is of mislukt
+登录 Mac 时自动打开 Mac Download Manager	Mac Download Manager openen bij het inloggen
+没有找到文件，请检查链接	Geen bestanden gevonden. Controleer de link.
+服务器的身份与上次不同，已停止连接	De identiteit van de server is sinds de vorige keer veranderd. Verbinding verbroken.
+连接失败，请稍后再试	Verbinding mislukt. Probeer het later opnieuw.
+这不是有效的 Mac Download Manager 插件	Dit is geen geldige Mac Download Manager-plug-in
+只添加你信任的插件。它可以访问以下网站：	Voeg alleen plug-ins toe die je vertrouwt. Deze heeft toegang tot:
+要添加插件“%@”吗？	Plug-in ‘%@’ toevoegen?
+支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV 和 SFTP 文件夹。	Werkt met openbare links van GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive en pixeldrain, en met WebDAV- en SFTP-mappen.
+插件让 Mac Download Manager 支持更多网站。它们不能读写你的文件，只能访问自己声明的网站。	Met plug-ins ondersteunt Mac Download Manager meer websites. Ze kunnen je bestanden niet lezen of wijzigen en hebben alleen toegang tot de websites die ze opgeven.
+添加插件…	Plug-in toevoegen…
+截取片段…	Fragment knippen…
+去掉标记的广告片段	Gemarkeerde sponsorfragmenten verwijderen
+只下载片段	Alleen een fragment downloaden
+音轨语言	Audiotaal
+写入封面和章节	Omslag en hoofdstukken toevoegen
+无法截取，请检查时间	Fragment kon niet worden geknipt. Controleer de tijden.
+这个视频没有标记的广告片段	Deze video heeft geen gemarkeerde sponsorfragmenten
+时间写成 1:30 这样，留空表示从头或到尾。原视频会保留，起点会对齐到前面最近的关键画面。	Schrijf tijden als 1:30 of laat een veld leeg voor het begin of einde. De originele video blijft bewaard en het fragment begint bij het dichtstbijzijnde eerdere keyframe.
+@menuMedia	Afbeeldingen en video’s op deze pagina downloaden met Mac Download Manager
+复制	Kopiëren
+显示文件	Bestanden tonen
+另存为音频（MP3）	Bewaar als audio (MP3)
+订阅…	Abonnementen…
+订阅	Abonnementen
+自动命名…	Automatische namen…
+自动命名	Automatische namen
+下载统计…	Downloadstatistieken…
+下载统计	Downloadstatistieken
+重复文件…	Dubbele bestanden…
+重复文件	Dubbele bestanden
+压缩包密码…	Archiefwachtwoorden…
+自动生成字幕…	Ondertitels genereren…
+网络中断或睡眠后自动继续下载	Downloads hervatten na netwerkuitval of sluimerstand
+网络中断，恢复后自动继续	Netwerk onderbroken. Gaat automatisch verder.
+播客、RSS、视频频道或播放列表有新内容时，自动加入当前队列。每小时检查一次，Mac Download Manager 需要开着。	Nieuwe items van podcasts, RSS, videokanalen of afspeellijsten komen in de huidige wachtrij. Elk uur gecontroleerd zolang Mac Download Manager open is.
+标题要包含的词，用空格分隔；前面加 - 表示不要	Woorden die in de titel moeten staan. Zet - voor een woord om het uit te sluiten.
+先下载已有的	Bestaande items downloaden
+不下载	Geen
+没有找到可下载的内容	Niets gevonden om te downloaden
+今天	Vandaag
+最近 30 天	Laatste 30 dagen
+总计	Totaal
+只统计下载完成的文件，数据只存在这台 Mac 上。	Telt alleen voltooide downloads. De gegevens blijven op deze Mac.
+在下载过文件的文件夹里查找内容完全相同的文件，不含子文件夹。勾选的会移到废纸篓。	Zoekt identieke bestanden in je downloadmappen, niet in submappen. Aangevinkte bestanden gaan naar de prullenmand.
+没有重复的文件	Geen dubbele bestanden
+移到废纸篓	Verplaats naar prullenmand
+内容与已有文件相同	Gelijk aan een bestaand bestand
+每行一个，解压时依次尝试。只支持带密码的 ZIP。	Eén per regel, op volgorde geprobeerd. Werkt alleen met ZIP-bestanden met wachtwoord.
+解压需要密码	Voor uitpakken is een wachtwoord nodig
+这种加密方式的压缩包不支持	Dit soort versleuteld archief wordt niet ondersteund
+自动给新下载命名和归类	Nieuwe downloads automatisch benoemen en ordenen
+子文件夹	Submap
+name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分层，留空表示不分。	name is de oorspronkelijke naam, site de website, type de categorie. Scheid submappen met / of laat leeg.
+不和迅雷等只下载不上传的客户端连接	Clients weigeren die downloaden zonder te uploaden, zoals Xunlei
+自动生成字幕需要 macOS 26 或更高版本	Ondertitels genereren vereist macOS 26 of nieuwer
+没有识别到说话声	Geen spraak herkend
+选择视频里说的语言。识别在这台 Mac 上进行，声音不会上传。第一次使用一种语言时，macOS 会从 Apple 下载语音模型。	Kies de gesproken taal. De herkenning gebeurt op deze Mac en het geluid wordt niet geüpload. De eerste keer haalt macOS het spraakmodel op bij Apple.
+允许支持 aria2 的脚本和扩展添加下载	Scripts en extensies voor aria2 downloads laten toevoegen
+6800 端口被占用，请先退出 aria2 再重新打开这个开关	Poort 6800 is in gebruik. Stop aria2 en zet dit opnieuw aan.
+最高	Hoogste
+清晰度	Kwaliteit
+只要声音（M4A）	Alleen geluid (M4A)
+只要声音（MP3）	Alleen geluid (MP3)
+点击视频面板时	Bij klikken op het videopaneel
+每次选择清晰度	Elke keer kwaliteit kiezen
+直接下载最高清晰度	Meteen in hoogste kwaliteit downloaden
+保存为	Bewaar als
+备份设置…	Reservekopie van instellingen maken…
+恢复设置…	Instellingen herstellen…
+有编号的可以写成 [001-100] 或 [a-z]，一次最多 1000 个	Schrijf genummerde links als [001-100] of [a-z]. Maximaal 1000 tegelijk.
+有新版本	Nieuwe versie beschikbaar:
+每天检查一次新版本	Eén keer per dag zoeken naar nieuwe versies
+下载完成后运行快捷指令	Na elke download een opdracht uitvoeren
+压缩后没有变小，原文件已保留	Het resultaat was niet kleiner. Het origineel is bewaard.
+转换失败，原文件已保留	Omzetten mislukt. Het origineel is bewaard.
+只支持 MP4、MOV 和 MKV 视频	Alleen MP4-, MOV- en MKV-video’s worden ondersteund
+转换	Omzetten
+压缩视频（HEVC）	Video comprimeren (HEVC)
+压缩为 720p（HEVC）	Comprimeren naar 720p (HEVC)
+做成 GIF…	GIF maken…
+把字幕放进视频	Ondertitels aan het videobestand toevoegen
+时间写成 1:30 这样。留空表示从头开始，长 10 秒。最长 30 秒，原视频会保留。	Schrijf tijden als 1:30. Laat leeg voor de eerste 10 seconden. Maximaal 30 seconden. Het origineel blijft bewaard.
+这不是 Mac Download Manager 的设置备份	Dit is geen reservekopie van Mac Download Manager-instellingen
+现有设置会被替换，下载任务和密码不变。	Je huidige instellingen worden vervangen. Downloads en wachtwoorden blijven gelijk.
+设置已恢复	Instellingen hersteld

@@ -1,6 +1,6 @@
 // Copyright ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠(c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
 // 网页环境⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠，尽早运行。只读查看脚本收到的数据，不改请求、不改响应、不读取账号数据。
-// 1. 按内容识别播放清单：数据开头是 HLS 或 DASH 清单就登记，不看类型和后缀。
+// 1. 按⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠内容识别播放清单：数据开头是 HLS 或 DASH 清单就登记，不看类型和后缀。
 // 2. 边⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠播边存：仅当用户在面板中点击并刷新后启用，保存播放器交给浏览器的媒体数据。
 (()=>{
  const post=(data)=>{try{window.postMessage({flux:1,...data},'*')}catch{}}
@@ -12,7 +12,7 @@
   if(s.startsWith('#EXTM3U'))return 'HLS'
   if(/^(?:<\?xml[^>]*>\s*)?(?:<!--[\s\S]*?-->\s*)*<MPD[\s>]/.test(s))return 'DASH'
  }
- // 图片外壳：PNG 的 roUd 数据块，或清单直接接在图片数据后面
+ // 图片外壳⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠：PNG 的 roUd 数据块，或清单直接接在图片数据后面
  async function peel(b){
   if(b[0]===0x89){
    const v=new DataView(b.buffer,b.byteOffset,b.byteLength)
@@ -156,7 +156,7 @@
   }
  }
 
- // 面板询问 YouTube 播放器有哪些画质
+ // 面板询问⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ YouTube 播放器有哪些画质
  const heights={tiny:144,small:240,medium:360,large:480,hd720:720,hd1080:1080,hd1440:1440,hd2160:2160,highres:4320}
  window.addEventListener('message',e=>{
   if(e.source!==window||e.data?.fluxLevels!==1)return
@@ -166,7 +166,7 @@
  })
 
  // ----⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ 边播边存 ----
- // 分段取：由 capture.js 建立的同源小播放器，框架名写明自己负责的时间范围
+ // 分段取：⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠由 capture.js 建立的同源小播放器，框架名写明自己负责的时间范围
  let part=null
  try{
   const m=window!==window.top&&/^flux-part:(\d+):([\d.]+):([\d.]+|end):([01])$/.exec(window.name)
@@ -199,15 +199,15 @@
  let fast=null,jumped=0
  function hurry(v){
   if(fast?.v!==v){calm();fast={v,rate:v.playbackRate,muted:v.muted}}
-  // 按缓冲余量调速：冲过未取到的部分会让播放器跳段
+  // 按缓冲余⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠量调速：冲过未取到的部分会让播放器跳段
   let ahead=0
   const now=v.currentTime,b=v.buffered
   for(let i=0;i<b.length;i++)if(b.start(i)<=now+0.3&&b.end(i)>now)ahead=b.end(i)-now
-  // YouT⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ube 会按倍速估算带宽并降低画质，所以分段取时保持原速，直接跳到缓冲末尾附近
+  // YouTube 会按倍速估算带宽并降低画质，所以分段取时保持原速，直接跳到缓冲末尾附近
   if(part){
    try{
     v.muted=true
-    // 缓冲较少的播放器到不了 14 秒，隔 3 秒也往前跳一次
+    // 缓冲较少⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠的播放器到不了 14 秒，隔 3 秒也往前跳一次
     if(!v.seeking&&(ahead>14||ahead>6&&Date.now()-jumped>3000)){v.currentTime=now+ahead-(ahead>14?8:3);jumped=Date.now()}
    }catch{}
    return
@@ -223,7 +223,7 @@
    f.v.playbackRate=f.rate;f.v.muted=f.muted
   }catch{}
  }
- // YouT⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ube 自动画质可能在快进时降低，固定为用户刚才看的那一档
+ // YouTube 自动画质可能在快进时降低，固定为用户刚才看的那一档
  let pinned=false
  function pin(){
   if(pinned||!wanted)return
@@ -237,7 +237,7 @@
   pinned=true
  }
  const started=Date.now(),home=place(),tries=new Map()
- // 网站可能从上次看到的位置续播，或中途跳过一段：自动回到缺少的位置补上
+ // 网站可能⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠从上次看到的位置续播，或中途跳过一段：自动回到缺少的位置补上
  function refill(v,gap,lo,hi){
   if(v.paused&&!v.ended&&(part||Date.now()-started<20000))v.play().catch(()=>{})
   if(!gap||v.seeking)return
@@ -257,7 +257,7 @@
   send({capture:state,...extra})
   for(const s of sources)for(const t of s.tracks)t.parts=[]
  }
- // 已覆盖的播放时间：累计每次写入后的缓冲区间，播放器之后清掉也不影响
+ // 已覆盖的⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠播放时间：累计每次写入后的缓冲区间，播放器之后清掉也不影响
  function cover(t){
   let r
   try{r=t.sb.buffered}catch{return}
@@ -293,7 +293,7 @@
    return sb
   }
  }
- // 初始化段里的画面面积；不是初始化段时返回 0
+ // 初始化段⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠里的画面面积；不是初始化段时返回 0
  function area(data){
   const u=new Uint8Array(data.buffer||data,data.byteOffset||0,Math.min(data.byteLength,4000)),two=i=>u[i]*256+u[i+1]
   if(ascii(u.subarray(4,8))==='ftyp'){
@@ -314,7 +314,7 @@
   const n=/^video/.test(t.mime)?area(data):0
   if(!n)return false
   if(n>=best*0.9){
-   // 开头是低画质、随后升高：丢掉低画质画面，只保留升高后的部分
+   // 开头是低⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠画质、随后升高：丢掉低画质画面，只保留升高后的部分
    if(part?.strict&&best&&n>best*1.1&&(t.size||t.risen)){
     t.floor=Math.max(t.floor,...t.cover.map(x=>x[1]))
     if(t.floor<part.hi-1){
@@ -384,7 +384,7 @@
   const missing=tracks.map(t=>gaps(t.cover,lo,hi,end))
   if(total!==grown){grown=total;grownAt=Date.now()}
   const worst=Math.max(...missing.map(m=>m.reduce((n,[a,b])=>n+b-a,0)))
-  // 片尾可能只写入了半个分段，等数据停下来再结束
+  // 片尾可能⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠只写入了半个分段，等数据停下来再结束
   if(worst>0||tracks.some(t=>t.sb.updating)||hi===end&&Date.now()-grownAt<800){
    const gap=missing.flat().sort((a,b)=>a[0]-b[0])[0]
    if(s.ms===current)refill(v,gap,lo,hi)

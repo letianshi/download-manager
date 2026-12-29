@@ -1,0 +1,533 @@
+{
+"lang": {
+"message": "hu"
+},
+"name": {
+"message": "Mac Download Manager · Letöltések és videó"
+},
+"description": {
+"message": "Átveszi a gyakori fájlok letöltését, megkeresi az aktuális oldal videóit, és elküldi őket a Macen futó Mac Download Manager alkalmazásnak."
+},
+"force": {
+"message": "A következő letöltés küldése a Mac Download Managernek (15 másodperc)"
+},
+"bypass": {
+"message": "A következő letöltést a Chrome kezelje (15 másodperc)"
+},
+"menuLink": {
+"message": "Letöltés Mac Download Managerrel"
+},
+"menuSingle": {
+"message": "Letöltés Mac Download Managerrel egyetlen kéréssel (egyszer használható linkek)"
+},
+"menuSelected": {
+"message": "Kijelölt linkek letöltése Mac Download Managerrel"
+},
+"menuAll": {
+"message": "Összes link letöltése Mac Download Managerrel"
+},
+"menuMedia": {
+"message": "Az oldal képeinek és videóinak letöltése a Mac Download Managerrel"
+},
+"s0": {
+"message": "Letöltések"
+},
+"s1": {
+"message": "Feladatok"
+},
+"s2": {
+"message": "Leállítás"
+},
+"s3": {
+"message": "Bezárás"
+},
+"s4": {
+"message": "Frissítés"
+},
+"s5": {
+"message": "Cím"
+},
+"s6": {
+"message": "Link másolása"
+},
+"s7": {
+"message": "Méret"
+},
+"s8": {
+"message": "Megnyitás"
+},
+"s9": {
+"message": "Fájl"
+},
+"s10": {
+"message": "Forrás"
+},
+"s11": {
+"message": "Nézet"
+},
+"s12": {
+"message": "Minden"
+},
+"s13": {
+"message": "Állapot"
+},
+"s14": {
+"message": "Bejelentkezés"
+},
+"s15": {
+"message": "OK"
+},
+"s16": {
+"message": "Folytatás"
+},
+"s17": {
+"message": "Letöltés folytatása"
+},
+"s18": {
+"message": "Megerősítés"
+},
+"s19": {
+"message": "Ellenőrzés"
+},
+"s20": {
+"message": "Kapcsolatok: {}"
+},
+"s21": {
+"message": "Körülbelül {}"
+},
+"s22": {
+"message": "Ismeretlen"
+},
+"s23": {
+"message": "Videó"
+},
+"s24": {
+"message": "Kapcsolat"
+},
+"s25": {
+"message": "Megjelenítés"
+},
+"s26": {
+"message": "Ne jelenjen meg"
+},
+"s27": {
+"message": "Igen"
+},
+"s28": {
+"message": "Nem"
+},
+"s29": {
+"message": "később"
+},
+"s30": {
+"message": "Ne tegyen semmit"
+},
+"s31": {
+"message": "Diagnosztika másolása"
+},
+"s32": {
+"message": "Gyakori fájlok átvétele"
+},
+"s33": {
+"message": "Letöltési panel megjelenítése a webes videókon"
+},
+"s34": {
+"message": "Letöltésgomb megjelenítése több kijelölt linknél"
+},
+"s35": {
+"message": "Kis videópanel"
+},
+"s36": {
+"message": "Pozíció visszaállítása"
+},
+"s37": {
+"message": "Egy kapcsolat használata böngésző-munkamenetekhez"
+},
+"s38": {
+"message": "Videópanel testreszabása"
+},
+"s39": {
+"message": "Megjelenített formátumok"
+},
+"s40": {
+"message": "Üresen mindent megjelenít"
+},
+"s41": {
+"message": "Szóközzel válassza el, pl. mp4 webm hls dash. Adatfolyamhoz m3u8 és mpd is megadható."
+},
+"s42": {
+"message": "Normál videók elrejtése ez alatt"
+},
+"s43": {
+"message": "KB"
+},
+"s44": {
+"message": "Az ismeretlen méretű fájlok továbbra is megjelennek."
+},
+"s45": {
+"message": "Pozíció"
+},
+"s46": {
+"message": "Jobbra fent"
+},
+"s47": {
+"message": "Balra fent"
+},
+"s48": {
+"message": "Mentés és alkalmazás"
+},
+"s49": {
+"message": "Csatlakozás…"
+},
+"s50": {
+"message": "Videók ezen az oldalon"
+},
+"s51": {
+"message": "Ellenőrizze a formátumneveket"
+},
+"s52": {
+"message": "Mentve"
+},
+"s53": {
+"message": "Csatlakoztatva a Mac Download Managerhez · Option-kattintás a linkre: letöltés Chrome-mal"
+},
+"s54": {
+"message": "Videópanel ismételt megjelenítése ezen a webhelyen"
+},
+"s55": {
+"message": "Visszaállítva. Töltse újra az oldalt."
+},
+"s56": {
+"message": "Az oldal által kínált"
+},
+"s57": {
+"message": "Elküldve a Mac Download Managernek"
+},
+"s58": {
+"message": "A link megváltozott, vagy a küldés sikertelen. Nyissa meg újra a panelt."
+},
+"s59": {
+"message": "Ez a tartalom védett, nem tölthető le."
+},
+"s60": {
+"message": "Külön letöltés"
+},
+"s61": {
+"message": "Nem kell lejátszani. Miután a Mac Download Manager megkapta a letöltést, bezárhatja az oldalt."
+},
+"s62": {
+"message": "Töltse újra a videó oldalát, és próbálja újra."
+},
+"s63": {
+"message": "Elérhető minőségek keresése"
+},
+"s64": {
+"message": "Ellenőrzés…"
+},
+"s65": {
+"message": "{} Kattintson az újrapróbáláshoz."
+},
+"s66": {
+"message": "Legjobb minőség"
+},
+"s67": {
+"message": "Küldés a Mac Download Managernek"
+},
+"s68": {
+"message": "Elküldve"
+},
+"s69": {
+"message": "A küldés sikertelen. Próbálja újra."
+},
+"s70": {
+"message": "Töltse újra az oldalt, játssza le a videót, majd nyissa meg újra a panelt."
+},
+"s71": {
+"message": "Minőségek lekérdezése a webhelytől"
+},
+"s72": {
+"message": "MP4-be egyesítve"
+},
+"s73": {
+"message": "Másolva"
+},
+"s74": {
+"message": "Videóminőség"
+},
+"s75": {
+"message": "A küldés sikertelen. Próbálja újra."
+},
+"s76": {
+"message": "Böngésző"
+},
+"s77": {
+"message": "Letöltés Chrome-mal a jelenlegi bejelentkezéssel"
+},
+"s78": {
+"message": "Nincs mentve"
+},
+"s79": {
+"message": "Jelentkezzen be újra itt: {}, majd folytassa. A folyamat megmarad."
+},
+"s80": {
+"message": "Bejelentkeztem, folytatás"
+},
+"s81": {
+"message": "Fájlverzió ellenőrzése…"
+},
+"s82": {
+"message": "Nyissa meg újra a panelt, és próbálja újra"
+},
+"s83": {
+"message": "Ismeretlen minőség"
+},
+"s84": {
+"message": "A webhely bejelentkezést vagy ellenőrzést kér. Nem található letölthető minőség."
+},
+"s85": {
+"message": "A videóoldal átirányított. A link lejárhatott, vagy bejelentkezést igényel."
+},
+"s86": {
+"message": "A webhely megtagadta a hozzáférést a videóhoz."
+},
+"s87": {
+"message": "Túl sok kérés. Próbálja újra később."
+},
+"s88": {
+"message": "Ez az oldal nem támogatott."
+},
+"s89": {
+"message": "Ez a videó másolásvédett. A Mac Download Manager nem tölti le."
+},
+"s90": {
+"message": "A minőségek ellenőrzése túllépte az időkorlátot. Próbálja újra később."
+},
+"s91": {
+"message": "Nem található egyesíthető hang- és videóformátum."
+},
+"s92": {
+"message": "A videóminőségek nem kérhetők le. Ellenőrizze a linket és a hozzáférését a webhelyhez."
+},
+"s93": {
+"message": "A lejátszó videofolyama"
+},
+"s94": {
+"message": "{}-adatfolyam"
+},
+"s95": {
+"message": "Csak kép. A teljes videóhoz töltse újra az oldalt."
+},
+"s96": {
+"message": "Hossz: {}"
+},
+"s97": {
+"message": "Mac Download Manager: Videó letöltése"
+},
+"s98": {
+"message": "Videó letöltése"
+},
+"s99": {
+"message": "Panel elrejtése"
+},
+"s100": {
+"message": "Elküldve a Mac Download Managernek"
+},
+"s101": {
+"message": "A küldés sikertelen. Ellenőrizze a Mac Download Managert."
+},
+"s102": {
+"message": "Nem indítható. Próbálja újra."
+},
+"s103": {
+"message": "Mentés lejátszás közben"
+},
+"s104": {
+"message": "Gyorsan, hang nélkül játszik le, mentés után leáll"
+},
+"s105": {
+"message": "Most játszott: {}"
+},
+"s106": {
+"message": "Lejátszó ellenőrzése…"
+},
+"s107": {
+"message": "nem kell tovább lejátszani"
+},
+"s108": {
+"message": "Minőségek ellenőrzése…"
+},
+"s109": {
+"message": "A videó megváltozott. Válasszon újra."
+},
+"s110": {
+"message": "Teljes videó"
+},
+"s111": {
+"message": "Lehet, hogy csak kép vagy hang"
+},
+"s112": {
+"message": "Minőségek lekérdezése a webhelytől folyamatban…"
+},
+"s113": {
+"message": "Nem az oldal fő videója játszódik le. Lehet, hogy hirdetés megy."
+},
+"s114": {
+"message": "A Mac Download Manager nem talált teljes fájlt vagy minőséglistát."
+},
+"s115": {
+"message": "Minőségek újbóli ellenőrzése"
+},
+"s116": {
+"message": "A formátum- vagy méretbeállítások minden forrást elrejtenek."
+},
+"s117": {
+"message": "Nem található letölthető videó. Először játssza le a videót, vagy töltse újra az oldalt, és próbálja újra."
+},
+"s118": {
+"message": "További minőségek keresése"
+},
+"s119": {
+"message": "Webhely megkérdezése"
+},
+"s120": {
+"message": "Cookie-k és linkek nélkül"
+},
+"s121": {
+"message": "A másolás sikertelen"
+},
+"s122": {
+"message": "Mentve: {}"
+},
+"s123": {
+"message": "Hiányzik: {} – {}. A Mac Download Manager automatikusan visszatér ehhez a részhez."
+},
+"s124": {
+"message": "Videó lekérése. Ne zárja be és ne töltse újra az oldalt."
+},
+"s125": {
+"message": "Mentés leállítása"
+},
+"s126": {
+"message": "Az eddig mentett rész elvész"
+},
+"s127": {
+"message": "Mentés: {}"
+},
+"s128": {
+"message": "Kilépés a teljes képernyőből"
+},
+"s129": {
+"message": "Teljes képernyő"
+},
+"s130": {
+"message": "Ha nem érhető el, kitölti az oldalt"
+},
+"s131": {
+"message": "Teljes panel használata"
+},
+"s132": {
+"message": "Kis panel használata"
+},
+"s133": {
+"message": "Minden webhely"
+},
+"s134": {
+"message": "Panel elrejtése most"
+},
+"s135": {
+"message": "Csak ezen az oldalon"
+},
+"s136": {
+"message": "Soha ne jelenjen meg ezen a webhelyen"
+},
+"s137": {
+"message": "Kijelölt linkek letöltése Mac Download Managerrel ({})"
+},
+"s138": {
+"message": "A videó másolásvédett. Leállítva, semmi sem lett mentve."
+},
+"s139": {
+"message": "A videó nagyobb 2 GB-nál. Leállítva."
+},
+"s140": {
+"message": "Az oldal másik videóra váltott. Leállítva."
+},
+"s141": {
+"message": "Leállítva"
+},
+"s142": {
+"message": "A mentés sikertelen. Próbálja újra."
+},
+"s143": {
+"message": "Küldés a Mac Download Managernek folyamatban"
+},
+"s144": {
+"message": "Elküldve. Erősítse meg a letöltést a Mac Download Managerben."
+},
+"s145": {
+"message": "A részenkénti lekérés sikertelen. Újrapróbálás egyben."
+},
+"s146": {
+"message": "A Mac Download Manager alkalmazás nem található. Telepítse újra."
+},
+"s147": {
+"message": "Nincs kapcsolat a Mac Download Managerrel. Nyissa meg egyszer a Mac Download Manager alkalmazást."
+},
+"s148": {
+"message": "Nincs kapcsolat a Mac Download Managerrel. Nyissa meg egyszer a Mac Download Manager alkalmazást."
+},
+"s149": {
+"message": "Gyors, részenként"
+},
+"s150": {
+"message": "Kis lejátszók: {}"
+},
+"s151": {
+"message": "Kattintson a módosításhoz"
+},
+"s152": {
+"message": "Kis lejátszókban töltődik a bal alsó sarokban. A végén erősítse meg a Mac Download Managerben."
+},
+"s153": {
+"message": "A YouTube bejelentkezést kér, ezért a külön letöltés nem érhető el. Használja a fenti „Mentés lejátszás közben” lehetőséget."
+},
+"s154": {
+"message": "{}"
+},
+"s155": {
+"message": "✓ {}"
+},
+"s156": {
+"message": "Alapértelmezett"
+},
+"s157": {
+"message": "Gyors kapcsolatnál több lejátszó általában gyorsabb, de több memóriát és sávszélességet használ. Csökkentse, ha romlik a minőség vagy ismétlődik a lekérés. A rövid videók automatikusan kevesebbet használnak."
+},
+"s158": {
+"message": "várakozás a hirdetés végére"
+},
+"s159": {
+"message": "Megszakadt a kapcsolat a Mac Download Managerrel. Ellenőrizze a letöltési listát, és próbálja újra."
+},
+"s160": {
+"message": "Az átvitel kész. Az eredmény a Mac Download Managerben látható."
+},
+"s161": {
+"message": "Másolás"
+},
+"s162": {
+"message": "Legjobb"
+},
+"s163": {
+"message": "Minőség"
+},
+"s164": {
+"message": "A videópanelre kattintáskor"
+},
+"s165": {
+"message": "Minőség választása minden alkalommal"
+},
+"s166": {
+"message": "Azonnali letöltés a legjobb minőségben"
+}
+}

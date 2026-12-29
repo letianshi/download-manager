@@ -1,5 +1,5 @@
 // Copyright ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠(c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
-// B 站播⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠放器地址：时长匹配、8K 与编码选择、受保护内容、伪造地址，以及后台再次校验
+// B 站播放器地址：时长匹配、8K 与编码选择、受保护内容、伪造地址，以及后台再次校验
 const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path'),assert=require('node:assert/strict')
 const read=f=>fs.readFileSync(path.join(__dirname,'../Chrome',f),'utf8')
 const c=vm.createContext({URL});vm.runInContext(read('quality.js'),c)

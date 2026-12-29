@@ -1,5 +1,5 @@
 # Copyright ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠(c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
-"""Flux 动态传输数据完整性测试（第 2 步）。
+"""Mac Download Manager 动态传输数据完整性测试（第 2 步）。
 
 只启动本机回环服务，使用临时目录，不读写 FluxLocal。
 验收口径：退出码 0 时输出必须与服务器当前版本逐字节相同；
@@ -110,14 +110,14 @@ def fresh():
 with tempfile.TemporaryDirectory() as d:
     os.chdir(d)
 
-    # 1 进程被⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ SIGKILL 后续传：模拟应用崩溃或被强制退出
+    # 1 进程被 SIGKILL 后续传：模拟应用崩溃或被强制退出
     fresh(); setserver(delay=0.1); kills = []
     for t in (1.4, 1.4, 1.4):
         p = start(cfg()); time.sleep(t); p.kill(); p.wait(); kills.append(done())
     rc, _ = run(cfg())
     case('SIGKILL 三次后续传', kills[0] > 0 and kills[2] > kills[0] and rc == 0 and payload() == A, f'中断时已记录字节 {kills}，最终 rc={rc}')
 
-    # 2 同长度⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠换 ETag，续传仍带旧标识：必须拒绝，不得拼接
+    # 2 同长度换 ETag，续传仍带旧标识：必须拒绝，不得拼接
     fresh(); setserver(delay=0.1); p = start(cfg()); time.sleep(1.4); p.kill(); p.wait(); before = done()
     setserver(body=B, etag='"v2"', delay=0.03)
     rc, _ = run(cfg('"v1"'))
@@ -125,21 +125,21 @@ with tempfile.TemporaryDirectory() as d:
     rc, _ = run(cfg('"v2"'))
     case('换用新 ETag 重新开始', rc == 0 and payload() == B, f'rc={rc}，结果等于新版本={payload()==B}')
 
-    # 3 下载过⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠程中服务器换版本
+    # 3 下载过程中服务器换版本
     fresh(); p = start(cfg()); time.sleep(0.3); setserver(body=B, etag='"v2"')
     rc = p.wait(timeout=60)
     ok = (rc == 0 and payload() == A) or (rc != 0 and done() < SIZE)
     case('传输中途换版本', ok, f'rc={rc}，记录 {done()}')
 
-    # 4 服务器⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠忽略 Range，返回 200 全量
+    # 4 服务器忽略 Range，返回 200 全量
     fresh(); setserver(mode='norange'); rc, _ = run(cfg())
     case('服务器忽略 Range', rc == 12 and done() == 0, f'rc={rc}，记录 {done()}')
 
-    # 5 返回 ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠200 HTML 登录页
+    # 5 返回 200 HTML 登录页
     fresh(); setserver(mode='html'); rc, _ = run(cfg())
     case('返回 200 HTML', rc == 12 and done() == 0, f'rc={rc}')
 
-    # 6 服务器⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠忽略 If-Range，仍返回 206 但内容和 ETag 已换
+    # 6 服务器忽略 If-Range，仍返回 206 但内容和 ETag 已换
     fresh(); setserver(delay=0.1); p = start(cfg()); time.sleep(1.4); p.kill(); p.wait(); before = done()
     setserver(body=B, etag='"v2"', mode='ignore-ifrange', delay=0.03); rc, _ = run(cfg('"v1"'))
     case('忽略 If-Range 的 206 新版本', before > 0 and rc == 12 and done() < SIZE, f'中断前 {before} 字节，rc={rc}')
@@ -148,7 +148,7 @@ with tempfile.TemporaryDirectory() as d:
     fresh(); setserver(mode='gzip'); rc, _ = run(cfg())
     case('Content-Encoding 变化', rc == 12, f'rc={rc}')
 
-    # 8 磁盘写⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠满：写入约 3 MiB 后 pwrite 抛 ENOSPC（故障注入，不是真实满盘）
+    # 8 磁盘写满：写入约 3 MiB 后 pwrite 抛 ENOSPC（故障注入，不是真实满盘）
     fresh()
     inject = ("import errno,os,runpy,sys,threading\n"
               "n=[0];l=threading.Lock();real=os.pwrite\n"
@@ -164,12 +164,12 @@ with tempfile.TemporaryDirectory() as d:
     case('磁盘写满：退出码 13、不重试、可续传', full_rc == 13 and spent < 1.5 and kept < SIZE and rc == 0 and payload() == A,
          f'满盘 rc={full_rc}，耗时 {spent:.1f}s，保留 {kept} 字节，错误信息={err.strip()[:60]!r}，释放后 rc={rc}')
 
-    # 9 SIG⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠TERM（应用暂停）后续传
+    # 9 SIGTERM（应用暂停）后续传
     fresh(); p = start(cfg()); time.sleep(0.3); p.terminate(); trc = p.wait(); kept = done()
     rc, _ = run(cfg())
     case('暂停（SIGTERM）后续传', rc == 0 and payload() == A, f'暂停 rc={trc}，保留 {kept}，续传 rc={rc}')
 
-    # 10 落盘⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠快照：ranges 记录的进度不得超过实时进度，且记录的区间内容必须正确
+    # 10 落盘快照：ranges 记录的进度不得超过实时进度，且记录的区间内容必须正确
     fresh(); p = start(cfg()); samples = []; bad = 0
     for _ in range(12):
         time.sleep(0.1)

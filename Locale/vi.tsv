@@ -1,0 +1,631 @@
+1. 设置起始页	1. Đặt trang bắt đầu
+2. 选择保存位置	2. Chọn nơi lưu
+3. 设置页面和文件过滤器	3. Đặt bộ lọc trang và tệp
+4. 选择要下载的文件	4. Chọn tệp để tải
+Chrome 自动接管的扩展名（空格分隔）	Loại tệp nhận từ Chrome (cách nhau bằng dấu cách)
+Mac Download Manager	Mac Download Manager
+Mac Download Manager 是一款适用于 macOS 的下载管理器，支持多连接下载、断点续传、视频合并和站点抓取。	Mac Download Manager là trình quản lý tải xuống cho macOS, hỗ trợ nhiều kết nối, tải tiếp, ghép video và thu thập trang web.
+FTP 使用被动模式（PASV）	Dùng chế độ thụ động (PASV) cho FTP
+http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
+上一步	Quay lại
+下一步	Tiếp
+下载	Tải xuống
+下载失败	Tải xuống thất bại
+下载完成	Tải xuống hoàn tất
+下载状态	Trạng thái tải xuống
+下载队列	Hàng đợi tải xuống
+下载限额	Giới hạn tải xuống
+下载顺序（上方先开始）	Thứ tự tải (trên trước)
+不再显示此对话框	Không hiện lại hộp thoại này
+不接管以下网站及子域名	Không nhận tải xuống từ các trang này và tên miền phụ
+不限速	Không giới hạn
+临时文件目录（仅对之后新建的普通任务生效）	Thư mục tạm (chỉ áp dụng cho lượt tải thường mới)
+仅 HTTPS 普通文件，Basic 授权仅用于此任务，退出后清除。	Chỉ tệp HTTPS thông thường. Xác thực Basic chỉ dùng cho lượt tải này và bị xóa khi thoát.
+仅作用于扩展支持的常用类型，浏览器安全检查保持启用。	Chỉ áp dụng cho các loại phổ biến mà tiện ích hỗ trợ. Kiểm tra an toàn của trình duyệt vẫn bật.
+仅使用单连接的域名，空格分隔	Tên miền chỉ dùng một kết nối, cách nhau bằng dấu cách
+仅在服务器没有 ETag 时生效。文件内容变化但长度不变时可能拼接出错误文件，默认关闭。	Chỉ áp dụng khi máy chủ không gửi ETag. Nếu tệp thay đổi nhưng độ dài giữ nguyên, kết quả có thể bị hỏng. Mặc định tắt.
+仅检查起始页同源的公开链接，遵守 robots.txt。项目设置会保存在本机。	Chỉ kiểm tra liên kết công khai cùng trang với trang bắt đầu và tuân theo robots.txt. Cài đặt dự án được lưu trên máy Mac này.
+从文本导入链接…	Nhập liên kết từ văn bản…
+从队列移除	Xóa khỏi hàng đợi
+以下站点通过浏览器登录会话接入 Mac Download Manager	Trang dùng phiên đăng nhập trình duyệt với Mac Download Manager
+任务	Tác vụ
+优先下载	Tải trước
+优先使用各分类记住的目录	Ưu tiên thư mục đã nhớ cho từng danh mục
+传输速度	Tốc độ
+使用小图标工具栏	Dùng biểu tượng nhỏ trên thanh công cụ
+使用授权	Dùng xác thực
+使用系统代理设置	Dùng cài đặt proxy của hệ thống
+使用说明	Hướng dẫn sử dụng
+例如 example.org example.net	Ví dụ: example.org example.net
+例如 example.org 包括其子域名。请先在 Chrome 登录。Mac Download Manager 只接收文件内容，不保存浏览器的登录凭据。	Ví dụ, example.org gồm cả tên miền phụ. Hãy đăng nhập bằng Chrome trước. Mac Download Manager chỉ nhận nội dung tệp và không lưu thông tin đăng nhập của trình duyệt.
+保存到	Lưu vào
+保存项目…	Lưu dự án…
+保留站点目录结构	Giữ cấu trúc thư mục của trang
+停止	Dừng
+停止下载	Dừng tải
+停止时间	Giờ dừng
+停止队列	Dừng hàng đợi
+全选	Chọn tất cả
+全部停止	Dừng tất cả
+共 %lld 个文件	Số tệp: %lld
+关于 Mac Download Manager	Giới thiệu Mac Download Manager
+关闭	Đóng
+分段视频没有固定大小，总大小按已下载的分段估算	Video phân đoạn không có kích thước cố định. Tổng số được ước tính từ các đoạn đã tải.
+分段进度    %lld 个分片    最多 %lld 个连接	Đoạn: %lld    Kết nối tối đa: %lld
+分类	Danh mục
+分类名称	Tên danh mục
+删除	Xóa
+刷新	Làm mới
+剩余时间	Thời gian còn lại
+加入队列	Thêm vào hàng đợi
+动态分段    活动连接 %lld    已拆分 %lld 次    重试 %lld 次    平均 %@/秒	Phân đoạn động    Đang chạy: %lld    Lần chia: %lld    Thử lại: %lld    Trung bình: %@/giây
+参数	Tham số
+取消	Hủy
+另存为	Lưu thành
+只把以下网站的文件放入此分类（空格分隔，留空表示所有网站）	Chỉ tệp từ các trang này (cách nhau bằng dấu cách, để trống là tất cả)
+合并 HLS / DASH 视频为 MP4	Ghép video HLS / DASH thành MP4
+同时下载    %lld 个文件	Số tệp tải cùng lúc: %lld
+同时下载的文件数    %lld	Số tệp tải cùng lúc: %lld
+同时下载视频分片数    %lld	Số đoạn video tải cùng lúc: %lld
+在指定时间停止队列	Dừng hàng đợi vào giờ đã đặt
+在指定时间开始所选队列	Bắt đầu hàng đợi đã chọn vào giờ đã đặt
+在队列中上移	Chuyển lên trong hàng đợi
+在队列中下移	Chuyển xuống trong hàng đợi
+地址	Địa chỉ
+地址无效，请勿在代理地址中填写密码。	Địa chỉ không hợp lệ. Đừng đặt mật khẩu trong địa chỉ proxy.
+地址，如 example.org/files	Địa chỉ, ví dụ example.org/files
+域名，用空格分隔	Tên miền, cách nhau bằng dấu cách
+复制介绍	Sao chép văn bản
+复制链接	Sao chép liên kết
+大小	Kích thước
+完成	Xong
+完成后保留下载完成窗口	Hiện cửa sổ khi tải xong
+完成后检查文件	Kiểm tra tệp đã tải bằng
+密码	Mật khẩu
+导出链接…	Xuất liên kết…
+小时最多	giờ, tối đa
+属性	Thuộc tính
+工具栏	Thanh công cụ
+已下载	Đã tải
+已选 %lld 项	Đã chọn: %lld
+已选择 %lld 个	Đã chọn: %lld
+已选择本次授权。如需视频合并，请取消并重新添加无授权链接。	Xác thực đang bật cho lượt tải này. Để ghép video, hãy hủy và thêm lại liên kết không kèm xác thực.
+帮助	Trợ giúp
+应用需保持打开。只安排标为 Q 的任务。失败的文件每 30 秒移到队尾重试，最多 5 次。	Hãy để ứng dụng mở. Chỉ các mục đánh dấu Q được lên lịch. Tệp lỗi được chuyển xuống cuối hàng đợi mỗi 30 giây và thử lại tối đa 5 lần.
+开启限速器	Bật giới hạn tốc độ
+开始下载	Bắt đầu tải
+开始下载时的进度窗口	Cửa sổ tiến trình khi bắt đầu tải
+开始抓取	Bắt đầu thu thập
+开始抓取会直接在所选目录创建独立文件夹，保存页面、图片和样式，重写站内链接。其他文件仍需从结果中选择。	Việc thu thập tạo một thư mục riêng tại nơi đã chọn, lưu trang, hình ảnh và kiểu dáng, đồng thời viết lại liên kết nội bộ. Các tệp khác vẫn cần chọn từ kết quả.
+开始时间	Giờ bắt đầu
+开始队列	Bắt đầu hàng đợi
+恢复系统下载目录	Dùng thư mục Tải về của hệ thống
+恢复默认	Khôi phục mặc định
+恢复默认布局	Khôi phục bố cục mặc định
+恢复默认设置	Khôi phục cài đặt mặc định
+手动添加的下载使用的 User-Agent（留空为默认）	User-Agent cho lượt tải thêm thủ công (để trống là mặc định)
+打开	Mở
+打开分类目录	Mở thư mục danh mục
+打开文件夹	Mở thư mục
+打开方式…	Mở bằng…
+打开离线首页	Mở trang chủ ngoại tuyến
+打开项目…	Mở dự án…
+扩展名，以空格分隔	Phần mở rộng tệp, cách nhau bằng dấu cách
+扩展名，用空格分隔	Phần mở rộng tệp, cách nhau bằng dấu cách
+批量下载…	Tải hàng loạt…
+抓取时另存离线网站	Lưu cả bản sao ngoại tuyến của trang
+排除含有以下文字的地址	Loại trừ địa chỉ chứa văn bản này
+描述	Mô tả
+搜索文件名	Tìm tên tệp
+播放提示音	Phát âm thanh
+改用 Chrome 下载	Tải bằng Chrome
+文件	Tệp
+文件名	Tên tệp
+文件大小	Kích thước tệp
+断点续传	Hỗ trợ tải tiếp
+新建抓取项目…	Dự án thu thập mới…
+新建队列…	Hàng đợi mới…
+显示下载进度	Hiện tiến trình tải
+显示分类	Hiện danh mục
+显示分类树	Hiện danh sách danh mục
+显示文字	Hiện chữ
+显示浏览器下载文件信息时立即开始下载	Bắt đầu tải ngay khi cửa sổ thông tin tệp đang mở
+显示详情 ≫	Hiện chi tiết ≫
+普通任务限速	Giới hạn tốc độ cho lượt tải thường
+普通文件代理	Proxy cho tệp thường
+暂停	Tạm dừng
+最多访问    %lld 页	Số trang truy cập tối đa: %lld
+最大连接数	Kết nối tối đa
+来源	Nguồn
+查看	Xem
+每	Mỗi
+每个任务的速度上限	Giới hạn tốc độ mỗi lượt tải
+每行一个 HTTP、HTTPS 或 FTP 链接	Mỗi dòng một liên kết HTTP, HTTPS hoặc FTP
+浏览…	Duyệt…
+浏览器接管前显示下载文件信息	Hiện thông tin tệp trước khi nhận lượt tải của trình duyệt
+添加	Thêm
+添加 URL…	Thêm URL…
+添加分类	Thêm danh mục
+添加分类…	Thêm danh mục…
+清空	Xóa hết
+点「稍后下载」时选择队列	Hỏi hàng đợi khi tôi bấm “Tải sau”
+状态	Trạng thái
+用户名	Tên người dùng
+留空使用默认网络。代理不用于视频合并和抓取器。	Để trống để dùng mạng mặc định. Proxy không dùng cho ghép video hoặc thu thập trang.
+登录	Đăng nhập
+监视剪贴板中的下载链接	Theo dõi liên kết tải trong bộ nhớ tạm
+目录	Thư mục
+确定	OK
+确认前只写入临时目录。取消或稍后下载会丢弃临时内容。	Trước khi bạn xác nhận, dữ liệu chỉ vào thư mục tạm. Hủy hoặc tải sau sẽ xóa dữ liệu đó.
+移除分类，保留文件	Xóa danh mục, giữ tệp
+移除队列，任务转入主队列	Xóa hàng đợi và chuyển các mục sang hàng đợi chính
+程序路径，例如 /usr/local/bin/clamscan	Đường dẫn chương trình, ví dụ /usr/local/bin/clamscan
+稍后下载	Tải sau
+站点抓取器…	Thu thập trang web…
+继续	Tiếp tục
+继续下载	Tiếp tục tải
+续传时忽略文件修改时间变化	Bỏ qua thay đổi thời gian sửa đổi khi tải tiếp
+编辑分类…	Sửa danh mục…
+网页文件	Tệp từ trang web
+自动拆分剩余区间并复用 HTTP 连接	Tự động chia phần còn lại và dùng lại kết nối HTTP
+计划任务	Lịch tải
+计划任务…	Lịch tải…
+记住此分类的保存目录	Nhớ thư mục này cho danh mục
+账号登录（默认 HTTPS，仅匹配指定主机和端口。子域用 *.example.org，明文 FTP 需写 ftp://）	Đăng nhập trang (mặc định HTTPS, đúng máy chủ và cổng. Dùng *.example.org cho tên miền phụ và ftp:// cho FTP thường)
+跟随链接深度    %lld	Độ sâu liên kết: %lld
+跟随限速器（%lld MiB/s）	Theo giới hạn chung (%lld MiB/giây)
+连接超时    %lld 秒	Thời gian chờ kết nối: %lld giây
+选择列	Chọn cột
+选项	Tùy chọn
+重新连接	Thử lại
+重试次数    %lld	Số lần thử lại: %lld
+队列名称	Tên hàng đợi
+队列完成后	Khi hàng đợi hoàn tất
+限速	Giới hạn tốc độ
+限速器	Bộ giới hạn tốc độ
+隐藏详情 ≪	Ẩn chi tiết ≪
+默认下载目录	Thư mục tải mặc định
+等待中	Đang chờ
+已暂停	Đã tạm dừng
+连接中	Đang kết nối
+连接中…	Đang kết nối…
+下载中	Đang tải
+已完成	Hoàn tất
+未完成	Chưa hoàn tất
+确认	Xác nhận
+正在合并	Đang ghép
+正在合并 {}%	Đang ghép {}%
+正在检查	Đang kiểm tra
+{} 连接	Kết nối: {}
+检查程序报告异常（退出码 {}）	Trình kiểm tra báo có vấn đề (mã thoát {})
+主下载队列	Hàng đợi chính
+约 {}	Khoảng {}
+未知	Không rõ
+请先把 Mac Download Manager 移到「应用程序」文件夹	Hãy chuyển Mac Download Manager vào thư mục Ứng dụng trước
+从那里打开后，才能连接浏览器扩展。	Mở từ đó để tiện ích trình duyệt có thể kết nối.
+需要登录，请在 Chrome 中继续	Cần đăng nhập. Tiếp tục trong Chrome.
+无权访问，请检查登录状态	Bị từ chối truy cập. Kiểm tra xem bạn đã đăng nhập chưa.
+文件版本、区间或等待时间异常，请稍后重试	Phiên bản tệp, phạm vi hoặc thời gian chờ không hợp lệ. Hãy thử lại sau.
+磁盘空间不足，请清理后继续，已保留分段	Không đủ dung lượng đĩa. Hãy giải phóng rồi tiếp tục. Các phần đã tải được giữ lại.
+传输中断，已保留分段，请重试	Truyền tải bị gián đoạn. Các phần đã tải được giữ lại. Hãy thử lại.
+分段不完整	Các đoạn chưa đủ
+浏览器文件大小不匹配	Kích thước tệp không khớp với trình duyệt
+Mac Download Manager 项目.json	Dự án Mac Download Manager.json
+站点抓取器	Thu thập trang web
+正在保存静态页面和资源…	Đang lưu trang và tài nguyên…
+正在分析页面…	Đang phân tích trang…
+未能读取页面	Không đọc được trang
+已检查 {} 页，找到 {} 个文件，跳过 {} 个异常页面	Trang đã kiểm tra: {}. Tệp tìm thấy: {}. Trang bỏ qua: {}
+。已保存 {} 份离线资源，未保存 {} 份。	. Tài nguyên ngoại tuyến đã lưu: {}. Chưa lưu: {}.
+离线首页	Trang chủ ngoại tuyến
+离线网站	Trang ngoại tuyến
+没有可保存的 HTML 页面	Không có trang HTML nào để lưu
+请输入有效的 HTTP 或 HTTPS 起始页	Nhập trang bắt đầu HTTP hoặc HTTPS hợp lệ
+常规	Chung
+文档	Tài liệu
+压缩文件	Tệp nén
+音乐	Nhạc
+程序	Chương trình
+视频	Video
+文件类型	Loại tệp
+连接	Kết nối
+保存至	Lưu vào
+代理	Proxy
+站点登录	Đăng nhập trang
+显示	Hiện
+最小化	Thu nhỏ
+不显示	Không hiện
+授权下载需要 HTTPS	Tải có xác thực cần HTTPS
+网络错误	Lỗi mạng
+会话中断，已保存断点	Phiên bị gián đoạn. Đã lưu tiến trình.
+请在原网页重新发起此下载	Hãy bắt đầu lại lượt tải này từ trang web gốc
+登录已失效，请在 Chrome 重新登录后从 Mac Download Manager 扩展继续	Phiên đăng nhập đã hết hạn. Đăng nhập lại trong Chrome rồi tiếp tục từ tiện ích Mac Download Manager.
+无法读取会话文件，请登录后重新点击下载	Không đọc được tệp. Hãy đăng nhập và bấm tải lại.
+是（验证文件版本）	Có (đã xác minh phiên bản tệp)
+是（FTP REST）	Có (FTP REST)
+是	Có
+否	Không
+会话文件长度不一致	Độ dài tệp không khớp
+视频页对 Mac Download Manager 返回跳转，请在网页播放后从浮窗选择画质	Trang video đã chuyển hướng Mac Download Manager. Hãy phát video trên trang rồi chọn chất lượng trong bảng video.
+视频地址已失效或被站点拒绝，请回到网页重新点击下载	Liên kết video đã hết hạn hoặc bị trang từ chối. Quay lại trang và bấm tải lại.
+站点限流，请稍后继续	Trang đang giới hạn yêu cầu. Hãy tiếp tục sau.
+视频合并失败，请检查链接、访问权限或媒体格式	Không ghép được video. Kiểm tra liên kết, quyền truy cập hoặc định dạng.
+FTP 文件长度不一致，已保留已下载部分	Độ dài tệp FTP không khớp. Phần đã tải được giữ lại.
+拒绝访问，请检查授权	Bị từ chối truy cập. Kiểm tra xác thực.
+服务器繁忙，请稍后继续	Máy chủ đang bận. Hãy tiếp tục sau.
+服务器返回了网页而不是文件，链接可能已过期或需要登录	Máy chủ trả về trang web thay vì tệp. Liên kết có thể đã hết hạn hoặc cần đăng nhập.
+服务器分段响应异常，请重新开始	Máy chủ gửi phản hồi phạm vi không hợp lệ. Hãy bắt đầu lại.
+文件长度异常	Độ dài tệp không như dự kiến
+合并长度错误	Tệp đã ghép có độ dài sai
+无法写入下载安全标记	Không ghi được dấu bảo mật của tệp tải
+编辑分类	Sửa danh mục
+Mac Download Manager 下载列表.txt	Liên kết Mac Download Manager.txt
+批量下载	Tải hàng loạt
+请输入有效的 HTTPS 域名或 ftp:// 地址，账号密码不能含控制字符	Nhập tên miền HTTPS hoặc địa chỉ ftp:// hợp lệ. Tên người dùng và mật khẩu không được chứa ký tự điều khiển.
+钥匙串保存失败，站点设置未更改	Không lưu được vào chuỗi khóa. Cài đặt trang không thay đổi.
+已接收 {}	Đã nhận {}
+已接收 {}，等待确认	Đã nhận {}, đang chờ xác nhận
+下载文件信息	Thông tin tệp tải xuống
+正在获取…	Đang lấy kích thước…
+{}（{} 字节）	{} ({} byte)
+已达到下载限额，{} 自动继续	Đã đạt giới hạn tải. Tự động tiếp tục: {}
+稍后	sau
+无法读取系统代理设置	Không đọc được cài đặt proxy của hệ thống
+已读取系统 HTTPS 代理	Đã nạp proxy HTTPS của hệ thống
+已读取系统 HTTP 代理	Đã nạp proxy HTTP của hệ thống
+已读取系统 SOCKS 代理	Đã nạp proxy SOCKS của hệ thống
+系统未设置手动代理（自动配置脚本不支持），已清空	Hệ thống chưa đặt proxy thủ công (không hỗ trợ tập lệnh tự động). Đã xóa.
+无	Không làm gì
+队列“{}”已完成	Hàng đợi “{}” đã xong
+60 秒后将{}。	Sau 60 giây: {}.
+立即执行	Thực hiện ngay
+退出 Mac Download Manager	Thoát Mac Download Manager
+关闭计算机	Tắt máy tính
+添加 URL	Thêm URL
+文件属性	Thuộc tính tệp
+此链接已在下载列表中	Liên kết này đã có trong danh sách tải
+以编号文件名添加	Thêm với tên có đánh số
+显示已有文件	Hiện tệp đã có
+继续已有任务	Tiếp tục lượt tải đã có
+加入哪个下载队列？	Hàng đợi tải nào?
+删除 {} 条下载记录？	Xóa các mục tải đã chọn ({})?
+未完成的分片会一并移除。已保存的文件将保留。	Các phần chưa xong cũng bị xóa. Tệp đã lưu được giữ lại.
+{}/秒	{}/s
+检测中	Đang kiểm tra
+新建队列	Hàng đợi mới
+告诉朋友	Giới thiệu bạn bè
+删除已完成	Xóa mục đã xong
+站点抓取	Thu thập
+最后尝试日期	Lần thử cuối
+添加日期	Ngày thêm
+全部下载	Tất cả tải xuống
+队列	Hàng đợi
+抓取项目	Thu thập
+打开 Mac Download Manager	Mở Mac Download Manager
+欢迎使用 Mac Download Manager	Chào mừng đến với Mac Download Manager
+用户协议	Điều khoản sử dụng
+隐私政策	Chính sách quyền riêng tư
+第三方许可	Giấy phép bên thứ ba
+复制诊断信息	Sao chép chẩn đoán
+版本 %@	Phiên bản %@
+连接浏览器	Kết nối trình duyệt
+连接浏览器…	Kết nối trình duyệt…
+装上扩展后，在 Chrome 里点下载会交给 Mac Download Manager，网页视频上会出现下载按钮。只需要设置一次。	Khi có tiện ích, các lượt tải bạn bấm trong Chrome sẽ chuyển sang Mac Download Manager và video trên web có nút tải. Bạn chỉ cần thiết lập một lần.
+打开 Chrome，把地址 chrome://extensions 粘贴到地址栏并按回车。	Mở Chrome, dán chrome://extensions vào thanh địa chỉ và nhấn Return.
+复制地址	Sao chép địa chỉ
+打开 Chrome	Mở Chrome
+没有找到 Chrome，请先安装。	Không tìm thấy Chrome. Hãy cài đặt trước.
+打开页面右上角的“开发者模式”，之后请保持打开。	Bật “Chế độ dành cho nhà phát triển” ở góc trên bên phải trang và để nguyên như vậy.
+把访达里的 Mac Download Manager Extension 文件夹拖到这个页面上。	Kéo thư mục Mac Download Manager Extension từ Finder vào trang đó.
+在访达中显示文件夹	Hiện thư mục trong Finder
+已连接，扩展版本 {}	Đã kết nối, phiên bản tiện ích {}
+以前连接过，现在没有收到扩展的消息。请打开 Chrome，确认“开发者模式”仍开着，再等一分钟。	Trước đây đã kết nối nhưng hiện tiện ích không phản hồi. Mở Chrome, kiểm tra chế độ nhà phát triển vẫn bật và chờ một phút.
+正在等待扩展连接…	Đang chờ tiện ích…
+自动接管常见文件	Nhận các tệp phổ biến
+在网页播放器上显示视频下载面板	Hiện bảng tải trên video web
+选中多个链接时显示下载按钮	Hiện nút tải khi chọn nhiều liên kết
+视频面板迷你模式	Bảng video thu nhỏ
+重置位置	Đặt lại vị trí
+浏览器会话只用一个连接	Dùng một kết nối cho phiên trình duyệt
+自定义视频下载面板	Tùy chỉnh bảng video
+显示的格式	Định dạng hiển thị
+留空显示全部	Để trống là hiện tất cả
+空格分隔，例如 mp4 webm hls dash。流媒体也支持 m3u8 和 mpd。	Cách nhau bằng dấu cách, ví dụ mp4 webm hls dash. Luồng cũng nhận m3u8 và mpd.
+隐藏小于	Ẩn video thường nhỏ hơn
+KB 的普通视频	KB
+未知大小的文件仍显示。	Tệp không rõ kích thước vẫn hiện.
+位置	Vị trí
+右上角	Trên bên phải
+左上角	Trên bên trái
+保存并应用	Lưu và áp dụng
+正在连接…	Đang kết nối…
+当前页面的视频	Video trên trang này
+请检查格式名称	Kiểm tra tên định dạng
+已保存	Đã lưu
+本机桥接正常 · 按 Option 点击可绕过接管	Đã kết nối với Mac Download Manager · Giữ Option và bấm liên kết để tải bằng Chrome
+在此网站恢复视频面板	Hiện lại bảng video trên trang này
+已恢复，刷新页面后生效	Đã khôi phục. Tải lại trang để thấy.
+网页提供下载	Do trang cung cấp
+已发送至 Mac Download Manager	Đã gửi đến Mac Download Manager
+链接已变化或发送失败，请重新打开面板	Liên kết đã đổi hoặc gửi thất bại. Hãy mở lại bảng này.
+媒体受保护，无法独立下载。	Nội dung này được bảo vệ và không thể tải.
+独立下载	Tải riêng
+无需播放。请在 Mac Download Manager 接收任务后关闭网页。	Không cần phát. Bạn có thể đóng trang khi Mac Download Manager đã nhận lượt tải.
+请刷新视频页后重试。	Tải lại trang video rồi thử lại.
+查询独立下载画质	Tìm chất lượng có sẵn
+正在查询…	Đang kiểm tra…
+{} 点击重试	{} Bấm để thử lại.
+自动选择最高画质	Chất lượng tốt nhất
+发送至 Mac Download Manager	Gửi đến Mac Download Manager
+已发送	Đã gửi
+发送失败，请重试	Gửi thất bại. Hãy thử lại.
+请刷新页面并播放视频，再打开此面板。	Tải lại trang, phát video rồi mở lại bảng này.
+向网站查询清晰度	Hỏi trang về chất lượng
+合并为 MP4	ghép thành MP4
+已复制	Đã sao chép
+视频清晰度	Chất lượng video
+发送失败，点击重试	Gửi thất bại. Hãy thử lại.
+浏览器	Trình duyệt
+由 Chrome 使用当前登录状态下载	Tải bằng Chrome với phiên đăng nhập hiện tại
+未保存	Chưa lưu
+{} 未设置	{} chưa đặt
+请在原网站重新登录 {}，然后继续。断点已保留。	Đăng nhập lại tại {} rồi tiếp tục. Tiến trình được giữ lại.
+已重新登录，继续下载	Tôi đã đăng nhập, tiếp tục
+正在验证文件版本…	Đang kiểm tra phiên bản tệp…
+请重新打开面板再试	Mở lại bảng này và thử lại
+清晰度未知	Không rõ chất lượng
+站点要求登录或验证，Mac Download Manager 未获取可下载的画质。	Trang yêu cầu đăng nhập hoặc xác minh. Không tìm thấy chất lượng tải được.
+视频页面发生跳转，链接可能失效或需要登录。	Trang video đã chuyển hướng. Liên kết có thể đã hết hạn hoặc cần đăng nhập.
+站点拒绝访问视频。	Trang từ chối truy cập video.
+请求过于频繁，请稍后重试。	Quá nhiều yêu cầu. Hãy thử lại sau.
+下载引擎没有适配这个网页。	Trang này không được hỗ trợ.
+此视频受版权保护，Mac Download Manager 不会下载。	Video này được chống sao chép. Mac Download Manager không tải.
+画质查询超时，请稍后重试。	Kiểm tra chất lượng quá lâu. Hãy thử lại sau.
+未找到可合并的音视频格式。	Không tìm thấy định dạng âm thanh và video có thể ghép.
+未获取完整视频画质，请检查链接及站点访问权限。	Không lấy được chất lượng video. Kiểm tra liên kết và quyền truy cập trang.
+{} 60 帧	{} 60 fps
+{} 高码率	{} bitrate cao
+播放器视频流	Luồng video của trình phát
+{} 流	Luồng {}
+仅画面，刷新网页可取完整视频	Chỉ có hình. Tải lại trang để lấy video đầy đủ.
+时长 {}	Thời lượng {}
+Mac Download Manager：下载此视频	Mac Download Manager: Tải video này
+下载此视频	Tải video này
+隐藏面板	Ẩn bảng
+已发送到 Mac Download Manager	Đã gửi đến Mac Download Manager
+发送失败，请检查 Mac Download Manager	Gửi thất bại. Hãy kiểm tra Mac Download Manager.
+无法启动，请重试	Không bắt đầu được. Hãy thử lại.
+边播边存	Lưu khi đang phát
+静音快进，存完自动停	Phát nhanh không tiếng, dừng khi lưu xong
+当前播放 {}	Đang phát {}
+正在检查播放器来源…	Đang kiểm tra trình phát…
+无需保持播放	không cần tiếp tục phát
+正在检查可选画质…	Đang kiểm tra chất lượng…
+视频已切换，请重新选择	Video đã đổi. Hãy chọn lại.
+完整视频	Video đầy đủ
+可能只有画面或声音	Có thể chỉ có hình hoặc tiếng
+正在向网站查询清晰度…	Đang hỏi trang về chất lượng…
+网页上的主视频和正在播放的不是同一段，可能在播广告。	Video chính của trang không phải video đang phát. Có thể đang phát quảng cáo.
+Mac Download Manager 检测不到完整文件或可用画质清单。	Mac Download Manager không tìm thấy tệp đầy đủ hoặc danh sách chất lượng.
+重新查询画质	Kiểm tra lại chất lượng
+当前格式或大小设置已过滤所有来源。	Cài đặt định dạng hoặc kích thước đang ẩn mọi nguồn.
+没有检测到可下载的视频地址。请先播放视频，或刷新页面后重试。	Không tìm thấy video tải được. Hãy phát video trước, hoặc tải lại trang rồi thử lại.
+查询更多清晰度	Tìm thêm chất lượng
+向网站查询	Hỏi trang
+不含 Cookie 和链接	Không có cookie hay liên kết
+复制失败	Sao chép thất bại
+已保存 {}	Đã lưu {}
+还缺 {} 到 {}，稍后会自动回到这一段补上。	Còn thiếu {} đến {}. Mac Download Manager sẽ tự quay lại phần này.
+正在快进取数据，请不要关闭或刷新页面。	Đang lấy video. Đừng đóng hoặc tải lại trang.
+停止保存	Dừng lưu
+不保留已保存的部分	Bỏ phần đã lưu
+边播边存 {}	Đang lưu {}
+退出全屏	Thoát toàn màn hình
+全屏播放	Toàn màn hình
+不可用时铺满网页	Lấp đầy trang nếu không dùng được
+恢复完整面板	Dùng bảng đầy đủ
+使用迷你面板	Dùng bảng thu nhỏ
+所有网站	Tất cả các trang
+隐藏此面板	Ẩn bảng này
+仅本页	Chỉ trang này
+在此网站不再显示	Không bao giờ hiện trên trang web này
+用 Mac Download Manager 下载所选的 {} 个链接	Tải các liên kết đã chọn bằng Mac Download Manager ({})
+视频受版权保护，已停止且未保存	Video được chống sao chép. Đã dừng, không lưu gì.
+视频超过 2 GB，已停止	Video lớn hơn 2 GB. Đã dừng.
+页面已切换到别的视频，已停止	Trang đã chuyển sang video khác. Đã dừng.
+已停止	Đã dừng
+保存失败，请重试	Lưu thất bại. Hãy thử lại.
+正在发送到 Mac Download Manager	Đang gửi đến Mac Download Manager
+已发送，请在 Mac Download Manager 确认保存	Đã gửi. Hãy xác nhận lượt tải trong Mac Download Manager.
+@name	Mac Download Manager · Tải xuống và video
+@description	Nhận lượt tải các tệp phổ biến, tìm video trên trang hiện tại và gửi đến ứng dụng Mac Download Manager trên máy Mac.
+@force	Gửi lượt tải tiếp theo đến Mac Download Manager (15 giây)
+@bypass	Để Chrome xử lý lượt tải tiếp theo (15 giây)
+@menuLink	Tải bằng Mac Download Manager
+@menuSingle	Tải bằng Mac Download Manager trong một yêu cầu (liên kết dùng một lần)
+@menuSelected	Tải các liên kết đã chọn bằng Mac Download Manager
+@menuAll	Tải tất cả liên kết bằng Mac Download Manager
+macOS 下载管理器，免费，仅限非商业用途。	Trình quản lý tải xuống cho macOS. Miễn phí, chỉ dùng cho mục đích phi thương mại.
+查看新版本	Kiểm tra phiên bản mới
+反馈问题	Báo cáo sự cố
+我已阅读并同意用户协议和隐私政策	Tôi đã đọc và chấp nhận điều khoản cùng chính sách quyền riêng tư
+同意并继续	Chấp nhận và tiếp tục
+不同意并退出	Từ chối và thoát
+分段取数据失败，改为单段重试	Lấy theo từng phần thất bại. Đang thử lại một lượt.
+找不到 Mac Download Manager 应用，请重新安装	Không tìm thấy ứng dụng Mac Download Manager. Hãy cài đặt lại.
+没有连上 Mac Download Manager，请先打开一次 Mac Download Manager 应用	Chưa kết nối với Mac Download Manager. Hãy mở ứng dụng Mac Download Manager một lần.
+没有连上 Mac Download Manager，请先打开一次 Mac Download Manager 应用。	Chưa kết nối với Mac Download Manager. Hãy mở ứng dụng Mac Download Manager một lần.
+分段快取	Nhanh, theo từng phần
+小播放器数量：{} 个	Trình phát nhỏ: {}
+点此更改	Bấm để thay đổi
+在页面左下角分段取，存完在 Mac Download Manager 确认。	Lấy bằng các trình phát nhỏ ở góc dưới bên trái. Xác nhận trong Mac Download Manager khi xong.
+YouTube 要求登录，独立下载不可用。请用上面的「边播边存」。	YouTube yêu cầu đăng nhập nên không tải riêng được. Hãy dùng “Lưu khi đang phát” ở trên.
+{} 个	{}
+✓ {} 个	✓ {}
+默认	Mặc định
+网速够时，开得越多通常越快，但更占内存和网速。如果画质下降、反复重取，请调少。短视频会自动少开。	Với mạng nhanh, nhiều trình phát thường nhanh hơn nhưng tốn bộ nhớ và băng thông hơn. Hãy giảm bớt nếu chất lượng giảm hoặc phải lấy lại nhiều lần. Video ngắn tự động dùng ít hơn.
+等待广告结束	đang chờ quảng cáo kết thúc
+Mac Download Manager 连接已断开，请检查下载列表后重试	Mất kết nối với Mac Download Manager. Kiểm tra danh sách tải rồi thử lại.
+已结束传输，请在 Mac Download Manager 查看结果	Truyền tải đã xong. Xem kết quả trong Mac Download Manager.
+选择语言	Chọn ngôn ngữ
+退出并重新打开 Mac Download Manager 后生效	Có hiệu lực sau khi thoát và mở lại Mac Download Manager
+核对文件…	Kiểm tra tệp…
+粘贴网站给出的 MD5、SHA-1、SHA-256 或 SHA-512 校验值	Dán giá trị MD5, SHA-1, SHA-256 hoặc SHA-512 từ trang web
+文件与校验值一致	Tệp khớp
+文件与校验值不一致，请重新下载	Tệp không khớp. Hãy tải lại.
+校验值格式不对	Mã kiểm tra không hợp lệ
+解压	Giải nén
+解压失败，文件可能已损坏或有密码	Không thể giải nén. Tệp có thể bị hỏng hoặc có mật khẩu.
+另存为音频（M4A）	Lưu thành âm thanh (M4A)
+没有可保存的声音	Không có âm thanh để lưu
+下载完成后自动解压	Giải nén khi tải xong
+导入播放列表…	Nhập danh sách phát…
+粘贴播放列表网址	Dán địa chỉ danh sách phát
+没有找到可导入的视频	Không tìm thấy video để nhập
+下载字幕	Tải phụ đề
+没有找到字幕	Không tìm thấy phụ đề
+正在处理…	Đang xử lý…
+BT 下载	Tải xuống BitTorrent
+打开种子文件…	Mở tệp torrent…
+正在获取种子信息	Đang lấy thông tin torrent
+无法读取种子文件	Không thể đọc tệp torrent
+下载时会向其他用户上传已下载的部分，对方能看到你的 IP 地址。BT 不使用代理。	Trong khi tải, Mac Download Manager tải các phần bạn đã có lên cho người khác và họ có thể thấy địa chỉ IP của bạn. BitTorrent không dùng proxy.
+BT 上传上限	Giới hạn tải lên BitTorrent
+暂时没有人提供此文件，已保留进度，请稍后再试	Hiện không có ai chia sẻ tệp này. Tiến trình của bạn được giữ lại. Hãy thử lại sau.
+BT 下载失败，请稍后再试	Tải xuống BitTorrent không thành công. Hãy thử lại sau.
+其他地址	Địa chỉ khác
+可不填。同一文件的其他下载地址，用空格分隔	Không bắt buộc. Các liên kết khác của cùng tệp, cách nhau bằng dấu cách
+更换下载地址…	Đổi địa chỉ tải xuống…
+列表里有一个未完成的同名文件，要用新地址接着下载吗？	Có một mục tải chưa xong cùng tên. Tiếp tục bằng địa chỉ mới?
+Mac Download Manager 会先核对内容，一致才接着下载。	Mac Download Manager kiểm tra nội dung trước và chỉ tiếp tục nếu khớp.
+接着下载	Tiếp tục mục tải đó
+作为新任务添加	Thêm thành mục tải mới
+这个地址的文件与已下载的部分不一致，原来的进度已保留	Tệp ở địa chỉ này không khớp với phần đã tải. Tiến độ của bạn được giữ nguyên.
+新地址不支持续传，原来的进度已保留	Địa chỉ mới không hỗ trợ tải tiếp. Tiến độ của bạn được giữ nguyên.
+正在核对	Đang kiểm tra
+使用中	Đang dùng
+已停用	Không dùng
+外观	Giao diện
+跟随系统	Theo hệ thống
+浅色	Sáng
+深色	Tối
+正在录制直播	Đang ghi luồng trực tiếp
+停止录制并保存	Dừng và lưu bản ghi
+网站规则	Quy tắc theo trang web
+网站规则…	Quy tắc theo trang web…
+分时段限速	Giới hạn tốc độ theo giờ
+分时段限速…	Giới hạn tốc độ theo giờ…
+手机和命令行	Điện thoại và dòng lệnh
+手机和命令行…	Điện thoại và dòng lệnh…
+从链接选择文件	Chọn tệp từ liên kết
+从链接选择文件…	Chọn tệp từ liên kết…
+插件	Phần bổ trợ
+插件…	Phần bổ trợ…
+悬浮小窗	Cửa sổ thả nổi
+预览已下载的部分	Xem trước phần đã tải
+正在做种	Đang chia sẻ
+停止做种	Dừng chia sẻ
+先下载开头和结尾，方便预览	Tải phần đầu và phần cuối trước để xem trước
+BT 下载完成后做种	Chia sẻ sau khi tải xong torrent
+不做种	Không chia sẻ
+到分享率 %@	Đến tỷ lệ %@
+每天更新公共 Tracker 列表	Cập nhật danh sách tracker công khai hằng ngày
+请在 Mac 上重新扫描二维码	Hãy quét lại mã QR trên máy Mac
+允许用手机控制 Mac Download Manager	Cho phép điện thoại điều khiển Mac Download Manager
+手机和 Mac 连同一个 Wi-Fi，扫码后可以查看、添加、暂停和继续下载。同一网络里的人可能看到文件名，请只在信任的网络使用。	Kết nối điện thoại với cùng mạng Wi-Fi rồi quét mã để xem, thêm, tạm dừng và tiếp tục tải. Người khác trong mạng có thể thấy tên tệp, vì vậy chỉ dùng trên mạng bạn tin cậy.
+取消所有手机的权限	Thu hồi quyền của mọi điện thoại
+用手机相机扫描二维码	Quét bằng camera của điện thoại
+请先连接 Wi-Fi	Hãy kết nối Wi-Fi trước
+允许命令行和 AI 助手控制 Mac Download Manager	Cho phép dòng lệnh và trợ lý AI điều khiển Mac Download Manager
+只对这台 Mac 上的程序开放，可以查看、添加、暂停和继续下载，不能删除。	Chỉ dành cho chương trình trên máy Mac này. Chúng có thể xem, thêm, tạm dừng và tiếp tục tải, nhưng không thể xóa.
+对这些网站和它们的子域名，使用单独的连接数、限速和保存目录。	Dùng số kết nối, giới hạn tốc độ và thư mục riêng cho các trang web này và tên miền phụ của chúng.
+域名，例如 example.org	Tên miền, ví dụ example.org
+每天在这个时段限速	Giới hạn tốc độ mỗi ngày trong khung giờ này
+把链接拖到这里下载	Kéo liên kết vào đây để tải
+下载时不让 Mac 自动睡眠	Không để máy Mac ngủ khi đang tải
+下载完成或失败时发系统通知	Thông báo khi tải xong hoặc thất bại
+登录 Mac 时自动打开 Mac Download Manager	Mở Mac Download Manager khi đăng nhập
+没有找到文件，请检查链接	Không tìm thấy tệp nào. Hãy kiểm tra liên kết.
+服务器的身份与上次不同，已停止连接	Danh tính máy chủ đã thay đổi so với lần trước. Đã dừng kết nối.
+连接失败，请稍后再试	Kết nối thất bại. Hãy thử lại sau.
+这不是有效的 Mac Download Manager 插件	Đây không phải là phần bổ trợ Mac Download Manager hợp lệ
+只添加你信任的插件。它可以访问以下网站：	Chỉ thêm phần bổ trợ mà bạn tin cậy. Phần này có thể truy cập:
+要添加插件“%@”吗？	Thêm phần bổ trợ “%@”?
+支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV 和 SFTP 文件夹。	Hỗ trợ liên kết công khai của GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive và pixeldrain, cùng thư mục WebDAV và SFTP.
+插件让 Mac Download Manager 支持更多网站。它们不能读写你的文件，只能访问自己声明的网站。	Phần bổ trợ giúp hỗ trợ thêm trang web. Chúng không thể đọc hay thay đổi tệp của bạn và chỉ truy cập được các trang đã khai báo.
+添加插件…	Thêm phần bổ trợ…
+截取片段…	Cắt một đoạn…
+去掉标记的广告片段	Xóa các đoạn quảng cáo đã đánh dấu
+只下载片段	Chỉ tải một đoạn
+音轨语言	Ngôn ngữ âm thanh
+写入封面和章节	Thêm ảnh bìa và chương
+无法截取，请检查时间	Không thể cắt đoạn. Hãy kiểm tra thời gian.
+这个视频没有标记的广告片段	Video này không có đoạn quảng cáo nào được đánh dấu
+时间写成 1:30 这样，留空表示从头或到尾。原视频会保留，起点会对齐到前面最近的关键画面。	Nhập thời gian như 1:30, hoặc để trống để dùng điểm đầu hay cuối. Video gốc được giữ lại và đoạn cắt bắt đầu tại khung hình chính gần nhất trước đó.
+@menuMedia	Tải hình ảnh và video trên trang này bằng Mac Download Manager
+复制	Sao chép
+显示文件	Hiện tệp
+另存为音频（MP3）	Lưu thành âm thanh (MP3)
+订阅…	Đăng ký theo dõi…
+订阅	Đăng ký theo dõi
+自动命名…	Đặt tên tự động…
+自动命名	Đặt tên tự động
+下载统计…	Thống kê tải xuống…
+下载统计	Thống kê tải xuống
+重复文件…	Tệp trùng lặp…
+重复文件	Tệp trùng lặp
+压缩包密码…	Mật khẩu tệp nén…
+自动生成字幕…	Tạo phụ đề…
+网络中断或睡眠后自动继续下载	Tiếp tục tải sau khi mất mạng hoặc ngủ
+网络中断，恢复后自动继续	Mất mạng. Sẽ tự động tiếp tục.
+播客、RSS、视频频道或播放列表有新内容时，自动加入当前队列。每小时检查一次，Mac Download Manager 需要开着。	Nội dung mới từ podcast, RSS, kênh video hoặc danh sách phát được thêm vào hàng đợi hiện tại. Kiểm tra mỗi giờ khi Mac Download Manager đang mở.
+标题要包含的词，用空格分隔；前面加 - 表示不要	Các từ tiêu đề phải có. Đặt - trước từ cần loại trừ.
+先下载已有的	Tải các mục đã có
+不下载	Không
+没有找到可下载的内容	Không tìm thấy nội dung để tải
+今天	Hôm nay
+最近 30 天	30 ngày qua
+总计	Tổng cộng
+只统计下载完成的文件，数据只存在这台 Mac 上。	Chỉ tính các lượt tải đã xong. Dữ liệu chỉ nằm trên máy Mac này.
+在下载过文件的文件夹里查找内容完全相同的文件，不含子文件夹。勾选的会移到废纸篓。	Tìm các tệp giống hệt nhau trong thư mục tải xuống, không gồm thư mục con. Tệp được chọn sẽ vào Thùng rác.
+没有重复的文件	Không có tệp trùng lặp
+移到废纸篓	Chuyển vào Thùng rác
+内容与已有文件相同	Giống một tệp đã có
+每行一个，解压时依次尝试。只支持带密码的 ZIP。	Mỗi dòng một mật khẩu, thử lần lượt. Chỉ dùng cho ZIP có mật khẩu.
+解压需要密码	Cần mật khẩu để giải nén
+这种加密方式的压缩包不支持	Không hỗ trợ kiểu mã hóa của tệp nén này
+自动给新下载命名和归类	Tự động đặt tên và sắp xếp tệp tải mới
+子文件夹	Thư mục con
+name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分层，留空表示不分。	name là tên gốc, site là trang web, type là danh mục. Ngăn cách thư mục con bằng / hoặc để trống.
+不和迅雷等只下载不上传的客户端连接	Từ chối ứng dụng chỉ tải mà không chia sẻ, như Xunlei
+自动生成字幕需要 macOS 26 或更高版本	Tạo phụ đề cần macOS 26 trở lên
+没有识别到说话声	Không nhận ra tiếng nói
+选择视频里说的语言。识别在这台 Mac 上进行，声音不会上传。第一次使用一种语言时，macOS 会从 Apple 下载语音模型。	Chọn ngôn ngữ được nói. Việc nhận dạng chạy trên máy Mac này và âm thanh không được tải lên. Lần đầu dùng, macOS sẽ tải mô hình giọng nói từ Apple.
+允许支持 aria2 的脚本和扩展添加下载	Cho phép tập lệnh và tiện ích dành cho aria2 thêm lượt tải
+6800 端口被占用，请先退出 aria2 再重新打开这个开关	Cổng 6800 đang được dùng. Hãy thoát aria2 rồi bật lại.
+最高	Cao nhất
+清晰度	Chất lượng
+只要声音（M4A）	Chỉ âm thanh (M4A)
+只要声音（MP3）	Chỉ âm thanh (MP3)
+点击视频面板时	Khi bấm vào bảng video
+每次选择清晰度	Chọn chất lượng mỗi lần
+直接下载最高清晰度	Tải ngay chất lượng cao nhất
+保存为	Lưu thành
+备份设置…	Sao lưu cài đặt…
+恢复设置…	Khôi phục cài đặt…
+有编号的可以写成 [001-100] 或 [a-z]，一次最多 1000 个	Với liên kết đánh số, hãy viết [001-100] hoặc [a-z]. Tối đa 1000 mỗi lần.
+有新版本	Có phiên bản mới:
+每天检查一次新版本	Kiểm tra phiên bản mới mỗi ngày một lần
+下载完成后运行快捷指令	Chạy một phím tắt sau mỗi lượt tải
+压缩后没有变小，原文件已保留	Kết quả không nhỏ hơn. Đã giữ tệp gốc.
+转换失败，原文件已保留	Chuyển đổi thất bại. Đã giữ tệp gốc.
+只支持 MP4、MOV 和 MKV 视频	Chỉ hỗ trợ video MP4, MOV và MKV
+转换	Chuyển đổi
+压缩视频（HEVC）	Nén video (HEVC)
+压缩为 720p（HEVC）	Nén xuống 720p (HEVC)
+做成 GIF…	Tạo ảnh GIF…
+把字幕放进视频	Thêm phụ đề vào tệp video
+时间写成 1:30 这样。留空表示从头开始，长 10 秒。最长 30 秒，原视频会保留。	Viết thời gian như 1:30. Để trống để lấy 10 giây đầu. Tối đa 30 giây. Tệp gốc được giữ lại.
+这不是 Mac Download Manager 的设置备份	Đây không phải bản sao lưu cài đặt Mac Download Manager
+现有设置会被替换，下载任务和密码不变。	Cài đặt hiện tại sẽ bị thay thế. Lượt tải và mật khẩu không đổi.
+设置已恢复	Đã khôi phục cài đặt

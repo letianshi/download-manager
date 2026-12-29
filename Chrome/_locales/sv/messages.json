@@ -1,0 +1,533 @@
+{
+"lang": {
+"message": "sv"
+},
+"name": {
+"message": "Mac Download Manager · Hämtningar och video"
+},
+"description": {
+"message": "Tar över hämtningar av vanliga filer, hittar videor på den aktuella sidan och skickar dem till Mac Download Manager-appen på din Mac."
+},
+"force": {
+"message": "Skicka nästa hämtning till Mac Download Manager (15 sekunder)"
+},
+"bypass": {
+"message": "Låt Chrome sköta nästa hämtning (15 sekunder)"
+},
+"menuLink": {
+"message": "Hämta med Mac Download Manager"
+},
+"menuSingle": {
+"message": "Hämta med Mac Download Manager i en enda förfrågan (engångslänkar)"
+},
+"menuSelected": {
+"message": "Hämta markerade länkar med Mac Download Manager"
+},
+"menuAll": {
+"message": "Hämta alla länkar med Mac Download Manager"
+},
+"menuMedia": {
+"message": "Hämta bilder och videor på sidan med Mac Download Manager"
+},
+"s0": {
+"message": "Hämtningar"
+},
+"s1": {
+"message": "Uppgifter"
+},
+"s2": {
+"message": "Stoppa"
+},
+"s3": {
+"message": "Stäng"
+},
+"s4": {
+"message": "Uppdatera"
+},
+"s5": {
+"message": "Adress"
+},
+"s6": {
+"message": "Kopiera länk"
+},
+"s7": {
+"message": "Storlek"
+},
+"s8": {
+"message": "Öppna"
+},
+"s9": {
+"message": "Fil"
+},
+"s10": {
+"message": "Källa"
+},
+"s11": {
+"message": "Innehåll"
+},
+"s12": {
+"message": "Var"
+},
+"s13": {
+"message": "Status"
+},
+"s14": {
+"message": "Inloggning"
+},
+"s15": {
+"message": "OK"
+},
+"s16": {
+"message": "Återuppta"
+},
+"s17": {
+"message": "Återuppta hämtning"
+},
+"s18": {
+"message": "Bekräfta"
+},
+"s19": {
+"message": "Kontrollerar"
+},
+"s20": {
+"message": "Anslutningar: {}"
+},
+"s21": {
+"message": "Cirka {}"
+},
+"s22": {
+"message": "Okänt"
+},
+"s23": {
+"message": "Video"
+},
+"s24": {
+"message": "Anslutning"
+},
+"s25": {
+"message": "Visa"
+},
+"s26": {
+"message": "Visa inte"
+},
+"s27": {
+"message": "Ja"
+},
+"s28": {
+"message": "Nej"
+},
+"s29": {
+"message": "senare"
+},
+"s30": {
+"message": "Gör ingenting"
+},
+"s31": {
+"message": "Kopiera diagnostik"
+},
+"s32": {
+"message": "Ta över vanliga filer"
+},
+"s33": {
+"message": "Visa hämtningspanelen på webbvideor"
+},
+"s34": {
+"message": "Visa en hämtningsknapp när flera länkar är markerade"
+},
+"s35": {
+"message": "Minipanel för video"
+},
+"s36": {
+"message": "Återställ position"
+},
+"s37": {
+"message": "Använd en anslutning för webbläsarsessioner"
+},
+"s38": {
+"message": "Anpassa videopanelen"
+},
+"s39": {
+"message": "Format som visas"
+},
+"s40": {
+"message": "Tomt visar alla"
+},
+"s41": {
+"message": "Åtskilj med blanksteg, t.ex. mp4 webm hls dash. För strömmar fungerar även m3u8 och mpd."
+},
+"s42": {
+"message": "Dölj vanliga videor under"
+},
+"s43": {
+"message": "KB"
+},
+"s44": {
+"message": "Filer med okänd storlek visas ändå."
+},
+"s45": {
+"message": "Position"
+},
+"s46": {
+"message": "Uppe till höger"
+},
+"s47": {
+"message": "Uppe till vänster"
+},
+"s48": {
+"message": "Spara och använd"
+},
+"s49": {
+"message": "Ansluter…"
+},
+"s50": {
+"message": "Videor på den här sidan"
+},
+"s51": {
+"message": "Kontrollera formatnamnen"
+},
+"s52": {
+"message": "Sparat"
+},
+"s53": {
+"message": "Ansluten till Mac Download Manager · Option-klicka på en länk för att hämta med Chrome"
+},
+"s54": {
+"message": "Visa videopanelen på den här webbplatsen igen"
+},
+"s55": {
+"message": "Återställt. Ladda om sidan för att se den."
+},
+"s56": {
+"message": "Erbjuds av sidan"
+},
+"s57": {
+"message": "Skickat till Mac Download Manager"
+},
+"s58": {
+"message": "Länken ändrades eller så misslyckades sändningen. Öppna panelen igen."
+},
+"s59": {
+"message": "Det här mediet är skyddat och kan inte hämtas."
+},
+"s60": {
+"message": "Separat hämtning"
+},
+"s61": {
+"message": "Ingen uppspelning behövs. Du kan stänga sidan när Mac Download Manager har tagit emot hämtningen."
+},
+"s62": {
+"message": "Ladda om videosidan och försök igen."
+},
+"s63": {
+"message": "Hitta tillgängliga kvaliteter"
+},
+"s64": {
+"message": "Kontrollerar…"
+},
+"s65": {
+"message": "{} Klicka för att försöka igen."
+},
+"s66": {
+"message": "Bästa kvalitet"
+},
+"s67": {
+"message": "Skicka till Mac Download Manager"
+},
+"s68": {
+"message": "Skickat"
+},
+"s69": {
+"message": "Sändningen misslyckades. Försök igen."
+},
+"s70": {
+"message": "Ladda om sidan, spela videon och öppna sedan panelen igen."
+},
+"s71": {
+"message": "Fråga webbplatsen om kvaliteter"
+},
+"s72": {
+"message": "sammanslaget till MP4"
+},
+"s73": {
+"message": "Kopierat"
+},
+"s74": {
+"message": "Videokvalitet"
+},
+"s75": {
+"message": "Sändningen misslyckades. Försök igen."
+},
+"s76": {
+"message": "Webbläsare"
+},
+"s77": {
+"message": "Hämta med Chrome med din nuvarande inloggning"
+},
+"s78": {
+"message": "Inte sparat"
+},
+"s79": {
+"message": "Logga in igen på {} och fortsätt sedan. Förloppet behålls."
+},
+"s80": {
+"message": "Jag har loggat in, fortsätt"
+},
+"s81": {
+"message": "Kontrollerar filversionen…"
+},
+"s82": {
+"message": "Öppna panelen igen och försök på nytt"
+},
+"s83": {
+"message": "Okänd kvalitet"
+},
+"s84": {
+"message": "Webbplatsen kräver inloggning eller verifiering. Ingen hämtningsbar kvalitet hittades."
+},
+"s85": {
+"message": "Videosidan omdirigerades. Länken kan ha gått ut eller kräva inloggning."
+},
+"s86": {
+"message": "Webbplatsen nekade åtkomst till videon."
+},
+"s87": {
+"message": "För många förfrågningar. Försök igen senare."
+},
+"s88": {
+"message": "Den här sidan stöds inte."
+},
+"s89": {
+"message": "Videon är kopieringsskyddad. Mac Download Manager hämtar den inte."
+},
+"s90": {
+"message": "Kvalitetskontrollen tog för lång tid. Försök igen senare."
+},
+"s91": {
+"message": "Inga ljud- och videoformat som kan slås samman hittades."
+},
+"s92": {
+"message": "Videokvaliteterna kunde inte hämtas. Kontrollera länken och din åtkomst till webbplatsen."
+},
+"s93": {
+"message": "Spelarens videoström"
+},
+"s94": {
+"message": "{}-ström"
+},
+"s95": {
+"message": "Endast bild. Ladda om sidan för hela videon."
+},
+"s96": {
+"message": "Längd {}"
+},
+"s97": {
+"message": "Mac Download Manager: Hämta den här videon"
+},
+"s98": {
+"message": "Hämta den här videon"
+},
+"s99": {
+"message": "Dölj panelen"
+},
+"s100": {
+"message": "Skickat till Mac Download Manager"
+},
+"s101": {
+"message": "Sändningen misslyckades. Kontrollera Mac Download Manager."
+},
+"s102": {
+"message": "Kunde inte starta. Försök igen."
+},
+"s103": {
+"message": "Spara under uppspelning"
+},
+"s104": {
+"message": "Spelas snabbt utan ljud och stoppar när det är sparat"
+},
+"s105": {
+"message": "Spelas nu {}"
+},
+"s106": {
+"message": "Kontrollerar spelaren…"
+},
+"s107": {
+"message": "behöver inte fortsätta spelas"
+},
+"s108": {
+"message": "Kontrollerar kvaliteter…"
+},
+"s109": {
+"message": "Videon ändrades. Välj igen."
+},
+"s110": {
+"message": "Hela videon"
+},
+"s111": {
+"message": "Kan vara endast bild eller ljud"
+},
+"s112": {
+"message": "Frågar webbplatsen om kvaliteter…"
+},
+"s113": {
+"message": "Det som spelas är inte sidans huvudvideo. En annons kanske spelas."
+},
+"s114": {
+"message": "Mac Download Manager hittade ingen komplett fil eller kvalitetslista."
+},
+"s115": {
+"message": "Kontrollera kvaliteter igen"
+},
+"s116": {
+"message": "Dina format- eller storleksinställningar döljer alla källor."
+},
+"s117": {
+"message": "Ingen hämtningsbar video hittades. Spela videon först, eller ladda om sidan och försök igen."
+},
+"s118": {
+"message": "Hitta fler kvaliteter"
+},
+"s119": {
+"message": "Fråga webbplatsen"
+},
+"s120": {
+"message": "Utan cookies och länkar"
+},
+"s121": {
+"message": "Kopieringen misslyckades"
+},
+"s122": {
+"message": "Sparat {}"
+},
+"s123": {
+"message": "Saknar {} till {}. Mac Download Manager återvänder till den här delen automatiskt."
+},
+"s124": {
+"message": "Hämtar videon. Stäng inte sidan och ladda inte om den."
+},
+"s125": {
+"message": "Sluta spara"
+},
+"s126": {
+"message": "Kastar det som har sparats"
+},
+"s127": {
+"message": "Sparar {}"
+},
+"s128": {
+"message": "Lämna helskärm"
+},
+"s129": {
+"message": "Helskärm"
+},
+"s130": {
+"message": "Fyller sidan om det inte är tillgängligt"
+},
+"s131": {
+"message": "Använd hela panelen"
+},
+"s132": {
+"message": "Använd minipanelen"
+},
+"s133": {
+"message": "Alla webbplatser"
+},
+"s134": {
+"message": "Dölj den här panelen"
+},
+"s135": {
+"message": "Endast den här sidan"
+},
+"s136": {
+"message": "Visa aldrig på den här webbplatsen"
+},
+"s137": {
+"message": "Hämta markerade länkar med Mac Download Manager ({})"
+},
+"s138": {
+"message": "Videon är kopieringsskyddad. Stoppat, inget sparades."
+},
+"s139": {
+"message": "Videon är större än 2 GB. Stoppat."
+},
+"s140": {
+"message": "Sidan bytte till en annan video. Stoppat."
+},
+"s141": {
+"message": "Stoppat"
+},
+"s142": {
+"message": "Det gick inte att spara. Försök igen."
+},
+"s143": {
+"message": "Skickar till Mac Download Manager"
+},
+"s144": {
+"message": "Skickat. Bekräfta hämtningen i Mac Download Manager."
+},
+"s145": {
+"message": "Hämtning i delar misslyckades. Försöker igen i ett stycke."
+},
+"s146": {
+"message": "Mac Download Manager-appen hittades inte. Installera om den."
+},
+"s147": {
+"message": "Inte ansluten till Mac Download Manager. Öppna Mac Download Manager-appen en gång."
+},
+"s148": {
+"message": "Inte ansluten till Mac Download Manager. Öppna Mac Download Manager-appen en gång."
+},
+"s149": {
+"message": "Snabbt, i delar"
+},
+"s150": {
+"message": "Små spelare: {}"
+},
+"s151": {
+"message": "Klicka för att ändra"
+},
+"s152": {
+"message": "Hämtas i små spelare nere till vänster. Bekräfta i Mac Download Manager när det är klart."
+},
+"s153": {
+"message": "YouTube kräver inloggning, så separat hämtning är inte tillgänglig. Använd ”Spara under uppspelning” ovan."
+},
+"s154": {
+"message": "{}"
+},
+"s155": {
+"message": "✓ {}"
+},
+"s156": {
+"message": "Standard"
+},
+"s157": {
+"message": "Med en snabb anslutning går det oftast fortare med fler spelare, men de använder mer minne och bandbredd. Minska antalet om kvaliteten sjunker eller delar hämtas om. Korta videor använder automatiskt färre."
+},
+"s158": {
+"message": "väntar på att annonsen ska ta slut"
+},
+"s159": {
+"message": "Anslutningen till Mac Download Manager bröts. Kontrollera hämtningslistan och försök igen."
+},
+"s160": {
+"message": "Överföringen är klar. Se resultatet i Mac Download Manager."
+},
+"s161": {
+"message": "Kopiera"
+},
+"s162": {
+"message": "Högsta"
+},
+"s163": {
+"message": "Kvalitet"
+},
+"s164": {
+"message": "När jag klickar på videopanelen"
+},
+"s165": {
+"message": "Välj kvalitet varje gång"
+},
+"s166": {
+"message": "Hämta direkt i högsta kvalitet"
+}
+}

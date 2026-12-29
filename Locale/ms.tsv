@@ -1,0 +1,631 @@
+1. 设置起始页	1. Tetapkan halaman mula
+2. 选择保存位置	2. Pilih tempat simpan
+3. 设置页面和文件过滤器	3. Tetapkan penapis halaman dan fail
+4. 选择要下载的文件	4. Pilih fail untuk dimuat turun
+Chrome 自动接管的扩展名（空格分隔）	Jenis fail yang diambil alih daripada Chrome (dipisahkan dengan ruang)
+Mac Download Manager	Mac Download Manager
+Mac Download Manager 是一款适用于 macOS 的下载管理器，支持多连接下载、断点续传、视频合并和站点抓取。	Mac Download Manager ialah pengurus muat turun untuk macOS dengan berbilang sambungan, sambung semula, gabungan video dan pengambil laman.
+FTP 使用被动模式（PASV）	Guna mod pasif (PASV) untuk FTP
+http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
+上一步	Kembali
+下一步	Seterusnya
+下载	Muat turun
+下载失败	Muat turun gagal
+下载完成	Muat turun selesai
+下载状态	Status muat turun
+下载队列	Baris gilir muat turun
+下载限额	Had muat turun
+下载顺序（上方先开始）	Susunan muat turun (atas dahulu)
+不再显示此对话框	Jangan tunjukkan dialog ini lagi
+不接管以下网站及子域名	Jangan ambil alih muat turun dari laman ini dan subdomainnya
+不限速	Tiada had
+临时文件目录（仅对之后新建的普通任务生效）	Folder sementara (untuk muat turun biasa yang baharu sahaja)
+仅 HTTPS 普通文件，Basic 授权仅用于此任务，退出后清除。	Fail HTTPS biasa sahaja. Kebenaran Basic digunakan untuk muat turun ini sahaja dan dipadam apabila anda keluar.
+仅作用于扩展支持的常用类型，浏览器安全检查保持启用。	Hanya untuk jenis biasa yang disokong sambungan pelayar. Pemeriksaan keselamatan pelayar kekal aktif.
+仅使用单连接的域名，空格分隔	Domain yang dihadkan kepada satu sambungan, dipisahkan dengan ruang
+仅在服务器没有 ETag 时生效。文件内容变化但长度不变时可能拼接出错误文件，默认关闭。	Hanya digunakan apabila pelayan tidak menghantar ETag. Jika fail berubah tetapi panjangnya sama, hasilnya mungkin rosak. Dimatikan secara lalai.
+仅检查起始页同源的公开链接，遵守 robots.txt。项目设置会保存在本机。	Hanya memeriksa pautan awam di laman yang sama dengan halaman mula dan mematuhi robots.txt. Tetapan projek disimpan pada Mac ini.
+从文本导入链接…	Import Pautan daripada Teks…
+从队列移除	Alih Keluar daripada Baris Gilir
+以下站点通过浏览器登录会话接入 Mac Download Manager	Laman yang menggunakan log masuk pelayar anda dengan Mac Download Manager
+任务	Tugas
+优先下载	Muat Turun Dahulu
+优先使用各分类记住的目录	Utamakan folder yang diingati untuk setiap kategori
+传输速度	Kelajuan
+使用小图标工具栏	Guna ikon bar alat kecil
+使用授权	Guna kebenaran
+使用系统代理设置	Guna Tetapan Proksi Sistem
+使用说明	Panduan Pengguna
+例如 example.org example.net	Contohnya: example.org example.net
+例如 example.org 包括其子域名。请先在 Chrome 登录。Mac Download Manager 只接收文件内容，不保存浏览器的登录凭据。	Contohnya, example.org termasuk subdomainnya. Log masuk dengan Chrome dahulu. Mac Download Manager hanya menerima kandungan fail dan tidak menyimpan butiran log masuk pelayar anda.
+保存到	Simpan ke
+保存项目…	Simpan Projek…
+保留站点目录结构	Kekalkan struktur folder laman
+停止	Henti
+停止下载	Hentikan Muat Turun
+停止时间	Masa henti
+停止队列	Hentikan Baris Gilir
+全选	Pilih Semua
+全部停止	Hentikan Semua
+共 %lld 个文件	Fail: %lld
+关于 Mac Download Manager	Perihal Mac Download Manager
+关闭	Tutup
+分段视频没有固定大小，总大小按已下载的分段估算	Video bersegmen tiada saiz tetap. Jumlahnya dianggarkan daripada segmen yang telah dimuat turun.
+分段进度    %lld 个分片    最多 %lld 个连接	Segmen: %lld    Sambungan maks: %lld
+分类	Kategori
+分类名称	Nama kategori
+删除	Padam
+刷新	Segar Semula
+剩余时间	Masa berbaki
+加入队列	Tambah ke Baris Gilir
+动态分段    活动连接 %lld    已拆分 %lld 次    重试 %lld 次    平均 %@/秒	Segmen dinamik    Aktif: %lld    Pecahan: %lld    Cuba semula: %lld    Purata: %@/s
+参数	Argumen
+取消	Batal
+另存为	Simpan sebagai
+只把以下网站的文件放入此分类（空格分隔，留空表示所有网站）	Hanya fail dari laman ini (dipisahkan dengan ruang, kosong untuk semua)
+合并 HLS / DASH 视频为 MP4	Gabungkan video HLS / DASH kepada MP4
+同时下载    %lld 个文件	Fail dimuat turun serentak: %lld
+同时下载的文件数    %lld	Fail dimuat turun serentak: %lld
+同时下载视频分片数    %lld	Segmen video dimuat turun serentak: %lld
+在指定时间停止队列	Hentikan baris gilir pada masa ditetapkan
+在指定时间开始所选队列	Mulakan baris gilir terpilih pada masa ditetapkan
+在队列中上移	Naikkan dalam Baris Gilir
+在队列中下移	Turunkan dalam Baris Gilir
+地址	Alamat
+地址无效，请勿在代理地址中填写密码。	Alamat tidak sah. Jangan letak kata laluan dalam alamat proksi.
+地址，如 example.org/files	Alamat, cth. example.org/files
+域名，用空格分隔	Domain, dipisahkan dengan ruang
+复制介绍	Salin Teks
+复制链接	Salin Pautan
+大小	Saiz
+完成	Selesai
+完成后保留下载完成窗口	Tunjukkan tetingkap apabila muat turun selesai
+完成后检查文件	Periksa fail siap dengan
+密码	Kata laluan
+导出链接…	Eksport Pautan…
+小时最多	jam, paling banyak
+属性	Sifat
+工具栏	Bar alat
+已下载	Dimuat turun
+已选 %lld 项	Dipilih: %lld
+已选择 %lld 个	Dipilih: %lld
+已选择本次授权。如需视频合并，请取消并重新添加无授权链接。	Kebenaran aktif untuk muat turun ini. Untuk menggabungkan video, batalkan dan tambah semula pautan tanpa kebenaran.
+帮助	Bantuan
+应用需保持打开。只安排标为 Q 的任务。失败的文件每 30 秒移到队尾重试，最多 5 次。	Biarkan aplikasi terbuka. Hanya muat turun bertanda Q dijadualkan. Fail gagal dipindahkan ke hujung baris gilir setiap 30 saat dan dicuba sehingga 5 kali.
+开启限速器	Hidupkan Pengehad Kelajuan
+开始下载	Mulakan Muat Turun
+开始下载时的进度窗口	Tetingkap kemajuan apabila muat turun bermula
+开始抓取	Mula Mengambil
+开始抓取会直接在所选目录创建独立文件夹，保存页面、图片和样式，重写站内链接。其他文件仍需从结果中选择。	Pengambilan mencipta folder berasingan di lokasi dipilih, menyimpan halaman, imej dan gaya serta menulis semula pautan dalaman. Fail lain masih perlu dipilih daripada hasil.
+开始时间	Masa mula
+开始队列	Mulakan Baris Gilir
+恢复系统下载目录	Guna Folder Muat Turun Sistem
+恢复默认	Pulihkan Lalai
+恢复默认布局	Pulihkan Susun Atur Lalai
+恢复默认设置	Pulihkan Tetapan Lalai
+手动添加的下载使用的 User-Agent（留空为默认）	User-Agent untuk muat turun yang ditambah secara manual (kosong untuk lalai)
+打开	Buka
+打开分类目录	Buka Folder Kategori
+打开文件夹	Buka Folder
+打开方式…	Buka Dengan…
+打开离线首页	Buka Laman Utama Luar Talian
+打开项目…	Buka Projek…
+扩展名，以空格分隔	Sambungan nama fail, dipisahkan dengan ruang
+扩展名，用空格分隔	Sambungan nama fail, dipisahkan dengan ruang
+批量下载…	Muat Turun Kelompok…
+抓取时另存离线网站	Simpan juga salinan laman luar talian
+排除含有以下文字的地址	Kecualikan alamat yang mengandungi teks ini
+描述	Perihalan
+搜索文件名	Cari nama fail
+播放提示音	Mainkan bunyi
+改用 Chrome 下载	Muat turun dengan Chrome
+文件	Fail
+文件名	Nama fail
+文件大小	Saiz fail
+断点续传	Boleh disambung
+新建抓取项目…	Projek Pengambilan Baharu…
+新建队列…	Baris Gilir Baharu…
+显示下载进度	Tunjukkan Kemajuan Muat Turun
+显示分类	Tunjukkan Kategori
+显示分类树	Tunjukkan senarai kategori
+显示文字	Tunjukkan Teks
+显示浏览器下载文件信息时立即开始下载	Mula memuat turun serta-merta semasa tetingkap maklumat fail terbuka
+显示详情 ≫	Tunjukkan Butiran ≫
+普通任务限速	Had kelajuan untuk muat turun biasa
+普通文件代理	Proksi untuk fail biasa
+暂停	Jeda
+最多访问    %lld 页	Halaman untuk dilawati paling banyak: %lld
+最大连接数	Sambungan maks
+来源	Sumber
+查看	Paparan
+每	Setiap
+每个任务的速度上限	Had Kelajuan bagi Setiap Muat Turun
+每行一个 HTTP、HTTPS 或 FTP 链接	Satu pautan HTTP, HTTPS atau FTP setiap baris
+浏览…	Semak Imbas…
+浏览器接管前显示下载文件信息	Tunjukkan maklumat fail sebelum mengambil alih muat turun pelayar
+添加	Tambah
+添加 URL…	Tambah URL…
+添加分类	Tambah Kategori
+添加分类…	Tambah Kategori…
+清空	Kosongkan
+点「稍后下载」时选择队列	Tanya baris gilir apabila saya mengklik “Muat Turun Kemudian”
+状态	Status
+用户名	Nama pengguna
+留空使用默认网络。代理不用于视频合并和抓取器。	Biarkan kosong untuk rangkaian lalai. Proksi tidak digunakan untuk gabungan video atau pengambil laman.
+登录	Log masuk
+监视剪贴板中的下载链接	Pantau papan klip untuk pautan muat turun
+目录	Folder
+确定	OK
+确认前只写入临时目录。取消或稍后下载会丢弃临时内容。	Sehingga anda sahkan, data hanya masuk ke folder sementara. Membatalkan atau memuat turun kemudian akan membuangnya.
+移除分类，保留文件	Alih Keluar Kategori, Simpan Fail
+移除队列，任务转入主队列	Alih Keluar Baris Gilir dan Pindahkan Muat Turunnya ke Baris Gilir Utama
+程序路径，例如 /usr/local/bin/clamscan	Laluan program, cth. /usr/local/bin/clamscan
+稍后下载	Muat Turun Kemudian
+站点抓取器…	Pengambil Laman…
+继续	Sambung
+继续下载	Sambung Muat Turun
+续传时忽略文件修改时间变化	Abaikan perubahan masa ubah suai semasa menyambung
+编辑分类…	Edit Kategori…
+网页文件	Fail dari halaman web
+自动拆分剩余区间并复用 HTTP 连接	Pecahkan baki bahagian secara automatik dan guna semula sambungan HTTP
+计划任务	Penjadual
+计划任务…	Penjadual…
+记住此分类的保存目录	Ingat folder ini untuk kategori
+账号登录（默认 HTTPS，仅匹配指定主机和端口。子域用 *.example.org，明文 FTP 需写 ftp://）	Log masuk laman (HTTPS secara lalai, hos dan port mesti tepat. Guna *.example.org untuk subdomain dan ftp:// untuk FTP biasa)
+跟随链接深度    %lld	Kedalaman pautan: %lld
+跟随限速器（%lld MiB/s）	Ikut pengehad (%lld MiB/s)
+连接超时    %lld 秒	Had masa sambungan: %lld s
+选择列	Pilih Lajur
+选项	Pilihan
+重新连接	Cuba Lagi
+重试次数    %lld	Cuba semula: %lld
+队列名称	Nama baris gilir
+队列完成后	Apabila baris gilir selesai
+限速	Had kelajuan
+限速器	Pengehad Kelajuan
+隐藏详情 ≪	Sembunyikan Butiran ≪
+默认下载目录	Folder muat turun lalai
+等待中	Menunggu
+已暂停	Dijeda
+连接中	Menyambung
+连接中…	Menyambung…
+下载中	Memuat turun
+已完成	Selesai
+未完成	Belum selesai
+确认	Sahkan
+正在合并	Menggabungkan
+正在合并 {}%	Menggabungkan {}%
+正在检查	Memeriksa
+{} 连接	Sambungan: {}
+检查程序报告异常（退出码 {}）	Pemeriksa melaporkan masalah (kod keluar {})
+主下载队列	Baris gilir utama
+约 {}	Kira-kira {}
+未知	Tidak diketahui
+请先把 Mac Download Manager 移到「应用程序」文件夹	Alihkan Mac Download Manager ke folder Aplikasi dahulu
+从那里打开后，才能连接浏览器扩展。	Buka dari sana supaya sambungan pelayar boleh berhubung.
+需要登录，请在 Chrome 中继续	Log masuk diperlukan. Teruskan dalam Chrome.
+无权访问，请检查登录状态	Akses ditolak. Pastikan anda telah log masuk.
+文件版本、区间或等待时间异常，请稍后重试	Versi fail, julat atau masa menunggu tidak sah. Cuba lagi kemudian.
+磁盘空间不足，请清理后继续，已保留分段	Ruang cakera tidak mencukupi. Kosongkan ruang dan sambung. Bahagian yang dimuat turun dikekalkan.
+传输中断，已保留分段，请重试	Pemindahan terganggu. Bahagian yang dimuat turun dikekalkan. Cuba lagi.
+分段不完整	Segmen tidak lengkap
+浏览器文件大小不匹配	Saiz fail tidak sepadan dengan pelayar
+Mac Download Manager 项目.json	Projek Mac Download Manager.json
+站点抓取器	Pengambil Laman
+正在保存静态页面和资源…	Menyimpan halaman dan sumber…
+正在分析页面…	Menganalisis halaman…
+未能读取页面	Halaman tidak dapat dibaca
+已检查 {} 页，找到 {} 个文件，跳过 {} 个异常页面	Halaman diperiksa: {}. Fail ditemui: {}. Halaman dilangkau: {}
+。已保存 {} 份离线资源，未保存 {} 份。	. Sumber luar talian disimpan: {}. Tidak disimpan: {}.
+离线首页	Laman utama luar talian
+离线网站	Laman luar talian
+没有可保存的 HTML 页面	Tiada halaman HTML untuk disimpan
+请输入有效的 HTTP 或 HTTPS 起始页	Masukkan halaman mula HTTP atau HTTPS yang sah
+常规	Umum
+文档	Dokumen
+压缩文件	Dimampatkan
+音乐	Muzik
+程序	Program
+视频	Video
+文件类型	Jenis fail
+连接	Sambungan
+保存至	Simpan ke
+代理	Proksi
+站点登录	Log masuk laman
+显示	Tunjukkan
+最小化	Diminimumkan
+不显示	Jangan tunjukkan
+授权下载需要 HTTPS	Muat turun dengan kebenaran memerlukan HTTPS
+网络错误	Ralat rangkaian
+会话中断，已保存断点	Sesi terganggu. Kemajuan disimpan.
+请在原网页重新发起此下载	Mulakan semula muat turun ini dari halaman web asal
+登录已失效，请在 Chrome 重新登录后从 Mac Download Manager 扩展继续	Log masuk anda telah tamat. Log masuk semula dalam Chrome, kemudian teruskan dari sambungan Mac Download Manager.
+无法读取会话文件，请登录后重新点击下载	Fail tidak dapat dibaca. Log masuk dan klik muat turun sekali lagi.
+是（验证文件版本）	Ya (versi fail disahkan)
+是（FTP REST）	Ya (FTP REST)
+是	Ya
+否	Tidak
+会话文件长度不一致	Panjang fail tidak sepadan
+视频页对 Mac Download Manager 返回跳转，请在网页播放后从浮窗选择画质	Halaman video mengalihkan Mac Download Manager. Mainkan video pada halaman, kemudian pilih kualiti daripada panel video.
+视频地址已失效或被站点拒绝，请回到网页重新点击下载	Pautan video telah tamat atau ditolak oleh laman. Kembali ke halaman dan klik muat turun sekali lagi.
+站点限流，请稍后继续	Laman mengehadkan permintaan. Sambung kemudian.
+视频合并失败，请检查链接、访问权限或媒体格式	Video tidak dapat digabungkan. Periksa pautan, akses anda atau format media.
+FTP 文件长度不一致，已保留已下载部分	Panjang fail FTP tidak sepadan. Bahagian yang dimuat turun dikekalkan.
+拒绝访问，请检查授权	Akses ditolak. Periksa kebenaran.
+服务器繁忙，请稍后继续	Pelayan sibuk. Sambung kemudian.
+服务器返回了网页而不是文件，链接可能已过期或需要登录	Pelayan menghantar halaman web, bukan fail. Pautan mungkin telah tamat atau memerlukan log masuk.
+服务器分段响应异常，请重新开始	Pelayan menghantar respons julat yang tidak sah. Mulakan semula.
+文件长度异常	Panjang fail tidak dijangka
+合并长度错误	Panjang fail gabungan salah
+无法写入下载安全标记	Tanda keselamatan muat turun tidak dapat ditulis
+编辑分类	Edit Kategori
+Mac Download Manager 下载列表.txt	Pautan Mac Download Manager.txt
+批量下载	Muat Turun Kelompok
+请输入有效的 HTTPS 域名或 ftp:// 地址，账号密码不能含控制字符	Masukkan domain HTTPS atau alamat ftp:// yang sah. Nama pengguna dan kata laluan tidak boleh mengandungi aksara kawalan.
+钥匙串保存失败，站点设置未更改	Tidak dapat menyimpan ke rantai kunci. Tetapan laman tidak berubah.
+已接收 {}	Diterima {}
+已接收 {}，等待确认	Diterima {}, menunggu pengesahan
+下载文件信息	Maklumat Fail Muat Turun
+正在获取…	Mendapatkan saiz…
+{}（{} 字节）	{} ({} bait)
+已达到下载限额，{} 自动继续	Had muat turun dicapai. Sambung secara automatik: {}
+稍后	kemudian
+无法读取系统代理设置	Tetapan proksi sistem tidak dapat dibaca
+已读取系统 HTTPS 代理	Proksi HTTPS sistem dimuatkan
+已读取系统 HTTP 代理	Proksi HTTP sistem dimuatkan
+已读取系统 SOCKS 代理	Proksi SOCKS sistem dimuatkan
+系统未设置手动代理（自动配置脚本不支持），已清空	Tiada proksi manual ditetapkan dalam sistem (skrip automatik tidak disokong). Dikosongkan.
+无	Jangan buat apa-apa
+队列“{}”已完成	Baris gilir “{}” selesai
+60 秒后将{}。	Dalam 60 saat: {}.
+立即执行	Buat Sekarang
+退出 Mac Download Manager	Keluar dari Mac Download Manager
+关闭计算机	Matikan komputer
+添加 URL	Tambah URL
+文件属性	Sifat Fail
+此链接已在下载列表中	Pautan ini sudah ada dalam senarai muat turun
+以编号文件名添加	Tambah dengan Nama Bernombor
+显示已有文件	Tunjukkan Fail Sedia Ada
+继续已有任务	Sambung Muat Turun Sedia Ada
+加入哪个下载队列？	Baris gilir yang mana?
+删除 {} 条下载记录？	Padam rekod muat turun terpilih ({})?
+未完成的分片会一并移除。已保存的文件将保留。	Bahagian yang belum selesai turut dialih keluar. Fail yang disimpan dikekalkan.
+{}/秒	{}/s
+检测中	Memeriksa
+新建队列	Baris Gilir Baharu
+告诉朋友	Beritahu Rakan
+删除已完成	Padam yang Selesai
+站点抓取	Pengambil
+最后尝试日期	Cubaan terakhir
+添加日期	Tarikh ditambah
+全部下载	Semua Muat Turun
+队列	Baris Gilir
+抓取项目	Pengambil
+打开 Mac Download Manager	Buka Mac Download Manager
+欢迎使用 Mac Download Manager	Selamat datang ke Mac Download Manager
+用户协议	Terma Penggunaan
+隐私政策	Dasar Privasi
+第三方许可	Lesen Pihak Ketiga
+复制诊断信息	Salin Diagnostik
+版本 %@	Versi %@
+连接浏览器	Sambungkan pelayar
+连接浏览器…	Sambungkan pelayar…
+装上扩展后，在 Chrome 里点下载会交给 Mac Download Manager，网页视频上会出现下载按钮。只需要设置一次。	Dengan sambungan ini, muat turun yang anda klik dalam Chrome dihantar ke Mac Download Manager dan video web mendapat butang muat turun. Anda hanya perlu menyediakannya sekali.
+打开 Chrome，把地址 chrome://extensions 粘贴到地址栏并按回车。	Buka Chrome, tampal chrome://extensions dalam bar alamat dan tekan Return.
+复制地址	Salin Alamat
+打开 Chrome	Buka Chrome
+没有找到 Chrome，请先安装。	Chrome tidak ditemui. Pasang dahulu.
+打开页面右上角的“开发者模式”，之后请保持打开。	Hidupkan “Mod pembangun” di kanan atas halaman dan biarkan ia hidup.
+把访达里的 Mac Download Manager Extension 文件夹拖到这个页面上。	Seret folder Mac Download Manager Extension dari Finder ke halaman itu.
+在访达中显示文件夹	Tunjukkan Folder dalam Finder
+已连接，扩展版本 {}	Bersambung, versi sambungan pelayar {}
+以前连接过，现在没有收到扩展的消息。请打开 Chrome，确认“开发者模式”仍开着，再等一分钟。	Ia pernah bersambung, tetapi sambungan pelayar tidak bertindak balas sekarang. Buka Chrome, pastikan mod pembangun masih hidup dan tunggu seminit.
+正在等待扩展连接…	Menunggu sambungan pelayar…
+自动接管常见文件	Ambil alih fail biasa
+在网页播放器上显示视频下载面板	Tunjukkan panel muat turun pada video web
+选中多个链接时显示下载按钮	Tunjukkan butang muat turun apabila beberapa pautan dipilih
+视频面板迷你模式	Panel video mini
+重置位置	Set semula kedudukan
+浏览器会话只用一个连接	Guna satu sambungan untuk sesi pelayar
+自定义视频下载面板	Sesuaikan panel video
+显示的格式	Format untuk ditunjukkan
+留空显示全部	Kosong menunjukkan semua
+空格分隔，例如 mp4 webm hls dash。流媒体也支持 m3u8 和 mpd。	Pisahkan dengan ruang, cth. mp4 webm hls dash. Strim juga menerima m3u8 dan mpd.
+隐藏小于	Sembunyikan video biasa di bawah
+KB 的普通视频	KB
+未知大小的文件仍显示。	Fail yang tidak diketahui saiznya masih ditunjukkan.
+位置	Kedudukan
+右上角	Kanan atas
+左上角	Kiri atas
+保存并应用	Simpan dan guna
+正在连接…	Menyambung…
+当前页面的视频	Video pada halaman ini
+请检查格式名称	Periksa nama format
+已保存	Disimpan
+本机桥接正常 · 按 Option 点击可绕过接管	Bersambung ke Mac Download Manager · Option-klik pautan untuk memuat turun dengan Chrome
+在此网站恢复视频面板	Tunjukkan semula panel video di laman ini
+已恢复，刷新页面后生效	Dipulihkan. Muat semula halaman untuk melihatnya.
+网页提供下载	Ditawarkan oleh halaman
+已发送至 Mac Download Manager	Dihantar ke Mac Download Manager
+链接已变化或发送失败，请重新打开面板	Pautan berubah atau penghantaran gagal. Buka panel ini sekali lagi.
+媒体受保护，无法独立下载。	Media ini dilindungi dan tidak boleh dimuat turun.
+独立下载	Muat turun berasingan
+无需播放。请在 Mac Download Manager 接收任务后关闭网页。	Tidak perlu dimainkan. Anda boleh menutup halaman selepas Mac Download Manager menerima muat turun.
+请刷新视频页后重试。	Muat semula halaman video dan cuba lagi.
+查询独立下载画质	Cari kualiti yang tersedia
+正在查询…	Memeriksa…
+{} 点击重试	{} Klik untuk cuba lagi.
+自动选择最高画质	Kualiti terbaik
+发送至 Mac Download Manager	Hantar ke Mac Download Manager
+已发送	Dihantar
+发送失败，请重试	Penghantaran gagal. Cuba lagi.
+请刷新页面并播放视频，再打开此面板。	Muat semula halaman, mainkan video, kemudian buka panel ini sekali lagi.
+向网站查询清晰度	Tanya laman tentang kualiti
+合并为 MP4	digabungkan kepada MP4
+已复制	Disalin
+视频清晰度	Kualiti video
+发送失败，点击重试	Penghantaran gagal. Cuba lagi.
+浏览器	Pelayar
+由 Chrome 使用当前登录状态下载	Muat turun dengan Chrome menggunakan log masuk semasa
+未保存	Tidak disimpan
+{} 未设置	{} belum ditetapkan
+请在原网站重新登录 {}，然后继续。断点已保留。	Log masuk semula di {}, kemudian teruskan. Kemajuan dikekalkan.
+已重新登录，继续下载	Saya sudah log masuk, teruskan
+正在验证文件版本…	Memeriksa versi fail…
+请重新打开面板再试	Buka panel ini sekali lagi dan cuba semula
+清晰度未知	Kualiti tidak diketahui
+站点要求登录或验证，Mac Download Manager 未获取可下载的画质。	Laman meminta log masuk atau pengesahan. Tiada kualiti yang boleh dimuat turun ditemui.
+视频页面发生跳转，链接可能失效或需要登录。	Halaman video dialihkan. Pautan mungkin telah tamat atau memerlukan log masuk.
+站点拒绝访问视频。	Laman menolak akses kepada video.
+请求过于频繁，请稍后重试。	Terlalu banyak permintaan. Cuba lagi kemudian.
+下载引擎没有适配这个网页。	Halaman ini tidak disokong.
+此视频受版权保护，Mac Download Manager 不会下载。	Video ini dilindungi daripada disalin. Mac Download Manager tidak memuat turunnya.
+画质查询超时，请稍后重试。	Pemeriksaan kualiti tamat masa. Cuba lagi kemudian.
+未找到可合并的音视频格式。	Tiada format audio dan video yang boleh digabungkan ditemui.
+未获取完整视频画质，请检查链接及站点访问权限。	Kualiti video tidak dapat diperoleh. Periksa pautan dan akses anda ke laman.
+{} 60 帧	{} 60 fps
+{} 高码率	{} kadar bit tinggi
+播放器视频流	Strim video pemain
+{} 流	Strim {}
+仅画面，刷新网页可取完整视频	Gambar sahaja. Muat semula halaman untuk video penuh.
+时长 {}	Tempoh {}
+Mac Download Manager：下载此视频	Mac Download Manager: Muat turun video ini
+下载此视频	Muat turun video ini
+隐藏面板	Sembunyikan panel
+已发送到 Mac Download Manager	Dihantar ke Mac Download Manager
+发送失败，请检查 Mac Download Manager	Penghantaran gagal. Periksa Mac Download Manager.
+无法启动，请重试	Tidak dapat bermula. Cuba lagi.
+边播边存	Simpan semasa dimainkan
+静音快进，存完自动停	Dimainkan laju tanpa bunyi, berhenti selepas disimpan
+当前播放 {}	Sedang dimainkan {}
+正在检查播放器来源…	Memeriksa pemain…
+无需保持播放	tidak perlu terus dimainkan
+正在检查可选画质…	Memeriksa kualiti…
+视频已切换，请重新选择	Video telah berubah. Pilih sekali lagi.
+完整视频	Video penuh
+可能只有画面或声音	Mungkin gambar atau bunyi sahaja
+正在向网站查询清晰度…	Bertanya laman tentang kualiti…
+网页上的主视频和正在播放的不是同一段，可能在播广告。	Video utama halaman ini bukan yang sedang dimainkan. Mungkin iklan sedang dimainkan.
+Mac Download Manager 检测不到完整文件或可用画质清单。	Mac Download Manager tidak menemui fail lengkap atau senarai kualiti.
+重新查询画质	Periksa kualiti sekali lagi
+当前格式或大小设置已过滤所有来源。	Tetapan format atau saiz anda menyembunyikan semua sumber.
+没有检测到可下载的视频地址。请先播放视频，或刷新页面后重试。	Tiada video yang boleh dimuat turun ditemui. Mainkan video dahulu, atau muat semula halaman dan cuba lagi.
+查询更多清晰度	Cari lebih banyak kualiti
+向网站查询	Tanya laman
+不含 Cookie 和链接	Tanpa kuki atau pautan
+复制失败	Gagal menyalin
+已保存 {}	Disimpan {}
+还缺 {} 到 {}，稍后会自动回到这一段补上。	Kurang {} hingga {}. Mac Download Manager akan kembali ke bahagian ini secara automatik.
+正在快进取数据，请不要关闭或刷新页面。	Mendapatkan video. Jangan tutup atau muat semula halaman.
+停止保存	Berhenti menyimpan
+不保留已保存的部分	Membuang yang telah disimpan
+边播边存 {}	Menyimpan {}
+退出全屏	Keluar dari skrin penuh
+全屏播放	Skrin penuh
+不可用时铺满网页	Memenuhi halaman jika tidak tersedia
+恢复完整面板	Guna panel penuh
+使用迷你面板	Guna panel mini
+所有网站	Semua laman
+隐藏此面板	Sembunyikan panel ini
+仅本页	Halaman ini sahaja
+在此网站不再显示	Jangan sekali-kali tunjukkan di laman ini
+用 Mac Download Manager 下载所选的 {} 个链接	Muat turun pautan terpilih dengan Mac Download Manager ({})
+视频受版权保护，已停止且未保存	Video dilindungi daripada disalin. Dihentikan, tiada yang disimpan.
+视频超过 2 GB，已停止	Video melebihi 2 GB. Dihentikan.
+页面已切换到别的视频，已停止	Halaman bertukar ke video lain. Dihentikan.
+已停止	Dihentikan
+保存失败，请重试	Gagal menyimpan. Cuba lagi.
+正在发送到 Mac Download Manager	Menghantar ke Mac Download Manager
+已发送，请在 Mac Download Manager 确认保存	Dihantar. Sahkan muat turun dalam Mac Download Manager.
+@name	Mac Download Manager · Muat Turun dan Video
+@description	Mengambil alih muat turun fail biasa, mencari video pada halaman semasa dan menghantarnya ke aplikasi Mac Download Manager pada Mac anda.
+@force	Hantar muat turun seterusnya ke Mac Download Manager (15 saat)
+@bypass	Biar Chrome mengendalikan muat turun seterusnya (15 saat)
+@menuLink	Muat turun dengan Mac Download Manager
+@menuSingle	Muat turun dengan Mac Download Manager dalam satu permintaan (pautan sekali guna)
+@menuSelected	Muat turun pautan terpilih dengan Mac Download Manager
+@menuAll	Muat turun semua pautan dengan Mac Download Manager
+macOS 下载管理器，免费，仅限非商业用途。	Pengurus muat turun untuk macOS. Percuma, untuk kegunaan bukan komersial sahaja.
+查看新版本	Semak versi baharu
+反馈问题	Laporkan masalah
+我已阅读并同意用户协议和隐私政策	Saya telah membaca dan menerima terma serta dasar privasi
+同意并继续	Terima dan Teruskan
+不同意并退出	Tolak dan Keluar
+分段取数据失败，改为单段重试	Pengambilan secara bahagian gagal. Mencuba semula sekali gus.
+找不到 Mac Download Manager 应用，请重新安装	Aplikasi Mac Download Manager tidak ditemui. Pasang semula.
+没有连上 Mac Download Manager，请先打开一次 Mac Download Manager 应用	Tidak bersambung ke Mac Download Manager. Buka aplikasi Mac Download Manager sekali.
+没有连上 Mac Download Manager，请先打开一次 Mac Download Manager 应用。	Tidak bersambung ke Mac Download Manager. Buka aplikasi Mac Download Manager sekali.
+分段快取	Pantas, secara bahagian
+小播放器数量：{} 个	Pemain kecil: {}
+点此更改	Klik untuk menukar
+在页面左下角分段取，存完在 Mac Download Manager 确认。	Diambil dalam pemain kecil di kiri bawah. Sahkan dalam Mac Download Manager apabila selesai.
+YouTube 要求登录，独立下载不可用。请用上面的「边播边存」。	YouTube meminta log masuk, jadi muat turun berasingan tidak tersedia. Guna “Simpan semasa dimainkan” di atas.
+{} 个	{}
+✓ {} 个	✓ {}
+默认	Lalai
+网速够时，开得越多通常越快，但更占内存和网速。如果画质下降、反复重取，请调少。短视频会自动少开。	Dengan sambungan pantas, lebih banyak pemain biasanya lebih laju tetapi menggunakan lebih memori dan lebar jalur. Kurangkan jika kualiti menurun atau bahagian diambil semula. Video pendek menggunakan kurang secara automatik.
+等待广告结束	menunggu iklan tamat
+Mac Download Manager 连接已断开，请检查下载列表后重试	Sambungan ke Mac Download Manager terputus. Periksa senarai muat turun dan cuba lagi.
+已结束传输，请在 Mac Download Manager 查看结果	Pemindahan selesai. Lihat hasilnya dalam Mac Download Manager.
+选择语言	Pilih bahasa
+退出并重新打开 Mac Download Manager 后生效	Berkuat kuasa selepas anda keluar dan membuka semula Mac Download Manager
+核对文件…	Sahkan fail…
+粘贴网站给出的 MD5、SHA-1、SHA-256 或 SHA-512 校验值	Tampal nilai MD5, SHA-1, SHA-256 atau SHA-512 daripada laman web
+文件与校验值一致	Fail sepadan
+文件与校验值不一致，请重新下载	Fail tidak sepadan. Muat turun semula.
+校验值格式不对	Nilai semakan tidak sah
+解压	Ekstrak
+解压失败，文件可能已损坏或有密码	Tidak dapat mengekstrak. Arkib mungkin rosak atau dilindungi kata laluan.
+另存为音频（M4A）	Simpan sebagai audio (M4A)
+没有可保存的声音	Tiada audio untuk disimpan
+下载完成后自动解压	Ekstrak arkib apabila muat turun selesai
+导入播放列表…	Import senarai main…
+粘贴播放列表网址	Tampal alamat senarai main
+没有找到可导入的视频	Tiada video untuk diimport
+下载字幕	Muat turun sari kata
+没有找到字幕	Tiada sari kata ditemui
+正在处理…	Memproses…
+BT 下载	Muat turun BitTorrent
+打开种子文件…	Buka fail torrent…
+正在获取种子信息	Mendapatkan maklumat torrent
+无法读取种子文件	Fail torrent tidak dapat dibaca
+下载时会向其他用户上传已下载的部分，对方能看到你的 IP 地址。BT 不使用代理。	Semasa memuat turun, Mac Download Manager memuat naik bahagian yang anda ada kepada orang lain, dan mereka boleh melihat alamat IP anda. BitTorrent tidak menggunakan proksi.
+BT 上传上限	Had muat naik BitTorrent
+暂时没有人提供此文件，已保留进度，请稍后再试	Tiada sesiapa berkongsi fail ini sekarang. Kemajuan anda disimpan. Cuba lagi kemudian.
+BT 下载失败，请稍后再试	Muat turun BitTorrent gagal. Cuba lagi kemudian.
+其他地址	Alamat lain
+可不填。同一文件的其他下载地址，用空格分隔	Pilihan. Pautan lain ke fail yang sama, dipisahkan dengan ruang
+更换下载地址…	Tukar alamat muat turun…
+列表里有一个未完成的同名文件，要用新地址接着下载吗？	Ada muat turun belum selesai dengan nama yang sama. Teruskan dengan alamat baharu?
+Mac Download Manager 会先核对内容，一致才接着下载。	Mac Download Manager memeriksa kandungan dahulu, dan hanya meneruskan jika sepadan.
+接着下载	Teruskan muat turun itu
+作为新任务添加	Tambah sebagai muat turun baharu
+这个地址的文件与已下载的部分不一致，原来的进度已保留	Fail di alamat ini tidak sepadan dengan yang telah dimuat turun. Kemajuan anda dikekalkan.
+新地址不支持续传，原来的进度已保留	Alamat baharu tidak menyokong sambungan semula. Kemajuan anda dikekalkan.
+正在核对	Memeriksa
+使用中	Digunakan
+已停用	Tidak digunakan
+外观	Penampilan
+跟随系统	Ikut sistem
+浅色	Cerah
+深色	Gelap
+正在录制直播	Merakam siaran langsung
+停止录制并保存	Hentikan dan simpan rakaman
+网站规则	Peraturan laman
+网站规则…	Peraturan laman…
+分时段限速	Had kelajuan berjadual
+分时段限速…	Had kelajuan berjadual…
+手机和命令行	Telefon dan baris arahan
+手机和命令行…	Telefon dan baris arahan…
+从链接选择文件	Pilih fail daripada pautan
+从链接选择文件…	Pilih fail daripada pautan…
+插件	Pemalam
+插件…	Pemalam…
+悬浮小窗	Tetingkap lepas terapung
+预览已下载的部分	Pratonton bahagian yang telah dimuat turun
+正在做种	Sedang berkongsi
+停止做种	Henti berkongsi
+先下载开头和结尾，方便预览	Muat turun bahagian awal dan akhir dahulu untuk pratonton
+BT 下载完成后做种	Kongsi selepas torrent selesai
+不做种	Jangan kongsi
+到分享率 %@	Sehingga nisbah %@
+每天更新公共 Tracker 列表	Kemas kini senarai tracker awam setiap hari
+请在 Mac 上重新扫描二维码	Imbas semula kod QR pada Mac anda
+允许用手机控制 Mac Download Manager	Benarkan telefon mengawal Mac Download Manager
+手机和 Mac 连同一个 Wi-Fi，扫码后可以查看、添加、暂停和继续下载。同一网络里的人可能看到文件名，请只在信任的网络使用。	Sambungkan telefon ke Wi-Fi yang sama dan imbas kod untuk melihat, menambah, menjeda dan menyambung muat turun. Orang lain dalam rangkaian itu mungkin dapat melihat nama fail, jadi gunakannya hanya pada rangkaian yang anda percayai.
+取消所有手机的权限	Batalkan akses semua telefon
+用手机相机扫描二维码	Imbas dengan kamera telefon
+请先连接 Wi-Fi	Sambung ke Wi-Fi dahulu
+允许命令行和 AI 助手控制 Mac Download Manager	Benarkan baris arahan dan pembantu AI mengawal Mac Download Manager
+只对这台 Mac 上的程序开放，可以查看、添加、暂停和继续下载，不能删除。	Hanya untuk program pada Mac ini. Program boleh melihat, menambah, menjeda dan menyambung muat turun, tetapi tidak boleh memadamkannya.
+对这些网站和它们的子域名，使用单独的连接数、限速和保存目录。	Gunakan sambungan, had kelajuan dan folder berasingan untuk laman ini dan subdomainnya.
+域名，例如 example.org	Domain, contohnya example.org
+每天在这个时段限速	Hadkan kelajuan setiap hari pada waktu ini
+把链接拖到这里下载	Seret pautan ke sini untuk memuat turun
+下载时不让 Mac 自动睡眠	Pastikan Mac terus aktif semasa memuat turun
+下载完成或失败时发系统通知	Beritahu saya apabila muat turun selesai atau gagal
+登录 Mac 时自动打开 Mac Download Manager	Buka Mac Download Manager semasa log masuk
+没有找到文件，请检查链接	Tiada fail ditemui. Semak pautan.
+服务器的身份与上次不同，已停止连接	Identiti pelayan telah berubah sejak kali terakhir. Sambungan dihentikan.
+连接失败，请稍后再试	Sambungan gagal. Cuba lagi kemudian.
+这不是有效的 Mac Download Manager 插件	Ini bukan pemalam Mac Download Manager yang sah
+只添加你信任的插件。它可以访问以下网站：	Tambah hanya pemalam yang anda percayai. Pemalam ini boleh mengakses:
+要添加插件“%@”吗？	Tambah pemalam “%@”?
+支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV 和 SFTP 文件夹。	Menyokong pautan awam daripada GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive dan pixeldrain, serta folder WebDAV dan SFTP.
+插件让 Mac Download Manager 支持更多网站。它们不能读写你的文件，只能访问自己声明的网站。	Pemalam menambah sokongan untuk lebih banyak laman. Pemalam tidak boleh membaca atau mengubah fail anda dan hanya boleh mengakses laman yang diisytiharkannya.
+添加插件…	Tambah pemalam…
+截取片段…	Potong klip…
+去掉标记的广告片段	Buang segmen penaja yang ditanda
+只下载片段	Muat turun satu klip sahaja
+音轨语言	Bahasa audio
+写入封面和章节	Tambah kulit dan bab
+无法截取，请检查时间	Klip tidak dapat dipotong. Semak masanya.
+这个视频没有标记的广告片段	Video ini tiada segmen penaja yang ditanda
+时间写成 1:30 这样，留空表示从头或到尾。原视频会保留，起点会对齐到前面最近的关键画面。	Tulis masa seperti 1:30, atau biarkan kosong untuk menggunakan permulaan atau penghujung. Video asal disimpan, dan klip bermula pada bingkai utama terdekat sebelumnya.
+@menuMedia	Muat turun imej dan video pada halaman ini dengan Mac Download Manager
+复制	Salin
+显示文件	Tunjukkan fail
+另存为音频（MP3）	Simpan sebagai audio (MP3)
+订阅…	Langganan…
+订阅	Langganan
+自动命名…	Penamaan automatik…
+自动命名	Penamaan automatik
+下载统计…	Statistik muat turun…
+下载统计	Statistik muat turun
+重复文件…	Fail pendua…
+重复文件	Fail pendua
+压缩包密码…	Kata laluan arkib…
+自动生成字幕…	Jana sari kata…
+网络中断或睡眠后自动继续下载	Sambung muat turun selepas rangkaian terputus atau tidur
+网络中断，恢复后自动继续	Rangkaian terputus. Akan disambung secara automatik.
+播客、RSS、视频频道或播放列表有新内容时，自动加入当前队列。每小时检查一次，Mac Download Manager 需要开着。	Item baharu daripada podcast, RSS, saluran video atau senarai main masuk ke baris gilir semasa. Disemak setiap jam selagi Mac Download Manager dibuka.
+标题要包含的词，用空格分隔；前面加 - 表示不要	Perkataan yang mesti ada dalam tajuk. Letak - sebelum perkataan untuk mengecualikannya.
+先下载已有的	Item sedia ada untuk dimuat turun
+不下载	Tiada
+没有找到可下载的内容	Tiada apa-apa untuk dimuat turun
+今天	Hari ini
+最近 30 天	30 hari lepas
+总计	Jumlah
+只统计下载完成的文件，数据只存在这台 Mac 上。	Hanya mengira muat turun yang selesai. Data kekal pada Mac ini.
+在下载过文件的文件夹里查找内容完全相同的文件，不含子文件夹。勾选的会移到废纸篓。	Mencari fail yang serupa dalam folder muat turun, tidak termasuk subfolder. Fail yang ditanda dipindahkan ke Tong Sampah.
+没有重复的文件	Tiada fail pendua
+移到废纸篓	Pindah ke Tong Sampah
+内容与已有文件相同	Sama dengan fail sedia ada
+每行一个，解压时依次尝试。只支持带密码的 ZIP。	Satu setiap baris, dicuba mengikut turutan. Hanya untuk ZIP berkata laluan.
+解压需要密码	Kata laluan diperlukan untuk mengekstrak
+这种加密方式的压缩包不支持	Jenis arkib tersulit ini tidak disokong
+自动给新下载命名和归类	Namakan dan susun muat turun baharu secara automatik
+子文件夹	Subfolder
+name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分层，留空表示不分。	name ialah nama asal, site laman web, type kategori. Asingkan subfolder dengan / atau biarkan kosong.
+不和迅雷等只下载不上传的客户端连接	Tolak klien yang memuat turun tanpa memuat naik, seperti Xunlei
+自动生成字幕需要 macOS 26 或更高版本	Menjana sari kata memerlukan macOS 26 atau lebih baharu
+没有识别到说话声	Tiada pertuturan dikenali
+选择视频里说的语言。识别在这台 Mac 上进行，声音不会上传。第一次使用一种语言时，macOS 会从 Apple 下载语音模型。	Pilih bahasa yang dituturkan. Pengecaman berjalan pada Mac ini dan audio tidak dimuat naik. Pada kali pertama, macOS memuat turun model pertuturan daripada Apple.
+允许支持 aria2 的脚本和扩展添加下载	Benarkan skrip dan sambungan untuk aria2 menambah muat turun
+6800 端口被占用，请先退出 aria2 再重新打开这个开关	Port 6800 sedang digunakan. Tutup aria2, kemudian hidupkan semula.
+最高	Tertinggi
+清晰度	Kualiti
+只要声音（M4A）	Audio sahaja (M4A)
+只要声音（MP3）	Audio sahaja (MP3)
+点击视频面板时	Apabila panel video diklik
+每次选择清晰度	Pilih kualiti setiap kali
+直接下载最高清晰度	Terus muat turun kualiti tertinggi
+保存为	Simpan sebagai
+备份设置…	Sandarkan tetapan…
+恢复设置…	Pulihkan tetapan…
+有编号的可以写成 [001-100] 或 [a-z]，一次最多 1000 个	Untuk pautan bernombor, tulis [001-100] atau [a-z]. Maksimum 1000 serentak.
+有新版本	Versi baharu tersedia:
+每天检查一次新版本	Semak versi baharu sekali sehari
+下载完成后运行快捷指令	Jalankan pintasan selepas setiap muat turun
+压缩后没有变小，原文件已保留	Hasilnya tidak lebih kecil. Fail asal disimpan.
+转换失败，原文件已保留	Penukaran gagal. Fail asal disimpan.
+只支持 MP4、MOV 和 MKV 视频	Hanya video MP4, MOV dan MKV disokong
+转换	Tukar
+压缩视频（HEVC）	Mampatkan video (HEVC)
+压缩为 720p（HEVC）	Mampatkan ke 720p (HEVC)
+做成 GIF…	Buat GIF…
+把字幕放进视频	Tambah sari kata pada fail video
+时间写成 1:30 这样。留空表示从头开始，长 10 秒。最长 30 秒，原视频会保留。	Tulis masa seperti 1:30. Biarkan kosong untuk 10 saat pertama. Maksimum 30 saat. Fail asal disimpan.
+这不是 Mac Download Manager 的设置备份	Ini bukan sandaran tetapan Mac Download Manager
+现有设置会被替换，下载任务和密码不变。	Tetapan semasa akan digantikan. Muat turun dan kata laluan tidak berubah.
+设置已恢复	Tetapan dipulihkan

@@ -1,0 +1,46 @@
+# Copyright ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠(c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
+"""终端安装脚本：全新安装、更新、校验不符、断网、半截脚本、Mac Download Manager 正在运行、同名软件；用本机服务器和小安装包，不碰“应用程序”。"""
+import hashlib,http.server,os,plistlib,subprocess,tempfile,threading,time
+from functools import partial
+from pathlib import Path
+G=Path(__file__).resolve().parents[1];SH=(G/'install.sh').read_text()
+class Quiet(http.server.SimpleHTTPRequestHandler):
+    def log_message(self,*a):pass
+def app(d,version,id='local.flux.macdownload'):
+    c=d/'Mac Download Manager.app/Contents';(c/'MacOS').mkdir(parents=True);b=c/'MacOS/MacDownloadMgr';b.write_text('#!/bin/sh\nsleep 30\n');b.chmod(0o755)
+    (c/'Info.plist').write_bytes(plistlib.dumps(dict(CFBundleIdentifier=id,CFBundleExecutable='MacDownloadMgr',CFBundlePackageType='APPL',CFBundleShortVersionString=version)))
+    subprocess.run(['codesign','-f','-s','-',str(d/'Mac Download Manager.app')],check=True,capture_output=True)
+with tempfile.TemporaryDirectory(prefix='flux-install-') as t:
+    t=Path(os.path.realpath(t));w=t/'web';w.mkdir();dest=t/'My Apps'
+    # 和真实系统一样：临时目录经过符号链接，末尾带斜杠
+    L=t/'link';L.symlink_to(t)
+    s=http.server.ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=str(w)));threading.Thread(target=s.serve_forever,daemon=True).start()
+    base=f'http://127.0.0.1:{s.server_port}'
+    def release(v,**k):
+        for f in w.iterdir():f.unlink()
+        d=t/('src'+v+k.get('id',''));app(d,v,**k);f=w/f'MacDownloadManager-{v}.dmg'
+        subprocess.run(['hdiutil','create','-quiet','-volname','MDMTest','-srcfolder',str(d),'-fs','HFS+',str(f)],check=True)
+        (w/'SHA256SUMS.txt').write_text(f'{hashlib.sha256(f.read_bytes()).hexdigest()}  {f.name}\n{"0"*64}  ffmpeg-9.0.tar.xz\n');return f
+    def run(script=SH,base=base,lang='zh'):
+        r=subprocess.run(['/bin/bash'],input=script,text=True,capture_output=True,timeout=60,env=dict(PATH='/usr/bin:/bin:/usr/sbin:/sbin',HOME=str(t),TMPDIR=str(L)+'/',MDM_BASE=base,MDM_DIR=str(dest),MDM_NO_OPEN='1',MDM_LANG=lang))
+        # 每次运行后都不留临时文件，也不留挂载的镜像
+        left=[p.name for p in dest.glob('.mdm*')]+[p.name for p in t.glob('mdm.*')];assert not left,(left,r.stderr)
+        assert str(t) not in subprocess.run(['hdiutil','info'],capture_output=True,text=True).stdout
+        return r.returncode,r.stdout+r.stderr
+    ver=lambda:plistlib.loads((dest/'Mac Download Manager.app/Contents/Info.plist').read_bytes())['CFBundleShortVersionString']
+    release('1.0');c,o=run();assert c==0 and '已安装 Mac Download Manager 1.0' in o and ver()=='1.0',o
+    assert 'quarantine' not in subprocess.run(['xattr','-r',str(dest/'Mac Download Manager.app')],capture_output=True,text=True).stdout
+    f=release('1.1');b=bytearray(f.read_bytes());b[len(b)//2]^=1;f.write_bytes(b)
+    c,o=run();assert c==1 and '校验不一致' in o and ver()=='1.0',o
+    for id in('other.app','other.id'):release('1.2',id=id);c,o=run();assert c==1 and '不是 Mac Download Manager' in o and ver()=='1.0',o  # .app 结尾时镜像根目录里没有 Mac Download Manager.app
+    c,o=run(base=base+'/missing',lang='en');assert c==1 and 'Not installed: download failed' in o and ver()=='1.0',o
+    f=release('1.3')
+    for n in(len(SH)//3,len(SH)*2//3,SH.rindex('main')):
+        run(SH[:n]);assert ver()=='1.0','半截脚本不应改动已安装的版本'
+    p=subprocess.Popen([str(dest/'Mac Download Manager.app/Contents/MacOS/MacDownloadMgr')])
+    try:time.sleep(.3);c,o=run();assert c==1 and '请先退出 Mac Download Manager' in o and ver()=='1.0' and p.poll() is None,o
+    finally:p.kill();p.wait()
+    c,o=run();assert c==0 and ver()=='1.3',o
+    (dest/'Mac Download Manager.app').rename(t/'gone');app(dest,'9',id='someone.else');c,o=run();assert c==1 and '另一个软件' in o and ver()=='9',o
+    s.shutdown()
+print('PASS 终端安装脚本')

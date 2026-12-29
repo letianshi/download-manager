@@ -1,0 +1,533 @@
+{
+"lang": {
+"message": "fil"
+},
+"name": {
+"message": "Mac Download Manager · Mga Download at Video"
+},
+"description": {
+"message": "Kinukuha ang mga download ng karaniwang file, naghahanap ng mga video sa kasalukuyang page, at ipinapadala ang mga ito sa Mac Download Manager app sa Mac mo."
+},
+"force": {
+"message": "Ipadala sa Mac Download Manager ang susunod na download (15 segundo)"
+},
+"bypass": {
+"message": "Hayaan ang Chrome sa susunod na download (15 segundo)"
+},
+"menuLink": {
+"message": "I-download gamit ang Mac Download Manager"
+},
+"menuSingle": {
+"message": "I-download gamit ang Mac Download Manager sa isang kahilingan (mga link na pang-isang gamit)"
+},
+"menuSelected": {
+"message": "I-download ang mga piniling link gamit ang Mac Download Manager"
+},
+"menuAll": {
+"message": "I-download ang lahat ng link gamit ang Mac Download Manager"
+},
+"menuMedia": {
+"message": "I-download ang mga larawan at video sa page na ito gamit ang Mac Download Manager"
+},
+"s0": {
+"message": "Mga Download"
+},
+"s1": {
+"message": "Mga Gawain"
+},
+"s2": {
+"message": "Ihinto"
+},
+"s3": {
+"message": "Isara"
+},
+"s4": {
+"message": "I-refresh"
+},
+"s5": {
+"message": "Address"
+},
+"s6": {
+"message": "Kopyahin ang Link"
+},
+"s7": {
+"message": "Laki"
+},
+"s8": {
+"message": "Buksan"
+},
+"s9": {
+"message": "File"
+},
+"s10": {
+"message": "Pinagmulan"
+},
+"s11": {
+"message": "Tingnan"
+},
+"s12": {
+"message": "Tuwing"
+},
+"s13": {
+"message": "Katayuan"
+},
+"s14": {
+"message": "Login"
+},
+"s15": {
+"message": "OK"
+},
+"s16": {
+"message": "Ipagpatuloy"
+},
+"s17": {
+"message": "Ipagpatuloy ang Download"
+},
+"s18": {
+"message": "Kumpirmahin"
+},
+"s19": {
+"message": "Sinusuri"
+},
+"s20": {
+"message": "Mga koneksyon: {}"
+},
+"s21": {
+"message": "Humigit-kumulang {}"
+},
+"s22": {
+"message": "Hindi alam"
+},
+"s23": {
+"message": "Video"
+},
+"s24": {
+"message": "Koneksyon"
+},
+"s25": {
+"message": "Ipakita"
+},
+"s26": {
+"message": "Huwag ipakita"
+},
+"s27": {
+"message": "Oo"
+},
+"s28": {
+"message": "Hindi"
+},
+"s29": {
+"message": "mamaya"
+},
+"s30": {
+"message": "Walang gagawin"
+},
+"s31": {
+"message": "Kopyahin ang Diagnostics"
+},
+"s32": {
+"message": "Kunin ang mga karaniwang file"
+},
+"s33": {
+"message": "Ipakita ang panel ng download sa mga web video"
+},
+"s34": {
+"message": "Magpakita ng button ng download kapag maraming link ang napili"
+},
+"s35": {
+"message": "Maliit na panel ng video"
+},
+"s36": {
+"message": "I-reset ang posisyon"
+},
+"s37": {
+"message": "Gumamit ng isang koneksyon para sa mga session ng browser"
+},
+"s38": {
+"message": "I-customize ang panel ng video"
+},
+"s39": {
+"message": "Mga format na ipapakita"
+},
+"s40": {
+"message": "Ipinapakita ang lahat kapag blangko"
+},
+"s41": {
+"message": "Paghiwalayin ng espasyo, hal. mp4 webm hls dash. Puwede rin ang m3u8 at mpd para sa mga stream."
+},
+"s42": {
+"message": "Itago ang mga karaniwang video na mas maliit sa"
+},
+"s43": {
+"message": "KB"
+},
+"s44": {
+"message": "Ipinapakita pa rin ang mga file na hindi alam ang laki."
+},
+"s45": {
+"message": "Posisyon"
+},
+"s46": {
+"message": "Kanang itaas"
+},
+"s47": {
+"message": "Kaliwang itaas"
+},
+"s48": {
+"message": "I-save at ilapat"
+},
+"s49": {
+"message": "Kumokonekta…"
+},
+"s50": {
+"message": "Mga video sa page na ito"
+},
+"s51": {
+"message": "Suriin ang mga pangalan ng format"
+},
+"s52": {
+"message": "Na-save"
+},
+"s53": {
+"message": "Nakakonekta sa Mac Download Manager · Mag-Option-click sa link para i-download gamit ang Chrome"
+},
+"s54": {
+"message": "Ipakita ulit ang panel ng video sa site na ito"
+},
+"s55": {
+"message": "Naibalik na. I-reload ang page para makita ito."
+},
+"s56": {
+"message": "Iniaalok ng page"
+},
+"s57": {
+"message": "Naipadala sa Mac Download Manager"
+},
+"s58": {
+"message": "Nagbago ang link o hindi naipadala. Buksan ulit ang panel na ito."
+},
+"s59": {
+"message": "Protektado ang media na ito at hindi mada-download."
+},
+"s60": {
+"message": "Hiwalay na download"
+},
+"s61": {
+"message": "Hindi kailangang i-play. Puwede mong isara ang page kapag natanggap na ng Mac Download Manager ang download."
+},
+"s62": {
+"message": "I-reload ang page ng video at subukan ulit."
+},
+"s63": {
+"message": "Maghanap ng mga available na kalidad"
+},
+"s64": {
+"message": "Sinusuri…"
+},
+"s65": {
+"message": "{} I-click para subukan ulit."
+},
+"s66": {
+"message": "Pinakamagandang kalidad"
+},
+"s67": {
+"message": "Ipadala sa Mac Download Manager"
+},
+"s68": {
+"message": "Naipadala"
+},
+"s69": {
+"message": "Hindi naipadala. Subukan ulit."
+},
+"s70": {
+"message": "I-reload ang page, i-play ang video, pagkatapos ay buksan ulit ang panel na ito."
+},
+"s71": {
+"message": "Itanong sa site ang mga kalidad"
+},
+"s72": {
+"message": "pinagsama sa MP4"
+},
+"s73": {
+"message": "Nakopya"
+},
+"s74": {
+"message": "Kalidad ng video"
+},
+"s75": {
+"message": "Hindi naipadala. Subukan ulit."
+},
+"s76": {
+"message": "Browser"
+},
+"s77": {
+"message": "I-download sa Chrome gamit ang kasalukuyang sign-in mo"
+},
+"s78": {
+"message": "Hindi na-save"
+},
+"s79": {
+"message": "Mag-sign in ulit sa {}, pagkatapos ay magpatuloy. Pinananatili ang progreso."
+},
+"s80": {
+"message": "Naka-sign in na ako, magpatuloy"
+},
+"s81": {
+"message": "Sinusuri ang bersyon ng file…"
+},
+"s82": {
+"message": "Buksan ulit ang panel na ito at subukan muli"
+},
+"s83": {
+"message": "Hindi alam ang kalidad"
+},
+"s84": {
+"message": "Humihingi ang site ng sign-in o beripikasyon. Walang nakitang kalidad na mada-download."
+},
+"s85": {
+"message": "Na-redirect ang page ng video. Maaaring nag-expire ang link o kailangang mag-sign in."
+},
+"s86": {
+"message": "Tinanggihan ng site ang access sa video."
+},
+"s87": {
+"message": "Masyadong maraming kahilingan. Subukan ulit mamaya."
+},
+"s88": {
+"message": "Hindi suportado ang page na ito."
+},
+"s89": {
+"message": "Protektado laban sa pagkopya ang video na ito. Hindi ito dina-download ng Mac Download Manager."
+},
+"s90": {
+"message": "Masyadong tumagal ang pagsuri ng mga kalidad. Subukan ulit mamaya."
+},
+"s91": {
+"message": "Walang nakitang mga format ng audio at video na mapagsasama."
+},
+"s92": {
+"message": "Hindi makuha ang mga kalidad ng video. Suriin ang link at ang access mo sa site."
+},
+"s93": {
+"message": "Video stream ng player"
+},
+"s94": {
+"message": "{} stream"
+},
+"s95": {
+"message": "Larawan lang. I-reload ang page para sa buong video."
+},
+"s96": {
+"message": "Haba {}"
+},
+"s97": {
+"message": "Mac Download Manager: I-download ang video na ito"
+},
+"s98": {
+"message": "I-download ang video na ito"
+},
+"s99": {
+"message": "Itago ang panel"
+},
+"s100": {
+"message": "Naipadala sa Mac Download Manager"
+},
+"s101": {
+"message": "Hindi naipadala. Tingnan ang Mac Download Manager."
+},
+"s102": {
+"message": "Hindi masimulan. Subukan ulit."
+},
+"s103": {
+"message": "I-save habang nagpe-play"
+},
+"s104": {
+"message": "Mabilis na nagpe-play nang walang tunog, humihinto kapag na-save na"
+},
+"s105": {
+"message": "Pine-play ngayon {}"
+},
+"s106": {
+"message": "Sinusuri ang player…"
+},
+"s107": {
+"message": "hindi kailangang patuloy na mag-play"
+},
+"s108": {
+"message": "Sinusuri ang mga kalidad…"
+},
+"s109": {
+"message": "Nagbago ang video. Pumili ulit."
+},
+"s110": {
+"message": "Buong video"
+},
+"s111": {
+"message": "Maaaring larawan o tunog lang"
+},
+"s112": {
+"message": "Itinatanong sa site ang mga kalidad…"
+},
+"s113": {
+"message": "Hindi pangunahing video ng page na ito ang pine-play. Maaaring may ad na nagpe-play."
+},
+"s114": {
+"message": "Walang nakitang buong file o listahan ng kalidad ang Mac Download Manager."
+},
+"s115": {
+"message": "Suriin ulit ang mga kalidad"
+},
+"s116": {
+"message": "Itinatago ng mga setting mo sa format o laki ang lahat ng pinagmulan."
+},
+"s117": {
+"message": "Walang nakitang video na mada-download. I-play muna ang video, o i-reload ang page at subukan ulit."
+},
+"s118": {
+"message": "Maghanap ng iba pang kalidad"
+},
+"s119": {
+"message": "Tanungin ang site"
+},
+"s120": {
+"message": "Walang cookies o link"
+},
+"s121": {
+"message": "Hindi nakopya"
+},
+"s122": {
+"message": "Na-save {}"
+},
+"s123": {
+"message": "Kulang ang {} hanggang {}. Awtomatikong babalik ang Mac Download Manager sa bahaging ito."
+},
+"s124": {
+"message": "Kinukuha ang video. Huwag isara o i-reload ang page."
+},
+"s125": {
+"message": "Ihinto ang pag-save"
+},
+"s126": {
+"message": "Itatapon ang mga na-save na"
+},
+"s127": {
+"message": "Sine-save {}"
+},
+"s128": {
+"message": "Lumabas sa full screen"
+},
+"s129": {
+"message": "Full screen"
+},
+"s130": {
+"message": "Pinupuno ang page kung hindi available"
+},
+"s131": {
+"message": "Gamitin ang buong panel"
+},
+"s132": {
+"message": "Gamitin ang maliit na panel"
+},
+"s133": {
+"message": "Lahat ng site"
+},
+"s134": {
+"message": "Itago ang panel na ito"
+},
+"s135": {
+"message": "Sa page na ito lang"
+},
+"s136": {
+"message": "Huwag kailanman ipakita sa site na ito"
+},
+"s137": {
+"message": "I-download ang mga piniling link gamit ang Mac Download Manager ({})"
+},
+"s138": {
+"message": "Protektado laban sa pagkopya ang video. Inihinto, walang na-save."
+},
+"s139": {
+"message": "Lampas 2 GB ang video. Inihinto."
+},
+"s140": {
+"message": "Lumipat ang page sa ibang video. Inihinto."
+},
+"s141": {
+"message": "Inihinto"
+},
+"s142": {
+"message": "Hindi na-save. Subukan ulit."
+},
+"s143": {
+"message": "Ipinapadala sa Mac Download Manager"
+},
+"s144": {
+"message": "Naipadala. Kumpirmahin ang download sa Mac Download Manager."
+},
+"s145": {
+"message": "Hindi nakuha nang bahagi-bahagi. Sinusubukan ulit nang isang buo."
+},
+"s146": {
+"message": "Hindi nakita ang Mac Download Manager app. I-install itong muli."
+},
+"s147": {
+"message": "Hindi nakakonekta sa Mac Download Manager. Buksan nang isang beses ang Mac Download Manager app."
+},
+"s148": {
+"message": "Hindi nakakonekta sa Mac Download Manager. Buksan nang isang beses ang Mac Download Manager app."
+},
+"s149": {
+"message": "Mabilis, bahagi-bahagi"
+},
+"s150": {
+"message": "Maliliit na player: {}"
+},
+"s151": {
+"message": "I-click para baguhin"
+},
+"s152": {
+"message": "Kinukuha sa maliliit na player sa kaliwang ibaba. Kumpirmahin sa Mac Download Manager kapag tapos na."
+},
+"s153": {
+"message": "Humihingi ng sign-in ang YouTube, kaya hindi available ang hiwalay na download. Gamitin ang “I-save habang nagpe-play” sa itaas."
+},
+"s154": {
+"message": "{}"
+},
+"s155": {
+"message": "✓ {}"
+},
+"s156": {
+"message": "Default"
+},
+"s157": {
+"message": "Sa mabilis na koneksyon, karaniwang mas mabilis ang mas maraming player pero mas malaki ang gamit na memory at bandwidth. Bawasan kung bumababa ang kalidad o inuulit ang mga bahagi. Awtomatikong mas kaunti ang ginagamit ng maiikling video."
+},
+"s158": {
+"message": "hinihintay matapos ang ad"
+},
+"s159": {
+"message": "Naputol ang koneksyon sa Mac Download Manager. Tingnan ang listahan ng download at subukan ulit."
+},
+"s160": {
+"message": "Tapos na ang paglilipat. Tingnan ang resulta sa Mac Download Manager."
+},
+"s161": {
+"message": "Kopyahin"
+},
+"s162": {
+"message": "Pinakamataas"
+},
+"s163": {
+"message": "Kalidad"
+},
+"s164": {
+"message": "Kapag na-click ang panel ng video"
+},
+"s165": {
+"message": "Piliin ang kalidad sa bawat pagkakataon"
+},
+"s166": {
+"message": "I-download agad sa pinakamataas na kalidad"
+}
+}

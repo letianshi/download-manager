@@ -3,7 +3,7 @@
 from pathlib import Path
 import os,shutil,sys,tempfile,subprocess,re
 base=Path(__file__).resolve().parents[1]
-app=base/'Flux.app'
+app=base/'MacDownloadManager.app'
 src=(base/'Source/bridge.py').read_text()
 exec(src[src.index('def join_ump'):src.index('def relay(')])
 ff=os.environ.get('FLUX_TEST_FFMPEG') or shutil.which('ffmpeg') or sys.exit('测试需要带 libx264 的 ffmpeg：brew install ffmpeg')
@@ -24,7 +24,7 @@ with tempfile.TemporaryDirectory() as tmp:
  join_ump(p,dict(split=len(v),height=180,ms=1000))
  run('-xerror','-i',str(p),'-map','0:v:0','-map','0:a:0','-f','null','-')
  print('PASS local A/V join, duration and height validation')
- # Exerc⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ise exactly the framed byte interface used by Chrome, not just the muxer.
+ # Exercise exactly the framed byte interface used by Chrome, not just the muxer.
  import base64,os
  env=dict(Path=Path,app=app,subprocess=subprocess,os=os,re=re)
  exec(src[src.index('def join_ump'):src.index('def media_failure(')],env)

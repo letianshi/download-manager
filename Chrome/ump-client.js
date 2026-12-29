@@ -54,12 +54,12 @@ const umpState={running:false,status:'',stop:()=>{}}
    return
   }
   const blob=new Blob([v,a]),key=crypto.randomUUID()
-  finish('正在发送至 Flux')
+  finish('正在发送至 Mac Download Manager')
   fluxObjects.set(key,blob)
   umpState.key=key
   const ok=await chrome.runtime.sendMessage({umpExport:true,id,key,height:q,split:v.size,size:blob.size,ms}).catch(()=>false)
   if(!ok)fluxObjects.delete(key)
-  umpState.status=ok?'请在 Flux 确认保存':'发送失败，请重新开始'
+  umpState.status=ok?'请在 Mac Download Manager 确认保存':'发送失败，请重新开始'
  }
  chrome.runtime.onMessage.addListener((m,sender,reply)=>{
   if(sender.id!==chrome.runtime.id||!sender.url?.startsWith(chrome.runtime.getURL('')))return

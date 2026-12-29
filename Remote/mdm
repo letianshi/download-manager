@@ -1,0 +1,4 @@
+#!/bin/bash
+# Mac Download Manager 的命令行工具。用法见 mdm help
+D="$(cd "$(dirname "$(readlink -f "$0")")" && pwd)"
+exec "$D/python/bin/python3" -I -B "$D/cli.py" "$@"

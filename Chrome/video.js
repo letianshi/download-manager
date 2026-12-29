@@ -9,11 +9,17 @@ const panels=new Map()
 const panelResize=new ResizeObserver(()=>schedule())
 let panelOptions={},mini=false,enabled=true,skipSites=[],positions={},hiddenHere=/^flux-part:/.test(window.name)
 const site=location.hostname
-// YouT⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ube 分段快取时同时开几个小播放器
+const say=s=>typeof fluxSay==='function'?fluxSay(s):s
+// 面板的书⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠写方向跟界面语言走，不跟网页走
+const direction=typeof fluxMessage==='function'&&fluxMessage('@@bidi_dir')==='rtl'?'rtl':'ltr'
+// YouTube 分段快取时同时开几个小播放器
 let partCount=3
+// 点击后直接下载不超过这个高度的最高一档；0 表示每次选择。点右侧的箭头总会列出全部
+let pickHeight=0
+const validPick=n=>[480,720,1080,1440,2160,16384].includes(n)?n:0
 const validCount=n=>Number.isInteger(n)&&n>=1&&n<=6?n:3
-chrome.storage.local.get(['overlay','panelSkip','panelPos','panelMini','panelOptions','partCount']).then(v=>{
- partCount=validCount(v.partCount)
+chrome.storage.local.get(['overlay','panelSkip','panelPos','panelMini','panelOptions','partCount','pickHeight']).then(v=>{
+ partCount=validCount(v.partCount);pickHeight=validPick(v.pickHeight)
  panelOptions=v.panelOptions||{};mini=v.panelMini===true;enabled=v.overlay!==false;skipSites=v.panelSkip||[];positions=v.panelPos||{};sync()
 })
 chrome.storage.onChanged.addListener((d,area)=>{
@@ -22,6 +28,7 @@ chrome.storage.onChanged.addListener((d,area)=>{
   panelOptions=d.panelOptions.newValue||{}
   for(const p of panels.values())p.menu.hidden=true
  }
+ if(d.pickHeight)pickHeight=validPick(d.pickHeight.newValue)
  if(d.partCount)partCount=validCount(d.partCount.newValue)
  if(d.panelMini)mini=d.panelMini.newValue===true
  if(d.overlay)enabled=d.overlay.newValue!==false
@@ -120,12 +127,12 @@ async function engineOptions(url){
  return item
 }
 const hostOf=raw=>{try{return new URL(raw).hostname}catch{return '?'}}
-// 只写网站主机名、路径形状和播放器状态；不含 Cookie、完整链接、标题
+// 只写网站⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠主机名、路径形状和播放器状态；不含 Cookie、完整链接、标题
 function diagnosticText(v){
  const shape=location.pathname.split('/').map(p=>!p||/^[a-z]{1,12}$/.test(p)?p:'*').join('/')
  const lists=typeof fluxLists==='undefined'?[]:[...fluxLists.values()]
  const src=v.currentSrc
- return ['Flux 诊断 '+chrome.runtime.getManifest().version,
+ return ['Mac Download Manager 诊断 '+chrome.runtime.getManifest().version,
   '时间 '+new Date().toISOString().slice(0,16),
   '网站 '+location.hostname+shape+(window===window.top?'':'（嵌入框架）'),
   '播放器 '+(src.startsWith('blob:')?'blob':src?hostOf(src):v.srcObject?'srcObject':'无')+' '+v.videoWidth+'×'+v.videoHeight+' 时长 '+(Number.isFinite(v.duration)?Math.round(v.duration):v.duration)+' 状态 '+v.readyState+(v.error?' 错误 '+v.error.code:''),
@@ -136,7 +143,7 @@ function diagnosticText(v){
   '边播边存 '+(typeof fluxCapture==='undefined'?'不可用':fluxCapture.status||(fluxCapture.active?'进行中 '+fluxCapture.percent+'%':'未使用'))].join('\n')
 }
 async function copyReport(v){
- const text=diagnosticText(v)
+ const text=typeof fluxSayReport==='function'?fluxSayReport(diagnosticText(v)):diagnosticText(v)
  try{await navigator.clipboard.writeText(text);return true}catch{}
  const t=document.createElement('textarea')
  t.value=text;t.style.cssText='position:fixed;opacity:0';document.documentElement.append(t);t.select()
@@ -144,14 +151,14 @@ async function copyReport(v){
 }
 function makePanel(v){
  const holder=document.createElement('flux-video-panel')
- holder.style.cssText='all:initial;position:fixed;z-index:2147483647;display:none'
+ holder.style.cssText='direction:'+direction+';all:initial;position:fixed;z-index:2147483647;display:none'
  const root=holder.attachShadow({mode:'closed'})
- root.innerHTML=`<style>${panelCSS}</style><div class="bar" title="Flux：下载此视频">${icon}<span class="label">下载此视频</span><span class="more">▼</span><span class="close" title="隐藏面板">✕</span></div><div class="menu" hidden></div>`
+ root.innerHTML=`<style>${panelCSS}</style><div class="bar" title="${say('Mac Download Manager：下载此视频')}">${icon}<span class="label">${say('下载此视频')}</span><span class="more">▼</span><span class="close" title="${say('隐藏面板')}">✕</span></div><div class="menu" hidden></div>`
  const bar=root.querySelector('.bar'),label=root.querySelector('.label'),menu=root.querySelector('.menu'),close=root.querySelector('.close')
  function accessible(el,name){
   el.tabIndex=0
   el.setAttribute('role','button')
-  el.setAttribute('aria-label',name)
+  el.setAttribute('aria-label',say(name))
   el.addEventListener('keydown',e=>{
    if(!e.isTrusted||e.repeat||!['Enter',' '].includes(e.key))return
    e.preventDefault();e.stopPropagation()
@@ -166,11 +173,13 @@ function makePanel(v){
  })
  const p={v,holder,bar,menu,label}
  let timer
- function flash(text){clearTimeout(timer);bar.classList.add('feedback');label.textContent=text;sync();timer=setTimeout(()=>{label.textContent='下载此视频';bar.classList.remove('feedback');sync()},2500)}
+ function flash(text){clearTimeout(timer);bar.classList.add('feedback');label.textContent=say(text);sync();timer=setTimeout(()=>{label.textContent=say('下载此视频');bar.classList.remove('feedback');sync()},2500)}
+ let picks=[]
  function entry(text,detail,run,before){
+  const h=Number(/^(\d{3,4})p\b/.exec(text)?.[1]);if(h)picks.push({h,run})
   const row=document.createElement('div');row.className='item'
-  const a=document.createElement('span');a.textContent=text;row.append(a)
-  if(detail){const b=document.createElement('small');b.textContent=detail;row.append(b)}
+  const a=document.createElement('span');a.textContent=say(text);row.append(a)
+  if(detail){const b=document.createElement('small');b.textContent=say(detail);row.append(b)}
   row.activateChoice=run;accessible(row,text)
   row.addEventListener('click',e=>{if(!e.isTrusted)return;e.stopPropagation();menu.hidden=true;run()})
   if(before)before.before(row);else menu.append(row)
@@ -183,12 +192,19 @@ function makePanel(v){
   if(r.left<0)menu.style.right=(r.left-4)+'px'
   if(r.bottom>innerHeight&&r.top>innerHeight/2)menu.style.top=(-r.height-2)+'px'
  }
- function note(text){const n=document.createElement('div');n.className='note';n.textContent=text;menu.append(n)}
+ function note(text){const n=document.createElement('div');n.className='note';n.textContent=say(text);menu.append(n)}
  async function send(x){
   const ok=await chrome.runtime.sendMessage(x.kind==='TRACKS'?{trackDownload:true,id:x.id,height:x.height,codec:x.codec,video:x.video,audio:x.audio,title:document.title.replace(/_哔哩哔哩_bilibili$/,'')}:x.kind==='PAGE'?{pageDownload:true,pageURL:x.url,height:x.height,title:x.title}:{video:true,url:x.url,kind:x.kind,mime:x.mime,height:x.height,title:x.title}).catch(()=>false)
-  flash(ok?'已发送到 Flux':'发送失败，请检查 Flux')
+  flash(ok?'已发送到 Mac Download Manager':'发送失败，请检查 Mac Download Manager')
  }
  let generation=0
+ // 按记住的清晰度直接开始；没有合适的就列出来让用户选
+ function pickNow(all){
+  if(!pickHeight||all||menu.hidden)return false
+  const best=picks.filter(x=>x.h<=pickHeight).sort((a,b)=>b.h-a.h)[0]
+  if(!best)return false
+  menu.hidden=true;best.run();return true
+ }
  async function choose(more){
   if(typeof fluxCapture!=='undefined'&&fluxCapture.active)return captureMenu()
   const request=++generation
@@ -203,9 +219,9 @@ function makePanel(v){
   const report=ok=>{if(!ok)flash('无法启动，请重试')}
   const height=()=>Math.min(v.videoWidth,v.videoHeight)
   const capture=()=>entry('边播边存','静音快进，存完自动停',()=>startCapture(height()).then(report))
-  // YouT⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ube 多半不给独立下载，先给出可用的办法，不必等查询结束
+  // YouTube 多半不给独立下载，先给出可用的办法，不必等查询结束
   const first=!!page?.startsWith('https://www.youtube.com/')&&capturable()
-  menu.replaceChildren()
+  menu.replaceChildren();picks=[]
   if(page&&v.videoHeight&&v.videoWidth)note('当前播放 '+v.videoHeight+'p · '+v.videoWidth+'×'+v.videoHeight)
   const status=document.createElement('div')
   if(first&&split){
@@ -215,11 +231,11 @@ function makePanel(v){
    const id=new URL(page).searchParams.get('v')
    for(const h of levels.length?levels:[height()])entry(h+'p · MP4','分段快取',()=>startParts(id,v.duration,h,partCount).then(report))
    entry('小播放器数量：'+partCount+' 个','点此更改',countMenu)
-   note('在页面左下角分段取，存完在 Flux 确认。')
-   return openMenu()
+   note('在页面左下角分段取，存完在 Mac Download Manager 确认。')
+   openMenu();pickNow(more);return
   }
   if(first)capture()
-  status.className='note';status.textContent='正在检查播放器来源…';menu.append(status)
+  status.className='note';status.textContent=say('正在检查播放器来源…');menu.append(status)
   openMenu()
   if(page&&!first)note('独立下载 · 无需保持播放')
   const player=page?playerSources(document,location.href):[]
@@ -248,7 +264,7 @@ function makePanel(v){
   if(viaPage)for(let i=list.length-1;i>=0;i--)if(list[i].kind==='HLS'||list[i].kind==='DASH')list.splice(i,1)
   const streams=list.filter(x=>!x.player&&(x.kind==='HLS'||x.kind==='DASH')).slice(0,4)
   const tasks=streams.map(x=>fluxChoices(x))
-  status.textContent='正在检查可选画质…'
+  status.textContent=say('正在检查可选画质…')
   const currentVideo=()=>current===v.currentSrc&&v.isConnected&&page===mediaPage(location.href)
   function pick(selected){
    if(currentVideo())send(selected)
@@ -309,10 +325,10 @@ function makePanel(v){
   if(stale())return
   for(const x of late)showStream(x,[])
   const locked=merged.locked||tracks.locked||!!v.mediaKeys
-  // 没有读到⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠清晰度：请引擎匿名解析这个网页，结果排在最前
+  // 没有读到清晰度：请引擎匿名解析这个网页，结果排在最前
   const ask=!page&&!locked&&(!sharp||more===true)?enginePageFor(v,location.href):null
   if(ask){
-   status.textContent='正在向网站查询清晰度…'
+   status.textContent=say('正在向网站查询清晰度…')
    const item=await engineOptions(ask)
    if(stale())return
    const same=!(item.seconds>0&&Number.isFinite(v.duration)&&v.duration>0)||Math.abs(item.seconds-v.duration)<=Math.max(3,v.duration*0.03)
@@ -332,15 +348,15 @@ function makePanel(v){
   if(problem&&first&&!found)note('YouTube 要求登录，独立下载不可用。请用上面的「边播边存」。')
   else if(problem){
    note(problem)
-   if(!found)note('Flux 检测不到完整文件或可用画质清单。')
+   if(!found)note('Mac Download Manager 检测不到完整文件或可用画质清单。')
    entry('重新查询画质','',()=>choose())
-  }else if(!found)note(locked?'此视频受版权保护，Flux 不会下载。':candidates.length?'当前格式或大小设置已过滤所有来源。':'没有检测到可下载的视频地址。请先播放视频，或刷新页面后重试。')
+  }else if(!found)note(locked?'此视频受版权保护，Mac Download Manager 不会下载。':candidates.length?'当前格式或大小设置已过滤所有来源。':'没有检测到可下载的视频地址。请先播放视频，或刷新页面后重试。')
   if((!found||more===true)&&reason&&!locked)note(reason)
   if(!page&&!ask&&!locked&&list.some(x=>x.url===current)&&enginePageFor(v,location.href))entry('查询更多清晰度','向网站查询',()=>choose(true))
   if(!first&&!locked&&capturable())capture()
   Object.assign(diagnosis,{found,sharp,locked,candidates:candidates.map(x=>x.kind+'@'+hostOf(x.url)),filtered:candidates.length-list.length,problem})
   if(!found||!sharp&&diagnosis.engine!=='ready')entry('复制诊断信息','不含 Cookie 和链接',()=>copyReport(v).then(ok=>flash(ok?'已复制':'复制失败')))
-  openMenu()
+  openMenu();pickNow(more)
  }
  function countMenu(){
   menu.replaceChildren()
@@ -348,7 +364,7 @@ function makePanel(v){
   note('网速够时，开得越多通常越快，但更占内存和网速。如果画质下降、反复重取，请调少。短视频会自动少开。')
   openMenu()
  }
- // 边播边存进行中：面板显示进度，菜单只提供停止
+ // 边播边存⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠进行中：面板显示进度，菜单只提供停止
  function captureMenu(){
   menu.replaceChildren()
   note('已保存 '+fluxCapture.percent+'%'+(mb(fluxCapture.bytes)?' · '+mb(fluxCapture.bytes):''))
@@ -358,7 +374,7 @@ function makePanel(v){
  }
  p.capture=()=>{
   if(typeof fluxCapture==='undefined'||!fluxCapture.active&&!fluxCapture.status)return
-  if(fluxCapture.active){bar.classList.add('feedback');label.textContent=fluxCapture.ad?'边播边存 · 等待广告结束':'边播边存 '+fluxCapture.percent+'%'}
+  if(fluxCapture.active){bar.classList.add('feedback');label.textContent=say(fluxCapture.ad?'边播边存 · 等待广告结束':'边播边存 '+fluxCapture.percent+'%')}
   else{flash(fluxCapture.status);if(!fluxCapture.status.startsWith('正在'))fluxCapture.status=''}
  }
  close.addEventListener('click',e=>{
@@ -375,7 +391,7 @@ function makePanel(v){
   })
   openMenu()
  })
- // 按下后移⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠动超过 4 像素视为拖动，否则视为点击
+ // 按下后移动超过 4 像素视为拖动，否则视为点击
  let start=null,moved=false
  bar.addEventListener('pointerdown',e=>{
   if(!e.isTrusted||e.button!==0||e.composedPath().includes(close))return
@@ -400,7 +416,7 @@ function makePanel(v){
    positions={...positions,[site]:{dx:Math.round(r.right-h.right),dy:Math.round(h.top-r.top)}}
    chrome.storage.local.set({panelPos:positions})
   }else if(e.isTrusted&&!e.composedPath().includes(close)){
-   if(menu.hidden)choose();else menu.hidden=true
+   if(menu.hidden)choose(e.composedPath().some(n=>n.classList?.contains('more'))?'all':undefined);else menu.hidden=true
   }
  })
  return p
@@ -412,12 +428,12 @@ addEventListener('keydown',e=>{
  if(!open.length)leaveTheater()
 },true)
 addEventListener('pagehide',leaveTheater)
-// 点击面板以外的地方收起菜单
+// 点击面板⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠以外的地方收起菜单
 addEventListener('pointerdown',e=>{
  for(const p of panels.values())if(!e.composedPath().includes(p.holder))p.menu.hidden=true
 },true)
-// 有的播放⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠器（如 archive.org、Reddit）把视频放在影子结构里，普通查询和页面级事件都看不到。
-// 逐个元素检查较慢，因此限制频率：两次扫描至少间隔 800 毫秒，且扫描耗时不超过总时间约 2%
+// 有的播放器（如 archive.org、Reddit）把视频放在影子结构里，普通查询和页面级事件都看不到。
+// 逐个元素⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠检查较慢，因此限制频率：两次扫描至少间隔 800 毫秒，且扫描耗时不超过总时间约 2%
 const shadows=new Set()
 let shadowTimer=0,shadowPause=800
 const inShadow=v=>typeof ShadowRoot!=='undefined'&&v.getRootNode?.() instanceof ShadowRoot
@@ -456,7 +472,7 @@ function sync(){
   const show=!off&&((playing&&!!(v.currentSrc||v.srcObject))||!!mediaPage(location.href))&&r.width>=220&&r.height>=120&&r.bottom>30&&r.top<innerHeight&&r.right>60&&r.left<innerWidth&&getComputedStyle(v).visibility!=='hidden'
   if(!show){if(p)p.holder.style.display='none';continue}
   if(!p){p=makePanel(v);panels.set(v,p);panelResize.observe(v);p.capture()}
-  // Full⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠screen video cannot render child controls. A manual popover joins the top layer after the video.
+  // Fullscreen video cannot render child controls. A manual popover joins the top layer after the video.
   const fs=document.fullscreenElement
   const top=fs===v||theater?.video===v||!!fs&&inShadow(v)&&holds(fs,v)
   const parent=fs&&!top&&fs.contains(v)?fs:document.documentElement
@@ -489,13 +505,13 @@ const pageChanges=new MutationObserver(()=>{schedule();lookDeeper()})
 pageChanges.observe(document.documentElement,{childList:true,subtree:true})
 lookDeeper()
 document.addEventListener('visibilitychange',lookDeeper)
-// 创建影子结构不产生页面变化通知：载入后补查几次，用户点击（例如点播放）后也查一次
+// 创建影子⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠结构不产生页面变化通知：载入后补查几次，用户点击（例如点播放）后也查一次
 for(const s of [2,5,10,20,40])setTimeout(lookDeeper,s*1000)
 addEventListener('pointerup',lookDeeper,{passive:true,capture:true})
 for(const name of ['scroll','resize','loadedmetadata','play','playing','pause','emptied','visibilitychange','fullscreenchange'])addEventListener(name,schedule,{passive:true,capture:true})
 
-// Leav⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠e script-driven actions, POSTs and redirects in their original tab.
-// Match modifier intent to the tab that receives the attachment.
+// Leave script-driven actions, POSTs and redirects in their original tab.
+// Matc⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠h modifier intent to the tab that receives the attachment.
 let forceUntil=0
 chrome.runtime.onMessage.addListener((m,sender)=>{
  if(sender.id===chrome.runtime.id&&m.armFlux)forceUntil=m.armFlux==='force'?m.until:0
@@ -528,11 +544,11 @@ window.addEventListener('click',event=>{
  event.preventDefault()
  chrome.runtime.sendMessage({direct:true,url:url.href,name,bypass:event.altKey,force:event.ctrlKey}).then(ok=>{
   if(ok===false)location.assign(url.href)
- }).catch(()=>console.warn('Flux 连接已断开，请检查下载列表后重试'))
+ }).catch(()=>console.warn('Mac Download Manager 连接已断开，请检查下载列表后重试'))
 })
 
-// Only⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ the extension worker can ask this isolated content script for a
-// same-origin object URL that was already submitted as a Chrome download.
+// Only the extension worker can ask this isolated content script for a
+// same⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠-origin object URL that was already submitted as a Chrome download.
 const fluxObjects=new Map()
 chrome.runtime.onMessage.addListener((m,sender,reply)=>{
  if(sender.id!==chrome.runtime.id||sender.tab)return
@@ -550,7 +566,7 @@ chrome.runtime.onMessage.addListener((m,sender,reply)=>{
  if(m.fluxClose){
   fluxObjects.delete(m.fluxClose)
   if(typeof umpState!=='undefined'&&umpState.key===m.fluxClose){
-   umpState.key=null;umpState.status='已结束传输，请在 Flux 查看结果'
+   umpState.key=null;umpState.status='已结束传输，请在 Mac Download Manager 查看结果'
   }
   return
  }
@@ -567,11 +583,25 @@ chrome.runtime.onMessage.addListener((m,sender,reply)=>{
  }
 })
 
-// 仅响应用⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠户真实的鼠标或键盘选择
+// 仅响应用户真实的鼠标或键盘选择
 let selectEnabled=true
 chrome.storage.local.get('selectPanel').then(v=>selectEnabled=v.selectPanel!==false)
 chrome.storage.onChanged.addListener((d,a)=>{if(a==='local'&&d.selectPanel)selectEnabled=d.selectPanel.newValue!==false})
+// 本页的图⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠片、视频和声音：图片取最大的一档，缩略图链接到原图时取原图，忽略小图标
+function mediaList(root=document){
+ const out=new Set(),add=u=>{try{u=new URL(u,location.href);if(/^https?:$/.test(u.protocol))out.add(u.href)}catch{}}
+ for(const i of root.querySelectorAll('img')){
+  if(i.naturalWidth&&(i.naturalWidth<100||i.naturalHeight<100))continue
+  const a=i.closest('a[href]');if(a&&/\.(jpe?g|png|webp|gif|avif)$/i.test(a.pathname||'')){add(a.href);continue}
+  let best='',top=0
+  for(const part of (i.getAttribute('srcset')||'').split(/,\s+/)){const [u,d]=part.trim().split(/\s+/),n=parseFloat(d)||1;if(u&&n>top){top=n;best=u}}
+  add(best||i.currentSrc||i.src)
+ }
+ for(const v of root.querySelectorAll('video,audio'))add(v.currentSrc||v.src||v.querySelector('source[src]')?.src)
+ return[...out]
+}
 function linkList(scope){
+ if(scope==='media')return mediaList()
  const sel=getSelection(),out=[]
  for(const a of document.querySelectorAll('a[href]')){
   if(scope==='selected'&&!(sel&&!sel.isCollapsed&&sel.containsNode(a,true)))continue
@@ -584,20 +614,20 @@ function hideSelect(){if(selectHost)selectHost.style.display='none'}
 function showSelect(x,y,links){
  if(!selectHost){
   selectHost=document.createElement('flux-select-panel')
-  selectHost.style.cssText='all:initial;position:fixed;z-index:2147483647;display:none'
+  selectHost.style.cssText='direction:'+direction+';all:initial;position:fixed;z-index:2147483647;display:none'
   selectRoot=selectHost.attachShadow({mode:'closed'})
-  selectRoot.innerHTML=`<style>${panelCSS}</style><div class="bar" title="Flux">${icon}<span class="label"></span></div>`
+  selectRoot.innerHTML=`<style>${panelCSS}</style><div class="bar" title="Mac Download Manager">${icon}<span class="label"></span></div>`
   selectRoot.querySelector('.bar').addEventListener('click',async e=>{
    if(!e.isTrusted)return
    e.stopPropagation()
    const ok=await chrome.runtime.sendMessage({batch:true,urls:selectLinks}).catch(()=>false)
-   selectRoot.querySelector('.label').textContent=ok?'已发送到 Flux':'发送失败，请检查 Flux'
+   selectRoot.querySelector('.label').textContent=say(ok?'已发送到 Mac Download Manager':'发送失败，请检查 Mac Download Manager')
    setTimeout(hideSelect,1500)
   })
   document.documentElement.appendChild(selectHost)
  }
  selectLinks=links
- selectRoot.querySelector('.label').textContent=`用 Flux 下载所选的 ${links.length} 个链接`
+ selectRoot.querySelector('.label').textContent=say(`用 Mac Download Manager 下载所选的 ${links.length} 个链接`)
  selectHost.style.display='block'
  selectHost.style.left=Math.max(0,Math.min(innerWidth-260,x+8))+'px'
  selectHost.style.top=Math.max(0,Math.min(innerHeight-32,y+12))+'px'

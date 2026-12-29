@@ -1,11 +1,12 @@
-#!/opt/homebrew/opt/python@3.12/libexec/bin/python3
+#!/usr/bin/env python3
 # Copyright ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠(c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
 import fcntl,select,hashlib,re,urllib.parse,json,sys,struct,uuid,time,subprocess,os
 from pathlib import Path
 os.umask(0o077)
 root=Path.home()/'Library/Application Support/FluxLocal'
 revision='6c7473fb00aff6741f8c'
-app=Path(__file__).resolve().parents[1]/'Flux.app'
+# 随应用一起⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠打包：MacDownloadManager.app/Contents/Resources/bridge.py
+app=Path(__file__).resolve().parents[2]
 pointer=Path(__file__).with_name('app-path')
 if pointer.exists():app=Path(pointer.read_text())
 def send(status,**extra):
@@ -20,6 +21,8 @@ def read_frame():
  return json.loads(sys.stdin.buffer.read(length))
 def saved_jobs(profile):
  if not re.fullmatch(r'[a-f0-9-]{36}',profile):return
+ # 刚安装、还⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠没有任何任务时没有这个文件
+ if not (root/'items.json').exists():return
  for row in json.loads((root/'items.json').read_text()):
   ident=row.get('id','')
   if not re.fullmatch('[A-F0-9-]{36}',ident) or row.get('file') or not row.get('browser') or row.get('state')=='等待中 · 确认':continue
@@ -233,7 +236,7 @@ def join_capture(path,info,stopped=lambda:False,held=lambda:False,progress=lambd
    if graph:cmd+=['-filter_complex',';'.join(graph)]
    cmd+=['-map',f'{vi[0]}:v:0',*sound_map,'-c:v','copy']
   cmd+=['-c:a','aac','-map_metadata','-1','-avoid_negative_ts','make_zero','-movflags','+faststart','-f','mp4','out.mp4']
-  # 合并期间报⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠告进度；在 Flux 里暂停时冻结编码，移除任务时立即结束
+  # 合并期间报⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠告进度；在 Mac Download Manager 里暂停时冻结编码，移除任务时立即结束
   def encode(cmd):
    import signal
    log=d/'progress';log.unlink(missing_ok=True);frozen=False
@@ -299,7 +302,7 @@ def relay(path,obj):
   def wait_resume():
    while hold.exists():
     if path.with_suffix('.reply').exists() or not path.with_suffix('.watch').exists():raise InterruptedError()
-    if subprocess.run(['/usr/bin/pgrep','-x','Flux'],stdout=subprocess.DEVNULL).returncode:raise InterruptedError()
+    if subprocess.run(['/usr/bin/pgrep','-x','MacDownloadMgr'],stdout=subprocess.DEVNULL).returncode:raise InterruptedError()
     if select.select([sys.stdin.buffer],[],[],.3)[0]:raise EOFError()
   with partial.open('r+b' if cp else 'x+b') as f:
    if cp:
@@ -399,19 +402,39 @@ def media_levels(url):
  except subprocess.TimeoutExpired:return send('timeout')
  except (OSError,ValueError):return send('unavailable')
 
+def browser():
+ # 启动本程序⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠的浏览器，返回它的应用标识；只认识下面这些，其余当作 Chrome
+ try:
+  p=subprocess.run(['/bin/ps','-o','comm=','-p',str(os.getppid())],capture_output=True,text=True,timeout=3).stdout.strip()
+  import plistlib
+  name=plistlib.loads((Path(p[:p.index('.app/')+4])/'Contents/Info.plist').read_bytes()).get('CFBundleIdentifier')
+ except (OSError,ValueError,subprocess.SubprocessError,AttributeError):return ''
+ return name if name in ('com.microsoft.edgemac','com.brave.Browser','com.vivaldi.Vivaldi','com.operasoftware.Opera','company.thebrowser.Browser','org.chromium.Chromium') else ''
+def connected(obj):
+ # 应用据此显⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠示扩展是否连上
+ v=obj.get('installed')
+ if not isinstance(v,str) or not re.fullmatch(r'[0-9.]{1,20}',v) or len(sys.argv)<2 or sys.argv[1]!='chrome-extension://knpplbgcnagfcnhepjaefcgjaeicjcai/':return
+ b=browser();file=root/(f'connected-{b}.json' if b else 'chrome-connected.json');tmp=root/f'connected.{os.getpid()}'
+ try:tmp.write_text(json.dumps(dict(version=v,time=time.time())));tmp.replace(file)
+ except OSError:pass
+def latest_extension():
+ # 应用放在固⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠定文件夹里的扩展版本；扩展发现更新后自己重新载入
+ try:return str(json.loads((root/'Mac Download Manager Extension/manifest.json').read_text())['version'])
+ except (OSError,ValueError,KeyError,TypeError):return ''
 def main():
  n=struct.unpack('<I',sys.stdin.buffer.read(4))[0]
  if n>65536:return send('failed')
  obj=json.loads(sys.stdin.buffer.read(n))
  obj.pop('_saved',None)
  if obj.get('pending') or obj.get('reconnect'):
+  connected(obj)
   jobs=list(saved_jobs(obj.get('profile','')))
   if obj.get('pending'):
    ids=[];auth=[]
    for i,cp,_ in jobs:
     if (root/i/'session.auth').exists():auth.append(dict(id=i,origin=urllib.parse.urlsplit(cp['url']).hostname))
     else:ids.append(i)
-   return send('pending',ids=ids,auth=auth)
+   return send('pending',ids=ids,auth=auth,latest=latest_extension())
   job=next((j for j in jobs if j[0]==obj['reconnect']),None)
   if not job:return send('handled')
   ident,cp,row=job
@@ -427,8 +450,7 @@ def main():
   path.with_suffix('.rejoin').touch()
   return wait_task(path,dict(profile=cp['profile'],url=cp['url'],size=cp['size'],_saved=cp))
  if obj.get('ping'):
-  if obj.get('installed') and len(sys.argv)>1 and sys.argv[1]=='chrome-extension://knpplbgcnagfcnhepjaefcgjaeicjcai/':
-   (root/'chrome-connected.json').write_text(json.dumps(dict(version=obj['installed'],time=time.time())))
+  connected(obj)
   return send('ready' if app.is_dir() else 'failed')
  if not obj['url'].startswith(('http://','https://')):return send('failed')
  defaults='zip 7z rar tar gz xz iso pdf mp3 mp4 mov webm mkv wav flac m4a m4v avi bin csv jpg jpeg png'
@@ -466,7 +488,7 @@ def main():
  return wait_task(path,obj)
 def wait_task(path,obj):
  # 先清理临时⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠标记再发送最终状态：扩展收到最终状态就会断开，Chrome 随即结束本进程，
- # 若先发送，⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠.watch 等标记可能残留，Flux 会一直等待已经不存在的桥接进程
+ # 若先发送，⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠.watch 等标记可能残留，Mac Download Manager 会一直等待已经不存在的桥接进程
  try:status=outcome(path,obj)
  finally:
   for suffix in (".need",".partial",".ready",".error",".total",".hold",".rejoin",".merge",".mergenext"):path.with_suffix(suffix).unlink(missing_ok=True)
@@ -497,7 +519,7 @@ def outcome(path,obj):
    if task and not obj.get('_saved') and not task['state'].startswith(('连接中','下载中','已暂停','等待中')):return 'handled' if used else 'failed'
    if not task and _>15:return 'failed'
   except (OSError,ValueError):pass
-  if _%25==20 and subprocess.run(['/usr/bin/pgrep','-x','Flux'],stdout=subprocess.DEVNULL).returncode:return 'failed'
+  if _%25==20 and subprocess.run(['/usr/bin/pgrep','-x','MacDownloadMgr'],stdout=subprocess.DEVNULL).returncode:return 'failed'
   time.sleep(.2)
  return 'failed'
 main()

@@ -1,0 +1,533 @@
+{
+"lang": {
+"message": "nl"
+},
+"name": {
+"message": "Mac Download Manager · Downloads en video"
+},
+"description": {
+"message": "Neemt downloads van gangbare bestanden over, vindt video’s op de huidige pagina en stuurt ze naar de Mac Download Manager-app op je Mac."
+},
+"force": {
+"message": "Stuur de volgende download naar Mac Download Manager (15 seconden)"
+},
+"bypass": {
+"message": "Laat Chrome de volgende download doen (15 seconden)"
+},
+"menuLink": {
+"message": "Downloaden met Mac Download Manager"
+},
+"menuSingle": {
+"message": "Downloaden met Mac Download Manager in één verzoek (eenmalige links)"
+},
+"menuSelected": {
+"message": "Geselecteerde links downloaden met Mac Download Manager"
+},
+"menuAll": {
+"message": "Alle links downloaden met Mac Download Manager"
+},
+"menuMedia": {
+"message": "Afbeeldingen en video’s op deze pagina downloaden met Mac Download Manager"
+},
+"s0": {
+"message": "Downloads"
+},
+"s1": {
+"message": "Taken"
+},
+"s2": {
+"message": "Stop"
+},
+"s3": {
+"message": "Sluiten"
+},
+"s4": {
+"message": "Vernieuwen"
+},
+"s5": {
+"message": "Adres"
+},
+"s6": {
+"message": "Kopieer link"
+},
+"s7": {
+"message": "Grootte"
+},
+"s8": {
+"message": "Open"
+},
+"s9": {
+"message": "Bestand"
+},
+"s10": {
+"message": "Bron"
+},
+"s11": {
+"message": "Weergave"
+},
+"s12": {
+"message": "Elke"
+},
+"s13": {
+"message": "Status"
+},
+"s14": {
+"message": "Login"
+},
+"s15": {
+"message": "OK"
+},
+"s16": {
+"message": "Hervat"
+},
+"s17": {
+"message": "Download hervatten"
+},
+"s18": {
+"message": "Bevestig"
+},
+"s19": {
+"message": "Controleren"
+},
+"s20": {
+"message": "Verbindingen: {}"
+},
+"s21": {
+"message": "Ongeveer {}"
+},
+"s22": {
+"message": "Onbekend"
+},
+"s23": {
+"message": "Video"
+},
+"s24": {
+"message": "Verbinding"
+},
+"s25": {
+"message": "Toon"
+},
+"s26": {
+"message": "Niet tonen"
+},
+"s27": {
+"message": "Ja"
+},
+"s28": {
+"message": "Nee"
+},
+"s29": {
+"message": "later"
+},
+"s30": {
+"message": "Niets doen"
+},
+"s31": {
+"message": "Kopieer diagnose"
+},
+"s32": {
+"message": "Gangbare bestanden overnemen"
+},
+"s33": {
+"message": "Downloadpaneel tonen op webvideo’s"
+},
+"s34": {
+"message": "Downloadknop tonen als meerdere links zijn geselecteerd"
+},
+"s35": {
+"message": "Mini-videopaneel"
+},
+"s36": {
+"message": "Positie herstellen"
+},
+"s37": {
+"message": "Eén verbinding voor browsersessies"
+},
+"s38": {
+"message": "Videopaneel aanpassen"
+},
+"s39": {
+"message": "Te tonen formaten"
+},
+"s40": {
+"message": "Leeg toont alles"
+},
+"s41": {
+"message": "Scheid met spaties, bijv. mp4 webm hls dash. Voor streams ook m3u8 en mpd."
+},
+"s42": {
+"message": "Gewone video’s verbergen onder"
+},
+"s43": {
+"message": "KB"
+},
+"s44": {
+"message": "Bestanden met onbekende grootte worden nog getoond."
+},
+"s45": {
+"message": "Positie"
+},
+"s46": {
+"message": "Rechtsboven"
+},
+"s47": {
+"message": "Linksboven"
+},
+"s48": {
+"message": "Bewaar en pas toe"
+},
+"s49": {
+"message": "Verbinden…"
+},
+"s50": {
+"message": "Video’s op deze pagina"
+},
+"s51": {
+"message": "Controleer de formaatnamen"
+},
+"s52": {
+"message": "Bewaard"
+},
+"s53": {
+"message": "Verbonden met Mac Download Manager · Option-klik op een link om met Chrome te downloaden"
+},
+"s54": {
+"message": "Videopaneel weer tonen op deze site"
+},
+"s55": {
+"message": "Hersteld. Laad de pagina opnieuw."
+},
+"s56": {
+"message": "Aangeboden door de pagina"
+},
+"s57": {
+"message": "Verstuurd naar Mac Download Manager"
+},
+"s58": {
+"message": "De link is gewijzigd of versturen is mislukt. Open dit paneel opnieuw."
+},
+"s59": {
+"message": "Deze media is beveiligd en kan niet worden gedownload."
+},
+"s60": {
+"message": "Aparte download"
+},
+"s61": {
+"message": "Afspelen is niet nodig. Je kunt de pagina sluiten zodra Mac Download Manager de download heeft."
+},
+"s62": {
+"message": "Laad de videopagina opnieuw en probeer het nog eens."
+},
+"s63": {
+"message": "Beschikbare kwaliteiten zoeken"
+},
+"s64": {
+"message": "Controleren…"
+},
+"s65": {
+"message": "{} Klik om opnieuw te proberen."
+},
+"s66": {
+"message": "Beste kwaliteit"
+},
+"s67": {
+"message": "Stuur naar Mac Download Manager"
+},
+"s68": {
+"message": "Verstuurd"
+},
+"s69": {
+"message": "Versturen mislukt. Probeer het opnieuw."
+},
+"s70": {
+"message": "Laad de pagina opnieuw, speel de video af en open dit paneel weer."
+},
+"s71": {
+"message": "Kwaliteiten opvragen bij de site"
+},
+"s72": {
+"message": "samengevoegd tot MP4"
+},
+"s73": {
+"message": "Gekopieerd"
+},
+"s74": {
+"message": "Videokwaliteit"
+},
+"s75": {
+"message": "Versturen mislukt. Probeer het opnieuw."
+},
+"s76": {
+"message": "Browser"
+},
+"s77": {
+"message": "Downloaden met Chrome en je huidige login"
+},
+"s78": {
+"message": "Niet bewaard"
+},
+"s79": {
+"message": "Log opnieuw in bij {} en ga verder. De voortgang blijft bewaard."
+},
+"s80": {
+"message": "Ik ben ingelogd, ga verder"
+},
+"s81": {
+"message": "Bestandsversie controleren…"
+},
+"s82": {
+"message": "Open dit paneel opnieuw en probeer het nog eens"
+},
+"s83": {
+"message": "Onbekende kwaliteit"
+},
+"s84": {
+"message": "De site vraagt om inloggen of verificatie. Geen downloadbare kwaliteit gevonden."
+},
+"s85": {
+"message": "De videopagina is doorgestuurd. De link is mogelijk verlopen of vereist inloggen."
+},
+"s86": {
+"message": "De site weigerde toegang tot de video."
+},
+"s87": {
+"message": "Te veel verzoeken. Probeer het later opnieuw."
+},
+"s88": {
+"message": "Deze pagina wordt niet ondersteund."
+},
+"s89": {
+"message": "Deze video is tegen kopiëren beveiligd. Mac Download Manager downloadt hem niet."
+},
+"s90": {
+"message": "Kwaliteiten controleren duurde te lang. Probeer het later opnieuw."
+},
+"s91": {
+"message": "Geen audio- en videoformaten gevonden die kunnen worden samengevoegd."
+},
+"s92": {
+"message": "Kan de videokwaliteiten niet ophalen. Controleer de link en je toegang tot de site."
+},
+"s93": {
+"message": "Videostream van speler"
+},
+"s94": {
+"message": "{}-stream"
+},
+"s95": {
+"message": "Alleen beeld. Laad de pagina opnieuw voor de volledige video."
+},
+"s96": {
+"message": "Duur {}"
+},
+"s97": {
+"message": "Mac Download Manager: Download deze video"
+},
+"s98": {
+"message": "Download deze video"
+},
+"s99": {
+"message": "Verberg paneel"
+},
+"s100": {
+"message": "Verstuurd naar Mac Download Manager"
+},
+"s101": {
+"message": "Versturen mislukt. Controleer Mac Download Manager."
+},
+"s102": {
+"message": "Kan niet starten. Probeer het opnieuw."
+},
+"s103": {
+"message": "Bewaren tijdens afspelen"
+},
+"s104": {
+"message": "Speelt snel en zonder geluid, stopt als alles bewaard is"
+},
+"s105": {
+"message": "Speelt nu {}"
+},
+"s106": {
+"message": "Speler controleren…"
+},
+"s107": {
+"message": "afspelen niet nodig"
+},
+"s108": {
+"message": "Kwaliteiten controleren…"
+},
+"s109": {
+"message": "De video is veranderd. Kies opnieuw."
+},
+"s110": {
+"message": "Volledige video"
+},
+"s111": {
+"message": "Mogelijk alleen beeld of geluid"
+},
+"s112": {
+"message": "Kwaliteiten opvragen bij de site…"
+},
+"s113": {
+"message": "De hoofdvideo van deze pagina wordt niet afgespeeld. Mogelijk speelt er een advertentie."
+},
+"s114": {
+"message": "Mac Download Manager vond geen volledig bestand of kwaliteitenlijst."
+},
+"s115": {
+"message": "Kwaliteiten opnieuw controleren"
+},
+"s116": {
+"message": "Je formaat- of grootte-instellingen verbergen alle bronnen."
+},
+"s117": {
+"message": "Geen downloadbare video gevonden. Speel de video eerst af of laad de pagina opnieuw."
+},
+"s118": {
+"message": "Meer kwaliteiten zoeken"
+},
+"s119": {
+"message": "Vraag de site"
+},
+"s120": {
+"message": "Zonder cookies en links"
+},
+"s121": {
+"message": "Kopiëren mislukt"
+},
+"s122": {
+"message": "Bewaard {}"
+},
+"s123": {
+"message": "{} tot {} ontbreekt. Mac Download Manager haalt dit deel later automatisch op."
+},
+"s124": {
+"message": "Video ophalen. Sluit of herlaad de pagina niet."
+},
+"s125": {
+"message": "Stop met bewaren"
+},
+"s126": {
+"message": "Verwijdert wat is bewaard"
+},
+"s127": {
+"message": "Bewaren {}"
+},
+"s128": {
+"message": "Schermvullende weergave uit"
+},
+"s129": {
+"message": "Schermvullend"
+},
+"s130": {
+"message": "Vult de pagina als dit niet beschikbaar is"
+},
+"s131": {
+"message": "Volledig paneel gebruiken"
+},
+"s132": {
+"message": "Minipaneel gebruiken"
+},
+"s133": {
+"message": "Alle sites"
+},
+"s134": {
+"message": "Verberg dit paneel"
+},
+"s135": {
+"message": "Alleen deze pagina"
+},
+"s136": {
+"message": "Nooit tonen op deze site"
+},
+"s137": {
+"message": "Geselecteerde links downloaden met Mac Download Manager ({})"
+},
+"s138": {
+"message": "De video is tegen kopiëren beveiligd. Gestopt, niets bewaard."
+},
+"s139": {
+"message": "De video is groter dan 2 GB. Gestopt."
+},
+"s140": {
+"message": "De pagina ging naar een andere video. Gestopt."
+},
+"s141": {
+"message": "Gestopt"
+},
+"s142": {
+"message": "Bewaren mislukt. Probeer het opnieuw."
+},
+"s143": {
+"message": "Versturen naar Mac Download Manager"
+},
+"s144": {
+"message": "Verstuurd. Bevestig de download in Mac Download Manager."
+},
+"s145": {
+"message": "Ophalen in delen mislukt. Opnieuw proberen in één keer."
+},
+"s146": {
+"message": "De Mac Download Manager-app is niet gevonden. Installeer hem opnieuw."
+},
+"s147": {
+"message": "Niet verbonden met Mac Download Manager. Open de Mac Download Manager-app één keer."
+},
+"s148": {
+"message": "Niet verbonden met Mac Download Manager. Open de Mac Download Manager-app één keer."
+},
+"s149": {
+"message": "Snel, in delen"
+},
+"s150": {
+"message": "Kleine spelers: {}"
+},
+"s151": {
+"message": "Klik om te wijzigen"
+},
+"s152": {
+"message": "Haalt op in kleine spelers linksonder. Bevestig daarna in Mac Download Manager."
+},
+"s153": {
+"message": "YouTube vraagt om inloggen, dus een aparte download kan niet. Gebruik hierboven ‘Bewaren tijdens afspelen’."
+},
+"s154": {
+"message": "{}"
+},
+"s155": {
+"message": "✓ {}"
+},
+"s156": {
+"message": "Standaard"
+},
+"s157": {
+"message": "Met een snelle verbinding zijn meer spelers meestal sneller, maar ze gebruiken meer geheugen en bandbreedte. Kies er minder als de kwaliteit daalt of delen opnieuw worden opgehaald. Korte video’s gebruiken er automatisch minder."
+},
+"s158": {
+"message": "wacht op het einde van de advertentie"
+},
+"s159": {
+"message": "De verbinding met Mac Download Manager is verbroken. Controleer de downloadlijst en probeer het opnieuw."
+},
+"s160": {
+"message": "Overdracht klaar. Bekijk het resultaat in Mac Download Manager."
+},
+"s161": {
+"message": "Kopiëren"
+},
+"s162": {
+"message": "Hoogste"
+},
+"s163": {
+"message": "Kwaliteit"
+},
+"s164": {
+"message": "Bij klikken op het videopaneel"
+},
+"s165": {
+"message": "Elke keer kwaliteit kiezen"
+},
+"s166": {
+"message": "Meteen in hoogste kwaliteit downloaden"
+}
+}

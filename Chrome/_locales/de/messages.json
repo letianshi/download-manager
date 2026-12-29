@@ -1,0 +1,533 @@
+{
+"lang": {
+"message": "de"
+},
+"name": {
+"message": "Mac Download Manager · Downloads und Video"
+},
+"description": {
+"message": "Übernimmt Downloads gängiger Dateien, findet Videos auf der aktuellen Seite und sendet sie an die Mac-Download-Manager-App auf Ihrem Mac."
+},
+"force": {
+"message": "Nächsten Download an Mac Download Manager senden (15 Sekunden)"
+},
+"bypass": {
+"message": "Nächsten Download Chrome überlassen (15 Sekunden)"
+},
+"menuLink": {
+"message": "Mit Mac Download Manager laden"
+},
+"menuSingle": {
+"message": "Mit Mac Download Manager in einer Anfrage laden (Einmal-Links)"
+},
+"menuSelected": {
+"message": "Ausgewählte Links mit Mac Download Manager laden"
+},
+"menuAll": {
+"message": "Alle Links mit Mac Download Manager laden"
+},
+"menuMedia": {
+"message": "Bilder und Videos dieser Seite mit Mac Download Manager laden"
+},
+"s0": {
+"message": "Downloads"
+},
+"s1": {
+"message": "Aufgaben"
+},
+"s2": {
+"message": "Stoppen"
+},
+"s3": {
+"message": "Schließen"
+},
+"s4": {
+"message": "Aktualisieren"
+},
+"s5": {
+"message": "Adresse"
+},
+"s6": {
+"message": "Link kopieren"
+},
+"s7": {
+"message": "Größe"
+},
+"s8": {
+"message": "Öffnen"
+},
+"s9": {
+"message": "Datei"
+},
+"s10": {
+"message": "Quelle"
+},
+"s11": {
+"message": "Darstellung"
+},
+"s12": {
+"message": "Alle"
+},
+"s13": {
+"message": "Status"
+},
+"s14": {
+"message": "Anmeldung"
+},
+"s15": {
+"message": "OK"
+},
+"s16": {
+"message": "Fortsetzen"
+},
+"s17": {
+"message": "Download fortsetzen"
+},
+"s18": {
+"message": "Bestätigen"
+},
+"s19": {
+"message": "Prüfen"
+},
+"s20": {
+"message": "Verbindungen: {}"
+},
+"s21": {
+"message": "Etwa {}"
+},
+"s22": {
+"message": "Unbekannt"
+},
+"s23": {
+"message": "Video"
+},
+"s24": {
+"message": "Verbindung"
+},
+"s25": {
+"message": "Anzeigen"
+},
+"s26": {
+"message": "Nicht anzeigen"
+},
+"s27": {
+"message": "Ja"
+},
+"s28": {
+"message": "Nein"
+},
+"s29": {
+"message": "später"
+},
+"s30": {
+"message": "Nichts tun"
+},
+"s31": {
+"message": "Diagnose kopieren"
+},
+"s32": {
+"message": "Gängige Dateien übernehmen"
+},
+"s33": {
+"message": "Downloadfeld auf Webvideos anzeigen"
+},
+"s34": {
+"message": "Download-Button anzeigen, wenn mehrere Links ausgewählt sind"
+},
+"s35": {
+"message": "Kleines Videofeld"
+},
+"s36": {
+"message": "Position zurücksetzen"
+},
+"s37": {
+"message": "Eine Verbindung für Browser-Sitzungen verwenden"
+},
+"s38": {
+"message": "Videofeld anpassen"
+},
+"s39": {
+"message": "Anzuzeigende Formate"
+},
+"s40": {
+"message": "Leer zeigt alle"
+},
+"s41": {
+"message": "Durch Leerzeichen trennen, z. B. mp4 webm hls dash. Für Streams gehen auch m3u8 und mpd."
+},
+"s42": {
+"message": "Normale Videos ausblenden unter"
+},
+"s43": {
+"message": "KB"
+},
+"s44": {
+"message": "Dateien unbekannter Größe werden weiterhin angezeigt."
+},
+"s45": {
+"message": "Position"
+},
+"s46": {
+"message": "Oben rechts"
+},
+"s47": {
+"message": "Oben links"
+},
+"s48": {
+"message": "Sichern und anwenden"
+},
+"s49": {
+"message": "Verbinden…"
+},
+"s50": {
+"message": "Videos auf dieser Seite"
+},
+"s51": {
+"message": "Prüfen Sie die Formatnamen"
+},
+"s52": {
+"message": "Gespeichert"
+},
+"s53": {
+"message": "Mit Mac Download Manager verbunden · Link mit gedrückter Wahltaste anklicken, um mit Chrome zu laden"
+},
+"s54": {
+"message": "Videofeld auf dieser Website wieder anzeigen"
+},
+"s55": {
+"message": "Wiederhergestellt. Laden Sie die Seite neu."
+},
+"s56": {
+"message": "Von der Seite angeboten"
+},
+"s57": {
+"message": "An Mac Download Manager gesendet"
+},
+"s58": {
+"message": "Der Link hat sich geändert oder das Senden ist fehlgeschlagen. Öffnen Sie dieses Feld erneut."
+},
+"s59": {
+"message": "Dieses Medium ist geschützt und kann nicht geladen werden."
+},
+"s60": {
+"message": "Separater Download"
+},
+"s61": {
+"message": "Abspielen ist nicht nötig. Sie können die Seite schließen, sobald Mac Download Manager den Download hat."
+},
+"s62": {
+"message": "Laden Sie die Videoseite neu und versuchen Sie es erneut."
+},
+"s63": {
+"message": "Verfügbare Qualitäten suchen"
+},
+"s64": {
+"message": "Prüfen…"
+},
+"s65": {
+"message": "{} Zum Wiederholen klicken."
+},
+"s66": {
+"message": "Beste Qualität"
+},
+"s67": {
+"message": "An Mac Download Manager senden"
+},
+"s68": {
+"message": "Gesendet"
+},
+"s69": {
+"message": "Senden fehlgeschlagen. Versuchen Sie es erneut."
+},
+"s70": {
+"message": "Laden Sie die Seite neu, spielen Sie das Video ab und öffnen Sie dieses Feld erneut."
+},
+"s71": {
+"message": "Qualitäten bei der Website abfragen"
+},
+"s72": {
+"message": "zu MP4 zusammengeführt"
+},
+"s73": {
+"message": "Kopiert"
+},
+"s74": {
+"message": "Videoqualität"
+},
+"s75": {
+"message": "Senden fehlgeschlagen. Versuchen Sie es erneut."
+},
+"s76": {
+"message": "Browser"
+},
+"s77": {
+"message": "Mit Chrome und Ihrer aktuellen Anmeldung laden"
+},
+"s78": {
+"message": "Nicht gespeichert"
+},
+"s79": {
+"message": "Melden Sie sich bei {} erneut an und fahren Sie fort. Der Fortschritt bleibt erhalten."
+},
+"s80": {
+"message": "Ich bin angemeldet, fortfahren"
+},
+"s81": {
+"message": "Dateiversion wird geprüft…"
+},
+"s82": {
+"message": "Öffnen Sie dieses Feld erneut und wiederholen Sie es"
+},
+"s83": {
+"message": "Unbekannte Qualität"
+},
+"s84": {
+"message": "Die Website verlangt eine Anmeldung oder Bestätigung. Keine ladbare Qualität gefunden."
+},
+"s85": {
+"message": "Die Videoseite wurde umgeleitet. Der Link ist möglicherweise abgelaufen oder erfordert eine Anmeldung."
+},
+"s86": {
+"message": "Die Website hat den Zugriff auf das Video verweigert."
+},
+"s87": {
+"message": "Zu viele Anfragen. Versuchen Sie es später erneut."
+},
+"s88": {
+"message": "Diese Seite wird nicht unterstützt."
+},
+"s89": {
+"message": "Dieses Video ist kopiergeschützt. Mac Download Manager lädt es nicht."
+},
+"s90": {
+"message": "Zeitüberschreitung beim Prüfen der Qualitäten. Versuchen Sie es später erneut."
+},
+"s91": {
+"message": "Keine zusammenführbaren Audio- und Videoformate gefunden."
+},
+"s92": {
+"message": "Die Videoqualitäten konnten nicht ermittelt werden. Prüfen Sie den Link und Ihren Zugriff auf die Website."
+},
+"s93": {
+"message": "Videostream des Players"
+},
+"s94": {
+"message": "{}-Stream"
+},
+"s95": {
+"message": "Nur Bild. Laden Sie die Seite für das ganze Video neu."
+},
+"s96": {
+"message": "Länge {}"
+},
+"s97": {
+"message": "Mac Download Manager: Dieses Video laden"
+},
+"s98": {
+"message": "Dieses Video laden"
+},
+"s99": {
+"message": "Feld ausblenden"
+},
+"s100": {
+"message": "An Mac Download Manager gesendet"
+},
+"s101": {
+"message": "Senden fehlgeschlagen. Prüfen Sie Mac Download Manager."
+},
+"s102": {
+"message": "Start nicht möglich. Versuchen Sie es erneut."
+},
+"s103": {
+"message": "Beim Abspielen speichern"
+},
+"s104": {
+"message": "Läuft stumm und schnell, stoppt nach dem Speichern"
+},
+"s105": {
+"message": "Läuft gerade {}"
+},
+"s106": {
+"message": "Player wird geprüft…"
+},
+"s107": {
+"message": "Abspielen nicht nötig"
+},
+"s108": {
+"message": "Qualitäten werden geprüft…"
+},
+"s109": {
+"message": "Das Video hat gewechselt. Wählen Sie erneut."
+},
+"s110": {
+"message": "Ganzes Video"
+},
+"s111": {
+"message": "Eventuell nur Bild oder Ton"
+},
+"s112": {
+"message": "Qualitäten werden bei der Website abgefragt…"
+},
+"s113": {
+"message": "Das Hauptvideo dieser Seite ist nicht das laufende. Möglicherweise läuft Werbung."
+},
+"s114": {
+"message": "Mac Download Manager hat keine vollständige Datei oder Qualitätsliste gefunden."
+},
+"s115": {
+"message": "Qualitäten erneut prüfen"
+},
+"s116": {
+"message": "Ihre Format- oder Größeneinstellungen blenden alle Quellen aus."
+},
+"s117": {
+"message": "Kein ladbares Video gefunden. Spielen Sie das Video zuerst ab oder laden Sie die Seite neu."
+},
+"s118": {
+"message": "Weitere Qualitäten suchen"
+},
+"s119": {
+"message": "Website abfragen"
+},
+"s120": {
+"message": "Ohne Cookies und Links"
+},
+"s121": {
+"message": "Kopieren fehlgeschlagen"
+},
+"s122": {
+"message": "Gespeichert {}"
+},
+"s123": {
+"message": "{} bis {} fehlt. Mac Download Manager holt diesen Teil automatisch nach."
+},
+"s124": {
+"message": "Video wird geholt. Schließen oder laden Sie die Seite nicht neu."
+},
+"s125": {
+"message": "Speichern stoppen"
+},
+"s126": {
+"message": "Verwirft das Gespeicherte"
+},
+"s127": {
+"message": "Speichern {}"
+},
+"s128": {
+"message": "Vollbild beenden"
+},
+"s129": {
+"message": "Vollbild"
+},
+"s130": {
+"message": "Füllt die Seite, falls nicht verfügbar"
+},
+"s131": {
+"message": "Volles Feld verwenden"
+},
+"s132": {
+"message": "Kleines Feld verwenden"
+},
+"s133": {
+"message": "Alle Websites"
+},
+"s134": {
+"message": "Dieses Feld ausblenden"
+},
+"s135": {
+"message": "Nur diese Seite"
+},
+"s136": {
+"message": "Auf dieser Website nie anzeigen"
+},
+"s137": {
+"message": "Ausgewählte Links mit Mac Download Manager laden ({})"
+},
+"s138": {
+"message": "Das Video ist kopiergeschützt. Gestoppt, nichts gespeichert."
+},
+"s139": {
+"message": "Das Video ist größer als 2 GB. Gestoppt."
+},
+"s140": {
+"message": "Die Seite hat zu einem anderen Video gewechselt. Gestoppt."
+},
+"s141": {
+"message": "Gestoppt"
+},
+"s142": {
+"message": "Speichern fehlgeschlagen. Versuchen Sie es erneut."
+},
+"s143": {
+"message": "Wird an Mac Download Manager gesendet"
+},
+"s144": {
+"message": "Gesendet. Bestätigen Sie den Download in Mac Download Manager."
+},
+"s145": {
+"message": "Laden in Teilen fehlgeschlagen. Neuer Versuch am Stück."
+},
+"s146": {
+"message": "Die Mac-Download-Manager-App wurde nicht gefunden. Installieren Sie sie neu."
+},
+"s147": {
+"message": "Nicht mit Mac Download Manager verbunden. Öffnen Sie die Mac-Download-Manager-App einmal."
+},
+"s148": {
+"message": "Nicht mit Mac Download Manager verbunden. Öffnen Sie die Mac-Download-Manager-App einmal."
+},
+"s149": {
+"message": "Schnell, in Teilen"
+},
+"s150": {
+"message": "Kleine Player: {}"
+},
+"s151": {
+"message": "Zum Ändern klicken"
+},
+"s152": {
+"message": "Lädt in kleinen Playern unten links. Bestätigen Sie danach in Mac Download Manager."
+},
+"s153": {
+"message": "YouTube verlangt eine Anmeldung, daher ist der separate Download nicht verfügbar. Nutzen Sie oben „Beim Abspielen speichern“."
+},
+"s154": {
+"message": "{}"
+},
+"s155": {
+"message": "✓ {}"
+},
+"s156": {
+"message": "Standard"
+},
+"s157": {
+"message": "Bei schneller Verbindung sind mehr Player meist schneller, brauchen aber mehr Speicher und Bandbreite. Nehmen Sie weniger, wenn die Qualität sinkt oder Teile neu geladen werden. Kurze Videos nutzen automatisch weniger."
+},
+"s158": {
+"message": "wartet auf das Ende der Werbung"
+},
+"s159": {
+"message": "Die Verbindung zu Mac Download Manager ging verloren. Prüfen Sie die Downloadliste und versuchen Sie es erneut."
+},
+"s160": {
+"message": "Übertragung beendet. Das Ergebnis sehen Sie in Mac Download Manager."
+},
+"s161": {
+"message": "Kopieren"
+},
+"s162": {
+"message": "Höchste"
+},
+"s163": {
+"message": "Qualität"
+},
+"s164": {
+"message": "Beim Klick auf das Videofeld"
+},
+"s165": {
+"message": "Qualität jedes Mal wählen"
+},
+"s166": {
+"message": "Sofort in höchster Qualität laden"
+}
+}

@@ -1,0 +1,533 @@
+{
+"lang": {
+"message": "pt_PT"
+},
+"name": {
+"message": "Mac Download Manager · Downloads e vídeo"
+},
+"description": {
+"message": "Assume downloads de arquivos comuns, encontra vídeos na página atual e os envia ao app Mac Download Manager no seu Mac."
+},
+"force": {
+"message": "Enviar o próximo download ao Mac Download Manager (15 segundos)"
+},
+"bypass": {
+"message": "Deixar o Chrome cuidar do próximo download (15 segundos)"
+},
+"menuLink": {
+"message": "Baixar com o Mac Download Manager"
+},
+"menuSingle": {
+"message": "Baixar com o Mac Download Manager em uma só solicitação (links de uso único)"
+},
+"menuSelected": {
+"message": "Baixar links selecionados com o Mac Download Manager"
+},
+"menuAll": {
+"message": "Baixar todos os links com o Mac Download Manager"
+},
+"menuMedia": {
+"message": "Baixar as imagens e os vídeos desta página com o Mac Download Manager"
+},
+"s0": {
+"message": "Downloads"
+},
+"s1": {
+"message": "Tarefas"
+},
+"s2": {
+"message": "Parar"
+},
+"s3": {
+"message": "Fechar"
+},
+"s4": {
+"message": "Atualizar"
+},
+"s5": {
+"message": "Endereço"
+},
+"s6": {
+"message": "Copiar link"
+},
+"s7": {
+"message": "Tamanho"
+},
+"s8": {
+"message": "Abrir"
+},
+"s9": {
+"message": "Arquivo"
+},
+"s10": {
+"message": "Origem"
+},
+"s11": {
+"message": "Visualizar"
+},
+"s12": {
+"message": "A cada"
+},
+"s13": {
+"message": "Estado"
+},
+"s14": {
+"message": "Login"
+},
+"s15": {
+"message": "OK"
+},
+"s16": {
+"message": "Retomar"
+},
+"s17": {
+"message": "Retomar download"
+},
+"s18": {
+"message": "Confirmar"
+},
+"s19": {
+"message": "Verificando"
+},
+"s20": {
+"message": "Conexões: {}"
+},
+"s21": {
+"message": "Cerca de {}"
+},
+"s22": {
+"message": "Desconhecido"
+},
+"s23": {
+"message": "Vídeo"
+},
+"s24": {
+"message": "Conexão"
+},
+"s25": {
+"message": "Mostrar"
+},
+"s26": {
+"message": "Não mostrar"
+},
+"s27": {
+"message": "Sim"
+},
+"s28": {
+"message": "Não"
+},
+"s29": {
+"message": "mais tarde"
+},
+"s30": {
+"message": "Não fazer nada"
+},
+"s31": {
+"message": "Copiar diagnóstico"
+},
+"s32": {
+"message": "Assumir arquivos comuns"
+},
+"s33": {
+"message": "Mostrar o painel de download nos vídeos da web"
+},
+"s34": {
+"message": "Mostrar um botão de download quando vários links forem selecionados"
+},
+"s35": {
+"message": "Mini painel de vídeo"
+},
+"s36": {
+"message": "Redefinir posição"
+},
+"s37": {
+"message": "Usar uma só conexão nas sessões do navegador"
+},
+"s38": {
+"message": "Personalizar o painel de vídeo"
+},
+"s39": {
+"message": "Formatos a mostrar"
+},
+"s40": {
+"message": "Vazio mostra todos"
+},
+"s41": {
+"message": "Separe com espaços, ex.: mp4 webm hls dash. Streams também aceitam m3u8 e mpd."
+},
+"s42": {
+"message": "Ocultar vídeos comuns com menos de"
+},
+"s43": {
+"message": "KB"
+},
+"s44": {
+"message": "Arquivos de tamanho desconhecido continuam aparecendo."
+},
+"s45": {
+"message": "Posição"
+},
+"s46": {
+"message": "Canto superior direito"
+},
+"s47": {
+"message": "Canto superior esquerdo"
+},
+"s48": {
+"message": "Salvar e aplicar"
+},
+"s49": {
+"message": "Conectando…"
+},
+"s50": {
+"message": "Vídeos nesta página"
+},
+"s51": {
+"message": "Verifique os nomes dos formatos"
+},
+"s52": {
+"message": "Salvo"
+},
+"s53": {
+"message": "Conectado ao Mac Download Manager · Clique em um link com Option para baixar com o Chrome"
+},
+"s54": {
+"message": "Mostrar de novo o painel de vídeo neste site"
+},
+"s55": {
+"message": "Restaurado. Recarregue a página para ver."
+},
+"s56": {
+"message": "Oferecido pela página"
+},
+"s57": {
+"message": "Enviado ao Mac Download Manager"
+},
+"s58": {
+"message": "O link mudou ou o envio falhou. Abra este painel de novo."
+},
+"s59": {
+"message": "Esta mídia é protegida e não pode ser baixada."
+},
+"s60": {
+"message": "Download separado"
+},
+"s61": {
+"message": "Não é preciso reproduzir. Você pode fechar a página quando o Mac Download Manager receber o download."
+},
+"s62": {
+"message": "Recarregue a página do vídeo e tente de novo."
+},
+"s63": {
+"message": "Buscar qualidades disponíveis"
+},
+"s64": {
+"message": "Verificando…"
+},
+"s65": {
+"message": "{} Clique para tentar de novo."
+},
+"s66": {
+"message": "Melhor qualidade"
+},
+"s67": {
+"message": "Enviar ao Mac Download Manager"
+},
+"s68": {
+"message": "Enviado"
+},
+"s69": {
+"message": "Falha no envio. Tente de novo."
+},
+"s70": {
+"message": "Recarregue a página, reproduza o vídeo e abra este painel de novo."
+},
+"s71": {
+"message": "Consultar as qualidades no site"
+},
+"s72": {
+"message": "unido em MP4"
+},
+"s73": {
+"message": "Copiado"
+},
+"s74": {
+"message": "Qualidade do vídeo"
+},
+"s75": {
+"message": "Falha no envio. Tente de novo."
+},
+"s76": {
+"message": "Navegador"
+},
+"s77": {
+"message": "Baixar com o Chrome usando seu login atual"
+},
+"s78": {
+"message": "Não salvo"
+},
+"s79": {
+"message": "Entre novamente em {} e continue. O progresso é mantido."
+},
+"s80": {
+"message": "Já fiz login, continuar"
+},
+"s81": {
+"message": "Verificando a versão do arquivo…"
+},
+"s82": {
+"message": "Abra este painel de novo e tente outra vez"
+},
+"s83": {
+"message": "Qualidade desconhecida"
+},
+"s84": {
+"message": "O site pede login ou verificação. Nenhuma qualidade para baixar foi encontrada."
+},
+"s85": {
+"message": "A página do vídeo foi redirecionada. O link pode ter expirado ou exigir login."
+},
+"s86": {
+"message": "O site recusou o acesso ao vídeo."
+},
+"s87": {
+"message": "Muitas solicitações. Tente mais tarde."
+},
+"s88": {
+"message": "Esta página não é compatível."
+},
+"s89": {
+"message": "Este vídeo é protegido contra cópia. O Mac Download Manager não o baixa."
+},
+"s90": {
+"message": "Tempo esgotado ao verificar as qualidades. Tente mais tarde."
+},
+"s91": {
+"message": "Não foram encontrados formatos de áudio e vídeo que possam ser unidos."
+},
+"s92": {
+"message": "Não foi possível obter as qualidades. Verifique o link e seu acesso ao site."
+},
+"s93": {
+"message": "Stream de vídeo do player"
+},
+"s94": {
+"message": "Stream {}"
+},
+"s95": {
+"message": "Só imagem. Recarregue a página para obter o vídeo completo."
+},
+"s96": {
+"message": "Duração {}"
+},
+"s97": {
+"message": "Mac Download Manager: Baixar este vídeo"
+},
+"s98": {
+"message": "Baixar este vídeo"
+},
+"s99": {
+"message": "Ocultar painel"
+},
+"s100": {
+"message": "Enviado ao Mac Download Manager"
+},
+"s101": {
+"message": "Falha no envio. Verifique o Mac Download Manager."
+},
+"s102": {
+"message": "Não foi possível iniciar. Tente de novo."
+},
+"s103": {
+"message": "Salvar durante a reprodução"
+},
+"s104": {
+"message": "Reproduz rápido e sem som; para ao terminar de salvar"
+},
+"s105": {
+"message": "Reproduzindo {}"
+},
+"s106": {
+"message": "Verificando o player…"
+},
+"s107": {
+"message": "não é preciso continuar reproduzindo"
+},
+"s108": {
+"message": "Verificando qualidades…"
+},
+"s109": {
+"message": "O vídeo mudou. Escolha de novo."
+},
+"s110": {
+"message": "Vídeo completo"
+},
+"s111": {
+"message": "Pode ser só imagem ou som"
+},
+"s112": {
+"message": "Consultando as qualidades no site…"
+},
+"s113": {
+"message": "O vídeo principal desta página não é o que está sendo reproduzido. Pode ser um anúncio."
+},
+"s114": {
+"message": "O Mac Download Manager não encontrou um arquivo completo nem uma lista de qualidades."
+},
+"s115": {
+"message": "Verificar qualidades de novo"
+},
+"s116": {
+"message": "Seus ajustes de formato ou tamanho ocultam todas as fontes."
+},
+"s117": {
+"message": "Nenhum vídeo para baixar foi encontrado. Reproduza o vídeo primeiro ou recarregue a página e tente de novo."
+},
+"s118": {
+"message": "Buscar mais qualidades"
+},
+"s119": {
+"message": "Consultar o site"
+},
+"s120": {
+"message": "Sem cookies nem links"
+},
+"s121": {
+"message": "Falha ao copiar"
+},
+"s122": {
+"message": "Salvo {}"
+},
+"s123": {
+"message": "Falta de {} a {}. O Mac Download Manager voltará a esta parte automaticamente."
+},
+"s124": {
+"message": "Obtendo o vídeo. Não feche nem recarregue a página."
+},
+"s125": {
+"message": "Parar de salvar"
+},
+"s126": {
+"message": "Descarta o que foi salvo"
+},
+"s127": {
+"message": "Salvando {}"
+},
+"s128": {
+"message": "Sair da tela cheia"
+},
+"s129": {
+"message": "Tela cheia"
+},
+"s130": {
+"message": "Preenche a página se não estiver disponível"
+},
+"s131": {
+"message": "Usar o painel completo"
+},
+"s132": {
+"message": "Usar o mini painel"
+},
+"s133": {
+"message": "Todos os sites"
+},
+"s134": {
+"message": "Ocultar este painel"
+},
+"s135": {
+"message": "Só nesta página"
+},
+"s136": {
+"message": "Nunca mostrar neste site"
+},
+"s137": {
+"message": "Baixar links selecionados com o Mac Download Manager ({})"
+},
+"s138": {
+"message": "O vídeo é protegido contra cópia. Parado, nada foi salvo."
+},
+"s139": {
+"message": "O vídeo tem mais de 2 GB. Parado."
+},
+"s140": {
+"message": "A página mudou para outro vídeo. Parado."
+},
+"s141": {
+"message": "Parado"
+},
+"s142": {
+"message": "Falha ao salvar. Tente de novo."
+},
+"s143": {
+"message": "Enviando ao Mac Download Manager"
+},
+"s144": {
+"message": "Enviado. Confirme o download no Mac Download Manager."
+},
+"s145": {
+"message": "Falha ao obter em partes. Tentando de uma só vez."
+},
+"s146": {
+"message": "O app Mac Download Manager não foi encontrado. Reinstale-o."
+},
+"s147": {
+"message": "Sem conexão com o Mac Download Manager. Abra o app Mac Download Manager uma vez."
+},
+"s148": {
+"message": "Sem conexão com o Mac Download Manager. Abra o app Mac Download Manager uma vez."
+},
+"s149": {
+"message": "Rápido, em partes"
+},
+"s150": {
+"message": "Players pequenos: {}"
+},
+"s151": {
+"message": "Clique para mudar"
+},
+"s152": {
+"message": "Obtém com players pequenos no canto inferior esquerdo. Confirme no Mac Download Manager ao terminar."
+},
+"s153": {
+"message": "O YouTube pede login, então o download separado não está disponível. Use “Salvar durante a reprodução” acima."
+},
+"s154": {
+"message": "{}"
+},
+"s155": {
+"message": "✓ {}"
+},
+"s156": {
+"message": "Padrão"
+},
+"s157": {
+"message": "Com uma conexão rápida, mais players costumam ser mais rápidos, mas usam mais memória e banda. Use menos se a qualidade cair ou partes forem obtidas de novo. Vídeos curtos usam menos automaticamente."
+},
+"s158": {
+"message": "aguardando o fim do anúncio"
+},
+"s159": {
+"message": "A conexão com o Mac Download Manager foi perdida. Verifique a lista de downloads e tente de novo."
+},
+"s160": {
+"message": "Transferência concluída. Veja o resultado no Mac Download Manager."
+},
+"s161": {
+"message": "Copiar"
+},
+"s162": {
+"message": "Máxima"
+},
+"s163": {
+"message": "Qualidade"
+},
+"s164": {
+"message": "Ao clicar no painel de vídeo"
+},
+"s165": {
+"message": "Escolher a qualidade a cada vez"
+},
+"s166": {
+"message": "Baixar direto na qualidade máxima"
+}
+}

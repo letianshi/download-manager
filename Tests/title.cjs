@@ -1,5 +1,5 @@
 // Copyright ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠(c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
-// 随机编号⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠或通用文件名改用网页标题，正常文件名保持不变
+// 随机编号或通用文件名改用网页标题，正常文件名保持不变
 const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path'),assert=require('node:assert/strict')
 const src=fs.readFileSync(path.join(__dirname,'../Chrome/worker.js'),'utf8'),k=vm.createContext({URL,TextEncoder})
 vm.runInContext(src.slice(src.indexOf('function titleName'),src.indexOf('// 视频页交给引擎')),k)

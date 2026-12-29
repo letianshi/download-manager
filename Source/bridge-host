@@ -1,0 +1,4 @@
+#!/bin/sh
+# Chrome 启动的入口：用应用自带的 Python 运行桥接程序
+d=$(cd "$(dirname "$0")" && pwd -P)
+exec "$d/python/bin/python3" -I -B "$d/bridge.py" "$@"

@@ -1,0 +1,102 @@
+// Copyright ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠(c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
+import SwiftUI
+import AppKit
+
+let ffmpegTool=Bundle.main.executableURL!.deletingLastPathComponent().appendingPathComponent("ffmpeg")
+extension Model{
+ func cut(_ x:Item){
+  guard let r=askRange("截取片段…","时间写成 1:30 这样，留空表示从头或到尾。原视频会保留，起点会对齐到前面最近的关键画面。") else{return}
+  guard r.0>0 || r.1 != nil else{tell("无法截取，请检查时间");return}
+  process(x){[try FileTools.keep($0,[r],ffmpegTool)]}
+ }
+ func askRange(_ title:String,_ detail:String)->(Double,Double?)?{
+  let a=NSAlert(),box=NSStackView(),from=NSTextField(),to=NSTextField()
+  a.messageText=tr(title);a.informativeText=tr(detail)
+  for (f,t) in [(from,"开始时间"),(to,"停止时间")]{f.placeholderString=tr(t);f.widthAnchor.constraint(equalToConstant:150).isActive=true;box.addArrangedSubview(f)}
+  box.frame=NSRect(x:0,y:0,width:310,height:24);a.accessoryView=box;a.addButton(withTitle:tr("确定"));a.addButton(withTitle:tr("取消"));a.window.initialFirstResponder=from
+  guard a.runModal() == .alertFirstButtonReturn else{return nil}
+  guard let r=VideoOptions.range(from.stringValue,to.stringValue) else{tell("无法截取，请检查时间");return nil}
+  return r
+ }
+ @ViewBuilder func videoMenu(_ x:Item)->some View{
+  Button("截取片段…"){self.cut(x)}
+  convertMenu(x)
+  if let id=FileTools.youtube(x.url){Button("去掉标记的广告片段"){self.process(x){[try FileTools.keep($0,FileTools.rest(try FileTools.sponsors(id)),ffmpegTool)]}}}
+ }
+ // 播放已下⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠载的部分：克隆一份再打开，不影响正在进行的下载
+ func partial(_ x:Item)->URL?{
+  let playable={(n:String) in ["视频","音乐"].contains(classify(n))}
+  if x.torrent==true{
+   let bt=x.dir.appendingPathComponent("bt")
+   let all=(fm.enumerator(at:bt,includingPropertiesForKeys:nil)?.compactMap{$0 as? URL} ?? []).filter{playable($0.lastPathComponent)}
+   return all.max{size($0)<size($1)}
+  }
+  let f=x.dir.appendingPathComponent("payload");return playable(x.name) && size(f)>0 ? f:nil
+ }
+ func peek(_ x:Item){
+  guard let f=partial(x) else{return}
+  let ext=(x.torrent==true ? f.lastPathComponent:x.name) as NSString,to=x.dir.appendingPathComponent("preview."+ext.pathExtension)
+  try? fm.removeItem(at:to)
+  if (try? fm.copyItem(at:f,to:to)) != nil{NSWorkspace.shared.open(to)}
+ }
+}
+struct VideoFields:View{
+ @ObservedObject var m:Model
+ var body:some View{
+  VStack(alignment:.leading,spacing:8){
+   HStack{
+    if m.incoming?.quality==nil{Picker("清晰度",selection:$m.video.cap){Text("最高").tag(Int?.none);ForEach([2160,1440,1080,720,480],id:\.self){Text(verbatim:"≤ \($0)p").tag(Int?.some($0))}}.fixedSize().disabled(m.video.sound != nil)}
+    Picker("保存为",selection:$m.video.sound){Text(verbatim:"MP4").tag(String?.none);Text("只要声音（M4A）").tag(String?.some("m4a"));Text("只要声音（MP3）").tag(String?.some("mp3"))}.fixedSize()
+   }
+   HStack{Text("只下载片段");TextField("开始时间",text:$m.video.from).frame(width:90);Text(verbatim:"–");TextField("停止时间",text:$m.video.to).frame(width:90);Spacer()
+    Text("音轨语言");TextField("en",text:$m.video.lang).frame(width:60)}
+   Toggle("写入封面和章节",isOn:$m.video.cover)
+  }
+ }
+}
+// 直播：录⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠成 TS，停止后转成 MP4。暂停后继续会接着录，中间没录到的部分不会补
+extension Worker{
+ static func live(_ url:URL,_ referer:String?,_ quality:Int?)->URL?{
+  guard url.pathExtension.lowercased()=="m3u8",var page=StreamSize.fetch(url,referer),page.text.hasPrefix("#EXTM3U") else{return nil}
+  var record=url
+  if page.text.contains("#EXT-X-STREAM-INF"){
+   let lines=page.text.split(whereSeparator:\.isNewline).map(String.init)
+   let all=lines.indices.filter{lines[$0].hasPrefix("#EXT-X-STREAM-INF")}.compactMap{i in lines[(i+1)...].first{!$0.hasPrefix("#")}.flatMap{URL(string:$0,relativeTo:page.url)?.absoluteURL}.map{(lines[i],$0)}}
+   // 指定的画⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠质自带声音时只录这一档，否则由 FFmpeg 选最高的一档
+   let match=all.first{l,_ in quality != nil && StreamSize.attribute(l,"RESOLUTION")?.hasSuffix("x\(quality!)")==true && StreamSize.attribute(l,"AUDIO")==nil}
+   if let match{record=match.1}
+   guard let u=(match ?? all.first)?.1,let next=StreamSize.fetch(u,referer) else{return nil}
+   page=next
+  }
+  return page.text.contains("#EXTINF") && !page.text.contains("#EXT-X-ENDLIST") && !page.text.contains("#EXT-X-PLAYLIST-TYPE:VOD") && !page.text.contains("SAMPLE-AES") && !page.text.contains("KEYFORMAT=\"com.") ? record:nil
+ }
+ func finishRecording(){
+  lock.lock();wrapping=true;let p=processes.last;lock.unlock()
+  if let p,p.isRunning{p.interrupt()}
+ }
+ func record(_ item:Item,_ url:URL,_ report:@escaping(Int64,Int64,Int)->Void)throws->URL{
+  let d=item.dir
+  func parts()->[URL]{((try? fm.contentsOfDirectory(at:d,includingPropertiesForKeys:nil)) ?? []).filter{$0.lastPathComponent.hasPrefix("live-") && size($0)>0}.sorted{$0.lastPathComponent<$1.lastPathComponent}}
+  let old=parts(),out=d.appendingPathComponent(String(format:"live-%04d.ts",old.count)),base=old.map(size).reduce(0,+)
+  var args=["-nostdin","-v","error","-y","-protocol_whitelist","http,https,tls,tcp,crypto","-rw_timeout","30000000"]
+  if let r=item.referer{args+=["-referer",r]}
+  args+=["-i",url.absoluteString]
+  let p=Process();p.executableURL=ffmpegTool;p.arguments=args+["-c","copy","-f","mpegts",out.path];p.currentDirectoryURL=d
+  p.standardInput=FileHandle.nullDevice;p.standardOutput=FileHandle.nullDevice;p.standardError=FileHandle.nullDevice
+  lock.lock()
+  if stopped{lock.unlock();throw CancellationError()}
+  do{try p.run()}catch{lock.unlock();throw error}
+  processes.append(p);lock.unlock()
+  while p.isRunning{report(base+size(out),0,2);Thread.sleep(forTimeInterval:0.4)}
+  try check()
+  lock.lock();let ended=wrapping || p.terminationStatus==0;lock.unlock()
+  guard ended else{throw Failure("传输中断，已保留分段，请重试")}
+  let all=parts();guard !all.isEmpty else{throw Failure("视频合并失败，请检查链接、访问权限或媒体格式")}
+  let list=d.appendingPathComponent("live.txt"),made=d.appendingPathComponent("media.mp4")
+  try all.map{"file '"+$0.lastPathComponent+"'\n"}.joined().write(to:list,atomically:true,encoding:.utf8)
+  report(all.map(size).reduce(0,+),0,0)
+  let r=FileTools.run(ffmpegTool,["-nostdin","-v","error","-y","-fflags","+genpts","-f","concat","-safe","0","-i",list.path,"-map","0","-c","copy","-bsf:a","aac_adtstoasc","-movflags","+faststart",made.path])
+  guard r.code==0,size(made)>0 else{throw Failure("视频合并失败，请检查链接、访问权限或媒体格式")}
+  report(size(made),size(made),1);return try finish(item,made,d)
+ }
+}

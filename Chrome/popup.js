@@ -1,4 +1,5 @@
 // Copyright ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠(c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
+fluxTranslate(document.documentElement)
 const formats=document.querySelector('#panelFormats'),minimum=document.querySelector('#panelMinKB'),corner=document.querySelector('#panelCorner')
 chrome.storage.local.get('panelOptions').then(({panelOptions:v={}})=>{
  formats.value=(v.formats||[]).join(' ');minimum.value=v.min||0;corner.value=v.corner||'right'
@@ -15,6 +16,9 @@ for(const key of ['sessionSingle','panelMini']){
  chrome.storage.local.get(key).then(v=>field.checked=!!v[key])
  field.onchange=()=>chrome.storage.local.set({[key]:field.checked})
 }
+const pick=document.querySelector('#pickHeight')
+chrome.storage.local.get('pickHeight').then(v=>{pick.value=String(v.pickHeight||0);if(!pick.value)pick.value='0'})
+pick.onchange=()=>chrome.storage.local.set({pickHeight:Number(pick.value)})
 document.querySelector('#resetPos').onclick=()=>chrome.storage.local.set({panelPos:{}})
 const overlay=document.querySelector('#overlay')
 chrome.storage.local.get('overlay').then(x=>overlay.checked=x.overlay!==false)
@@ -25,7 +29,7 @@ selectPanel.onchange=()=>chrome.storage.local.set({selectPanel:selectPanel.check
 const auto=document.querySelector('#auto')
 chrome.storage.local.get('auto').then(x=>auto.checked=x.auto!==false)
 auto.onchange=()=>chrome.storage.local.set({auto:auto.checked})
-chrome.runtime.sendNativeMessage('local.flux.bridge',{ping:true}).then(r=>document.querySelector('#status').textContent=r.status==='ready'?'本机桥接正常 · 按 Option 点击可绕过接管':'找不到应用，请运行 register.sh').catch(()=>document.querySelector('#status').textContent='桥接未连接，请运行 register.sh')
+chrome.runtime.sendNativeMessage('local.flux.bridge',{ping:true}).then(r=>document.querySelector('#status').textContent=r.status==='ready'?'本机桥接正常 · 按 Option 点击可绕过接管':'找不到 Mac Download Manager 应用，请重新安装').catch(()=>document.querySelector('#status').textContent='没有连上 Mac Download Manager，请先打开一次 Mac Download Manager 应用')
 ;(async()=>{
  const [tab]=await chrome.tabs.query({active:true,currentWindow:true})
  // 视频面板⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠在此网站被隐藏时，提供恢复入口
@@ -51,11 +55,11 @@ chrome.runtime.sendNativeMessage('local.flux.bridge',{ping:true}).then(r=>docume
     button.onclick=async()=>{
      button.disabled=true
      const ok=await chrome.tabs.sendMessage(tab.id,{downloadSiteFile:true,page,index,label},{frameId:0}).catch(()=>false)
-     button.textContent=ok?'已发送至 Flux':'链接已变化或发送失败，请重新打开面板'
+     button.textContent=ok?'已发送至 Mac Download Manager':'链接已变化或发送失败，请重新打开面板'
     }
     main.append(button)
    }
-   playback.textContent=v?.paired?'媒体受保护，无法独立下载。':'独立下载 · 无需播放。请在 Flux 接收任务后关闭网页。'
+   playback.textContent=v?.paired?'媒体受保护，无法独立下载。':'独立下载 · 无需播放。请在 Mac Download Manager 接收任务后关闭网页。'
   }).catch(()=>{playback.textContent='请刷新视频页后重试。'})
   const lookup=document.createElement('button')
   lookup.textContent='查询独立下载画质'
@@ -68,7 +72,7 @@ chrome.runtime.sendNativeMessage('local.flux.bridge',{ping:true}).then(r=>docume
    for(const q of [...item.levels,{label:'自动选择最高画质'}]){
     const row=document.createElement('article'),send=document.createElement('button')
     row.textContent=q.label+' · MP4 '
-    send.textContent='发送至 Flux'
+    send.textContent='发送至 Mac Download Manager'
     send.onclick=async()=>{
      send.disabled=true
      const ok=await chrome.runtime.sendMessage({pageDownload:true,pageURL:page,tabId:tab.id,height:q.height}).catch(()=>false)
@@ -91,7 +95,7 @@ chrome.runtime.sendNativeMessage('local.flux.bridge',{ping:true}).then(r=>docume
    box.replaceChildren()
    for(const q of [...item.levels,{label:'自动选择最高画质'}]){
     const row=document.createElement('article'),send=document.createElement('button')
-    row.textContent=q.label+' · MP4 ';send.textContent='发送至 Flux'
+    row.textContent=q.label+' · MP4 ';send.textContent='发送至 Mac Download Manager'
     send.onclick=async()=>{
      send.disabled=true
      const ok=await chrome.runtime.sendMessage({pageDownload:true,pageURL:target,tabId:tab.id,height:q.height,title:item.title}).catch(()=>false)
@@ -111,7 +115,7 @@ chrome.runtime.sendNativeMessage('local.flux.bridge',{ping:true}).then(r=>docume
   b.onclick=async()=>{await navigator.clipboard.writeText(v.url);b.textContent='已复制'}
   f.append(b)
   {
-   const send=document.createElement('button');send.textContent='发送至 Flux'
+   const send=document.createElement('button');send.textContent='发送至 Mac Download Manager'
    const quality=document.createElement('select')
    if(v.kind==='HLS'||v.kind==='DASH'){
     quality.add(new Option('自动选择最高画质',''))
@@ -122,7 +126,7 @@ chrome.runtime.sendNativeMessage('local.flux.bridge',{ping:true}).then(r=>docume
    send.onclick=async()=>{
     send.disabled=true
     const ok=await chrome.runtime.sendMessage({video:true,tabId:tab.id,url:v.url,height:Number(quality.value)}).catch(()=>false)
-    send.textContent=ok?'已发送至 Flux':'发送失败，点击重试'
+    send.textContent=ok?'已发送至 Mac Download Manager':'发送失败，点击重试'
     send.disabled=false
    }
    if(v.kind==='视频'){

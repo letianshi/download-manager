@@ -1,5 +1,5 @@
 // Copyright ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠(c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
-// 第 18⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ 轮：慢速分段期间发保活帧；停滞的分段请求被中止并重试，最终内容一致
+// 第 18 轮：慢速分段期间发保活帧；停滞的分段请求被中止并重试，最终内容一致
 const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path'),assert=require('node:assert/strict')
 const code=fs.readFileSync(path.join(__dirname,'../Chrome/worker.js'),'utf8')
 const size=6*1048576+3,tag='"s1"',bytes=Buffer.alloc(size);for(let i=0;i<size;i++)bytes[i]=i*7%253
@@ -12,11 +12,11 @@ const fetch=async(url,opt)=>{
  let stream
  if(a===0&&b===0){stream=body}
  else if(mode==='slow'&&a===0){
-  // 首段每 ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠40 ms 发 64 KiB：总时长远超保活间隔，但从不超过停滞阈值
+  // 首段每 40 ms 发 64 KiB：总时长远超保活间隔，但从不超过停滞阈值
   let i=0;stream=new ReadableStream({async pull(c){if(i>=body.length)return c.close();await new Promise(r=>setTimeout(r,40));c.enqueue(body.subarray(i,i+65536));i+=65536}})
  }else if(mode==='hang'&&a===1048576&&hung++===0){
-  // 第二段第⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠一次只发一小块就挂住，必须被 idle 计时器中止
-  // 与真实 ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠fetch 一致：请求被中止时正文流报错
+  // 第二段第一次只发一小块就挂住，必须被 idle 计时器中止
+  // 与真实 fetch 一致：请求被中止时正文流报错
   stream=new ReadableStream({start(c){c.enqueue(body.subarray(0,1000));opt.signal.addEventListener('abort',()=>c.error(new DOMException('aborted','AbortError')))},pull(){return new Promise(()=>{})}})
  }else stream=body
  const r=new Response(stream,{status:206,headers})

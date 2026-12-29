@@ -1,0 +1,631 @@
+1. 设置起始页	1. Kezdőoldal megadása
+2. 选择保存位置	2. Mentési hely kiválasztása
+3. 设置页面和文件过滤器	3. Oldal- és fájlszűrők beállítása
+4. 选择要下载的文件	4. Letöltendő fájlok kiválasztása
+Chrome 自动接管的扩展名（空格分隔）	A Chrome-tól átvett fájltípusok (szóközzel elválasztva)
+Mac Download Manager	Mac Download Manager
+Mac Download Manager 是一款适用于 macOS 的下载管理器，支持多连接下载、断点续传、视频合并和站点抓取。	A Mac Download Manager letöltéskezelő macOS-re több kapcsolattal, folytatással, videóegyesítéssel és webhelyletöltővel.
+FTP 使用被动模式（PASV）	Passzív mód (PASV) használata FTP-hez
+http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
+上一步	Vissza
+下一步	Tovább
+下载	Letöltések
+下载失败	A letöltés sikertelen
+下载完成	A letöltés kész
+下载状态	Letöltés állapota
+下载队列	Letöltési sor
+下载限额	Letöltési korlát
+下载顺序（上方先开始）	Letöltési sorrend (felülről lefelé)
+不再显示此对话框	Ne jelenjen meg többé ez az ablak
+不接管以下网站及子域名	Ne vegyen át letöltést ezekről a webhelyekről és aldomainjeikről
+不限速	Nincs korlát
+临时文件目录（仅对之后新建的普通任务生效）	Ideiglenes mappa (csak új, normál letöltésekhez)
+仅 HTTPS 普通文件，Basic 授权仅用于此任务，退出后清除。	Csak normál HTTPS-fájlok. A Basic hitelesítés csak erre a letöltésre szól, és kilépéskor törlődik.
+仅作用于扩展支持的常用类型，浏览器安全检查保持启用。	Csak a bővítmény által támogatott gyakori típusokra érvényes. A böngésző biztonsági ellenőrzései bekapcsolva maradnak.
+仅使用单连接的域名，空格分隔	Egy kapcsolatra korlátozott domainek, szóközzel elválasztva
+仅在服务器没有 ETag 时生效。文件内容变化但长度不变时可能拼接出错误文件，默认关闭。	Csak akkor érvényes, ha a szerver nem küld ETaget. Ha a fájl változik, de a hossza nem, az eredmény sérült lehet. Alapból kikapcsolva.
+仅检查起始页同源的公开链接，遵守 robots.txt。项目设置会保存在本机。	Csak a kezdőoldallal azonos webhely nyilvános linkjeit ellenőrzi, és követi a robots.txt előírásait. A projekt beállításai ezen a Macen tárolódnak.
+从文本导入链接…	Linkek importálása szövegből…
+从队列移除	Eltávolítás a sorból
+以下站点通过浏览器登录会话接入 Mac Download Manager	Webhelyek, amelyek a böngészős bejelentkezést használják a Mac Download Managerrel
+任务	Feladatok
+优先下载	Letöltés elsőként
+优先使用各分类记住的目录	A kategóriánként megjegyzett mappa előnyben részesítése
+传输速度	Sebesség
+使用小图标工具栏	Kis eszköztárikonok
+使用授权	Hitelesítés használata
+使用系统代理设置	A rendszer proxybeállításainak használata
+使用说明	Felhasználói útmutató
+例如 example.org example.net	Példa: example.org example.net
+例如 example.org 包括其子域名。请先在 Chrome 登录。Mac Download Manager 只接收文件内容，不保存浏览器的登录凭据。	Az example.org például az aldomaineket is tartalmazza. Először jelentkezzen be a Chrome-ban. A Mac Download Manager csak a fájl tartalmát kapja meg, a böngésző bejelentkezési adatait nem tárolja.
+保存到	Mentés ide
+保存项目…	Projekt mentése…
+保留站点目录结构	A webhely mappaszerkezetének megtartása
+停止	Leállítás
+停止下载	Letöltés leállítása
+停止时间	Leállítás ideje
+停止队列	Sor leállítása
+全选	Összes kijelölése
+全部停止	Összes leállítása
+共 %lld 个文件	Fájlok: %lld
+关于 Mac Download Manager	A Mac Download Manager névjegye
+关闭	Bezárás
+分段视频没有固定大小，总大小按已下载的分段估算	A szegmentált videóknak nincs rögzített méretük. A teljes méret az eddig letöltött szegmensekből becsült érték.
+分段进度    %lld 个分片    最多 %lld 个连接	Szegmensek: %lld    Max. kapcsolat: %lld
+分类	Kategória
+分类名称	Kategória neve
+删除	Törlés
+刷新	Frissítés
+剩余时间	Hátralévő idő
+加入队列	Hozzáadás a sorhoz
+动态分段    活动连接 %lld    已拆分 %lld 次    重试 %lld 次    平均 %@/秒	Dinamikus szegmensek    Aktív: %lld    Felosztás: %lld    Újrapróbálás: %lld    Átlag: %@/s
+参数	Argumentumok
+取消	Mégse
+另存为	Mentés másként
+只把以下网站的文件放入此分类（空格分隔，留空表示所有网站）	Csak ezekről a webhelyekről (szóközzel elválasztva, üresen mind)
+合并 HLS / DASH 视频为 MP4	HLS- / DASH-videó egyesítése MP4-be
+同时下载    %lld 个文件	Egyszerre letöltött fájlok: %lld
+同时下载的文件数    %lld	Egyszerre letöltött fájlok: %lld
+同时下载视频分片数    %lld	Egyszerre letöltött videószegmensek: %lld
+在指定时间停止队列	Sor leállítása megadott időben
+在指定时间开始所选队列	A kijelölt sor indítása megadott időben
+在队列中上移	Mozgatás feljebb a sorban
+在队列中下移	Mozgatás lejjebb a sorban
+地址	Cím
+地址无效，请勿在代理地址中填写密码。	Érvénytelen cím. Ne írjon jelszót a proxycímbe.
+地址，如 example.org/files	Cím, pl. example.org/files
+域名，用空格分隔	Domainek, szóközzel elválasztva
+复制介绍	Szöveg másolása
+复制链接	Link másolása
+大小	Méret
+完成	Kész
+完成后保留下载完成窗口	Ablak megjelenítése a letöltés befejezésekor
+完成后检查文件	Kész fájlok ellenőrzése ezzel
+密码	Jelszó
+导出链接…	Linkek exportálása…
+小时最多	óránként legfeljebb
+属性	Tulajdonságok
+工具栏	Eszköztár
+已下载	Letöltve
+已选 %lld 项	Kijelölve: %lld
+已选择 %lld 个	Kijelölve: %lld
+已选择本次授权。如需视频合并，请取消并重新添加无授权链接。	Ennél a letöltésnél be van kapcsolva a hitelesítés. Videó egyesítéséhez lépjen ki, és adja hozzá újra a linket hitelesítés nélkül.
+帮助	Súgó
+应用需保持打开。只安排标为 Q 的任务。失败的文件每 30 秒移到队尾重试，最多 5 次。	Hagyja nyitva az alkalmazást. Csak a Q jelű letöltések ütemezhetők. A sikertelen fájlok 30 másodpercenként a sor végére kerülnek, legfeljebb 5 próbálkozással.
+开启限速器	Sebességkorlátozó bekapcsolása
+开始下载	Letöltés indítása
+开始下载时的进度窗口	Folyamatablak a letöltés indulásakor
+开始抓取	Webhely letöltésének indítása
+开始抓取会直接在所选目录创建独立文件夹，保存页面、图片和样式，重写站内链接。其他文件仍需从结果中选择。	A kiválasztott helyen külön mappa jön létre, amelybe az oldalak, képek és stílusok kerülnek, a belső linkek pedig átíródnak. A többi fájlt az eredmények közül kell kiválasztani.
+开始时间	Indítás ideje
+开始队列	Sor indítása
+恢复系统下载目录	A rendszer Letöltések mappájának használata
+恢复默认	Alapértelmezés visszaállítása
+恢复默认布局	Alapértelmezett elrendezés visszaállítása
+恢复默认设置	Alapbeállítások visszaállítása
+手动添加的下载使用的 User-Agent（留空为默认）	User-Agent a kézzel hozzáadott letöltésekhez (üresen az alapértelmezett)
+打开	Megnyitás
+打开分类目录	Kategória mappájának megnyitása
+打开文件夹	Mappa megnyitása
+打开方式…	Megnyitás ezzel…
+打开离线首页	Offline kezdőlap megnyitása
+打开项目…	Projekt megnyitása…
+扩展名，以空格分隔	Fájlkiterjesztések, szóközzel elválasztva
+扩展名，用空格分隔	Fájlkiterjesztések, szóközzel elválasztva
+批量下载…	Csoportos letöltés…
+抓取时另存离线网站	Offline másolat mentése is a webhelyről
+排除含有以下文字的地址	Az ezt a szöveget tartalmazó címek kihagyása
+描述	Leírás
+搜索文件名	Fájlnevek keresése
+播放提示音	Hangok lejátszása
+改用 Chrome 下载	Letöltés Chrome-mal
+文件	Fájl
+文件名	Fájlnév
+文件大小	Fájlméret
+断点续传	Folytatható
+新建抓取项目…	Új webhelyletöltési projekt…
+新建队列…	Új sor…
+显示下载进度	Letöltés folyamatának megjelenítése
+显示分类	Kategóriák megjelenítése
+显示分类树	Kategórialista megjelenítése
+显示文字	Szöveg megjelenítése
+显示浏览器下载文件信息时立即开始下载	Azonnali letöltés, amíg a fájlinformációs ablak nyitva van
+显示详情 ≫	Részletek megjelenítése ≫
+普通任务限速	Normál letöltések sebességkorlátja
+普通文件代理	Proxy a normál fájlokhoz
+暂停	Szünet
+最多访问    %lld 页	Legfeljebb ennyi oldal: %lld
+最大连接数	Max. kapcsolat
+来源	Forrás
+查看	Nézet
+每	Minden
+每个任务的速度上限	Sebességkorlát letöltésenként
+每行一个 HTTP、HTTPS 或 FTP 链接	Soronként egy HTTP-, HTTPS- vagy FTP-link
+浏览…	Tallózás…
+浏览器接管前显示下载文件信息	Fájlinformációk megjelenítése a böngészőletöltés átvétele előtt
+添加	Hozzáadás
+添加 URL…	URL hozzáadása…
+添加分类	Kategória hozzáadása
+添加分类…	Kategória hozzáadása…
+清空	Ürítés
+点「稍后下载」时选择队列	Kérdezzen rá a sorra a „Letöltés később” gombnál
+状态	Állapot
+用户名	Felhasználónév
+留空使用默认网络。代理不用于视频合并和抓取器。	Az alapértelmezett hálózathoz hagyja üresen. A proxy nem érvényes a videóegyesítésre és a webhelyletöltőre.
+登录	Bejelentkezés
+监视剪贴板中的下载链接	Letöltési linkek figyelése a vágólapon
+目录	Mappa
+确定	OK
+确认前只写入临时目录。取消或稍后下载会丢弃临时内容。	A megerősítésig az adatok csak az ideiglenes mappába kerülnek. Megszakításkor vagy későbbi letöltésnél törlődnek.
+移除分类，保留文件	Kategória eltávolítása, fájlok megtartása
+移除队列，任务转入主队列	Sor eltávolítása, letöltések áthelyezése a fő sorba
+程序路径，例如 /usr/local/bin/clamscan	Program útvonala, pl. /usr/local/bin/clamscan
+稍后下载	Letöltés később
+站点抓取器…	Webhelyletöltő…
+继续	Folytatás
+继续下载	Letöltés folytatása
+续传时忽略文件修改时间变化	A módosítási idő változásának figyelmen kívül hagyása folytatáskor
+编辑分类…	Kategória szerkesztése…
+网页文件	Fájl weboldalról
+自动拆分剩余区间并复用 HTTP 连接	A hátralévő részek automatikus felosztása és a HTTP-kapcsolatok újrahasználata
+计划任务	Ütemező
+计划任务…	Ütemező…
+记住此分类的保存目录	A mappa megjegyzése ehhez a kategóriához
+账号登录（默认 HTTPS，仅匹配指定主机和端口。子域用 *.example.org，明文 FTP 需写 ftp://）	Webhely-bejelentkezések (alapból HTTPS, csak pontos gazdagép és port. Aldomainekhez *.example.org, sima FTP-hez ftp://)
+跟随链接深度    %lld	Linkek mélysége: %lld
+跟随限速器（%lld MiB/s）	A korlátozó szerint (%lld MiB/s)
+连接超时    %lld 秒	Kapcsolat időkorlátja: %lld s
+选择列	Oszlopok kiválasztása
+选项	Beállítások
+重新连接	Újra
+重试次数    %lld	Újrapróbálás: %lld
+队列名称	Sor neve
+队列完成后	A sor befejezésekor
+限速	Sebességkorlát
+限速器	Sebességkorlátozó
+隐藏详情 ≪	Részletek elrejtése ≪
+默认下载目录	Alapértelmezett letöltési mappa
+等待中	Várakozik
+已暂停	Szünetel
+连接中	Csatlakozás
+连接中…	Csatlakozás…
+下载中	Letöltés folyamatban
+已完成	Befejezve
+未完成	Befejezetlen
+确认	Megerősítés
+正在合并	Egyesítés
+正在合并 {}%	Egyesítés {}%
+正在检查	Ellenőrzés
+{} 连接	Kapcsolatok: {}
+检查程序报告异常（退出码 {}）	Az ellenőrző program hibát jelzett (kilépési kód: {})
+主下载队列	Fő sor
+约 {}	Körülbelül {}
+未知	Ismeretlen
+请先把 Mac Download Manager 移到「应用程序」文件夹	Először helyezze a Mac Download Managert az Alkalmazások mappába
+从那里打开后，才能连接浏览器扩展。	Onnan nyissa meg, hogy a böngészőbővítmény csatlakozhasson.
+需要登录，请在 Chrome 中继续	Bejelentkezés szükséges. Folytassa a Chrome-ban.
+无权访问，请检查登录状态	Hozzáférés megtagadva. Ellenőrizze, hogy be van-e jelentkezve.
+文件版本、区间或等待时间异常，请稍后重试	A fájlverzió, a tartomány vagy a várakozási idő érvénytelen. Próbálja újra később.
+磁盘空间不足，请清理后继续，已保留分段	Nincs elég lemezterület. Szabadítson fel helyet, majd folytassa. A letöltött részek megmaradnak.
+传输中断，已保留分段，请重试	Az átvitel megszakadt. A letöltött részek megmaradnak. Próbálja újra.
+分段不完整	Hiányos szegmensek
+浏览器文件大小不匹配	A fájlméret eltér a böngészőben láthatótól
+Mac Download Manager 项目.json	Mac Download Manager-projekt.json
+站点抓取器	Webhelyletöltő
+正在保存静态页面和资源…	Oldalak és erőforrások mentése…
+正在分析页面…	Oldalak elemzése…
+未能读取页面	Az oldal nem olvasható
+已检查 {} 页，找到 {} 个文件，跳过 {} 个异常页面	Ellenőrzött oldalak: {}. Talált fájlok: {}. Kihagyott oldalak: {}
+。已保存 {} 份离线资源，未保存 {} 份。	. Mentett offline erőforrások: {}. Nem mentett: {}.
+离线首页	Offline kezdőlap
+离线网站	Offline webhely
+没有可保存的 HTML 页面	Nincs menthető HTML-oldal
+请输入有效的 HTTP 或 HTTPS 起始页	Adjon meg érvényes HTTP- vagy HTTPS-kezdőoldalt
+常规	Általános
+文档	Dokumentumok
+压缩文件	Tömörített
+音乐	Zene
+程序	Programok
+视频	Videó
+文件类型	Fájltípusok
+连接	Kapcsolat
+保存至	Mentés ide
+代理	Proxy
+站点登录	Webhely-bejelentkezések
+显示	Megjelenítés
+最小化	Kis méretben
+不显示	Ne jelenjen meg
+授权下载需要 HTTPS	A hitelesített letöltéshez HTTPS szükséges
+网络错误	Hálózati hiba
+会话中断，已保存断点	A munkamenet megszakadt. A folyamat mentve.
+请在原网页重新发起此下载	Indítsa újra a letöltést az eredeti weboldalról
+登录已失效，请在 Chrome 重新登录后从 Mac Download Manager 扩展继续	A bejelentkezése lejárt. Jelentkezzen be újra a Chrome-ban, majd folytassa a Mac Download Manager bővítményből.
+无法读取会话文件，请登录后重新点击下载	A fájl nem olvasható. Jelentkezzen be, és kattintson újra a letöltésre.
+是（验证文件版本）	Igen (a fájlverzió ellenőrizve)
+是（FTP REST）	Igen (FTP REST)
+是	Igen
+否	Nem
+会话文件长度不一致	A fájl hossza nem egyezik
+视频页对 Mac Download Manager 返回跳转，请在网页播放后从浮窗选择画质	A videóoldal átirányította a Mac Download Managert. Játssza le a videót az oldalon, majd válasszon minőséget a videópanelen.
+视频地址已失效或被站点拒绝，请回到网页重新点击下载	A videólink lejárt, vagy a webhely elutasította. Térjen vissza az oldalra, és kattintson újra a letöltésre.
+站点限流，请稍后继续	A webhely korlátozza a kéréseket. Folytassa később.
+视频合并失败，请检查链接、访问权限或媒体格式	A videó nem egyesíthető. Ellenőrizze a linket, a hozzáférését vagy a médiaformátumot.
+FTP 文件长度不一致，已保留已下载部分	Az FTP-fájl hossza nem egyezik. A letöltött rész megmarad.
+拒绝访问，请检查授权	Hozzáférés megtagadva. Ellenőrizze a hitelesítést.
+服务器繁忙，请稍后继续	A szerver foglalt. Folytassa később.
+服务器返回了网页而不是文件，链接可能已过期或需要登录	A szerver a fájl helyett weboldalt küldött. A link lejárhatott, vagy bejelentkezést igényel.
+服务器分段响应异常，请重新开始	A szerver érvénytelen tartományválaszt küldött. Kezdje újra.
+文件长度异常	Váratlan fájlhossz
+合并长度错误	Az egyesített fájl hossza hibás
+无法写入下载安全标记	A letöltés biztonsági jelölése nem írható
+编辑分类	Kategória szerkesztése
+Mac Download Manager 下载列表.txt	Mac Download Manager-linkek.txt
+批量下载	Csoportos letöltés
+请输入有效的 HTTPS 域名或 ftp:// 地址，账号密码不能含控制字符	Adjon meg érvényes HTTPS-domaint vagy ftp:// címet. A felhasználónév és a jelszó nem tartalmazhat vezérlőkaraktert.
+钥匙串保存失败，站点设置未更改	Nem menthető a kulcskarikára. A webhely beállításai nem változtak.
+已接收 {}	Fogadva: {}
+已接收 {}，等待确认	Fogadva: {}, megerősítésre vár
+下载文件信息	Letöltendő fájl adatai
+正在获取…	Méret lekérése…
+{}（{} 字节）	{} ({} bájt)
+已达到下载限额，{} 自动继续	Elérte a letöltési korlátot. Automatikus folytatás: {}
+稍后	később
+无法读取系统代理设置	A rendszer proxybeállításai nem olvashatók
+已读取系统 HTTPS 代理	A rendszer HTTPS-proxyja betöltve
+已读取系统 HTTP 代理	A rendszer HTTP-proxyja betöltve
+已读取系统 SOCKS 代理	A rendszer SOCKS-proxyja betöltve
+系统未设置手动代理（自动配置脚本不支持），已清空	A rendszerben nincs kézi proxy beállítva (az automatikus szkriptek nem támogatottak). Törölve.
+无	Ne tegyen semmit
+队列“{}”已完成	A(z) „{}” sor befejeződött
+60 秒后将{}。	60 másodperc múlva: {}.
+立即执行	Végrehajtás most
+退出 Mac Download Manager	Kilépés a Mac Download Managerből
+关闭计算机	Számítógép kikapcsolása
+添加 URL	URL hozzáadása
+文件属性	Fájl tulajdonságai
+此链接已在下载列表中	Ez a link már szerepel a letöltési listában
+以编号文件名添加	Hozzáadás számozott néven
+显示已有文件	Meglévő fájl megjelenítése
+继续已有任务	Meglévő letöltés folytatása
+加入哪个下载队列？	Melyik letöltési sor?
+删除 {} 条下载记录？	Törli a kijelölt letöltési bejegyzéseket ({})?
+未完成的分片会一并移除。已保存的文件将保留。	A befejezetlen részek is törlődnek. A mentett fájlok megmaradnak.
+{}/秒	{}/s
+检测中	Ellenőrzés
+新建队列	Új sor
+告诉朋友	Ajánlás egy barátnak
+删除已完成	Befejezettek törlése
+站点抓取	Letöltő
+最后尝试日期	Utolsó próbálkozás
+添加日期	Hozzáadva
+全部下载	Összes letöltés
+队列	Sorok
+抓取项目	Letöltő
+打开 Mac Download Manager	A Mac Download Manager megnyitása
+欢迎使用 Mac Download Manager	Üdvözli a Mac Download Manager
+用户协议	Használati feltételek
+隐私政策	Adatvédelmi irányelvek
+第三方许可	Harmadik felek licencei
+复制诊断信息	Diagnosztika másolása
+版本 %@	Verzió: %@
+连接浏览器	Böngésző csatlakoztatása
+连接浏览器…	Böngésző csatlakoztatása…
+装上扩展后，在 Chrome 里点下载会交给 Mac Download Manager，网页视频上会出现下载按钮。只需要设置一次。	A bővítménnyel a Chrome-ban indított letöltések a Mac Download Managerbe kerülnek, a webes videókon pedig letöltésgomb jelenik meg. Csak egyszer kell beállítani.
+打开 Chrome，把地址 chrome://extensions 粘贴到地址栏并按回车。	Nyissa meg a Chrome-ot, illessze be a címsorba: chrome://extensions, majd nyomja meg a Return billentyűt.
+复制地址	Cím másolása
+打开 Chrome	Chrome megnyitása
+没有找到 Chrome，请先安装。	A Chrome nem található. Először telepítse.
+打开页面右上角的“开发者模式”，之后请保持打开。	Az oldal jobb felső részén kapcsolja be a „Fejlesztői mód” lehetőséget, és hagyja bekapcsolva.
+把访达里的 Mac Download Manager Extension 文件夹拖到这个页面上。	Húzza a Mac Download Manager Extension mappát a Finderből az oldalra.
+在访达中显示文件夹	Mappa megjelenítése a Finderben
+已连接，扩展版本 {}	Csatlakoztatva, bővítmény verziója: {}
+以前连接过，现在没有收到扩展的消息。请打开 Chrome，确认“开发者模式”仍开着，再等一分钟。	A bővítmény korábban csatlakozott, de most nem válaszol. Nyissa meg a Chrome-ot, ellenőrizze, hogy a fejlesztői mód be van-e kapcsolva, és várjon egy percet.
+正在等待扩展连接…	Várakozás a bővítményre…
+自动接管常见文件	Gyakori fájlok átvétele
+在网页播放器上显示视频下载面板	Letöltési panel megjelenítése a webes videókon
+选中多个链接时显示下载按钮	Letöltésgomb megjelenítése több kijelölt linknél
+视频面板迷你模式	Kis videópanel
+重置位置	Pozíció visszaállítása
+浏览器会话只用一个连接	Egy kapcsolat használata böngésző-munkamenetekhez
+自定义视频下载面板	Videópanel testreszabása
+显示的格式	Megjelenített formátumok
+留空显示全部	Üresen mindent megjelenít
+空格分隔，例如 mp4 webm hls dash。流媒体也支持 m3u8 和 mpd。	Szóközzel válassza el, pl. mp4 webm hls dash. Adatfolyamhoz m3u8 és mpd is megadható.
+隐藏小于	Normál videók elrejtése ez alatt
+KB 的普通视频	KB
+未知大小的文件仍显示。	Az ismeretlen méretű fájlok továbbra is megjelennek.
+位置	Pozíció
+右上角	Jobbra fent
+左上角	Balra fent
+保存并应用	Mentés és alkalmazás
+正在连接…	Csatlakozás…
+当前页面的视频	Videók ezen az oldalon
+请检查格式名称	Ellenőrizze a formátumneveket
+已保存	Mentve
+本机桥接正常 · 按 Option 点击可绕过接管	Csatlakoztatva a Mac Download Managerhez · Option-kattintás a linkre: letöltés Chrome-mal
+在此网站恢复视频面板	Videópanel ismételt megjelenítése ezen a webhelyen
+已恢复，刷新页面后生效	Visszaállítva. Töltse újra az oldalt.
+网页提供下载	Az oldal által kínált
+已发送至 Mac Download Manager	Elküldve a Mac Download Managernek
+链接已变化或发送失败，请重新打开面板	A link megváltozott, vagy a küldés sikertelen. Nyissa meg újra a panelt.
+媒体受保护，无法独立下载。	Ez a tartalom védett, nem tölthető le.
+独立下载	Külön letöltés
+无需播放。请在 Mac Download Manager 接收任务后关闭网页。	Nem kell lejátszani. Miután a Mac Download Manager megkapta a letöltést, bezárhatja az oldalt.
+请刷新视频页后重试。	Töltse újra a videó oldalát, és próbálja újra.
+查询独立下载画质	Elérhető minőségek keresése
+正在查询…	Ellenőrzés…
+{} 点击重试	{} Kattintson az újrapróbáláshoz.
+自动选择最高画质	Legjobb minőség
+发送至 Mac Download Manager	Küldés a Mac Download Managernek
+已发送	Elküldve
+发送失败，请重试	A küldés sikertelen. Próbálja újra.
+请刷新页面并播放视频，再打开此面板。	Töltse újra az oldalt, játssza le a videót, majd nyissa meg újra a panelt.
+向网站查询清晰度	Minőségek lekérdezése a webhelytől
+合并为 MP4	MP4-be egyesítve
+已复制	Másolva
+视频清晰度	Videóminőség
+发送失败，点击重试	A küldés sikertelen. Próbálja újra.
+浏览器	Böngésző
+由 Chrome 使用当前登录状态下载	Letöltés Chrome-mal a jelenlegi bejelentkezéssel
+未保存	Nincs mentve
+{} 未设置	{} nincs beállítva
+请在原网站重新登录 {}，然后继续。断点已保留。	Jelentkezzen be újra itt: {}, majd folytassa. A folyamat megmarad.
+已重新登录，继续下载	Bejelentkeztem, folytatás
+正在验证文件版本…	Fájlverzió ellenőrzése…
+请重新打开面板再试	Nyissa meg újra a panelt, és próbálja újra
+清晰度未知	Ismeretlen minőség
+站点要求登录或验证，Mac Download Manager 未获取可下载的画质。	A webhely bejelentkezést vagy ellenőrzést kér. Nem található letölthető minőség.
+视频页面发生跳转，链接可能失效或需要登录。	A videóoldal átirányított. A link lejárhatott, vagy bejelentkezést igényel.
+站点拒绝访问视频。	A webhely megtagadta a hozzáférést a videóhoz.
+请求过于频繁，请稍后重试。	Túl sok kérés. Próbálja újra később.
+下载引擎没有适配这个网页。	Ez az oldal nem támogatott.
+此视频受版权保护，Mac Download Manager 不会下载。	Ez a videó másolásvédett. A Mac Download Manager nem tölti le.
+画质查询超时，请稍后重试。	A minőségek ellenőrzése túllépte az időkorlátot. Próbálja újra később.
+未找到可合并的音视频格式。	Nem található egyesíthető hang- és videóformátum.
+未获取完整视频画质，请检查链接及站点访问权限。	A videóminőségek nem kérhetők le. Ellenőrizze a linket és a hozzáférését a webhelyhez.
+{} 60 帧	{} 60 fps
+{} 高码率	{} magas bitráta
+播放器视频流	A lejátszó videofolyama
+{} 流	{}-adatfolyam
+仅画面，刷新网页可取完整视频	Csak kép. A teljes videóhoz töltse újra az oldalt.
+时长 {}	Hossz: {}
+Mac Download Manager：下载此视频	Mac Download Manager: Videó letöltése
+下载此视频	Videó letöltése
+隐藏面板	Panel elrejtése
+已发送到 Mac Download Manager	Elküldve a Mac Download Managernek
+发送失败，请检查 Mac Download Manager	A küldés sikertelen. Ellenőrizze a Mac Download Managert.
+无法启动，请重试	Nem indítható. Próbálja újra.
+边播边存	Mentés lejátszás közben
+静音快进，存完自动停	Gyorsan, hang nélkül játszik le, mentés után leáll
+当前播放 {}	Most játszott: {}
+正在检查播放器来源…	Lejátszó ellenőrzése…
+无需保持播放	nem kell tovább lejátszani
+正在检查可选画质…	Minőségek ellenőrzése…
+视频已切换，请重新选择	A videó megváltozott. Válasszon újra.
+完整视频	Teljes videó
+可能只有画面或声音	Lehet, hogy csak kép vagy hang
+正在向网站查询清晰度…	Minőségek lekérdezése a webhelytől folyamatban…
+网页上的主视频和正在播放的不是同一段，可能在播广告。	Nem az oldal fő videója játszódik le. Lehet, hogy hirdetés megy.
+Mac Download Manager 检测不到完整文件或可用画质清单。	A Mac Download Manager nem talált teljes fájlt vagy minőséglistát.
+重新查询画质	Minőségek újbóli ellenőrzése
+当前格式或大小设置已过滤所有来源。	A formátum- vagy méretbeállítások minden forrást elrejtenek.
+没有检测到可下载的视频地址。请先播放视频，或刷新页面后重试。	Nem található letölthető videó. Először játssza le a videót, vagy töltse újra az oldalt, és próbálja újra.
+查询更多清晰度	További minőségek keresése
+向网站查询	Webhely megkérdezése
+不含 Cookie 和链接	Cookie-k és linkek nélkül
+复制失败	A másolás sikertelen
+已保存 {}	Mentve: {}
+还缺 {} 到 {}，稍后会自动回到这一段补上。	Hiányzik: {} – {}. A Mac Download Manager automatikusan visszatér ehhez a részhez.
+正在快进取数据，请不要关闭或刷新页面。	Videó lekérése. Ne zárja be és ne töltse újra az oldalt.
+停止保存	Mentés leállítása
+不保留已保存的部分	Az eddig mentett rész elvész
+边播边存 {}	Mentés: {}
+退出全屏	Kilépés a teljes képernyőből
+全屏播放	Teljes képernyő
+不可用时铺满网页	Ha nem érhető el, kitölti az oldalt
+恢复完整面板	Teljes panel használata
+使用迷你面板	Kis panel használata
+所有网站	Minden webhely
+隐藏此面板	Panel elrejtése most
+仅本页	Csak ezen az oldalon
+在此网站不再显示	Soha ne jelenjen meg ezen a webhelyen
+用 Mac Download Manager 下载所选的 {} 个链接	Kijelölt linkek letöltése Mac Download Managerrel ({})
+视频受版权保护，已停止且未保存	A videó másolásvédett. Leállítva, semmi sem lett mentve.
+视频超过 2 GB，已停止	A videó nagyobb 2 GB-nál. Leállítva.
+页面已切换到别的视频，已停止	Az oldal másik videóra váltott. Leállítva.
+已停止	Leállítva
+保存失败，请重试	A mentés sikertelen. Próbálja újra.
+正在发送到 Mac Download Manager	Küldés a Mac Download Managernek folyamatban
+已发送，请在 Mac Download Manager 确认保存	Elküldve. Erősítse meg a letöltést a Mac Download Managerben.
+@name	Mac Download Manager · Letöltések és videó
+@description	Átveszi a gyakori fájlok letöltését, megkeresi az aktuális oldal videóit, és elküldi őket a Macen futó Mac Download Manager alkalmazásnak.
+@force	A következő letöltés küldése a Mac Download Managernek (15 másodperc)
+@bypass	A következő letöltést a Chrome kezelje (15 másodperc)
+@menuLink	Letöltés Mac Download Managerrel
+@menuSingle	Letöltés Mac Download Managerrel egyetlen kéréssel (egyszer használható linkek)
+@menuSelected	Kijelölt linkek letöltése Mac Download Managerrel
+@menuAll	Összes link letöltése Mac Download Managerrel
+macOS 下载管理器，免费，仅限非商业用途。	Letöltéskezelő macOS-re. Ingyenes, csak nem kereskedelmi használatra.
+查看新版本	Új verziók keresése
+反馈问题	Hiba bejelentése
+我已阅读并同意用户协议和隐私政策	Elolvastam és elfogadom a feltételeket és az adatvédelmi irányelveket
+同意并继续	Elfogadás és folytatás
+不同意并退出	Elutasítás és kilépés
+分段取数据失败，改为单段重试	A részenkénti lekérés sikertelen. Újrapróbálás egyben.
+找不到 Mac Download Manager 应用，请重新安装	A Mac Download Manager alkalmazás nem található. Telepítse újra.
+没有连上 Mac Download Manager，请先打开一次 Mac Download Manager 应用	Nincs kapcsolat a Mac Download Managerrel. Nyissa meg egyszer a Mac Download Manager alkalmazást.
+没有连上 Mac Download Manager，请先打开一次 Mac Download Manager 应用。	Nincs kapcsolat a Mac Download Managerrel. Nyissa meg egyszer a Mac Download Manager alkalmazást.
+分段快取	Gyors, részenként
+小播放器数量：{} 个	Kis lejátszók: {}
+点此更改	Kattintson a módosításhoz
+在页面左下角分段取，存完在 Mac Download Manager 确认。	Kis lejátszókban töltődik a bal alsó sarokban. A végén erősítse meg a Mac Download Managerben.
+YouTube 要求登录，独立下载不可用。请用上面的「边播边存」。	A YouTube bejelentkezést kér, ezért a külön letöltés nem érhető el. Használja a fenti „Mentés lejátszás közben” lehetőséget.
+{} 个	{}
+✓ {} 个	✓ {}
+默认	Alapértelmezett
+网速够时，开得越多通常越快，但更占内存和网速。如果画质下降、反复重取，请调少。短视频会自动少开。	Gyors kapcsolatnál több lejátszó általában gyorsabb, de több memóriát és sávszélességet használ. Csökkentse, ha romlik a minőség vagy ismétlődik a lekérés. A rövid videók automatikusan kevesebbet használnak.
+等待广告结束	várakozás a hirdetés végére
+Mac Download Manager 连接已断开，请检查下载列表后重试	Megszakadt a kapcsolat a Mac Download Managerrel. Ellenőrizze a letöltési listát, és próbálja újra.
+已结束传输，请在 Mac Download Manager 查看结果	Az átvitel kész. Az eredmény a Mac Download Managerben látható.
+选择语言	Nyelv kiválasztása
+退出并重新打开 Mac Download Manager 后生效	A Mac Download Manager bezárása és újbóli megnyitása után lép életbe
+核对文件…	Fájl ellenőrzése…
+粘贴网站给出的 MD5、SHA-1、SHA-256 或 SHA-512 校验值	Illessze be a webhelyen megadott MD5-, SHA-1-, SHA-256- vagy SHA-512-értéket
+文件与校验值一致	A fájl egyezik
+文件与校验值不一致，请重新下载	A fájl nem egyezik. Töltse le újra.
+校验值格式不对	Ez nem érvényes ellenőrző összeg
+解压	Kicsomagolás
+解压失败，文件可能已损坏或有密码	Nem sikerült kicsomagolni. Az archívum sérült vagy jelszóval védett lehet.
+另存为音频（M4A）	Mentés hangként (M4A)
+没有可保存的声音	Nincs menthető hang
+下载完成后自动解压	Archívumok kicsomagolása a letöltés végén
+导入播放列表…	Lejátszási lista importálása…
+粘贴播放列表网址	Illessze be a lejátszási lista címét
+没有找到可导入的视频	Nem található importálható videó
+下载字幕	Feliratok letöltése
+没有找到字幕	Nem található felirat
+正在处理…	Feldolgozás…
+BT 下载	BitTorrent-letöltés
+打开种子文件…	Torrentfájl megnyitása…
+正在获取种子信息	Torrentadatok lekérése
+无法读取种子文件	A torrentfájl nem olvasható
+下载时会向其他用户上传已下载的部分，对方能看到你的 IP 地址。BT 不使用代理。	Letöltés közben a Mac Download Manager a már letöltött részeket feltölti másoknak, akik láthatják az Ön IP-címét. A BitTorrent nem használja a proxyt.
+BT 上传上限	BitTorrent feltöltési korlát
+暂时没有人提供此文件，已保留进度，请稍后再试	Most senki sem osztja meg ezt a fájlt. Az eddigi letöltés megmaradt. Próbálja újra később.
+BT 下载失败，请稍后再试	A BitTorrent-letöltés nem sikerült. Próbálja újra később.
+其他地址	További címek
+可不填。同一文件的其他下载地址，用空格分隔	Nem kötelező. Ugyanannak a fájlnak más hivatkozásai, szóközzel elválasztva
+更换下载地址…	Letöltési cím módosítása…
+列表里有一个未完成的同名文件，要用新地址接着下载吗？	Van egy azonos nevű befejezetlen letöltés. Folytatja az új címmel?
+Mac Download Manager 会先核对内容，一致才接着下载。	A Mac Download Manager először ellenőrzi a tartalmat, és csak egyezés esetén folytatja.
+接着下载	A korábbi letöltés folytatása
+作为新任务添加	Hozzáadás új letöltésként
+这个地址的文件与已下载的部分不一致，原来的进度已保留	Az ezen a címen lévő fájl nem egyezik a már letöltött résszel. Az eddigi letöltés megmaradt.
+新地址不支持续传，原来的进度已保留	Az új cím nem támogatja a folytatást. Az eddigi letöltés megmaradt.
+正在核对	Ellenőrzés
+使用中	Használatban
+已停用	Nincs használatban
+外观	Megjelenés
+跟随系统	Rendszer szerint
+浅色	Világos
+深色	Sötét
+正在录制直播	Élő közvetítés felvétele
+停止录制并保存	Felvétel leállítása és mentése
+网站规则	Webhelyszabályok
+网站规则…	Webhelyszabályok…
+分时段限速	Időzített sebességkorlát
+分时段限速…	Időzített sebességkorlát…
+手机和命令行	Telefon és parancssor
+手机和命令行…	Telefon és parancssor…
+从链接选择文件	Fájlok kiválasztása hivatkozásból
+从链接选择文件…	Fájlok kiválasztása hivatkozásból…
+插件	Bővítmények
+插件…	Bővítmények…
+悬浮小窗	Lebegő ejtőablak
+预览已下载的部分	A letöltött rész előnézete
+正在做种	Megosztás folyamatban
+停止做种	Megosztás leállítása
+先下载开头和结尾，方便预览	Előbb az eleje és a vége töltődjön le az előnézethez
+BT 下载完成后做种	Megosztás a torrent befejezése után
+不做种	Nincs megosztás
+到分享率 %@	%@ arányig
+每天更新公共 Tracker 列表	A nyilvános trackerlista napi frissítése
+请在 Mac 上重新扫描二维码	Olvasd be újra a QR-kódot a Macen
+允许用手机控制 Mac Download Manager	A Mac Download Manager vezérlése telefonról
+手机和 Mac 连同一个 Wi-Fi，扫码后可以查看、添加、暂停和继续下载。同一网络里的人可能看到文件名，请只在信任的网络使用。	Csatlakoztasd a telefont ugyanahhoz a Wi-Fi-hez, és olvasd be a kódot a letöltések megtekintéséhez, hozzáadásához, szüneteltetéséhez és folytatásához. Mások a hálózaton láthatják a fájlneveket, ezért csak megbízható hálózaton használd.
+取消所有手机的权限	Minden telefon hozzáférésének visszavonása
+用手机相机扫描二维码	Olvasd be a telefon kamerájával
+请先连接 Wi-Fi	Előbb csatlakozz Wi-Fi-hez
+允许命令行和 AI 助手控制 Mac Download Manager	A Mac Download Manager vezérlése parancssorból és MI-asszisztensekkel
+只对这台 Mac 上的程序开放，可以查看、添加、暂停和继续下载，不能删除。	Csak az ezen a Macen futó programoknak. Megtekinthetik, hozzáadhatják, szüneteltethetik és folytathatják a letöltéseket, de nem törölhetik őket.
+对这些网站和它们的子域名，使用单独的连接数、限速和保存目录。	Külön kapcsolatszám, sebességkorlát és mappa ezekhez a webhelyekhez és aldomainjeikhez.
+域名，例如 example.org	Domain, például example.org
+每天在这个时段限速	Sebesség korlátozása minden nap ebben az időszakban
+把链接拖到这里下载	Húzz ide egy hivatkozást a letöltéshez
+下载时不让 Mac 自动睡眠	A Mac ébren tartása letöltés közben
+下载完成或失败时发系统通知	Értesítés, ha egy letöltés elkészül vagy meghiúsul
+登录 Mac 时自动打开 Mac Download Manager	A Mac Download Manager megnyitása bejelentkezéskor
+没有找到文件，请检查链接	Nem található fájl. Ellenőrizd a hivatkozást.
+服务器的身份与上次不同，已停止连接	A kiszolgáló azonossága megváltozott a legutóbbi óta. A kapcsolat megszakítva.
+连接失败，请稍后再试	A kapcsolódás nem sikerült. Próbáld újra később.
+这不是有效的 Mac Download Manager 插件	Ez nem érvényes Mac Download Manager-bővítmény
+只添加你信任的插件。它可以访问以下网站：	Csak megbízható bővítményt adj hozzá. Ez a következőkhöz fér hozzá:
+要添加插件“%@”吗？	Hozzáadod a(z) „%@” bővítményt?
+支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV 和 SFTP 文件夹。	A GitHub, a Hugging Face, az Internet Archive, a Dropbox, a Google Drive és a pixeldrain nyilvános hivatkozásaival, valamint WebDAV- és SFTP-mappákkal működik.
+插件让 Mac Download Manager 支持更多网站。它们不能读写你的文件，只能访问自己声明的网站。	A bővítmények további webhelyek támogatását adják hozzá. Nem olvashatják és nem módosíthatják a fájljaidat, és csak a megadott webhelyekhez férnek hozzá.
+添加插件…	Bővítmény hozzáadása…
+截取片段…	Részlet kivágása…
+去掉标记的广告片段	Megjelölt szponzorált részek eltávolítása
+只下载片段	Csak egy részlet letöltése
+音轨语言	Hang nyelve
+写入封面和章节	Borító és fejezetek hozzáadása
+无法截取，请检查时间	A részlet kivágása nem sikerült. Ellenőrizd az időpontokat.
+这个视频没有标记的广告片段	Ebben a videóban nincsenek megjelölt szponzorált részek
+时间写成 1:30 这样，留空表示从头或到尾。原视频会保留，起点会对齐到前面最近的关键画面。	Az időt 1:30 formában írd be, vagy hagyd üresen a mezőt a videó elejéhez vagy végéhez. Az eredeti videó megmarad, a részlet pedig a legközelebbi korábbi kulcskockánál kezdődik.
+@menuMedia	Az oldal képeinek és videóinak letöltése a Mac Download Managerrel
+复制	Másolás
+显示文件	Fájlok megjelenítése
+另存为音频（MP3）	Mentés hangként (MP3)
+订阅…	Feliratkozások…
+订阅	Feliratkozások
+自动命名…	Automatikus elnevezés…
+自动命名	Automatikus elnevezés
+下载统计…	Letöltési statisztika…
+下载统计	Letöltési statisztika
+重复文件…	Ismétlődő fájlok…
+重复文件	Ismétlődő fájlok
+压缩包密码…	Archívumjelszavak…
+自动生成字幕…	Feliratok készítése…
+网络中断或睡眠后自动继续下载	Letöltések folytatása hálózatkiesés vagy alvás után
+网络中断，恢复后自动继续	Megszakadt a hálózat. Automatikusan folytatódik.
+播客、RSS、视频频道或播放列表有新内容时，自动加入当前队列。每小时检查一次，Mac Download Manager 需要开着。	A podcastok, RSS, videócsatornák és lejátszási listák újdonságai az aktuális sorba kerülnek. Óránkénti ellenőrzés, amíg a Mac Download Manager nyitva van.
+标题要包含的词，用空格分隔；前面加 - 表示不要	Szavak, amelyeknek szerepelniük kell a címben. Kizáráshoz tegyen - jelet a szó elé.
+先下载已有的	Letöltendő meglévő elemek
+不下载	Nincs
+没有找到可下载的内容	Nem található letölthető tartalom
+今天	Ma
+最近 30 天	Utolsó 30 nap
+总计	Összesen
+只统计下载完成的文件，数据只存在这台 Mac 上。	Csak a befejezett letöltéseket számolja. Az adatok ezen a Macen maradnak.
+在下载过文件的文件夹里查找内容完全相同的文件，不含子文件夹。勾选的会移到废纸篓。	Azonos fájlokat keres a letöltési mappákban, almappák nélkül. A bejelöltek a Kukába kerülnek.
+没有重复的文件	Nincs ismétlődő fájl
+移到废纸篓	Áthelyezés a Kukába
+内容与已有文件相同	Megegyezik egy meglévő fájllal
+每行一个，解压时依次尝试。只支持带密码的 ZIP。	Soronként egy, sorban próbálja őket. Csak jelszóval védett ZIP-fájlokhoz.
+解压需要密码	A kicsomagoláshoz jelszó szükséges
+这种加密方式的压缩包不支持	Az ilyen titkosított archívum nem támogatott
+自动给新下载命名和归类	Új letöltések automatikus elnevezése és rendezése
+子文件夹	Almappa
+name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分层，留空表示不分。	name az eredeti név, site a webhely, type a kategória. Az almappákat / választja el, vagy hagyja üresen.
+不和迅雷等只下载不上传的客户端连接	A csak letöltő, meg nem osztó kliensek (pl. Xunlei) elutasítása
+自动生成字幕需要 macOS 26 或更高版本	A feliratkészítéshez macOS 26 vagy újabb szükséges
+没有识别到说话声	Nem ismerhető fel beszéd
+选择视频里说的语言。识别在这台 Mac 上进行，声音不会上传。第一次使用一种语言时，macOS 会从 Apple 下载语音模型。	Válassza ki a beszélt nyelvet. A felismerés ezen a Macen fut, a hang nem kerül feltöltésre. Első alkalommal a macOS letölti a beszédmodellt az Apple-től.
+允许支持 aria2 的脚本和扩展添加下载	Az aria2-höz készült szkriptek és bővítmények adhassanak hozzá letöltést
+6800 端口被占用，请先退出 aria2 再重新打开这个开关	A 6800-as port foglalt. Lépjen ki az aria2-ből, majd kapcsolja be újra.
+最高	Legjobb
+清晰度	Minőség
+只要声音（M4A）	Csak hang (M4A)
+只要声音（MP3）	Csak hang (MP3)
+点击视频面板时	A videópanelre kattintáskor
+每次选择清晰度	Minőség választása minden alkalommal
+直接下载最高清晰度	Azonnali letöltés a legjobb minőségben
+保存为	Mentés másként
+备份设置…	Beállítások mentése…
+恢复设置…	Beállítások visszaállítása…
+有编号的可以写成 [001-100] 或 [a-z]，一次最多 1000 个	A számozott linkeket így írja: [001-100] vagy [a-z]. Egyszerre legfeljebb 1000.
+有新版本	Új verzió érhető el:
+每天检查一次新版本	Új verziók keresése naponta egyszer
+下载完成后运行快捷指令	Parancs futtatása minden letöltés után
+压缩后没有变小，原文件已保留	Az eredmény nem lett kisebb. Az eredeti megmaradt.
+转换失败，原文件已保留	Az átalakítás nem sikerült. Az eredeti megmaradt.
+只支持 MP4、MOV 和 MKV 视频	Csak MP4-, MOV- és MKV-videók támogatottak
+转换	Átalakítás
+压缩视频（HEVC）	Videó tömörítése (HEVC)
+压缩为 720p（HEVC）	Tömörítés 720p-re (HEVC)
+做成 GIF…	GIF készítése…
+把字幕放进视频	Feliratok hozzáadása a videofájlhoz
+时间写成 1:30 这样。留空表示从头开始，长 10 秒。最长 30 秒，原视频会保留。	Az időt így írja: 1:30. Üresen hagyva az első 10 másodperc. Legfeljebb 30 másodperc. Az eredeti megmarad.
+这不是 Mac Download Manager 的设置备份	Ez nem Mac Download Manager-beállítások mentése
+现有设置会被替换，下载任务和密码不变。	A jelenlegi beállítások lecserélődnek. A letöltések és jelszavak nem változnak.
+设置已恢复	Beállítások visszaállítva

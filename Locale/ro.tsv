@@ -1,0 +1,631 @@
+1. 设置起始页	1. Setați pagina de pornire
+2. 选择保存位置	2. Alegeți locul de salvare
+3. 设置页面和文件过滤器	3. Setați filtrele de pagini și fișiere
+4. 选择要下载的文件	4. Selectați fișierele de descărcat
+Chrome 自动接管的扩展名（空格分隔）	Tipuri de fișiere preluate din Chrome (separate prin spații)
+Mac Download Manager	Mac Download Manager
+Mac Download Manager 是一款适用于 macOS 的下载管理器，支持多连接下载、断点续传、视频合并和站点抓取。	Mac Download Manager este un manager de descărcări pentru macOS cu conexiuni multiple, reluare, îmbinare video și captură de site-uri.
+FTP 使用被动模式（PASV）	Folosește modul pasiv (PASV) pentru FTP
+http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
+上一步	Înapoi
+下一步	Înainte
+下载	Descărcări
+下载失败	Descărcarea a eșuat
+下载完成	Descărcare finalizată
+下载状态	Starea descărcării
+下载队列	Coadă de descărcare
+下载限额	Limită de descărcare
+下载顺序（上方先开始）	Ordinea descărcării (de sus în jos)
+不再显示此对话框	Nu mai afișa acest dialog
+不接管以下网站及子域名	Nu prelua descărcări de pe aceste site-uri și subdomeniile lor
+不限速	Fără limită
+临时文件目录（仅对之后新建的普通任务生效）	Dosar temporar (doar pentru descărcări obișnuite noi)
+仅 HTTPS 普通文件，Basic 授权仅用于此任务，退出后清除。	Doar fișiere HTTPS obișnuite. Autorizarea Basic se folosește numai pentru această descărcare și se șterge la ieșire.
+仅作用于扩展支持的常用类型，浏览器安全检查保持启用。	Se aplică doar tipurilor obișnuite acceptate de extensie. Verificările de siguranță ale browserului rămân active.
+仅使用单连接的域名，空格分隔	Domenii limitate la o conexiune, separate prin spații
+仅在服务器没有 ETag 时生效。文件内容变化但长度不变时可能拼接出错误文件，默认关闭。	Se aplică doar când serverul nu trimite ETag. Dacă un fișier se schimbă, dar își păstrează lungimea, rezultatul poate fi deteriorat. Dezactivat implicit.
+仅检查起始页同源的公开链接，遵守 robots.txt。项目设置会保存在本机。	Verifică doar linkurile publice de pe același site ca pagina de pornire și respectă robots.txt. Setările proiectului se salvează pe acest Mac.
+从文本导入链接…	Importă linkuri din text…
+从队列移除	Elimină din coadă
+以下站点通过浏览器登录会话接入 Mac Download Manager	Site-uri care folosesc autentificarea din browser cu Mac Download Manager
+任务	Sarcini
+优先下载	Descarcă primul
+优先使用各分类记住的目录	Preferă dosarul memorat pentru fiecare categorie
+传输速度	Viteză
+使用小图标工具栏	Pictograme mici în bara de instrumente
+使用授权	Folosește autorizarea
+使用系统代理设置	Folosește setările proxy ale sistemului
+使用说明	Ghid de utilizare
+例如 example.org example.net	Exemplu: example.org example.net
+例如 example.org 包括其子域名。请先在 Chrome 登录。Mac Download Manager 只接收文件内容，不保存浏览器的登录凭据。	De exemplu, example.org include și subdomeniile. Autentificați-vă mai întâi în Chrome. Mac Download Manager primește doar conținutul fișierului și nu păstrează datele de autentificare din browser.
+保存到	Salvează în
+保存项目…	Salvează proiectul…
+保留站点目录结构	Păstrează structura de dosare a site-ului
+停止	Oprește
+停止下载	Oprește descărcarea
+停止时间	Ora de oprire
+停止队列	Oprește coada
+全选	Selectează tot
+全部停止	Oprește tot
+共 %lld 个文件	Fișiere: %lld
+关于 Mac Download Manager	Despre Mac Download Manager
+关闭	Închide
+分段视频没有固定大小，总大小按已下载的分段估算	Videoclipurile segmentate nu au o dimensiune fixă. Totalul este estimat din segmentele descărcate până acum.
+分段进度    %lld 个分片    最多 %lld 个连接	Segmente: %lld    Conexiuni max.: %lld
+分类	Categorie
+分类名称	Numele categoriei
+删除	Șterge
+刷新	Reîmprospătează
+剩余时间	Timp rămas
+加入队列	Adaugă în coadă
+动态分段    活动连接 %lld    已拆分 %lld 次    重试 %lld 次    平均 %@/秒	Segmente dinamice    Active: %lld    Divizări: %lld    Reîncercări: %lld    Medie: %@/s
+参数	Argumente
+取消	Anulează
+另存为	Salvează ca
+只把以下网站的文件放入此分类（空格分隔，留空表示所有网站）	Doar fișiere de pe aceste site-uri (separate prin spații, gol pentru toate)
+合并 HLS / DASH 视频为 MP4	Îmbină video HLS / DASH în MP4
+同时下载    %lld 个文件	Fișiere descărcate simultan: %lld
+同时下载的文件数    %lld	Fișiere descărcate simultan: %lld
+同时下载视频分片数    %lld	Segmente video descărcate simultan: %lld
+在指定时间停止队列	Oprește coada la o oră stabilită
+在指定时间开始所选队列	Pornește coada selectată la o oră stabilită
+在队列中上移	Mută mai sus în coadă
+在队列中下移	Mută mai jos în coadă
+地址	Adresă
+地址无效，请勿在代理地址中填写密码。	Adresă nevalidă. Nu scrieți parola în adresa proxy.
+地址，如 example.org/files	Adresă, de ex. example.org/files
+域名，用空格分隔	Domenii, separate prin spații
+复制介绍	Copiază textul
+复制链接	Copiază linkul
+大小	Dimensiune
+完成	Gata
+完成后保留下载完成窗口	Afișează o fereastră la finalizarea descărcării
+完成后检查文件	Verifică fișierele finalizate cu
+密码	Parolă
+导出链接…	Exportă linkurile…
+小时最多	ore, cel mult
+属性	Proprietăți
+工具栏	Bară de instrumente
+已下载	Descărcat
+已选 %lld 项	Selectate: %lld
+已选择 %lld 个	Selectate: %lld
+已选择本次授权。如需视频合并，请取消并重新添加无授权链接。	Autorizarea este activă pentru această descărcare. Pentru a îmbina un videoclip, anulați și adăugați din nou linkul fără autorizare.
+帮助	Ajutor
+应用需保持打开。只安排标为 Q 的任务。失败的文件每 30 秒移到队尾重试，最多 5 次。	Lăsați aplicația deschisă. Se programează doar descărcările marcate cu Q. Fișierele eșuate trec la finalul cozii la fiecare 30 de secunde și se reîncearcă de până la 5 ori.
+开启限速器	Activează limitatorul de viteză
+开始下载	Pornește descărcarea
+开始下载时的进度窗口	Fereastra de progres la începutul descărcării
+开始抓取	Pornește captura
+开始抓取会直接在所选目录创建独立文件夹，保存页面、图片和样式，重写站内链接。其他文件仍需从结果中选择。	Captura creează un dosar separat în locul ales, salvează pagini, imagini și stiluri și rescrie linkurile interne. Celelalte fișiere trebuie alese din rezultate.
+开始时间	Ora de pornire
+开始队列	Pornește coada
+恢复系统下载目录	Folosește dosarul Descărcări al sistemului
+恢复默认	Restabilește valorile implicite
+恢复默认布局	Restabilește aspectul implicit
+恢复默认设置	Restabilește setările implicite
+手动添加的下载使用的 User-Agent（留空为默认）	User-Agent pentru descărcările adăugate manual (gol pentru cel implicit)
+打开	Deschide
+打开分类目录	Deschide dosarul categoriei
+打开文件夹	Deschide dosarul
+打开方式…	Deschide cu…
+打开离线首页	Deschide pagina principală offline
+打开项目…	Deschide proiect…
+扩展名，以空格分隔	Extensii de fișiere, separate prin spații
+扩展名，用空格分隔	Extensii de fișiere, separate prin spații
+批量下载…	Descărcare multiplă…
+抓取时另存离线网站	Salvează și o copie offline a site-ului
+排除含有以下文字的地址	Exclude adresele care conțin acest text
+描述	Descriere
+搜索文件名	Caută nume de fișiere
+播放提示音	Redă sunete
+改用 Chrome 下载	Descarcă cu Chrome
+文件	Fișier
+文件名	Nume fișier
+文件大小	Dimensiune fișier
+断点续传	Permite reluarea
+新建抓取项目…	Proiect de captură nou…
+新建队列…	Coadă nouă…
+显示下载进度	Afișează progresul descărcării
+显示分类	Afișează categoriile
+显示分类树	Afișează lista de categorii
+显示文字	Afișează textul
+显示浏览器下载文件信息时立即开始下载	Începe descărcarea imediat, cât timp fereastra cu informații este deschisă
+显示详情 ≫	Arată detaliile ≫
+普通任务限速	Limită de viteză pentru descărcări obișnuite
+普通文件代理	Proxy pentru fișiere obișnuite
+暂停	Pauză
+最多访问    %lld 页	Pagini de vizitat, cel mult: %lld
+最大连接数	Conexiuni max.
+来源	Sursă
+查看	Vizualizare
+每	La fiecare
+每个任务的速度上限	Limită de viteză per descărcare
+每行一个 HTTP、HTTPS 或 FTP 链接	Un link HTTP, HTTPS sau FTP pe rând
+浏览…	Răsfoiește…
+浏览器接管前显示下载文件信息	Afișează informațiile fișierului înainte de a prelua o descărcare din browser
+添加	Adaugă
+添加 URL…	Adaugă URL…
+添加分类	Adaugă categorie
+添加分类…	Adaugă categorie…
+清空	Golește
+点「稍后下载」时选择队列	Întreabă despre coadă când apăs „Descarcă mai târziu”
+状态	Stare
+用户名	Nume de utilizator
+留空使用默认网络。代理不用于视频合并和抓取器。	Lăsați gol pentru rețeaua implicită. Proxy-ul nu se folosește la îmbinarea video sau la captura de site-uri.
+登录	Autentificare
+监视剪贴板中的下载链接	Urmărește linkurile de descărcare din clipboard
+目录	Dosar
+确定	OK
+确认前只写入临时目录。取消或稍后下载会丢弃临时内容。	Până confirmați, datele rămân doar în dosarul temporar. Anularea sau amânarea le elimină.
+移除分类，保留文件	Elimină categoria, păstrează fișierele
+移除队列，任务转入主队列	Elimină coada și mută descărcările în coada principală
+程序路径，例如 /usr/local/bin/clamscan	Calea programului, de ex. /usr/local/bin/clamscan
+稍后下载	Descarcă mai târziu
+站点抓取器…	Captură de site-uri…
+继续	Reia
+继续下载	Reia descărcarea
+续传时忽略文件修改时间变化	Ignoră schimbarea datei de modificare la reluare
+编辑分类…	Editează categoria…
+网页文件	Fișier de pe pagina web
+自动拆分剩余区间并复用 HTTP 连接	Împarte automat părțile rămase și refolosește conexiunile HTTP
+计划任务	Planificator
+计划任务…	Planificator…
+记住此分类的保存目录	Memorează acest dosar pentru categorie
+账号登录（默认 HTTPS，仅匹配指定主机和端口。子域用 *.example.org，明文 FTP 需写 ftp://）	Autentificări pe site-uri (HTTPS implicit, doar gazda și portul exacte. Folosiți *.example.org pentru subdomenii și ftp:// pentru FTP simplu)
+跟随链接深度    %lld	Adâncimea linkurilor: %lld
+跟随限速器（%lld MiB/s）	Conform limitatorului (%lld MiB/s)
+连接超时    %lld 秒	Timp limită de conectare: %lld s
+选择列	Alege coloanele
+选项	Opțiuni
+重新连接	Reîncearcă
+重试次数    %lld	Reîncercări: %lld
+队列名称	Numele cozii
+队列完成后	La terminarea cozii
+限速	Limită de viteză
+限速器	Limitator de viteză
+隐藏详情 ≪	Ascunde detaliile ≪
+默认下载目录	Dosarul implicit de descărcare
+等待中	În așteptare
+已暂停	În pauză
+连接中	Se conectează
+连接中…	Se conectează…
+下载中	Se descarcă
+已完成	Finalizat
+未完成	Nefinalizat
+确认	Confirmă
+正在合并	Se îmbină
+正在合并 {}%	Se îmbină {}%
+正在检查	Se verifică
+{} 连接	Conexiuni: {}
+检查程序报告异常（退出码 {}）	Programul de verificare a raportat o problemă (cod de ieșire {})
+主下载队列	Coada principală
+约 {}	Aproximativ {}
+未知	Necunoscut
+请先把 Mac Download Manager 移到「应用程序」文件夹	Mutați mai întâi Mac Download Manager în dosarul Aplicații
+从那里打开后，才能连接浏览器扩展。	Deschideți-l de acolo, ca extensia browserului să se poată conecta.
+需要登录，请在 Chrome 中继续	Este necesară autentificarea. Continuați în Chrome.
+无权访问，请检查登录状态	Acces refuzat. Verificați dacă sunteți autentificat.
+文件版本、区间或等待时间异常，请稍后重试	Versiunea fișierului, intervalul sau timpul de așteptare nu este valid. Reîncercați mai târziu.
+磁盘空间不足，请清理后继续，已保留分段	Spațiu insuficient pe disc. Eliberați spațiu și reluați. Părțile descărcate se păstrează.
+传输中断，已保留分段，请重试	Transferul s-a întrerupt. Părțile descărcate se păstrează. Reîncercați.
+分段不完整	Segmente incomplete
+浏览器文件大小不匹配	Dimensiunea fișierului nu corespunde cu cea din browser
+Mac Download Manager 项目.json	Proiect Mac Download Manager.json
+站点抓取器	Captură de site-uri
+正在保存静态页面和资源…	Se salvează paginile și resursele…
+正在分析页面…	Se analizează paginile…
+未能读取页面	Pagina nu a putut fi citită
+已检查 {} 页，找到 {} 个文件，跳过 {} 个异常页面	Pagini verificate: {}. Fișiere găsite: {}. Pagini omise: {}
+。已保存 {} 份离线资源，未保存 {} 份。	. Resurse offline salvate: {}. Nesalvate: {}.
+离线首页	Pagina principală offline
+离线网站	Site offline
+没有可保存的 HTML 页面	Nu există pagini HTML de salvat
+请输入有效的 HTTP 或 HTTPS 起始页	Introduceți o pagină de pornire HTTP sau HTTPS validă
+常规	General
+文档	Documente
+压缩文件	Arhive
+音乐	Muzică
+程序	Programe
+视频	Video
+文件类型	Tipuri de fișiere
+连接	Conexiune
+保存至	Salvează în
+代理	Proxy
+站点登录	Autentificări pe site-uri
+显示	Afișează
+最小化	Minimizată
+不显示	Nu afișa
+授权下载需要 HTTPS	Descărcările cu autorizare necesită HTTPS
+网络错误	Eroare de rețea
+会话中断，已保存断点	Sesiune întreruptă. Progresul a fost salvat.
+请在原网页重新发起此下载	Porniți din nou descărcarea de pe pagina web originală
+登录已失效，请在 Chrome 重新登录后从 Mac Download Manager 扩展继续	Autentificarea a expirat. Autentificați-vă din nou în Chrome, apoi continuați din extensia Mac Download Manager.
+无法读取会话文件，请登录后重新点击下载	Fișierul nu a putut fi citit. Autentificați-vă și apăsați din nou pe descărcare.
+是（验证文件版本）	Da (versiunea fișierului verificată)
+是（FTP REST）	Da (FTP REST)
+是	Da
+否	Nu
+会话文件长度不一致	Lungimea fișierului nu corespunde
+视频页对 Mac Download Manager 返回跳转，请在网页播放后从浮窗选择画质	Pagina video a redirecționat Mac Download Manager. Redați videoclipul pe pagină, apoi alegeți o calitate din panoul video.
+视频地址已失效或被站点拒绝，请回到网页重新点击下载	Linkul video a expirat sau a fost refuzat de site. Reveniți la pagină și apăsați din nou pe descărcare.
+站点限流，请稍后继续	Site-ul limitează cererile. Reluați mai târziu.
+视频合并失败，请检查链接、访问权限或媒体格式	Videoclipul nu a putut fi îmbinat. Verificați linkul, accesul sau formatul media.
+FTP 文件长度不一致，已保留已下载部分	Lungimea fișierului FTP nu corespunde. Partea descărcată se păstrează.
+拒绝访问，请检查授权	Acces refuzat. Verificați autorizarea.
+服务器繁忙，请稍后继续	Serverul este ocupat. Reluați mai târziu.
+服务器返回了网页而不是文件，链接可能已过期或需要登录	Serverul a trimis o pagină web în locul fișierului. Linkul poate fi expirat sau necesită autentificare.
+服务器分段响应异常，请重新开始	Serverul a trimis un răspuns de interval nevalid. Luați-o de la început.
+文件长度异常	Lungime neașteptată a fișierului
+合并长度错误	Fișierul îmbinat are o lungime greșită
+无法写入下载安全标记	Marcajul de securitate al descărcării nu a putut fi scris
+编辑分类	Editează categoria
+Mac Download Manager 下载列表.txt	Linkuri Mac Download Manager.txt
+批量下载	Descărcare multiplă
+请输入有效的 HTTPS 域名或 ftp:// 地址，账号密码不能含控制字符	Introduceți un domeniu HTTPS sau o adresă ftp:// validă. Numele de utilizator și parola nu pot conține caractere de control.
+钥匙串保存失败，站点设置未更改	Nu s-a putut salva în portchei. Setările site-ului nu s-au schimbat.
+已接收 {}	Primit {}
+已接收 {}，等待确认	Primit {}, se așteaptă confirmarea
+下载文件信息	Informații despre fișierul de descărcat
+正在获取…	Se află dimensiunea…
+{}（{} 字节）	{} ({} octeți)
+已达到下载限额，{} 自动继续	Limita de descărcare a fost atinsă. Se reia automat: {}
+稍后	mai târziu
+无法读取系统代理设置	Setările proxy ale sistemului nu au putut fi citite
+已读取系统 HTTPS 代理	Proxy-ul HTTPS al sistemului a fost încărcat
+已读取系统 HTTP 代理	Proxy-ul HTTP al sistemului a fost încărcat
+已读取系统 SOCKS 代理	Proxy-ul SOCKS al sistemului a fost încărcat
+系统未设置手动代理（自动配置脚本不支持），已清空	Nu este setat un proxy manual în sistem (scripturile automate nu sunt acceptate). Golit.
+无	Nu face nimic
+队列“{}”已完成	Coada „{}” s-a terminat
+60 秒后将{}。	În 60 de secunde: {}.
+立即执行	Execută acum
+退出 Mac Download Manager	Închide Mac Download Manager
+关闭计算机	Oprește computerul
+添加 URL	Adaugă URL
+文件属性	Proprietățile fișierului
+此链接已在下载列表中	Acest link este deja în lista de descărcări
+以编号文件名添加	Adaugă cu nume numerotat
+显示已有文件	Arată fișierul existent
+继续已有任务	Reia descărcarea existentă
+加入哪个下载队列？	Care coadă de descărcare?
+删除 {} 条下载记录？	Ștergeți înregistrările de descărcare selectate ({})?
+未完成的分片会一并移除。已保存的文件将保留。	Părțile neterminate se elimină și ele. Fișierele salvate rămân.
+{}/秒	{}/s
+检测中	Se verifică
+新建队列	Coadă nouă
+告诉朋友	Spune unui prieten
+删除已完成	Șterge cele finalizate
+站点抓取	Captură
+最后尝试日期	Ultima încercare
+添加日期	Data adăugării
+全部下载	Toate descărcările
+队列	Cozi
+抓取项目	Captură
+打开 Mac Download Manager	Deschide Mac Download Manager
+欢迎使用 Mac Download Manager	Bun venit la Mac Download Manager
+用户协议	Termeni de utilizare
+隐私政策	Politica de confidențialitate
+第三方许可	Licențe terțe
+复制诊断信息	Copiază diagnosticul
+版本 %@	Versiunea %@
+连接浏览器	Conectează un browser
+连接浏览器…	Conectează un browser…
+装上扩展后，在 Chrome 里点下载会交给 Mac Download Manager，网页视频上会出现下载按钮。只需要设置一次。	Cu extensia, descărcările pe care apăsați în Chrome ajung în Mac Download Manager, iar videoclipurile web primesc un buton de descărcare. Configurarea se face o singură dată.
+打开 Chrome，把地址 chrome://extensions 粘贴到地址栏并按回车。	Deschideți Chrome, lipiți chrome://extensions în bara de adrese și apăsați Return.
+复制地址	Copiază adresa
+打开 Chrome	Deschide Chrome
+没有找到 Chrome，请先安装。	Chrome nu a fost găsit. Instalați-l mai întâi.
+打开页面右上角的“开发者模式”，之后请保持打开。	Activați „Modul pentru dezvoltatori” din dreapta sus a paginii și lăsați-l activat.
+把访达里的 Mac Download Manager Extension 文件夹拖到这个页面上。	Trageți dosarul Mac Download Manager Extension din Finder pe acea pagină.
+在访达中显示文件夹	Arată dosarul în Finder
+已连接，扩展版本 {}	Conectat, versiunea extensiei {}
+以前连接过，现在没有收到扩展的消息。请打开 Chrome，确认“开发者模式”仍开着，再等一分钟。	Extensia a fost conectată, dar acum nu răspunde. Deschideți Chrome, verificați că modul pentru dezvoltatori este încă activ și așteptați un minut.
+正在等待扩展连接…	Se așteaptă extensia…
+自动接管常见文件	Preia fișierele obișnuite
+在网页播放器上显示视频下载面板	Afișează panoul de descărcare pe videoclipurile web
+选中多个链接时显示下载按钮	Afișează un buton de descărcare când sunt selectate mai multe linkuri
+视频面板迷你模式	Panou video mic
+重置位置	Resetează poziția
+浏览器会话只用一个连接	Folosește o singură conexiune pentru sesiunile browserului
+自定义视频下载面板	Personalizează panoul video
+显示的格式	Formate afișate
+留空显示全部	Gol le afișează pe toate
+空格分隔，例如 mp4 webm hls dash。流媒体也支持 m3u8 和 mpd。	Separați prin spații, de ex. mp4 webm hls dash. Pentru fluxuri merg și m3u8 și mpd.
+隐藏小于	Ascunde videoclipurile obișnuite sub
+KB 的普通视频	KB
+未知大小的文件仍显示。	Fișierele cu dimensiune necunoscută se afișează în continuare.
+位置	Poziție
+右上角	Dreapta sus
+左上角	Stânga sus
+保存并应用	Salvează și aplică
+正在连接…	Se conectează…
+当前页面的视频	Videoclipuri pe această pagină
+请检查格式名称	Verificați numele formatelor
+已保存	Salvat
+本机桥接正常 · 按 Option 点击可绕过接管	Conectat la Mac Download Manager · Option-clic pe un link pentru a descărca cu Chrome
+在此网站恢复视频面板	Afișează din nou panoul video pe acest site
+已恢复，刷新页面后生效	Restabilit. Reîncărcați pagina pentru a-l vedea.
+网页提供下载	Oferit de pagină
+已发送至 Mac Download Manager	Trimis la Mac Download Manager
+链接已变化或发送失败，请重新打开面板	Linkul s-a schimbat sau trimiterea a eșuat. Deschideți din nou panoul.
+媒体受保护，无法独立下载。	Acest conținut este protejat și nu poate fi descărcat.
+独立下载	Descărcare separată
+无需播放。请在 Mac Download Manager 接收任务后关闭网页。	Nu este nevoie de redare. Puteți închide pagina după ce Mac Download Manager primește descărcarea.
+请刷新视频页后重试。	Reîncărcați pagina video și încercați din nou.
+查询独立下载画质	Caută calitățile disponibile
+正在查询…	Se verifică…
+{} 点击重试	{} Apăsați pentru a reîncerca.
+自动选择最高画质	Cea mai bună calitate
+发送至 Mac Download Manager	Trimite la Mac Download Manager
+已发送	Trimis
+发送失败，请重试	Trimiterea a eșuat. Reîncercați.
+请刷新页面并播放视频，再打开此面板。	Reîncărcați pagina, redați videoclipul, apoi deschideți din nou panoul.
+向网站查询清晰度	Întreabă site-ul despre calități
+合并为 MP4	îmbinat în MP4
+已复制	Copiat
+视频清晰度	Calitate video
+发送失败，点击重试	Trimiterea a eșuat. Reîncercați.
+浏览器	Browser
+由 Chrome 使用当前登录状态下载	Descarcă prin Chrome cu autentificarea curentă
+未保存	Nesalvat
+{} 未设置	{} nesetat
+请在原网站重新登录 {}，然后继续。断点已保留。	Autentificați-vă din nou pe {}, apoi continuați. Progresul se păstrează.
+已重新登录，继续下载	M-am autentificat, continuă
+正在验证文件版本…	Se verifică versiunea fișierului…
+请重新打开面板再试	Deschideți din nou panoul și reîncercați
+清晰度未知	Calitate necunoscută
+站点要求登录或验证，Mac Download Manager 未获取可下载的画质。	Site-ul cere autentificare sau verificare. Nu s-a găsit nicio calitate descărcabilă.
+视频页面发生跳转，链接可能失效或需要登录。	Pagina video a fost redirecționată. Linkul poate fi expirat sau necesită autentificare.
+站点拒绝访问视频。	Site-ul a refuzat accesul la videoclip.
+请求过于频繁，请稍后重试。	Prea multe cereri. Reîncercați mai târziu.
+下载引擎没有适配这个网页。	Această pagină nu este acceptată.
+此视频受版权保护，Mac Download Manager 不会下载。	Acest videoclip este protejat la copiere. Mac Download Manager nu îl descarcă.
+画质查询超时，请稍后重试。	Verificarea calităților a durat prea mult. Reîncercați mai târziu.
+未找到可合并的音视频格式。	Nu s-au găsit formate audio și video care pot fi îmbinate.
+未获取完整视频画质，请检查链接及站点访问权限。	Calitățile video nu au putut fi obținute. Verificați linkul și accesul la site.
+{} 60 帧	{} 60 fps
+{} 高码率	{} rată de biți mare
+播放器视频流	Mac Download Manager video al playerului
+{} 流	Mac Download Manager video {}
+仅画面，刷新网页可取完整视频	Doar imagine. Reîncărcați pagina pentru videoclipul complet.
+时长 {}	Durată {}
+Mac Download Manager：下载此视频	Mac Download Manager: Descarcă acest videoclip
+下载此视频	Descarcă acest videoclip
+隐藏面板	Ascunde panoul
+已发送到 Mac Download Manager	Trimis la Mac Download Manager
+发送失败，请检查 Mac Download Manager	Trimiterea a eșuat. Verificați Mac Download Manager.
+无法启动，请重试	Nu s-a putut porni. Reîncercați.
+边播边存	Salvează în timpul redării
+静音快进，存完自动停	Se redă rapid, fără sunet, și se oprește după salvare
+当前播放 {}	Se redă acum {}
+正在检查播放器来源…	Se verifică playerul…
+无需保持播放	nu trebuie să continue redarea
+正在检查可选画质…	Se verifică calitățile…
+视频已切换，请重新选择	Videoclipul s-a schimbat. Alegeți din nou.
+完整视频	Videoclip complet
+可能只有画面或声音	Poate fi doar imagine sau sunet
+正在向网站查询清晰度…	Se întreabă site-ul despre calități…
+网页上的主视频和正在播放的不是同一段，可能在播广告。	Ce se redă nu este videoclipul principal al paginii. Poate rulează o reclamă.
+Mac Download Manager 检测不到完整文件或可用画质清单。	Mac Download Manager nu a găsit un fișier complet sau o listă de calități.
+重新查询画质	Verifică din nou calitățile
+当前格式或大小设置已过滤所有来源。	Setările de format sau dimensiune ascund toate sursele.
+没有检测到可下载的视频地址。请先播放视频，或刷新页面后重试。	Nu s-a găsit niciun videoclip descărcabil. Redați mai întâi videoclipul sau reîncărcați pagina și reîncercați.
+查询更多清晰度	Caută mai multe calități
+向网站查询	Întreabă site-ul
+不含 Cookie 和链接	Fără cookie-uri și linkuri
+复制失败	Copierea a eșuat
+已保存 {}	Salvat {}
+还缺 {} 到 {}，稍后会自动回到这一段补上。	Lipsește de la {} la {}. Mac Download Manager revine automat la această parte.
+正在快进取数据，请不要关闭或刷新页面。	Se obține videoclipul. Nu închideți și nu reîncărcați pagina.
+停止保存	Oprește salvarea
+不保留已保存的部分	Renunță la ce s-a salvat
+边播边存 {}	Se salvează {}
+退出全屏	Ieși din ecranul complet
+全屏播放	Ecran complet
+不可用时铺满网页	Umple pagina dacă nu este disponibil
+恢复完整面板	Folosește panoul complet
+使用迷你面板	Folosește panoul mic
+所有网站	Toate site-urile
+隐藏此面板	Ascunde acest panou
+仅本页	Doar pe această pagină
+在此网站不再显示	Nu afișa niciodată pe acest site
+用 Mac Download Manager 下载所选的 {} 个链接	Descarcă linkurile selectate cu Mac Download Manager ({})
+视频受版权保护，已停止且未保存	Videoclipul este protejat la copiere. Oprit, nu s-a salvat nimic.
+视频超过 2 GB，已停止	Videoclipul depășește 2 GB. Oprit.
+页面已切换到别的视频，已停止	Pagina a trecut la alt videoclip. Oprit.
+已停止	Oprit
+保存失败，请重试	Salvarea a eșuat. Reîncercați.
+正在发送到 Mac Download Manager	Se trimite la Mac Download Manager
+已发送，请在 Mac Download Manager 确认保存	Trimis. Confirmați descărcarea în Mac Download Manager.
+@name	Mac Download Manager · Descărcări și video
+@description	Preia descărcările de fișiere obișnuite, găsește videoclipurile din pagina curentă și le trimite la aplicația Mac Download Manager de pe Mac.
+@force	Trimite următoarea descărcare la Mac Download Manager (15 secunde)
+@bypass	Lasă următoarea descărcare în seama Chrome (15 secunde)
+@menuLink	Descarcă cu Mac Download Manager
+@menuSingle	Descarcă cu Mac Download Manager într-o singură cerere (linkuri de unică folosință)
+@menuSelected	Descarcă linkurile selectate cu Mac Download Manager
+@menuAll	Descarcă toate linkurile cu Mac Download Manager
+macOS 下载管理器，免费，仅限非商业用途。	Manager de descărcări pentru macOS. Gratuit, doar pentru uz necomercial.
+查看新版本	Caută versiuni noi
+反馈问题	Raportează o problemă
+我已阅读并同意用户协议和隐私政策	Am citit și accept termenii și politica de confidențialitate
+同意并继续	Accept și continui
+不同意并退出	Refuz și închid
+分段取数据失败，改为单段重试	Preluarea pe părți a eșuat. Se reîncearcă dintr-o bucată.
+找不到 Mac Download Manager 应用，请重新安装	Aplicația Mac Download Manager nu a fost găsită. Reinstalați-o.
+没有连上 Mac Download Manager，请先打开一次 Mac Download Manager 应用	Neconectat la Mac Download Manager. Deschideți o dată aplicația Mac Download Manager.
+没有连上 Mac Download Manager，请先打开一次 Mac Download Manager 应用。	Neconectat la Mac Download Manager. Deschideți o dată aplicația Mac Download Manager.
+分段快取	Rapid, pe părți
+小播放器数量：{} 个	Playere mici: {}
+点此更改	Apăsați pentru a schimba
+在页面左下角分段取，存完在 Mac Download Manager 确认。	Se preia în playere mici, în stânga jos. Confirmați în Mac Download Manager la final.
+YouTube 要求登录，独立下载不可用。请用上面的「边播边存」。	YouTube cere autentificare, așa că descărcarea separată nu este disponibilă. Folosiți „Salvează în timpul redării” de mai sus.
+{} 个	{}
+✓ {} 个	✓ {}
+默认	Implicit
+网速够时，开得越多通常越快，但更占内存和网速。如果画质下降、反复重取，请调少。短视频会自动少开。	Cu o conexiune rapidă, mai multe playere sunt de obicei mai rapide, dar folosesc mai multă memorie și lățime de bandă. Reduceți numărul dacă scade calitatea sau se repetă părți. Videoclipurile scurte folosesc automat mai puține.
+等待广告结束	se așteaptă sfârșitul reclamei
+Mac Download Manager 连接已断开，请检查下载列表后重试	Conexiunea cu Mac Download Manager s-a pierdut. Verificați lista de descărcări și reîncercați.
+已结束传输，请在 Mac Download Manager 查看结果	Transfer finalizat. Vedeți rezultatul în Mac Download Manager.
+选择语言	Alegeți limba
+退出并重新打开 Mac Download Manager 后生效	Se aplică după ce închideți și redeschideți Mac Download Manager
+核对文件…	Verifică fișierul…
+粘贴网站给出的 MD5、SHA-1、SHA-256 或 SHA-512 校验值	Lipiți valoarea MD5, SHA-1, SHA-256 sau SHA-512 de pe site
+文件与校验值一致	Fișierul corespunde
+文件与校验值不一致，请重新下载	Fișierul nu corespunde. Descărcați-l din nou.
+校验值格式不对	Suma de control nu este validă
+解压	Extrage
+解压失败，文件可能已损坏或有密码	Extragerea nu a reușit. Arhiva poate fi deteriorată sau protejată cu parolă.
+另存为音频（M4A）	Salvează ca audio (M4A)
+没有可保存的声音	Nu există sunet de salvat
+下载完成后自动解压	Extrage arhivele la finalul descărcării
+导入播放列表…	Importă lista de redare…
+粘贴播放列表网址	Lipiți adresa listei de redare
+没有找到可导入的视频	Nu s-au găsit videoclipuri de importat
+下载字幕	Descarcă subtitrările
+没有找到字幕	Nu s-au găsit subtitrări
+正在处理…	Se procesează…
+BT 下载	Descărcare BitTorrent
+打开种子文件…	Deschide fișierul torrent…
+正在获取种子信息	Se obțin informațiile torrentului
+无法读取种子文件	Fișierul torrent nu a putut fi citit
+下载时会向其他用户上传已下载的部分，对方能看到你的 IP 地址。BT 不使用代理。	În timpul descărcării, Mac Download Manager încarcă altor persoane părțile pe care le aveți deja, iar acestea vă pot vedea adresa IP. BitTorrent nu folosește proxy-ul.
+BT 上传上限	Limită de încărcare BitTorrent
+暂时没有人提供此文件，已保留进度，请稍后再试	Nimeni nu partajează acest fișier acum. Progresul este păstrat. Încercați mai târziu.
+BT 下载失败，请稍后再试	Descărcarea BitTorrent nu a reușit. Încercați mai târziu.
+其他地址	Alte adrese
+可不填。同一文件的其他下载地址，用空格分隔	Opțional. Alte linkuri către același fișier, separate prin spații
+更换下载地址…	Schimbă adresa descărcării…
+列表里有一个未完成的同名文件，要用新地址接着下载吗？	Există o descărcare neterminată cu același nume. O continuați cu noua adresă?
+Mac Download Manager 会先核对内容，一致才接着下载。	Mac Download Manager verifică mai întâi conținutul și continuă doar dacă se potrivește.
+接着下载	Continuă acea descărcare
+作为新任务添加	Adaugă ca descărcare nouă
+这个地址的文件与已下载的部分不一致，原来的进度已保留	Fișierul de la această adresă nu corespunde cu partea deja descărcată. Progresul a fost păstrat.
+新地址不支持续传，原来的进度已保留	Noua adresă nu permite reluarea. Progresul a fost păstrat.
+正在核对	Se verifică
+使用中	În uz
+已停用	Nefolosită
+外观	Aspect
+跟随系统	Ca sistemul
+浅色	Luminos
+深色	Întunecat
+正在录制直播	Se înregistrează transmisia în direct
+停止录制并保存	Oprește și salvează înregistrarea
+网站规则	Reguli pentru site-uri
+网站规则…	Reguli pentru site-uri…
+分时段限速	Limită de viteză programată
+分时段限速…	Limită de viteză programată…
+手机和命令行	Telefon și linie de comandă
+手机和命令行…	Telefon și linie de comandă…
+从链接选择文件	Alege fișiere dintr-un link
+从链接选择文件…	Alege fișiere dintr-un link…
+插件	Pluginuri
+插件…	Pluginuri…
+悬浮小窗	Fereastră plutitoare de plasare
+预览已下载的部分	Previzualizează partea descărcată
+正在做种	Se partajează
+停止做种	Oprește partajarea
+先下载开头和结尾，方便预览	Descarcă mai întâi începutul și sfârșitul pentru previzualizare
+BT 下载完成后做种	Partajează după finalizarea unui torrent
+不做种	Nu partaja
+到分享率 %@	Până la raportul %@
+每天更新公共 Tracker 列表	Actualizează zilnic lista publică de trackere
+请在 Mac 上重新扫描二维码	Scanează din nou codul QR de pe Mac
+允许用手机控制 Mac Download Manager	Permite telefoanelor să controleze Mac Download Manager
+手机和 Mac 连同一个 Wi-Fi，扫码后可以查看、添加、暂停和继续下载。同一网络里的人可能看到文件名，请只在信任的网络使用。	Conectează telefonul la aceeași rețea Wi-Fi și scanează codul pentru a vedea, adăuga, întrerupe și relua descărcări. Alte persoane din rețea pot vedea numele fișierelor, așa că folosește funcția doar în rețele de încredere.
+取消所有手机的权限	Revocă accesul tuturor telefoanelor
+用手机相机扫描二维码	Scanează cu camera telefonului
+请先连接 Wi-Fi	Conectează-te mai întâi la Wi-Fi
+允许命令行和 AI 助手控制 Mac Download Manager	Permite liniei de comandă și asistenților AI să controleze Mac Download Manager
+只对这台 Mac 上的程序开放，可以查看、添加、暂停和继续下载，不能删除。	Doar pentru programele de pe acest Mac. Pot vedea, adăuga, întrerupe și relua descărcări, dar nu le pot șterge.
+对这些网站和它们的子域名，使用单独的连接数、限速和保存目录。	Folosește conexiuni, limite de viteză și dosare separate pentru aceste site-uri și subdomeniile lor.
+域名，例如 example.org	Domeniu, de exemplu example.org
+每天在这个时段限速	Limitează viteza zilnic în acest interval
+把链接拖到这里下载	Trage un link aici pentru a-l descărca
+下载时不让 Mac 自动睡眠	Menține Mac-ul activ în timpul descărcării
+下载完成或失败时发系统通知	Anunță-mă când o descărcare se termină sau eșuează
+登录 Mac 时自动打开 Mac Download Manager	Deschide Mac Download Manager la autentificare
+没有找到文件，请检查链接	Nu s-au găsit fișiere. Verifică linkul.
+服务器的身份与上次不同，已停止连接	Identitatea serverului s-a schimbat față de data trecută. Conexiunea a fost oprită.
+连接失败，请稍后再试	Conexiunea a eșuat. Încearcă mai târziu.
+这不是有效的 Mac Download Manager 插件	Acesta nu este un plugin Mac Download Manager valid
+只添加你信任的插件。它可以访问以下网站：	Adaugă doar pluginuri în care ai încredere. Acesta poate accesa:
+要添加插件“%@”吗？	Adaugi pluginul „%@”?
+支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV 和 SFTP 文件夹。	Funcționează cu linkuri publice de pe GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive și pixeldrain și cu dosare WebDAV și SFTP.
+插件让 Mac Download Manager 支持更多网站。它们不能读写你的文件，只能访问自己声明的网站。	Pluginurile adaugă suport pentru mai multe site-uri. Nu pot citi sau modifica fișierele tale și pot accesa doar site-urile pe care le declară.
+添加插件…	Adaugă plugin…
+截取片段…	Decupează un fragment…
+去掉标记的广告片段	Elimină segmentele sponsorizate marcate
+只下载片段	Descarcă doar un fragment
+音轨语言	Limba audio
+写入封面和章节	Adaugă copertă și capitole
+无法截取，请检查时间	Fragmentul nu a putut fi decupat. Verifică timpii.
+这个视频没有标记的广告片段	Acest videoclip nu are segmente sponsorizate marcate
+时间写成 1:30 这样，留空表示从头或到尾。原视频会保留，起点会对齐到前面最近的关键画面。	Scrie timpii ca 1:30 sau lasă un câmp gol pentru început ori sfârșit. Videoclipul original se păstrează, iar fragmentul începe la cel mai apropiat cadru-cheie anterior.
+@menuMedia	Descarcă imaginile și videoclipurile de pe această pagină cu Mac Download Manager
+复制	Copiază
+显示文件	Afișează fișierele
+另存为音频（MP3）	Salvează ca audio (MP3)
+订阅…	Abonamente…
+订阅	Abonamente
+自动命名…	Denumire automată…
+自动命名	Denumire automată
+下载统计…	Statistici de descărcare…
+下载统计	Statistici de descărcare
+重复文件…	Fișiere duplicate…
+重复文件	Fișiere duplicate
+压缩包密码…	Parole pentru arhive…
+自动生成字幕…	Generează subtitrări…
+网络中断或睡眠后自动继续下载	Reia descărcările după căderea rețelei sau repaus
+网络中断，恢复后自动继续	Rețea întreruptă. Se va relua automat.
+播客、RSS、视频频道或播放列表有新内容时，自动加入当前队列。每小时检查一次，Mac Download Manager 需要开着。	Noutățile din podcasturi, RSS, canale video sau playlisturi intră în coada curentă. Verificare la fiecare oră cât timp Mac Download Manager este deschis.
+标题要包含的词，用空格分隔；前面加 - 表示不要	Cuvinte pe care titlul trebuie să le conțină. Pune - înaintea unui cuvânt ca să-l excluzi.
+先下载已有的	Elemente existente de descărcat
+不下载	Niciunul
+没有找到可下载的内容	Nu s-a găsit nimic de descărcat
+今天	Astăzi
+最近 30 天	Ultimele 30 de zile
+总计	Total
+只统计下载完成的文件，数据只存在这台 Mac 上。	Numără doar descărcările finalizate. Datele rămân pe acest Mac.
+在下载过文件的文件夹里查找内容完全相同的文件，不含子文件夹。勾选的会移到废纸篓。	Găsește fișiere identice în dosarele de descărcare, fără subdosare. Cele bifate ajung în Coș.
+没有重复的文件	Niciun fișier duplicat
+移到废纸篓	Mută în Coș
+内容与已有文件相同	Identic cu un fișier existent
+每行一个，解压时依次尝试。只支持带密码的 ZIP。	Una pe rând, încercate în ordine. Funcționează doar cu ZIP protejat cu parolă.
+解压需要密码	Este nevoie de o parolă pentru extragere
+这种加密方式的压缩包不支持	Acest tip de arhivă criptată nu este acceptat
+自动给新下载命名和归类	Denumește și sortează automat descărcările noi
+子文件夹	Subdosar
+name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分层，留空表示不分。	name este numele inițial, site este site-ul, type este categoria. Separă subdosarele cu / sau lasă gol.
+不和迅雷等只下载不上传的客户端连接	Refuză clienții care descarcă fără să încarce, precum Xunlei
+自动生成字幕需要 macOS 26 或更高版本	Generarea subtitrărilor necesită macOS 26 sau mai nou
+没有识别到说话声	Nu s-a recunoscut nicio vorbire
+选择视频里说的语言。识别在这台 Mac 上进行，声音不会上传。第一次使用一种语言时，macOS 会从 Apple 下载语音模型。	Alege limba vorbită. Recunoașterea are loc pe acest Mac, iar sunetul nu este încărcat. Prima dată, macOS descarcă modelul vocal de la Apple.
+允许支持 aria2 的脚本和扩展添加下载	Permite scripturilor și extensiilor pentru aria2 să adauge descărcări
+6800 端口被占用，请先退出 aria2 再重新打开这个开关	Portul 6800 este ocupat. Închide aria2, apoi activează din nou.
+最高	Maximă
+清晰度	Calitate
+只要声音（M4A）	Doar sunet (M4A)
+只要声音（MP3）	Doar sunet (MP3)
+点击视频面板时	La clic pe panoul video
+每次选择清晰度	Alege calitatea de fiecare dată
+直接下载最高清晰度	Descarcă direct la calitate maximă
+保存为	Salvează ca
+备份设置…	Salvează o copie a setărilor…
+恢复设置…	Restaurează setările…
+有编号的可以写成 [001-100] 或 [a-z]，一次最多 1000 个	Pentru linkuri numerotate, scrie [001-100] sau [a-z]. Cel mult 1000 odată.
+有新版本	Versiune nouă disponibilă:
+每天检查一次新版本	Caută versiuni noi o dată pe zi
+下载完成后运行快捷指令	Rulează o scurtătură după fiecare descărcare
+压缩后没有变小，原文件已保留	Rezultatul nu a fost mai mic. Originalul a fost păstrat.
+转换失败，原文件已保留	Conversia a eșuat. Originalul a fost păstrat.
+只支持 MP4、MOV 和 MKV 视频	Sunt acceptate doar videoclipuri MP4, MOV și MKV
+转换	Convertește
+压缩视频（HEVC）	Comprimă video (HEVC)
+压缩为 720p（HEVC）	Comprimă la 720p (HEVC)
+做成 GIF…	Creează un GIF…
+把字幕放进视频	Adaugă subtitrările în fișierul video
+时间写成 1:30 这样。留空表示从头开始，长 10 秒。最长 30 秒，原视频会保留。	Scrie timpii ca 1:30. Lasă gol pentru primele 10 secunde. Cel mult 30 de secunde. Originalul se păstrează.
+这不是 Mac Download Manager 的设置备份	Aceasta nu este o copie a setărilor Mac Download Manager
+现有设置会被替换，下载任务和密码不变。	Setările actuale vor fi înlocuite. Descărcările și parolele rămân neschimbate.
+设置已恢复	Setări restaurate

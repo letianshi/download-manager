@@ -1,0 +1,95 @@
+// Copyright ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠(c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
+import Foundation
+import CryptoKit
+
+// 视频下载⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠时的可选项。时间可写成 90、1:30 或 1:02:03
+struct VideoOptions:Codable,Hashable{
+ var from="",to="",lang="",cover=false,cap:Int?,sound:String?
+ static func seconds(_ s:String)->Double?{
+  let p=s.trimmingCharacters(in:.whitespaces).split(separator:":",omittingEmptySubsequences:false).map(String.init)
+  guard (1...3).contains(p.count),p.allSatisfy({!$0.isEmpty && $0.allSatisfy{"0123456789.".contains($0)}}) else{return nil}
+  var t=0.0;for x in p{guard let v=Double(x) else{return nil};t=t*60+v}
+  return t
+ }
+ // nil ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠表示写法不对；两边都空表示整段
+ static func range(_ a:String,_ b:String)->(Double,Double?)?{
+  let a=a.trimmingCharacters(in:.whitespaces),b=b.trimmingCharacters(in:.whitespaces)
+  guard let x=a.isEmpty ? 0:seconds(a) else{return nil}
+  if b.isEmpty{return (x,nil)}
+  guard let y=seconds(b),y>x else{return nil};return (x,y)
+ }
+ var valid:Bool{Self.range(from,to) != nil && (lang.isEmpty || lang.range(of:"^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$",options:.regularExpression) != nil)}
+ var empty:Bool{self==Self()}
+ func args(_ height:Int?)->[String]{
+  var out=[String]()
+  if let (a,b)=Self.range(from,to),a>0 || b != nil{out+=["--download-sections","*\(a)-"+(b.map{"\($0)"} ?? "inf")]}
+  if let sound,["mp3","m4a"].contains(sound){
+   let a=sound=="m4a" ? "ba[ext=m4a]/ba/b":"ba/b";out+=["-f",(lang.isEmpty ? "":"ba[language^=\(lang)]/")+a]
+  }else if !lang.isEmpty{
+   let h=height.map{"[height=\($0)]"} ?? "",l="ba[language^=\(lang)]"
+   out+=["-f","bv\(h)+\(l)/b\(h)[language^=\(lang)]/bv\(h)+ba/b\(h)/bv\(h)"]
+  }
+  if height==nil,let cap{out+=["-S","res:\(cap)"]}
+  if cover{out+=["--embed-chapters","--embed-metadata","--write-thumbnail","--convert-thumbnails","jpg"]}
+  return out
+ }
+}
+extension FileTools{
+ private static func made(_ f:URL)->Bool{((try? FileManager.default.attributesOfItem(atPath:f.path)[.size] as? Int) ?? 0)>1000}
+ // 封面作为⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠附图写入，失败时保留原视频
+ static func cover(_ video:URL,_ image:URL,_ ffmpeg:URL){
+  let tmp=video.deletingLastPathComponent().appendingPathComponent("cover.mp4")
+  let r=run(ffmpeg,["-nostdin","-v","error","-y","-i",video.path,"-i",image.path,"-map","0","-map","1","-c","copy","-disposition:v:1","attached_pic","-movflags","+faststart",tmp.path])
+  if r.code==0,made(tmp){try? FileManager.default.removeItem(at:video);try? FileManager.default.moveItem(at:tmp,to:video)}else{try? FileManager.default.removeItem(at:tmp)}
+ }
+ static func length(_ f:URL,_ ffmpeg:URL)->Double?{
+  let t=String(decoding:run(URL(fileURLWithPath:"/bin/sh"),["-c","exec \"$0\" -nostdin -hide_banner -i \"$1\" 2>&1",ffmpeg.path,f.path]).out,as:UTF8.self)
+  guard let r=t.range(of:"Duration: [0-9:.]+",options:.regularExpression) else{return nil}
+  return VideoOptions.seconds(String(t[r].dropFirst(10)))
+ }
+ // 保留若干⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠时间段，另存为新文件。不重新编码，所以每段会从前面最近的关键帧开始
+ static func keep(_ f:URL,_ parts:[(Double,Double?)],_ ffmpeg:URL)throws->URL{
+  let fm=FileManager.default,ext=f.pathExtension.isEmpty ? "mp4":f.pathExtension
+  let to=free(f.deletingLastPathComponent().appendingPathComponent(f.deletingPathExtension().lastPathComponent+"-1."+ext)),dir=to.deletingLastPathComponent().appendingPathComponent("."+UUID().uuidString)
+  try fm.createDirectory(at:dir,withIntermediateDirectories:true);defer{try? fm.removeItem(at:dir)}
+  var list="";let end=length(f,ffmpeg)
+  for (i,p) in parts.enumerated() where end==nil || p.0<end!-0.3{
+   let one=dir.appendingPathComponent("\(i).\(ext)")
+   let r=run(ffmpeg,["-nostdin","-v","error","-y","-ss","\(p.0)"]+(p.1.map{["-t","\($0-p.0)"]} ?? [])+["-i",f.path,"-map","0:v?","-map","0:a?","-map","0:s?","-c","copy","-avoid_negative_ts","make_zero",one.path])
+   guard r.code==0 else{throw Problem("无法截取，请检查时间")}
+   if made(one){list+="file '\(i).\(ext)'\n"}
+  }
+  guard !list.isEmpty else{throw Problem("无法截取，请检查时间")}
+  let index=dir.appendingPathComponent("list"),out=dir.appendingPathComponent("out."+ext);try list.write(to:index,atomically:true,encoding:.utf8)
+  let r=run(ffmpeg,["-nostdin","-v","error","-y","-f","concat","-safe","0","-i",index.path,"-map","0","-c","copy"]+(["mp4","m4v","mov"].contains(ext.lowercased()) ? ["-movflags","+faststart"]:[])+[out.path])
+  guard r.code==0,made(out) else{throw Problem("无法截取，请检查时间")}
+  if size(of:f,"com.apple.quarantine")>0{mark(out,read(f,"com.apple.quarantine"))}
+  try fm.moveItem(at:out,to:to);return to
+ }
+ private static func size(of f:URL,_ k:String)->Int{getxattr(f.path,k,nil,0,0,0)}
+ private static func read(_ f:URL,_ k:String)->[UInt8]{var b=[UInt8](repeating:0,count:max(0,size(of:f,k)));_=getxattr(f.path,k,&b,b.count,0,0);return b}
+ static func youtube(_ u:URL)->String?{
+  guard let h=u.host?.lowercased(),h=="youtu.be" || h=="youtube.com" || h.hasSuffix(".youtube.com") else{return nil}
+  let v=h=="youtu.be" ? u.lastPathComponent:u.path.hasPrefix("/shorts/") ? u.lastPathComponent:URLComponents(url:u,resolvingAgainstBaseURL:false)?.queryItems?.first{$0.name=="v"}?.value ?? ""
+  return v.range(of:"^[A-Za-z0-9_-]{11}$",options:.regularExpression) != nil ? v:nil
+ }
+ // 标记的广⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠告段 → 要保留的段
+ static func rest(_ skip:[(Double,Double)])->[(Double,Double?)]{
+  var at=0.0,out=[(Double,Double?)]()
+  for (a,b) in skip.sorted(by:{$0.0<$1.0}) where b>at{if a>at+0.5{out.append((at,a))};at=max(at,b)}
+  out.append((at,nil));return out
+ }
+ // Spon⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠sorBlock：只发送视频编号哈希的前 4 位，对方无法确定是哪个视频
+ static func sponsors(_ id:String)throws->[(Double,Double)]{
+  let hash=SHA256.hash(data:Data(id.utf8)).map{String(format:"%02x",$0)}.joined()
+  let u=URL(string:"https://sponsor.ajay.app/api/skipSegments/"+hash.prefix(4)+"?categories=%5B%22sponsor%22%5D")!
+  let done=DispatchSemaphore(value:0);var body:Data?,code=0
+  let s=URLSession(configuration:.ephemeral);s.dataTask(with:URLRequest(url:u,timeoutInterval:20)){d,r,_ in body=d;code=(r as? HTTPURLResponse)?.statusCode ?? 0;done.signal()}.resume();done.wait();s.finishTasksAndInvalidate()
+  guard code==200 || code==404 else{throw Problem("连接失败，请稍后再试")}
+  let all=(body.flatMap{try? JSONSerialization.jsonObject(with:$0)} as? [[String:Any]]) ?? []
+  let segments=all.first{$0["videoID"] as? String==id}?["segments"] as? [[String:Any]] ?? []
+  let out=segments.compactMap{x->(Double,Double)? in guard x["actionType"] as? String=="skip",let p=x["segment"] as? [Double],p.count==2,p[1]>p[0] else{return nil};return (p[0],p[1])}
+  if out.isEmpty{throw Problem("这个视频没有标记的广告片段")}
+  return out
+ }
+}

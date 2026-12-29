@@ -45,7 +45,7 @@ function deliver(info,payload,from){
   const key=crypto.randomUUID()
   fluxCapture.percent=100;fluxCapture.gap=null
   fluxCapture.sending=true
-  end('正在发送到 Flux')
+  end('正在发送到 Mac Download Manager')
   // 短视频可⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠能在 video.js 加载之前就存完，等它就绪再发送
   return objectsReady().then(ready=>{
    if(!ready)return false
@@ -54,7 +54,7 @@ function deliver(info,payload,from){
   }).catch(()=>false).then(ok=>{
    if(!ok&&typeof fluxObjects!=='undefined')fluxObjects.delete(key)
    fluxCapture.sending=false
-   fluxCapture.status=ok?'已发送，请在 Flux 确认保存':'发送失败，请重试';fluxCapture.changed()
+   fluxCapture.status=ok?'已发送，请在 Mac Download Manager 确认保存':'发送失败，请重试';fluxCapture.changed()
    return ok
   })
 }
@@ -92,7 +92,7 @@ function playerTracks(){
   window.postMessage({fluxTracks:1},'*')
  })
 }
-// YouT⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ube：不刷新页面，在角落开几个同源小播放器，各取一段，再按时间合并
+// YouTube：不刷新页面，在角落开几个同源小播放器，各取一段，再按时间合并
 let fluxParts=null
 async function startParts(id,duration,height,count=3){
  if(fluxParts||fluxCapture.active||!/^[\w-]{11}$/.test(id)||!(duration>0)||!Number.isFinite(duration))return false
@@ -198,7 +198,7 @@ async function startParts(id,duration,height,count=3){
  fluxParts={stop:()=>end('已停止')}
  return true
 }
-// 抖音、T⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ikTok：询问这个播放器正在放的是哪条视频、有哪些完整文件
+// 抖音、TikTok：询问这个播放器正在放的是哪条视频、有哪些完整文件
 function playerPost(v){
  return new Promise(done=>{
   const end=x=>{removeEventListener('message',hear);clearTimeout(t);done(x)}

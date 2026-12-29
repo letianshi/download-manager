@@ -1,0 +1,37 @@
+<!doctype html><!-- Copyright (⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE. --><html dir="{{dir}}"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mac Download Manager</title>
+<style>:root{color-scheme:light dark;--b:#8884;--a:#0a6cff}*{box-sizing:border-box}body{font:16px -apple-system,system-ui,sans-serif;margin:0 auto;padding:16px;max-width:680px}h1{font-size:20px;margin:0 0 12px}
+textarea{width:100%;height:76px;padding:10px;border:1px solid var(--b);border-radius:10px;font:inherit;background:transparent;color:inherit}button{font:inherit;padding:9px 16px;border:1px solid var(--b);border-radius:10px;background:transparent;color:inherit}button.main{background:var(--a);border-color:var(--a);color:#fff}
+.row{display:flex;gap:10px;align-items:center;margin:10px 0}.row label{flex:1}ul{list-style:none;padding:0;margin:16px 0}li{border-top:1px solid var(--b);padding:12px 0}.name{overflow-wrap:anywhere}.meta{display:flex;gap:10px;align-items:center;margin-top:6px}.meta span{flex:1;font-size:13px;opacity:.7}progress{width:100%;height:6px;accent-color:var(--a)}#note{color:#d33}</style>
+<h1>Mac Download Manager</h1><p id="note" role="status"></p><textarea id="links" aria-label="{{link}}" placeholder="{{link}}" dir="ltr"></textarea>
+<div class="row"><label><input type="checkbox" id="video"> {{video}}</label><button id="stop">{{all}}</button><button class="main" id="add">{{add}}</button></div><ul id="list"></ul>
+<template id="t"><span data-pause>{{pause}}</span><span data-resume>{{resume}}</span><span data-expired>{{expired}}</span><span data-offline>{{offline}}</span></template>
+<script>
+const $=i=>document.getElementById(i),word=k=>$('t').content.querySelector('[data-'+k+']').textContent
+// 密钥只在网址的 # 后面，浏览器不会把它发出去；存在手机里供下次使用
+let key=location.hash.slice(1);if(key){localStorage.flux=key;history.replaceState(null,'','/')}else key=localStorage.flux||''
+let skew=0
+// 局域网网页没有浏览器自带的加密接口，这里自己实现 SHA-256 和 HMAC
+const K=[],H0=[];(()=>{let n=2;const frac=x=>(x-Math.floor(x))*4294967296|0;while(K.length<64){let p=true;for(let i=2;i*i<=n;i++)if(n%i===0){p=false;break}if(p){if(H0.length<8)H0.push(frac(Math.sqrt(n)));K.push(frac(Math.cbrt(n)))}n++}})()
+function sha(b){const n=b.length,m=new Uint8Array((n+72)>>6<<6),v=new DataView(m.buffer);m.set(b);m[n]=128;v.setUint32(m.length-8,Math.floor(n/536870912));v.setUint32(m.length-4,n<<3);const h=H0.slice(),w=new Int32Array(64),r=(x,c)=>x>>>c|x<<32-c
+ for(let o=0;o<m.length;o+=64){for(let i=0;i<64;i++){if(i<16)w[i]=v.getInt32(o+i*4);else{const x=w[i-15],y=w[i-2];w[i]=w[i-16]+(r(x,7)^r(x,18)^x>>>3)+w[i-7]+(r(y,17)^r(y,19)^y>>>10)|0}}
+  let[a,b1,c,d,e,f,g,k]=h;for(let i=0;i<64;i++){const t=k+(r(e,6)^r(e,11)^r(e,25))+(e&f^~e&g)+K[i]+w[i]|0,u=(r(a,2)^r(a,13)^r(a,22))+(a&b1^a&c^b1&c)|0;k=g;g=f;f=e;e=d+t|0;d=c;c=b1;b1=a;a=t+u|0}
+  ;[a,b1,c,d,e,f,g,k].forEach((x,i)=>h[i]=h[i]+x|0)}
+ const o=new Uint8Array(32),z=new DataView(o.buffer);h.forEach((x,i)=>z.setInt32(i*4,x));return o}
+function hmac(k,d){if(k.length>64)k=sha(k);const p=x=>{const a=new Uint8Array(64);a.set(k);return a.map(y=>y^x)},j=(a,b)=>{const o=new Uint8Array(a.length+b.length);o.set(a);o.set(b,a.length);return o};return[...sha(j(p(92),sha(j(p(54),d))))].map(x=>x.toString(16).padStart(2,'0')).join('')}
+async function call(method,path,data,again){
+ const body=data?JSON.stringify(data):'',e=new TextEncoder(),time=String(Math.floor(Date.now()/1000)+skew),nonce=[...crypto.getRandomValues(new Uint8Array(16))].map(x=>x.toString(16).padStart(2,'0')).join('')
+ let r;try{r=await fetch(path,{method,body:body||undefined,headers:{'X-Flux':[time,nonce,hmac(e.encode(key),e.encode([method,path,time,nonce,body].join('\n')))].join('.')}})}catch{throw Error('offline')}
+ // 手机时间不准时按 Mac 的时间再试一次
+ if(r.status===401){const t=Number(r.headers.get('X-Time'));if(!again&&t&&Math.abs(t-Date.now()/1000-skew)>200){skew=Math.round(t-Date.now()/1000);return call(method,path,data,true)}throw Error('expired')}
+ return r.json()}
+const size=n=>{let i=0;while(n>=1000&&i<4){n/=1000;i++}return(i?n.toFixed(1):n)+' '+['B','KB','MB','GB','TB'][i]}
+function draw(items){$('list').replaceChildren(...items.map(x=>{const li=document.createElement('li'),n=document.createElement('div'),m=document.createElement('div'),s=document.createElement('span');n.className='name';n.textContent=x.name;m.className='meta';s.textContent=[x.state,x.total?size(x.total):'',x.speed?size(x.speed)+'/s':''].filter(Boolean).join(' · ');m.append(s);li.append(n)
+ if(!x.finished){const p=document.createElement('progress');if(x.total){p.max=x.total;p.value=Math.min(x.done,x.total)}else p.value=0;const b=document.createElement('button');b.textContent=word(x.active?'pause':'resume');b.onclick=()=>run('/api/'+(x.active?'pause':'resume'),{id:x.id});m.append(b);li.append(p)}
+ li.append(m);return li}))}
+const fail=e=>{$('note').textContent=word(e.message==='expired'?'expired':'offline')}
+async function load(){try{const r=await call('GET','/api/list');draw(r.items);$('note').textContent=''}catch(e){fail(e)}}
+async function run(path,data){try{const r=await call('POST',path,data);await load();return r}catch(e){fail(e)}}
+$('add').onclick=async()=>{const urls=$('links').value.split(/\s+/).filter(Boolean);if(urls.length&&(await run('/api/add',{urls,video:$('video').checked}))?.added.length)$('links').value=''}
+$('stop').onclick=()=>run('/api/pause',{id:'all'})
+;(async()=>{for(;;){if(!document.hidden)await load();await new Promise(r=>setTimeout(r,2000))}})()
+</script></html>

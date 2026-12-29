@@ -1,0 +1,533 @@
+{
+"lang": {
+"message": "ro"
+},
+"name": {
+"message": "Mac Download Manager · Descărcări și video"
+},
+"description": {
+"message": "Preia descărcările de fișiere obișnuite, găsește videoclipurile din pagina curentă și le trimite la aplicația Mac Download Manager de pe Mac."
+},
+"force": {
+"message": "Trimite următoarea descărcare la Mac Download Manager (15 secunde)"
+},
+"bypass": {
+"message": "Lasă următoarea descărcare în seama Chrome (15 secunde)"
+},
+"menuLink": {
+"message": "Descarcă cu Mac Download Manager"
+},
+"menuSingle": {
+"message": "Descarcă cu Mac Download Manager într-o singură cerere (linkuri de unică folosință)"
+},
+"menuSelected": {
+"message": "Descarcă linkurile selectate cu Mac Download Manager"
+},
+"menuAll": {
+"message": "Descarcă toate linkurile cu Mac Download Manager"
+},
+"menuMedia": {
+"message": "Descarcă imaginile și videoclipurile de pe această pagină cu Mac Download Manager"
+},
+"s0": {
+"message": "Descărcări"
+},
+"s1": {
+"message": "Sarcini"
+},
+"s2": {
+"message": "Oprește"
+},
+"s3": {
+"message": "Închide"
+},
+"s4": {
+"message": "Reîmprospătează"
+},
+"s5": {
+"message": "Adresă"
+},
+"s6": {
+"message": "Copiază linkul"
+},
+"s7": {
+"message": "Dimensiune"
+},
+"s8": {
+"message": "Deschide"
+},
+"s9": {
+"message": "Fișier"
+},
+"s10": {
+"message": "Sursă"
+},
+"s11": {
+"message": "Vizualizare"
+},
+"s12": {
+"message": "La fiecare"
+},
+"s13": {
+"message": "Stare"
+},
+"s14": {
+"message": "Autentificare"
+},
+"s15": {
+"message": "OK"
+},
+"s16": {
+"message": "Reia"
+},
+"s17": {
+"message": "Reia descărcarea"
+},
+"s18": {
+"message": "Confirmă"
+},
+"s19": {
+"message": "Se verifică"
+},
+"s20": {
+"message": "Conexiuni: {}"
+},
+"s21": {
+"message": "Aproximativ {}"
+},
+"s22": {
+"message": "Necunoscut"
+},
+"s23": {
+"message": "Video"
+},
+"s24": {
+"message": "Conexiune"
+},
+"s25": {
+"message": "Afișează"
+},
+"s26": {
+"message": "Nu afișa"
+},
+"s27": {
+"message": "Da"
+},
+"s28": {
+"message": "Nu"
+},
+"s29": {
+"message": "mai târziu"
+},
+"s30": {
+"message": "Nu face nimic"
+},
+"s31": {
+"message": "Copiază diagnosticul"
+},
+"s32": {
+"message": "Preia fișierele obișnuite"
+},
+"s33": {
+"message": "Afișează panoul de descărcare pe videoclipurile web"
+},
+"s34": {
+"message": "Afișează un buton de descărcare când sunt selectate mai multe linkuri"
+},
+"s35": {
+"message": "Panou video mic"
+},
+"s36": {
+"message": "Resetează poziția"
+},
+"s37": {
+"message": "Folosește o singură conexiune pentru sesiunile browserului"
+},
+"s38": {
+"message": "Personalizează panoul video"
+},
+"s39": {
+"message": "Formate afișate"
+},
+"s40": {
+"message": "Gol le afișează pe toate"
+},
+"s41": {
+"message": "Separați prin spații, de ex. mp4 webm hls dash. Pentru fluxuri merg și m3u8 și mpd."
+},
+"s42": {
+"message": "Ascunde videoclipurile obișnuite sub"
+},
+"s43": {
+"message": "KB"
+},
+"s44": {
+"message": "Fișierele cu dimensiune necunoscută se afișează în continuare."
+},
+"s45": {
+"message": "Poziție"
+},
+"s46": {
+"message": "Dreapta sus"
+},
+"s47": {
+"message": "Stânga sus"
+},
+"s48": {
+"message": "Salvează și aplică"
+},
+"s49": {
+"message": "Se conectează…"
+},
+"s50": {
+"message": "Videoclipuri pe această pagină"
+},
+"s51": {
+"message": "Verificați numele formatelor"
+},
+"s52": {
+"message": "Salvat"
+},
+"s53": {
+"message": "Conectat la Mac Download Manager · Option-clic pe un link pentru a descărca cu Chrome"
+},
+"s54": {
+"message": "Afișează din nou panoul video pe acest site"
+},
+"s55": {
+"message": "Restabilit. Reîncărcați pagina pentru a-l vedea."
+},
+"s56": {
+"message": "Oferit de pagină"
+},
+"s57": {
+"message": "Trimis la Mac Download Manager"
+},
+"s58": {
+"message": "Linkul s-a schimbat sau trimiterea a eșuat. Deschideți din nou panoul."
+},
+"s59": {
+"message": "Acest conținut este protejat și nu poate fi descărcat."
+},
+"s60": {
+"message": "Descărcare separată"
+},
+"s61": {
+"message": "Nu este nevoie de redare. Puteți închide pagina după ce Mac Download Manager primește descărcarea."
+},
+"s62": {
+"message": "Reîncărcați pagina video și încercați din nou."
+},
+"s63": {
+"message": "Caută calitățile disponibile"
+},
+"s64": {
+"message": "Se verifică…"
+},
+"s65": {
+"message": "{} Apăsați pentru a reîncerca."
+},
+"s66": {
+"message": "Cea mai bună calitate"
+},
+"s67": {
+"message": "Trimite la Mac Download Manager"
+},
+"s68": {
+"message": "Trimis"
+},
+"s69": {
+"message": "Trimiterea a eșuat. Reîncercați."
+},
+"s70": {
+"message": "Reîncărcați pagina, redați videoclipul, apoi deschideți din nou panoul."
+},
+"s71": {
+"message": "Întreabă site-ul despre calități"
+},
+"s72": {
+"message": "îmbinat în MP4"
+},
+"s73": {
+"message": "Copiat"
+},
+"s74": {
+"message": "Calitate video"
+},
+"s75": {
+"message": "Trimiterea a eșuat. Reîncercați."
+},
+"s76": {
+"message": "Browser"
+},
+"s77": {
+"message": "Descarcă prin Chrome cu autentificarea curentă"
+},
+"s78": {
+"message": "Nesalvat"
+},
+"s79": {
+"message": "Autentificați-vă din nou pe {}, apoi continuați. Progresul se păstrează."
+},
+"s80": {
+"message": "M-am autentificat, continuă"
+},
+"s81": {
+"message": "Se verifică versiunea fișierului…"
+},
+"s82": {
+"message": "Deschideți din nou panoul și reîncercați"
+},
+"s83": {
+"message": "Calitate necunoscută"
+},
+"s84": {
+"message": "Site-ul cere autentificare sau verificare. Nu s-a găsit nicio calitate descărcabilă."
+},
+"s85": {
+"message": "Pagina video a fost redirecționată. Linkul poate fi expirat sau necesită autentificare."
+},
+"s86": {
+"message": "Site-ul a refuzat accesul la videoclip."
+},
+"s87": {
+"message": "Prea multe cereri. Reîncercați mai târziu."
+},
+"s88": {
+"message": "Această pagină nu este acceptată."
+},
+"s89": {
+"message": "Acest videoclip este protejat la copiere. Mac Download Manager nu îl descarcă."
+},
+"s90": {
+"message": "Verificarea calităților a durat prea mult. Reîncercați mai târziu."
+},
+"s91": {
+"message": "Nu s-au găsit formate audio și video care pot fi îmbinate."
+},
+"s92": {
+"message": "Calitățile video nu au putut fi obținute. Verificați linkul și accesul la site."
+},
+"s93": {
+"message": "Mac Download Manager video al playerului"
+},
+"s94": {
+"message": "Mac Download Manager video {}"
+},
+"s95": {
+"message": "Doar imagine. Reîncărcați pagina pentru videoclipul complet."
+},
+"s96": {
+"message": "Durată {}"
+},
+"s97": {
+"message": "Mac Download Manager: Descarcă acest videoclip"
+},
+"s98": {
+"message": "Descarcă acest videoclip"
+},
+"s99": {
+"message": "Ascunde panoul"
+},
+"s100": {
+"message": "Trimis la Mac Download Manager"
+},
+"s101": {
+"message": "Trimiterea a eșuat. Verificați Mac Download Manager."
+},
+"s102": {
+"message": "Nu s-a putut porni. Reîncercați."
+},
+"s103": {
+"message": "Salvează în timpul redării"
+},
+"s104": {
+"message": "Se redă rapid, fără sunet, și se oprește după salvare"
+},
+"s105": {
+"message": "Se redă acum {}"
+},
+"s106": {
+"message": "Se verifică playerul…"
+},
+"s107": {
+"message": "nu trebuie să continue redarea"
+},
+"s108": {
+"message": "Se verifică calitățile…"
+},
+"s109": {
+"message": "Videoclipul s-a schimbat. Alegeți din nou."
+},
+"s110": {
+"message": "Videoclip complet"
+},
+"s111": {
+"message": "Poate fi doar imagine sau sunet"
+},
+"s112": {
+"message": "Se întreabă site-ul despre calități…"
+},
+"s113": {
+"message": "Ce se redă nu este videoclipul principal al paginii. Poate rulează o reclamă."
+},
+"s114": {
+"message": "Mac Download Manager nu a găsit un fișier complet sau o listă de calități."
+},
+"s115": {
+"message": "Verifică din nou calitățile"
+},
+"s116": {
+"message": "Setările de format sau dimensiune ascund toate sursele."
+},
+"s117": {
+"message": "Nu s-a găsit niciun videoclip descărcabil. Redați mai întâi videoclipul sau reîncărcați pagina și reîncercați."
+},
+"s118": {
+"message": "Caută mai multe calități"
+},
+"s119": {
+"message": "Întreabă site-ul"
+},
+"s120": {
+"message": "Fără cookie-uri și linkuri"
+},
+"s121": {
+"message": "Copierea a eșuat"
+},
+"s122": {
+"message": "Salvat {}"
+},
+"s123": {
+"message": "Lipsește de la {} la {}. Mac Download Manager revine automat la această parte."
+},
+"s124": {
+"message": "Se obține videoclipul. Nu închideți și nu reîncărcați pagina."
+},
+"s125": {
+"message": "Oprește salvarea"
+},
+"s126": {
+"message": "Renunță la ce s-a salvat"
+},
+"s127": {
+"message": "Se salvează {}"
+},
+"s128": {
+"message": "Ieși din ecranul complet"
+},
+"s129": {
+"message": "Ecran complet"
+},
+"s130": {
+"message": "Umple pagina dacă nu este disponibil"
+},
+"s131": {
+"message": "Folosește panoul complet"
+},
+"s132": {
+"message": "Folosește panoul mic"
+},
+"s133": {
+"message": "Toate site-urile"
+},
+"s134": {
+"message": "Ascunde acest panou"
+},
+"s135": {
+"message": "Doar pe această pagină"
+},
+"s136": {
+"message": "Nu afișa niciodată pe acest site"
+},
+"s137": {
+"message": "Descarcă linkurile selectate cu Mac Download Manager ({})"
+},
+"s138": {
+"message": "Videoclipul este protejat la copiere. Oprit, nu s-a salvat nimic."
+},
+"s139": {
+"message": "Videoclipul depășește 2 GB. Oprit."
+},
+"s140": {
+"message": "Pagina a trecut la alt videoclip. Oprit."
+},
+"s141": {
+"message": "Oprit"
+},
+"s142": {
+"message": "Salvarea a eșuat. Reîncercați."
+},
+"s143": {
+"message": "Se trimite la Mac Download Manager"
+},
+"s144": {
+"message": "Trimis. Confirmați descărcarea în Mac Download Manager."
+},
+"s145": {
+"message": "Preluarea pe părți a eșuat. Se reîncearcă dintr-o bucată."
+},
+"s146": {
+"message": "Aplicația Mac Download Manager nu a fost găsită. Reinstalați-o."
+},
+"s147": {
+"message": "Neconectat la Mac Download Manager. Deschideți o dată aplicația Mac Download Manager."
+},
+"s148": {
+"message": "Neconectat la Mac Download Manager. Deschideți o dată aplicația Mac Download Manager."
+},
+"s149": {
+"message": "Rapid, pe părți"
+},
+"s150": {
+"message": "Playere mici: {}"
+},
+"s151": {
+"message": "Apăsați pentru a schimba"
+},
+"s152": {
+"message": "Se preia în playere mici, în stânga jos. Confirmați în Mac Download Manager la final."
+},
+"s153": {
+"message": "YouTube cere autentificare, așa că descărcarea separată nu este disponibilă. Folosiți „Salvează în timpul redării” de mai sus."
+},
+"s154": {
+"message": "{}"
+},
+"s155": {
+"message": "✓ {}"
+},
+"s156": {
+"message": "Implicit"
+},
+"s157": {
+"message": "Cu o conexiune rapidă, mai multe playere sunt de obicei mai rapide, dar folosesc mai multă memorie și lățime de bandă. Reduceți numărul dacă scade calitatea sau se repetă părți. Videoclipurile scurte folosesc automat mai puține."
+},
+"s158": {
+"message": "se așteaptă sfârșitul reclamei"
+},
+"s159": {
+"message": "Conexiunea cu Mac Download Manager s-a pierdut. Verificați lista de descărcări și reîncercați."
+},
+"s160": {
+"message": "Transfer finalizat. Vedeți rezultatul în Mac Download Manager."
+},
+"s161": {
+"message": "Copiază"
+},
+"s162": {
+"message": "Maximă"
+},
+"s163": {
+"message": "Calitate"
+},
+"s164": {
+"message": "La clic pe panoul video"
+},
+"s165": {
+"message": "Alege calitatea de fiecare dată"
+},
+"s166": {
+"message": "Descarcă direct la calitate maximă"
+}
+}

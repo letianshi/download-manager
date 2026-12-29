@@ -1,0 +1,533 @@
+{
+"lang": {
+"message": "vi"
+},
+"name": {
+"message": "Mac Download Manager · Tải xuống và video"
+},
+"description": {
+"message": "Nhận lượt tải các tệp phổ biến, tìm video trên trang hiện tại và gửi đến ứng dụng Mac Download Manager trên máy Mac."
+},
+"force": {
+"message": "Gửi lượt tải tiếp theo đến Mac Download Manager (15 giây)"
+},
+"bypass": {
+"message": "Để Chrome xử lý lượt tải tiếp theo (15 giây)"
+},
+"menuLink": {
+"message": "Tải bằng Mac Download Manager"
+},
+"menuSingle": {
+"message": "Tải bằng Mac Download Manager trong một yêu cầu (liên kết dùng một lần)"
+},
+"menuSelected": {
+"message": "Tải các liên kết đã chọn bằng Mac Download Manager"
+},
+"menuAll": {
+"message": "Tải tất cả liên kết bằng Mac Download Manager"
+},
+"menuMedia": {
+"message": "Tải hình ảnh và video trên trang này bằng Mac Download Manager"
+},
+"s0": {
+"message": "Tải xuống"
+},
+"s1": {
+"message": "Tác vụ"
+},
+"s2": {
+"message": "Dừng"
+},
+"s3": {
+"message": "Đóng"
+},
+"s4": {
+"message": "Làm mới"
+},
+"s5": {
+"message": "Địa chỉ"
+},
+"s6": {
+"message": "Sao chép liên kết"
+},
+"s7": {
+"message": "Kích thước"
+},
+"s8": {
+"message": "Mở"
+},
+"s9": {
+"message": "Tệp"
+},
+"s10": {
+"message": "Nguồn"
+},
+"s11": {
+"message": "Xem"
+},
+"s12": {
+"message": "Mỗi"
+},
+"s13": {
+"message": "Trạng thái"
+},
+"s14": {
+"message": "Đăng nhập"
+},
+"s15": {
+"message": "OK"
+},
+"s16": {
+"message": "Tiếp tục"
+},
+"s17": {
+"message": "Tiếp tục tải"
+},
+"s18": {
+"message": "Xác nhận"
+},
+"s19": {
+"message": "Đang kiểm tra"
+},
+"s20": {
+"message": "Kết nối: {}"
+},
+"s21": {
+"message": "Khoảng {}"
+},
+"s22": {
+"message": "Không rõ"
+},
+"s23": {
+"message": "Video"
+},
+"s24": {
+"message": "Kết nối"
+},
+"s25": {
+"message": "Hiện"
+},
+"s26": {
+"message": "Không hiện"
+},
+"s27": {
+"message": "Có"
+},
+"s28": {
+"message": "Không"
+},
+"s29": {
+"message": "sau"
+},
+"s30": {
+"message": "Không làm gì"
+},
+"s31": {
+"message": "Sao chép chẩn đoán"
+},
+"s32": {
+"message": "Nhận các tệp phổ biến"
+},
+"s33": {
+"message": "Hiện bảng tải trên video web"
+},
+"s34": {
+"message": "Hiện nút tải khi chọn nhiều liên kết"
+},
+"s35": {
+"message": "Bảng video thu nhỏ"
+},
+"s36": {
+"message": "Đặt lại vị trí"
+},
+"s37": {
+"message": "Dùng một kết nối cho phiên trình duyệt"
+},
+"s38": {
+"message": "Tùy chỉnh bảng video"
+},
+"s39": {
+"message": "Định dạng hiển thị"
+},
+"s40": {
+"message": "Để trống là hiện tất cả"
+},
+"s41": {
+"message": "Cách nhau bằng dấu cách, ví dụ mp4 webm hls dash. Luồng cũng nhận m3u8 và mpd."
+},
+"s42": {
+"message": "Ẩn video thường nhỏ hơn"
+},
+"s43": {
+"message": "KB"
+},
+"s44": {
+"message": "Tệp không rõ kích thước vẫn hiện."
+},
+"s45": {
+"message": "Vị trí"
+},
+"s46": {
+"message": "Trên bên phải"
+},
+"s47": {
+"message": "Trên bên trái"
+},
+"s48": {
+"message": "Lưu và áp dụng"
+},
+"s49": {
+"message": "Đang kết nối…"
+},
+"s50": {
+"message": "Video trên trang này"
+},
+"s51": {
+"message": "Kiểm tra tên định dạng"
+},
+"s52": {
+"message": "Đã lưu"
+},
+"s53": {
+"message": "Đã kết nối với Mac Download Manager · Giữ Option và bấm liên kết để tải bằng Chrome"
+},
+"s54": {
+"message": "Hiện lại bảng video trên trang này"
+},
+"s55": {
+"message": "Đã khôi phục. Tải lại trang để thấy."
+},
+"s56": {
+"message": "Do trang cung cấp"
+},
+"s57": {
+"message": "Đã gửi đến Mac Download Manager"
+},
+"s58": {
+"message": "Liên kết đã đổi hoặc gửi thất bại. Hãy mở lại bảng này."
+},
+"s59": {
+"message": "Nội dung này được bảo vệ và không thể tải."
+},
+"s60": {
+"message": "Tải riêng"
+},
+"s61": {
+"message": "Không cần phát. Bạn có thể đóng trang khi Mac Download Manager đã nhận lượt tải."
+},
+"s62": {
+"message": "Tải lại trang video rồi thử lại."
+},
+"s63": {
+"message": "Tìm chất lượng có sẵn"
+},
+"s64": {
+"message": "Đang kiểm tra…"
+},
+"s65": {
+"message": "{} Bấm để thử lại."
+},
+"s66": {
+"message": "Chất lượng tốt nhất"
+},
+"s67": {
+"message": "Gửi đến Mac Download Manager"
+},
+"s68": {
+"message": "Đã gửi"
+},
+"s69": {
+"message": "Gửi thất bại. Hãy thử lại."
+},
+"s70": {
+"message": "Tải lại trang, phát video rồi mở lại bảng này."
+},
+"s71": {
+"message": "Hỏi trang về chất lượng"
+},
+"s72": {
+"message": "ghép thành MP4"
+},
+"s73": {
+"message": "Đã sao chép"
+},
+"s74": {
+"message": "Chất lượng video"
+},
+"s75": {
+"message": "Gửi thất bại. Hãy thử lại."
+},
+"s76": {
+"message": "Trình duyệt"
+},
+"s77": {
+"message": "Tải bằng Chrome với phiên đăng nhập hiện tại"
+},
+"s78": {
+"message": "Chưa lưu"
+},
+"s79": {
+"message": "Đăng nhập lại tại {} rồi tiếp tục. Tiến trình được giữ lại."
+},
+"s80": {
+"message": "Tôi đã đăng nhập, tiếp tục"
+},
+"s81": {
+"message": "Đang kiểm tra phiên bản tệp…"
+},
+"s82": {
+"message": "Mở lại bảng này và thử lại"
+},
+"s83": {
+"message": "Không rõ chất lượng"
+},
+"s84": {
+"message": "Trang yêu cầu đăng nhập hoặc xác minh. Không tìm thấy chất lượng tải được."
+},
+"s85": {
+"message": "Trang video đã chuyển hướng. Liên kết có thể đã hết hạn hoặc cần đăng nhập."
+},
+"s86": {
+"message": "Trang từ chối truy cập video."
+},
+"s87": {
+"message": "Quá nhiều yêu cầu. Hãy thử lại sau."
+},
+"s88": {
+"message": "Trang này không được hỗ trợ."
+},
+"s89": {
+"message": "Video này được chống sao chép. Mac Download Manager không tải."
+},
+"s90": {
+"message": "Kiểm tra chất lượng quá lâu. Hãy thử lại sau."
+},
+"s91": {
+"message": "Không tìm thấy định dạng âm thanh và video có thể ghép."
+},
+"s92": {
+"message": "Không lấy được chất lượng video. Kiểm tra liên kết và quyền truy cập trang."
+},
+"s93": {
+"message": "Luồng video của trình phát"
+},
+"s94": {
+"message": "Luồng {}"
+},
+"s95": {
+"message": "Chỉ có hình. Tải lại trang để lấy video đầy đủ."
+},
+"s96": {
+"message": "Thời lượng {}"
+},
+"s97": {
+"message": "Mac Download Manager: Tải video này"
+},
+"s98": {
+"message": "Tải video này"
+},
+"s99": {
+"message": "Ẩn bảng"
+},
+"s100": {
+"message": "Đã gửi đến Mac Download Manager"
+},
+"s101": {
+"message": "Gửi thất bại. Hãy kiểm tra Mac Download Manager."
+},
+"s102": {
+"message": "Không bắt đầu được. Hãy thử lại."
+},
+"s103": {
+"message": "Lưu khi đang phát"
+},
+"s104": {
+"message": "Phát nhanh không tiếng, dừng khi lưu xong"
+},
+"s105": {
+"message": "Đang phát {}"
+},
+"s106": {
+"message": "Đang kiểm tra trình phát…"
+},
+"s107": {
+"message": "không cần tiếp tục phát"
+},
+"s108": {
+"message": "Đang kiểm tra chất lượng…"
+},
+"s109": {
+"message": "Video đã đổi. Hãy chọn lại."
+},
+"s110": {
+"message": "Video đầy đủ"
+},
+"s111": {
+"message": "Có thể chỉ có hình hoặc tiếng"
+},
+"s112": {
+"message": "Đang hỏi trang về chất lượng…"
+},
+"s113": {
+"message": "Video chính của trang không phải video đang phát. Có thể đang phát quảng cáo."
+},
+"s114": {
+"message": "Mac Download Manager không tìm thấy tệp đầy đủ hoặc danh sách chất lượng."
+},
+"s115": {
+"message": "Kiểm tra lại chất lượng"
+},
+"s116": {
+"message": "Cài đặt định dạng hoặc kích thước đang ẩn mọi nguồn."
+},
+"s117": {
+"message": "Không tìm thấy video tải được. Hãy phát video trước, hoặc tải lại trang rồi thử lại."
+},
+"s118": {
+"message": "Tìm thêm chất lượng"
+},
+"s119": {
+"message": "Hỏi trang"
+},
+"s120": {
+"message": "Không có cookie hay liên kết"
+},
+"s121": {
+"message": "Sao chép thất bại"
+},
+"s122": {
+"message": "Đã lưu {}"
+},
+"s123": {
+"message": "Còn thiếu {} đến {}. Mac Download Manager sẽ tự quay lại phần này."
+},
+"s124": {
+"message": "Đang lấy video. Đừng đóng hoặc tải lại trang."
+},
+"s125": {
+"message": "Dừng lưu"
+},
+"s126": {
+"message": "Bỏ phần đã lưu"
+},
+"s127": {
+"message": "Đang lưu {}"
+},
+"s128": {
+"message": "Thoát toàn màn hình"
+},
+"s129": {
+"message": "Toàn màn hình"
+},
+"s130": {
+"message": "Lấp đầy trang nếu không dùng được"
+},
+"s131": {
+"message": "Dùng bảng đầy đủ"
+},
+"s132": {
+"message": "Dùng bảng thu nhỏ"
+},
+"s133": {
+"message": "Tất cả các trang"
+},
+"s134": {
+"message": "Ẩn bảng này"
+},
+"s135": {
+"message": "Chỉ trang này"
+},
+"s136": {
+"message": "Không bao giờ hiện trên trang web này"
+},
+"s137": {
+"message": "Tải các liên kết đã chọn bằng Mac Download Manager ({})"
+},
+"s138": {
+"message": "Video được chống sao chép. Đã dừng, không lưu gì."
+},
+"s139": {
+"message": "Video lớn hơn 2 GB. Đã dừng."
+},
+"s140": {
+"message": "Trang đã chuyển sang video khác. Đã dừng."
+},
+"s141": {
+"message": "Đã dừng"
+},
+"s142": {
+"message": "Lưu thất bại. Hãy thử lại."
+},
+"s143": {
+"message": "Đang gửi đến Mac Download Manager"
+},
+"s144": {
+"message": "Đã gửi. Hãy xác nhận lượt tải trong Mac Download Manager."
+},
+"s145": {
+"message": "Lấy theo từng phần thất bại. Đang thử lại một lượt."
+},
+"s146": {
+"message": "Không tìm thấy ứng dụng Mac Download Manager. Hãy cài đặt lại."
+},
+"s147": {
+"message": "Chưa kết nối với Mac Download Manager. Hãy mở ứng dụng Mac Download Manager một lần."
+},
+"s148": {
+"message": "Chưa kết nối với Mac Download Manager. Hãy mở ứng dụng Mac Download Manager một lần."
+},
+"s149": {
+"message": "Nhanh, theo từng phần"
+},
+"s150": {
+"message": "Trình phát nhỏ: {}"
+},
+"s151": {
+"message": "Bấm để thay đổi"
+},
+"s152": {
+"message": "Lấy bằng các trình phát nhỏ ở góc dưới bên trái. Xác nhận trong Mac Download Manager khi xong."
+},
+"s153": {
+"message": "YouTube yêu cầu đăng nhập nên không tải riêng được. Hãy dùng “Lưu khi đang phát” ở trên."
+},
+"s154": {
+"message": "{}"
+},
+"s155": {
+"message": "✓ {}"
+},
+"s156": {
+"message": "Mặc định"
+},
+"s157": {
+"message": "Với mạng nhanh, nhiều trình phát thường nhanh hơn nhưng tốn bộ nhớ và băng thông hơn. Hãy giảm bớt nếu chất lượng giảm hoặc phải lấy lại nhiều lần. Video ngắn tự động dùng ít hơn."
+},
+"s158": {
+"message": "đang chờ quảng cáo kết thúc"
+},
+"s159": {
+"message": "Mất kết nối với Mac Download Manager. Kiểm tra danh sách tải rồi thử lại."
+},
+"s160": {
+"message": "Truyền tải đã xong. Xem kết quả trong Mac Download Manager."
+},
+"s161": {
+"message": "Sao chép"
+},
+"s162": {
+"message": "Cao nhất"
+},
+"s163": {
+"message": "Chất lượng"
+},
+"s164": {
+"message": "Khi bấm vào bảng video"
+},
+"s165": {
+"message": "Chọn chất lượng mỗi lần"
+},
+"s166": {
+"message": "Tải ngay chất lượng cao nhất"
+}
+}

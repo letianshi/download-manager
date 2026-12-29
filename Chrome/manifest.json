@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Flux · 下载与视频",
+  "name": "__MSG_name__",
   "version": "0.25.1",
   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxtSiX3JM78KpcZ3GLZr87f9modYaRIO8MaKslRfH0nMAAt7H9ySJywS3U4JwikGZHJnRtfchSz3giKjb1Oc3qSuhLrFBbUfdkYcSAH1/q+7CgWjKSBLCZQigrKWchP/Jyck91WJlFOenEeXwXV9YRtgO5QsFM71lWJYHllf3XhQVlJFAc4hhwL+aOy0omcw0g6B0bSvWJZYNf86G/ic+1h0BM+q8AHfjuGfKNOUS7YWZpii54TRx3iFFiqOpVok00+NOwue0hwVY2p/dtS0O4d4jpGQlSS8wdpCLECB2n/zm4pcraTKtwS/RI+1tNJYC9fd5D/7TMuIAOQ9EdJLb0wIDAQAB",
   "permissions": [
@@ -19,7 +19,7 @@
   ],
   "action": {
     "default_popup": "popup.html",
-    "default_title": "Flux · 下载与视频"
+    "default_title": "__MSG_name__"
   },
   "background": {
     "service_worker": "worker.js"
@@ -54,6 +54,7 @@
         "https://*/*"
       ],
       "js": [
+        "i18n.js",
         "quality.js",
         "video.js"
       ],
@@ -65,21 +66,22 @@
     "32": "flux32.png",
     "128": "flux128.png"
   },
-  "description": "自动接管常见文件，识别当前页面的视频并发送至本机 Flux。",
+  "description": "__MSG_description__",
   "commands": {
     "force": {
       "suggested_key": {
         "default": "Ctrl+Shift+8"
       },
       "global": true,
-      "description": "下一次下载强制交给 Flux（15 秒）"
+      "description": "__MSG_force__"
     },
     "bypass": {
       "suggested_key": {
         "default": "Ctrl+Shift+9"
       },
       "global": true,
-      "description": "下一次下载交给 Chrome（15 秒）"
+      "description": "__MSG_bypass__"
     }
-  }
+  },
+  "default_locale": "en"
 }

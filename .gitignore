@@ -3,6 +3,6 @@ __pycache__/
 *.pyc
 /build/
 /vendor/
-/Flux.app/
+/MacDownloadManager.app/
 /.env
 *.pem

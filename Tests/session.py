@@ -44,7 +44,7 @@ for previous,expected in [(b'abc',True),(b'abd',False)]:
    assert p.with_suffix('.error').exists() and not p.with_suffix('.ready').exists()
    assert (directory/'session.part').read_bytes()==b'abc'
 print('PASS resume seam check and reject mismatched prefix')
-# Claud⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠e 第 18 轮：保活帧不写数据、可穿插在按序数据之间；未建立断点（非分段模式）时保活帧视为错误
+# Claude 第 18 轮：保活帧不写数据、可穿插在按序数据之间；未建立断点（非分段模式）时保活帧视为错误
 import re
 ns['re']=re
 with TemporaryDirectory() as d:

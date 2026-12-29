@@ -53,6 +53,7 @@ with tempfile.TemporaryDirectory() as d:
  def run(route,expected=0,**opts):
   global seen
   seen=[]
+  Path("ranges.json").unlink(missing_ok=True)
   now=time.monotonic()
   rc=subprocess.run([sys.executable,code/'transfer.py'],input=json.dumps(dict(cfg,url=url+route,count=1,**opts)).encode(),timeout=30).returncode
   duration=time.monotonic()-now

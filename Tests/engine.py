@@ -2,7 +2,7 @@
 """PNG 外壳拆解：本机站点提供清单和分段（压缩与未压缩），引擎合并后内容应与原分段一致；普通图片不改动。"""
 import http.server,os,shutil,struct,subprocess,sys,tempfile,threading,zlib
 from pathlib import Path
-R=Path(__file__).resolve().parent.parent;A=R/'Flux.app/Contents'
+R=Path(__file__).resolve().parent.parent;A=R/'MacDownloadManager.app/Contents'
 FF=os.environ.get('FLUX_TEST_FFMPEG') or shutil.which('ffmpeg') or sys.exit('测试需要带 libx264 的 ffmpeg：brew install ffmpeg')
 def chunk(t,d):return struct.pack('>I',len(d))+t+d+struct.pack('>I',zlib.crc32(t+d))
 def wrap(d,z):return b'\x89PNG\r\n\x1a\n'+chunk(b'IHDR',b'\0'*13)+chunk(b'roUd',bytes([z])+(zlib.compress(d) if z else d))+chunk(b'IEND',b'')
@@ -23,7 +23,7 @@ with tempfile.TemporaryDirectory() as t:
     assert out[0].read_bytes()==raw,'合并内容不一致'
     sys.path.insert(0,str(A/'Resources/modules'));sys.path.insert(0,str(R/'Source'));sys.dont_write_bytecode=True
     import engine
-    # 清单或分段⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠直接接在完整图片后面
+    # 清单或分段直接接在完整图片后面
     blank=wrap(b'x',0).replace(b'roUd',b'teXt');jpg=b'\xff\xd8\xff\xe0'+b'\0'*300+b'\xff\xd9'
     for head in(blank,jpg):
         assert engine.unwrap(head+raw)==raw and engine.unwrap(head+b'#EXTM3U\nx')==b'#EXTM3U\nx' and engine.unwrap(head) is None

@@ -1,0 +1,631 @@
+1. 设置起始页	1. Nastavte úvodní stránku
+2. 选择保存位置	2. Vyberte místo uložení
+3. 设置页面和文件过滤器	3. Nastavte filtry stránek a souborů
+4. 选择要下载的文件	4. Vyberte soubory ke stažení
+Chrome 自动接管的扩展名（空格分隔）	Typy souborů přebírané z Chromu (oddělené mezerami)
+Mac Download Manager	Mac Download Manager
+Mac Download Manager 是一款适用于 macOS 的下载管理器，支持多连接下载、断点续传、视频合并和站点抓取。	Mac Download Manager je správce stahování pro macOS s více připojeními, navazováním, slučováním videa a stahováním webů.
+FTP 使用被动模式（PASV）	Použít pasivní režim (PASV) pro FTP
+http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
+上一步	Zpět
+下一步	Další
+下载	Stahování
+下载失败	Stažení se nezdařilo
+下载完成	Stažení dokončeno
+下载状态	Stav stahování
+下载队列	Fronta stahování
+下载限额	Limit stahování
+下载顺序（上方先开始）	Pořadí stahování (shora dolů)
+不再显示此对话框	Toto okno již nezobrazovat
+不接管以下网站及子域名	Nepřebírat stahování z těchto webů a jejich subdomén
+不限速	Bez omezení
+临时文件目录（仅对之后新建的普通任务生效）	Dočasná složka (jen pro nová běžná stahování)
+仅 HTTPS 普通文件，Basic 授权仅用于此任务，退出后清除。	Pouze běžné soubory HTTPS. Autorizace Basic platí jen pro toto stahování a při ukončení se vymaže.
+仅作用于扩展支持的常用类型，浏览器安全检查保持启用。	Platí jen pro běžné typy, které rozšíření podporuje. Bezpečnostní kontroly prohlížeče zůstávají zapnuté.
+仅使用单连接的域名，空格分隔	Domény omezené na jedno připojení, oddělené mezerami
+仅在服务器没有 ETag 时生效。文件内容变化但长度不变时可能拼接出错误文件，默认关闭。	Platí jen tehdy, když server neposílá ETag. Pokud se soubor změní, ale délka zůstane stejná, výsledek může být poškozený. Ve výchozím stavu vypnuto.
+仅检查起始页同源的公开链接，遵守 robots.txt。项目设置会保存在本机。	Kontroluje jen veřejné odkazy na stejném webu jako úvodní stránka a řídí se souborem robots.txt. Nastavení projektu se ukládá v tomto Macu.
+从文本导入链接…	Importovat odkazy z textu…
+从队列移除	Odebrat z fronty
+以下站点通过浏览器登录会话接入 Mac Download Manager	Weby, které s Mac Download Manager používají vaše přihlášení v prohlížeči
+任务	Úlohy
+优先下载	Stáhnout jako první
+优先使用各分类记住的目录	Upřednostnit zapamatovanou složku každé kategorie
+传输速度	Rychlost
+使用小图标工具栏	Malé ikony panelu nástrojů
+使用授权	Použít autorizaci
+使用系统代理设置	Použít nastavení proxy systému
+使用说明	Uživatelská příručka
+例如 example.org example.net	Příklad: example.org example.net
+例如 example.org 包括其子域名。请先在 Chrome 登录。Mac Download Manager 只接收文件内容，不保存浏览器的登录凭据。	Například example.org zahrnuje i subdomény. Nejprve se přihlaste v Chromu. Mac Download Manager přijímá jen obsah souboru a přihlašovací údaje prohlížeče neukládá.
+保存到	Uložit do
+保存项目…	Uložit projekt…
+保留站点目录结构	Zachovat strukturu složek webu
+停止	Zastavit
+停止下载	Zastavit stahování
+停止时间	Čas zastavení
+停止队列	Zastavit frontu
+全选	Vybrat vše
+全部停止	Zastavit vše
+共 %lld 个文件	Soubory: %lld
+关于 Mac Download Manager	O aplikaci Mac Download Manager
+关闭	Zavřít
+分段视频没有固定大小，总大小按已下载的分段估算	Segmentovaná videa nemají pevnou velikost. Celková velikost se odhaduje z dosud stažených segmentů.
+分段进度    %lld 个分片    最多 %lld 个连接	Segmenty: %lld    Max. připojení: %lld
+分类	Kategorie
+分类名称	Název kategorie
+删除	Smazat
+刷新	Obnovit
+剩余时间	Zbývající čas
+加入队列	Přidat do fronty
+动态分段    活动连接 %lld    已拆分 %lld 次    重试 %lld 次    平均 %@/秒	Dynamické segmenty    Aktivní: %lld    Rozdělení: %lld    Opakování: %lld    Průměr: %@/s
+参数	Argumenty
+取消	Zrušit
+另存为	Uložit jako
+只把以下网站的文件放入此分类（空格分隔，留空表示所有网站）	Jen soubory z těchto webů (oddělené mezerami, prázdné = všechny)
+合并 HLS / DASH 视频为 MP4	Sloučit video HLS / DASH do MP4
+同时下载    %lld 个文件	Současně stahované soubory: %lld
+同时下载的文件数    %lld	Současně stahované soubory: %lld
+同时下载视频分片数    %lld	Současně stahované segmenty videa: %lld
+在指定时间停止队列	Zastavit frontu v nastavený čas
+在指定时间开始所选队列	Spustit vybranou frontu v nastavený čas
+在队列中上移	Posunout ve frontě nahoru
+在队列中下移	Posunout ve frontě dolů
+地址	Adresa
+地址无效，请勿在代理地址中填写密码。	Neplatná adresa. Do adresy proxy nepište heslo.
+地址，如 example.org/files	Adresa, např. example.org/files
+域名，用空格分隔	Domény oddělené mezerami
+复制介绍	Kopírovat text
+复制链接	Kopírovat odkaz
+大小	Velikost
+完成	Hotovo
+完成后保留下载完成窗口	Po dokončení stažení zobrazit okno
+完成后检查文件	Dokončené soubory zkontrolovat pomocí
+密码	Heslo
+导出链接…	Exportovat odkazy…
+小时最多	hod., nejvýše
+属性	Vlastnosti
+工具栏	Panel nástrojů
+已下载	Staženo
+已选 %lld 项	Vybráno: %lld
+已选择 %lld 个	Vybráno: %lld
+已选择本次授权。如需视频合并，请取消并重新添加无授权链接。	Pro toto stahování je zapnutá autorizace. Chcete-li sloučit video, zrušte okno a přidejte odkaz znovu bez autorizace.
+帮助	Nápověda
+应用需保持打开。只安排标为 Q 的任务。失败的文件每 30 秒移到队尾重试，最多 5 次。	Nechte aplikaci otevřenou. Plánují se jen stahování označená Q. Neúspěšné soubory se každých 30 sekund přesunou na konec fronty a zkusí se až 5krát.
+开启限速器	Zapnout omezovač rychlosti
+开始下载	Spustit stahování
+开始下载时的进度窗口	Okno průběhu při zahájení stahování
+开始抓取	Zahájit stahování webu
+开始抓取会直接在所选目录创建独立文件夹，保存页面、图片和样式，重写站内链接。其他文件仍需从结果中选择。	Na zvoleném místě se vytvoří samostatná složka, uloží se stránky, obrázky a styly a přepíší se interní odkazy. Ostatní soubory je třeba vybrat z výsledků.
+开始时间	Čas spuštění
+开始队列	Spustit frontu
+恢复系统下载目录	Použít systémovou složku Stahování
+恢复默认	Obnovit výchozí
+恢复默认布局	Obnovit výchozí rozložení
+恢复默认设置	Obnovit výchozí nastavení
+手动添加的下载使用的 User-Agent（留空为默认）	User-Agent pro ručně přidaná stahování (prázdné = výchozí)
+打开	Otevřít
+打开分类目录	Otevřít složku kategorie
+打开文件夹	Otevřít složku
+打开方式…	Otevřít v aplikaci…
+打开离线首页	Otevřít offline domovskou stránku
+打开项目…	Otevřít projekt…
+扩展名，以空格分隔	Přípony souborů oddělené mezerami
+扩展名，用空格分隔	Přípony souborů oddělené mezerami
+批量下载…	Hromadné stažení…
+抓取时另存离线网站	Uložit také offline kopii webu
+排除含有以下文字的地址	Vynechat adresy obsahující tento text
+描述	Popis
+搜索文件名	Hledat názvy souborů
+播放提示音	Přehrávat zvuky
+改用 Chrome 下载	Stáhnout Chromem
+文件	Soubor
+文件名	Název souboru
+文件大小	Velikost souboru
+断点续传	Lze navázat
+新建抓取项目…	Nový projekt stahování webu…
+新建队列…	Nová fronta…
+显示下载进度	Zobrazit průběh stahování
+显示分类	Zobrazit kategorie
+显示分类树	Zobrazit seznam kategorií
+显示文字	Zobrazit text
+显示浏览器下载文件信息时立即开始下载	Začít stahovat hned, když je otevřené okno s informacemi o souboru
+显示详情 ≫	Zobrazit podrobnosti ≫
+普通任务限速	Limit rychlosti běžných stahování
+普通文件代理	Proxy pro běžné soubory
+暂停	Pozastavit
+最多访问    %lld 页	Max. navštívených stránek: %lld
+最大连接数	Max. připojení
+来源	Zdroj
+查看	Zobrazení
+每	Každých
+每个任务的速度上限	Limit rychlosti na jedno stahování
+每行一个 HTTP、HTTPS 或 FTP 链接	Jeden odkaz HTTP, HTTPS nebo FTP na řádek
+浏览…	Procházet…
+浏览器接管前显示下载文件信息	Před převzetím stahování z prohlížeče zobrazit informace o souboru
+添加	Přidat
+添加 URL…	Přidat URL…
+添加分类	Přidat kategorii
+添加分类…	Přidat kategorii…
+清空	Vymazat
+点「稍后下载」时选择队列	Po kliknutí na „Stáhnout později“ se zeptat na frontu
+状态	Stav
+用户名	Uživatelské jméno
+留空使用默认网络。代理不用于视频合并和抓取器。	Pro výchozí síť nechte prázdné. Proxy se nepoužívá pro slučování videa ani stahování webů.
+登录	Přihlášení
+监视剪贴板中的下载链接	Sledovat odkazy ke stažení ve schránce
+目录	Složka
+确定	OK
+确认前只写入临时目录。取消或稍后下载会丢弃临时内容。	Dokud nepotvrdíte, data jsou jen v dočasné složce. Zrušením nebo odložením se zahodí.
+移除分类，保留文件	Odebrat kategorii, soubory ponechat
+移除队列，任务转入主队列	Odebrat frontu a přesunout její stahování do hlavní fronty
+程序路径，例如 /usr/local/bin/clamscan	Cesta k programu, např. /usr/local/bin/clamscan
+稍后下载	Stáhnout později
+站点抓取器…	Stahování webů…
+继续	Pokračovat
+继续下载	Pokračovat ve stahování
+续传时忽略文件修改时间变化	Při navázání ignorovat změnu času úpravy
+编辑分类…	Upravit kategorii…
+网页文件	Soubor z webové stránky
+自动拆分剩余区间并复用 HTTP 连接	Automaticky dělit zbývající části a znovu používat připojení HTTP
+计划任务	Plánovač
+计划任务…	Plánovač…
+记住此分类的保存目录	Zapamatovat tuto složku pro kategorii
+账号登录（默认 HTTPS，仅匹配指定主机和端口。子域用 *.example.org，明文 FTP 需写 ftp://）	Přihlášení k webům (výchozí HTTPS, jen přesný hostitel a port. Pro subdomény použijte *.example.org, pro nešifrované FTP ftp://)
+跟随链接深度    %lld	Hloubka odkazů: %lld
+跟随限速器（%lld MiB/s）	Podle omezovače (%lld MiB/s)
+连接超时    %lld 秒	Časový limit připojení: %lld s
+选择列	Vybrat sloupce
+选项	Možnosti
+重新连接	Zkusit znovu
+重试次数    %lld	Opakování: %lld
+队列名称	Název fronty
+队列完成后	Po dokončení fronty
+限速	Limit rychlosti
+限速器	Omezovač rychlosti
+隐藏详情 ≪	Skrýt podrobnosti ≪
+默认下载目录	Výchozí složka stahování
+等待中	Čeká
+已暂停	Pozastaveno
+连接中	Připojování
+连接中…	Připojování…
+下载中	Stahuje se
+已完成	Dokončeno
+未完成	Nedokončeno
+确认	Potvrdit
+正在合并	Slučování
+正在合并 {}%	Slučování {} %
+正在检查	Kontrola
+{} 连接	Připojení: {}
+检查程序报告异常（退出码 {}）	Kontrolní program nahlásil problém (návratový kód {})
+主下载队列	Hlavní fronta
+约 {}	Přibližně {}
+未知	Neznámé
+请先把 Mac Download Manager 移到「应用程序」文件夹	Nejprve přesuňte Mac Download Manager do složky Aplikace
+从那里打开后，才能连接浏览器扩展。	Otevřete ho odtud, aby se rozšíření prohlížeče mohlo připojit.
+需要登录，请在 Chrome 中继续	Je nutné přihlášení. Pokračujte v Chromu.
+无权访问，请检查登录状态	Přístup odepřen. Zkontrolujte, zda jste přihlášeni.
+文件版本、区间或等待时间异常，请稍后重试	Verze souboru, rozsah nebo čekací doba nejsou platné. Zkuste to později.
+磁盘空间不足，请清理后继续，已保留分段	Nedostatek místa na disku. Uvolněte místo a pokračujte. Stažené části zůstávají.
+传输中断，已保留分段，请重试	Přenos byl přerušen. Stažené části zůstávají. Zkuste to znovu.
+分段不完整	Neúplné segmenty
+浏览器文件大小不匹配	Velikost souboru neodpovídá prohlížeči
+Mac Download Manager 项目.json	Projekt Mac Download Manager.json
+站点抓取器	Stahování webů
+正在保存静态页面和资源…	Ukládání stránek a prostředků…
+正在分析页面…	Analýza stránek…
+未能读取页面	Stránku nelze načíst
+已检查 {} 页，找到 {} 个文件，跳过 {} 个异常页面	Zkontrolované stránky: {}. Nalezené soubory: {}. Přeskočené stránky: {}
+。已保存 {} 份离线资源，未保存 {} 份。	. Uložené offline prostředky: {}. Neuložené: {}.
+离线首页	Offline domovská stránka
+离线网站	Offline web
+没有可保存的 HTML 页面	Žádné stránky HTML k uložení
+请输入有效的 HTTP 或 HTTPS 起始页	Zadejte platnou úvodní stránku HTTP nebo HTTPS
+常规	Obecné
+文档	Dokumenty
+压缩文件	Archivy
+音乐	Hudba
+程序	Programy
+视频	Video
+文件类型	Typy souborů
+连接	Připojení
+保存至	Uložit do
+代理	Proxy
+站点登录	Přihlášení k webům
+显示	Zobrazit
+最小化	Minimalizované
+不显示	Nezobrazovat
+授权下载需要 HTTPS	Stahování s autorizací vyžaduje HTTPS
+网络错误	Chyba sítě
+会话中断，已保存断点	Relace byla přerušena. Průběh je uložen.
+请在原网页重新发起此下载	Spusťte toto stahování znovu z původní webové stránky
+登录已失效，请在 Chrome 重新登录后从 Mac Download Manager 扩展继续	Vaše přihlášení vypršelo. Přihlaste se znovu v Chromu a pokračujte z rozšíření Mac Download Manager.
+无法读取会话文件，请登录后重新点击下载	Soubor nelze načíst. Přihlaste se a znovu klikněte na stažení.
+是（验证文件版本）	Ano (verze souboru ověřena)
+是（FTP REST）	Ano (FTP REST)
+是	Ano
+否	Ne
+会话文件长度不一致	Délka souboru nesouhlasí
+视频页对 Mac Download Manager 返回跳转，请在网页播放后从浮窗选择画质	Stránka s videem Mac Download Manager přesměrovala. Přehrajte video na stránce a vyberte kvalitu v panelu videa.
+视频地址已失效或被站点拒绝，请回到网页重新点击下载	Odkaz na video vypršel nebo ho web odmítl. Vraťte se na stránku a znovu klikněte na stažení.
+站点限流，请稍后继续	Web omezuje počet požadavků. Pokračujte později.
+视频合并失败，请检查链接、访问权限或媒体格式	Video nelze sloučit. Zkontrolujte odkaz, svůj přístup nebo formát média.
+FTP 文件长度不一致，已保留已下载部分	Délka souboru FTP nesouhlasí. Stažená část zůstává.
+拒绝访问，请检查授权	Přístup odepřen. Zkontrolujte autorizaci.
+服务器繁忙，请稍后继续	Server je zaneprázdněný. Pokračujte později.
+服务器返回了网页而不是文件，链接可能已过期或需要登录	Server místo souboru vrátil webovou stránku. Odkaz mohl vypršet nebo vyžaduje přihlášení.
+服务器分段响应异常，请重新开始	Server poslal neplatnou odpověď na rozsah. Začněte znovu.
+文件长度异常	Neočekávaná délka souboru
+合并长度错误	Sloučený soubor má nesprávnou délku
+无法写入下载安全标记	Nelze zapsat bezpečnostní značku stahování
+编辑分类	Upravit kategorii
+Mac Download Manager 下载列表.txt	Odkazy Mac Download Manager.txt
+批量下载	Hromadné stažení
+请输入有效的 HTTPS 域名或 ftp:// 地址，账号密码不能含控制字符	Zadejte platnou doménu HTTPS nebo adresu ftp://. Uživatelské jméno a heslo nesmějí obsahovat řídicí znaky.
+钥匙串保存失败，站点设置未更改	Nelze uložit do klíčenky. Nastavení webu se nezměnilo.
+已接收 {}	Přijato {}
+已接收 {}，等待确认	Přijato {}, čeká se na potvrzení
+下载文件信息	Informace o stahovaném souboru
+正在获取…	Zjišťování velikosti…
+{}（{} 字节）	{} (bajtů: {})
+已达到下载限额，{} 自动继续	Limit stahování byl dosažen. Automatické pokračování: {}
+稍后	později
+无法读取系统代理设置	Nastavení proxy systému nelze načíst
+已读取系统 HTTPS 代理	Proxy HTTPS systému byla načtena
+已读取系统 HTTP 代理	Proxy HTTP systému byla načtena
+已读取系统 SOCKS 代理	Proxy SOCKS systému byla načtena
+系统未设置手动代理（自动配置脚本不支持），已清空	V systému není nastavena ruční proxy (automatické skripty nejsou podporovány). Vymazáno.
+无	Nedělat nic
+队列“{}”已完成	Fronta „{}“ je dokončena
+60 秒后将{}。	Za 60 sekund: {}.
+立即执行	Provést hned
+退出 Mac Download Manager	Ukončit Mac Download Manager
+关闭计算机	Vypnout počítač
+添加 URL	Přidat URL
+文件属性	Vlastnosti souboru
+此链接已在下载列表中	Tento odkaz už je v seznamu stahování
+以编号文件名添加	Přidat s číslovaným názvem
+显示已有文件	Zobrazit existující soubor
+继续已有任务	Pokračovat v existujícím stahování
+加入哪个下载队列？	Která fronta stahování?
+删除 {} 条下载记录？	Smazat vybrané záznamy o stahování ({})?
+未完成的分片会一并移除。已保存的文件将保留。	Odstraní se i nedokončené části. Uložené soubory zůstanou.
+{}/秒	{}/s
+检测中	Kontrola
+新建队列	Nová fronta
+告诉朋友	Doporučit příteli
+删除已完成	Smazat dokončené
+站点抓取	Stahovač webů
+最后尝试日期	Poslední pokus
+添加日期	Datum přidání
+全部下载	Všechna stahování
+队列	Fronty
+抓取项目	Stahovač webů
+打开 Mac Download Manager	Otevřít Mac Download Manager
+欢迎使用 Mac Download Manager	Vítejte ve Mac Download Manager
+用户协议	Podmínky použití
+隐私政策	Zásady ochrany soukromí
+第三方许可	Licence třetích stran
+复制诊断信息	Kopírovat diagnostiku
+版本 %@	Verze %@
+连接浏览器	Připojit prohlížeč
+连接浏览器…	Připojit prohlížeč…
+装上扩展后，在 Chrome 里点下载会交给 Mac Download Manager，网页视频上会出现下载按钮。只需要设置一次。	S rozšířením se stahování, na která kliknete v Chromu, posílají do Mac Download Manager a u webových videí se objeví tlačítko stažení. Nastavuje se jen jednou.
+打开 Chrome，把地址 chrome://extensions 粘贴到地址栏并按回车。	Otevřete Chrome, vložte chrome://extensions do adresního řádku a stiskněte Return.
+复制地址	Kopírovat adresu
+打开 Chrome	Otevřít Chrome
+没有找到 Chrome，请先安装。	Chrome nebyl nalezen. Nejprve ho nainstalujte.
+打开页面右上角的“开发者模式”，之后请保持打开。	Vpravo nahoře na stránce zapněte „Režim pro vývojáře“ a nechte ho zapnutý.
+把访达里的 Mac Download Manager Extension 文件夹拖到这个页面上。	Přetáhněte složku Mac Download Manager Extension z Finderu na tuto stránku.
+在访达中显示文件夹	Zobrazit složku ve Finderu
+已连接，扩展版本 {}	Připojeno, verze rozšíření {}
+以前连接过，现在没有收到扩展的消息。请打开 Chrome，确认“开发者模式”仍开着，再等一分钟。	Rozšíření už bylo připojené, ale teď neodpovídá. Otevřete Chrome, ověřte, že je režim pro vývojáře stále zapnutý, a minutu počkejte.
+正在等待扩展连接…	Čeká se na rozšíření…
+自动接管常见文件	Přebírat běžné soubory
+在网页播放器上显示视频下载面板	Zobrazovat panel stahování u webových videí
+选中多个链接时显示下载按钮	Při výběru více odkazů zobrazit tlačítko stažení
+视频面板迷你模式	Malý panel videa
+重置位置	Obnovit polohu
+浏览器会话只用一个连接	Pro relace prohlížeče používat jedno připojení
+自定义视频下载面板	Přizpůsobit panel videa
+显示的格式	Zobrazené formáty
+留空显示全部	Prázdné zobrazí vše
+空格分隔，例如 mp4 webm hls dash。流媒体也支持 m3u8 和 mpd。	Oddělte mezerami, např. mp4 webm hls dash. Pro streamy lze zadat i m3u8 a mpd.
+隐藏小于	Skrýt běžná videa menší než
+KB 的普通视频	KB
+未知大小的文件仍显示。	Soubory neznámé velikosti se zobrazí i tak.
+位置	Poloha
+右上角	Vpravo nahoře
+左上角	Vlevo nahoře
+保存并应用	Uložit a použít
+正在连接…	Připojování…
+当前页面的视频	Videa na této stránce
+请检查格式名称	Zkontrolujte názvy formátů
+已保存	Uloženo
+本机桥接正常 · 按 Option 点击可绕过接管	Připojeno k Mac Download Manager · Kliknutím na odkaz s klávesou Option stáhnete Chromem
+在此网站恢复视频面板	Znovu zobrazovat panel videa na tomto webu
+已恢复，刷新页面后生效	Obnoveno. Načtěte stránku znovu.
+网页提供下载	Nabízeno stránkou
+已发送至 Mac Download Manager	Odesláno do Mac Download Manager
+链接已变化或发送失败，请重新打开面板	Odkaz se změnil nebo se odeslání nezdařilo. Otevřete panel znovu.
+媒体受保护，无法独立下载。	Toto médium je chráněné a nelze ho stáhnout.
+独立下载	Samostatné stažení
+无需播放。请在 Mac Download Manager 接收任务后关闭网页。	Přehrávání není nutné. Až Mac Download Manager stahování převezme, můžete stránku zavřít.
+请刷新视频页后重试。	Načtěte stránku s videem znovu a zkuste to ještě jednou.
+查询独立下载画质	Najít dostupné kvality
+正在查询…	Kontrola…
+{} 点击重试	{} Kliknutím zkusíte znovu.
+自动选择最高画质	Nejlepší kvalita
+发送至 Mac Download Manager	Odeslat do Mac Download Manager
+已发送	Odesláno
+发送失败，请重试	Odeslání se nezdařilo. Zkuste to znovu.
+请刷新页面并播放视频，再打开此面板。	Načtěte stránku znovu, přehrajte video a pak otevřete tento panel.
+向网站查询清晰度	Zeptat se webu na kvality
+合并为 MP4	sloučeno do MP4
+已复制	Zkopírováno
+视频清晰度	Kvalita videa
+发送失败，点击重试	Odeslání se nezdařilo. Zkuste to znovu.
+浏览器	Prohlížeč
+由 Chrome 使用当前登录状态下载	Stáhnout Chromem s aktuálním přihlášením
+未保存	Neuloženo
+{} 未设置	{} nenastaveno
+请在原网站重新登录 {}，然后继续。断点已保留。	Přihlaste se znovu na {} a pokračujte. Průběh zůstává.
+已重新登录，继续下载	Jsem přihlášen(a), pokračovat
+正在验证文件版本…	Kontrola verze souboru…
+请重新打开面板再试	Otevřete tento panel znovu a zkuste to ještě jednou
+清晰度未知	Neznámá kvalita
+站点要求登录或验证，Mac Download Manager 未获取可下载的画质。	Web vyžaduje přihlášení nebo ověření. Nebyla nalezena žádná kvalita ke stažení.
+视频页面发生跳转，链接可能失效或需要登录。	Stránka s videem byla přesměrována. Odkaz mohl vypršet nebo vyžaduje přihlášení.
+站点拒绝访问视频。	Web odepřel přístup k videu.
+请求过于频繁，请稍后重试。	Příliš mnoho požadavků. Zkuste to později.
+下载引擎没有适配这个网页。	Tato stránka není podporována.
+此视频受版权保护，Mac Download Manager 不会下载。	Toto video je chráněno proti kopírování. Mac Download Manager ho nestahuje.
+画质查询超时，请稍后重试。	Kontrola kvalit trvala příliš dlouho. Zkuste to později.
+未找到可合并的音视频格式。	Nebyly nalezeny formáty zvuku a videa, které lze sloučit.
+未获取完整视频画质，请检查链接及站点访问权限。	Kvality videa nelze zjistit. Zkontrolujte odkaz a svůj přístup k webu.
+{} 60 帧	{} 60 fps
+{} 高码率	{} vysoký datový tok
+播放器视频流	Videostream přehrávače
+{} 流	Stream {}
+仅画面，刷新网页可取完整视频	Jen obraz. Pro celé video načtěte stránku znovu.
+时长 {}	Délka {}
+Mac Download Manager：下载此视频	Mac Download Manager: Stáhnout toto video
+下载此视频	Stáhnout toto video
+隐藏面板	Skrýt panel
+已发送到 Mac Download Manager	Odesláno do Mac Download Manager
+发送失败，请检查 Mac Download Manager	Odeslání se nezdařilo. Zkontrolujte Mac Download Manager.
+无法启动，请重试	Nelze spustit. Zkuste to znovu.
+边播边存	Ukládat při přehrávání
+静音快进，存完自动停	Přehrává rychle bez zvuku, po uložení se zastaví
+当前播放 {}	Právě se přehrává {}
+正在检查播放器来源…	Kontrola přehrávače…
+无需保持播放	není třeba dál přehrávat
+正在检查可选画质…	Kontrola kvalit…
+视频已切换，请重新选择	Video se změnilo. Vyberte znovu.
+完整视频	Celé video
+可能只有画面或声音	Může jít jen o obraz nebo zvuk
+正在向网站查询清晰度…	Dotazování webu na kvality…
+网页上的主视频和正在播放的不是同一段，可能在播广告。	Přehrávané video není hlavním videem stránky. Možná se přehrává reklama.
+Mac Download Manager 检测不到完整文件或可用画质清单。	Mac Download Manager nenašel úplný soubor ani seznam kvalit.
+重新查询画质	Znovu zkontrolovat kvality
+当前格式或大小设置已过滤所有来源。	Vaše nastavení formátu nebo velikosti skrývá všechny zdroje.
+没有检测到可下载的视频地址。请先播放视频，或刷新页面后重试。	Nebylo nalezeno video ke stažení. Nejprve video přehrajte, nebo načtěte stránku znovu a zkuste to ještě jednou.
+查询更多清晰度	Najít další kvality
+向网站查询	Zeptat se webu
+不含 Cookie 和链接	Bez cookies a odkazů
+复制失败	Kopírování se nezdařilo
+已保存 {}	Uloženo {}
+还缺 {} 到 {}，稍后会自动回到这一段补上。	Chybí {} až {}. Mac Download Manager se k této části vrátí automaticky.
+正在快进取数据，请不要关闭或刷新页面。	Získávání videa. Stránku nezavírejte ani nenačítejte znovu.
+停止保存	Ukončit ukládání
+不保留已保存的部分	Uložená část se zahodí
+边播边存 {}	Ukládání {}
+退出全屏	Ukončit celou obrazovku
+全屏播放	Celá obrazovka
+不可用时铺满网页	Pokud není k dispozici, vyplní stránku
+恢复完整面板	Použít plný panel
+使用迷你面板	Použít malý panel
+所有网站	Všechny weby
+隐藏此面板	Skrýt tento panel
+仅本页	Jen na této stránce
+在此网站不再显示	Na tomto webu nikdy nezobrazovat
+用 Mac Download Manager 下载所选的 {} 个链接	Stáhnout vybrané odkazy Mac Download Manager ({})
+视频受版权保护，已停止且未保存	Video je chráněno proti kopírování. Zastaveno, nic se neuložilo.
+视频超过 2 GB，已停止	Video je větší než 2 GB. Zastaveno.
+页面已切换到别的视频，已停止	Stránka přešla na jiné video. Zastaveno.
+已停止	Zastaveno
+保存失败，请重试	Uložení se nezdařilo. Zkuste to znovu.
+正在发送到 Mac Download Manager	Odesílání do Mac Download Manager
+已发送，请在 Mac Download Manager 确认保存	Odesláno. Potvrďte stahování ve Mac Download Manager.
+@name	Mac Download Manager · Stahování a video
+@description	Přebírá stahování běžných souborů, hledá videa na aktuální stránce a posílá je do aplikace Mac Download Manager v Macu.
+@force	Poslat příští stahování do Mac Download Manager (15 sekund)
+@bypass	Příští stahování nechat na Chromu (15 sekund)
+@menuLink	Stáhnout Mac Download Manager
+@menuSingle	Stáhnout Mac Download Manager jedním požadavkem (jednorázové odkazy)
+@menuSelected	Stáhnout vybrané odkazy Mac Download Manager
+@menuAll	Stáhnout všechny odkazy Mac Download Manager
+macOS 下载管理器，免费，仅限非商业用途。	Správce stahování pro macOS. Zdarma, jen pro nekomerční použití.
+查看新版本	Vyhledat nové verze
+反馈问题	Nahlásit problém
+我已阅读并同意用户协议和隐私政策	Přečetl(a) jsem si podmínky a zásady ochrany soukromí a souhlasím s nimi
+同意并继续	Souhlasit a pokračovat
+不同意并退出	Odmítnout a ukončit
+分段取数据失败，改为单段重试	Načítání po částech se nezdařilo. Zkouší se znovu vcelku.
+找不到 Mac Download Manager 应用，请重新安装	Aplikace Mac Download Manager nebyla nalezena. Nainstalujte ji znovu.
+没有连上 Mac Download Manager，请先打开一次 Mac Download Manager 应用	Není připojeno k Mac Download Manager. Otevřete jednou aplikaci Mac Download Manager.
+没有连上 Mac Download Manager，请先打开一次 Mac Download Manager 应用。	Není připojeno k Mac Download Manager. Otevřete jednou aplikaci Mac Download Manager.
+分段快取	Rychle, po částech
+小播放器数量：{} 个	Malé přehrávače: {}
+点此更改	Kliknutím změníte
+在页面左下角分段取，存完在 Mac Download Manager 确认。	Načítá se v malých přehrávačích vlevo dole. Po dokončení potvrďte ve Mac Download Manager.
+YouTube 要求登录，独立下载不可用。请用上面的「边播边存」。	YouTube vyžaduje přihlášení, samostatné stažení proto není k dispozici. Použijte „Ukládat při přehrávání“ výše.
+{} 个	{}
+✓ {} 个	✓ {}
+默认	Výchozí
+网速够时，开得越多通常越快，但更占内存和网速。如果画质下降、反复重取，请调少。短视频会自动少开。	S rychlým připojením bývá více přehrávačů rychlejších, ale spotřebují více paměti a dat. Snižte počet, pokud klesne kvalita nebo se části načítají opakovaně. Krátká videa jich automaticky použijí méně.
+等待广告结束	čeká se na konec reklamy
+Mac Download Manager 连接已断开，请检查下载列表后重试	Spojení s Mac Download Manager bylo ztraceno. Zkontrolujte seznam stahování a zkuste to znovu.
+已结束传输，请在 Mac Download Manager 查看结果	Přenos dokončen. Výsledek najdete ve Mac Download Manager.
+选择语言	Vyberte jazyk
+退出并重新打开 Mac Download Manager 后生效	Projeví se po ukončení a opětovném otevření Mac Download Manager
+核对文件…	Ověřit soubor…
+粘贴网站给出的 MD5、SHA-1、SHA-256 或 SHA-512 校验值	Vložte hodnotu MD5, SHA-1, SHA-256 nebo SHA-512 z webu
+文件与校验值一致	Soubor souhlasí
+文件与校验值不一致，请重新下载	Soubor nesouhlasí. Stáhněte ho znovu.
+校验值格式不对	Tohle není platný kontrolní součet
+解压	Rozbalit
+解压失败，文件可能已损坏或有密码	Rozbalení se nezdařilo. Archiv může být poškozený nebo chráněný heslem.
+另存为音频（M4A）	Uložit jako zvuk (M4A)
+没有可保存的声音	Není tu žádný zvuk k uložení
+下载完成后自动解压	Po stažení rozbalit archivy
+导入播放列表…	Importovat playlist…
+粘贴播放列表网址	Vložte adresu playlistu
+没有找到可导入的视频	Nenalezena žádná videa k importu
+下载字幕	Stáhnout titulky
+没有找到字幕	Titulky nenalezeny
+正在处理…	Zpracovává se…
+BT 下载	Stahování BitTorrent
+打开种子文件…	Otevřít soubor torrent…
+正在获取种子信息	Načítání informací o torrentu
+无法读取种子文件	Soubor torrent se nepodařilo přečíst
+下载时会向其他用户上传已下载的部分，对方能看到你的 IP 地址。BT 不使用代理。	Při stahování Mac Download Manager odesílá už stažené části dalším lidem a ti mohou vidět vaši IP adresu. BitTorrent nepoužívá proxy.
+BT 上传上限	Limit odesílání BitTorrent
+暂时没有人提供此文件，已保留进度，请稍后再试	Tento soubor teď nikdo nesdílí. Průběh zůstal zachován. Zkuste to později.
+BT 下载失败，请稍后再试	Stahování BitTorrent selhalo. Zkuste to později.
+其他地址	Další adresy
+可不填。同一文件的其他下载地址，用空格分隔	Nepovinné. Další odkazy na stejný soubor, oddělené mezerami
+更换下载地址…	Změnit adresu stahování…
+列表里有一个未完成的同名文件，要用新地址接着下载吗？	Existuje nedokončené stahování se stejným názvem. Pokračovat v něm s novou adresou?
+Mac Download Manager 会先核对内容，一致才接着下载。	Mac Download Manager nejprve zkontroluje obsah a pokračuje, jen pokud se shoduje.
+接着下载	Pokračovat ve stahování
+作为新任务添加	Přidat jako nové stahování
+这个地址的文件与已下载的部分不一致，原来的进度已保留	Soubor na této adrese neodpovídá již stažené části. Váš postup zůstal zachován.
+新地址不支持续传，原来的进度已保留	Nová adresa nepodporuje navázání. Váš postup zůstal zachován.
+正在核对	Kontrola
+使用中	Používá se
+已停用	Nepoužívá se
+外观	Vzhled
+跟随系统	Podle systému
+浅色	Světlý
+深色	Tmavý
+正在录制直播	Nahrává se živé vysílání
+停止录制并保存	Zastavit a uložit nahrávku
+网站规则	Pravidla webů
+网站规则…	Pravidla webů…
+分时段限速	Plánované omezení rychlosti
+分时段限速…	Plánované omezení rychlosti…
+手机和命令行	Telefon a příkazový řádek
+手机和命令行…	Telefon a příkazový řádek…
+从链接选择文件	Vybrat soubory z odkazu
+从链接选择文件…	Vybrat soubory z odkazu…
+插件	Doplňky
+插件…	Doplňky…
+悬浮小窗	Plovoucí okno pro přetažení
+预览已下载的部分	Náhled stažené části
+正在做种	Sdílí se
+停止做种	Ukončit sdílení
+先下载开头和结尾，方便预览	Nejdřív stáhnout začátek a konec kvůli náhledu
+BT 下载完成后做种	Sdílet po dokončení torrentu
+不做种	Nesdílet
+到分享率 %@	Do poměru %@
+每天更新公共 Tracker 列表	Denně aktualizovat veřejný seznam trackerů
+请在 Mac 上重新扫描二维码	Naskenujte znovu QR kód na Macu
+允许用手机控制 Mac Download Manager	Povolit ovládání Mac Download Manager telefonem
+手机和 Mac 连同一个 Wi-Fi，扫码后可以查看、添加、暂停和继续下载。同一网络里的人可能看到文件名，请只在信任的网络使用。	Připojte telefon ke stejné Wi-Fi a naskenováním kódu můžete stahování zobrazovat, přidávat, pozastavovat a obnovovat. Ostatní v síti mohou vidět názvy souborů, proto funkci používejte jen v důvěryhodných sítích.
+取消所有手机的权限	Zrušit přístup všem telefonům
+用手机相机扫描二维码	Naskenujte fotoaparátem telefonu
+请先连接 Wi-Fi	Nejdřív se připojte k Wi-Fi
+允许命令行和 AI 助手控制 Mac Download Manager	Povolit ovládání Mac Download Manager příkazovým řádkem a AI asistenty
+只对这台 Mac 上的程序开放，可以查看、添加、暂停和继续下载，不能删除。	Jen pro programy v tomto Macu. Mohou stahování zobrazovat, přidávat, pozastavovat a obnovovat, ale ne mazat.
+对这些网站和它们的子域名，使用单独的连接数、限速和保存目录。	Pro tyto weby a jejich subdomény použít vlastní počet připojení, omezení rychlosti a složku.
+域名，例如 example.org	Doména, například example.org
+每天在这个时段限速	Omezovat rychlost každý den v těchto hodinách
+把链接拖到这里下载	Přetáhněte sem odkaz ke stažení
+下载时不让 Mac 自动睡眠	Neuspávat Mac při stahování
+下载完成或失败时发系统通知	Upozornit na dokončení nebo selhání stahování
+登录 Mac 时自动打开 Mac Download Manager	Otevřít Mac Download Manager po přihlášení
+没有找到文件，请检查链接	Nebyly nalezeny žádné soubory. Zkontrolujte odkaz.
+服务器的身份与上次不同，已停止连接	Identita serveru se od minula změnila. Připojení bylo ukončeno.
+连接失败，请稍后再试	Připojení se nezdařilo. Zkuste to později.
+这不是有效的 Mac Download Manager 插件	Toto není platný doplněk Mac Download Manager
+只添加你信任的插件。它可以访问以下网站：	Přidávejte jen doplňky, kterým důvěřujete. Tento má přístup k:
+要添加插件“%@”吗？	Přidat doplněk „%@“?
+支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV 和 SFTP 文件夹。	Podporuje veřejné odkazy z GitHubu, Hugging Face, Internet Archive, Dropboxu, Google Drive a pixeldrainu a složky WebDAV a SFTP.
+插件让 Mac Download Manager 支持更多网站。它们不能读写你的文件，只能访问自己声明的网站。	Doplňky přidávají podporu dalších webů. Nemohou číst ani měnit vaše soubory a mají přístup jen k webům, které uvádějí.
+添加插件…	Přidat doplněk…
+截取片段…	Vystřihnout úsek…
+去掉标记的广告片段	Odstranit označené sponzorované úseky
+只下载片段	Stáhnout jen úsek
+音轨语言	Jazyk zvuku
+写入封面和章节	Přidat obal a kapitoly
+无法截取，请检查时间	Úsek se nepodařilo vystřihnout. Zkontrolujte časy.
+这个视频没有标记的广告片段	Toto video nemá označené sponzorované úseky
+时间写成 1:30 这样，留空表示从头或到尾。原视频会保留，起点会对齐到前面最近的关键画面。	Časy pište jako 1:30, nebo pole nechte prázdné pro začátek či konec. Původní video zůstane zachováno a úsek začne nejbližším předchozím klíčovým snímkem.
+@menuMedia	Stáhnout obrázky a videa z této stránky pomocí Mac Download Manager
+复制	Kopírovat
+显示文件	Zobrazit soubory
+另存为音频（MP3）	Uložit jako zvuk (MP3)
+订阅…	Odběry…
+订阅	Odběry
+自动命名…	Automatické názvy…
+自动命名	Automatické názvy
+下载统计…	Statistiky stahování…
+下载统计	Statistiky stahování
+重复文件…	Duplicitní soubory…
+重复文件	Duplicitní soubory
+压缩包密码…	Hesla k archivům…
+自动生成字幕…	Vytvořit titulky…
+网络中断或睡眠后自动继续下载	Pokračovat ve stahování po výpadku sítě nebo uspání
+网络中断，恢复后自动继续	Síť přerušena. Bude se pokračovat automaticky.
+播客、RSS、视频频道或播放列表有新内容时，自动加入当前队列。每小时检查一次，Mac Download Manager 需要开着。	Novinky z podcastů, RSS, videokanálů a playlistů se přidají do aktuální fronty. Kontrola každou hodinu, dokud je Mac Download Manager otevřený.
+标题要包含的词，用空格分隔；前面加 - 表示不要	Slova, která musí název obsahovat. Před vyloučené slovo dejte -.
+先下载已有的	Stávající položky ke stažení
+不下载	Žádné
+没有找到可下载的内容	Nebylo nalezeno nic ke stažení
+今天	Dnes
+最近 30 天	Posledních 30 dní
+总计	Celkem
+只统计下载完成的文件，数据只存在这台 Mac 上。	Počítá jen dokončená stahování. Data zůstávají na tomto Macu.
+在下载过文件的文件夹里查找内容完全相同的文件，不含子文件夹。勾选的会移到废纸篓。	Hledá totožné soubory ve složkách stahování, bez podsložek. Zaškrtnuté se přesunou do koše.
+没有重复的文件	Žádné duplicitní soubory
+移到废纸篓	Přesunout do koše
+内容与已有文件相同	Stejný jako existující soubor
+每行一个，解压时依次尝试。只支持带密码的 ZIP。	Jedno na řádek, zkouší se postupně. Funguje jen se soubory ZIP s heslem.
+解压需要密码	K rozbalení je potřeba heslo
+这种加密方式的压缩包不支持	Tento typ šifrovaného archivu není podporován
+自动给新下载命名和归类	Automaticky pojmenovat a třídit nová stahování
+子文件夹	Podsložka
+name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分层，留空表示不分。	name je původní název, site web, type kategorie. Podsložky oddělte / nebo nechte prázdné.
+不和迅雷等只下载不上传的客户端连接	Odmítat klienty, kteří jen stahují a nesdílejí, např. Xunlei
+自动生成字幕需要 macOS 26 或更高版本	Vytváření titulků vyžaduje macOS 26 nebo novější
+没有识别到说话声	Nebyla rozpoznána žádná řeč
+选择视频里说的语言。识别在这台 Mac 上进行，声音不会上传。第一次使用一种语言时，macOS 会从 Apple 下载语音模型。	Vyberte mluvený jazyk. Rozpoznávání běží na tomto Macu a zvuk se nikam neodesílá. Poprvé macOS stáhne jazykový model od Applu.
+允许支持 aria2 的脚本和扩展添加下载	Povolit skriptům a rozšířením pro aria2 přidávat stahování
+6800 端口被占用，请先退出 aria2 再重新打开这个开关	Port 6800 je obsazený. Ukončete aria2 a zapněte volbu znovu.
+最高	Nejvyšší
+清晰度	Kvalita
+只要声音（M4A）	Jen zvuk (M4A)
+只要声音（MP3）	Jen zvuk (MP3)
+点击视频面板时	Po kliknutí na panel videa
+每次选择清晰度	Pokaždé vybrat kvalitu
+直接下载最高清晰度	Stáhnout rovnou v nejvyšší kvalitě
+保存为	Uložit jako
+备份设置…	Zálohovat nastavení…
+恢复设置…	Obnovit nastavení…
+有编号的可以写成 [001-100] 或 [a-z]，一次最多 1000 个	Číslované odkazy zapište jako [001-100] nebo [a-z]. Nejvýše 1000 najednou.
+有新版本	Je k dispozici nová verze:
+每天检查一次新版本	Jednou denně hledat nové verze
+下载完成后运行快捷指令	Po každém stažení spustit zkratku
+压缩后没有变小，原文件已保留	Výsledek nebyl menší. Originál zůstal zachován.
+转换失败，原文件已保留	Převod se nezdařil. Originál zůstal zachován.
+只支持 MP4、MOV 和 MKV 视频	Podporována jsou jen videa MP4, MOV a MKV
+转换	Převést
+压缩视频（HEVC）	Komprimovat video (HEVC)
+压缩为 720p（HEVC）	Komprimovat na 720p (HEVC)
+做成 GIF…	Vytvořit GIF…
+把字幕放进视频	Přidat titulky do souboru videa
+时间写成 1:30 这样。留空表示从头开始，长 10 秒。最长 30 秒，原视频会保留。	Časy pište jako 1:30. Prázdné pole znamená prvních 10 sekund. Nejvýše 30 sekund. Originál zůstane.
+这不是 Mac Download Manager 的设置备份	Toto není záloha nastavení Mac Download Manager
+现有设置会被替换，下载任务和密码不变。	Současné nastavení se nahradí. Stahování a hesla se nezmění.
+设置已恢复	Nastavení obnoveno

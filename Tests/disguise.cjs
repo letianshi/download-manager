@@ -1,5 +1,5 @@
 // Copyright ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠(c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
-// 伪装成图⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠片的 HLS 清单：扩展应识别为 HLS 并以流任务提交；普通图片、带参数的缩略图请求不识别
+// 伪装成图片的 HLS 清单：扩展应识别为 HLS 并以流任务提交；普通图片、带参数的缩略图请求不识别
 const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path'),assert=require('node:assert/strict')
 const any=new Proxy(function(){},{get:(t,k)=>k==='then'?undefined:any,apply:()=>any})
 const wrap=o=>new Proxy(o,{get:(t,k)=>k in t?t[k]:any})
@@ -14,7 +14,7 @@ vm.runInContext(fs.readFileSync(path.join(__dirname,'../Chrome/worker.js'),'utf8
 const hit=(url,type,mime,id='1')=>{for(const f of heads)f({tabId:3,frameId:0,url,type,statusCode:200,method:'GET',requestId:id,responseHeaders:[{name:'content-type',value:mime}]})}
 ;(async()=>{
  const u='https://rou.video/api/hls/cmxyeydzy0004mup826jisadc'
- // 实际网站⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠：固定地址先 302 到另一域名的 index.png；LIVE=1 时用网站真实的跳转和类型
+ // 实际网站：固定地址先 302 到另一域名的 index.png；LIVE=1 时用网站真实的跳转和类型
  const hop=(url,redirectUrl,id)=>{for(const f of hops)f({tabId:3,frameId:0,url,redirectUrl,type:'xmlhttprequest',statusCode:302,method:'GET',requestId:id})}
  let to='https://cdn.example.org/hls/a/a-720/index.png?v=6&exp=1&auth=x',mime='image/png'
  if(process.env.LIVE){

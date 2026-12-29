@@ -1,0 +1,533 @@
+{
+"lang": {
+"message": "pl"
+},
+"name": {
+"message": "Mac Download Manager · Pobieranie i wideo"
+},
+"description": {
+"message": "Przejmuje pobieranie popularnych plików, znajduje filmy na bieżącej stronie i wysyła je do aplikacji Mac Download Manager na Macu."
+},
+"force": {
+"message": "Wyślij następne pobieranie do Mac Download Manager (15 sekund)"
+},
+"bypass": {
+"message": "Zostaw następne pobieranie Chrome (15 sekund)"
+},
+"menuLink": {
+"message": "Pobierz w Mac Download Manager"
+},
+"menuSingle": {
+"message": "Pobierz w Mac Download Manager jednym żądaniem (odnośniki jednorazowe)"
+},
+"menuSelected": {
+"message": "Pobierz zaznaczone odnośniki w Mac Download Manager"
+},
+"menuAll": {
+"message": "Pobierz wszystkie odnośniki w Mac Download Manager"
+},
+"menuMedia": {
+"message": "Pobierz obrazy i filmy z tej strony za pomocą Mac Download Manager"
+},
+"s0": {
+"message": "Pobieranie"
+},
+"s1": {
+"message": "Zadania"
+},
+"s2": {
+"message": "Zatrzymaj"
+},
+"s3": {
+"message": "Zamknij"
+},
+"s4": {
+"message": "Odśwież"
+},
+"s5": {
+"message": "Adres"
+},
+"s6": {
+"message": "Kopiuj odnośnik"
+},
+"s7": {
+"message": "Rozmiar"
+},
+"s8": {
+"message": "Otwórz"
+},
+"s9": {
+"message": "Plik"
+},
+"s10": {
+"message": "Źródło"
+},
+"s11": {
+"message": "Widok"
+},
+"s12": {
+"message": "Co"
+},
+"s13": {
+"message": "Stan"
+},
+"s14": {
+"message": "Logowanie"
+},
+"s15": {
+"message": "OK"
+},
+"s16": {
+"message": "Wznów"
+},
+"s17": {
+"message": "Wznów pobieranie"
+},
+"s18": {
+"message": "Potwierdź"
+},
+"s19": {
+"message": "Sprawdzanie"
+},
+"s20": {
+"message": "Połączenia: {}"
+},
+"s21": {
+"message": "Około {}"
+},
+"s22": {
+"message": "Nieznany"
+},
+"s23": {
+"message": "Wideo"
+},
+"s24": {
+"message": "Połączenie"
+},
+"s25": {
+"message": "Pokaż"
+},
+"s26": {
+"message": "Nie pokazuj"
+},
+"s27": {
+"message": "Tak"
+},
+"s28": {
+"message": "Nie"
+},
+"s29": {
+"message": "później"
+},
+"s30": {
+"message": "Nic nie rób"
+},
+"s31": {
+"message": "Kopiuj diagnostykę"
+},
+"s32": {
+"message": "Przejmuj popularne pliki"
+},
+"s33": {
+"message": "Pokazuj panel pobierania na filmach"
+},
+"s34": {
+"message": "Pokazuj przycisk pobierania po zaznaczeniu kilku odnośników"
+},
+"s35": {
+"message": "Mini panel wideo"
+},
+"s36": {
+"message": "Resetuj pozycję"
+},
+"s37": {
+"message": "Jedno połączenie dla sesji przeglądarki"
+},
+"s38": {
+"message": "Dostosuj panel wideo"
+},
+"s39": {
+"message": "Pokazywane formaty"
+},
+"s40": {
+"message": "Puste = wszystkie"
+},
+"s41": {
+"message": "Rozdziel spacjami, np. mp4 webm hls dash. Dla strumieni także m3u8 i mpd."
+},
+"s42": {
+"message": "Ukryj zwykłe filmy mniejsze niż"
+},
+"s43": {
+"message": "KB"
+},
+"s44": {
+"message": "Pliki o nieznanym rozmiarze są nadal pokazywane."
+},
+"s45": {
+"message": "Pozycja"
+},
+"s46": {
+"message": "Prawy górny róg"
+},
+"s47": {
+"message": "Lewy górny róg"
+},
+"s48": {
+"message": "Zapisz i zastosuj"
+},
+"s49": {
+"message": "Łączenie…"
+},
+"s50": {
+"message": "Filmy na tej stronie"
+},
+"s51": {
+"message": "Sprawdź nazwy formatów"
+},
+"s52": {
+"message": "Zapisano"
+},
+"s53": {
+"message": "Połączono z Mac Download Manager · Kliknij odnośnik z klawiszem Option, aby pobrać w Chrome"
+},
+"s54": {
+"message": "Pokazuj znów panel wideo w tej witrynie"
+},
+"s55": {
+"message": "Przywrócono. Odśwież stronę, aby zobaczyć."
+},
+"s56": {
+"message": "Oferowane przez stronę"
+},
+"s57": {
+"message": "Wysłano do Mac Download Manager"
+},
+"s58": {
+"message": "Odnośnik się zmienił lub wysyłanie nie powiodło się. Otwórz panel ponownie."
+},
+"s59": {
+"message": "Ta treść jest chroniona i nie można jej pobrać."
+},
+"s60": {
+"message": "Osobne pobieranie"
+},
+"s61": {
+"message": "Nie trzeba odtwarzać. Stronę można zamknąć, gdy Mac Download Manager otrzyma pobieranie."
+},
+"s62": {
+"message": "Odśwież stronę filmu i spróbuj ponownie."
+},
+"s63": {
+"message": "Znajdź dostępne jakości"
+},
+"s64": {
+"message": "Sprawdzanie…"
+},
+"s65": {
+"message": "{} Kliknij, aby ponowić."
+},
+"s66": {
+"message": "Najlepsza jakość"
+},
+"s67": {
+"message": "Wyślij do Mac Download Manager"
+},
+"s68": {
+"message": "Wysłano"
+},
+"s69": {
+"message": "Wysyłanie nie powiodło się. Spróbuj ponownie."
+},
+"s70": {
+"message": "Odśwież stronę, odtwórz film i otwórz panel ponownie."
+},
+"s71": {
+"message": "Zapytaj witrynę o jakości"
+},
+"s72": {
+"message": "połączone w MP4"
+},
+"s73": {
+"message": "Skopiowano"
+},
+"s74": {
+"message": "Jakość wideo"
+},
+"s75": {
+"message": "Wysyłanie nie powiodło się. Spróbuj ponownie."
+},
+"s76": {
+"message": "Przeglądarka"
+},
+"s77": {
+"message": "Pobierz w Chrome z bieżącym logowaniem"
+},
+"s78": {
+"message": "Nie zapisano"
+},
+"s79": {
+"message": "Zaloguj się ponownie w {} i kontynuuj. Postęp jest zachowany."
+},
+"s80": {
+"message": "Zalogowano, kontynuuj"
+},
+"s81": {
+"message": "Sprawdzanie wersji pliku…"
+},
+"s82": {
+"message": "Otwórz panel ponownie i spróbuj jeszcze raz"
+},
+"s83": {
+"message": "Nieznana jakość"
+},
+"s84": {
+"message": "Witryna wymaga logowania lub weryfikacji. Nie znaleziono jakości do pobrania."
+},
+"s85": {
+"message": "Strona filmu została przekierowana. Odnośnik mógł wygasnąć lub wymaga logowania."
+},
+"s86": {
+"message": "Witryna odmówiła dostępu do filmu."
+},
+"s87": {
+"message": "Zbyt wiele żądań. Spróbuj później."
+},
+"s88": {
+"message": "Ta strona nie jest obsługiwana."
+},
+"s89": {
+"message": "Ten film jest chroniony przed kopiowaniem. Mac Download Manager go nie pobiera."
+},
+"s90": {
+"message": "Przekroczono czas sprawdzania jakości. Spróbuj później."
+},
+"s91": {
+"message": "Nie znaleziono formatów audio i wideo, które można połączyć."
+},
+"s92": {
+"message": "Nie udało się pobrać listy jakości. Sprawdź odnośnik i dostęp do witryny."
+},
+"s93": {
+"message": "Strumień wideo odtwarzacza"
+},
+"s94": {
+"message": "Strumień {}"
+},
+"s95": {
+"message": "Tylko obraz. Odśwież stronę, aby uzyskać pełny film."
+},
+"s96": {
+"message": "Długość {}"
+},
+"s97": {
+"message": "Mac Download Manager: Pobierz ten film"
+},
+"s98": {
+"message": "Pobierz ten film"
+},
+"s99": {
+"message": "Ukryj panel"
+},
+"s100": {
+"message": "Wysłano do Mac Download Manager"
+},
+"s101": {
+"message": "Wysyłanie nie powiodło się. Sprawdź Mac Download Manager."
+},
+"s102": {
+"message": "Nie udało się uruchomić. Spróbuj ponownie."
+},
+"s103": {
+"message": "Zapisuj podczas odtwarzania"
+},
+"s104": {
+"message": "Odtwarza szybko i bez dźwięku, kończy po zapisaniu"
+},
+"s105": {
+"message": "Teraz odtwarzane {}"
+},
+"s106": {
+"message": "Sprawdzanie odtwarzacza…"
+},
+"s107": {
+"message": "nie trzeba dalej odtwarzać"
+},
+"s108": {
+"message": "Sprawdzanie jakości…"
+},
+"s109": {
+"message": "Film się zmienił. Wybierz ponownie."
+},
+"s110": {
+"message": "Pełny film"
+},
+"s111": {
+"message": "Może zawierać tylko obraz lub dźwięk"
+},
+"s112": {
+"message": "Pytanie witryny o jakości…"
+},
+"s113": {
+"message": "Odtwarzany film nie jest głównym filmem strony. Może to być reklama."
+},
+"s114": {
+"message": "Mac Download Manager nie znalazł pełnego pliku ani listy jakości."
+},
+"s115": {
+"message": "Sprawdź jakości ponownie"
+},
+"s116": {
+"message": "Ustawienia formatu lub rozmiaru ukrywają wszystkie źródła."
+},
+"s117": {
+"message": "Nie znaleziono filmu do pobrania. Najpierw odtwórz film albo odśwież stronę i spróbuj ponownie."
+},
+"s118": {
+"message": "Znajdź więcej jakości"
+},
+"s119": {
+"message": "Zapytaj witrynę"
+},
+"s120": {
+"message": "Bez plików cookie i odnośników"
+},
+"s121": {
+"message": "Kopiowanie nie powiodło się"
+},
+"s122": {
+"message": "Zapisano {}"
+},
+"s123": {
+"message": "Brakuje od {} do {}. Mac Download Manager automatycznie wróci do tej części."
+},
+"s124": {
+"message": "Pobieranie filmu. Nie zamykaj ani nie odświeżaj strony."
+},
+"s125": {
+"message": "Zatrzymaj zapisywanie"
+},
+"s126": {
+"message": "Odrzuca zapisaną część"
+},
+"s127": {
+"message": "Zapisywanie {}"
+},
+"s128": {
+"message": "Zamknij pełny ekran"
+},
+"s129": {
+"message": "Pełny ekran"
+},
+"s130": {
+"message": "Wypełnia stronę, jeśli niedostępne"
+},
+"s131": {
+"message": "Użyj pełnego panelu"
+},
+"s132": {
+"message": "Użyj mini panelu"
+},
+"s133": {
+"message": "Wszystkie witryny"
+},
+"s134": {
+"message": "Ukryj ten panel"
+},
+"s135": {
+"message": "Tylko ta strona"
+},
+"s136": {
+"message": "Nigdy w tej witrynie"
+},
+"s137": {
+"message": "Pobierz zaznaczone odnośniki w Mac Download Manager ({})"
+},
+"s138": {
+"message": "Film jest chroniony przed kopiowaniem. Zatrzymano, nic nie zapisano."
+},
+"s139": {
+"message": "Film ma ponad 2 GB. Zatrzymano."
+},
+"s140": {
+"message": "Strona przełączyła się na inny film. Zatrzymano."
+},
+"s141": {
+"message": "Zatrzymano"
+},
+"s142": {
+"message": "Zapisywanie nie powiodło się. Spróbuj ponownie."
+},
+"s143": {
+"message": "Wysyłanie do Mac Download Manager"
+},
+"s144": {
+"message": "Wysłano. Potwierdź pobieranie w Mac Download Manager."
+},
+"s145": {
+"message": "Pobieranie w częściach nie powiodło się. Ponawianie w całości."
+},
+"s146": {
+"message": "Nie znaleziono aplikacji Mac Download Manager. Zainstaluj ją ponownie."
+},
+"s147": {
+"message": "Brak połączenia z Mac Download Manager. Otwórz raz aplikację Mac Download Manager."
+},
+"s148": {
+"message": "Brak połączenia z Mac Download Manager. Otwórz raz aplikację Mac Download Manager."
+},
+"s149": {
+"message": "Szybko, w częściach"
+},
+"s150": {
+"message": "Małe odtwarzacze: {}"
+},
+"s151": {
+"message": "Kliknij, aby zmienić"
+},
+"s152": {
+"message": "Pobiera w małych odtwarzaczach w lewym dolnym rogu. Na koniec potwierdź w Mac Download Manager."
+},
+"s153": {
+"message": "YouTube wymaga logowania, więc osobne pobieranie jest niedostępne. Użyj powyżej „Zapisuj podczas odtwarzania”."
+},
+"s154": {
+"message": "{}"
+},
+"s155": {
+"message": "✓ {}"
+},
+"s156": {
+"message": "Domyślne"
+},
+"s157": {
+"message": "Przy szybkim łączu więcej odtwarzaczy zwykle działa szybciej, ale zużywa więcej pamięci i transferu. Zmniejsz liczbę, gdy jakość spada lub części są pobierane ponownie. Krótkie filmy automatycznie używają mniej."
+},
+"s158": {
+"message": "oczekiwanie na koniec reklamy"
+},
+"s159": {
+"message": "Utracono połączenie z Mac Download Manager. Sprawdź listę pobierania i spróbuj ponownie."
+},
+"s160": {
+"message": "Transfer zakończony. Wynik zobaczysz w Mac Download Manager."
+},
+"s161": {
+"message": "Kopiuj"
+},
+"s162": {
+"message": "Najwyższa"
+},
+"s163": {
+"message": "Jakość"
+},
+"s164": {
+"message": "Po kliknięciu panelu wideo"
+},
+"s165": {
+"message": "Wybieraj jakość za każdym razem"
+},
+"s166": {
+"message": "Pobieraj od razu w najwyższej jakości"
+}
+}

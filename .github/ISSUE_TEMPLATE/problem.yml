@@ -1,0 +1,27 @@
+name: Report a problem / 问题反馈
+description: Trouble installing, downloading or connecting Chrome / 安装、下载或连接 Chrome 时遇到问题
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This page is public. Please don't include accounts, passwords, signed links or personal data.
+        这里的内容所有人都能看到。请不要填写账号、密码、带签名的下载链接或其他个人信息。
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened / 发生了什么
+      description: What you did and what you saw / 做了哪些操作，看到什么提示
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Mac Download Manager and macOS versions / Mac Download Manager 和 macOS 版本
+      description: The Mac Download Manager version is under Help → About Mac Download Manager / Mac Download Manager 版本在“帮助 → 关于 Mac Download Manager”
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Diagnostics / 诊断信息
+      description: For video problems, choose “Copy Diagnostics” in the Mac Download Manager menu on the page and paste it here. It includes the site name but no full links / 视频问题可以在网页的 Mac Download Manager 菜单里点“复制诊断信息”，粘贴到这里。其中包含网站名称，不含完整链接

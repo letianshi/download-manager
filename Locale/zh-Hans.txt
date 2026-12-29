@@ -1,0 +1,9 @@
+@name	Mac Download Manager · 下载与视频
+@description	自动接管常见文件，识别当前页面的视频并发送至本机 Mac Download Manager。
+@force	下一次下载强制交给 Mac Download Manager（15 秒）
+@bypass	下一次下载交给 Chrome（15 秒）
+@menuLink	用 Mac Download Manager 下载
+@menuSingle	Mac Download Manager 单次请求下载（一次性链接）
+@menuSelected	用 Mac Download Manager 下载所选链接
+@menuAll	用 Mac Download Manager 下载全部链接
+@menuMedia	用 Mac Download Manager 下载本页的图片和视频

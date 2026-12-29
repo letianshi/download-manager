@@ -1,0 +1,533 @@
+{
+"lang": {
+"message": "tr"
+},
+"name": {
+"message": "Mac Download Manager · İndirmeler ve video"
+},
+"description": {
+"message": "Yaygın dosya indirmelerini devralır, sayfadaki videoları bulur ve Mac’inizdeki Mac Download Manager uygulamasına gönderir."
+},
+"force": {
+"message": "Sonraki indirmeyi Mac Download Manager’a gönder (15 saniye)"
+},
+"bypass": {
+"message": "Sonraki indirmeyi Chrome’a bırak (15 saniye)"
+},
+"menuLink": {
+"message": "Mac Download Manager ile indir"
+},
+"menuSingle": {
+"message": "Mac Download Manager ile tek istekte indir (tek kullanımlık bağlantılar)"
+},
+"menuSelected": {
+"message": "Seçili bağlantıları Mac Download Manager ile indir"
+},
+"menuAll": {
+"message": "Tüm bağlantıları Mac Download Manager ile indir"
+},
+"menuMedia": {
+"message": "Bu sayfadaki görselleri ve videoları Mac Download Manager ile indir"
+},
+"s0": {
+"message": "İndirilenler"
+},
+"s1": {
+"message": "Görevler"
+},
+"s2": {
+"message": "Durdur"
+},
+"s3": {
+"message": "Kapat"
+},
+"s4": {
+"message": "Yenile"
+},
+"s5": {
+"message": "Adres"
+},
+"s6": {
+"message": "Bağlantıyı kopyala"
+},
+"s7": {
+"message": "Boyut"
+},
+"s8": {
+"message": "Aç"
+},
+"s9": {
+"message": "Dosya"
+},
+"s10": {
+"message": "Kaynak"
+},
+"s11": {
+"message": "Görünüm"
+},
+"s12": {
+"message": "Her"
+},
+"s13": {
+"message": "Durum"
+},
+"s14": {
+"message": "Oturum"
+},
+"s15": {
+"message": "Tamam"
+},
+"s16": {
+"message": "Sürdür"
+},
+"s17": {
+"message": "İndirmeyi sürdür"
+},
+"s18": {
+"message": "Onayla"
+},
+"s19": {
+"message": "Denetleniyor"
+},
+"s20": {
+"message": "Bağlantı: {}"
+},
+"s21": {
+"message": "Yaklaşık {}"
+},
+"s22": {
+"message": "Bilinmiyor"
+},
+"s23": {
+"message": "Video"
+},
+"s24": {
+"message": "Bağlantı"
+},
+"s25": {
+"message": "Göster"
+},
+"s26": {
+"message": "Gösterme"
+},
+"s27": {
+"message": "Evet"
+},
+"s28": {
+"message": "Hayır"
+},
+"s29": {
+"message": "daha sonra"
+},
+"s30": {
+"message": "Hiçbir şey yapma"
+},
+"s31": {
+"message": "Tanılamayı kopyala"
+},
+"s32": {
+"message": "Yaygın dosyaları devral"
+},
+"s33": {
+"message": "Web videolarında indirme panelini göster"
+},
+"s34": {
+"message": "Birden çok bağlantı seçilince indirme düğmesi göster"
+},
+"s35": {
+"message": "Mini video paneli"
+},
+"s36": {
+"message": "Konumu sıfırla"
+},
+"s37": {
+"message": "Tarayıcı oturumlarında tek bağlantı kullan"
+},
+"s38": {
+"message": "Video panelini özelleştir"
+},
+"s39": {
+"message": "Gösterilecek biçimler"
+},
+"s40": {
+"message": "Boşsa tümü gösterilir"
+},
+"s41": {
+"message": "Boşlukla ayırın, örn. mp4 webm hls dash. Akışlar için m3u8 ve mpd de olur."
+},
+"s42": {
+"message": "Şundan küçük normal videoları gizle"
+},
+"s43": {
+"message": "KB"
+},
+"s44": {
+"message": "Boyutu bilinmeyen dosyalar yine gösterilir."
+},
+"s45": {
+"message": "Konum"
+},
+"s46": {
+"message": "Sağ üst"
+},
+"s47": {
+"message": "Sol üst"
+},
+"s48": {
+"message": "Kaydet ve uygula"
+},
+"s49": {
+"message": "Bağlanıyor…"
+},
+"s50": {
+"message": "Bu sayfadaki videolar"
+},
+"s51": {
+"message": "Biçim adlarını denetleyin"
+},
+"s52": {
+"message": "Kaydedildi"
+},
+"s53": {
+"message": "Mac Download Manager’a bağlı · Chrome ile indirmek için bağlantıya Option ile tıklayın"
+},
+"s54": {
+"message": "Video panelini bu sitede yeniden göster"
+},
+"s55": {
+"message": "Geri yüklendi. Görmek için sayfayı yenileyin."
+},
+"s56": {
+"message": "Sayfanın sunduğu"
+},
+"s57": {
+"message": "Mac Download Manager’a gönderildi"
+},
+"s58": {
+"message": "Bağlantı değişti veya gönderilemedi. Bu paneli yeniden açın."
+},
+"s59": {
+"message": "Bu içerik korumalı ve indirilemez."
+},
+"s60": {
+"message": "Ayrı indirme"
+},
+"s61": {
+"message": "Oynatmak gerekmez. Mac Download Manager indirmeyi alınca sayfayı kapatabilirsiniz."
+},
+"s62": {
+"message": "Video sayfasını yenileyip yeniden deneyin."
+},
+"s63": {
+"message": "Kullanılabilir kaliteleri bul"
+},
+"s64": {
+"message": "Denetleniyor…"
+},
+"s65": {
+"message": "{} Yeniden denemek için tıklayın."
+},
+"s66": {
+"message": "En iyi kalite"
+},
+"s67": {
+"message": "Mac Download Manager’a gönder"
+},
+"s68": {
+"message": "Gönderildi"
+},
+"s69": {
+"message": "Gönderilemedi. Yeniden deneyin."
+},
+"s70": {
+"message": "Sayfayı yenileyin, videoyu oynatın ve bu paneli yeniden açın."
+},
+"s71": {
+"message": "Kaliteleri siteden sor"
+},
+"s72": {
+"message": "MP4 olarak birleştirilir"
+},
+"s73": {
+"message": "Kopyalandı"
+},
+"s74": {
+"message": "Video kalitesi"
+},
+"s75": {
+"message": "Gönderilemedi. Yeniden deneyin."
+},
+"s76": {
+"message": "Tarayıcı"
+},
+"s77": {
+"message": "Geçerli oturumunuzla Chrome’da indir"
+},
+"s78": {
+"message": "Kaydedilmedi"
+},
+"s79": {
+"message": "{} sitesinde yeniden oturum açın ve devam edin. İlerleme korunur."
+},
+"s80": {
+"message": "Oturum açtım, devam et"
+},
+"s81": {
+"message": "Dosya sürümü denetleniyor…"
+},
+"s82": {
+"message": "Bu paneli yeniden açıp tekrar deneyin"
+},
+"s83": {
+"message": "Bilinmeyen kalite"
+},
+"s84": {
+"message": "Site oturum açma veya doğrulama istiyor. İndirilebilir kalite bulunamadı."
+},
+"s85": {
+"message": "Video sayfası yönlendirildi. Bağlantının süresi dolmuş veya oturum gerekiyor olabilir."
+},
+"s86": {
+"message": "Site videoya erişimi reddetti."
+},
+"s87": {
+"message": "Çok fazla istek. Daha sonra yeniden deneyin."
+},
+"s88": {
+"message": "Bu sayfa desteklenmiyor."
+},
+"s89": {
+"message": "Bu video kopya korumalı. Mac Download Manager bunu indirmez."
+},
+"s90": {
+"message": "Kalite denetimi zaman aşımına uğradı. Daha sonra yeniden deneyin."
+},
+"s91": {
+"message": "Birleştirilebilecek ses ve video biçimi bulunamadı."
+},
+"s92": {
+"message": "Video kaliteleri alınamadı. Bağlantıyı ve siteye erişiminizi denetleyin."
+},
+"s93": {
+"message": "Oynatıcı video akışı"
+},
+"s94": {
+"message": "{} akışı"
+},
+"s95": {
+"message": "Yalnızca görüntü. Tam video için sayfayı yenileyin."
+},
+"s96": {
+"message": "Süre {}"
+},
+"s97": {
+"message": "Mac Download Manager: Bu videoyu indir"
+},
+"s98": {
+"message": "Bu videoyu indir"
+},
+"s99": {
+"message": "Paneli gizle"
+},
+"s100": {
+"message": "Mac Download Manager’a gönderildi"
+},
+"s101": {
+"message": "Gönderilemedi. Mac Download Manager’ı denetleyin."
+},
+"s102": {
+"message": "Başlatılamadı. Yeniden deneyin."
+},
+"s103": {
+"message": "Oynatırken kaydet"
+},
+"s104": {
+"message": "Sessiz ve hızlı oynatır, kaydedince durur"
+},
+"s105": {
+"message": "Şu an oynatılan {}"
+},
+"s106": {
+"message": "Oynatıcı denetleniyor…"
+},
+"s107": {
+"message": "oynatmayı sürdürmek gerekmez"
+},
+"s108": {
+"message": "Kaliteler denetleniyor…"
+},
+"s109": {
+"message": "Video değişti. Yeniden seçin."
+},
+"s110": {
+"message": "Tam video"
+},
+"s111": {
+"message": "Yalnızca görüntü veya ses olabilir"
+},
+"s112": {
+"message": "Kaliteler siteden soruluyor…"
+},
+"s113": {
+"message": "Bu sayfanın ana videosu şu an oynatılan video değil. Reklam oynuyor olabilir."
+},
+"s114": {
+"message": "Mac Download Manager tam dosya veya kalite listesi bulamadı."
+},
+"s115": {
+"message": "Kaliteleri yeniden denetle"
+},
+"s116": {
+"message": "Biçim veya boyut ayarlarınız tüm kaynakları gizliyor."
+},
+"s117": {
+"message": "İndirilebilir video bulunamadı. Önce videoyu oynatın veya sayfayı yenileyip yeniden deneyin."
+},
+"s118": {
+"message": "Daha fazla kalite bul"
+},
+"s119": {
+"message": "Siteye sor"
+},
+"s120": {
+"message": "Çerez ve bağlantı içermez"
+},
+"s121": {
+"message": "Kopyalanamadı"
+},
+"s122": {
+"message": "Kaydedilen {}"
+},
+"s123": {
+"message": "{} ile {} arası eksik. Mac Download Manager bu bölüme otomatik olarak döner."
+},
+"s124": {
+"message": "Video alınıyor. Sayfayı kapatmayın veya yenilemeyin."
+},
+"s125": {
+"message": "Kaydı durdur"
+},
+"s126": {
+"message": "Kaydedilenleri siler"
+},
+"s127": {
+"message": "Kaydediliyor {}"
+},
+"s128": {
+"message": "Tam ekrandan çık"
+},
+"s129": {
+"message": "Tam ekran"
+},
+"s130": {
+"message": "Kullanılamıyorsa sayfayı doldurur"
+},
+"s131": {
+"message": "Tam paneli kullan"
+},
+"s132": {
+"message": "Mini paneli kullan"
+},
+"s133": {
+"message": "Tüm siteler"
+},
+"s134": {
+"message": "Bu paneli gizle"
+},
+"s135": {
+"message": "Yalnızca bu sayfa"
+},
+"s136": {
+"message": "Bu sitede asla gösterme"
+},
+"s137": {
+"message": "Seçili bağlantıları Mac Download Manager ile indir ({})"
+},
+"s138": {
+"message": "Video kopya korumalı. Durduruldu, hiçbir şey kaydedilmedi."
+},
+"s139": {
+"message": "Video 2 GB’tan büyük. Durduruldu."
+},
+"s140": {
+"message": "Sayfa başka bir videoya geçti. Durduruldu."
+},
+"s141": {
+"message": "Durduruldu"
+},
+"s142": {
+"message": "Kaydedilemedi. Yeniden deneyin."
+},
+"s143": {
+"message": "Mac Download Manager’a gönderiliyor"
+},
+"s144": {
+"message": "Gönderildi. İndirmeyi Mac Download Manager’da onaylayın."
+},
+"s145": {
+"message": "Bölümler halinde alınamadı. Tek parça olarak yeniden deneniyor."
+},
+"s146": {
+"message": "Mac Download Manager uygulaması bulunamadı. Yeniden yükleyin."
+},
+"s147": {
+"message": "Mac Download Manager’a bağlı değil. Mac Download Manager uygulamasını bir kez açın."
+},
+"s148": {
+"message": "Mac Download Manager’a bağlı değil. Mac Download Manager uygulamasını bir kez açın."
+},
+"s149": {
+"message": "Hızlı, bölümler halinde"
+},
+"s150": {
+"message": "Küçük oynatıcı: {}"
+},
+"s151": {
+"message": "Değiştirmek için tıklayın"
+},
+"s152": {
+"message": "Sol alttaki küçük oynatıcılarla alınır. Bitince Mac Download Manager’da onaylayın."
+},
+"s153": {
+"message": "YouTube oturum açılmasını istiyor, bu yüzden ayrı indirme kullanılamıyor. Yukarıdaki “Oynatırken kaydet” seçeneğini kullanın."
+},
+"s154": {
+"message": "{}"
+},
+"s155": {
+"message": "✓ {}"
+},
+"s156": {
+"message": "Varsayılan"
+},
+"s157": {
+"message": "Hızlı bağlantıda daha çok oynatıcı genellikle daha hızlıdır ama daha çok bellek ve bant genişliği kullanır. Kalite düşerse veya bölümler yeniden alınırsa azaltın. Kısa videolar otomatik olarak daha az kullanır."
+},
+"s158": {
+"message": "reklamın bitmesi bekleniyor"
+},
+"s159": {
+"message": "Mac Download Manager bağlantısı koptu. İndirme listesini denetleyip yeniden deneyin."
+},
+"s160": {
+"message": "Aktarım bitti. Sonucu Mac Download Manager’da görün."
+},
+"s161": {
+"message": "Kopyala"
+},
+"s162": {
+"message": "En yüksek"
+},
+"s163": {
+"message": "Kalite"
+},
+"s164": {
+"message": "Video paneline tıkladığımda"
+},
+"s165": {
+"message": "Kaliteyi her seferinde seç"
+},
+"s166": {
+"message": "Doğrudan en yüksek kalitede indir"
+}
+}

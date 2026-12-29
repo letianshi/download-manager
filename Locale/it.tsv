@@ -448,7 +448,7 @@ Download Manager 检测不到完整文件或可用画质清单。	Download Manag
 macOS 下载管理器，免费，仅限非商业用途。	Un gestore di download per macOS. Gratuito, solo per uso non commerciale.
 查看新版本	Cerca nuove versioni
 反馈问题	Segnala un problema
-我同意用户协议，并已阅读隐私政策	Accetto i termini di utilizzo e ho letto l’informativa sulla privacy
+我同意用户协议，并已阅读隐私政策	Ho letto e accetto i termini e l’informativa sulla privacy
 同意并继续	Accetta e continua
 不同意并退出	Rifiuta ed esci
 分段取数据失败，改为单段重试	Recupero a parti non riuscito. Nuovo tentativo in un’unica parte.
@@ -629,3 +629,27 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 这不是 Download Manager 的设置备份	Questa non è una copia delle impostazioni di Download Manager
 现有设置会被替换，下载任务和密码不变。	Le impostazioni attuali verranno sostituite. Download e password restano invariati.
 设置已恢复	Impostazioni ripristinate
+让 Mac 睡眠	Metti in stop il Mac
+核对网站公布的校验值	Confronta con il checksum del sito
+文件与网站公布的校验值一致	Il file corrisponde al checksum pubblicato dal sito
+网站没有公布校验值	Il sito non pubblica un checksum per questo file
+检查开发者签名	Verifica la firma dello sviluppatore
+签名有效，已经过苹果检查	La firma è valida ed è stata verificata da Apple
+签名有效，但没有经过苹果检查	La firma è valida, ma Apple non l’ha verificata
+没有开发者签名	Nessuna firma dello sviluppatore
+签名已失效，文件可能被改动过	La firma è danneggiata. Il file potrebbe essere stato modificato.
+无法检查这个文件	Impossibile verificare questo file
+转成 MP4（不重新编码）	Converti in MP4 (senza ricodifica)
+这种画面编码不能直接放进 MP4，请用“压缩视频”	Questo formato video non può essere inserito in MP4 così com’è. Comprimi il video.
+移动到文件夹…	Sposta in una cartella…
+重命名…	Rinomina…
+在菜单栏显示下载进度	Mostra l’avanzamento nella barra dei menu
+粘贴链接下载	Scarica il link copiato
+最近完成	Completati di recente
+全部继续	Riprendi tutto
+监视文件夹	Cartella monitorata
+新放进来的种子和 Metalink 文件会自动加入队列，原文件保留。	I nuovi file torrent e Metalink messi qui entrano automaticamente in coda. I file restano dove sono.
+在文件简介里记下下载网址	Salva l’indirizzo di download nelle informazioni del Finder
+按分类加访达标签	Aggiungi un tag del Finder per la categoria
+不使用代理	Non usare un proxy
+自定义	Personalizzato

@@ -38,6 +38,12 @@ Download Manager checks every hour while it is open, and only finds content that
 
 Run `shasum -a 256` followed by the path to the dmg, and compare the result with SHA256SUMS.txt in Releases.
 
+### Checksums and developer signatures
+
+Right-click a finished file. **Check against the site's checksum** looks for a checksum file next to the download, such as `SHA256SUMS`. A match means that the file arrived as the site published it, not that it is safe.
+
+For DMG, PKG and app files, **Check developer signature** shows who signed the file and whether Apple has checked it. A signature doesn't guarantee that an app is harmless either.
+
 ## Video
 
 ### Live streams

@@ -60,7 +60,7 @@ Wi-Fi dropped, or the Mac went to sleep? Download Manager continues by itself. Y
 | --- | --- |
 | **Keep everything on a page** | Lists its images, videos and files, so you can tick the ones you want |
 | **Follow a podcast, channel or playlist** | Subscribe once, and new episodes download while the app is open |
-| **Download overnight** | Queue everything and set a start time. The Mac can shut down when it's done |
+| **Download overnight** | Queue everything and set a start time. The Mac can sleep or shut down when it's done |
 | **Keep only the sound, or one scene** | Saves M4A or MP3, cuts clips, and turns speech into subtitles on your Mac |
 | **Pick files from GitHub, Hugging Face or Google Drive** | Paste the link and tick the files you want |
 | **Add a download from your phone** | Open the page your Mac shows on your own network and paste the link |
@@ -129,13 +129,13 @@ Microsoft Edge, Brave, Vivaldi, Opera, Arc and Chromium can use the same extensi
 
 | Area | What you get |
 | --- | --- |
-| **Downloading** | Splits a file into segments, with up to 32 connections · checks that the file hasn't changed before continuing · several addresses for one file · speed limits you can change while downloading · queues and scheduler · batch and numbered links such as `photo[001-100].jpg` · Metalink · BitTorrent and magnet links · MD5 and SHA checksums |
+| **Downloading** | Splits a file into segments, with up to 32 connections · checks that the file hasn't changed before continuing · several addresses for one file · speed limits you can change while downloading · queues and scheduler · batch and numbered links such as `photo[001-100].jpg` · Metalink · BitTorrent and magnet links · MD5 and SHA checksums, including those a site publishes |
 | **Sources** | Choose files from GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV and SFTP · site grabber · all images and videos on a page · [plug-ins](docs/plugins.md) |
-| **Video and audio** | HLS live recording · clips · subtitles and playlists · M4A and MP3 · HEVC compression · GIF · embedded subtitles, covers and chapters · speech to subtitles on your Mac (macOS 26 or later) |
-| **Organizing** | Categories · naming patterns · site rules for speed, connections and folder · ZIP extraction with saved passwords · duplicate finder · statistics |
-| **Automation** | Subscriptions to podcasts, RSS, channels and playlists · speed limits by hour · shortcuts after each download · settings backup |
+| **Video and audio** | HLS live recording · clips · subtitles and playlists · M4A and MP3 · HEVC compression · GIF · MKV and TS to MP4 without re-encoding · embedded subtitles, covers and chapters · speech to subtitles on your Mac (macOS 26 or later) |
+| **Organizing** | Categories · naming patterns · site rules for speed, connections, proxy and folder · move and rename from the list · ZIP extraction with saved passwords · duplicate finder · statistics |
+| **Automation** | Subscriptions to podcasts, RSS, channels and playlists · speed limits by hour · shortcuts after each download · watched folder for torrents · settings backup |
 | **Control** | [Phone, command line, AI assistants (MCP) and aria2 scripts](docs/automation.md) · Share menu · Services · Shortcuts |
-| **Mac** | Light and dark appearance · Dock progress · notifications · Quick Look · keeps the Mac awake while downloading · 32 languages |
+| **Mac** | Light and dark appearance · Dock and menu bar progress · notifications · Quick Look · drag files out of the list · developer signature check · Finder tags · keeps the Mac awake while downloading · 32 languages |
 
 ## Limits
 

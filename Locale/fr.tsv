@@ -448,7 +448,7 @@ Download Manager 检测不到完整文件或可用画质清单。	Download Manag
 macOS 下载管理器，免费，仅限非商业用途。	Un gestionnaire de téléchargement pour macOS. Gratuit, pour un usage non commercial uniquement.
 查看新版本	Rechercher de nouvelles versions
 反馈问题	Signaler un problème
-我同意用户协议，并已阅读隐私政策	J’accepte les conditions d’utilisation et j’ai lu la politique de confidentialité
+我同意用户协议，并已阅读隐私政策	J’ai lu et j’accepte les conditions et la politique de confidentialité
 同意并继续	Accepter et continuer
 不同意并退出	Refuser et quitter
 分段取数据失败，改为单段重试	Échec de la récupération par parties. Nouvel essai en une seule fois.
@@ -629,3 +629,27 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 这不是 Download Manager 的设置备份	Ce n’est pas une sauvegarde des réglages de Download Manager
 现有设置会被替换，下载任务和密码不变。	Vos réglages actuels seront remplacés. Les téléchargements et mots de passe ne changent pas.
 设置已恢复	Réglages restaurés
+让 Mac 睡眠	Mettre le Mac en veille
+核对网站公布的校验值	Vérifier avec la somme de contrôle du site
+文件与网站公布的校验值一致	Le fichier correspond à la somme de contrôle publiée par le site
+网站没有公布校验值	Le site ne publie pas de somme de contrôle pour ce fichier
+检查开发者签名	Vérifier la signature du développeur
+签名有效，已经过苹果检查	La signature est valide et a été vérifiée par Apple
+签名有效，但没有经过苹果检查	La signature est valide, mais Apple ne l’a pas vérifiée
+没有开发者签名	Aucune signature de développeur
+签名已失效，文件可能被改动过	La signature est rompue. Le fichier a peut-être été modifié.
+无法检查这个文件	Ce fichier ne peut pas être vérifié
+转成 MP4（不重新编码）	Convertir en MP4 (sans réencodage)
+这种画面编码不能直接放进 MP4，请用“压缩视频”	Ce format vidéo ne peut pas être placé tel quel dans un MP4. Compressez plutôt la vidéo.
+移动到文件夹…	Déplacer vers un dossier…
+重命名…	Renommer…
+在菜单栏显示下载进度	Afficher la progression dans la barre des menus
+粘贴链接下载	Télécharger le lien copié
+最近完成	Terminés récemment
+全部继续	Tout reprendre
+监视文件夹	Dossier surveillé
+新放进来的种子和 Metalink 文件会自动加入队列，原文件保留。	Les nouveaux fichiers torrent et Metalink placés ici rejoignent automatiquement la file d’attente. Les fichiers restent en place.
+在文件简介里记下下载网址	Enregistrer l’adresse du téléchargement dans les informations du Finder
+按分类加访达标签	Ajouter un tag Finder pour la catégorie
+不使用代理	Ne pas utiliser de proxy
+自定义	Personnalisé

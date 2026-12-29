@@ -248,7 +248,7 @@ extension Model{
   Link.shared.forget(id)
   guard let i=items.firstIndex(where:{$0.id==id}) else{return}
   if items[i].options?.sound != nil{items[i].name=f.lastPathComponent}
-  Tally.shared.add(items[i]);Shortcuts.shared.run(f)
+  Tally.shared.add(items[i]);finderInfo(items[i],f);Shortcuts.shared.run(f)
   let n=items[i].total,others=items.filter{$0.id != id && $0.total==n}.compactMap(\.file)
   guard n>0,n<8<<30,!others.isEmpty else{return}
   DispatchQueue.global(qos:.utility).async{
@@ -295,6 +295,8 @@ final class Keys:NSObject{
  func start(){
   NSRegisterServicesProvider(self,"Download Manager")
   monitor=NSEvent.addLocalMonitorForEvents(matching:.keyDown){e in
+   // 在列表里⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠按 ⌘V：直接添加剪贴板里的链接或文件
+   if e.charactersIgnoringModifiers=="v",e.modifierFlags.intersection([.command,.option,.control,.shift])==[.command],let w=e.window,w.identifier?.rawValue.contains("main")==true,w.attachedSheet==nil,!(w.firstResponder is NSText),DropSpot.accept(.general){return nil}
    guard e.keyCode==49,e.modifierFlags.intersection([.command,.option,.control,.shift]).isEmpty,let w=e.window,w.identifier?.rawValue.contains("main")==true,w.attachedSheet==nil,!(w.firstResponder is NSText),let f=model.current?.file,fm.fileExists(atPath:f.path) else{return e}
    model.look=model.look==nil ? f:nil;return nil
   }

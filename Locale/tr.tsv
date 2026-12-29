@@ -448,7 +448,7 @@ Download Manager 检测不到完整文件或可用画质清单。	Download Manag
 macOS 下载管理器，免费，仅限非商业用途。	macOS için indirme yöneticisi. Ücretsiz, yalnızca ticari olmayan kullanım için.
 查看新版本	Yeni sürümleri denetle
 反馈问题	Sorun bildir
-我同意用户协议，并已阅读隐私政策	Kullanım koşullarını kabul ediyorum ve gizlilik politikasını okudum
+我同意用户协议，并已阅读隐私政策	Koşulları ve gizlilik politikasını okudum, kabul ediyorum
 同意并继续	Kabul et ve devam et
 不同意并退出	Reddet ve çık
 分段取数据失败，改为单段重试	Bölümler halinde alınamadı. Tek parça olarak yeniden deneniyor.
@@ -629,3 +629,27 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 这不是 Download Manager 的设置备份	Bu bir Download Manager ayar yedeği değil
 现有设置会被替换，下载任务和密码不变。	Geçerli ayarlarınız değiştirilecek. İndirmeler ve parolalar aynı kalır.
 设置已恢复	Ayarlar geri yüklendi
+让 Mac 睡眠	Mac’i uyut
+核对网站公布的校验值	Sitenin sağlama toplamıyla karşılaştır
+文件与网站公布的校验值一致	Dosya, sitenin yayımladığı sağlama toplamıyla eşleşiyor
+网站没有公布校验值	Site bu dosya için sağlama toplamı yayımlamıyor
+检查开发者签名	Geliştirici imzasını denetle
+签名有效，已经过苹果检查	İmza geçerli ve Apple tarafından denetlenmiş
+签名有效，但没有经过苹果检查	İmza geçerli, ancak Apple tarafından denetlenmemiş
+没有开发者签名	Geliştirici imzası yok
+签名已失效，文件可能被改动过	İmza bozuk. Dosya değiştirilmiş olabilir.
+无法检查这个文件	Bu dosya denetlenemiyor
+转成 MP4（不重新编码）	MP4’e dönüştür (yeniden kodlamadan)
+这种画面编码不能直接放进 MP4，请用“压缩视频”	Bu video biçimi olduğu gibi MP4’e konamaz. Bunun yerine videoyu sıkıştırın.
+移动到文件夹…	Klasöre taşı…
+重命名…	Yeniden adlandır…
+在菜单栏显示下载进度	İndirme ilerlemesini menü çubuğunda göster
+粘贴链接下载	Kopyalanan bağlantıyı indir
+最近完成	Son tamamlananlar
+全部继续	Tümünü sürdür
+监视文件夹	İzlenen klasör
+新放进来的种子和 Metalink 文件会自动加入队列，原文件保留。	Buraya konan yeni torrent ve Metalink dosyaları otomatik olarak sıraya eklenir. Dosyalar yerinde kalır.
+在文件简介里记下下载网址	İndirme adresini dosyanın Finder bilgilerine kaydet
+按分类加访达标签	Kategori için Finder etiketi ekle
+不使用代理	Proxy kullanma
+自定义	Özel

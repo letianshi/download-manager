@@ -448,7 +448,7 @@ Download Manager 检测不到完整文件或可用画质清单。	A Download Man
 macOS 下载管理器，免费，仅限非商业用途。	Letöltéskezelő macOS-re. Ingyenes, csak nem kereskedelmi használatra.
 查看新版本	Új verziók keresése
 反馈问题	Hiba bejelentése
-我同意用户协议，并已阅读隐私政策	Elfogadom a használati feltételeket, és elolvastam az adatvédelmi irányelveket
+我同意用户协议，并已阅读隐私政策	Elolvastam és elfogadom a feltételeket és az adatvédelmi irányelveket
 同意并继续	Elfogadás és folytatás
 不同意并退出	Elutasítás és kilépés
 分段取数据失败，改为单段重试	A részenkénti lekérés sikertelen. Újrapróbálás egyben.
@@ -629,3 +629,27 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 这不是 Download Manager 的设置备份	Ez nem Download Manager-beállítások mentése
 现有设置会被替换，下载任务和密码不变。	A jelenlegi beállítások lecserélődnek. A letöltések és jelszavak nem változnak.
 设置已恢复	Beállítások visszaállítva
+让 Mac 睡眠	Mac altatása
+核对网站公布的校验值	Összevetés a webhely ellenőrzőösszegével
+文件与网站公布的校验值一致	A fájl megegyezik a webhely által közzétett ellenőrzőösszeggel
+网站没有公布校验值	A webhely nem tesz közzé ellenőrzőösszeget ehhez a fájlhoz
+检查开发者签名	Fejlesztői aláírás ellenőrzése
+签名有效，已经过苹果检查	Az aláírás érvényes, és az Apple ellenőrizte
+签名有效，但没有经过苹果检查	Az aláírás érvényes, de az Apple nem ellenőrizte
+没有开发者签名	Nincs fejlesztői aláírás
+签名已失效，文件可能被改动过	Az aláírás sérült. Lehet, hogy a fájlt módosították.
+无法检查这个文件	Ez a fájl nem ellenőrizhető
+转成 MP4（不重新编码）	Átalakítás MP4-be (újrakódolás nélkül)
+这种画面编码不能直接放进 MP4，请用“压缩视频”	Ez a videóformátum változtatás nélkül nem tehető MP4-be. Inkább tömörítse a videót.
+移动到文件夹…	Áthelyezés mappába…
+重命名…	Átnevezés…
+在菜单栏显示下载进度	Letöltés állapotának megjelenítése a menüsorban
+粘贴链接下载	A másolt hivatkozás letöltése
+最近完成	Nemrég befejezett
+全部继续	Összes folytatása
+监视文件夹	Figyelt mappa
+新放进来的种子和 Metalink 文件会自动加入队列，原文件保留。	Az ide helyezett új torrent- és Metalink-fájlok automatikusan a sorba kerülnek. A fájlok a helyükön maradnak.
+在文件简介里记下下载网址	Letöltési cím mentése a fájl Finder-adatai közé
+按分类加访达标签	Finder-címke hozzáadása a kategóriához
+不使用代理	Ne használjon proxyt
+自定义	Egyéni

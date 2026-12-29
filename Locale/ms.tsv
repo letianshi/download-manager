@@ -448,7 +448,7 @@ Download Manager 检测不到完整文件或可用画质清单。	Download Manag
 macOS 下载管理器，免费，仅限非商业用途。	Pengurus muat turun untuk macOS. Percuma, untuk kegunaan bukan komersial sahaja.
 查看新版本	Semak versi baharu
 反馈问题	Laporkan masalah
-我同意用户协议，并已阅读隐私政策	Saya menerima terma penggunaan dan telah membaca dasar privasi
+我同意用户协议，并已阅读隐私政策	Saya telah membaca dan menerima terma serta dasar privasi
 同意并继续	Terima dan Teruskan
 不同意并退出	Tolak dan Keluar
 分段取数据失败，改为单段重试	Pengambilan secara bahagian gagal. Mencuba semula sekali gus.
@@ -629,3 +629,27 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 这不是 Download Manager 的设置备份	Ini bukan sandaran tetapan Download Manager
 现有设置会被替换，下载任务和密码不变。	Tetapan semasa akan digantikan. Muat turun dan kata laluan tidak berubah.
 设置已恢复	Tetapan dipulihkan
+让 Mac 睡眠	Tidurkan Mac
+核对网站公布的校验值	Bandingkan dengan checksum laman
+文件与网站公布的校验值一致	Fail sepadan dengan checksum yang diterbitkan laman
+网站没有公布校验值	Laman tidak menerbitkan checksum untuk fail ini
+检查开发者签名	Semak tandatangan pembangun
+签名有效，已经过苹果检查	Tandatangan sah dan telah disemak oleh Apple
+签名有效，但没有经过苹果检查	Tandatangan sah, tetapi belum disemak oleh Apple
+没有开发者签名	Tiada tandatangan pembangun
+签名已失效，文件可能被改动过	Tandatangan rosak. Fail mungkin telah diubah.
+无法检查这个文件	Fail ini tidak dapat disemak
+转成 MP4（不重新编码）	Tukar kepada MP4 (tanpa pengekodan semula)
+这种画面编码不能直接放进 MP4，请用“压缩视频”	Format video ini tidak boleh dimasukkan terus ke dalam MP4. Mampatkan video sebaliknya.
+移动到文件夹…	Alihkan ke folder…
+重命名…	Namakan semula…
+在菜单栏显示下载进度	Tunjukkan kemajuan muat turun pada bar menu
+粘贴链接下载	Muat turun pautan yang disalin
+最近完成	Baru selesai
+全部继续	Sambung semua
+监视文件夹	Folder yang dipantau
+新放进来的种子和 Metalink 文件会自动加入队列，原文件保留。	Fail torrent dan Metalink baharu di sini masuk ke baris gilir secara automatik. Fail kekal di tempatnya.
+在文件简介里记下下载网址	Simpan alamat muat turun dalam maklumat Finder fail
+按分类加访达标签	Tambah tag Finder untuk kategori
+不使用代理	Jangan guna proksi
+自定义	Tersuai

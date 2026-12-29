@@ -448,7 +448,7 @@ Download Manager 检测不到完整文件或可用画质清单。	Download Manag
 macOS 下载管理器，免费，仅限非商业用途。	Een downloadmanager voor macOS. Gratis, alleen voor niet-commercieel gebruik.
 查看新版本	Zoek nieuwe versies
 反馈问题	Meld een probleem
-我同意用户协议，并已阅读隐私政策	Ik ga akkoord met de gebruiksvoorwaarden en heb het privacybeleid gelezen
+我同意用户协议，并已阅读隐私政策	Ik heb de voorwaarden en het privacybeleid gelezen en ga akkoord
 同意并继续	Akkoord en ga door
 不同意并退出	Weiger en stop
 分段取数据失败，改为单段重试	Ophalen in delen mislukt. Opnieuw proberen in één keer.
@@ -629,3 +629,27 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 这不是 Download Manager 的设置备份	Dit is geen reservekopie van Download Manager-instellingen
 现有设置会被替换，下载任务和密码不变。	Je huidige instellingen worden vervangen. Downloads en wachtwoorden blijven gelijk.
 设置已恢复	Instellingen hersteld
+让 Mac 睡眠	Mac in sluimerstand zetten
+核对网站公布的校验值	Vergelijken met de controlesom van de site
+文件与网站公布的校验值一致	Het bestand komt overeen met de controlesom van de site
+网站没有公布校验值	De site publiceert geen controlesom voor dit bestand
+检查开发者签名	Ontwikkelaarshandtekening controleren
+签名有效，已经过苹果检查	De handtekening is geldig en door Apple gecontroleerd
+签名有效，但没有经过苹果检查	De handtekening is geldig, maar niet door Apple gecontroleerd
+没有开发者签名	Geen ontwikkelaarshandtekening
+签名已失效，文件可能被改动过	De handtekening klopt niet meer. Het bestand is mogelijk gewijzigd.
+无法检查这个文件	Dit bestand kan niet worden gecontroleerd
+转成 MP4（不重新编码）	Omzetten naar MP4 (zonder hercodering)
+这种画面编码不能直接放进 MP4，请用“压缩视频”	Dit videoformaat past niet ongewijzigd in MP4. Comprimeer de video in plaats daarvan.
+移动到文件夹…	Naar map verplaatsen…
+重命名…	Naam wijzigen…
+在菜单栏显示下载进度	Voortgang in de menubalk tonen
+粘贴链接下载	Gekopieerde link downloaden
+最近完成	Onlangs voltooid
+全部继续	Alles hervatten
+监视文件夹	Bewaakte map
+新放进来的种子和 Metalink 文件会自动加入队列，原文件保留。	Nieuwe torrent- en Metalink-bestanden in deze map komen automatisch in de wachtrij. De bestanden blijven staan.
+在文件简介里记下下载网址	Downloadadres in de Finder-info van het bestand bewaren
+按分类加访达标签	Finder-tag voor de categorie toevoegen
+不使用代理	Geen proxy gebruiken
+自定义	Aangepast

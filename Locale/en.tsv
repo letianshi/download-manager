@@ -629,3 +629,27 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 这不是 Download Manager 的设置备份	This isn’t a Download Manager settings backup
 现有设置会被替换，下载任务和密码不变。	Your current settings will be replaced. Downloads and passwords stay as they are.
 设置已恢复	Settings restored
+让 Mac 睡眠	Put the Mac to sleep
+核对网站公布的校验值	Check against the site’s checksum
+文件与网站公布的校验值一致	The file matches the checksum published by the site
+网站没有公布校验值	The site doesn’t publish a checksum for this file
+检查开发者签名	Check developer signature
+签名有效，已经过苹果检查	The signature is valid and was checked by Apple
+签名有效，但没有经过苹果检查	The signature is valid, but Apple has not checked it
+没有开发者签名	No developer signature
+签名已失效，文件可能被改动过	The signature is broken. The file may have been changed.
+无法检查这个文件	This file can’t be checked
+转成 MP4（不重新编码）	Convert to MP4 (no re-encoding)
+这种画面编码不能直接放进 MP4，请用“压缩视频”	This video format can’t go into MP4 as it is. Compress the video instead.
+移动到文件夹…	Move to folder…
+重命名…	Rename…
+在菜单栏显示下载进度	Show download progress in the menu bar
+粘贴链接下载	Download Copied Link
+最近完成	Recently finished
+全部继续	Resume All
+监视文件夹	Watched folder
+新放进来的种子和 Metalink 文件会自动加入队列，原文件保留。	New torrent and Metalink files put there join the queue automatically. The files stay where they are.
+在文件简介里记下下载网址	Save the download address in the file’s Finder info
+按分类加访达标签	Add a Finder tag for the category
+不使用代理	Don’t use a proxy
+自定义	Custom

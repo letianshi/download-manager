@@ -36,6 +36,7 @@ bash test.sh
 | Source/control.swift、cli.py、Remote/ | 手机、命令行和 MCP |
 | Source/listing.swift、listing.py | 从链接选择文件、WebDAV、SFTP、插件 |
 | Source/rules.swift、automation.swift、feeds.py、unlock.py | 自动重试、命名、订阅、压缩包密码、重复文件和统计 |
+| Source/mac.swift、mactools.swift | 菜单栏、拖放、监视文件夹、网站公布的校验值、开发者签名和访达信息 |
 | Source/plus.swift | 视频转换、设置备份、快捷指令、检查新版本 |
 | Source/captions.swift | 自动生成字幕 |
 | Source/aria.swift | 供 aria2 脚本使用的接口 |

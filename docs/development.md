@@ -37,6 +37,7 @@ bash test.sh
 | Source/control.swift, cli.py, Remote/ | Phone, command line and MCP |
 | Source/listing.swift, listing.py | Choosing files from a link, WebDAV, SFTP and plug-ins |
 | Source/rules.swift, automation.swift, feeds.py, unlock.py | Automatic retries, naming, subscriptions, archive passwords, duplicates and statistics |
+| Source/mac.swift, mactools.swift | Menu bar, drag and drop, watched folder, published checksums, developer signatures and Finder info |
 | Source/plus.swift | Video conversion, settings backup, shortcuts and the version check |
 | Source/captions.swift | Subtitles from speech |
 | Source/aria.swift | Interface for aria2 scripts |

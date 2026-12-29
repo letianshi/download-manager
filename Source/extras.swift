@@ -23,7 +23,7 @@ extension Model{
  func unpackFinished(_ id:UUID){
   if prefs.unpack==true,let x=items.first(where:{$0.id==id}),let f=x.file,FileTools.archive(f) != nil{process(x){_=try FileTools.unpack($0,Passwords.list);return[]}}
  }
- private func ask(_ title:String,_ detail:String,_ text:String="")->String?{
+ func ask(_ title:String,_ detail:String,_ text:String="")->String?{
   let a=NSAlert(),field=NSTextField(frame:NSRect(x:0,y:0,width:380,height:24))
   a.messageText=tr(title);a.informativeText=tr(detail);field.stringValue=text;a.accessoryView=field
   a.addButton(withTitle:tr("确定"));a.addButton(withTitle:tr("取消"));a.window.initialFirstResponder=field
@@ -74,5 +74,6 @@ extension Model{
     if x.stream==true{Button("下载字幕"){self.process(x){try FileTools.subtitles(x.url,x.referer,$0,engineTools)}}}
    }
   }
+  macMenu(x)
  }
 }

@@ -448,7 +448,7 @@ Download Manager 检测不到完整文件或可用画质清单。	Walang nakitan
 macOS 下载管理器，免费，仅限非商业用途。	Download manager para sa macOS. Libre, para lang sa hindi komersyal na paggamit.
 查看新版本	Tingnan kung may bagong bersyon
 反馈问题	Mag-ulat ng problema
-我同意用户协议，并已阅读隐私政策	Tinatanggap ko ang mga tuntunin ng paggamit at nabasa ko ang patakaran sa privacy
+我同意用户协议，并已阅读隐私政策	Nabasa ko at tinatanggap ang mga tuntunin at patakaran sa privacy
 同意并继续	Tanggapin at Magpatuloy
 不同意并退出	Tanggihan at Lumabas
 分段取数据失败，改为单段重试	Hindi nakuha nang bahagi-bahagi. Sinusubukan ulit nang isang buo.
@@ -629,3 +629,27 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 这不是 Download Manager 的设置备份	Hindi ito backup ng mga setting ng Download Manager
 现有设置会被替换，下载任务和密码不变。	Papalitan ang mga setting mo ngayon. Hindi magbabago ang mga download at password.
 设置已恢复	Naibalik ang mga setting
+让 Mac 睡眠	I-sleep ang Mac
+核对网站公布的校验值	Ikumpara sa checksum ng site
+文件与网站公布的校验值一致	Tugma ang file sa checksum na inilathala ng site
+网站没有公布校验值	Walang inilathalang checksum ang site para sa file na ito
+检查开发者签名	Suriin ang pirma ng developer
+签名有效，已经过苹果检查	Valid ang pirma at nasuri na ng Apple
+签名有效，但没有经过苹果检查	Valid ang pirma, pero hindi pa nasuri ng Apple
+没有开发者签名	Walang pirma ng developer
+签名已失效，文件可能被改动过	Sira ang pirma. Maaaring nabago ang file.
+无法检查这个文件	Hindi masuri ang file na ito
+转成 MP4（不重新编码）	I-convert sa MP4 (walang muling pag-encode)
+这种画面编码不能直接放进 MP4，请用“压缩视频”	Hindi mailalagay sa MP4 ang format ng video na ito nang walang pagbabago. I-compress na lang ang video.
+移动到文件夹…	Ilipat sa folder…
+重命名…	Palitan ang pangalan…
+在菜单栏显示下载进度	Ipakita ang progreso ng pag-download sa menu bar
+粘贴链接下载	I-download ang kinopyang link
+最近完成	Mga katatapos lang
+全部继续	Ituloy lahat
+监视文件夹	Binabantayang folder
+新放进来的种子和 Metalink 文件会自动加入队列，原文件保留。	Awtomatikong napupunta sa pila ang mga bagong torrent at Metalink file na inilagay dito. Mananatili roon ang mga file.
+在文件简介里记下下载网址	I-save ang address ng download sa Finder info ng file
+按分类加访达标签	Magdagdag ng Finder tag para sa kategorya
+不使用代理	Huwag gumamit ng proxy
+自定义	Custom

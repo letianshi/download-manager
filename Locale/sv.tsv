@@ -448,7 +448,7 @@ Download Manager 检测不到完整文件或可用画质清单。	Download Manag
 macOS 下载管理器，免费，仅限非商业用途。	Hämtningshanterare för macOS. Gratis, endast för icke-kommersiellt bruk.
 查看新版本	Sök efter nya versioner
 反馈问题	Rapportera ett problem
-我同意用户协议，并已阅读隐私政策	Jag godkänner användarvillkoren och har läst integritetspolicyn
+我同意用户协议，并已阅读隐私政策	Jag har läst och godkänner villkoren och integritetspolicyn
 同意并继续	Godkänn och fortsätt
 不同意并退出	Avböj och avsluta
 分段取数据失败，改为单段重试	Hämtning i delar misslyckades. Försöker igen i ett stycke.
@@ -629,3 +629,27 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 这不是 Download Manager 的设置备份	Det här är ingen säkerhetskopia av Download Manager-inställningar
 现有设置会被替换，下载任务和密码不变。	Dina nuvarande inställningar ersätts. Hämtningar och lösenord ändras inte.
 设置已恢复	Inställningarna har återställts
+让 Mac 睡眠	Försätt datorn i vila
+核对网站公布的校验值	Jämför med webbplatsens kontrollsumma
+文件与网站公布的校验值一致	Filen stämmer med webbplatsens publicerade kontrollsumma
+网站没有公布校验值	Webbplatsen publicerar ingen kontrollsumma för filen
+检查开发者签名	Kontrollera utvecklarens signatur
+签名有效，已经过苹果检查	Signaturen är giltig och har kontrollerats av Apple
+签名有效，但没有经过苹果检查	Signaturen är giltig men har inte kontrollerats av Apple
+没有开发者签名	Ingen utvecklarsignatur
+签名已失效，文件可能被改动过	Signaturen är bruten. Filen kan ha ändrats.
+无法检查这个文件	Filen kan inte kontrolleras
+转成 MP4（不重新编码）	Konvertera till MP4 (utan omkodning)
+这种画面编码不能直接放进 MP4，请用“压缩视频”	Videoformatet kan inte läggas i MP4 som det är. Komprimera videon i stället.
+移动到文件夹…	Flytta till mapp…
+重命名…	Byt namn…
+在菜单栏显示下载进度	Visa hämtningsförlopp i menyraden
+粘贴链接下载	Hämta den kopierade länken
+最近完成	Nyligen klara
+全部继续	Återuppta alla
+监视文件夹	Bevakad mapp
+新放进来的种子和 Metalink 文件会自动加入队列，原文件保留。	Nya torrent- och Metalink-filer som läggs här hamnar automatiskt i kön. Filerna ligger kvar.
+在文件简介里记下下载网址	Spara hämtningsadressen i filens Finder-information
+按分类加访达标签	Lägg till en Finder-tagg för kategorin
+不使用代理	Använd ingen proxy
+自定义	Anpassad

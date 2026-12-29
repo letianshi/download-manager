@@ -51,12 +51,13 @@ struct DailyOptions:View{
   Toggle("下载时不让 Mac 自动睡眠",isOn:Binding(get:{m.prefs.keepAwake != false},set:{m.prefs.keepAwake=$0}))
   Toggle("下载完成或失败时发系统通知",isOn:Binding(get:{m.prefs.notify != false},set:{m.prefs.notify=$0}))
   Toggle("登录 Mac 时自动打开 Download Manager",isOn:Binding(get:{LoginItem.on},set:{LoginItem.set($0);m.objectWillChange.send()}))
+  Toggle("在菜单栏显示下载进度",isOn:Binding(get:{m.prefs.menuProgress != false},set:{m.prefs.menuProgress=$0}))
   FinishOptions(m:m)
  }
 }
 // 按网站设⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠置：连接数、限速和保存目录，包含子域名，更具体的域名优先
 struct SiteRule:Codable,Hashable{
- var host:String,count:Int?,rate:Int?,folder:String?
+ var host:String,count:Int?,rate:Int?,folder:String?,proxy:String?
  static func clean(_ s:String)->String?{
   let t=s.trimmingCharacters(in:.whitespacesAndNewlines).lowercased()
   let h=(t.contains("://") ? URL(string:t)?.host:t.split(separator:"/").first.map(String.init)) ?? ""
@@ -88,7 +89,7 @@ extension Model{
   return prefs.limiterOn==true ? prefs.limiterRate ?? 2:nil
  }
  func dailyTick(){
-  Updates.shared.tick();Link.shared.tick();Feeds.shared.tick()
+  Updates.shared.tick();Link.shared.tick();Feeds.shared.tick();watchTick()
   Awake.shared.update(prefs.keepAwake != false && !active.isEmpty)
   let now=prefs.plan?.active(SpeedPlan.minute) ?? false
   if now != planned{planned=now;applyLimiter()}
@@ -105,6 +106,11 @@ final class RuleDraft:ObservableObject{
  @Published var count=0
  @Published var rate=0
  @Published var folder:URL?
+ // 0 跟随⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠总设置，1 不用代理，2 用下面填的
+ @Published var way=0
+ @Published var proxy=""
+ var route:String?{way==1 ? Route.direct:way==2 ? proxy.trimmingCharacters(in:.whitespaces):nil}
+ var routeOK:Bool{way != 2 || (!(route ?? "").isEmpty && route != Route.direct && Route.ok(route ?? ""))}
 }
 private let rules=RuleDraft()
 struct RulesPage:View{
@@ -116,7 +122,7 @@ struct RulesPage:View{
    ScrollView{VStack(alignment:.leading,spacing:6){ForEach(m.prefs.rules ?? [],id:\.host){r in
     HStack{
      Text(verbatim:r.host).frame(width:170,alignment:.leading).lineLimit(1)
-     Text(verbatim:[r.count.map{"× \($0)"},r.rate.map{"\($0) MiB/s"},r.folder].compactMap{$0}.joined(separator:"    ")).lineLimit(1).truncationMode(.middle).foregroundStyle(.secondary)
+     Text(verbatim:[r.count.map{"× \($0)"},r.rate.map{"\($0) MiB/s"},r.proxy.map{$0==Route.direct ? tr("不使用代理"):$0},r.folder].compactMap{$0}.joined(separator:"    ")).lineLimit(1).truncationMode(.middle).foregroundStyle(.secondary)
      Spacer();Button("删除"){m.prefs.rules?.removeAll{$0==r};m.storePrefs()}
     }
    }}.padding(8)}.frame(height:140).background(Color.paper).border(Color.track)
@@ -126,12 +132,17 @@ struct RulesPage:View{
     Picker("限速",selection:$d.rate){Text("默认").tag(0);ForEach(speeds,id:\.self){Text(verbatim:"\($0) MiB/s").tag($0)}}
    }
    HStack{Text("保存到");Text(verbatim:d.folder?.path ?? tr("默认")).lineLimit(1).truncationMode(.middle).foregroundStyle(.secondary);Spacer();Button("浏览…"){d.folder=chooseDir(d.folder ?? downloads) ?? d.folder}}
+   HStack{
+    Picker("普通文件代理",selection:$d.way){Text("默认").tag(0);Text("不使用代理").tag(1);Text("自定义").tag(2)}.fixedSize()
+    if d.way==2{TextField("http://host:port 或 socks5h://host:port",text:$d.proxy)}
+    Spacer()
+   }
    HStack{Spacer()
     Button("添加"){
      guard let h=SiteRule.clean(d.site) else{return}
-     m.prefs.rules=((m.prefs.rules ?? []).filter{$0.host != h}+[SiteRule(host:h,count:d.count>0 ? d.count:nil,rate:d.rate>0 ? d.rate:nil,folder:d.folder?.path)]).sorted{$0.host<$1.host}
-     m.storePrefs();d.site="";d.count=0;d.rate=0;d.folder=nil
-    }.disabled(SiteRule.clean(d.site)==nil || (d.count==0 && d.rate==0 && d.folder==nil))
+     m.prefs.rules=((m.prefs.rules ?? []).filter{$0.host != h}+[SiteRule(host:h,count:d.count>0 ? d.count:nil,rate:d.rate>0 ? d.rate:nil,folder:d.folder?.path,proxy:d.route)]).sorted{$0.host<$1.host}
+     m.storePrefs();d.site="";d.count=0;d.rate=0;d.folder=nil;d.way=0;d.proxy=""
+    }.disabled(SiteRule.clean(d.site)==nil || !d.routeOK || (d.count==0 && d.rate==0 && d.folder==nil && d.way==0))
     Button("关闭"){m.page=""}.keyboardShortcut(.cancelAction)
    }
   }
@@ -182,9 +193,9 @@ final class DropSpot:NSView{
  override func performDragOperation(_ s:NSDraggingInfo)->Bool{hot=false;return Self.accept(s.draggingPasteboard)}
  static func accept(_ p:NSPasteboard)->Bool{
   let urls=(p.readObjects(forClasses:[NSURL.self]) as? [URL]) ?? []
-  if let f=urls.first(where:{$0.isFileURL}){guard f.pathExtension.lowercased()=="torrent",agreed else{return false};model.showMain();model.openTorrentFile(f);return true}
+  if let f=urls.first(where:{$0.isFileURL}){return agreed && model.openFile(f)}
   let text=urls.isEmpty ? p.string(forType:.string) ?? "":urls.map(\.absoluteString).joined(separator:"\n")
-  guard agreed,!text.isEmpty else{return false}
+  guard agreed,model.page.isEmpty,Magnet(text.trimmingCharacters(in:.whitespacesAndNewlines)) != nil || text.range(of:#"(?m)^\s*https?://\S"#,options:.regularExpression) != nil else{return false}
   model.showMain();model.acceptLinks(text);return true
  }
  override func mouseDown(with e:NSEvent){moved=false}

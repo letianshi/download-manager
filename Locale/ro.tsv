@@ -448,7 +448,7 @@ Download Manager 检测不到完整文件或可用画质清单。	Download Manag
 macOS 下载管理器，免费，仅限非商业用途。	Manager de descărcări pentru macOS. Gratuit, doar pentru uz necomercial.
 查看新版本	Caută versiuni noi
 反馈问题	Raportează o problemă
-我同意用户协议，并已阅读隐私政策	Accept termenii de utilizare și am citit politica de confidențialitate
+我同意用户协议，并已阅读隐私政策	Am citit și accept termenii și politica de confidențialitate
 同意并继续	Accept și continui
 不同意并退出	Refuz și închid
 分段取数据失败，改为单段重试	Preluarea pe părți a eșuat. Se reîncearcă dintr-o bucată.
@@ -629,3 +629,27 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 这不是 Download Manager 的设置备份	Aceasta nu este o copie a setărilor Download Manager
 现有设置会被替换，下载任务和密码不变。	Setările actuale vor fi înlocuite. Descărcările și parolele rămân neschimbate.
 设置已恢复	Setări restaurate
+让 Mac 睡眠	Pune Mac-ul în repaus
+核对网站公布的校验值	Compară cu suma de control a site-ului
+文件与网站公布的校验值一致	Fișierul corespunde sumei de control publicate de site
+网站没有公布校验值	Site-ul nu publică o sumă de control pentru acest fișier
+检查开发者签名	Verifică semnătura dezvoltatorului
+签名有效，已经过苹果检查	Semnătura este validă și a fost verificată de Apple
+签名有效，但没有经过苹果检查	Semnătura este validă, dar Apple nu a verificat-o
+没有开发者签名	Fără semnătură de dezvoltator
+签名已失效，文件可能被改动过	Semnătura este deteriorată. Este posibil ca fișierul să fi fost modificat.
+无法检查这个文件	Acest fișier nu poate fi verificat
+转成 MP4（不重新编码）	Convertește în MP4 (fără recodare)
+这种画面编码不能直接放进 MP4，请用“压缩视频”	Acest format video nu poate fi pus în MP4 așa cum este. Comprimă videoclipul în schimb.
+移动到文件夹…	Mută în dosar…
+重命名…	Redenumește…
+在菜单栏显示下载进度	Arată progresul în bara de meniu
+粘贴链接下载	Descarcă linkul copiat
+最近完成	Finalizate recent
+全部继续	Reia tot
+监视文件夹	Dosar supravegheat
+新放进来的种子和 Metalink 文件会自动加入队列，原文件保留。	Fișierele torrent și Metalink noi puse aici intră automat în coadă. Fișierele rămân la locul lor.
+在文件简介里记下下载网址	Salvează adresa descărcării în informațiile Finder ale fișierului
+按分类加访达标签	Adaugă o etichetă Finder pentru categorie
+不使用代理	Nu folosi proxy
+自定义	Personalizat

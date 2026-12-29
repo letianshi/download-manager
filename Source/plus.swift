@@ -20,6 +20,14 @@ extension FileTools{
    small=length(tmp)<length(f);return r.code==0 && small
   },small ? "转换失败，原文件已保留":"压缩后没有变小，原文件已保留")
  }
+ // 只换容器⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠，画面原样保留。声音放不进 MP4 时才转成 AAC；画面不是 MP4 常用的编码就不做，避免得到打不开的文件
+ static func mp4(_ f:URL,_ ffmpeg:URL)throws->URL{
+  let head=String(decoding:run(URL(fileURLWithPath:"/bin/sh"),["-c","exec \"$0\" -nostdin -hide_banner -i \"$1\" 2>&1",ffmpeg.path,f.path]).out,as:UTF8.self)
+  let v=head.components(separatedBy:"\n").first{$0.contains(": Video: ") && !$0.contains("attached pic")} ?? "",hevc=v.contains("Video: hevc")
+  guard hevc || v.contains("Video: h264") || v.contains("Video: av1") else{throw Problem("这种画面编码不能直接放进 MP4，请用“压缩视频”")}
+  let sound=head.components(separatedBy:"\n").filter{$0.contains(": Audio: ")},fits=sound.allSatisfy{l in ["aac","mp3","ac3","eac3","alac"].contains{l.contains("Audio: "+$0)}}
+  return try make(f,"mp4",{tmp in run(ffmpeg,["-nostdin","-v","error","-y","-i",f.path,"-map","0:V:0","-map","0:a?","-map_metadata","0","-c:v","copy"]+(hevc ? ["-tag:v","hvc1"]:[])+(fits ? ["-c:a","copy"]:["-c:a","aac","-b:a","192k"])+["-movflags","+faststart",tmp.path]).code==0},"转换失败，原文件已保留")
+ }
  static func gif(_ f:URL,_ from:Double,_ to:Double?,_ ffmpeg:URL)throws->URL{
   let long=min(30,max(0.2,(to ?? from+10)-from))
   return try make(f,"gif",{tmp in run(ffmpeg,["-nostdin","-v","error","-y","-ss",String(from),"-t",String(long),"-i",f.path,"-an","-filter_complex","[0:v:0]fps=12,scale='min(480,iw)':-2:flags=lanczos,split[a][b];[a]palettegen=stats_mode=diff[p];[b][p]paletteuse=dither=bayer:bayer_scale=4",tmp.path]).code==0},"转换失败，原文件已保留")
@@ -48,6 +56,7 @@ extension FileTools{
 extension Model{
  @ViewBuilder func convertMenu(_ x:Item)->some View{
   Menu("转换"){
+   if !["mp4","m4v","mov"].contains(x.file?.pathExtension.lowercased() ?? ""){Button("转成 MP4（不重新编码）"){self.process(x){[try FileTools.mp4($0,ffmpegTool)]}}}
    Button("压缩视频（HEVC）"){self.process(x){[try FileTools.shrink($0,nil,ffmpegTool)]}}
    Button("压缩为 720p（HEVC）"){self.process(x){[try FileTools.shrink($0,720,ffmpegTool)]}}
    Button("做成 GIF…"){self.gif(x)}
@@ -78,15 +87,15 @@ struct Backup:Codable{
  static func clean(_ p:Preferences)->Preferences{
   var p=p;p.siteLogins=nil;p.tempDirectory=nil
   // 能运行程⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠序或让别人控制 Download Manager 的选项只能在这台 Mac 上亲手打开
-  p.scanPath=nil;p.scanArgs=nil;p.shortcut=nil;p.cli=nil;p.phone=nil;p.aria=nil;return p
+  p.scanPath=nil;p.scanArgs=nil;p.shortcut=nil;p.watch=nil;p.cli=nil;p.phone=nil;p.aria=nil;return p
  }
 }
 extension Model{
  var backup:Backup{Backup(prefs:Backup.clean(prefs),feeds:Feeds.shared.list,groups:custom,sites:customSites,limit:limit,connections:connections,rate:rate)}
  func restore(_ b:Backup)->Bool{
-  guard b.ours,b.format==1,b.prefs.proxyOK else{return false}
+  guard b.ours,b.format==1,b.prefs.proxyOK,(b.prefs.rules ?? []).allSatisfy({Route.ok($0.proxy ?? "")}) else{return false}
   var p=Backup.clean(b.prefs),dir:ObjCBool=false;let old=prefs
-  p.siteLogins=old.siteLogins;p.tempDirectory=old.tempDirectory;p.scanPath=old.scanPath;p.scanArgs=old.scanArgs;p.shortcut=old.shortcut;p.cli=old.cli;p.phone=old.phone;p.aria=old.aria
+  p.siteLogins=old.siteLogins;p.tempDirectory=old.tempDirectory;p.scanPath=old.scanPath;p.scanArgs=old.scanArgs;p.shortcut=old.shortcut;p.watch=old.watch;p.cli=old.cli;p.phone=old.phone;p.aria=old.aria
   if !fm.fileExists(atPath:p.directory,isDirectory:&dir) || !dir.boolValue{p.directory=old.directory}
   p.retries=min(20,max(0,p.retries));p.timeout=min(300,max(5,p.timeout));p.fragments=min(16,max(1,p.fragments))
   prefs=p;storePrefs();limit=min(8,max(1,b.limit));connections=min(32,max(1,b.connections));rate=max(0,b.rate)

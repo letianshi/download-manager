@@ -238,6 +238,7 @@ struct Preferences:Codable{
  var scanPath:String?, scanArgs:String?, progressView:String?, doneSound:String?, failSound:String?
  var unpack:Bool?
  var btUpload:Int?
+ var menuProgress:Bool?, whereFrom:Bool?, finderTags:Bool?, watch:String?
  var appearance:String?
  var keepAwake:Bool?, notify:Bool?, cli:Bool?, phone:Bool?
  var rules:[SiteRule]?, plan:SpeedPlan?
@@ -254,6 +255,7 @@ struct Preferences:Codable{
   guard let u=URL(string:proxy),["http","https","socks5h"].contains(u.scheme),u.host != nil,u.user==nil,u.password==nil else{return false}
   return true
  }
+ func route(_ u:URL)->String{Route.pick(SiteRule.find(rules ?? [],u.host)?.proxy,proxyOK ? proxy:"")}
  static var current:Self{(try? JSONDecoder().decode(Self.self,from:Data(contentsOf:root.appendingPathComponent("settings.json")))) ?? Self()}
 }
 let python=(Bundle.main.resourceURL ?? Bundle.main.bundleURL).appendingPathComponent("python/bin/python3")
@@ -446,7 +448,7 @@ struct Advanced:View{
   }.fixedSize(horizontal:false,vertical:true).border(Color.gray.opacity(0.4))
   Group{
    if m.tab=="常规"{
-   VStack(alignment:.leading,spacing:12){
+   ScrollView{VStack(alignment:.leading,spacing:12){
     Toggle("浏览器接管前显示下载文件信息",isOn:$m.askBrowser)
     Toggle("监视剪贴板中的下载链接",isOn:$m.prefs.clip)
     Picker("外观",selection:Binding(get:{m.prefs.appearance ?? appearances[0]},set:{m.prefs.appearance=$0})){ForEach(appearances,id:\.self){Text(tr($0))}}.fixedSize()
@@ -459,7 +461,7 @@ struct Advanced:View{
      Picker("下载完成",selection:Binding(get:{m.prefs.doneSound ?? "Glass"},set:{m.prefs.doneSound=$0;m.playSound($0)})){ForEach(soundNames,id:\.self){Text($0)}}
      Picker("下载失败",selection:Binding(get:{m.prefs.failSound ?? "Basso"},set:{m.prefs.failSound=$0;m.playSound($0)})){ForEach(soundNames,id:\.self){Text($0)}}
     }.disabled(!m.prefs.sound)
-   }
+   }.padding().frame(maxWidth:.infinity,alignment:.leading)}
    }else if m.tab=="文件类型"{
    VStack(alignment:.leading){
     Text(trBrowser("Chrome 自动接管的扩展名（空格分隔）"))
@@ -492,6 +494,7 @@ struct Advanced:View{
     HStack{Text(m.prefs.tempDirectory ?? root.path).lineLimit(1).truncationMode(.middle);Spacer()
      Button("浏览…"){if let d=chooseDir(URL(fileURLWithPath:m.prefs.tempDirectory ?? root.path)){m.prefs.tempDirectory=d.path}}
      Button("恢复默认"){m.prefs.tempDirectory=nil}}
+    Divider();FolderOptions(m:m)
    }.padding()
    }else if m.tab=="下载"{
    VStack(alignment:.leading,spacing:12){
@@ -568,7 +571,7 @@ class Worker: @unchecked Sendable {
   if ftp && prefs.ftpActive==true{p.arguments?.insert(contentsOf:["--ftp-port","-"],at:1)}
   if item.browser != true,let ua=prefs.userAgent,!ua.isEmpty{p.arguments?.insert(contentsOf:["-A",ua],at:1)}
   if let r=item.referer{p.arguments?.insert(contentsOf:["-e",r],at:1)}
-  if !prefs.proxy.isEmpty && prefs.proxyOK {p.arguments?.insert(contentsOf:["--proxy",prefs.proxy],at:1)}
+  let route=prefs.route(item.url);if !route.isEmpty{p.arguments?.insert(contentsOf:["--proxy",route],at:1)}
   if let maxRate=item.speedLimit,maxRate>0,!args.contains("0-0"){
    p.arguments?.insert(contentsOf:["--limit-rate",String(maxRate*1048576/max(1,connections))],at:1)
   }
@@ -756,7 +759,7 @@ class Worker: @unchecked Sendable {
   // 换过地址、有多个地址或已有动态进度时一律走动态传输
   let held=kept(item),wide=held.ranges || held.moved || item.mirrors?.isEmpty==false
   if held.moved,!ranged || tag==nil{throw Failure("新地址不支持续传，原来的进度已保留")}
-  if basic==nil,ranged,total>0,wide || (prefs.adaptive && n>1 && total>=4194304 && !fm.fileExists(atPath:path("stamp").path)),let tag,prefs.proxy.isEmpty{
+  if basic==nil,ranged,total>0,wide || (prefs.adaptive && n>1 && total>=4194304 && !fm.fileExists(atPath:path("stamp").path)),let tag,prefs.route(item.url).isEmpty{
    let validator=h["etag"]==tag ? "ETag":"Last-Modified"
    if let f=try adaptive(item,total,tag,validator,wide,report){return f}
   }
@@ -1228,6 +1231,7 @@ class Model:ObservableObject{
   // 默认按钮⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠是取消；倒计时结束（abort）或点立即执行才执行
   guard r == .alertSecondButtonReturn || r == .abort else{return}
   if action=="退出 Download Manager"{NSApp.terminate(nil);return}
+  if action=="让 Mac 睡眠"{sleepNow();return}
   if action=="关闭计算机"{
    // 通过系统事件正常关机：其他应用仍可提示保存，不强制结束进程
    let p=Process();p.executableURL=URL(fileURLWithPath:"/usr/bin/osascript");p.arguments=["-e","tell application \"System Events\" to shut down"];try? p.run()
@@ -1798,7 +1802,7 @@ struct Dialog:View{
     DatePicker("开始时间",selection:$m.when).disabled(!m.schedule)
     Toggle("在指定时间停止队列",isOn:$m.endEnabled)
     DatePicker("停止时间",selection:$m.endTime).disabled(!m.endEnabled)
-    Picker("队列完成后",selection:Binding(get:{m.doneActions[m.selectedQueue] ?? "无"},set:{m.doneActions[m.selectedQueue]=$0;store.set(m.doneActions,forKey:"queueDone")})){ForEach(["无","退出 Download Manager","关闭计算机"],id:\.self){Text(tr($0))}}
+    Picker("队列完成后",selection:Binding(get:{m.doneActions[m.selectedQueue] ?? "无"},set:{m.doneActions[m.selectedQueue]=$0;store.set(m.doneActions,forKey:"queueDone")})){ForEach(["无","让 Mac 睡眠","退出 Download Manager","关闭计算机"],id:\.self){Text(tr($0))}}
     Text("下载顺序（上方先开始）").font(.caption)
     List{ForEach(m.queueOrder(m.selectedQueue)){x in HStack{Text(x.name).lineLimit(1);Spacer();Text(tr(x.status)).foregroundStyle(.secondary);Button("↑"){m.moveInQueue(x,true)};Button("↓"){m.moveInQueue(x,false)}}}}.frame(height:110)
     Text("应用需保持打开。只安排标为 Q 的任务。失败的文件每 30 秒移到队尾重试，最多 5 次。").foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
@@ -2024,8 +2028,9 @@ struct Panel:View{
     Button("复制链接"){NSPasteboard.general.clearContents();NSPasteboard.general.setString(x.url.absoluteString,forType:.string)}
     Button("删除"){m.remove([x])}.disabled(m.active[x.id] != nil)
     Button("属性"){m.info(x)}
-   }
+   }.modifier(DragOut(file:x.file))
  }
+ @FocusState private var searching:Bool
  var table:some View{
   ScrollViewReader{pane in ScrollView(.horizontal){
    VStack(spacing:0){
@@ -2050,14 +2055,14 @@ struct Panel:View{
    HStack{
     Text("共 \(m.visible.count) 个文件");Divider();Text("已选择 \(m.selected.count) 个")
     Spacer()
-    TextField("搜索文件名",text:$m.query).frame(width:160)
+    TextField("搜索文件名",text:$m.query).frame(width:160).focused($searching)
     Divider();Text(tr(bytes(m.items.reduce(0){$0+$1.speed})+"/秒")).frame(minWidth:90)
    }.padding(.horizontal,8).frame(height:28)
   }.font(.system(size:12)).frame(minWidth:1020,minHeight:450).background(Color.pane)
   .sheet(isPresented:Binding(get:{!m.page.isEmpty},set:{if !$0{m.dismiss()}})){Dialog(m:m)}
   .quickLookPreview($m.look)
   .onAppear{m.openMain={openWindow(id:"main")}}
-  .dropDestination(for:String.self){strings,_ in m.acceptLinks(strings.joined(separator:"\n"));return true}
+  .onDrop(of:[.fileURL,.url,.plainText],isTargeted:nil){_ in DropSpot.accept(NSPasteboard(name:.drag))}
   .onOpenURL{u in
    if agreed,u.isFileURL{m.openTorrentFile(u);m.showMain();return}
    if agreed,u.scheme?.lowercased()=="magnet"{m.openTorrent(u.absoluteString);m.showMain();return}
@@ -2078,6 +2083,7 @@ struct Panel:View{
   .background{
    HStack{
     Button(""){m.newURL()}.keyboardShortcut("n")
+    Button(""){searching=true}.keyboardShortcut("f")
     Button(""){m.remove(m.chosen)}.keyboardShortcut(.delete,modifiers:[])
     Button(""){m.selected=Set(m.visible.map(\.id))}.keyboardShortcut("a")
    }.frame(width:0,height:0).opacity(0)
@@ -2107,7 +2113,6 @@ final class MenuAction:NSObject{
 }
 final class AppDelegate:NSObject,NSApplicationDelegate{
  var status:NSStatusItem?
- var actions=[MenuAction]()
  var timer:Timer?
  func applicationShouldTerminateAfterLastWindowClosed(_ sender:NSApplication)->Bool{false}
  func applicationShouldHandleReopen(_ sender:NSApplication,hasVisibleWindows flag:Bool)->Bool{
@@ -2121,22 +2126,12 @@ final class AppDelegate:NSObject,NSApplicationDelegate{
  func begin(){
   registerBridge();installExtension();model.clearBusy()
   Seeds.shared.clean();Notices.shared.setup();Control.shared.apply();Link.shared.start();Keys.shared.start();FileTools.python=python;FileTools.unlocker=URL(fileURLWithPath:helper("unlock"));if DropSpot.on{DropSpot.show(true)}
-  let t=Timer(timeInterval:0.6,repeats:true){_ in model.receive();model.showIncoming();model.dailyTick();Trackers.refresh();offerExtension();model.watchClipboard();model.pump();DockProgress.shared.update(DockProgress.fraction(model.items.filter{model.active[$0.id] != nil}))}
+  let t=Timer(timeInterval:0.6,repeats:true){_ in model.receive();model.showIncoming();model.dailyTick();Trackers.refresh();offerExtension();model.watchClipboard();model.pump();let part=DockProgress.fraction(model.items.filter{model.active[$0.id] != nil});DockProgress.shared.update(part);Bar.shared.update(part)}
   RunLoop.main.add(t,forMode:.common);timer=t
   let s=NSStatusBar.system.statusItem(withLength:NSStatusItem.squareLength)
   s.button?.identifier=NSUserInterfaceItemIdentifier(revision)
   s.button?.image=NSImage(systemSymbolName:"arrow.down.circle",accessibilityDescription:"Download Manager")
-  let menu=NSMenu();if rightToLeft{menu.userInterfaceLayoutDirection = .rightToLeft}
-  func add(_ title:String,_ f:@escaping()->Void){
-   let a=MenuAction(f);actions.append(a)
-   let item=NSMenuItem(title:tr(title),action:#selector(MenuAction.fire),keyEquivalent:"");item.target=a;menu.addItem(item)
-  }
-  add("打开 Download Manager"){model.showMain()}
-  add("添加 URL…"){model.showMain();model.newURL()}
-  add("全部停止"){model.pauseAll()}
-  menu.addItem(.separator())
-  add("退出 Download Manager"){NSApp.terminate(nil)}
-  s.menu=menu;status=s
+  Bar.shared.attach(s);status=s
  }
  func applicationWillTerminate(_ notification:Notification){
   if model.incoming != nil{model.dismiss(true)}

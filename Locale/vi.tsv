@@ -448,7 +448,7 @@ Download Manager 检测不到完整文件或可用画质清单。	Download Manag
 macOS 下载管理器，免费，仅限非商业用途。	Trình quản lý tải xuống cho macOS. Miễn phí, chỉ dùng cho mục đích phi thương mại.
 查看新版本	Kiểm tra phiên bản mới
 反馈问题	Báo cáo sự cố
-我同意用户协议，并已阅读隐私政策	Tôi chấp nhận điều khoản sử dụng và đã đọc chính sách quyền riêng tư
+我同意用户协议，并已阅读隐私政策	Tôi đã đọc và chấp nhận điều khoản cùng chính sách quyền riêng tư
 同意并继续	Chấp nhận và tiếp tục
 不同意并退出	Từ chối và thoát
 分段取数据失败，改为单段重试	Lấy theo từng phần thất bại. Đang thử lại một lượt.
@@ -629,3 +629,27 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 这不是 Download Manager 的设置备份	Đây không phải bản sao lưu cài đặt Download Manager
 现有设置会被替换，下载任务和密码不变。	Cài đặt hiện tại sẽ bị thay thế. Lượt tải và mật khẩu không đổi.
 设置已恢复	Đã khôi phục cài đặt
+让 Mac 睡眠	Cho máy Mac ngủ
+核对网站公布的校验值	Đối chiếu với mã kiểm tra của trang web
+文件与网站公布的校验值一致	Tệp khớp với mã kiểm tra do trang web công bố
+网站没有公布校验值	Trang web không công bố mã kiểm tra cho tệp này
+检查开发者签名	Kiểm tra chữ ký nhà phát triển
+签名有效，已经过苹果检查	Chữ ký hợp lệ và đã được Apple kiểm tra
+签名有效，但没有经过苹果检查	Chữ ký hợp lệ nhưng chưa được Apple kiểm tra
+没有开发者签名	Không có chữ ký nhà phát triển
+签名已失效，文件可能被改动过	Chữ ký bị hỏng. Tệp có thể đã bị thay đổi.
+无法检查这个文件	Không thể kiểm tra tệp này
+转成 MP4（不重新编码）	Chuyển sang MP4 (không mã hóa lại)
+这种画面编码不能直接放进 MP4，请用“压缩视频”	Không thể đưa nguyên định dạng video này vào MP4. Hãy nén video.
+移动到文件夹…	Chuyển vào thư mục…
+重命名…	Đổi tên…
+在菜单栏显示下载进度	Hiện tiến trình tải trên thanh menu
+粘贴链接下载	Tải liên kết đã sao chép
+最近完成	Vừa hoàn tất
+全部继续	Tiếp tục tất cả
+监视文件夹	Thư mục theo dõi
+新放进来的种子和 Metalink 文件会自动加入队列，原文件保留。	Tệp torrent và Metalink mới đặt ở đây sẽ tự động vào hàng đợi. Tệp vẫn ở nguyên chỗ cũ.
+在文件简介里记下下载网址	Lưu địa chỉ tải xuống vào thông tin tệp trong Finder
+按分类加访达标签	Thêm thẻ Finder theo danh mục
+不使用代理	Không dùng proxy
+自定义	Tùy chỉnh

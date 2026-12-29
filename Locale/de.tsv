@@ -448,7 +448,7 @@ Download Manager 检测不到完整文件或可用画质清单。	Download Manag
 macOS 下载管理器，免费，仅限非商业用途。	Ein Download-Manager für macOS. Kostenlos, nur für nichtkommerzielle Nutzung.
 查看新版本	Nach neuen Versionen suchen
 反馈问题	Problem melden
-我同意用户协议，并已阅读隐私政策	Ich stimme den Nutzungsbedingungen zu und habe die Datenschutzerklärung gelesen
+我同意用户协议，并已阅读隐私政策	Ich habe die Nutzungsbedingungen und die Datenschutzerklärung gelesen und stimme zu
 同意并继续	Zustimmen und fortfahren
 不同意并退出	Ablehnen und beenden
 分段取数据失败，改为单段重试	Laden in Teilen fehlgeschlagen. Neuer Versuch am Stück.
@@ -629,3 +629,27 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 这不是 Download Manager 的设置备份	Das ist keine Sicherung der Download-Manager-Einstellungen
 现有设置会被替换，下载任务和密码不变。	Deine jetzigen Einstellungen werden ersetzt. Downloads und Passwörter bleiben unverändert.
 设置已恢复	Einstellungen wiederhergestellt
+让 Mac 睡眠	Mac in den Ruhezustand versetzen
+核对网站公布的校验值	Mit der Prüfsumme der Website vergleichen
+文件与网站公布的校验值一致	Die Datei stimmt mit der von der Website veröffentlichten Prüfsumme überein
+网站没有公布校验值	Die Website veröffentlicht keine Prüfsumme für diese Datei
+检查开发者签名	Entwicklersignatur prüfen
+签名有效，已经过苹果检查	Die Signatur ist gültig und wurde von Apple geprüft
+签名有效，但没有经过苹果检查	Die Signatur ist gültig, aber nicht von Apple geprüft
+没有开发者签名	Keine Entwicklersignatur
+签名已失效，文件可能被改动过	Die Signatur ist beschädigt. Die Datei wurde möglicherweise verändert.
+无法检查这个文件	Diese Datei kann nicht geprüft werden
+转成 MP4（不重新编码）	In MP4 umwandeln (ohne Neukodierung)
+这种画面编码不能直接放进 MP4，请用“压缩视频”	Dieses Videoformat passt nicht unverändert in MP4. Komprimiere stattdessen das Video.
+移动到文件夹…	In Ordner bewegen…
+重命名…	Umbenennen…
+在菜单栏显示下载进度	Downloadfortschritt in der Menüleiste anzeigen
+粘贴链接下载	Kopierten Link laden
+最近完成	Zuletzt abgeschlossen
+全部继续	Alle fortsetzen
+监视文件夹	Überwachter Ordner
+新放进来的种子和 Metalink 文件会自动加入队列，原文件保留。	Neue Torrent- und Metalink-Dateien in diesem Ordner kommen automatisch in die Warteschlange. Die Dateien bleiben dort.
+在文件简介里记下下载网址	Downloadadresse in den Finder-Informationen der Datei speichern
+按分类加访达标签	Finder-Tag für die Kategorie hinzufügen
+不使用代理	Keinen Proxy verwenden
+自定义	Eigener

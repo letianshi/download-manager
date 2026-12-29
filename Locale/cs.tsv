@@ -448,7 +448,7 @@ Download Manager 检测不到完整文件或可用画质清单。	Download Manag
 macOS 下载管理器，免费，仅限非商业用途。	Správce stahování pro macOS. Zdarma, jen pro nekomerční použití.
 查看新版本	Vyhledat nové verze
 反馈问题	Nahlásit problém
-我同意用户协议，并已阅读隐私政策	Souhlasím s podmínkami použití a přečetl(a) jsem si zásady ochrany soukromí
+我同意用户协议，并已阅读隐私政策	Přečetl(a) jsem si podmínky a zásady ochrany soukromí a souhlasím s nimi
 同意并继续	Souhlasit a pokračovat
 不同意并退出	Odmítnout a ukončit
 分段取数据失败，改为单段重试	Načítání po částech se nezdařilo. Zkouší se znovu vcelku.
@@ -629,3 +629,27 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 这不是 Download Manager 的设置备份	Toto není záloha nastavení Download Manager
 现有设置会被替换，下载任务和密码不变。	Současné nastavení se nahradí. Stahování a hesla se nezmění.
 设置已恢复	Nastavení obnoveno
+让 Mac 睡眠	Uspat Mac
+核对网站公布的校验值	Porovnat s kontrolním součtem webu
+文件与网站公布的校验值一致	Soubor odpovídá kontrolnímu součtu zveřejněnému webem
+网站没有公布校验值	Web pro tento soubor nezveřejňuje kontrolní součet
+检查开发者签名	Ověřit podpis vývojáře
+签名有效，已经过苹果检查	Podpis je platný a zkontrolovaný společností Apple
+签名有效，但没有经过苹果检查	Podpis je platný, ale Apple ho nezkontroloval
+没有开发者签名	Bez podpisu vývojáře
+签名已失效，文件可能被改动过	Podpis je porušený. Soubor mohl být změněn.
+无法检查这个文件	Tento soubor nelze ověřit
+转成 MP4（不重新编码）	Převést do MP4 (bez překódování)
+这种画面编码不能直接放进 MP4，请用“压缩视频”	Tento formát videa nelze vložit do MP4 beze změny. Místo toho video zkomprimujte.
+移动到文件夹…	Přesunout do složky…
+重命名…	Přejmenovat…
+在菜单栏显示下载进度	Zobrazovat průběh stahování v řádku nabídek
+粘贴链接下载	Stáhnout zkopírovaný odkaz
+最近完成	Nedávno dokončené
+全部继续	Pokračovat ve všech
+监视文件夹	Sledovaná složka
+新放进来的种子和 Metalink 文件会自动加入队列，原文件保留。	Nové soubory torrent a Metalink v této složce se automaticky zařadí do fronty. Soubory zůstanou na místě.
+在文件简介里记下下载网址	Uložit adresu stahování do informací o souboru ve Finderu
+按分类加访达标签	Přidat tag Finderu podle kategorie
+不使用代理	Nepoužívat proxy
+自定义	Vlastní

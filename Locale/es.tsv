@@ -448,7 +448,7 @@ Download Manager 检测不到完整文件或可用画质清单。	Download Manag
 macOS 下载管理器，免费，仅限非商业用途。	Un gestor de descargas para macOS. Gratuito, solo para uso no comercial.
 查看新版本	Buscar versiones nuevas
 反馈问题	Informar de un problema
-我同意用户协议，并已阅读隐私政策	Acepto los términos de uso y he leído la política de privacidad
+我同意用户协议，并已阅读隐私政策	He leído y acepto los términos y la política de privacidad
 同意并继续	Aceptar y continuar
 不同意并退出	Rechazar y salir
 分段取数据失败，改为单段重试	Falló la obtención por partes. Reintentando de una sola vez.
@@ -629,3 +629,27 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 这不是 Download Manager 的设置备份	Esto no es una copia de los ajustes de Download Manager
 现有设置会被替换，下载任务和密码不变。	Se reemplazarán los ajustes actuales. Las descargas y contraseñas no cambian.
 设置已恢复	Ajustes restaurados
+让 Mac 睡眠	Poner el Mac en reposo
+核对网站公布的校验值	Comparar con la suma de verificación del sitio
+文件与网站公布的校验值一致	El archivo coincide con la suma de verificación publicada por el sitio
+网站没有公布校验值	El sitio no publica una suma de verificación para este archivo
+检查开发者签名	Comprobar la firma del desarrollador
+签名有效，已经过苹果检查	La firma es válida y Apple la ha comprobado
+签名有效，但没有经过苹果检查	La firma es válida, pero Apple no la ha comprobado
+没有开发者签名	Sin firma de desarrollador
+签名已失效，文件可能被改动过	La firma está dañada. Es posible que el archivo se haya modificado.
+无法检查这个文件	No se puede comprobar este archivo
+转成 MP4（不重新编码）	Convertir a MP4 (sin recodificar)
+这种画面编码不能直接放进 MP4，请用“压缩视频”	Este formato de vídeo no se puede guardar tal cual en MP4. Comprime el vídeo en su lugar.
+移动到文件夹…	Mover a una carpeta…
+重命名…	Cambiar nombre…
+在菜单栏显示下载进度	Mostrar el progreso en la barra de menús
+粘贴链接下载	Descargar el enlace copiado
+最近完成	Terminadas recientemente
+全部继续	Reanudar todo
+监视文件夹	Carpeta vigilada
+新放进来的种子和 Metalink 文件会自动加入队列，原文件保留。	Los archivos torrent y Metalink nuevos de esta carpeta se añaden a la cola automáticamente. Los archivos no se mueven.
+在文件简介里记下下载网址	Guardar la dirección de descarga en la información del Finder
+按分类加访达标签	Añadir una etiqueta del Finder para la categoría
+不使用代理	No usar proxy
+自定义	Personalizado

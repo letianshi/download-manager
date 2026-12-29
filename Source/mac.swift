@@ -92,7 +92,7 @@ extension Model{
   process(x){f in
    guard let want=SiteSums.fetch(x.url,route) else{throw FileTools.Problem("网站没有公布校验值")}
    let same=try FileTools.digest(f,want.count)==want
-   DispatchQueue.main.async{self.tell(same ? "文件与网站公布的校验值一致":"文件与校验值不一致，请重新下载")}
+   present{self.tell(same ? "文件与网站公布的校验值一致":"文件与校验值不一致，请重新下载")}
    if !same{throw FileTools.Problem("文件与校验值不一致，请重新下载")}
    return[]
   }
@@ -101,7 +101,7 @@ extension Model{
   process(x){f in
    let r=Signature.look(f),s:String
    switch r.mark{case .checked:s="签名有效，已经过苹果检查";case .signed:s="签名有效，但没有经过苹果检查";case .none:s="没有开发者签名";case .broken:s="签名已失效，文件可能被改动过";case .unknown:s="无法检查这个文件"}
-   DispatchQueue.main.async{let a=NSAlert();a.messageText=tr(s);a.informativeText=[f.lastPathComponent,r.who].compactMap{$0}.joined(separator:"\n");a.runModal()}
+   present{let a=NSAlert();a.messageText=tr(s);a.informativeText=[f.lastPathComponent,r.who].compactMap{$0}.joined(separator:"\n");a.runModal()}
    return[]
   }
  }

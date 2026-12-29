@@ -41,6 +41,8 @@ private final class Reader:NSObject{
  var text:NSTextView{scroll.documentView as! NSTextView}
  override init(){
   super.init()
+  // 旧版排版⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠先算好全文高度；新版边滚边估算，滚动条会跳
+  _=text.layoutManager
   text.isEditable=false;text.textContainerInset=NSSize(width:20,height:16);text.backgroundColor = .textBackgroundColor
   swap.image=NSImage(systemSymbolName:"globe",accessibilityDescription:nil);swap.imagePosition = .imageLeading;swap.isBordered=false;swap.contentTintColor = .linkColor;swap.target=self;swap.action=#selector(flip)
  }
@@ -64,6 +66,8 @@ func showDocument(_ name:String){
  }
  papers[name]=(w,r);w.makeKeyAndOrderFront(nil)
 }
+// 弹出窗口⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠要等用户操作，不能在 DispatchQueue.main 的任务里等：那样队列一直被占着，触控板滚动和下载进度都会停住
+func present(_ go:@escaping()->Void){RunLoop.main.perform(inModes:[.common],block:go)}
 // 第一次打⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠开、或协议更新后：同意之前不登记浏览器、不处理任务
 final class Consent:NSObject{
  let window=NSWindow(contentRect:NSRect(x:0,y:0,width:640,height:560),styleMask:[.titled],backing:.buffered,defer:false)
@@ -106,7 +110,7 @@ struct Curtain:NSViewRepresentable{
 }
 func whenAgreed(_ go:@escaping()->Void){
  if agreed{return go()}
- DispatchQueue.main.async{
+ present{
   Curtain.window?.orderOut(nil)
   // 先选语言⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠，协议窗口就能用用户的语言显示
   if store.string(forKey:"language")==nil,let l=chooseLanguage(first:true),l != language{return reopen()}

@@ -35,7 +35,7 @@ extension Model{
   guard let want=FileTools.checksum(s) else{tell("校验值格式不对");return}
   process(x){f in
    let same=try FileTools.digest(f,want.count)==want
-   DispatchQueue.main.async{self.tell(same ? "文件与校验值一致":"文件与校验值不一致，请重新下载")}
+   present{self.tell(same ? "文件与校验值一致":"文件与校验值不一致，请重新下载")}
    if !same{throw FileTools.Problem("文件与校验值不一致，请重新下载")}
    return[]
   }
@@ -47,7 +47,7 @@ extension Model{
   let q=selectedQueue
   DispatchQueue.global().async{
    let list=FileTools.playlist(u,engineTools)
-   DispatchQueue.main.async{[self] in
+   present{[self] in
     if list.isEmpty{tell("没有找到可导入的视频");return}
     let a=NSAlert();a.messageText=tr("加入队列");a.informativeText=list.prefix(8).map(\.title).joined(separator:"\n")+(list.count>8 ? "\n… \(list.count)":"")
     a.addButton(withTitle:tr("确定"));a.addButton(withTitle:tr("取消"))

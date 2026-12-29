@@ -1219,7 +1219,7 @@ class Model:ObservableObject{
   busyQueues=now
   for q in finished{
    if manualStops.remove(q) != nil{continue}
-   if let action=doneActions[q],action != "无"{DispatchQueue.main.async{self.finishQueue(q,action)}}
+   if let action=doneActions[q],action != "无"{present{self.finishQueue(q,action)}}
   }
   manualStops.formIntersection(now)
  }

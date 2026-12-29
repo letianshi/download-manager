@@ -44,7 +44,11 @@ extension Model{
   guard Captions.ready else{tell("自动生成字幕需要 macOS 26 或更高版本");return}
   Task{@MainActor in
    let show=Locale(identifier:language),all=await Captions.languages().map{($0,show.localizedString(forIdentifier:$0.identifier) ?? $0.identifier)}.sorted{$0.1.localizedCompare($1.1) == .orderedAscending}
-   guard !all.isEmpty else{self.tell("连接失败，请稍后再试");return}
+   present{self.pickCaption(x,all)}
+  }
+ }
+ private func pickCaption(_ x:Item,_ all:[(Locale,String)]){
+   guard !all.isEmpty else{tell("连接失败，请稍后再试");return}
    let a=NSAlert(),pop=NSPopUpButton(frame:NSRect(x:0,y:0,width:300,height:26));pop.addItems(withTitles:all.map(\.1))
    let last=store.string(forKey:"captionLanguage") ?? Locale.preferredLanguages.first ?? "en-US"
    pop.selectItem(at:all.firstIndex{$0.0.identifier(.bcp47)==last} ?? all.firstIndex{$0.0.identifier(.bcp47).prefix(2)==last.prefix(2)} ?? 0)
@@ -52,7 +56,6 @@ extension Model{
    a.accessoryView=pop;a.addButton(withTitle:tr("确定"));a.addButton(withTitle:tr("取消"))
    guard a.runModal() == .alertFirstButtonReturn else{return}
    let l=all[pop.indexOfSelectedItem].0;store.set(l.identifier(.bcp47),forKey:"captionLanguage")
-   self.process(x){[try Captions.make($0,l,ffmpegTool)]}
-  }
+   process(x){[try Captions.make($0,l,ffmpegTool)]}
  }
 }

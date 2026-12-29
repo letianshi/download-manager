@@ -18,6 +18,7 @@ final class Notices:NSObject,UNUserNotificationCenterDelegate{
  static let shared=Notices()
  func setup(){if !isolated{UNUserNotificationCenter.current().delegate=self}}
  func post(_ x:Item,_ text:String){
+  announce(x.name+", "+text)
   guard !isolated,model.prefs.notify != false,!NSApp.isActive else{return}
   let c=UNMutableNotificationContent();c.title=x.name;c.body=text;c.userInfo=["id":x.id.uuidString]
   let center=UNUserNotificationCenter.current()
@@ -51,6 +52,7 @@ struct DailyOptions:View{
   Toggle("下载时不让 Mac 自动睡眠",isOn:Binding(get:{m.prefs.keepAwake != false},set:{m.prefs.keepAwake=$0}))
   Toggle("下载完成或失败时发系统通知",isOn:Binding(get:{m.prefs.notify != false},set:{m.prefs.notify=$0}))
   Toggle("登录 Mac 时自动打开 Download Manager",isOn:Binding(get:{LoginItem.on},set:{LoginItem.set($0);m.objectWillChange.send()}))
+  TextSizePicker(m:m)
   Toggle("在菜单栏显示下载进度",isOn:Binding(get:{m.prefs.menuProgress != false},set:{m.prefs.menuProgress=$0}))
   FinishOptions(m:m)
  }
@@ -176,7 +178,7 @@ final class DropSpot:NSView{
   guard window==nil else{return}
   let w=NSPanel(contentRect:NSRect(x:0,y:0,width:64,height:64),styleMask:[.borderless,.nonactivatingPanel],backing:.buffered,defer:false)
   w.level = .floating;w.isOpaque=false;w.backgroundColor = .clear;w.hasShadow=true;w.hidesOnDeactivate=false;w.collectionBehavior=[.canJoinAllSpaces,.fullScreenAuxiliary]
-  let v=DropSpot(frame:NSRect(x:0,y:0,width:64,height:64));v.registerForDraggedTypes([.fileURL,.URL,.string]);v.toolTip=tr("把链接拖到这里下载");w.contentView=v
+  let v=DropSpot(frame:NSRect(x:0,y:0,width:64,height:64));v.registerForDraggedTypes([.fileURL,.URL,.string]);v.toolTip=tr("把链接拖到这里下载");v.setAccessibilityElement(true);v.setAccessibilityRole(.image);v.setAccessibilityLabel(tr("把链接拖到这里下载"));w.contentView=v
   let at=store.string(forKey:"dropSpotAt").map(NSPointFromString),f=NSScreen.main?.visibleFrame ?? .zero
   let p=at ?? NSPoint(x:f.maxX-96,y:f.minY+96)
   w.setFrameOrigin(NSScreen.screens.contains{$0.frame.insetBy(dx:-20,dy:-20).contains(p)} ? p:NSPoint(x:f.maxX-96,y:f.minY+96))

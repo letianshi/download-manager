@@ -74,8 +74,32 @@ func chooseLanguage(first:Bool)->String?{
  w.title="Download Manager";w.isReleasedWhenClosed=false;w.appearance=NSAppearance(named:.aqua)
  w.contentView=NSHostingView(rootView:LanguageList(pick:Pick(first ? "en":language),first:first){picked=$0;NSApp.stopModal()})
  w.center();NSApp.activate(ignoringOtherApps:true);NSApp.runModal(for:w);w.orderOut(nil)
- if let c=picked{UserDefaults.standard.set([c],forKey:"AppleLanguages");UserDefaults.standard.synchronize();store.set(c,forKey:"language")}
+ if let c=picked{remember(c)}
  return picked
+}
+private func remember(_ c:String){UserDefaults.standard.set([c],forKey:"AppleLanguages");UserDefaults.standard.synchronize();store.set(c,forKey:"language")}
+// 右上角换⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠语言：提示用刚选的语言写，看不懂现在界面的人也能明白
+func switchLanguage(_ c:String){
+ guard c != language else{return}
+ present{
+  let words=phraseTable(c).0,a=NSAlert();func say(_ s:String)->String{let t=words[s] ?? s;return t.prefix(1).uppercased()+t.dropFirst()}
+  a.messageText=say("退出并重新打开 Download Manager 后生效");if !model.active.isEmpty{a.informativeText=say("正在进行的下载会在重新打开后继续。")}
+  a.addButton(withTitle:say("现在重新打开"));a.addButton(withTitle:say("稍后"));a.addButton(withTitle:say("取消"))
+  let r=a.runModal();guard r != .alertThirdButtonReturn else{return}
+  remember(c);if r == .alertFirstButtonReturn{restart()}
+ }
+}
+// 等这个进⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠程完全退出后再打开，两个进程不会同时写下载记录；进行中的下载记下来，打开后接着下
+func restart(){
+ store.set(model.active.keys.map(\.uuidString),forKey:"resumeAfterRestart")
+ let p=Process();p.executableURL=URL(fileURLWithPath:"/bin/sh")
+ p.arguments=["-c","while /bin/kill -0 $1 2>/dev/null;do /bin/sleep 0.1;done;"+(isolated ? "exec \"$2/Contents/MacOS/$3\"":"exec /usr/bin/open \"$2\""),"sh",String(getpid()),Bundle.main.bundlePath,Bundle.main.executableURL?.lastPathComponent ?? ""]
+ do{try p.run()}catch{return}
+ NSApp.terminate(nil)
+}
+func resumeAfterRestart(){
+ guard let ids=store.stringArray(forKey:"resumeAfterRestart") else{return}
+ store.removeObject(forKey:"resumeAfterRestart");for x in model.items where ids.contains(x.id.uuidString){model.start(x)}
 }
 // 语言在启⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠动时载入，所以选了别的语言要重新打开一次
 func reopen(){

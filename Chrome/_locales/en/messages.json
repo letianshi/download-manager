@@ -532,5 +532,14 @@
 },
 "s167": {
 "message": "Custom"
+},
+"s168": {
+"message": "Large"
+},
+"s169": {
+"message": "Download list"
+},
+"s170": {
+"message": "Collapse"
 }
 }

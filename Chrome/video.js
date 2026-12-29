@@ -167,20 +167,22 @@ function makePanel(v){
   })
  }
  accessible(bar,'下载此视频')
+ // 结果用旁白念出来
+ const live=document.createElement('div');live.setAttribute('role','status');live.style.cssText='position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)';root.append(live)
  bar.addEventListener('click',e=>{
   if(!e.isTrusted||e.detail!==0||e.composedPath().includes(close))return
   if(menu.hidden)choose();else menu.hidden=true
  })
  const p={v,holder,bar,menu,label}
  let timer
- function flash(text){clearTimeout(timer);bar.classList.add('feedback');label.textContent=say(text);sync();timer=setTimeout(()=>{label.textContent=say('下载此视频');bar.classList.remove('feedback');sync()},2500)}
+ function flash(text){clearTimeout(timer);bar.classList.add('feedback');label.textContent=say(text);live.textContent=say(text);sync();timer=setTimeout(()=>{label.textContent=say('下载此视频');bar.classList.remove('feedback');sync()},2500)}
  let picks=[]
  function entry(text,detail,run,before){
   const h=Number(/^(\d{3,4})p\b/.exec(text)?.[1]);if(h)picks.push({h,run})
   const row=document.createElement('div');row.className='item'
   const a=document.createElement('span');a.textContent=say(text);row.append(a)
   if(detail){const b=document.createElement('small');b.textContent=say(detail);row.append(b)}
-  row.activateChoice=run;accessible(row,text)
+  row.activateChoice=run;accessible(row,text);if(detail)row.setAttribute('aria-label',say(text)+', '+say(detail))
   row.addEventListener('click',e=>{if(!e.isTrusted)return;e.stopPropagation();menu.hidden=true;run()})
   if(before)before.before(row);else menu.append(row)
   return row

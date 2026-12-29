@@ -135,7 +135,7 @@ Microsoft Edge, Brave, Vivaldi, Opera, Arc and Chromium can use the same extensi
 | **Organizing** | Categories · naming patterns · site rules for speed, connections, proxy and folder · move and rename from the list · ZIP extraction with saved passwords · duplicate finder · statistics |
 | **Automation** | Subscriptions to podcasts, RSS, channels and playlists · speed limits by hour · shortcuts after each download · watched folder for torrents · settings backup |
 | **Control** | [Phone, command line, AI assistants (MCP) and aria2 scripts](docs/automation.md) · Share menu · Services · Shortcuts |
-| **Mac** | Light and dark appearance · Dock and menu bar progress · notifications · Quick Look · drag files out of the list · developer signature check · Finder tags · keeps the Mac awake while downloading · 32 languages |
+| **Mac** | Light and dark appearance · Dock and menu bar progress · notifications · Quick Look · drag files out of the list · developer signature check · Finder tags · [VoiceOver, full keyboard control, larger text and higher contrast](docs/accessibility.md) · keeps the Mac awake while downloading · 32 languages |
 
 ## Limits
 
@@ -210,7 +210,7 @@ More answers are in [Common questions](docs/faq.md).
 
 English, ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠简体中文, 繁體中文, Español, Français, Deutsch, Italiano, Português, Nederlands, Svenska, Polski, Čeština, Magyar, Română, Ελληνικά, Русский, Українська, Türkçe, العربية, فارسی, עברית, اردو, हिन्दी, বাংলা, தமிழ், ไทย, Tiếng Việt, Bahasa Indonesia, Bahasa Melayu, Filipino, 日本語, 한국어
 
-Choose a language the first time you open the app, or later under **View → 🌐 Choose a language…**. The extension follows the browser's language. Chrome has no Urdu, so the extension shows English instead.
+Choose a language the first time you open the app, or later with the globe button at the top right of the main window. The extension follows the browser's language. Chrome has no Urdu, so the extension shows English instead.
 
 The app, ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠the install guide, the [terms of use](TERMS.md) and the [privacy policy](PRIVACY.md) come in all of these languages. The translations haven't been proofread by native speakers.
 

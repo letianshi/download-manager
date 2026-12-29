@@ -4,15 +4,23 @@ import SwiftUI
 
 // 浅色沿用⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠原来的颜色，深色另配一套
 extension Color{
- private static func pair(_ light:NSColor,_ dark:NSColor)->Color{
-  Color(nsColor:NSColor(name:nil){$0.bestMatch(from:[.aqua,.darkAqua]) == .darkAqua ? dark:light})
+ // 后两个用⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠于系统设置里的“增强对比度”
+ private static func pair(_ light:NSColor,_ dark:NSColor,_ strong:NSColor?=nil,_ strongDark:NSColor?=nil)->Color{
+  Color(nsColor:NSColor(name:nil){
+   switch $0.bestMatch(from:[.aqua,.darkAqua,.accessibilityHighContrastAqua,.accessibilityHighContrastDarkAqua]){
+   case .darkAqua:return dark
+   case .accessibilityHighContrastAqua:return strong ?? light
+   case .accessibilityHighContrastDarkAqua:return strongDark ?? dark
+   default:return light
+   }
+  })
  }
- static let paper=pair(.white,NSColor(white:0.12,alpha:1))
+ static let paper=pair(.white,NSColor(white:0.12,alpha:1),.white,.black)
  static let pane=pair(NSColor(white:0.95,alpha:1),NSColor(white:0.17,alpha:1))
  static let strip=pair(NSColor(white:0.89,alpha:1),NSColor(white:0.23,alpha:1))
- static let track=pair(NSColor(white:0.88,alpha:1),NSColor(white:0.3,alpha:1))
+ static let track=pair(NSColor(white:0.88,alpha:1),NSColor(white:0.3,alpha:1),NSColor(white:0.75,alpha:1),NSColor(white:0.42,alpha:1))
  static let bar=pair(NSColor(red:0.86,green:0.89,blue:0.95,alpha:1),NSColor(red:0.17,green:0.19,blue:0.24,alpha:1))
- static let picked=pair(NSColor(red:0.79,green:0.89,blue:1,alpha:1),NSColor(red:0.16,green:0.3,blue:0.48,alpha:1))
+ static let picked=pair(NSColor(red:0.79,green:0.89,blue:1,alpha:1),NSColor(red:0.16,green:0.3,blue:0.48,alpha:1),NSColor(red:0.55,green:0.76,blue:1,alpha:1),NSColor(red:0.1,green:0.38,blue:0.72,alpha:1))
 }
 let appearances=["跟随系统","浅色","深色"]
 func applyAppearance(){

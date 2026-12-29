@@ -58,8 +58,8 @@ struct NamePage:View{
   VStack(alignment:.leading,spacing:12){
    Toggle("自动给新下载命名和归类",isOn:Binding(get:{rule.on},set:{v in edit{$0.on=v}}))
    Grid(alignment:.leading,verticalSpacing:8){
-    GridRow{Text("文件名");TextField("",text:Binding(get:{rule.file},set:{v in edit{$0.file=v}}))}
-    GridRow{Text("子文件夹");TextField("",text:Binding(get:{rule.sub},set:{v in edit{$0.sub=v}}))}
+    GridRow{Text("文件名");TextField("",text:Binding(get:{rule.file},set:{v in edit{$0.file=v}})).accessibilityLabel(tr("文件名"))}
+    GridRow{Text("子文件夹");TextField("",text:Binding(get:{rule.sub},set:{v in edit{$0.sub=v}})).accessibilityLabel(tr("子文件夹"))}
    }.disabled(!rule.on)
    HStack{ForEach(NameRule.words,id:\.self){w in Button{edit{$0.sub+=($0.sub.isEmpty ? "":"/")+"{\(w)}"}}label:{Text(verbatim:"{\(w)}")}}}.disabled(!rule.on)
    Text("name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分层，留空表示不分。").font(.caption).foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)

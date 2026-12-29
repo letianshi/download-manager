@@ -135,7 +135,7 @@ Microsoft Edge、Brave、Vivaldi、Opera、Arc 和 Chromium 可以使用同一�
 | **整理** | 分类 · 自动命名 · 按网站设置速度、连接数、代理和文件夹 · 在列表里移动和改名 · 用保存的密码解压 ZIP · 查找重复文件 · 下载统计 |
 | **自动化** | 订阅播客、RSS、频道和播放列表 · 分时段限速 · 下载完成后运行快捷指令 · 监视文件夹自动添加种子 · 备份设置 |
 | **控制** | [手机、命令行、AI 助手（MCP）和 aria2 脚本](docs/automation.zh-CN.md) · 共享菜单 · 服务菜单 · 快捷指令 |
-| **系统** | 浅色和深色外观 · 程序坞和菜单栏进度 · 系统通知 · 快速查看 · 把文件从列表拖出去 · 检查开发者签名 · 访达标签 · 下载时不让 Mac 睡眠 · 32 种语言 |
+| **系统** | 浅色和深色外观 · 程序坞和菜单栏进度 · 系统通知 · 快速查看 · 把文件从列表拖出去 · 检查开发者签名 · 访达标签 · [旁白、全键盘操作、放大文字和增强对比度](docs/accessibility.zh-CN.md) · 下载时不让 Mac 睡眠 · 32 种语言 |
 
 ## 限制
 
@@ -210,7 +210,7 @@ Microsoft Edge、Brave、Vivaldi、Opera、Arc 和 Chromium 可以使用同一�
 
 English、简体中文、繁體中文、Español、Français、Deutsch、Italiano、Português、Nederlands、Svenska、Polski、Čeština、Magyar、Română、Ελληνικά、Русский、Українська、Türkçe、العربية、فارسی、עברית、اردو、हिन्दी、বাংলা、தமிழ்、ไทย、Tiếng Việt、Bahasa Indonesia、Bahasa Melayu、Filipino、日本語、한국어
 
-第一次打开时选择语言，以后可以在“**查看 → 🌐 选择语言…**”里更换。扩展使用浏览器的语言。Chrome 不提供乌尔都语，扩展会显示英文。
+第一次打开时选择语言，以后可以点主窗口右上角的地球图标更换。扩展使用浏览器的语言。Chrome 不提供乌尔都语，扩展会显示英文。
 
 应用、安装说明、[用户协议](docs/legal/TERMS.zh-Hans.md)和[隐私政策](docs/legal/PRIVACY.zh-Hans.md)都有这些语言。译文没有请母语者校对。
 

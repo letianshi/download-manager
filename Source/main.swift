@@ -238,6 +238,7 @@ struct Preferences:Codable{
  var scanPath:String?, scanArgs:String?, progressView:String?, doneSound:String?, failSound:String?
  var unpack:Bool?
  var btUpload:Int?
+ var textScale:Double?
  var menuProgress:Bool?, whereFrom:Bool?, finderTags:Bool?, watch:String?
  var appearance:String?
  var keepAwake:Bool?, notify:Bool?, cli:Bool?, phone:Bool?
@@ -479,8 +480,8 @@ struct Advanced:View{
     TextField("仅使用单连接的域名，空格分隔",text:$m.prefs.exceptions)
     HStack{
      Toggle("下载限额",isOn:Binding(get:{m.prefs.quotaOn ?? false},set:{m.prefs.quotaOn=$0}))
-     Text("每");TextField("",value:Binding(get:{m.prefs.quotaHours ?? 1},set:{m.prefs.quotaHours=max(1,$0)}),format:.number).frame(width:40)
-     Text("小时最多");TextField("",value:Binding(get:{m.prefs.quotaMB ?? 1000},set:{m.prefs.quotaMB=max(1,$0)}),format:.number).frame(width:70);Text("MB")
+     Text("每");TextField("",value:Binding(get:{m.prefs.quotaHours ?? 1},set:{m.prefs.quotaHours=max(1,$0)}),format:.number).frame(width:40).accessibilityLabel(tr("下载限额"))
+     Text("小时最多");TextField("",value:Binding(get:{m.prefs.quotaMB ?? 1000},set:{m.prefs.quotaMB=max(1,$0)}),format:.number).frame(width:70).accessibilityLabel(tr("下载限额"));Text("MB")
     }
     UploadLimit(m:m)
    }.padding()
@@ -534,7 +535,7 @@ struct Advanced:View{
     HStack{Button("使用系统代理设置"){m.useSystemProxy()};Text(tr(m.proxyNote)).font(.caption).foregroundStyle(.secondary)}
    }.padding()
    }
-  }.frame(maxWidth:.infinity).frame(height:translated ? 425:440).background(Color.paper).border(Color.gray.opacity(0.25))
+  }.frame(maxWidth:.infinity).frame(height:(translated ? 425:440)*zoom).background(Color.paper).border(Color.gray.opacity(0.25))
   HStack{Button("恢复默认设置"){m.prefs=Preferences();m.limit=3;m.connections=8;m.rate=0;m.showTree=true;m.askBrowser=true}
    Spacer();Button("确定"){
     do{try JSONEncoder().encode(m.prefs).write(to:root.appendingPathComponent("settings.json"),options:.atomic);store.set(m.showTree,forKey:"showTree");m.page=""}catch{NSApp.presentError(error)}
@@ -1679,7 +1680,7 @@ struct Transfer:View{
       GridRow{Text("剩余时间");Text(x.remaining.isEmpty ? tr("未知"):x.remaining)}
       GridRow{Text("保存到");Text((x.folder ?? downloads).appendingPathComponent(x.name).path).lineLimit(1).truncationMode(.middle)}
      }
-     if let r=x.state.range(of:"正在合并 "),let n=Double(x.state[r.upperBound...].dropLast()){ProgressView(value:min(1,n/100))}else if x.total>0 {ProgressView(value:min(1,Double(x.done)/Double(x.total)))}else{ProgressView().progressViewStyle(.linear)}
+     if let r=x.state.range(of:"正在合并 "),let n=Double(x.state[r.upperBound...].dropLast()){ProgressView(value:min(1,n/100)).accessibilityLabel(x.name)}else if x.total>0 {ProgressView(value:min(1,Double(x.done)/Double(x.total))).accessibilityLabel(x.name)}else{ProgressView().progressViewStyle(.linear)}
      HStack{
       Button(m.detail ? "隐藏详情 ≪":"显示详情 ≫"){m.detail.toggle()}
       Spacer()
@@ -1728,7 +1729,7 @@ struct Transfer:View{
       }
      }
     }
-   }.padding(16).frame(width:translated ? 690:510,alignment:.leading).fixedSize(horizontal:false,vertical:true).background(Color.pane).directed()
+   }.font(.system(size:13*zoom)).controlSize(zoom>1.2 ? .large:.regular).padding(16).frame(width:(translated ? 690:510)*zoom,alignment:.leading).fixedSize(horizontal:false,vertical:true).background(Color.pane).directed()
   }
  }
 }
@@ -1743,9 +1744,9 @@ struct Dialog:View{
    case "添加 URL":
     HStack(alignment:.top,spacing:14){
      VStack(alignment:.leading,spacing:8){
-      HStack{Text("地址");TextField("https://",text:$m.link);Menu(""){ForEach(Array(m.items.prefix(15))){x in Button(x.name){m.link=x.url.absoluteString;m.clearAuth()}}}.frame(width:20)}
+      HStack{Text("地址");TextField("https://",text:$m.link).accessibilityLabel(tr("地址"));Menu{ForEach(Array(m.items.prefix(15))){x in Button(x.name){m.link=x.url.absoluteString;m.clearAuth()}}}label:{Image(systemName:"chevron.down").accessibilityLabel(tr("下载列表"))}.menuStyle(.borderlessButton).menuIndicator(.hidden).frame(width:20)}
       Toggle("使用授权",isOn:$m.auth)
-      HStack{Text("用户名");TextField("",text:$m.login);Text("密码");SecureField("",text:$m.password)}.disabled(!m.auth)
+      HStack{Text("用户名");TextField("",text:$m.login).accessibilityLabel(tr("用户名"));Text("密码");SecureField("",text:$m.password).accessibilityLabel(tr("密码"))}.disabled(!m.auth)
       if m.auth{Text("仅 HTTPS 普通文件，Basic 授权仅用于此任务，退出后清除。").font(.caption)}
      }
      VStack{Button("确定"){m.info()}.disabled((m.url==nil || !m.authValid) && Magnet(m.link)==nil).keyboardShortcut(.defaultAction);cancel}.frame(width:82)
@@ -1754,7 +1755,7 @@ struct Dialog:View{
     Grid(alignment:.leading,horizontalSpacing:12,verticalSpacing:12){
      GridRow{Text("URL");TextField("地址",text:$m.link).disabled(locked || m.incoming != nil || m.auth)}
      if !m.media,m.incoming==nil,!m.auth,!locked || m.editing.flatMap({id in m.items.first{$0.id==id}})?.mirrors != nil{GridRow{Text("其他地址");TextField("可不填。同一文件的其他下载地址，用空格分隔",text:$m.mirrorText,axis:.vertical).lineLimit(1...3).help("可不填。同一文件的其他下载地址，用空格分隔").disabled(locked)}}
-     GridRow{Text("分类");Picker("",selection:$m.kind){ForEach(m.groups,id:\.self){Text(tr($0))}}.labelsHidden().frame(width:180).onChange(of:m.kind){_,k in if !locked{m.folder=m.home(k,m.url)}}}
+     GridRow{Text("分类");Picker("",selection:$m.kind){ForEach(m.groups,id:\.self){Text(tr($0))}}.labelsHidden().accessibilityLabel(tr("分类")).frame(width:180).onChange(of:m.kind){_,k in if !locked{m.folder=m.home(k,m.url)}}}
      GridRow{Text("另存为");HStack{TextField("文件名",text:$m.filename);Button("浏览…"){if let d=chooseDir(m.folder){m.folder=d}}}.disabled(locked)}
      GridRow{Text("目录");Text(m.folder.path).lineLimit(1).truncationMode(.middle).foregroundStyle(.secondary)}
      GridRow{Text("大小");Text(tr(m.sizeText))}
@@ -1762,7 +1763,7 @@ struct Dialog:View{
       GridRow{Text("状态");Text(trBrowser(x.status))}
       if x.file==nil && x.browser != true{GridRow{Text("登录");HStack{Toggle("使用授权",isOn:$m.auth);TextField("用户名",text:$m.login).frame(width:120);SecureField("密码",text:$m.password).frame(width:120)}.disabled(m.active[id] != nil)}}
      }
-     GridRow{Text("描述");TextField("",text:$m.note)}
+     GridRow{Text("描述");TextField("",text:$m.note).accessibilityLabel(tr("描述"))}
     }
     if m.auth{Text("已选择本次授权。如需视频合并，请取消并重新添加无授权链接。").font(.caption)}
     if m.incoming != nil{HStack{if m.incoming?.sessionSource==true{Text("网页文件")}else{Button(trBrowser("改用 Chrome 下载")){m.dismiss(true)}};Text(tr(m.staged)).lineLimit(1).font(.caption).foregroundStyle(.secondary)}}
@@ -1804,7 +1805,7 @@ struct Dialog:View{
     DatePicker("停止时间",selection:$m.endTime).disabled(!m.endEnabled)
     Picker("队列完成后",selection:Binding(get:{m.doneActions[m.selectedQueue] ?? "无"},set:{m.doneActions[m.selectedQueue]=$0;store.set(m.doneActions,forKey:"queueDone")})){ForEach(["无","让 Mac 睡眠","退出 Download Manager","关闭计算机"],id:\.self){Text(tr($0))}}
     Text("下载顺序（上方先开始）").font(.caption)
-    List{ForEach(m.queueOrder(m.selectedQueue)){x in HStack{Text(x.name).lineLimit(1);Spacer();Text(tr(x.status)).foregroundStyle(.secondary);Button("↑"){m.moveInQueue(x,true)};Button("↓"){m.moveInQueue(x,false)}}}}.frame(height:110)
+    List{ForEach(m.queueOrder(m.selectedQueue)){x in HStack{Text(x.name).lineLimit(1);Spacer();Text(tr(x.status)).foregroundStyle(.secondary);Button("↑"){m.moveInQueue(x,true)}.accessibilityLabel(tr("在队列中上移")+", "+x.name);Button("↓"){m.moveInQueue(x,false)}.accessibilityLabel(tr("在队列中下移")+", "+x.name)}}}.frame(height:110)
     Text("应用需保持打开。只安排标为 Q 的任务。失败的文件每 30 秒移到队尾重试，最多 5 次。").foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
     HStack{Spacer();Button("确定"){
      m.stops[m.selectedQueue]=m.endEnabled ? m.endTime:nil
@@ -1816,8 +1817,7 @@ struct Dialog:View{
      };m.save();m.page=""
     }.disabled(m.endEnabled && m.endTime <= (m.schedule ? m.when:Date())).keyboardShortcut(.defaultAction);cancel}
    case "告诉朋友":
-    Text("Download Manager 是一款适用于 macOS 的下载管理器，支持多连接下载、断点续传、视频合并和站点抓取。").textSelection(.enabled)
-    HStack{Button("复制介绍"){NSPasteboard.general.clearContents();NSPasteboard.general.setString(tr("Download Manager 是一款适用于 macOS 的下载管理器，支持多连接下载、断点续传、视频合并和站点抓取。")+homepage.absoluteString,forType:.string)};Spacer();cancel}
+    FriendPage(m:m)
    case "批量下载":
     Text("每行一个 HTTP、HTTPS 或 FTP 链接")
     TextEditor(text:$m.batch).frame(height:180).border(.gray)
@@ -1836,7 +1836,7 @@ struct Dialog:View{
    case "关于 Download Manager":About();ok
    default:EmptyView()
    }
-  }.padding(20).frame(width:m.page=="选项" || m.page=="站点抓取器" || m.page=="添加 URL" ? (translated ? 760:650):580).background(Color.pane).directed()
+  }.font(.system(size:13*zoom)).controlSize(zoom>1.2 ? .large:.regular).padding(20).frame(width:(m.page=="选项" || m.page=="站点抓取器" || m.page=="添加 URL" ? (translated ? 760:650):580)*zoom).background(Color.pane).directed()
  }
  var cancel:some View{Button("取消"){m.dismiss()}.keyboardShortcut(.cancelAction)}
  var ok:some View{HStack{Spacer();Button("确定"){m.page=""}.keyboardShortcut(.defaultAction)}}
@@ -1890,8 +1890,8 @@ struct Panel:View{
    if let img=classicImages[title]{
     Image(nsImage:img).resizable().interpolation(.high).scaledToFit().frame(width:m.prefs.compact ? 23:37,height:m.prefs.compact ? 23:37).saturation(enabled ? 1:0).opacity(enabled ? 1:0.47)
    }else{Image(systemName:icon).foregroundStyle(color)}
-   if m.labels{Text(tr(title)).font(.system(size:translated ? 11:12)).lineLimit(1).minimumScaleFactor(0.8)}
-  }.padding(.horizontal,7).frame(minWidth:m.labels ? 73:36).frame(height:m.prefs.compact ? 46:60).contentShape(Rectangle())}.buttonStyle(.plain).disabled(!enabled).help(tr(title))}
+   if m.labels{Text(tr(title)).font(.system(size:(translated ? 11:12)*zoom)).lineLimit(1).minimumScaleFactor(0.8)}
+  }.padding(.horizontal,7).frame(minWidth:m.labels ? 73:36).frame(height:(m.prefs.compact ? 46:60)+(m.labels ? 16*(zoom-1):0)).contentShape(Rectangle())}.buttonStyle(.plain).disabled(!enabled).help(tr(title)).accessibilityLabel(tr(title))}
  }
  func batch(){m.batchFrom=nil;m.batch=NSPasteboard.general.string(forType:.string) ?? "";m.page="批量下载"}
  func startQueue(){for i in m.items.indices where m.items[i].inQueue && m.items[i].queue==m.selectedQueue{m.items[i].scheduled=nil};m.resumeAll()}
@@ -1912,10 +1912,9 @@ struct Panel:View{
    Menu("任务"){Button("添加 URL…"){m.newURL()}.keyboardShortcut("n");Button("批量下载…"){batch()};Button("导入播放列表…"){m.importPlaylist()};Button("订阅…"){m.page="订阅"};Button("打开种子文件…"){m.chooseTorrent()};Button("从链接选择文件…"){_=m.openListing()};Button("站点抓取器…"){m.openSpider()};Divider();actions}
    Menu("文件"){Button("从文本导入链接…"){m.loadLinks()};Button("导出链接…"){m.exportLinks()};Button("重复文件…"){m.page="重复文件"};Button("压缩包密码…"){m.editPasswords()};Button("备份设置…"){m.saveBackup()};Button("恢复设置…"){m.loadBackup()};Divider();actions}
    Menu("下载"){limiterMenu;Divider();Button("新建队列…"){m.page="新建队列"};Button("全部停止"){m.pauseAll()};Button("开始队列"){startQueue()};Button("计划任务"){m.page="计划任务"};Button("网站规则…"){m.page="网站规则"};Button("分时段限速…"){m.page="分时段限速"};Button("自动命名…"){m.page="自动命名"};Divider();Button("手机和命令行…"){m.page="手机和命令行"};Button("插件…"){m.page="插件"};Button("选项"){m.page="选项"}}
-   Menu("查看"){columnMenu;toolMenu;Button("恢复默认布局"){m.resetLayout()};Divider();Toggle("显示分类",isOn:$m.showTree);Toggle("悬浮小窗",isOn:Binding(get:{DropSpot.on},set:{DropSpot.show($0);m.objectWillChange.send()}));Button("下载统计…"){m.page="下载统计"};Button("刷新"){m.pump()};Divider();Button{_=chooseLanguage(first:false)}label:{Text(verbatim:"🌐 "+tr("选择语言")+"…")}}
-   Menu("帮助"){Button("关于 Download Manager"){m.page="关于 Download Manager"};Button("使用说明"){NSWorkspace.shared.open(homepage)};Button("连接浏览器…"){m.page="连接浏览器"};Divider();ForEach(["用户协议","隐私政策","第三方许可"],id:\.self){x in Button(x){showDocument(x)}}}
-   Spacer();UpdateHint()
-  }.menuStyle(.borderlessButton).menuIndicator(.hidden).fixedSize(horizontal:true,vertical:false).padding(.horizontal,8).frame(maxWidth:.infinity,alignment:.leading).frame(height:23).background(LinearGradient(colors:[Color.paper,Color.bar],startPoint:.top,endPoint:.bottom))
+   Menu("查看"){columnMenu;toolMenu;Button("恢复默认布局"){m.resetLayout()};Divider();Toggle("显示分类",isOn:$m.showTree);Button("放大文字"){m.enlarge(1)}.disabled(zoom>1.3);Button("缩小文字"){m.enlarge(-1)}.disabled(zoom==1);Toggle("悬浮小窗",isOn:Binding(get:{DropSpot.on},set:{DropSpot.show($0);m.objectWillChange.send()}));Button("下载统计…"){m.page="下载统计"};Button("刷新"){m.pump()};Divider();Button{_=chooseLanguage(first:false)}label:{Text(verbatim:"🌐 "+tr("选择语言")+"…")}}
+   Menu("帮助"){Button("关于 Download Manager"){m.page="关于 Download Manager"};Button("使用说明"){NSWorkspace.shared.open(homepage)};Button("连接浏览器…"){m.page="连接浏览器"};Button("无障碍使用说明"){NSWorkspace.shared.open(homepage.appendingPathComponent("blob/main/docs/accessibility"+(language.hasPrefix("zh") ? ".zh-CN":"")+".md"))};Divider();ForEach(["用户协议","隐私政策","第三方许可"],id:\.self){x in Button(x){showDocument(x)}}}
+  }.menuStyle(.borderlessButton).menuIndicator(.hidden).fixedSize(horizontal:true,vertical:false).padding(.horizontal,8).frame(maxWidth:.infinity,alignment:.leading).overlay(alignment:.trailing){HStack(spacing:12){UpdateHint();LanguageButton()}.padding(.trailing,12)}.font(.system(size:12*zoom)).frame(height:23*zoom).background(LinearGradient(colors:[Color.paper,Color.bar],startPoint:.top,endPoint:.bottom))
  }
  var tools:some View{
   HStack(spacing:2){
@@ -1931,13 +1930,13 @@ struct Panel:View{
    tool("计划任务","clock.fill",.blue){m.page="计划任务"}
    Divider()
    tool("开始队列","play.square.fill",.green){startQueue()}
-   if !m.hiddenTools.contains("开始队列"){Menu(""){ForEach(m.queueNames,id:\.self){q in Button(tr(q)){m.chooseQueue(q);startQueue()}};Button("新建队列…"){m.page="新建队列"};Button("计划任务…"){m.page="计划任务"}}.menuStyle(.borderlessButton).frame(width:16)}
+   if !m.hiddenTools.contains("开始队列"){Menu{ForEach(m.queueNames,id:\.self){q in Button(tr(q)){m.chooseQueue(q);startQueue()}};Button("新建队列…"){m.page="新建队列"};Button("计划任务…"){m.page="计划任务"}}label:{Image(systemName:"chevron.down").font(.system(size:9*zoom,weight:.semibold)).accessibilityLabel(tr("开始队列")+", "+tr("下载队列"))}.menuStyle(.borderlessButton).menuIndicator(.hidden).frame(width:16)}
    tool("停止队列","stop.circle.fill",.red){m.stopQueue(m.selectedQueue)}
-   if !m.hiddenTools.contains("停止队列"){Menu(""){ForEach(m.queueNames,id:\.self){q in Button(tr(q)){m.stopQueue(q)}};Button("全部停止"){m.pauseAll()}}.menuStyle(.borderlessButton).frame(width:16)}
+   if !m.hiddenTools.contains("停止队列"){Menu{ForEach(m.queueNames,id:\.self){q in Button(tr(q)){m.stopQueue(q)}};Button("全部停止"){m.pauseAll()}}label:{Image(systemName:"chevron.down").font(.system(size:9*zoom,weight:.semibold)).accessibilityLabel(tr("停止队列")+", "+tr("下载队列"))}.menuStyle(.borderlessButton).menuIndicator(.hidden).frame(width:16)}
    tool("站点抓取","network",.blue){m.openSpider()}
    tool("告诉朋友","envelope",.blue){m.page="告诉朋友"}
    Spacer()
-  }.frame(height:m.prefs.compact ? 50:66).padding(.horizontal,6).background(Color.paper)
+  }.frame(height:(m.prefs.compact ? 50:66)+16*(zoom-1)).padding(.horizontal,6).background(Color.paper)
  }
  func select(_ i:Int,_ k:String){
   if i==3 && !k.isEmpty{m.chooseQueue(k)}
@@ -1946,15 +1945,14 @@ struct Panel:View{
  func branch(_ i:Int,_ k:String,_ title:String,_ icon:String,_ color:Color)->some View{
   let active=m.filter==(i>=3 ? 0:i) && m.projectOnly==(i==4) && m.queueOnly==(i==3) && m.category==k
   return HStack(spacing:4){
-   if k.isEmpty && title != "主下载队列" {Button{if m.expanded.contains(i){m.expanded.remove(i)}else{m.expanded.insert(i)}}label:{Image(systemName:m.expanded.contains(i) ? "minus.square":"plus.square").font(.system(size:11))}.buttonStyle(.plain)}
-   else{Text("└").foregroundStyle(.gray).padding(.leading,17)}
-   Image(systemName:icon).foregroundStyle(color).frame(width:17)
-   Text(tr(title)).lineLimit(1);Spacer()
-  }.frame(height:19).padding(.horizontal,5).background(active ? Color.picked:Color.paper).contentShape(Rectangle()).onTapGesture{select(i,k)}
+   if k.isEmpty && title != "主下载队列" {Button{if m.expanded.contains(i){m.expanded.remove(i)}else{m.expanded.insert(i)}}label:{Image(systemName:m.expanded.contains(i) ? "minus.square":"plus.square").font(.system(size:11*zoom))}.buttonStyle(.plain).accessibilityLabel(tr(m.expanded.contains(i) ? "收起":"展开")+", "+tr(title))}
+   else{Text("└").foregroundStyle(.gray).padding(.leading,17).accessibilityHidden(true)}
+   Button{select(i,k)}label:{HStack(spacing:4){Image(systemName:icon).foregroundStyle(color).frame(width:17);Text(tr(title)).lineLimit(1);Spacer()}.contentShape(Rectangle())}.buttonStyle(.plain).accessibilityLabel(tr(title)).accessibilityAddTraits(active ? .isSelected:[])
+  }.frame(height:19*zoom).padding(.horizontal,5).background(active ? Color.picked:Color.paper).contentShape(Rectangle()).onTapGesture{select(i,k)}
  }
  var tree:some View{
   VStack(spacing:0){
-   HStack{Text("分类");Spacer();Button{m.editGroup()}label:{Image(systemName:"plus")}.buttonStyle(.plain).help("添加分类");Button{m.showTree=false}label:{Image(systemName:"xmark")}.buttonStyle(.plain)}.padding(.horizontal,6).frame(height:25)
+   HStack{Text("分类");Spacer();Button{m.editGroup()}label:{Image(systemName:"plus")}.buttonStyle(.plain).help("添加分类").accessibilityLabel(tr("添加分类"));Button{m.showTree=false}label:{Image(systemName:"xmark")}.buttonStyle(.plain).help(tr("隐藏分类")).accessibilityLabel(tr("隐藏分类"))}.padding(.horizontal,6).frame(height:25*zoom)
    ScrollView{VStack(spacing:0){
     ForEach([0,1,2,4,3],id:\.self){i in
      branch(i,"",["全部下载","未完成","已完成","队列","抓取项目"][i],["folder.fill","arrow.down.circle.fill","checkmark.circle.fill","tray.full.fill","network"][i],[Color.orange,.blue,.green,.orange,.blue][i])
@@ -1982,7 +1980,7 @@ struct Panel:View{
      }
     }
    }}.background(Color.paper)
-  }.frame(minWidth:126,idealWidth:translated ? 180:144,maxWidth:translated ? 200:154)
+  }.frame(minWidth:126*zoom,idealWidth:(translated ? 180:144)*zoom,maxWidth:(translated ? 200:154)*zoom)
  }
  func row(_ x:Item)->some View{
   let selected=m.selected.contains(x.id)
@@ -1995,10 +1993,10 @@ struct Panel:View{
     HStack(spacing:4){
      if i==0{Image(nsImage:NSWorkspace.shared.icon(for:UTType(filenameExtension:(x.name as NSString).pathExtension) ?? .data)).resizable().frame(width:16,height:16)}
      Text(values[i]).help(i==1 && x.inQueue ? tr(x.queue):values[i]).lineLimit(1).truncationMode(i==0 ? .middle:.tail)
-    }.padding(.leading,5).frame(width:m.widths[i],height:19,alignment:.leading)
+    }.padding(.leading,5).frame(width:m.widths[i]*zoom,height:19*zoom,alignment:.leading)
    }
   }.foregroundStyle(selected ? Color.white:.primary).background(selected ? Color(red:0.08,green:0.39,blue:0.8):Color.paper).contentShape(Rectangle())
-   .onTapGesture(count:2){m.selected=[x.id];if m.active[x.id] != nil{m.progress(x.id)}else{m.info(x)}}
+   .onTapGesture(count:2){m.glance(x)}
    .onTapGesture{
     let flags=NSEvent.modifierFlags
     let ids=m.visible.map(\.id)
@@ -2028,7 +2026,7 @@ struct Panel:View{
     Button("复制链接"){NSPasteboard.general.clearContents();NSPasteboard.general.setString(x.url.absoluteString,forType:.string)}
     Button("删除"){m.remove([x])}.disabled(m.active[x.id] != nil)
     Button("属性"){m.info(x)}
-   }.modifier(DragOut(file:x.file))
+   }.modifier(RowVoice(m:m,x:x,selected:selected,status:values[3])).modifier(DragOut(file:x.file))
  }
  @FocusState private var searching:Bool
  var table:some View{
@@ -2036,11 +2034,11 @@ struct Panel:View{
    VStack(spacing:0){
     HStack(spacing:0){ForEach(columns,id:\.self){i in
      Button{if m.sortColumn==i{m.ascending.toggle()}else{m.sortColumn=i;m.ascending=true}}label:{
-      Text(tr(headings[i])+(m.sortColumn==i ? (m.ascending ? " ▲":" ▼"):"")).padding(.leading,6).frame(width:m.widths[i],height:25,alignment:.leading).contentShape(Rectangle())
-     }.buttonStyle(.plain).overlay(alignment:.trailing){grip(i)}
+      Text(tr(headings[i])+(m.sortColumn==i ? (m.ascending ? " ▲":" ▼"):"")).padding(.leading,6).frame(width:m.widths[i]*zoom,height:25*zoom,alignment:.leading).contentShape(Rectangle())
+     }.buttonStyle(.plain).accessibilityLabel(tr(headings[i])).accessibilityValue(m.sortColumn==i ? tr(m.ascending ? "升序":"降序"):"").overlay(alignment:.trailing){grip(i).accessibilityHidden(true)}
     }}.background(Color.pane).contextMenu{columnMenu;Button("恢复默认布局"){m.resetLayout()}}
     Divider()
-    ScrollView{LazyVStack(spacing:0){ForEach(m.visible){x in row(x)}}}
+    ScrollView{LazyVStack(spacing:0){ForEach(m.visible){x in row(x)}}}.modifier(ListKeys(m:m,pane:pane))
    }.id("columns")
   }.background(Color.paper)
    // 从右往左时系统不会自动停在文件名一侧，宽度变化后滚回去
@@ -2055,10 +2053,10 @@ struct Panel:View{
    HStack{
     Text("共 \(m.visible.count) 个文件");Divider();Text("已选择 \(m.selected.count) 个")
     Spacer()
-    TextField("搜索文件名",text:$m.query).frame(width:160).focused($searching)
+    TextField("搜索文件名",text:$m.query).frame(width:160*zoom).focused($searching).accessibilityLabel(tr("搜索文件名"))
     Divider();Text(tr(bytes(m.items.reduce(0){$0+$1.speed})+"/秒")).frame(minWidth:90)
-   }.padding(.horizontal,8).frame(height:28)
-  }.font(.system(size:12)).frame(minWidth:1020,minHeight:450).background(Color.pane)
+   }.padding(.horizontal,8).frame(height:28*zoom)
+  }.font(.system(size:12*zoom)).frame(minWidth:1020,minHeight:450).background(Color.pane)
   .sheet(isPresented:Binding(get:{!m.page.isEmpty},set:{if !$0{m.dismiss()}})){Dialog(m:m)}
   .quickLookPreview($m.look)
   .onAppear{m.openMain={openWindow(id:"main")}}
@@ -2084,9 +2082,10 @@ struct Panel:View{
    HStack{
     Button(""){m.newURL()}.keyboardShortcut("n")
     Button(""){searching=true}.keyboardShortcut("f")
+    Button(""){m.enlarge(1)}.keyboardShortcut("+");Button(""){m.enlarge(1)}.keyboardShortcut("=");Button(""){m.enlarge(-1)}.keyboardShortcut("-")
     Button(""){m.remove(m.chosen)}.keyboardShortcut(.delete,modifiers:[])
     Button(""){m.selected=Set(m.visible.map(\.id))}.keyboardShortcut("a")
-   }.frame(width:0,height:0).opacity(0)
+   }.frame(width:0,height:0).opacity(0).accessibilityHidden(true)
   }
  }
 }
@@ -2131,7 +2130,7 @@ final class AppDelegate:NSObject,NSApplicationDelegate{
   let s=NSStatusBar.system.statusItem(withLength:NSStatusItem.squareLength)
   s.button?.identifier=NSUserInterfaceItemIdentifier(revision)
   s.button?.image=NSImage(systemSymbolName:"arrow.down.circle",accessibilityDescription:"Download Manager")
-  Bar.shared.attach(s);status=s
+  Bar.shared.attach(s);status=s;resumeAfterRestart()
  }
  func applicationWillTerminate(_ notification:Notification){
   if model.incoming != nil{model.dismiss(true)}

@@ -1,0 +1,54 @@
+# 开发说明
+
+[English](development.md) | 简体中文 | [返回 README](../README.zh-CN.md)
+
+## 从源代码构建
+
+需要 Command Line Tools，不需要 Homebrew。
+
+```bash
+bash build.sh
+```
+
+第一次构建会下载 Python、yt-dlp、FFmpeg、LAME 和 aria2 源代码，核对 SHA-256，并编译后三个。做安装镜像用 `bash dmg.sh`。
+
+## 测试
+
+需要 Node 22 和带 libx264 的 ffmpeg（`brew install node ffmpeg`），只用来生成样片。
+
+```bash
+bash test.sh
+```
+
+## 目录
+
+| 位置 | 内容 |
+| --- | --- |
+| Source/main.swift | 主程序和界面 |
+| Source/connect.swift | 登记桥接、连接 Chrome |
+| Source/legal.swift | 用户协议和隐私政策页面 |
+| Source/tools.swift、extras.swift | 核对、解压、取声音、字幕和播放列表 |
+| Source/sources.swift | 换新地址、同一文件多个地址 |
+| Source/theme.swift | 浅色和深色配色、程序坞进度 |
+| Source/torrent.swift、bittorrent.swift | 种子、磁力链接和 aria2 进程 |
+| Source/daily.swift | 防睡眠、通知、登录时打开、网站规则、分时段限速、悬浮小窗 |
+| Source/clips.swift、video.swift | 片段、封面、广告片段、直播录制 |
+| Source/control.swift、cli.py、Remote/ | 手机、命令行和 MCP |
+| Source/listing.swift、listing.py | 从链接选择文件、WebDAV、SFTP、插件 |
+| Source/rules.swift、automation.swift、feeds.py、unlock.py | 自动重试、命名、订阅、压缩包密码、重复文件和统计 |
+| Source/plus.swift | 视频转换、设置备份、快捷指令、检查新版本 |
+| Source/captions.swift | 自动生成字幕 |
+| Source/aria.swift | 供 aria2 脚本使用的接口 |
+| Source/intents.swift、share.swift | 快捷指令和共享菜单 |
+| aria2.patch | 对 aria2 的唯一一处改动 |
+| Source/transfer.py | 分段下载 |
+| Source/bridge.py | Chrome 与主程序之间的桥接 |
+| Source/engine.py、grabber.py | 流媒体引擎、站点抓取 |
+| Chrome/ | 浏览器扩展 |
+| install.sh | 终端安装脚本 |
+| Installer/ | 安装窗口的背景、布局和各种语言的安装说明 |
+| Locale/ | 各语言译文，`python3 Locale/build.py` 重新生成扩展的语言包 |
+
+## 翻译
+
+修改 `Locale/语言.tsv`：第一列是中文原文，第二列是译文。第一列不要改。

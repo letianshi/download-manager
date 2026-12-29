@@ -1,172 +1,144 @@
+<div align="center">
+
+<img src="docs/images/icon.png" width="112" alt="">
+
 # Mac Download Manager
 
-English |⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ [简体中文](README.zh-CN.md)
+A multi-t⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠hreaded download manager for macOS.<br>Segmented downloads, reliable resume, browser integration and web video.
 
-A multi-threaded download manager for the Mac. It downloads large files in segments, resumes after a lost connection, takes over downloads from Chrome and similar browsers, and saves web videos you have the right to keep.
+[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](LICENSE)
 
-![Main window](docs/main.png)
+[Install](#install) · [Features](#features) · [Documentation](#documentation) · [FAQ](docs/faq.md) · [简体中文](README.zh-CN.md)
 
-## Features
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/main-en-dark.png">
+  <img src="docs/images/main-en.png" width="900" alt="Main window">
+</picture>
 
-- Dynamic segmented downloads, resume, speed limits, and a connection count for each task
-- Expired link? Give the unfinished download a new address, or click the download again in your browser. Mac Download Manager checks that it is the same file and continues where it stopped
-- Download one file from several addresses at once. An address that has a different file or stops working is dropped
-- BitTorrent: torrent files and magnet links, choose which files to download, limit the upload speed, refuse clients that only take. Optionally keep seeding, use a public tracker list, or fetch the beginning and end first for previewing
-- Choose files from a link: GitHub projects and releases, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, and WebDAV and SFTP folders
-- Record HLS live streams, download only part of a video, choose the audio language, and add the cover and chapters. Cut clips or remove marked sponsor segments afterwards
-- Site rules for connections, speed and folder, a speed limit for certain hours, and a floating window to drop links on
-- Control Mac Download Manager from your phone, the command line or an AI assistant. All of this is off until you turn it on
-- Plug-ins for more sites. See [how to write one](docs/plugins.md)
-- Keeps the Mac awake while downloading, sends notifications, and can open at login
-- Resumes by itself after the network drops or the Mac sleeps
-- Subscriptions: new items from podcasts, RSS, video channels and playlists download automatically
-- Names new downloads and sorts them into folders by your own pattern, and remembers the video quality and format you chose
-- Extracts password-protected ZIP files with passwords you saved
-- Add downloads from the Share menu, the Services menu or Shortcuts, and press Space to preview a finished file
-- Accepts downloads from scripts and extensions made for aria2 (off by default)
-- Generates subtitles on your Mac, finds duplicate files and shows download statistics
-- Converts finished videos: compress to HEVC or 720p, make a GIF, or add subtitle files to the video
-- Numbered links such as `photo[001-100].jpg`, and Metalink files with several addresses and a checksum
-- Backs up and restores settings, and can run one of your shortcuts after each download
-- Queues, scheduler, categories, batch downloads and a site grabber
-- Light and dark appearance, and download progress on the Dock icon
-- Right-click a page to download all its images and videos
-- Takes over Chrome downloads and uses your existing browser session for attachments. The extension doesn't read cookies
-- Choose the video quality on the page's player. If a page only offers segments, Mac Download Manager can save the video while it plays
-- Verifies MD5 and SHA checksums, extracts archives, and saves a video's sound as M4A or MP3
-- Imports playlists and downloads subtitles from sites that allow it without signing in
-- Checks the file version before resuming, so parts of different versions are never joined
+</div>
 
-Mac Downl⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠oad Manager doesn't break DRM or get around payment, sign-in or human verification.
+## Why Mac Download Manager
 
-## Languages
-
-You choose a language the first time you open Mac Download Manager. English is the default, and there are 32 languages. The browser extension follows the browser's own language.
-
-English, ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠简体中文, 繁體中文, Español, Français, Deutsch, Italiano, Português, Nederlands, Svenska, Polski, Čeština, Magyar, Română, Ελληνικά, Русский, Українська, Türkçe, العربية, فارسی, עברית, اردو, हिन्दी, বাংলা, தமிழ், ไทย, Tiếng Việt, Bahasa Indonesia, Bahasa Melayu, Filipino, 日本語, 한국어
-
-- Chrome has no Urdu, so the extension shows English instead.
-- To change the language later, choose View → 🌐 Choose a language…, then reopen Mac Download Manager. You can also change it in System Settings → General → Language & Region → Applications.
-- Translations have not been proofread by native speakers. Corrections are welcome: open an issue or edit `Locale/<language>.tsv`.
-- The terms of use and privacy policy are in English and Chinese only.
+- **Fast.** Splits large files into segments that adjust as the download runs, with up to 32 connections per file.
+- **Hard to interrupt.** Continues after a lost connection or sleep. If a link expires, give it a new one and carry on. The app checks that the file hasn't changed before joining any parts.
+- **Works with your browser.** Takes over downloads from Chrome and lets you pick a video's quality right on the page.
+- **Private.** No account, no ads and no analytics. The browser extension doesn't read cookies.
 
 ## Install
 
-Mac Download Manager needs a Mac with Apple silicon (M1 or later) and macOS 14 or later.
+Requires macOS 14 or later and a Mac with Apple silicon (M1 or later).
 
-1. Download the dmg from [Releases](https://github.com/letianshi/mac-download-manager/releases), open it and drag Mac Download Manager to Applications. The window has hints in 32 languages, and the Install Guide next to it lists every step in yours.
-2. The first time you open Mac Download Manager, macOS says it can't verify the developer, because Mac Download Manager has no Apple developer certificate. Click Done, go to System Settings → Privacy & Security, scroll down to Mac Download Manager and click Open Anyway. You only do this once.
-3. Choose your language, then read and accept the terms of use and privacy policy.
-4. Follow the Connect a Browser steps in Mac Download Manager: turn on Developer mode in Chrome and drag the Mac Download Manager Extension folder onto the extensions page. Leave Developer mode on. You can open these steps again from the Help menu. Microsoft Edge, Brave, Vivaldi, Opera, Arc and Chromium use the same extension: choose the browser in this window. These browsers have not been fully tested yet.
-
-**Or install from Terminal.** Paste this line and press Return:
+### Terminal
 
 ```bash
 curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh | bash
 ```
 
-It downlo⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ads the latest version, checks its SHA-256 and installs it to Applications. It needs no administrator password and doesn't change system settings. You usually won't see the message in step 2, which also means macOS skips its check for apps downloaded from the internet, so you may want to read [install.sh](install.sh) first. To update, quit Mac Download Manager and run the same line again.
+The scrip⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠t downloads the latest release, checks its SHA-256 and installs it to Applications. It needs no administrator password and changes no system settings. To update, quit the app and run the same line again.
 
-To update from the dmg, quit Mac Download Manager and replace the old copy in Applications. The extension updates with it, and your downloads list is kept.
+Installing this way usually skips the check macOS makes on apps downloaded from the internet, so you may want to read [install.sh](install.sh) first.
 
-## Command line, AI assistants and phone
+### Disk image
 
-Turn thes⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠e on under Downloads → Phone and command line. They can view, add, pause and resume downloads. They can't delete anything, read your files or change settings.
+1. Download the dmg from [Releases](https://github.com/letianshi/mac-download-manager/releases/latest), open it and drag Mac Download Manager to Applications.
+2. Open the app. It isn't notarized by Apple, so macOS says it can't verify the developer. Click **Done**.
+3. Go to **System Settings → Privacy & Security**, scroll down to Mac Download Manager and click **Open Anyway**. You only do this once.
 
-```bash
-"/Applications/Mac Download Manager.app/Contents/Resources/mdm" add https://example.org/file.zip
-```
+The disk ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠image includes an install guide in 32 languages. To update, quit the app and replace the copy in Applications. Your downloads and settings are kept.
 
-Run it with `help` to see `list`, `pause`, `resume` and `wait`. To connect Claude Code, or another assistant that supports MCP over stdio, use:
+### Connect your browser
 
-```bash
-claude mcp add mdm -- "/Applications/Mac Download Manager.app/Contents/Resources/mdm" mcp
-```
+On first launch, follow **Connect a Browser**: turn on Developer mode on Chrome's extensions page, then drag in the folder the app shows you. Leave Developer mode on. The extension isn't in the Chrome Web Store.
 
-Scripts a⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠nd extensions made for aria2 can use `http://127.0.0.1:6800/jsonrpc` with the secret token shown on the same page. They can add, view, pause and resume downloads. Mac Download Manager ignores the folder and cookies they send, and refuses to delete anything or change settings.
+Microsoft⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ Edge, Brave, Vivaldi, Opera, Arc and Chromium can use the same extension, but haven't been fully tested. Safari and Firefox aren't supported.
 
-For a phone, scan the QR code while both devices are on the same Wi-Fi. Every request is signed with a key that is never sent over the network, but the connection isn't encrypted, so others on that network may see file names and links.
+## Features
 
-## Common questions
+### See every segment
 
-- **No download button on a page:** play the video, then reload the page and try again. If it still doesn't appear, click Mac Download Manager in the Chrome toolbar to check the connection, and make sure Developer mode is still on.
-- **A site doesn't work:** sites change often, so not every site will work. DRM-protected media, such as Netflix and Spotify, is not supported.
-- **BitTorrent is slow or stuck:** it depends on other people sharing the file. If macOS asks whether Mac Download Manager or aria2c may accept incoming connections, allowing it usually helps. Mac Download Manager uploads while it downloads, stops when the download finishes unless you turned on seeding, and doesn't use your proxy for BitTorrent.
-- **Check for a new version:** choose Help → About Mac Download Manager → Check for new versions. You can also turn on a daily check in the options. It's off by default, and only shows a hint; it never downloads or installs anything.
-- **Watching a torrent while it downloads:** Mac Download Manager can fetch the beginning and end first, but it can't download strictly in order, so a preview may stop at a gap.
-- **Live streams:** recording starts from the moment you add it. Choose Stop recording and save when you have enough. DASH live streams aren't supported yet.
-- **Generated subtitles:** they need macOS 26 or later and use the speech recognition built into macOS. The result may contain mistakes. The first time you use a language, macOS downloads its speech model from Apple.
-- **Subscriptions:** Mac Download Manager checks every hour while it is open, and only finds content that can be reached without signing in.
-- **Converting videos:** the original is always kept. If a compressed copy isn't smaller, Mac Download Manager discards the copy. HDR may look different in a GIF.
-- **Settings backup:** it contains your settings, categories, site rules and subscriptions, but no passwords, site logins or downloads. Options that run programs or let others control Mac Download Manager are left out, so set those again on the new Mac.
-- **Archive passwords:** only ZIP is supported. Encrypted 7z and RAR files are not.
-- **Mac Download Manager is missing from the Share menu:** open Mac Download Manager once, then turn it on in System Settings → General → Login Items & Extensions → Sharing.
-- **Refusing clients that only take:** Mac Download Manager recognises them by the name they report, so a client that hides its name still connects.
-- **Sponsor segments:** the times come from [SponsorBlock](https://sponsor.ajay.app/) and only cover YouTube videos that someone has marked.
-- **SFTP:** Mac Download Manager uses your SSH keys, or the user name and password you enter. If a server's identity changes, Mac Download Manager refuses to connect.
-- **A new address starts from zero:** the download can only continue when the server supports resuming. It also starts over when you use a proxy or a site login.
-- **Several addresses:** they are compared by size and by samples of the contents, not byte by byte. For full certainty, compare the finished file with a published checksum.
-- **Uninstall:** remove Mac Download Manager on Chrome's extensions page, quit Mac Download Manager and delete it from Applications. To remove the downloads list and settings too, delete the Library/Application Support/FluxLocal folder.
-- **Verify a download:** run `shasum -a 256` followed by the path to the dmg, and compare the result with SHA256SUMS.txt in Releases.
+<div align="center">
 
-## Build from source
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/progress-en-dark.png">
+  <img src="docs/images/progress-en.png" width="620" alt="Progress window with live segments and connection speeds">
+</picture>
 
-You need ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠the Command Line Tools. Homebrew isn't required.
+</div>
 
-```bash
-bash build.sh
-```
+Watch each connection, change the speed limit while a download runs, or pause and continue later.
 
-The first build downloads Python, yt-dlp and the FFmpeg, LAME and aria2 source, checks their SHA-256 and compiles them. Run `bash dmg.sh` to make the disk image.
+### Save video from the page
 
-## Tests
+<div align="center">
 
-You need ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠Node 22 and an ffmpeg with libx264 (`brew install node ffmpeg`), used only to make sample videos.
+<img src="docs/images/video-en.png" width="760" alt="Quality menu on a web video">
 
-```bash
-bash test.sh
-```
+</div>
 
-## Layout
+Play a vi⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠deo and choose a quality from the button on the player. If a page only offers segments, Mac Download Manager can save the video while it plays.
 
-| Location | Contents |
+### Everything else
+
+| Area | What you get |
 | --- | --- |
-| Source/main.swift | App and interface |
-| Source/connect.swift | Bridge registration and Chrome setup |
-| Source/language.swift | Languages and the language picker |
-| Source/legal.swift | Terms and privacy windows |
-| Source/tools.swift, extras.swift | Checksums, archives, audio, subtitles and playlists |
-| Source/sources.swift | New addresses and several addresses for one file |
-| Source/theme.swift | Light and dark colours, Dock progress |
-| Source/torrent.swift, bittorrent.swift | Torrent files, magnet links and the aria2 process |
-| Source/daily.swift | Sleep, notifications, login item, site rules, hourly speed limit, floating window |
-| Source/clips.swift, video.swift | Clips, covers, sponsor segments and live recording |
-| Source/control.swift, cli.py, Remote/ | Phone, command line and MCP |
-| Source/listing.swift, listing.py | Choosing files from a link, WebDAV, SFTP and plug-ins |
-| Source/rules.swift, automation.swift, feeds.py, unlock.py | Automatic retries, naming, subscriptions, archive passwords, duplicates and statistics |
-| Source/plus.swift | Video conversion, settings backup, shortcuts and the version check |
-| Source/captions.swift | Subtitles from speech |
-| Source/aria.swift | Interface for aria2 scripts |
-| Source/intents.swift, share.swift | Shortcuts actions and the Share menu |
-| aria2.patch | The one change made to aria2 |
-| Source/transfer.py | Segmented downloads |
-| Source/bridge.py | Bridge between Chrome and the app |
-| Source/engine.py, grabber.py | Streaming engine and site grabber |
-| Chrome/ | Browser extension |
-| install.sh | Terminal installer |
-| Installer/ | Background, layout and install guide for the disk image |
-| Locale/ | Translations. Run `python3 Locale/build.py` to rebuild the extension's language files |
+| **Downloading** | Several addresses for one file · a new address for an expired link · queues and scheduler · batch and numbered links such as `photo[001-100].jpg` · Metalink · BitTorrent and magnet links · MD5 and SHA checksums |
+| **Sources** | Choose files from GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV and SFTP · site grabber · all images and videos on a page · [plug-ins](docs/plugins.md) |
+| **Video and audio** | HLS live recording · clips · subtitles and playlists · M4A and MP3 · HEVC compression · GIF · embedded subtitles, covers and chapters · speech to subtitles on your Mac (macOS 26 or later) |
+| **Organizing** | Categories · naming patterns · site rules for speed, connections and folder · ZIP extraction with saved passwords · duplicate finder · statistics |
+| **Automation** | Subscriptions to podcasts, RSS, channels and playlists · speed limits by hour · shortcuts after each download · settings backup |
+| **Control** | [Phone, command line, AI assistants (MCP) and aria2 scripts](docs/automation.md) · Share menu · Services · Shortcuts |
+| **Mac** | Light and dark appearance · Dock progress · notifications · Quick Look · keeps the Mac awake while downloading · 32 languages |
 
-Comments in the source code are in Chinese.
+## Limits
+
+- DRM-protected media, such as Netflix and Spotify, isn't supported. Mac Download Manager doesn't get around payment, sign-in or human verification.
+- Sites change often, so not every site will work.
+- DASH live streams aren't supported yet.
+- So far the app has been tested on one Mac. Reports from other models and from macOS 14 are welcome.
+
+## Privacy and security
+
+- The author doesn't collect any of your data. The app connects to the sites you download from and the services you choose to use. See the [privacy policy](PRIVACY.md).
+- Phone, command line and aria2 access are off until you turn them on. They can't delete tasks, read your files or change settings.
+- The daily version check is off by default. It only tells you about a new version, and never installs anything.
+- Every release includes `SHA256SUMS.txt`, and you can [build the app yourself](docs/development.md).
+
+## Documentation
+
+| Guide | Contents |
+| --- | --- |
+| [Common questions](docs/faq.md) | Fixes, limits, updating and uninstalling |
+| [Command line, AI assistants and phone](docs/automation.md) | `mdm` commands, MCP, aria2 and phone control |
+| [Writing a plug-in](docs/plugins.md) | Add support for a site |
+| [Development](docs/development.md) | Build, tests and source layout |
+
+<details>
+<summary><b>Languages</b></summary>
+
+<br>
+
+English, 简体中文, 繁體中文, Español, Français, Deutsch, Italiano, Português, Nederlands, Svenska, Polski, Čeština, Magyar, Română, Ελληνικά, Русский, Українська, Türkçe, العربية, فارسی, עברית, اردو, हिन्दी, বাংলা, தமிழ், ไทย, Tiếng Việt, Bahasa Indonesia, Bahasa Melayu, Filipino, 日本語, 한국어
+
+Choose a ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠language the first time you open the app, or later under **View → 🌐 Choose a language…**. The extension follows the browser's language. Chrome has no Urdu, so the extension shows English instead.
+
+The translations haven't been proofread by native speakers. The terms and privacy policy are in English and Chinese only.
+
+</details>
+
+## Contributing
+
+[Open an issue](https://github.com/letianshi/mac-download-manager/issues/new/choose) to report a problem or suggest something. Issues are public, so leave out passwords and signed links. Translation fixes are especially welcome: see [Development](docs/development.md#translations).
 
 ## License
 
-Copyright⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ © 2026 lts. Licensed under [PolyForm Noncommercial 1.0.0](LICENSE). You may study, use, change and share it for noncommercial purposes. **Commercial use is not allowed**, including selling it, charging for access or putting it in a paid product. Keep the Required Notice from LICENSE when you share it.
+Copyright⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ © 2026 lts. Licensed under [PolyForm Noncommercial 1.0.0](LICENSE).
 
-Because commercial use is restricted, this is source-available software, not open source as the OSI defines it. See [THIRD_PARTY.md](THIRD_PARTY.md) for third-party components.
+You may study, use, change and share it for noncommercial purposes. **Commercial use is not allowed**, including selling it, charging for access or putting it in a paid product. Keep the Required Notice from LICENSE when you share it. This makes it source-available software, not open source as the OSI defines it.
 
-## Before you use it
+Mac Downl⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠oad Manager is built with [yt-dlp](https://github.com/yt-dlp/yt-dlp), [FFmpeg](https://ffmpeg.org), [LAME](https://lame.sourceforge.io) and [aria2](https://aria2.github.io). See [THIRD_PARTY.md](THIRD_PARTY.md) for their licenses.
 
-Read the ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠[terms of use](TERMS.md) and [privacy policy](PRIVACY.md). The author of Mac Download Manager doesn't collect any of your data.
+## Legal
 
-Only download content you own or are allowed to download, and follow local law and each site's terms. The software is provided as is, without warranty. This project is not affiliated with any site or software mentioned here, or with Apple Inc. Mac is a trademark of Apple Inc.
+Read the [terms of use](TERMS.md) before using the app. Only download content you own or are allowed to download, and follow local law and each site's terms. The software is provided as is, without warranty.
+
+This proj⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ect is not affiliated with any site or software mentioned here, or with Apple Inc. Mac and macOS are trademarks of Apple Inc.

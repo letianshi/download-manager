@@ -1,0 +1,57 @@
+# Development
+
+English | [简体中文](development.zh-CN.md) | [Back to README](../README.md)
+
+## Build from source
+
+You need the Command Line Tools. Homebrew isn't required.
+
+```bash
+bash build.sh
+```
+
+The first build downloads Python, yt-dlp and the FFmpeg, LAME and aria2 source, checks their SHA-256 and compiles them. Run `bash dmg.sh` to make the disk image.
+
+## Tests
+
+You need Node 22 and an ffmpeg with libx264 (`brew install node ffmpeg`), used only to make sample videos.
+
+```bash
+bash test.sh
+```
+
+## Layout
+
+| Location | Contents |
+| --- | --- |
+| Source/main.swift | App and interface |
+| Source/connect.swift | Bridge registration and Chrome setup |
+| Source/language.swift | Languages and the language picker |
+| Source/legal.swift | Terms and privacy windows |
+| Source/tools.swift, extras.swift | Checksums, archives, audio, subtitles and playlists |
+| Source/sources.swift | New addresses and several addresses for one file |
+| Source/theme.swift | Light and dark colours, Dock progress |
+| Source/torrent.swift, bittorrent.swift | Torrent files, magnet links and the aria2 process |
+| Source/daily.swift | Sleep, notifications, login item, site rules, hourly speed limit, floating window |
+| Source/clips.swift, video.swift | Clips, covers, sponsor segments and live recording |
+| Source/control.swift, cli.py, Remote/ | Phone, command line and MCP |
+| Source/listing.swift, listing.py | Choosing files from a link, WebDAV, SFTP and plug-ins |
+| Source/rules.swift, automation.swift, feeds.py, unlock.py | Automatic retries, naming, subscriptions, archive passwords, duplicates and statistics |
+| Source/plus.swift | Video conversion, settings backup, shortcuts and the version check |
+| Source/captions.swift | Subtitles from speech |
+| Source/aria.swift | Interface for aria2 scripts |
+| Source/intents.swift, share.swift | Shortcuts actions and the Share menu |
+| aria2.patch | The one change made to aria2 |
+| Source/transfer.py | Segmented downloads |
+| Source/bridge.py | Bridge between Chrome and the app |
+| Source/engine.py, grabber.py | Streaming engine and site grabber |
+| Chrome/ | Browser extension |
+| install.sh | Terminal installer |
+| Installer/ | Background, layout and install guide for the disk image |
+| Locale/ | Translations. Run `python3 Locale/build.py` to rebuild the extension's language files |
+
+Comments in the source code are in Chinese.
+
+## Translations
+
+Edit `Locale/<language>.tsv`: the first column is the Chinese source text, the second is the translation. Keep the first column unchanged.

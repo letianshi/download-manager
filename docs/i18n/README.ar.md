@@ -1,0 +1,103 @@
+<div align="center">
+
+<img src="../images/icon.png" width="112" alt="">
+
+# Mac Download Manager
+
+<span dir="rtl">مدير تنزيلات لنظام macOS يستخدم عدة اتصالات لكل ملف.</span>
+
+[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+
+[تثبيت Mac Download Manager](#install) · [الميزات](#features) · [الحدود](#limits) · [الوثائق](#documentation)
+
+<sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · **العربية** · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/main-ar-dark.webp">
+  <img src="images/main-ar.webp" width="900" alt="Mac Download Manager">
+</picture>
+
+</div>
+
+<div dir="rtl">
+
+- **سريع.** يقسم الملفات الكبيرة إلى أجزاء ويستخدم حتى 32 اتصالًا لكل ملف.
+- **يتحمل الانقطاع.** يتابع بعد فقدان الاتصال أو السكون. إذا انتهت صلاحية رابط فأدخل رابطًا جديدًا وتابع. ويتأكد من أن الملف لم يتغير قبل جمع الأجزاء.
+- **يعمل مع المتصفح.** يتولى تنزيلات Chrome ويتيح لك اختيار جودة الفيديو من الصفحة مباشرة.
+- **يحترم الخصوصية.** بلا حساب ولا إعلانات ولا تحليل للاستخدام. لا تقرأ الإضافة ملفات تعريف الارتباط.
+
+<a id="install"></a>
+
+## تثبيت Mac Download Manager
+
+يتطلب جهاز Mac بشريحة Apple (‏M1 أو أحدث) و macOS 14 أو أحدث.
+
+### الوحدة الطرفية
+
+</div>
+
+```bash
+curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh | bash
+```
+
+<div dir="rtl">
+
+ينزّل البرنامج النصي أحدث إصدار ويتحقق من SHA-256 ثم يثبّته. للتحديث، أنهِ التطبيق وشغّل السطر نفسه مجددًا. تتجاوز هذه الطريقة عادةً فحص macOS للتطبيقات المنزّلة، لذلك يمكنك قراءة [install.sh](../../install.sh) أولًا.
+
+### صورة القرص
+
+1. [صورة القرص (.dmg)](https://github.com/letianshi/mac-download-manager/releases/latest)
+2. اسحب Mac Download Manager إلى مجلد «**التطبيقات**».
+3. افتح Mac Download Manager من «**التطبيقات**». سيخبرك macOS بأنه لا يمكن التحقق من المطوّر. انقر على «**تم**».
+4. افتح «**إعدادات النظام**» ثم «**الخصوصية والأمن**»، ومرّر لأسفل إلى Mac Download Manager وانقر على «**فتح على أية حال**». تفعل ذلك مرة واحدة فقط.
+5. اختر لغتك، ثم اقرأ الشروط ووافق عليها.
+
+### توصيل متصفح
+
+اتبع الخطوات في Mac Download Manager لتوصيل Chrome:
+
+1. افتح Chrome والصق chrome://extensions في شريط العنوان واضغط Return.
+2. شغّل «وضع المطوّر» أعلى الصفحة وأبقه مشغّلًا.
+3. اسحب مجلد Mac Download Manager Extension من Finder إلى تلك الصفحة.
+
+<a id="features"></a>
+
+## الميزات
+
+- **التنزيل:** عدة عناوين لملف واحد، وقوائم انتظار وجدولة، وروابط مجمّعة ومرقّمة، وMetalink، وBitTorrent وروابط magnet، والتحقق من MD5 وSHA.
+- **المصادر:** GitHub وHugging Face وInternet Archive وDropbox وGoogle Drive وpixeldrain وWebDAV وSFTP، والتقاط المواقع والمكوّنات الإضافية.
+- **الفيديو والصوت:** تسجيل بث HLS المباشر، والمقاطع، والترجمة، وقوائم التشغيل، وM4A وMP3، وضغط HEVC، وGIF، وإنشاء الترجمة من الكلام على جهاز Mac (macOS 26 أو أحدث).
+- **التنظيم والأتمتة:** الفئات، والتسمية التلقائية، وقواعد المواقع، وفك الضغط، والبحث عن الملفات المكررة، والاشتراكات، وحدود السرعة حسب الوقت، والاختصارات، والنسخ الاحتياطي للإعدادات.
+- **التحكم:** الهاتف، وسطر الأوامر، ومساعدو الذكاء الاصطناعي (MCP)، وبرامج aria2 النصية. كلها متوقفة في البداية.
+
+<a id="limits"></a>
+
+## الحدود
+
+- المحتوى المحمي بتقنية DRM مثل Netflix وSpotify غير مدعوم. لا يتجاوز التطبيق الدفع أو تسجيل الدخول أو التحقق البشري.
+- تتغير المواقع كثيرًا، لذلك لن تعمل كلها. اختُبر التطبيق حتى الآن على جهاز Mac واحد، ولم يراجع الترجمات متحدثون أصليون.
+
+<a id="documentation"></a>
+
+## الوثائق
+
+الأدلة المفصلة متوفرة بالإنجليزية والصينية:
+
+- [Common questions](../faq.md)
+- [Command line, AI assistants and phone](../automation.md)
+- [Plug-ins](../plugins.md)
+- [Development](../development.md)
+
+<a id="license"></a>
+
+## الترخيص
+
+Copyright © 2026 lts. [PolyForm Noncommercial 1.0.0](../../LICENSE)
+
+مجاني للاستخدام غير التجاري فقط. لا يجوز بيعه أو فرض رسوم على الوصول إليه أو إدراجه في منتج مدفوع. احتفظ بنص Required Notice من ملف LICENSE عند مشاركته.
+
+نزّل فقط المحتوى الذي تملكه أو يُسمح لك بتنزيله. يُقدَّم البرنامج كما هو دون ضمان. لا يرتبط هذا المشروع بشركة Apple Inc. وMac وmacOS علامتان تجاريتان لشركة Apple Inc.
+
+[شروط الاستخدام](../../TERMS.md) · [سياسة الخصوصية](../../PRIVACY.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)
+
+</div>

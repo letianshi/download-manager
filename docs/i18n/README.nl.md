@@ -1,0 +1,95 @@
+<div align="center">
+
+<img src="../images/icon.png" width="112" alt="">
+
+# Mac Download Manager
+
+Een downloadmanager voor macOS met meerdere verbindingen per bestand.
+
+[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+
+[Mac Download Manager installeren](#install) · [Functies](#features) · [Beperkingen](#limits) · [Documentatie](#documentation)
+
+<sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · **Nederlands** · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/main-nl-dark.webp">
+  <img src="images/main-nl.webp" width="900" alt="Mac Download Manager">
+</picture>
+
+</div>
+
+- **Snel.** Splitst grote bestanden in segmenten, met maximaal 32 verbindingen per bestand.
+- **Bestand tegen onderbrekingen.** Gaat verder na een verbroken verbinding of sluimerstand. Is een link verlopen, geef dan een nieuwe op. Voor het samenvoegen wordt gecontroleerd of het bestand niet is gewijzigd.
+- **Werkt met je browser.** Neemt downloads van Chrome over en laat je de videokwaliteit op de pagina zelf kiezen.
+- **Privé.** Geen account, geen advertenties en geen gebruiksanalyse. De extensie leest geen cookies.
+
+<a id="install"></a>
+
+## Mac Download Manager installeren
+
+Vereist een Mac met Apple-chip (M1 of nieuwer) en macOS 14 of nieuwer.
+
+### Terminal
+
+```bash
+curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh | bash
+```
+
+Het script downloadt de nieuwste versie, controleert de SHA-256 en installeert die. Sluit de app en voer dezelfde regel opnieuw uit om bij te werken. Zo wordt de macOS-controle op gedownloade apps meestal overgeslagen, dus lees eventueel eerst [install.sh](../../install.sh).
+
+### Schijfkopie
+
+1. [Schijfkopie (.dmg)](https://github.com/letianshi/mac-download-manager/releases/latest)
+2. Sleep Mac Download Manager naar de map ‘**Apps**’.
+3. Open Mac Download Manager vanuit ‘**Apps**’. macOS meldt dat de ontwikkelaar niet kan worden geverifieerd. Klik op ‘**Gereed**’.
+4. Open ‘**Systeeminstellingen**’ → ‘**Privacy en beveiliging**’, scrol omlaag naar Mac Download Manager en klik op ‘**Open toch**’. Dit hoeft maar één keer.
+5. Kies uw taal en lees en accepteer de voorwaarden.
+
+### Browser verbinden
+
+Volg de stappen in Mac Download Manager om Chrome te verbinden:
+
+1. Open Chrome, plak chrome://extensions in de adresbalk en druk op Return.
+2. Zet rechtsboven op de pagina ‘Ontwikkelaarsmodus’ aan en laat die aan staan.
+3. Sleep de map Mac Download Manager Extension vanuit de Finder naar die pagina.
+
+<a id="features"></a>
+
+## Functies
+
+- **Downloaden:** meerdere adressen voor één bestand, wachtrijen en planner, reeksen en genummerde links, Metalink, BitTorrent en magneetlinks, MD5- en SHA-controle.
+- **Bronnen:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, sitegrabber en plug-ins.
+- **Video en geluid:** HLS-livestreams opnemen, fragmenten, ondertitels, afspeellijsten, M4A en MP3, HEVC-compressie, GIF en ondertitels uit spraak op je Mac (macOS 26 of nieuwer).
+- **Ordenen en automatiseren:** categorieën, automatische namen, siteregels, uitpakken, dubbele bestanden zoeken, abonnementen, snelheidslimieten per tijdstip, opdrachten en reservekopie van instellingen.
+- **Bediening:** telefoon, opdrachtregel, AI-assistenten (MCP) en aria2-scripts. Alles staat standaard uit.
+
+<a id="limits"></a>
+
+## Beperkingen
+
+- Inhoud met DRM, zoals Netflix en Spotify, wordt niet ondersteund. De app omzeilt geen betaling, inlog of menselijke verificatie.
+- Sites veranderen vaak, dus niet elke site werkt. De app is tot nu toe op één Mac getest en de vertalingen zijn niet door moedertaalsprekers nagekeken.
+
+<a id="documentation"></a>
+
+## Documentatie
+
+De uitgebreide handleidingen zijn in het Engels en Chinees:
+
+- [Common questions](../faq.md)
+- [Command line, AI assistants and phone](../automation.md)
+- [Plug-ins](../plugins.md)
+- [Development](../development.md)
+
+<a id="license"></a>
+
+## Licentie
+
+Copyright © 2026 lts. [PolyForm Noncommercial 1.0.0](../../LICENSE)
+
+Alleen gratis voor niet-commercieel gebruik. Verkopen, geld vragen voor toegang of opnemen in een betaald product is niet toegestaan. Behoud bij het delen de Required Notice uit LICENSE.
+
+Download alleen inhoud die van jou is of die je mag downloaden. De software wordt zonder garantie geleverd. Dit project is niet verbonden aan Apple Inc. Mac en macOS zijn handelsmerken van Apple Inc.
+
+[Gebruiksvoorwaarden](../../TERMS.md) · [Privacybeleid](../../PRIVACY.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)

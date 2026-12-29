@@ -1,0 +1,95 @@
+<div align="center">
+
+<img src="../images/icon.png" width="112" alt="">
+
+# Mac Download Manager
+
+1つのファイルを複数の接続でダウンロードする、macOS用ダウンロードマネージャ。
+
+[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+
+[Mac Download Manager をインストール](#install) · [機能](#features) · [制限](#limits) · [ドキュメント](#documentation)
+
+<sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · **日本語** · [한국어](README.ko.md)</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/main-ja-dark.webp">
+  <img src="images/main-ja.webp" width="900" alt="Mac Download Manager">
+</picture>
+
+</div>
+
+- **速い。** 大きなファイルを分割し、1ファイルあたり最大32接続でダウンロードします。
+- **中断に強い。** 通信が切れたりスリープしたりしても続きから再開します。リンクの期限が切れたら、新しいリンクを指定すれば続けられます。結合する前に、ファイルが変わっていないか確認します。
+- **ブラウザと連携。** Chromeのダウンロードを引き継ぎ、動画の画質はページ上で選べます。
+- **プライバシーを尊重。** アカウント登録、広告、利用状況の収集はありません。拡張機能はCookieを読み取りません。
+
+<a id="install"></a>
+
+## Mac Download Manager をインストール
+
+Apple チップ搭載の Mac（M1 以降）と macOS 14 以降が必要です。
+
+### ターミナル
+
+```bash
+curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh | bash
+```
+
+スクリプトは最新版をダウンロードし、SHA-256を確認してからインストールします。アップデートするときは、アプリを終了して同じ行をもう一度実行します。この方法では、ダウンロードしたアプリに対するmacOSの確認が通常省かれるため、先に [install.sh](../../install.sh) を読んでおくこともできます。
+
+### ディスクイメージ
+
+1. [ディスクイメージ (.dmg)](https://github.com/letianshi/mac-download-manager/releases/latest)
+2. Mac Download Manager を「**アプリケーション**」にドラッグします。
+3. 「**アプリケーション**」から Mac Download Manager を開きます。開発元を検証できないと表示されたら「**完了**」をクリックします。
+4. 「**システム設定**」→「**プライバシーとセキュリティ**」を開き、下にスクロールして Mac Download Manager の「**このまま開く**」をクリックします。この操作は一度だけです。
+5. 言語を選び、規約を読んで同意します。
+
+### ブラウザを接続
+
+Mac Download Manager の案内に従って Chrome を接続します。
+
+1. Chrome を開き、アドレスバーに chrome://extensions を貼り付けて Return キーを押します。
+2. ページ右上の「デベロッパー モード」をオンにし、そのままにしておきます。
+3. Finder の Mac Download Manager Extension フォルダをそのページにドラッグします。
+
+<a id="features"></a>
+
+## 機能
+
+- **ダウンロード：** 複数アドレスからの同時取得、キューとスケジューラ、一括リンクと番号付きリンク、Metalink、BitTorrentとマグネットリンク、MD5とSHAの確認。
+- **入手元：** GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive、pixeldrain、WebDAV、SFTP、サイトの一括取得、プラグイン。
+- **動画と音声：** HLSライブの録画、切り抜き、字幕、再生リスト、M4AとMP3、HEVC圧縮、GIF、Mac上での音声からの字幕作成（macOS 26以降）。
+- **整理と自動化：** カテゴリ、自動命名、サイト別ルール、解凍、重複ファイルの検索、購読、時間帯ごとの速度制限、ショートカット、設定のバックアップ。
+- **操作：** スマートフォン、コマンドライン、AIアシスタント（MCP）、aria2用スクリプト。最初はすべてオフです。
+
+<a id="limits"></a>
+
+## 制限
+
+- NetflixやSpotifyなど、DRMで保護されたコンテンツには対応していません。支払い、ログイン、人間かどうかの確認を回避することもありません。
+- サイトは頻繁に変わるため、すべてのサイトで使えるわけではありません。アプリの動作確認は今のところ1台のMacだけで、翻訳は母語話者の校正を受けていません。
+
+<a id="documentation"></a>
+
+## ドキュメント
+
+詳しいガイドは英語と中国語で用意しています：
+
+- [Common questions](../faq.md)
+- [Command line, AI assistants and phone](../automation.md)
+- [Plug-ins](../plugins.md)
+- [Development](../development.md)
+
+<a id="license"></a>
+
+## ライセンス
+
+Copyright © 2026 lts. [PolyForm Noncommercial 1.0.0](../../LICENSE)
+
+非営利目的に限り無料です。販売、有料での提供、有料製品への組み込みはできません。再配布するときは、LICENSEのRequired Noticeを残してください。
+
+自分のコンテンツか、ダウンロードを許可されているコンテンツだけをダウンロードしてください。ソフトウェアは現状のまま、無保証で提供されます。このプロジェクトはApple Inc.とは関係ありません。MacとmacOSはApple Inc.の商標です。
+
+[利用規約](../../TERMS.md) · [プライバシーポリシー](../../PRIVACY.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)

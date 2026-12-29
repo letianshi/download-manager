@@ -1,0 +1,95 @@
+<div align="center">
+
+<img src="../images/icon.png" width="112" alt="">
+
+# Mac Download Manager
+
+Менеджер завантажень для macOS з кількома з’єднаннями на файл.
+
+[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+
+[Установлення Mac Download Manager](#install) · [Можливості](#features) · [Обмеження](#limits) · [Документація](#documentation)
+
+<sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · **Українська** · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/main-uk-dark.webp">
+  <img src="images/main-uk.webp" width="900" alt="Mac Download Manager">
+</picture>
+
+</div>
+
+- **Швидкий.** Ділить великі файли на частини й використовує до 32 з’єднань на файл.
+- **Не боїться обривів.** Продовжує після втрати мережі або сну. Якщо посилання застаріло, вкажіть нове й продовжуйте. Перед складанням частин перевіряє, що файл не змінився.
+- **Працює з браузером.** Перехоплює завантаження Chrome і дає вибрати якість відео прямо на сторінці.
+- **Приватний.** Без облікового запису, реклами та збору статистики використання. Розширення не читає cookie.
+
+<a id="install"></a>
+
+## Установлення Mac Download Manager
+
+Потрібен Mac із чипом Apple (M1 або новішим) і macOS 14 або новіша.
+
+### Термінал
+
+```bash
+curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh | bash
+```
+
+Скрипт завантажує останню версію, перевіряє її SHA-256 і встановлює. Щоб оновити, завершіть програму й запустіть той самий рядок. Такий спосіб зазвичай оминає перевірку macOS для завантажених програм, тож спершу можна прочитати [install.sh](../../install.sh).
+
+### Образ диска
+
+1. [Образ диска (.dmg)](https://github.com/letianshi/mac-download-manager/releases/latest)
+2. Перетягніть Mac Download Manager до папки «**Програми**».
+3. Відкрийте Mac Download Manager із папки «**Програми**». macOS повідомить, що не може перевірити розробника. Натисніть «**Готово**».
+4. Відкрийте «**Системні параметри**» → «**Приватність і безпека**», прокрутіть униз до Mac Download Manager і натисніть «**Все одно відкрити**». Це потрібно зробити лише один раз.
+5. Виберіть мову, прочитайте та прийміть умови.
+
+### Підключити браузер
+
+Підключіть Chrome за підказками у Mac Download Manager:
+
+1. Відкрийте Chrome, вставте chrome://extensions в адресний рядок і натисніть Return.
+2. Увімкніть «Режим розробника» вгорі праворуч на сторінці й не вимикайте його.
+3. Перетягніть папку Mac Download Manager Extension із Finder на цю сторінку.
+
+<a id="features"></a>
+
+## Можливості
+
+- **Завантаження:** кілька адрес для одного файлу, черги й розклад, пакетні та нумеровані посилання, Metalink, BitTorrent і magnet-посилання, перевірка MD5 і SHA.
+- **Джерела:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, завантаження сайтів і плагіни.
+- **Відео та звук:** запис трансляцій HLS, фрагменти, субтитри, списки відтворення, M4A і MP3, стиснення HEVC, GIF і субтитри з мовлення просто на Mac (macOS 26 або новіша).
+- **Порядок і автоматизація:** категорії, автоматичні назви, правила для сайтів, розпакування, пошук дублікатів, підписки, обмеження швидкості за годинами, швидкі команди й копія налаштувань.
+- **Керування:** телефон, командний рядок, ШІ-асистенти (MCP) і скрипти aria2. Спочатку все вимкнено.
+
+<a id="limits"></a>
+
+## Обмеження
+
+- Матеріали з DRM, як-от Netflix і Spotify, не підтримуються. Програма не обходить оплату, вхід або перевірку на людину.
+- Сайти часто змінюються, тож працюватимуть не всі. Поки програму перевірено на одному Mac, а переклади не вичитали носії мови.
+
+<a id="documentation"></a>
+
+## Документація
+
+Докладні посібники доступні англійською та китайською:
+
+- [Common questions](../faq.md)
+- [Command line, AI assistants and phone](../automation.md)
+- [Plug-ins](../plugins.md)
+- [Development](../development.md)
+
+<a id="license"></a>
+
+## Ліцензія
+
+Copyright © 2026 lts. [PolyForm Noncommercial 1.0.0](../../LICENSE)
+
+Безкоштовно лише для некомерційного використання. Не можна продавати програму, брати плату за доступ або додавати її до платного продукту. Поширюючи її, зберігайте Required Notice з LICENSE.
+
+Завантажуйте лише те, що належить вам або що вам дозволено завантажувати. Програма надається як є, без гарантій. Проєкт не пов’язаний з Apple Inc. Mac і macOS — торговельні марки Apple Inc.
+
+[Умови використання](../../TERMS.md) · [Політика конфіденційності](../../PRIVACY.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)

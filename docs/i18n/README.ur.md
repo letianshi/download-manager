@@ -4,33 +4,54 @@
 
 # Mac Download Manager
 
-<span dir="rtl">macOS کے لیے ڈاؤن لوڈ مینیجر، ہر فائل کے لیے کئی کنکشن کے ساتھ۔</span>
+<span dir="rtl">**Mac کے لیے مفت ڈاؤن لوڈ مینیجر۔**<br>ویب ویڈیوز اپنی پسند کی کوالٹی میں محفوظ کریں، اور بڑے ڈاؤن لوڈ وہیں سے جاری رکھیں جہاں وہ رکے تھے۔</span>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[Mac Download Manager انسٹال کریں](#install) · [خصوصیات](#features) · [حدود](#limits) · [دستاویزات](#documentation)
+[آپ اس سے کیا کر سکتے ہیں](#use) · [Mac Download Manager انسٹال کریں](#install) · [خصوصیات](#features) · [حدود](#limits) · [دستاویزات](#documentation)
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · **اردو** · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/main-ur-dark.webp">
-  <img src="images/main-ur.webp" width="900" alt="Mac Download Manager">
-</picture>
+<img src="../images/demo-video-en.gif" width="900" alt="جو ویڈیو دیکھ رہے ہیں اسے محفوظ کریں">
+
+<sub><span dir="rtl">ایپ میں ایک نمونہ فلم کے ساتھ ریکارڈ کیا گیا۔ ڈاؤن لوڈ کا حصہ تیز کر کے دکھایا گیا ہے۔</span></sub>
 
 </div>
 
 <div dir="rtl">
 
-- **تیز۔** بڑی فائلوں کو حصوں میں بانٹتا ہے اور ہر فائل کے لیے 32 تک کنکشن استعمال کرتا ہے۔
-- **رکاوٹ کے بعد جاری۔** نیٹ ورک ٹوٹنے یا سلیپ کے بعد خود جاری رہتا ہے۔ لنک کی مدت ختم ہو جائے تو نیا لنک دیں اور آگے بڑھیں۔ حصے جوڑنے سے پہلے دیکھتا ہے کہ فائل بدلی تو نہیں۔
-- **براؤزر کے ساتھ۔** Chrome کے ڈاؤن لوڈ سنبھالتا ہے اور ویڈیو کا معیار آپ صفحے پر ہی چنتے ہیں۔
-- **نجی۔** نہ اکاؤنٹ، نہ اشتہار، نہ استعمال کا تجزیہ۔ ایکسٹینشن کوکیز نہیں پڑھتی۔
+<a id="use"></a>
+
+## آپ اس سے کیا کر سکتے ہیں
+
+### جو ویڈیو دیکھ رہے ہیں اسے محفوظ کریں
+
+ویڈیو چلائیں، پلیئر پر موجود بٹن پر کلک کریں اور کوالٹی منتخب کریں۔
+
+### بڑے ڈاؤن لوڈ نئے سرے سے شروع کیے بغیر مکمل کریں
+
+وائی فائی کٹ گیا، یا Mac سلیپ میں چلا گیا؟ ایپ خود جاری رکھتی ہے۔ آپ روک کر بعد میں بھی واپس آ سکتے ہیں۔ لنک کی مدت ختم ہو گئی ہو تو نیا لنک پیسٹ کریں اور اسی جگہ سے جاری رکھیں۔
+
+<div align="center">
+
+<img src="../images/demo-resume-en.gif" width="900" alt="بڑے ڈاؤن لوڈ نئے سرے سے شروع کیے بغیر مکمل کریں">
+
+</div>
+
+### مزید خیالات
+
+- **صفحے کی ہر چیز رکھیں۔** یہ صفحے کی تصویریں، ویڈیوز اور فائلیں دکھاتی ہے تاکہ آپ اپنی پسند کی چیزوں پر نشان لگائیں۔
+- **کسی پوڈکاسٹ، چینل یا پلے لسٹ کو فالو کریں۔** ایک بار سبسکرائب کریں، پھر ایپ کھلی ہو تو نئی قسطیں ڈاؤن لوڈ ہوتی رہیں گی۔
+- **رات کو ڈاؤن لوڈ کریں۔** سب کچھ قطار میں ڈالیں اور شروع ہونے کا وقت مقرر کریں۔ مکمل ہونے پر Mac بند ہو سکتا ہے۔
+- **صرف آواز یا ایک منظر رکھیں۔** یہ M4A یا MP3 میں محفوظ کرتی ہے، کلپ کاٹتی ہے اور آواز سے سب ٹائٹل بناتی ہے۔
+- **فائلیں GitHub، Hugging Face یا Google Drive سے منتخب کریں۔** لنک پیسٹ کریں اور اپنی پسند کی فائلوں پر نشان لگائیں۔
+- **اپنا فون یا AI معاون استعمال کریں۔** دونوں ڈاؤن لوڈ شامل کر سکتے ہیں۔
 
 <a id="install"></a>
 
-## Mac Download Manager انسٹال کریں
+## ‏Mac Download Manager انسٹال کریں
 
-Apple چپ والا Mac (‏M1 یا نیا) اور macOS 14 یا نیا درکار ہے۔
+‏Apple چپ والا Mac (‏M1 یا نیا) اور macOS 14 یا نیا درکار ہے۔
 
 ### ٹرمینل
 
@@ -47,34 +68,45 @@ curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh
 ### ڈسک امیج
 
 1. [ڈسک امیج (.dmg)](https://github.com/letianshi/mac-download-manager/releases/latest)
-2. Mac Download Manager کو “**Applications**” فولڈر میں گھسیٹیں۔
-3. “**Applications**” سے Mac Download Manager کھولیں۔ macOS بتائے گا کہ ڈیولپر کی تصدیق نہیں ہو سکتی۔ “**Done**” پر کلک کریں۔
-4. “**System Settings**” اور پھر “**Privacy & Security**” کھولیں، نیچے Mac Download Manager تک جائیں اور “**Open Anyway**” پر کلک کریں۔ یہ صرف ایک بار کرنا ہے۔
+2. ‏Mac Download Manager کو “**Applications**” فولڈر میں گھسیٹیں۔
+3. ‏“**Applications**” سے Mac Download Manager کھولیں۔ macOS بتائے گا کہ ڈیولپر کی تصدیق نہیں ہو سکتی۔ “**Done**” پر کلک کریں۔
+4. ‏“**System Settings**” اور پھر “**Privacy & Security**” کھولیں، نیچے Mac Download Manager تک جائیں اور “**Open Anyway**” پر کلک کریں۔ یہ صرف ایک بار کرنا ہے۔
 5. اپنی زبان منتخب کریں، پھر شرائط پڑھ کر قبول کریں۔
 
 ### براؤزر منسلک کریں
 
-Chrome کو جوڑنے کے لیے Mac Download Manager میں دیے گئے مراحل پر عمل کریں:
+‏Chrome کو جوڑنے کے لیے Mac Download Manager میں دیے گئے مراحل پر عمل کریں:
 
-1. Chrome کھولیں، ایڈریس بار میں chrome://extensions پیسٹ کریں اور Return دبائیں۔
+1. ‏Chrome کھولیں، ایڈریس بار میں chrome://extensions پیسٹ کریں اور Return دبائیں۔
 2. صفحے کے اوپر ”ڈویلپر موڈ“ آن کریں اور آن ہی رہنے دیں۔
-3. Mac Download Manager Extension فولڈر کو Finder سے اس صفحے پر گھسیٹیں۔
+3. ‏Mac Download Manager Extension فولڈر کو Finder سے اس صفحے پر گھسیٹیں۔
 
 <a id="features"></a>
 
 ## خصوصیات
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/main-ur-dark.webp">
+  <img src="images/main-ur.webp" width="900" alt="Mac Download Manager">
+</picture>
+
+</div>
+
+- **تیز۔** بڑی فائلوں کو حصوں میں بانٹتا ہے اور ہر فائل کے لیے 32 تک کنکشن استعمال کرتا ہے۔
 - **ڈاؤن لوڈ:** ایک فائل کے لیے کئی پتے، قطاریں اور شیڈولر، اکٹھے اور نمبر والے لنکس، Metalink، BitTorrent اور magnet لنکس، MD5 اور SHA کی جانچ۔
 - **ذرائع:** GitHub، Hugging Face، Internet Archive، Dropbox، Google Drive، pixeldrain، WebDAV، SFTP، سائٹ گریبر اور پلگ اِن۔
 - **ویڈیو اور آواز:** HLS لائیو ریکارڈنگ، کلپس، سب ٹائٹل، پلے لسٹس، M4A اور MP3، HEVC کمپریشن، GIF اور اپنے Mac پر گفتگو سے سب ٹائٹل (macOS 26 یا نیا)۔
 - **ترتیب اور خودکاری:** زمرے، خودکار نام، سائٹ کے اصول، آرکائیو کھولنا، دہری فائلیں ڈھونڈنا، سبسکرپشن، وقت کے مطابق رفتار کی حد، شارٹ کٹ اور ترتیبات کا بیک اپ۔
 - **کنٹرول:** فون، کمانڈ لائن، AI معاون (MCP) اور aria2 اسکرپٹس۔ شروع میں سب بند ہوتے ہیں۔
+- **نجی۔** نہ اکاؤنٹ، نہ اشتہار، نہ استعمال کا تجزیہ۔ ایکسٹینشن کوکیز نہیں پڑھتی۔
 
 <a id="limits"></a>
 
 ## حدود
 
-- DRM سے محفوظ مواد، جیسے Netflix اور Spotify، معاون نہیں۔ ایپ ادائیگی، سائن اِن یا انسانی تصدیق کو نظرانداز نہیں کرتی۔
+- ‏DRM سے محفوظ مواد، جیسے Netflix اور Spotify، معاون نہیں۔ ایپ ادائیگی، سائن اِن یا انسانی تصدیق کو نظرانداز نہیں کرتی۔
 - سائٹیں اکثر بدلتی ہیں، اس لیے ہر سائٹ کام نہیں کرے گی۔ ایپ اب تک صرف ایک Mac پر آزمائی گئی ہے اور ترجمے اہلِ زبان نے نہیں دیکھے۔
 
 <a id="documentation"></a>
@@ -98,6 +130,6 @@ Copyright © 2026 lts. [PolyForm Noncommercial 1.0.0](../../LICENSE)
 
 صرف وہی مواد ڈاؤن لوڈ کریں جو آپ کا ہو یا جس کی آپ کو اجازت ہو۔ سافٹ ویئر جوں کا توں، بغیر ضمانت دیا جاتا ہے۔ یہ منصوبہ Apple Inc. سے وابستہ نہیں۔ Mac اور macOS، Apple Inc. کے ٹریڈ مارک ہیں۔
 
-[استعمال کی شرائط](../../TERMS.md) · [رازداری کی پالیسی](../../PRIVACY.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)
+[استعمال کی شرائط](../legal/TERMS.ur.md) · [رازداری کی پالیسی](../legal/PRIVACY.ur.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)
 
 </div>

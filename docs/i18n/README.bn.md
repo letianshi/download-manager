@@ -4,25 +4,46 @@
 
 # Mac Download Manager
 
-macOS-এর জন্য ডাউনলোড ম্যানেজার, প্রতি ফাইলে একাধিক সংযোগ।
+**Mac-এর জন্য বিনামূল্যের ডাউনলোড ম্যানেজার।**<br>ওয়েব ভিডিও পছন্দের মানে সংরক্ষণ করুন, আর বড় ডাউনলোড যেখানে থেমেছিল সেখান থেকেই চালিয়ে যান।
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[Mac Download Manager ইনস্টল করুন](#install) · [সুবিধা](#features) · [সীমাবদ্ধতা](#limits) · [নথিপত্র](#documentation)
+[এটি দিয়ে যা করতে পারেন](#use) · [Mac Download Manager ইনস্টল করুন](#install) · [সুবিধা](#features) · [সীমাবদ্ধতা](#limits) · [নথিপত্র](#documentation)
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · **বাংলা** · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/main-bn-dark.webp">
-  <img src="images/main-bn.webp" width="900" alt="Mac Download Manager">
-</picture>
+<img src="../images/demo-video-en.gif" width="900" alt="যে ভিডিও দেখছেন সেটি সংরক্ষণ করুন">
+
+<sub>অ্যাপে একটি নমুনা চলচ্চিত্র দিয়ে রেকর্ড করা। ডাউনলোডের অংশটি দ্রুত করে দেখানো হয়েছে।</sub>
 
 </div>
 
-- **দ্রুত।** বড় ফাইল ভাগ করে নামায়, প্রতি ফাইলে সর্বোচ্চ 32টি সংযোগ।
-- **বাধার পরও চলে।** নেটওয়ার্ক কেটে গেলে বা স্লিপের পর নিজে থেকেই চালিয়ে যায়। লিংকের মেয়াদ শেষ হলে নতুন লিংক দিয়ে এগিয়ে যান। অংশ জোড়ার আগে দেখে নেয় ফাইলটি বদলায়নি।
-- **ব্রাউজারের সঙ্গে কাজ করে।** Chrome-এর ডাউনলোড নিজে নেয় এবং ভিডিওর মান পেজেই বেছে নেওয়া যায়।
-- **ব্যক্তিগত।** অ্যাকাউন্ট, বিজ্ঞাপন বা ব্যবহার বিশ্লেষণ নেই। এক্সটেনশন কুকি পড়ে না।
+<a id="use"></a>
+
+## এটি দিয়ে যা করতে পারেন
+
+### যে ভিডিও দেখছেন সেটি সংরক্ষণ করুন
+
+ভিডিওটি চালান, প্লেয়ারের ওপরের বোতামে ক্লিক করুন এবং মান বেছে নিন।
+
+### নতুন করে শুরু না করেই বড় ডাউনলোড শেষ করুন
+
+Wi-Fi চলে গেছে, বা Mac স্লিপে গেছে? অ্যাপটি নিজে থেকেই চালিয়ে যায়। আপনি থামিয়ে পরেও ফিরতে পারেন। লিংকের মেয়াদ শেষ হলে নতুন লিংক পেস্ট করে একই জায়গা থেকে চালিয়ে যান।
+
+<div align="center">
+
+<img src="../images/demo-resume-en.gif" width="900" alt="নতুন করে শুরু না করেই বড় ডাউনলোড শেষ করুন">
+
+</div>
+
+### আরও কিছু ধারণা
+
+- **একটি পাতার সবকিছু রাখুন।** পাতার ছবি, ভিডিও ও ফাইলের তালিকা দেখায়, আপনি পছন্দেরগুলোতে টিক দেন।
+- **কোনো পডকাস্ট, চ্যানেল বা প্লেলিস্ট অনুসরণ করুন।** একবার সাবস্ক্রাইব করুন, অ্যাপ খোলা থাকলে নতুন পর্ব ডাউনলোড হবে।
+- **রাতে ডাউনলোড করুন।** সবকিছু সারিতে রেখে শুরুর সময় ঠিক করুন। শেষ হলে Mac বন্ধ হতে পারে।
+- **শুধু শব্দ বা একটি দৃশ্য রাখুন।** M4A বা MP3-তে সংরক্ষণ করে, ক্লিপ কাটে এবং কথা থেকে সাবটাইটেল বানায়।
+- **GitHub, Hugging Face বা Google Drive থেকে ফাইল বেছে নিন।** লিংক পেস্ট করে পছন্দের ফাইলে টিক দিন।
+- **ফোন বা AI সহায়ক ব্যবহার করুন।** দুটি থেকেই ডাউনলোড যোগ করা যায়।
 
 <a id="install"></a>
 
@@ -58,11 +79,22 @@ Chrome সংযুক্ত করতে Mac Download Manager এর ধাপ�
 
 ## সুবিধা
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/main-bn-dark.webp">
+  <img src="images/main-bn.webp" width="900" alt="Mac Download Manager">
+</picture>
+
+</div>
+
+- **দ্রুত।** বড় ফাইল ভাগ করে নামায়, প্রতি ফাইলে সর্বোচ্চ 32টি সংযোগ।
 - **ডাউনলোড:** এক ফাইলের জন্য একাধিক ঠিকানা, সারি ও সময়সূচি, একসঙ্গে অনেক ও নম্বরযুক্ত লিংক, Metalink, BitTorrent ও magnet লিংক, MD5 ও SHA যাচাই।
 - **উৎস:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, সাইট গ্র্যাবার ও প্লাগ-ইন।
 - **ভিডিও ও শব্দ:** HLS লাইভ রেকর্ডিং, ক্লিপ, সাবটাইটেল, প্লেলিস্ট, M4A ও MP3, HEVC কমপ্রেশন, GIF এবং নিজের Mac-এ কথা থেকে সাবটাইটেল (macOS 26 বা নতুন)।
 - **গোছানো ও স্বয়ংক্রিয়তা:** বিভাগ, স্বয়ংক্রিয় নাম, সাইটের নিয়ম, আর্কাইভ খোলা, সদৃশ ফাইল খোঁজা, সাবস্ক্রিপশন, সময় অনুযায়ী গতির সীমা, শর্টকাট ও সেটিংসের ব্যাকআপ।
 - **নিয়ন্ত্রণ:** ফোন, কমান্ড লাইন, AI সহকারী (MCP) ও aria2 স্ক্রিপ্ট। শুরুতে সবই বন্ধ থাকে।
+- **ব্যক্তিগত।** অ্যাকাউন্ট, বিজ্ঞাপন বা ব্যবহার বিশ্লেষণ নেই। এক্সটেনশন কুকি পড়ে না।
 
 <a id="limits"></a>
 
@@ -92,4 +124,4 @@ Copyright © 2026 lts. [PolyForm Noncommercial 1.0.0](../../LICENSE)
 
 শুধু নিজের বা ডাউনলোডের অনুমতি আছে এমন কনটেন্ট নামান। সফটওয়্যারটি যেমন আছে তেমন, কোনো ওয়ারেন্টি ছাড়া দেওয়া হয়। প্রকল্পটি Apple Inc.-এর সঙ্গে যুক্ত নয়। Mac ও macOS হলো Apple Inc.-এর ট্রেডমার্ক।
 
-[ব্যবহারের শর্ত](../../TERMS.md) · [গোপনীয়তা নীতি](../../PRIVACY.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)
+[ব্যবহারের শর্ত](../legal/TERMS.bn.md) · [গোপনীয়তা নীতি](../legal/PRIVACY.bn.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)

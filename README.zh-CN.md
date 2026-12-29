@@ -4,27 +4,49 @@
 
 # Mac Download Manager
 
-Mac 上的多线程下载管理器。<br>分段下载、断点续传、接管浏览器下载、保存网页视频。
+**Mac 上的免费下载管理器。**<br>网页视频选好清晰度就能保存，大文件断了可以接着下。
 
 [![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=版本&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/语言-32-2e7d32) [![License](https://img.shields.io/badge/许可-PolyForm%20Noncommercial-8a6d3b)](LICENSE)
 
-[安装](#安装) · [功能](#功能) · [文档](#文档) · [常见问题](docs/faq.zh-CN.md)
+[能做什么](#你可以用它做什么) · [安装](#安装) · [全部功能](#全部功能) · [文档](#文档) · [常见问题](docs/faq.zh-CN.md)
 
 <sub>[English](README.md) · **简体中文** · [繁體中文](docs/i18n/README.zh-Hant.md) · [Español](docs/i18n/README.es.md) · [Français](docs/i18n/README.fr.md) · [Deutsch](docs/i18n/README.de.md) · [Italiano](docs/i18n/README.it.md) · [Português](docs/i18n/README.pt.md) · [Nederlands](docs/i18n/README.nl.md) · [Svenska](docs/i18n/README.sv.md) · [Polski](docs/i18n/README.pl.md) · [Čeština](docs/i18n/README.cs.md) · [Magyar](docs/i18n/README.hu.md) · [Română](docs/i18n/README.ro.md) · [Ελληνικά](docs/i18n/README.el.md) · [Русский](docs/i18n/README.ru.md) · [Українська](docs/i18n/README.uk.md) · [Türkçe](docs/i18n/README.tr.md) · [العربية](docs/i18n/README.ar.md) · [فارسی](docs/i18n/README.fa.md) · [עברית](docs/i18n/README.he.md) · [اردو](docs/i18n/README.ur.md) · [हिन्दी](docs/i18n/README.hi.md) · [বাংলা](docs/i18n/README.bn.md) · [தமிழ்](docs/i18n/README.ta.md) · [ไทย](docs/i18n/README.th.md) · [Tiếng Việt](docs/i18n/README.vi.md) · [Bahasa Indonesia](docs/i18n/README.id.md) · [Bahasa Melayu](docs/i18n/README.ms.md) · [Filipino](docs/i18n/README.fil.md) · [日本語](docs/i18n/README.ja.md) · [한국어](docs/i18n/README.ko.md)</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/main-zh-dark.png">
-  <img src="docs/images/main-zh.png" width="900" alt="主窗口">
-</picture>
+<img src="docs/images/demo-video-zh.gif" width="900" alt="演示：在网页上选择视频清晰度，在应用里开始下载，直到完成">
+
+<sub>用示例影片在应用里录制，下载过程加快了播放速度。</sub>
 
 </div>
 
-## 为什么用 Mac Download Manager
+## 你可以用它做什么
 
-- **快。** 大文件分段下载，分段在下载中自动调整，每个文件最多 32 个连接。
-- **不怕中断。** 断网或睡眠后自动接着下。链接过期了，换上新地址也能继续。拼接前先确认文件没有变过。
-- **和浏览器配合。** 接管 Chrome 的下载，在网页上直接选择视频清晰度。
-- **保护隐私。** 不用注册，没有广告，不收集使用数据。浏览器扩展不读取 Cookie。
+### 保存正在看的视频
+
+播放视频，点播放器上的按钮，选择清晰度，就像上面的演示。网页只提供分段时，Mac Download Manager 可以边播放边保存。
+
+### 大文件断了不用重来
+
+断网了，或者 Mac 睡眠了，恢复后会自动接着下。也可以先暂停，以后再继续。链接过期了，换上新链接，从原来的位置继续。
+
+<div align="center">
+
+<img src="docs/images/demo-resume-zh.gif" width="900" alt="演示：下载到 41% 时暂停，再从同一位置继续">
+
+</div>
+
+### 还能这样用
+
+| 你想… | Mac Download Manager 的做法 |
+| --- | --- |
+| **保存网页上的所有内容** | 列出页面里的图片、视频和文件，勾选需要的 |
+| **追播客、频道或播放列表** | 订阅一次，应用打开时会自动下载新内容 |
+| **晚上下载** | 排好队列，定好开始时间，下完可以自动关机 |
+| **只要声音，或者只要一段** | 保存为 M4A 或 MP3，截取片段，还能在本机把语音转成字幕 |
+| **从 GitHub、Hugging Face 或 Google Drive 挑文件** | 粘贴链接，勾选要的文件 |
+| **用手机添加下载** | 在同一网络里打开 Mac 提供的网页，粘贴链接 |
+| **让 AI 助手来做** | 用 MCP 连接助手，或者用 `mdm` 命令 |
+
+请只下载你有权保存的内容。
 
 ## 安装
 
@@ -54,36 +76,20 @@ curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh
 
 Microsoft Edge、Brave、Vivaldi、Opera、Arc 和 Chromium 可以使用同一个扩展，但还没有完整测试。不支持 Safari 和 Firefox。
 
-## 功能
-
-### 看清每一个分段
+## 全部功能
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/progress-zh-dark.png">
-  <img src="docs/images/progress-zh.png" width="620" alt="进度窗口，显示实时分段和每个连接的速度">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/main-zh-dark.png">
+  <img src="docs/images/main-zh.png" width="900" alt="主窗口">
 </picture>
 
 </div>
 
-可以查看每个连接的速度，下载中随时改限速，也可以暂停，以后再继续。
-
-### 在网页上保存视频
-
-<div align="center">
-
-<img src="docs/images/video-zh.png" width="760" alt="网页视频上的清晰度菜单">
-
-</div>
-
-播放视频后，在播放器上的按钮里选择清晰度。网页只提供分段时，Mac Download Manager 可以边播放边保存。
-
-### 更多功能
-
 | 类别 | 内容 |
 | --- | --- |
-| **下载** | 多个地址同时下载一个文件 · 链接过期后换新地址 · 队列和计划任务 · 批量链接和 `photo[001-100].jpg` 这样的编号链接 · Metalink · BT 和磁力链接 · MD5 和 SHA 校验 |
+| **下载** | 文件分段下载，最多 32 个连接 · 接着下之前确认文件没有变过 · 多个地址同时下载一个文件 · 下载中随时改限速 · 队列和计划任务 · 批量链接和 `photo[001-100].jpg` 这样的编号链接 · Metalink · BT 和磁力链接 · MD5 和 SHA 校验 |
 | **来源** | 从 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive、pixeldrain、WebDAV 和 SFTP 选择文件 · 站点抓取 · 网页上的全部图片和视频 · [插件](docs/plugins.md) |
 | **视频和声音** | 录制 HLS 直播 · 截取片段 · 字幕和播放列表 · M4A 和 MP3 · HEVC 压缩 · GIF · 把字幕、封面和章节放进视频 · 在本机把语音转成字幕（macOS 26 或更高版本） |
 | **整理** | 分类 · 自动命名 · 按网站设置速度、连接数和文件夹 · 用保存的密码解压 ZIP · 查找重复文件 · 下载统计 |
@@ -100,7 +106,8 @@ Microsoft Edge、Brave、Vivaldi、Opera、Arc 和 Chromium 可以使用同一�
 
 ## 隐私和安全
 
-- 作者不收集你的任何数据。应用只连接你要下载的网站和你选择使用的服务，见[隐私政策](PRIVACY.md)。
+- 不用注册，没有广告，不收集使用数据。作者拿不到你的任何数据，浏览器扩展也不读取 Cookie。
+- 应用只连接你要下载的网站和你选择使用的服务，见[隐私政策](docs/legal/PRIVACY.zh-Hans.md)。
 - 手机、命令行和 aria2 控制默认关闭。打开后也不能删除任务、读取文件或修改设置。
 - 每天检查新版本默认关闭。它只提示，不会自动安装。
 - 每个版本都附有 `SHA256SUMS.txt`，也可以[自己构建](docs/development.zh-CN.md)。
@@ -123,7 +130,7 @@ English、简体中文、繁體中文、Español、Français、Deutsch、Italian
 
 第一次打开时选择语言，以后可以在“**查看 → 🌐 选择语言…**”里更换。扩展使用浏览器的语言。Chrome 不提供乌尔都语，扩展会显示英文。
 
-译文没有请母语者校对。用户协议和隐私政策只有中文和英文。
+应用、安装说明、[用户协议](docs/legal/TERMS.zh-Hans.md)和[隐私政策](docs/legal/PRIVACY.zh-Hans.md)都有这些语言。译文没有请母语者校对。
 
 </details>
 
@@ -141,6 +148,6 @@ Mac Download Manager 使用了 [yt-dlp](https://github.com/yt-dlp/yt-dlp)、[FFm
 
 ## 使用须知
 
-使用前请阅读[用户协议](TERMS.md)。只下载你拥有权利或已获授权的内容，并遵守当地法律和网站条款。软件按现状提供，没有任何担保。
+使用前请阅读[用户协议](docs/legal/TERMS.zh-Hans.md)。只下载你拥有权利或已获授权的内容，并遵守当地法律和网站条款。软件按现状提供，没有任何担保。
 
 本项目与文中提到的网站和软件没有关联，也与 Apple Inc. 没有关联。Mac 和 macOS 是 Apple Inc. 的商标。

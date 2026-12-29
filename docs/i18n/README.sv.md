@@ -4,25 +4,46 @@
 
 # Mac Download Manager
 
-En hämtningshanterare för macOS med flera anslutningar per fil.
+**En gratis hämtningshanterare för Mac.**<br>Spara webbvideor i den kvalitet du väljer och fortsätt stora hämtningar där de stannade.
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[Installera Mac Download Manager](#install) · [Funktioner](#features) · [Begränsningar](#limits) · [Dokumentation](#documentation)
+[Det här kan du göra](#use) · [Installera Mac Download Manager](#install) · [Funktioner](#features) · [Begränsningar](#limits) · [Dokumentation](#documentation)
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · **Svenska** · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/main-sv-dark.webp">
-  <img src="images/main-sv.webp" width="900" alt="Mac Download Manager">
-</picture>
+<img src="../images/demo-video-en.gif" width="900" alt="Spara videon du tittar på">
+
+<sub>Inspelat i appen med en exempelfilm. Själva hämtningen är uppsnabbad.</sub>
 
 </div>
 
-- **Snabb.** Delar upp stora filer i segment, med upp till 32 anslutningar per fil.
-- **Tål avbrott.** Fortsätter efter nätavbrott eller vila. Har en länk gått ut anger du en ny. Innan delarna sätts ihop kontrolleras att filen inte har ändrats.
-- **Arbetar med webbläsaren.** Tar över hämtningar från Chrome och låter dig välja videokvalitet direkt på sidan.
-- **Privat.** Inget konto, inga annonser och ingen användningsanalys. Tillägget läser inte kakor.
+<a id="use"></a>
+
+## Det här kan du göra
+
+### Spara videon du tittar på
+
+Spela upp den, klicka på knappen på spelaren och välj kvalitet.
+
+### Bli klar med stora hämtningar utan att börja om
+
+Försvann Wi-Fi eller gick Mac-datorn i vila? Appen fortsätter av sig själv. Du kan också pausa och komma tillbaka senare. Om en länk har gått ut klistrar du in en ny och fortsätter från samma ställe.
+
+<div align="center">
+
+<img src="../images/demo-resume-en.gif" width="900" alt="Bli klar med stora hämtningar utan att börja om">
+
+</div>
+
+### Fler idéer
+
+- **Behåll allt på en sida.** Visar sidans bilder, videor och filer så att du kan bocka för dem du vill ha.
+- **Följ en podd, kanal eller spellista.** Prenumerera en gång, så hämtas nya avsnitt medan appen är öppen.
+- **Hämta under natten.** Lägg allt i kö och ange en starttid. Mac-datorn kan stängas av när det är klart.
+- **Behåll bara ljudet eller en scen.** Sparar M4A eller MP3, klipper ut avsnitt och gör undertexter av tal.
+- **Välj filer från GitHub, Hugging Face eller Google Drive.** Klistra in länken och bocka för dem du vill ha.
+- **Använd telefonen eller en AI-assistent.** Båda kan lägga till hämtningar.
 
 <a id="install"></a>
 
@@ -58,11 +79,22 @@ Följ stegen i Mac Download Manager för att ansluta Chrome:
 
 ## Funktioner
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/main-sv-dark.webp">
+  <img src="images/main-sv.webp" width="900" alt="Mac Download Manager">
+</picture>
+
+</div>
+
+- **Snabb.** Delar upp stora filer i segment, med upp till 32 anslutningar per fil.
 - **Hämtning:** flera adresser till en fil, köer och schemaläggare, flera och numrerade länkar, Metalink, BitTorrent och magnetlänkar, MD5- och SHA-kontroll.
 - **Källor:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, webbplatshämtare och insticksprogram.
 - **Video och ljud:** inspelning av HLS-sändningar, klipp, undertexter, spellistor, M4A och MP3, HEVC-komprimering, GIF och undertexter från tal på din Mac (macOS 26 eller senare).
 - **Ordning och automatisering:** kategorier, automatiska namn, webbplatsregler, uppackning, dubblettsökning, prenumerationer, hastighetsgränser efter klockslag, genvägar och säkerhetskopia av inställningar.
 - **Styrning:** telefon, kommandorad, AI-assistenter (MCP) och aria2-skript. Allt är avstängt från början.
+- **Privat.** Inget konto, inga annonser och ingen användningsanalys. Tillägget läser inte kakor.
 
 <a id="limits"></a>
 
@@ -92,4 +124,4 @@ Gratis endast för icke-kommersiellt bruk. Det är inte tillåtet att sälja den
 
 Hämta bara innehåll som är ditt eller som du får hämta. Programvaran ges i befintligt skick utan garanti. Projektet är inte knutet till Apple Inc. Mac och macOS är varumärken som tillhör Apple Inc.
 
-[Användarvillkor](../../TERMS.md) · [Integritetspolicy](../../PRIVACY.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)
+[Användarvillkor](../legal/TERMS.sv.md) · [Integritetspolicy](../legal/PRIVACY.sv.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)

@@ -4,25 +4,46 @@
 
 # Mac Download Manager
 
-Un gestionnaire de téléchargement multiconnexion pour macOS.
+**Un gestionnaire de téléchargement gratuit pour Mac.**<br>Enregistrez les vidéos du web dans la qualité de votre choix et reprenez les gros téléchargements là où ils se sont arrêtés.
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[Installer Mac Download Manager](#install) · [Fonctions](#features) · [Limites](#limits) · [Documentation](#documentation)
+[Ce que vous pouvez faire](#use) · [Installer Mac Download Manager](#install) · [Fonctions](#features) · [Limites](#limits) · [Documentation](#documentation)
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · **Français** · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/main-fr-dark.webp">
-  <img src="images/main-fr.webp" width="900" alt="Mac Download Manager">
-</picture>
+<img src="../images/demo-video-en.gif" width="900" alt="Enregistrez la vidéo que vous regardez">
+
+<sub>Enregistré dans l’app avec un film de démonstration. Le téléchargement est accéléré.</sub>
 
 </div>
 
-- **Rapide.** Divise les gros fichiers en segments, avec jusqu’à 32 connexions par fichier.
-- **Résistant aux coupures.** Reprend après une perte de connexion ou une mise en veille. Si un lien expire, donnez-en un nouveau et continuez. L’app vérifie que le fichier n’a pas changé avant d’assembler les parties.
-- **Lié au navigateur.** Prend en charge les téléchargements de Chrome et permet de choisir la qualité d’une vidéo sur la page.
-- **Privé.** Ni compte, ni publicité, ni mesure d’audience. L’extension ne lit pas les cookies.
+<a id="use"></a>
+
+## Ce que vous pouvez faire
+
+### Enregistrez la vidéo que vous regardez
+
+Lancez la lecture, cliquez sur le bouton du lecteur et choisissez la qualité.
+
+### Terminez les gros téléchargements sans tout recommencer
+
+Le Wi-Fi a coupé ou le Mac s’est mis en veille ? L’app continue toute seule. Vous pouvez aussi mettre en pause et revenir plus tard. Si un lien a expiré, collez-en un nouveau et reprenez au même endroit.
+
+<div align="center">
+
+<img src="../images/demo-resume-en.gif" width="900" alt="Terminez les gros téléchargements sans tout recommencer">
+
+</div>
+
+### D’autres idées
+
+- **Gardez tout ce qu’il y a sur une page.** L’app liste les images, vidéos et fichiers : cochez ceux que vous voulez.
+- **Suivez un podcast, une chaîne ou une playlist.** Abonnez-vous une fois : les nouveautés se téléchargent tant que l’app est ouverte.
+- **Téléchargez pendant la nuit.** Mettez tout en file d’attente et fixez une heure de début. Le Mac peut s’éteindre à la fin.
+- **Gardez seulement le son, ou une scène.** Enregistre en M4A ou MP3, découpe des extraits et crée des sous-titres à partir de la voix.
+- **Choisissez des fichiers sur GitHub, Hugging Face ou Google Drive.** Collez le lien et cochez ceux que vous voulez.
+- **Utilisez votre téléphone ou un assistant IA.** Les deux peuvent ajouter des téléchargements.
 
 <a id="install"></a>
 
@@ -58,11 +79,22 @@ Suivez les étapes dans Mac Download Manager pour connecter Chrome :
 
 ## Fonctions
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/main-fr-dark.webp">
+  <img src="images/main-fr.webp" width="900" alt="Mac Download Manager">
+</picture>
+
+</div>
+
+- **Rapide.** Divise les gros fichiers en segments, avec jusqu’à 32 connexions par fichier.
 - **Téléchargement :** plusieurs adresses pour un fichier, files d’attente et planificateur, liens par lots ou numérotés, Metalink, BitTorrent et liens magnet, sommes MD5 et SHA.
 - **Sources :** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, aspirateur de sites et modules.
 - **Vidéo et son :** enregistrement des directs HLS, extraits, sous-titres, listes de lecture, M4A et MP3, compression HEVC, GIF et sous-titres créés à partir de la voix sur votre Mac (macOS 26 ou ultérieur).
 - **Organisation et automatisation :** catégories, noms automatiques, règles par site, extraction d’archives, recherche de doublons, abonnements, limites de débit par horaire, raccourcis et sauvegarde des réglages.
 - **Contrôle :** téléphone, ligne de commande, assistants IA (MCP) et scripts aria2. Tout est désactivé par défaut.
+- **Privé.** Ni compte, ni publicité, ni mesure d’audience. L’extension ne lit pas les cookies.
 
 <a id="limits"></a>
 
@@ -92,4 +124,4 @@ Gratuit pour un usage non commercial uniquement. Il est interdit de le vendre, d
 
 Ne téléchargez que des contenus qui vous appartiennent ou que vous avez le droit de télécharger. Le logiciel est fourni tel quel, sans garantie. Ce projet n’est pas affilié à Apple Inc. Mac et macOS sont des marques d’Apple Inc.
 
-[Conditions d’utilisation](../../TERMS.md) · [Politique de confidentialité](../../PRIVACY.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)
+[Conditions d’utilisation](../legal/TERMS.fr.md) · [Politique de confidentialité](../legal/PRIVACY.fr.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)

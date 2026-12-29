@@ -4,25 +4,46 @@
 
 # Mac Download Manager
 
-Menedżer pobierania dla macOS z wieloma połączeniami na plik.
+**Bezpłatny menedżer pobierania na Maca.**<br>Zapisuj filmy z sieci w wybranej jakości i wznawiaj duże pobierania tam, gdzie się zatrzymały.
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[Zainstaluj Mac Download Manager](#install) · [Funkcje](#features) · [Ograniczenia](#limits) · [Dokumentacja](#documentation)
+[Co możesz z nim zrobić](#use) · [Zainstaluj Mac Download Manager](#install) · [Funkcje](#features) · [Ograniczenia](#limits) · [Dokumentacja](#documentation)
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · **Polski** · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/main-pl-dark.webp">
-  <img src="images/main-pl.webp" width="900" alt="Mac Download Manager">
-</picture>
+<img src="../images/demo-video-en.gif" width="900" alt="Zapisz film, który oglądasz">
+
+<sub>Nagrano w aplikacji na przykładowym filmie. Samo pobieranie jest przyspieszone.</sub>
 
 </div>
 
-- **Szybki.** Dzieli duże pliki na segmenty i używa do 32 połączeń na plik.
-- **Odporny na przerwy.** Wznawia pobieranie po utracie sieci lub uśpieniu. Gdy link wygaśnie, podaj nowy i kontynuuj. Przed połączeniem części sprawdza, czy plik się nie zmienił.
-- **Współpracuje z przeglądarką.** Przejmuje pobieranie z Chrome i pozwala wybrać jakość wideo wprost na stronie.
-- **Prywatny.** Bez konta, reklam i analizy użycia. Rozszerzenie nie odczytuje plików cookie.
+<a id="use"></a>
+
+## Co możesz z nim zrobić
+
+### Zapisz film, który oglądasz
+
+Odtwórz go, kliknij przycisk na odtwarzaczu i wybierz jakość.
+
+### Kończ duże pobierania bez zaczynania od nowa
+
+Zniknęło Wi-Fi albo Mac się uśpił? Aplikacja sama kontynuuje. Możesz też wstrzymać pobieranie i wrócić później. Jeśli link wygasł, wklej nowy i kontynuuj od tego samego miejsca.
+
+<div align="center">
+
+<img src="../images/demo-resume-en.gif" width="900" alt="Kończ duże pobierania bez zaczynania od nowa">
+
+</div>
+
+### Więcej pomysłów
+
+- **Zachowaj wszystko ze strony.** Pokazuje obrazy, filmy i pliki, a ty zaznaczasz te, które chcesz.
+- **Śledź podcast, kanał lub playlistę.** Zasubskrybuj raz, a nowości będą się pobierać, gdy aplikacja jest otwarta.
+- **Pobieraj w nocy.** Dodaj wszystko do kolejki i ustaw godzinę rozpoczęcia. Na koniec Mac może się wyłączyć.
+- **Zachowaj sam dźwięk lub jedną scenę.** Zapisuje M4A lub MP3, wycina fragmenty i tworzy napisy z mowy.
+- **Wybieraj pliki z GitHub, Hugging Face lub Google Drive.** Wklej link i zaznacz te, które chcesz.
+- **Używaj telefonu lub asystenta AI.** Oba mogą dodawać pobierania.
 
 <a id="install"></a>
 
@@ -58,11 +79,22 @@ Wykonaj kroki podane we Mac Download Manager, aby połączyć Chrome:
 
 ## Funkcje
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/main-pl-dark.webp">
+  <img src="images/main-pl.webp" width="900" alt="Mac Download Manager">
+</picture>
+
+</div>
+
+- **Szybki.** Dzieli duże pliki na segmenty i używa do 32 połączeń na plik.
 - **Pobieranie:** kilka adresów jednego pliku, kolejki i harmonogram, linki zbiorcze i numerowane, Metalink, BitTorrent i linki magnet, sumy MD5 i SHA.
 - **Źródła:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, pobieranie witryn i wtyczki.
 - **Wideo i dźwięk:** nagrywanie transmisji HLS, fragmenty, napisy, playlisty, M4A i MP3, kompresja HEVC, GIF oraz napisy z mowy tworzone na Macu (macOS 26 lub nowszy).
 - **Porządek i automatyzacja:** kategorie, automatyczne nazwy, reguły witryn, rozpakowywanie, wyszukiwanie duplikatów, subskrypcje, limity prędkości według godzin, skróty i kopia ustawień.
 - **Sterowanie:** telefon, wiersz poleceń, asystenci AI (MCP) i skrypty aria2. Domyślnie wszystko jest wyłączone.
+- **Prywatny.** Bez konta, reklam i analizy użycia. Rozszerzenie nie odczytuje plików cookie.
 
 <a id="limits"></a>
 
@@ -92,4 +124,4 @@ Bezpłatny tylko do użytku niekomercyjnego. Nie wolno go sprzedawać, pobierać
 
 Pobieraj tylko treści, które należą do ciebie lub które wolno ci pobrać. Oprogramowanie jest dostarczane bez gwarancji. Projekt nie jest powiązany z Apple Inc. Mac i macOS są znakami towarowymi Apple Inc.
 
-[Warunki użytkowania](../../TERMS.md) · [Polityka prywatności](../../PRIVACY.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)
+[Warunki użytkowania](../legal/TERMS.pl.md) · [Polityka prywatności](../legal/PRIVACY.pl.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)

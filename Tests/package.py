@@ -24,7 +24,6 @@ with tempfile.TemporaryDirectory(prefix='flux-package-') as t:
     for x in(w,out):x.mkdir(parents=True)
     # 同意协议之前什么都不登记；同意后才继续
     day=re.search(r'legalVersion="([\d-]+)"',(G/'Source/legal.swift').read_text())[1]
-    for n in('TERMS.md','PRIVACY.md'):b=(A/'Resources'/n).read_text();assert '版本日期：'+day in ''.join(c for c in b if c not in '\u200b\u200c\u2060')
     p=start(h);time.sleep(4);assert p.poll() is None and not J.exists() and not (R/'Mac Download Manager Extension').exists();p.terminate();p.wait(5)
     R.mkdir(parents=True,exist_ok=True);(R/'state.plist').write_bytes(plistlib.dumps(dict(agreedTerms=day)))
     p=start(h)

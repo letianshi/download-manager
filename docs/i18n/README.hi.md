@@ -4,25 +4,46 @@
 
 # Mac Download Manager
 
-macOS के लिए डाउनलोड मैनेजर, हर फ़ाइल के लिए कई कनेक्शन के साथ।
+**Mac के लिए मुफ़्त डाउनलोड मैनेजर।**<br>वेब वीडियो अपनी पसंद की गुणवत्ता में सहेजें, और बड़े डाउनलोड वहीं से जारी रखें जहाँ वे रुके थे।
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[Mac Download Manager इंस्टॉल करें](#install) · [सुविधाएँ](#features) · [सीमाएँ](#limits) · [दस्तावेज़](#documentation)
+[आप इससे क्या कर सकते हैं](#use) · [Mac Download Manager इंस्टॉल करें](#install) · [सुविधाएँ](#features) · [सीमाएँ](#limits) · [दस्तावेज़](#documentation)
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · **हिन्दी** · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/main-hi-dark.webp">
-  <img src="images/main-hi.webp" width="900" alt="Mac Download Manager">
-</picture>
+<img src="../images/demo-video-en.gif" width="900" alt="जो वीडियो देख रहे हैं उसे सहेजें">
+
+<sub>ऐप में एक नमूना फ़िल्म के साथ रिकॉर्ड किया गया। डाउनलोड वाला हिस्सा तेज़ करके दिखाया गया है।</sub>
 
 </div>
 
-- **तेज़।** बड़ी फ़ाइलों को हिस्सों में बाँटता है और हर फ़ाइल के लिए 32 तक कनेक्शन इस्तेमाल करता है।
-- **रुकावट के बाद भी जारी।** नेटवर्क टूटने या स्लीप के बाद अपने आप जारी रहता है। लिंक की अवधि ख़त्म हो जाए तो नया लिंक दें और आगे बढ़ें। हिस्से जोड़ने से पहले जाँचता है कि फ़ाइल बदली तो नहीं।
-- **ब्राउज़र के साथ।** Chrome के डाउनलोड सँभालता है और वीडियो की क्वालिटी आप पेज पर ही चुनते हैं।
-- **निजी।** न खाता, न विज्ञापन, न उपयोग का विश्लेषण। एक्सटेंशन कुकी नहीं पढ़ता।
+<a id="use"></a>
+
+## आप इससे क्या कर सकते हैं
+
+### जो वीडियो देख रहे हैं उसे सहेजें
+
+वीडियो चलाएँ, प्लेयर पर दिख रहे बटन पर क्लिक करें और गुणवत्ता चुनें।
+
+### बड़े डाउनलोड नए सिरे से शुरू किए बिना पूरे करें
+
+Wi-Fi चला गया, या Mac स्लीप में चला गया? ऐप अपने आप जारी रखता है। आप रोककर बाद में भी लौट सकते हैं। लिंक की अवधि ख़त्म हो गई हो, तो नया लिंक पेस्ट करें और उसी जगह से जारी रखें।
+
+<div align="center">
+
+<img src="../images/demo-resume-en.gif" width="900" alt="बड़े डाउनलोड नए सिरे से शुरू किए बिना पूरे करें">
+
+</div>
+
+### और विचार
+
+- **किसी पृष्ठ की हर चीज़ रखें।** उसकी तस्वीरें, वीडियो और फ़ाइलें दिखाता है, ताकि आप अपनी पसंद की चीज़ें चुन सकें।
+- **किसी पॉडकास्ट, चैनल या प्लेलिस्ट को फ़ॉलो करें।** एक बार सदस्यता लें, फिर ऐप खुला रहने पर नई कड़ियाँ डाउनलोड होती रहेंगी।
+- **रात में डाउनलोड करें।** सब कुछ कतार में डालें और शुरू होने का समय तय करें। पूरा होने पर Mac बंद हो सकता है।
+- **केवल आवाज़ या एक दृश्य रखें।** M4A या MP3 में सहेजता है, क्लिप काटता है और बोली से उपशीर्षक बनाता है।
+- **GitHub, Hugging Face या Google Drive से फ़ाइलें चुनें।** लिंक पेस्ट करें और अपनी पसंद की फ़ाइलें चुनें।
+- **अपना फ़ोन या AI सहायक इस्तेमाल करें।** दोनों से डाउनलोड जोड़े जा सकते हैं।
 
 <a id="install"></a>
 
@@ -58,11 +79,22 @@ Chrome को जोड़ने के लिए Mac Download Manager में
 
 ## सुविधाएँ
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/main-hi-dark.webp">
+  <img src="images/main-hi.webp" width="900" alt="Mac Download Manager">
+</picture>
+
+</div>
+
+- **तेज़।** बड़ी फ़ाइलों को हिस्सों में बाँटता है और हर फ़ाइल के लिए 32 तक कनेक्शन इस्तेमाल करता है।
 - **डाउनलोड:** एक फ़ाइल के लिए कई पते, कतारें और शेड्यूलर, एक साथ कई और क्रमांक वाले लिंक, Metalink, BitTorrent और magnet लिंक, MD5 और SHA जाँच।
 - **स्रोत:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, साइट ग्रैबर और प्लग-इन।
 - **वीडियो और आवाज़:** HLS लाइव रिकॉर्डिंग, क्लिप, सबटाइटल, प्लेलिस्ट, M4A और MP3, HEVC कंप्रेशन, GIF और अपने Mac पर बोली से सबटाइटल (macOS 26 या नया)।
 - **व्यवस्था और ऑटोमेशन:** श्रेणियाँ, अपने आप नाम, साइट के नियम, आर्काइव खोलना, डुप्लिकेट खोजना, सदस्यताएँ, समय के हिसाब से गति सीमा, शॉर्टकट और सेटिंग का बैकअप।
 - **नियंत्रण:** फ़ोन, कमांड लाइन, AI सहायक (MCP) और aria2 स्क्रिप्ट। शुरू में सब बंद रहता है।
+- **निजी।** न खाता, न विज्ञापन, न उपयोग का विश्लेषण। एक्सटेंशन कुकी नहीं पढ़ता।
 
 <a id="limits"></a>
 
@@ -92,4 +124,4 @@ Copyright © 2026 lts. [PolyForm Noncommercial 1.0.0](../../LICENSE)
 
 सिर्फ़ वही सामग्री डाउनलोड करें जो आपकी हो या जिसकी आपको अनुमति हो। सॉफ़्टवेयर जैसा है वैसा, बिना वारंटी के दिया जाता है। यह प्रोजेक्ट Apple Inc. से जुड़ा नहीं है। Mac और macOS, Apple Inc. के ट्रेडमार्क हैं।
 
-[उपयोग की शर्तें](../../TERMS.md) · [निजता नीति](../../PRIVACY.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)
+[उपयोग की शर्तें](../legal/TERMS.hi.md) · [निजता नीति](../legal/PRIVACY.hi.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)

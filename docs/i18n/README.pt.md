@@ -4,25 +4,46 @@
 
 # Mac Download Manager
 
-Um gerenciador de downloads com várias conexões para macOS.
+**Um gerenciador de downloads gratuito para Mac.**<br>Salve vídeos da web na qualidade que escolher e retome downloads grandes de onde pararam.
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[Instalar o Mac Download Manager](#install) · [Recursos](#features) · [Limites](#limits) · [Documentação](#documentation)
+[O que você pode fazer](#use) · [Instalar o Mac Download Manager](#install) · [Recursos](#features) · [Limites](#limits) · [Documentação](#documentation)
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · **Português** · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/main-pt-dark.webp">
-  <img src="images/main-pt.webp" width="900" alt="Mac Download Manager">
-</picture>
+<img src="../images/demo-video-en.gif" width="900" alt="Salve o vídeo que está assistindo">
+
+<sub>Gravado no app com um filme de exemplo. O download aparece acelerado.</sub>
 
 </div>
 
-- **Rápido.** Divide arquivos grandes em segmentos, com até 32 conexões por arquivo.
-- **Resiste a interrupções.** Continua depois de uma queda de rede ou do repouso. Se um link expirar, informe outro e siga em frente. Antes de juntar as partes, confere se o arquivo não mudou.
-- **Integrado ao navegador.** Assume os downloads do Chrome e permite escolher a qualidade do vídeo na própria página.
-- **Privado.** Sem conta, sem anúncios e sem análise de uso. A extensão não lê cookies.
+<a id="use"></a>
+
+## O que você pode fazer
+
+### Salve o vídeo que está assistindo
+
+Reproduza o vídeo, clique no botão do player e escolha a qualidade.
+
+### Termine downloads grandes sem começar de novo
+
+O Wi-Fi caiu ou o Mac entrou em repouso? O app continua sozinho. Você também pode pausar e voltar mais tarde. Se um link expirou, cole um novo e continue do mesmo ponto.
+
+<div align="center">
+
+<img src="../images/demo-resume-en.gif" width="900" alt="Termine downloads grandes sem começar de novo">
+
+</div>
+
+### Mais ideias
+
+- **Guarde tudo o que há em uma página.** Lista as imagens, os vídeos e os arquivos para você marcar os que quiser.
+- **Acompanhe um podcast, canal ou playlist.** Assine uma vez, e as novidades são baixadas enquanto o app está aberto.
+- **Baixe durante a noite.** Coloque tudo na fila e defina um horário de início. O Mac pode desligar no fim.
+- **Fique só com o som ou com uma cena.** Salva M4A ou MP3, corta trechos e cria legendas a partir da fala.
+- **Escolha arquivos do GitHub, Hugging Face ou Google Drive.** Cole o link e marque os que quiser.
+- **Use o celular ou um assistente de IA.** Os dois podem adicionar downloads.
 
 <a id="install"></a>
 
@@ -58,11 +79,22 @@ Siga as etapas no Mac Download Manager para conectar o Chrome:
 
 ## Recursos
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/main-pt-dark.webp">
+  <img src="images/main-pt.webp" width="900" alt="Mac Download Manager">
+</picture>
+
+</div>
+
+- **Rápido.** Divide arquivos grandes em segmentos, com até 32 conexões por arquivo.
 - **Downloads:** vários endereços para um arquivo, filas e agendador, links em lote e numerados, Metalink, BitTorrent e links magnet, somas MD5 e SHA.
 - **Fontes:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, captura de sites e plug-ins.
 - **Vídeo e áudio:** gravação de transmissões HLS, recortes, legendas, playlists, M4A e MP3, compressão HEVC, GIF e legendas a partir da fala no seu Mac (macOS 26 ou posterior).
 - **Organização e automação:** categorias, nomes automáticos, regras por site, extração de arquivos, busca de duplicados, assinaturas, limites de velocidade por horário, atalhos e backup dos ajustes.
 - **Controle:** celular, linha de comando, assistentes de IA (MCP) e scripts do aria2. Tudo começa desativado.
+- **Privado.** Sem conta, sem anúncios e sem análise de uso. A extensão não lê cookies.
 
 <a id="limits"></a>
 
@@ -92,4 +124,4 @@ Grátis apenas para uso não comercial. Não é permitido vender, cobrar pelo ac
 
 Baixe apenas conteúdo seu ou que você tenha permissão para baixar. O software é fornecido como está, sem garantia. Este projeto não é afiliado à Apple Inc. Mac e macOS são marcas da Apple Inc.
 
-[Termos de uso](../../TERMS.md) · [Política de privacidade](../../PRIVACY.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)
+[Termos de uso](../legal/TERMS.pt.md) · [Política de privacidade](../legal/PRIVACY.pt.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)

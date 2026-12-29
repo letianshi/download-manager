@@ -4,25 +4,46 @@
 
 # Mac Download Manager
 
-Een downloadmanager voor macOS met meerdere verbindingen per bestand.
+**Een gratis downloadmanager voor de Mac.**<br>Bewaar video’s van het web in de kwaliteit die je kiest en ga bij grote downloads verder waar ze stopten.
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[Mac Download Manager installeren](#install) · [Functies](#features) · [Beperkingen](#limits) · [Documentatie](#documentation)
+[Wat je ermee kunt doen](#use) · [Mac Download Manager installeren](#install) · [Functies](#features) · [Beperkingen](#limits) · [Documentatie](#documentation)
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · **Nederlands** · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/main-nl-dark.webp">
-  <img src="images/main-nl.webp" width="900" alt="Mac Download Manager">
-</picture>
+<img src="../images/demo-video-en.gif" width="900" alt="Bewaar de video die je kijkt">
+
+<sub>Opgenomen in de app met een voorbeeldfilm. De download zelf is versneld.</sub>
 
 </div>
 
-- **Snel.** Splitst grote bestanden in segmenten, met maximaal 32 verbindingen per bestand.
-- **Bestand tegen onderbrekingen.** Gaat verder na een verbroken verbinding of sluimerstand. Is een link verlopen, geef dan een nieuwe op. Voor het samenvoegen wordt gecontroleerd of het bestand niet is gewijzigd.
-- **Werkt met je browser.** Neemt downloads van Chrome over en laat je de videokwaliteit op de pagina zelf kiezen.
-- **Privé.** Geen account, geen advertenties en geen gebruiksanalyse. De extensie leest geen cookies.
+<a id="use"></a>
+
+## Wat je ermee kunt doen
+
+### Bewaar de video die je kijkt
+
+Speel hem af, klik op de knop op de speler en kies een kwaliteit.
+
+### Maak grote downloads af zonder opnieuw te beginnen
+
+Wifi weggevallen of de Mac in sluimerstand? De app gaat vanzelf verder. Je kunt ook pauzeren en later terugkomen. Is een link verlopen, plak dan een nieuwe en ga verder vanaf hetzelfde punt.
+
+<div align="center">
+
+<img src="../images/demo-resume-en.gif" width="900" alt="Maak grote downloads af zonder opnieuw te beginnen">
+
+</div>
+
+### Meer ideeën
+
+- **Bewaar alles van een pagina.** Toont de afbeeldingen, video’s en bestanden, zodat je aanvinkt wat je wilt.
+- **Volg een podcast, kanaal of afspeellijst.** Abonneer je één keer, en nieuwe afleveringen worden gedownload zolang de app open is.
+- **Download ’s nachts.** Zet alles in de wachtrij en kies een begintijd. De Mac kan daarna uitgaan.
+- **Bewaar alleen het geluid of één scène.** Bewaart M4A of MP3, knipt fragmenten en maakt ondertitels van spraak.
+- **Kies bestanden van GitHub, Hugging Face of Google Drive.** Plak de link en vink aan wat je wilt.
+- **Gebruik je telefoon of een AI-assistent.** Beide kunnen downloads toevoegen.
 
 <a id="install"></a>
 
@@ -58,11 +79,22 @@ Volg de stappen in Mac Download Manager om Chrome te verbinden:
 
 ## Functies
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/main-nl-dark.webp">
+  <img src="images/main-nl.webp" width="900" alt="Mac Download Manager">
+</picture>
+
+</div>
+
+- **Snel.** Splitst grote bestanden in segmenten, met maximaal 32 verbindingen per bestand.
 - **Downloaden:** meerdere adressen voor één bestand, wachtrijen en planner, reeksen en genummerde links, Metalink, BitTorrent en magneetlinks, MD5- en SHA-controle.
 - **Bronnen:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, sitegrabber en plug-ins.
 - **Video en geluid:** HLS-livestreams opnemen, fragmenten, ondertitels, afspeellijsten, M4A en MP3, HEVC-compressie, GIF en ondertitels uit spraak op je Mac (macOS 26 of nieuwer).
 - **Ordenen en automatiseren:** categorieën, automatische namen, siteregels, uitpakken, dubbele bestanden zoeken, abonnementen, snelheidslimieten per tijdstip, opdrachten en reservekopie van instellingen.
 - **Bediening:** telefoon, opdrachtregel, AI-assistenten (MCP) en aria2-scripts. Alles staat standaard uit.
+- **Privé.** Geen account, geen advertenties en geen gebruiksanalyse. De extensie leest geen cookies.
 
 <a id="limits"></a>
 
@@ -92,4 +124,4 @@ Alleen gratis voor niet-commercieel gebruik. Verkopen, geld vragen voor toegang 
 
 Download alleen inhoud die van jou is of die je mag downloaden. De software wordt zonder garantie geleverd. Dit project is niet verbonden aan Apple Inc. Mac en macOS zijn handelsmerken van Apple Inc.
 
-[Gebruiksvoorwaarden](../../TERMS.md) · [Privacybeleid](../../PRIVACY.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)
+[Gebruiksvoorwaarden](../legal/TERMS.nl.md) · [Privacybeleid](../legal/PRIVACY.nl.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)

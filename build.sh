@@ -25,7 +25,7 @@ cp Info.plist "$APP/Contents/";for k in CFBundleShortVersionString CFBundleVersi
 plutil -replace LSMinimumSystemVersion -string 14.0 "$APP/Contents/Info.plist"
 cp vendor/ffmpeg vendor/aria2c "$APP/Contents/MacOS/";rsync -a --exclude /bin --exclude /share --exclude __pycache__ vendor/modules/ "$R/modules/"
 cp Remote/remote.html Remote/mdm Remote/askpass Source/cli.py Source/listing.py Source/feeds.py Source/unlock.py "$R/";chmod 755 "$R/mdm" "$R/askpass"
-cp Source/transfer.py Source/grabber.py Source/engine.py Source/bridge.py Source/bridge-host LICENSE THIRD_PARTY.md TERMS.md PRIVACY.md "$R/";cp -R LICENSES "$R/";cp vendor/python/lib/python3.12/LICENSE.txt "$R/LICENSES/python.txt"
+cp Source/transfer.py Source/grabber.py Source/engine.py Source/bridge.py Source/bridge-host LICENSE THIRD_PARTY.md TERMS.md PRIVACY.md "$R/";cp -R docs/legal "$R/Legal";cp -R LICENSES "$R/";cp vendor/python/lib/python3.12/LICENSE.txt "$R/LICENSES/python.txt"
 $PY -I Locale/build.py "$R";cp -R Chrome "$R/Extension";find "$R" -name .DS_Store -delete;chmod 755 "$R/bridge-host"
 # Python 只带运行需要的部分。python3.12 已包含解释器本身，不需要 libpython；应用不读浏览器 Cookie，不需要 sqlite
 rsync -a --exclude '/include' --exclude '/share' --exclude '/lib/tcl*' --exclude '/lib/tk*' --exclude '/lib/itcl*' --exclude '/lib/thread*' --exclude '/lib/libtcl*' --exclude '/lib/pkgconfig' --exclude '*.tbd.in' \

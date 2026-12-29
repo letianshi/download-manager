@@ -4,25 +4,46 @@
 
 # Mac Download Manager
 
-Διαχειριστής λήψεων για macOS με πολλές συνδέσεις ανά αρχείο.
+**Ένας δωρεάν διαχειριστής λήψεων για Mac.**<br>Αποθηκεύετε βίντεο από τον ιστό στην ποιότητα που θέλετε και συνεχίζετε τις μεγάλες λήψεις από εκεί που σταμάτησαν.
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[Εγκατάσταση του Mac Download Manager](#install) · [Δυνατότητες](#features) · [Περιορισμοί](#limits) · [Τεκμηρίωση](#documentation)
+[Τι μπορείτε να κάνετε](#use) · [Εγκατάσταση του Mac Download Manager](#install) · [Δυνατότητες](#features) · [Περιορισμοί](#limits) · [Τεκμηρίωση](#documentation)
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · **Ελληνικά** · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/main-el-dark.webp">
-  <img src="images/main-el.webp" width="900" alt="Mac Download Manager">
-</picture>
+<img src="../images/demo-video-en.gif" width="900" alt="Αποθηκεύστε το βίντεο που βλέπετε">
+
+<sub>Καταγράφηκε στην εφαρμογή με δείγμα ταινίας. Η ίδια η λήψη έχει επιταχυνθεί.</sub>
 
 </div>
 
-- **Γρήγορο.** Χωρίζει τα μεγάλα αρχεία σε τμήματα, με έως 32 συνδέσεις ανά αρχείο.
-- **Αντέχει στις διακοπές.** Συνεχίζει μετά από απώλεια σύνδεσης ή ύπνο. Αν ένας σύνδεσμος λήξει, δώστε νέο και συνεχίστε. Πριν ενώσει τα τμήματα ελέγχει ότι το αρχείο δεν άλλαξε.
-- **Συνεργάζεται με τον browser.** Αναλαμβάνει τις λήψεις του Chrome και επιλέγετε την ποιότητα του βίντεο απευθείας στη σελίδα.
-- **Ιδιωτικό.** Χωρίς λογαριασμό, διαφημίσεις ή ανάλυση χρήσης. Η επέκταση δεν διαβάζει cookies.
+<a id="use"></a>
+
+## Τι μπορείτε να κάνετε
+
+### Αποθηκεύστε το βίντεο που βλέπετε
+
+Παίξτε το, κάντε κλικ στο κουμπί πάνω στο πρόγραμμα αναπαραγωγής και επιλέξτε ποιότητα.
+
+### Ολοκληρώστε μεγάλες λήψεις χωρίς να ξεκινάτε από την αρχή
+
+Έπεσε το Wi-Fi ή το Mac μπήκε σε ύπνο; Η εφαρμογή συνεχίζει μόνη της. Μπορείτε επίσης να κάνετε παύση και να επιστρέψετε αργότερα. Αν ένας σύνδεσμος έληξε, επικολλήστε νέο και συνεχίστε από το ίδιο σημείο.
+
+<div align="center">
+
+<img src="../images/demo-resume-en.gif" width="900" alt="Ολοκληρώστε μεγάλες λήψεις χωρίς να ξεκινάτε από την αρχή">
+
+</div>
+
+### Περισσότερες ιδέες
+
+- **Κρατήστε τα πάντα από μια σελίδα.** Δείχνει τις εικόνες, τα βίντεο και τα αρχεία της για να επιλέξετε όσα θέλετε.
+- **Παρακολουθήστε ένα podcast, κανάλι ή λίστα αναπαραγωγής.** Εγγραφείτε μία φορά και τα νέα επεισόδια κατεβαίνουν όσο η εφαρμογή είναι ανοιχτή.
+- **Κατεβάστε τη νύχτα.** Βάλτε τα όλα στην ουρά και ορίστε ώρα έναρξης. Στο τέλος το Mac μπορεί να σβήσει.
+- **Κρατήστε μόνο τον ήχο ή μία σκηνή.** Αποθηκεύει M4A ή MP3, κόβει αποσπάσματα και φτιάχνει υποτίτλους από ομιλία.
+- **Επιλέξτε αρχεία από GitHub, Hugging Face ή Google Drive.** Επικολλήστε τον σύνδεσμο και επιλέξτε όσα θέλετε.
+- **Χρησιμοποιήστε το τηλέφωνο ή έναν βοηθό ΤΝ.** Και τα δύο μπορούν να προσθέτουν λήψεις.
 
 <a id="install"></a>
 
@@ -58,11 +79,22 @@ curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh
 
 ## Δυνατότητες
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/main-el-dark.webp">
+  <img src="images/main-el.webp" width="900" alt="Mac Download Manager">
+</picture>
+
+</div>
+
+- **Γρήγορο.** Χωρίζει τα μεγάλα αρχεία σε τμήματα, με έως 32 συνδέσεις ανά αρχείο.
 - **Λήψη:** πολλές διευθύνσεις για ένα αρχείο, ουρές και πρόγραμμα, ομαδικοί και αριθμημένοι σύνδεσμοι, Metalink, BitTorrent και σύνδεσμοι magnet, έλεγχος MD5 και SHA.
 - **Πηγές:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, λήψη ιστότοπων και πρόσθετα.
 - **Βίντεο και ήχος:** εγγραφή ζωντανών HLS, αποσπάσματα, υπότιτλοι, λίστες αναπαραγωγής, M4A και MP3, συμπίεση HEVC, GIF και υπότιτλοι από ομιλία στο Mac σας (macOS 26 ή νεότερο).
 - **Οργάνωση και αυτοματισμός:** κατηγορίες, αυτόματα ονόματα, κανόνες ιστότοπων, αποσυμπίεση, εύρεση διπλότυπων, συνδρομές, όρια ταχύτητας ανά ώρα, συντομεύσεις και αντίγραφο ρυθμίσεων.
 - **Έλεγχος:** τηλέφωνο, γραμμή εντολών, βοηθοί AI (MCP) και script για aria2. Αρχικά είναι όλα απενεργοποιημένα.
+- **Ιδιωτικό.** Χωρίς λογαριασμό, διαφημίσεις ή ανάλυση χρήσης. Η επέκταση δεν διαβάζει cookies.
 
 <a id="limits"></a>
 
@@ -92,4 +124,4 @@ Copyright © 2026 lts. [PolyForm Noncommercial 1.0.0](../../LICENSE)
 
 Κατεβάζετε μόνο περιεχόμενο που σας ανήκει ή που επιτρέπεται να κατεβάσετε. Το λογισμικό παρέχεται ως έχει, χωρίς εγγύηση. Το έργο δεν συνδέεται με την Apple Inc. Τα Mac και macOS είναι εμπορικά σήματα της Apple Inc.
 
-[Όροι χρήσης](../../TERMS.md) · [Πολιτική απορρήτου](../../PRIVACY.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)
+[Όροι χρήσης](../legal/TERMS.el.md) · [Πολιτική απορρήτου](../legal/PRIVACY.el.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)

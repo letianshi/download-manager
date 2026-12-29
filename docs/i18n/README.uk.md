@@ -4,25 +4,46 @@
 
 # Mac Download Manager
 
-Менеджер завантажень для macOS з кількома з’єднаннями на файл.
+**Безкоштовний менеджер завантажень для Mac.**<br>Зберігайте відео із сайтів у потрібній якості та продовжуйте великі завантаження з того місця, де вони перервалися.
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[Установлення Mac Download Manager](#install) · [Можливості](#features) · [Обмеження](#limits) · [Документація](#documentation)
+[Що можна робити](#use) · [Установлення Mac Download Manager](#install) · [Можливості](#features) · [Обмеження](#limits) · [Документація](#documentation)
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · **Українська** · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/main-uk-dark.webp">
-  <img src="images/main-uk.webp" width="900" alt="Mac Download Manager">
-</picture>
+<img src="../images/demo-video-en.gif" width="900" alt="Збережіть відео, яке дивитеся">
+
+<sub>Записано в програмі на прикладі тестового фільму. Саме завантаження пришвидшено.</sub>
 
 </div>
 
-- **Швидкий.** Ділить великі файли на частини й використовує до 32 з’єднань на файл.
-- **Не боїться обривів.** Продовжує після втрати мережі або сну. Якщо посилання застаріло, вкажіть нове й продовжуйте. Перед складанням частин перевіряє, що файл не змінився.
-- **Працює з браузером.** Перехоплює завантаження Chrome і дає вибрати якість відео прямо на сторінці.
-- **Приватний.** Без облікового запису, реклами та збору статистики використання. Розширення не читає cookie.
+<a id="use"></a>
+
+## Що можна робити
+
+### Збережіть відео, яке дивитеся
+
+Увімкніть його, натисніть кнопку на програвачі та виберіть якість.
+
+### Завершуйте великі завантаження, не починаючи спочатку
+
+Зник Wi-Fi або Mac заснув? Програма продовжить сама. Можна й призупинити завантаження, щоб повернутися до нього пізніше. Якщо посилання застаріло, вставте нове й продовжуйте з того самого місця.
+
+<div align="center">
+
+<img src="../images/demo-resume-en.gif" width="900" alt="Завершуйте великі завантаження, не починаючи спочатку">
+
+</div>
+
+### Ще ідеї
+
+- **Збережіть усе зі сторінки.** Програма покаже її зображення, відео та файли, а ви позначите потрібні.
+- **Стежте за подкастом, каналом або плейлистом.** Підпишіться один раз, і нове завантажуватиметься, доки програму відкрито.
+- **Завантажуйте вночі.** Поставте все в чергу та задайте час початку. Наприкінці Mac може вимкнутися.
+- **Залиште лише звук або одну сцену.** Зберігає в M4A чи MP3, вирізає фрагменти та робить субтитри з мовлення.
+- **Вибирайте файли з GitHub, Hugging Face або Google Drive.** Вставте посилання й позначте потрібні.
+- **Користуйтеся телефоном або ШІ-помічником.** Завантаження можна додавати і так, і так.
 
 <a id="install"></a>
 
@@ -58,11 +79,22 @@ curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh
 
 ## Можливості
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/main-uk-dark.webp">
+  <img src="images/main-uk.webp" width="900" alt="Mac Download Manager">
+</picture>
+
+</div>
+
+- **Швидкий.** Ділить великі файли на частини й використовує до 32 з’єднань на файл.
 - **Завантаження:** кілька адрес для одного файлу, черги й розклад, пакетні та нумеровані посилання, Metalink, BitTorrent і magnet-посилання, перевірка MD5 і SHA.
 - **Джерела:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, завантаження сайтів і плагіни.
 - **Відео та звук:** запис трансляцій HLS, фрагменти, субтитри, списки відтворення, M4A і MP3, стиснення HEVC, GIF і субтитри з мовлення просто на Mac (macOS 26 або новіша).
 - **Порядок і автоматизація:** категорії, автоматичні назви, правила для сайтів, розпакування, пошук дублікатів, підписки, обмеження швидкості за годинами, швидкі команди й копія налаштувань.
 - **Керування:** телефон, командний рядок, ШІ-асистенти (MCP) і скрипти aria2. Спочатку все вимкнено.
+- **Приватний.** Без облікового запису, реклами та збору статистики використання. Розширення не читає cookie.
 
 <a id="limits"></a>
 
@@ -92,4 +124,4 @@ Copyright © 2026 lts. [PolyForm Noncommercial 1.0.0](../../LICENSE)
 
 Завантажуйте лише те, що належить вам або що вам дозволено завантажувати. Програма надається як є, без гарантій. Проєкт не пов’язаний з Apple Inc. Mac і macOS — торговельні марки Apple Inc.
 
-[Умови використання](../../TERMS.md) · [Політика конфіденційності](../../PRIVACY.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)
+[Умови використання](../legal/TERMS.uk.md) · [Політика конфіденційності](../legal/PRIVACY.uk.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)

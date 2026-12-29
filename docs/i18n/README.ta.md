@@ -4,25 +4,46 @@
 
 # Mac Download Manager
 
-macOS-க்கான பதிவிறக்க மேலாளர், ஒவ்வொரு கோப்புக்கும் பல இணைப்புகள்.
+**Mac கணினிக்கான இலவசப் பதிவிறக்க மேலாளர்.**<br>இணைய வீடியோக்களை விரும்பிய தரத்தில் சேமியுங்கள்; பெரிய பதிவிறக்கங்களை நின்ற இடத்திலிருந்தே தொடருங்கள்.
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[Mac Download Manager ஐ நிறுவவும்](#install) · [அம்சங்கள்](#features) · [வரம்புகள்](#limits) · [ஆவணங்கள்](#documentation)
+[இதைக் கொண்டு என்ன செய்யலாம்](#use) · [Mac Download Manager ஐ நிறுவவும்](#install) · [அம்சங்கள்](#features) · [வரம்புகள்](#limits) · [ஆவணங்கள்](#documentation)
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · **தமிழ்** · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/main-ta-dark.webp">
-  <img src="images/main-ta.webp" width="900" alt="Mac Download Manager">
-</picture>
+<img src="../images/demo-video-en.gif" width="900" alt="நீங்கள் பார்க்கும் வீடியோவைச் சேமியுங்கள்">
+
+<sub>செயலியில் ஒரு மாதிரித் திரைப்படத்துடன் பதிவு செய்யப்பட்டது. பதிவிறக்கப் பகுதி வேகப்படுத்தப்பட்டுள்ளது.</sub>
 
 </div>
 
-- **வேகமானது.** பெரிய கோப்புகளைப் பகுதிகளாகப் பிரித்து, ஒரு கோப்புக்கு 32 இணைப்புகள் வரை பயன்படுத்துகிறது.
-- **தடங்கலைத் தாங்கும்.** இணைப்பு துண்டித்தாலோ உறக்கத்துக்குப் பின்னோ தொடரும். இணைப்பு முகவரி காலாவதியானால் புதியதைக் கொடுத்துத் தொடரலாம். பகுதிகளைச் சேர்க்கும் முன் கோப்பு மாறவில்லை என்று சரிபார்க்கிறது.
-- **உலாவியுடன் இயங்கும்.** Chrome பதிவிறக்கங்களை ஏற்கிறது; வீடியோ தரத்தைப் பக்கத்திலேயே தேர்ந்தெடுக்கலாம்.
-- **தனியுரிமை.** கணக்கு, விளம்பரம், பயன்பாட்டுப் பகுப்பாய்வு எதுவும் இல்லை. நீட்டிப்பு குக்கீகளைப் படிக்காது.
+<a id="use"></a>
+
+## இதைக் கொண்டு என்ன செய்யலாம்
+
+### நீங்கள் பார்க்கும் வீடியோவைச் சேமியுங்கள்
+
+வீடியோவை இயக்கி, இயக்கியின் மீதுள்ள பொத்தானைக் கிளிக் செய்து, தரத்தைத் தேர்ந்தெடுங்கள்.
+
+### பெரிய பதிவிறக்கங்களை மீண்டும் தொடங்காமல் முடியுங்கள்
+
+Wi-Fi துண்டிக்கப்பட்டதா, அல்லது Mac உறக்கத்திற்குச் சென்றதா? செயலி தானாகவே தொடரும். இடைநிறுத்திவிட்டுப் பிறகும் திரும்பலாம். இணைப்பு காலாவதியாகியிருந்தால், புதியதை ஒட்டி அதே இடத்திலிருந்து தொடருங்கள்.
+
+<div align="center">
+
+<img src="../images/demo-resume-en.gif" width="900" alt="பெரிய பதிவிறக்கங்களை மீண்டும் தொடங்காமல் முடியுங்கள்">
+
+</div>
+
+### மேலும் சில யோசனைகள்
+
+- **ஒரு பக்கத்தில் உள்ள அனைத்தையும் வைத்திருங்கள்.** அதன் படங்கள், வீடியோக்கள், கோப்புகளைப் பட்டியலிடும்; வேண்டியவற்றைத் தேர்ந்தெடுக்கலாம்.
+- **ஒரு பாட்காஸ்ட், சேனல் அல்லது பிளேலிஸ்ட்டைப் பின்தொடருங்கள்.** ஒருமுறை சந்தா பெற்றால், செயலி திறந்திருக்கும்போது புதியவை பதிவிறங்கும்.
+- **இரவில் பதிவிறக்குங்கள்.** எல்லாவற்றையும் வரிசையில் வைத்து, தொடங்கும் நேரத்தை அமையுங்கள். முடிந்ததும் Mac அணைந்துவிடலாம்.
+- **ஒலியை மட்டும் அல்லது ஒரு காட்சியை மட்டும் வைத்திருங்கள்.** M4A அல்லது MP3 ஆகச் சேமிக்கும், துண்டுகளை வெட்டும், பேச்சிலிருந்து வசனங்களை உருவாக்கும்.
+- **GitHub, Hugging Face அல்லது Google Drive இலிருந்து கோப்புகளைத் தேர்ந்தெடுங்கள்.** இணைப்பை ஒட்டி, வேண்டியவற்றைத் தேர்ந்தெடுங்கள்.
+- **தொலைபேசி அல்லது AI உதவியாளரைப் பயன்படுத்துங்கள்.** இரண்டிலிருந்தும் பதிவிறக்கங்களைச் சேர்க்கலாம்.
 
 <a id="install"></a>
 
@@ -58,11 +79,22 @@ Chrome ஐ இணைக்க Mac Download Manager இல் உள்ள பட
 
 ## அம்சங்கள்
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/main-ta-dark.webp">
+  <img src="images/main-ta.webp" width="900" alt="Mac Download Manager">
+</picture>
+
+</div>
+
+- **வேகமானது.** பெரிய கோப்புகளைப் பகுதிகளாகப் பிரித்து, ஒரு கோப்புக்கு 32 இணைப்புகள் வரை பயன்படுத்துகிறது.
 - **பதிவிறக்கம்:** ஒரு கோப்புக்குப் பல முகவரிகள், வரிசைகளும் அட்டவணையும், தொகுப்பு மற்றும் எண்ணிட்ட இணைப்புகள், Metalink, BitTorrent மற்றும் magnet இணைப்புகள், MD5 மற்றும் SHA சரிபார்ப்பு.
 - **மூலங்கள்:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, தளப் பதிவிறக்கி மற்றும் செருகுநிரல்கள்.
 - **வீடியோவும் ஒலியும்:** HLS நேரலைப் பதிவு, துணுக்குகள், வசனங்கள், பாடல் பட்டியல்கள், M4A மற்றும் MP3, HEVC சுருக்கம், GIF, உங்கள் Mac-இல் பேச்சிலிருந்து வசனங்கள் (macOS 26 அல்லது புதியது).
 - **ஒழுங்கும் தானியக்கமும்:** வகைகள், தானியங்கிப் பெயர்கள், தள விதிகள், காப்பகம் திறத்தல், நகல் தேடல், சந்தாக்கள், நேரத்துக்கேற்ற வேக வரம்பு, குறுக்குவழிகள், அமைப்புகளின் காப்புப் பிரதி.
 - **கட்டுப்பாடு:** தொலைபேசி, கட்டளை வரி, AI உதவியாளர்கள் (MCP), aria2 ஸ்கிரிப்டுகள். தொடக்கத்தில் அனைத்தும் அணைந்திருக்கும்.
+- **தனியுரிமை.** கணக்கு, விளம்பரம், பயன்பாட்டுப் பகுப்பாய்வு எதுவும் இல்லை. நீட்டிப்பு குக்கீகளைப் படிக்காது.
 
 <a id="limits"></a>
 
@@ -92,4 +124,4 @@ Copyright © 2026 lts. [PolyForm Noncommercial 1.0.0](../../LICENSE)
 
 உங்களுக்குச் சொந்தமான அல்லது பதிவிறக்க அனுமதி உள்ள உள்ளடக்கத்தை மட்டும் பதிவிறக்கவும். மென்பொருள் உள்ளபடியே, உத்தரவாதமின்றி வழங்கப்படுகிறது. இத்திட்டம் Apple Inc. உடன் தொடர்புடையதல்ல. Mac, macOS ஆகியவை Apple Inc. இன் வணிகக் குறிகள்.
 
-[பயன்பாட்டு விதிமுறைகள்](../../TERMS.md) · [தனியுரிமைக் கொள்கை](../../PRIVACY.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)
+[பயன்பாட்டு விதிமுறைகள்](../legal/TERMS.ta.md) · [தனியுரிமைக் கொள்கை](../legal/PRIVACY.ta.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)

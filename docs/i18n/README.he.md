@@ -4,27 +4,48 @@
 
 # Mac Download Manager
 
-<span dir="rtl">מנהל הורדות ל-macOS עם כמה חיבורים לכל קובץ.</span>
+<span dir="rtl">**מנהל הורדות חינמי ל-Mac.**<br>שמרו סרטונים מהרשת באיכות שתבחרו והמשיכו הורדות גדולות מהמקום שבו נעצרו.</span>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[התקנת Mac Download Manager](#install) · [תכונות](#features) · [מגבלות](#limits) · [תיעוד](#documentation)
+[מה אפשר לעשות איתו](#use) · [התקנת Mac Download Manager](#install) · [תכונות](#features) · [מגבלות](#limits) · [תיעוד](#documentation)
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · **עברית** · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/main-he-dark.webp">
-  <img src="images/main-he.webp" width="900" alt="Mac Download Manager">
-</picture>
+<img src="../images/demo-video-en.gif" width="900" alt="שמרו את הסרטון שאתם צופים בו">
+
+<sub><span dir="rtl">הוקלט ביישום עם סרט לדוגמה. ההורדה עצמה מוצגת בהילוך מהיר.</span></sub>
 
 </div>
 
 <div dir="rtl">
 
-- **מהיר.** מפצל קבצים גדולים למקטעים, עד 32 חיבורים לקובץ.
-- **עמיד בפני ניתוקים.** ממשיך אחרי ניתוק רשת או שינה. אם פג תוקפו של קישור, הזינו קישור חדש והמשיכו. לפני חיבור החלקים נבדק שהקובץ לא השתנה.
-- **עובד עם הדפדפן.** מקבל לידיו הורדות מ-Chrome, ואת איכות הווידאו בוחרים ישירות בדף.
-- **פרטי.** בלי חשבון, בלי פרסומות ובלי ניתוח שימוש. התוסף אינו קורא קובצי Cookie.
+<a id="use"></a>
+
+## מה אפשר לעשות איתו
+
+### שמרו את הסרטון שאתם צופים בו
+
+הפעילו אותו, לחצו על הלחצן שעל הנגן ובחרו איכות.
+
+### השלימו הורדות גדולות בלי להתחיל מחדש
+
+ה-Wi-Fi נותק או שה-Mac נכנס לשינה? היישום ממשיך בעצמו. אפשר גם להשהות ולחזור מאוחר יותר. אם פג תוקפו של קישור, הדביקו קישור חדש והמשיכו מאותה נקודה.
+
+<div align="center">
+
+<img src="../images/demo-resume-en.gif" width="900" alt="השלימו הורדות גדולות בלי להתחיל מחדש">
+
+</div>
+
+### רעיונות נוספים
+
+- **שמרו כל מה שיש בדף.** היישום מציג את התמונות, הסרטונים והקבצים שבדף, ואתם מסמנים את הרצויים.
+- **עקבו אחרי פודקאסט, ערוץ או פלייליסט.** הירשמו פעם אחת, ופרקים חדשים יורדים כל עוד היישום פתוח.
+- **הורידו בלילה.** הכניסו הכול לתור וקבעו שעת התחלה. בסיום ה-Mac יכול להיכבות.
+- **שמרו רק את הקול, או סצנה אחת.** שומר בפורמט M4A או MP3, גוזר קטעים ויוצר כתוביות מדיבור.
+- **בחרו קבצים מ-GitHub, מ-Hugging Face או מ-Google Drive.** הדביקו את הקישור וסמנו את הרצויים.
+- **השתמשו בטלפון או בעוזר בינה מלאכותית.** שניהם יכולים להוסיף הורדות.
 
 <a id="install"></a>
 
@@ -64,11 +85,22 @@ curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh
 
 ## תכונות
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/main-he-dark.webp">
+  <img src="images/main-he.webp" width="900" alt="Mac Download Manager">
+</picture>
+
+</div>
+
+- **מהיר.** מפצל קבצים גדולים למקטעים, עד 32 חיבורים לקובץ.
 - **הורדה:** כמה כתובות לקובץ אחד, תורים ותזמון, קישורים מרובים וממוספרים, Metalink, BitTorrent וקישורי magnet, בדיקת MD5 ו-SHA.
 - **מקורות:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, לכידת אתרים ותוספים.
 - **וידאו ושמע:** הקלטת שידורי HLS חיים, קטעים, כתוביות, פלייליסטים, M4A ו-MP3, דחיסת HEVC, GIF וכתוביות מדיבור ב-Mac שלכם (macOS 26 ואילך).
 - **ארגון ואוטומציה:** קטגוריות, שמות אוטומטיים, כללי אתרים, חילוץ ארכיונים, איתור כפילויות, מינויים, הגבלת מהירות לפי שעה, קיצורים וגיבוי הגדרות.
 - **שליטה:** טלפון, שורת פקודה, עוזרי AI (MCP) וסקריפטים של aria2. בתחילה הכול כבוי.
+- **פרטי.** בלי חשבון, בלי פרסומות ובלי ניתוח שימוש. התוסף אינו קורא קובצי Cookie.
 
 <a id="limits"></a>
 
@@ -98,6 +130,6 @@ Copyright © 2026 lts. [PolyForm Noncommercial 1.0.0](../../LICENSE)
 
 הורידו רק תוכן ששייך לכם או שמותר לכם להוריד. התוכנה ניתנת כמות שהיא, ללא אחריות. הפרויקט אינו קשור ל-Apple Inc. ‏Mac ו-macOS הם סימנים מסחריים של Apple Inc.
 
-[תנאי שימוש](../../TERMS.md) · [מדיניות פרטיות](../../PRIVACY.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)
+[תנאי שימוש](../legal/TERMS.he.md) · [מדיניות פרטיות](../legal/PRIVACY.he.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)
 
 </div>

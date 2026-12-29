@@ -4,27 +4,49 @@
 
 # Mac Download Manager
 
-A multi-t⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠hreaded download manager for macOS.<br>Segmented downloads, reliable resume, browser integration and web video.
+**A free download manager for Mac.**<br>Save web videos in the quality you choose, and pick up big downloads where they stopped.
 
 [![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](LICENSE)
 
-[Install](#install) · [Features](#features) · [Documentation](#documentation) · [FAQ](docs/faq.md)
+[What you can do](#what-you-can-do-with-it) · [Install](#install) · [All features](#all-features) · [Documentation](#documentation) · [FAQ](docs/faq.md)
 
 <sub>**English** · [简体中文](README.zh-CN.md) · [繁體中文](docs/i18n/README.zh-Hant.md) · [Español](docs/i18n/README.es.md) · [Français](docs/i18n/README.fr.md) · [Deutsch](docs/i18n/README.de.md) · [Italiano](docs/i18n/README.it.md) · [Português](docs/i18n/README.pt.md) · [Nederlands](docs/i18n/README.nl.md) · [Svenska](docs/i18n/README.sv.md) · [Polski](docs/i18n/README.pl.md) · [Čeština](docs/i18n/README.cs.md) · [Magyar](docs/i18n/README.hu.md) · [Română](docs/i18n/README.ro.md) · [Ελληνικά](docs/i18n/README.el.md) · [Русский](docs/i18n/README.ru.md) · [Українська](docs/i18n/README.uk.md) · [Türkçe](docs/i18n/README.tr.md) · [العربية](docs/i18n/README.ar.md) · [فارسی](docs/i18n/README.fa.md) · [עברית](docs/i18n/README.he.md) · [اردو](docs/i18n/README.ur.md) · [हिन्दी](docs/i18n/README.hi.md) · [বাংলা](docs/i18n/README.bn.md) · [தமிழ்](docs/i18n/README.ta.md) · [ไทย](docs/i18n/README.th.md) · [Tiếng Việt](docs/i18n/README.vi.md) · [Bahasa Indonesia](docs/i18n/README.id.md) · [Bahasa Melayu](docs/i18n/README.ms.md) · [Filipino](docs/i18n/README.fil.md) · [日本語](docs/i18n/README.ja.md) · [한국어](docs/i18n/README.ko.md)</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/main-en-dark.png">
-  <img src="docs/images/main-en.png" width="900" alt="Main window">
-</picture>
+<img src="docs/images/demo-video-en.gif" width="900" alt="Demo: choosing a video quality on a web page, starting the download in the app and watching it finish">
+
+<sub>Recorded in the app with a sample film. The download itself is sped up.</sub>
 
 </div>
 
-## Why Mac Download Manager
+## What you can do with it
 
-- **Fast.** Splits large files into segments that adjust as the download runs, with up to 32 connections per file.
-- **Hard to interrupt.** Continues after a lost connection or sleep. If a link expires, give it a new one and carry on. The app checks that the file hasn't changed before joining any parts.
-- **Works with your browser.** Takes over downloads from Chrome and lets you pick a video's quality right on the page.
-- **Private.** No account, no ads and no analytics. The browser extension doesn't read cookies.
+### Save the video you're watching
+
+Play it, ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠click the button on the player and choose a quality, as shown above. If a page only offers segments, Mac Download Manager can save the video while it plays.
+
+### Finish big downloads without starting over
+
+Wi-Fi dropped, or the Mac went to sleep? Mac Download Manager continues by itself. You can also pause and come back later. If a link has expired, paste a new one and carry on from the same point.
+
+<div align="center">
+
+<img src="docs/images/demo-resume-en.gif" width="900" alt="Demo: pausing a download at 41 percent and resuming it from the same point">
+
+</div>
+
+### More ideas
+
+| You want to… | What Mac Download Manager does |
+| --- | --- |
+| **Keep everything on a page** | Lists its images, videos and files, so you can tick the ones you want |
+| **Follow a podcast, channel or playlist** | Subscribe once, and new episodes download while the app is open |
+| **Download overnight** | Queue everything and set a start time. The Mac can shut down when it's done |
+| **Keep only the sound, or one scene** | Saves M4A or MP3, cuts clips, and turns speech into subtitles on your Mac |
+| **Pick files from GitHub, Hugging Face or Google Drive** | Paste the link and tick the files you want |
+| **Add a download from your phone** | Open the page your Mac shows on your own network and paste the link |
+| **Let an AI assistant do it** | Connect one through MCP, or use the `mdm` command |
+
+Only down⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠load what you have the right to save.
 
 ## Install
 
@@ -54,36 +76,20 @@ On first launch, follow **Connect a Browser**: turn on Developer mode on Chrome'
 
 Microsoft⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ Edge, Brave, Vivaldi, Opera, Arc and Chromium can use the same extension, but haven't been fully tested. Safari and Firefox aren't supported.
 
-## Features
-
-### See every segment
+## All features
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/progress-en-dark.png">
-  <img src="docs/images/progress-en.png" width="620" alt="Progress window with live segments and connection speeds">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/main-en-dark.png">
+  <img src="docs/images/main-en.png" width="900" alt="Main window">
 </picture>
 
 </div>
 
-Watch each connection, change the speed limit while a download runs, or pause and continue later.
-
-### Save video from the page
-
-<div align="center">
-
-<img src="docs/images/video-en.png" width="760" alt="Quality menu on a web video">
-
-</div>
-
-Play a vi⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠deo and choose a quality from the button on the player. If a page only offers segments, Mac Download Manager can save the video while it plays.
-
-### Everything else
-
 | Area | What you get |
 | --- | --- |
-| **Downloading** | Several addresses for one file · a new address for an expired link · queues and scheduler · batch and numbered links such as `photo[001-100].jpg` · Metalink · BitTorrent and magnet links · MD5 and SHA checksums |
+| **Downloading** | Splits a file into segments, with up to 32 connections · checks that the file hasn't changed before continuing · several addresses for one file · speed limits you can change while downloading · queues and scheduler · batch and numbered links such as `photo[001-100].jpg` · Metalink · BitTorrent and magnet links · MD5 and SHA checksums |
 | **Sources** | Choose files from GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV and SFTP · site grabber · all images and videos on a page · [plug-ins](docs/plugins.md) |
 | **Video and audio** | HLS live recording · clips · subtitles and playlists · M4A and MP3 · HEVC compression · GIF · embedded subtitles, covers and chapters · speech to subtitles on your Mac (macOS 26 or later) |
 | **Organizing** | Categories · naming patterns · site rules for speed, connections and folder · ZIP extraction with saved passwords · duplicate finder · statistics |
@@ -100,7 +106,8 @@ Play a vi⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​�
 
 ## Privacy and security
 
-- The author doesn't collect any of your data. The app connects to the sites you download from and the services you choose to use. See the [privacy policy](PRIVACY.md).
+- No account, no ads and no analytics. The author doesn't collect any of your data, and the browser extension doesn't read cookies.
+- The app connects to the sites you download from and the services you choose to use. See the [privacy policy](PRIVACY.md).
 - Phone, command line and aria2 access are off until you turn them on. They can't delete tasks, read your files or change settings.
 - The daily version check is off by default. It only tells you about a new version, and never installs anything.
 - Every release includes `SHA256SUMS.txt`, and you can [build the app yourself](docs/development.md).
@@ -123,7 +130,7 @@ English, 简体中文, 繁體中文, Español, Français, Deutsch, Italiano, Por
 
 Choose a ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠language the first time you open the app, or later under **View → 🌐 Choose a language…**. The extension follows the browser's language. Chrome has no Urdu, so the extension shows English instead.
 
-The translations haven't been proofread by native speakers. The terms and privacy policy are in English and Chinese only.
+The app, the install guide, the [terms of use](TERMS.md) and the [privacy policy](PRIVACY.md) come in all of these languages. The translations haven't been proofread by native speakers.
 
 </details>
 

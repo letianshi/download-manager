@@ -49,9 +49,12 @@ bash test.sh
 | install.sh | Terminal installer |
 | Installer/ | Background, layout and install guide for the disk image |
 | Locale/ | Translations. Run `python3 Locale/build.py` to rebuild the extension's language files |
+| docs/i18n/, docs/legal/ | README, terms and privacy policy in other languages |
 
 Comments in the source code are in Chinese.
 
 ## Translations
 
 Edit `Locale/<language>.tsv`: the first column is the Chinese source text, the second is the translation. Keep the first column unchanged.
+
+The English terms and privacy policy are `TERMS.md` and `PRIVACY.md`. Translations are in `docs/legal/`, and the app shows the one for its interface language. When you change what they mean, update every language, the date in each file and `legalVersion` in `Source/legal.swift`. The app then asks for agreement again. `Tests/legal.py` checks that they match.

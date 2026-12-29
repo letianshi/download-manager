@@ -4,27 +4,48 @@
 
 # Mac Download Manager
 
-<span dir="rtl">مدیر بارگیری برای macOS با چند اتصال برای هر فایل.</span>
+<span dir="rtl">**مدیر بارگیری رایگان برای Mac.**<br>ویدیوهای وب را با کیفیت دلخواه ذخیره کنید و بارگیری‌های بزرگ را از همان جا که متوقف شده ادامه دهید.</span>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[نصب Mac Download Manager](#install) · [ویژگی‌ها](#features) · [محدودیت‌ها](#limits) · [مستندات](#documentation)
+[چه کارهایی می‌توانید بکنید](#use) · [نصب Mac Download Manager](#install) · [ویژگی‌ها](#features) · [محدودیت‌ها](#limits) · [مستندات](#documentation)
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · **فارسی** · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/main-fa-dark.webp">
-  <img src="images/main-fa.webp" width="900" alt="Mac Download Manager">
-</picture>
+<img src="../images/demo-video-en.gif" width="900" alt="ویدیویی را که می‌بینید ذخیره کنید">
+
+<sub><span dir="rtl">در خود برنامه با فیلمی نمونه ضبط شده است. بخش بارگیری تندتر نمایش داده می‌شود.</span></sub>
 
 </div>
 
 <div dir="rtl">
 
-- **سریع.** فایل‌های بزرگ را به چند بخش تقسیم می‌کند و برای هر فایل تا ۳۲ اتصال به کار می‌برد.
-- **مقاوم در برابر قطعی.** پس از قطع شبکه یا خواب ادامه می‌دهد. اگر پیوندی منقضی شد، پیوند تازه بدهید و ادامه دهید. پیش از پیوستن بخش‌ها بررسی می‌کند که فایل تغییر نکرده باشد.
-- **هماهنگ با مرورگر.** بارگیری‌های Chrome را به دست می‌گیرد و کیفیت ویدیو را در همان صفحه انتخاب می‌کنید.
-- **خصوصی.** بدون حساب، تبلیغ و تحلیل استفاده. افزونه کوکی‌ها را نمی‌خواند.
+<a id="use"></a>
+
+## چه کارهایی می‌توانید بکنید
+
+### ویدیویی را که می‌بینید ذخیره کنید
+
+آن را پخش کنید، روی دکمهٔ پخش‌کننده کلیک کنید و کیفیت را انتخاب کنید.
+
+### بارگیری‌های بزرگ را بدون شروع دوباره تمام کنید
+
+وای‌فای قطع شد یا Mac به خواب رفت؟ برنامه خودش ادامه می‌دهد. می‌توانید مکث کنید و بعداً برگردید. اگر پیوندی منقضی شده، پیوند تازه را بچسبانید و از همان نقطه ادامه دهید.
+
+<div align="center">
+
+<img src="../images/demo-resume-en.gif" width="900" alt="بارگیری‌های بزرگ را بدون شروع دوباره تمام کنید">
+
+</div>
+
+### ایده‌های بیشتر
+
+- **همه چیز یک صفحه را نگه دارید.** تصویرها، ویدیوها و فایل‌های صفحه را فهرست می‌کند تا موارد دلخواه را علامت بزنید.
+- **یک پادکست، کانال یا فهرست پخش را دنبال کنید.** یک بار مشترک شوید تا موارد تازه، تا وقتی برنامه باز است، بارگیری شود.
+- **شب بارگیری کنید.** همه را در صف بگذارید و زمان شروع را تعیین کنید. در پایان، Mac می‌تواند خاموش شود.
+- **فقط صدا یا یک صحنه را نگه دارید.** با قالب M4A یا MP3 ذخیره می‌کند، برش می‌زند و از گفتار زیرنویس می‌سازد.
+- **فایل‌ها را از GitHub، Hugging Face یا Google Drive انتخاب کنید.** پیوند را بچسبانید و موارد دلخواه را علامت بزنید.
+- **از تلفن یا دستیار هوش مصنوعی استفاده کنید.** هر دو می‌توانند بارگیری اضافه کنند.
 
 <a id="install"></a>
 
@@ -47,16 +68,16 @@ curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh
 ### تصویر دیسک
 
 1. [تصویر دیسک (.dmg)](https://github.com/letianshi/mac-download-manager/releases/latest)
-2. Mac Download Manager را به پوشهٔ «**Applications**» بکشید.
-3. Mac Download Manager را از «**Applications**» باز کنید. macOS می‌گوید نمی‌تواند سازنده را تأیید کند. روی «**Done**» کلیک کنید.
-4. «**System Settings**» و سپس «**Privacy & Security**» را باز کنید، پایین بروید تا Mac Download Manager را ببینید و روی «**Open Anyway**» کلیک کنید. فقط یک بار لازم است.
+2. ‏Mac Download Manager را به پوشهٔ «**Applications**» بکشید.
+3. ‏Mac Download Manager را از «**Applications**» باز کنید. macOS می‌گوید نمی‌تواند سازنده را تأیید کند. روی «**Done**» کلیک کنید.
+4. ‏«**System Settings**» و سپس «**Privacy & Security**» را باز کنید، پایین بروید تا Mac Download Manager را ببینید و روی «**Open Anyway**» کلیک کنید. فقط یک بار لازم است.
 5. زبان خود را انتخاب کنید، شرایط را بخوانید و بپذیرید.
 
 ### اتصال مرورگر
 
 برای اتصال Chrome مراحل داخل Mac Download Manager را دنبال کنید:
 
-1. Chrome را باز کنید، chrome://extensions را در نوار نشانی بچسبانید و Return را بزنید.
+1. ‏Chrome را باز کنید، chrome://extensions را در نوار نشانی بچسبانید و Return را بزنید.
 2. «حالت برنامه‌نویس» را در بالای صفحه روشن کنید و روشن نگه دارید.
 3. پوشهٔ Mac Download Manager Extension را از Finder به آن صفحه بکشید.
 
@@ -64,11 +85,22 @@ curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh
 
 ## ویژگی‌ها
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/main-fa-dark.webp">
+  <img src="images/main-fa.webp" width="900" alt="Mac Download Manager">
+</picture>
+
+</div>
+
+- **سریع.** فایل‌های بزرگ را به چند بخش تقسیم می‌کند و برای هر فایل تا ۳۲ اتصال به کار می‌برد.
 - **بارگیری:** چند نشانی برای یک فایل، صف و زمان‌بندی، پیوندهای گروهی و شماره‌دار، Metalink، BitTorrent و پیوندهای magnet، بررسی MD5 و SHA.
 - **منابع:** GitHub، Hugging Face، Internet Archive، Dropbox، Google Drive، pixeldrain، WebDAV، SFTP، گردآوری وب‌سایت و افزونه‌ها.
 - **ویدیو و صدا:** ضبط پخش زندهٔ HLS، برش، زیرنویس، فهرست پخش، M4A و MP3، فشرده‌سازی HEVC، GIF و ساخت زیرنویس از گفتار روی Mac (macOS 26 یا بالاتر).
 - **سامان‌دهی و خودکارسازی:** دسته‌ها، نام‌گذاری خودکار، قواعد وب‌سایت، بازکردن بایگانی، یافتن فایل‌های تکراری، اشتراک‌ها، محدودیت سرعت بر پایهٔ ساعت، میان‌برها و پشتیبان تنظیمات.
 - **کنترل:** تلفن، خط فرمان، دستیارهای هوش مصنوعی (MCP) و اسکریپت‌های aria2. در آغاز همه خاموش‌اند.
+- **خصوصی.** بدون حساب، تبلیغ و تحلیل استفاده. افزونه کوکی‌ها را نمی‌خواند.
 
 <a id="limits"></a>
 
@@ -98,6 +130,6 @@ Copyright © 2026 lts. [PolyForm Noncommercial 1.0.0](../../LICENSE)
 
 تنها محتوایی را بارگیری کنید که از آن شماست یا اجازهٔ بارگیری آن را دارید. نرم‌افزار همان‌گونه که هست و بدون ضمانت ارائه می‌شود. این پروژه وابسته به Apple Inc. نیست. Mac و macOS نشان‌های تجاری Apple Inc. هستند.
 
-[شرایط استفاده](../../TERMS.md) · [سیاست حریم خصوصی](../../PRIVACY.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)
+[شرایط استفاده](../legal/TERMS.fa.md) · [سیاست حریم خصوصی](../legal/PRIVACY.fa.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)
 
 </div>

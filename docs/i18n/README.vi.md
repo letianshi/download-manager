@@ -4,25 +4,46 @@
 
 # Mac Download Manager
 
-Trình quản lý tải xuống cho macOS với nhiều kết nối cho mỗi tệp.
+**Trình quản lý tải xuống miễn phí cho Mac.**<br>Lưu video trên web với chất lượng bạn chọn, và tải tiếp các tệp lớn từ chỗ đang dở.
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[Cài đặt Mac Download Manager](#install) · [Tính năng](#features) · [Giới hạn](#limits) · [Tài liệu](#documentation)
+[Bạn có thể làm gì](#use) · [Cài đặt Mac Download Manager](#install) · [Tính năng](#features) · [Giới hạn](#limits) · [Tài liệu](#documentation)
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · **Tiếng Việt** · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/main-vi-dark.webp">
-  <img src="images/main-vi.webp" width="900" alt="Mac Download Manager">
-</picture>
+<img src="../images/demo-video-en.gif" width="900" alt="Lưu video bạn đang xem">
+
+<sub>Quay trong ứng dụng với một phim mẫu. Riêng phần tải xuống được tua nhanh.</sub>
 
 </div>
 
-- **Nhanh.** Chia tệp lớn thành nhiều đoạn, tối đa 32 kết nối cho mỗi tệp.
-- **Không sợ gián đoạn.** Tự tiếp tục sau khi mất mạng hoặc máy ngủ. Nếu liên kết hết hạn, hãy nhập liên kết mới rồi tải tiếp. Trước khi ghép, ứng dụng kiểm tra rằng tệp không thay đổi.
-- **Làm việc cùng trình duyệt.** Nhận các lượt tải từ Chrome và cho chọn chất lượng video ngay trên trang.
-- **Riêng tư.** Không tài khoản, không quảng cáo, không phân tích sử dụng. Tiện ích không đọc cookie.
+<a id="use"></a>
+
+## Bạn có thể làm gì
+
+### Lưu video bạn đang xem
+
+Phát video, bấm nút trên trình phát rồi chọn chất lượng.
+
+### Tải xong tệp lớn mà không phải bắt đầu lại
+
+Mất Wi-Fi hoặc Mac ngủ? Ứng dụng tự tải tiếp. Bạn cũng có thể tạm dừng rồi quay lại sau. Nếu liên kết hết hạn, dán liên kết mới và tải tiếp từ đúng chỗ đó.
+
+<div align="center">
+
+<img src="../images/demo-resume-en.gif" width="900" alt="Tải xong tệp lớn mà không phải bắt đầu lại">
+
+</div>
+
+### Thêm vài gợi ý
+
+- **Giữ lại mọi thứ trên một trang.** Liệt kê hình ảnh, video và tệp để bạn đánh dấu những mục muốn lấy.
+- **Theo dõi podcast, kênh hoặc danh sách phát.** Đăng ký một lần, tập mới sẽ được tải khi ứng dụng đang mở.
+- **Tải vào ban đêm.** Xếp mọi thứ vào hàng đợi và đặt giờ bắt đầu. Tải xong, Mac có thể tự tắt.
+- **Chỉ giữ âm thanh hoặc một cảnh.** Lưu M4A hoặc MP3, cắt đoạn và tạo phụ đề từ giọng nói.
+- **Chọn tệp từ GitHub, Hugging Face hoặc Google Drive.** Dán liên kết và đánh dấu những tệp bạn muốn.
+- **Dùng điện thoại hoặc trợ lý AI.** Cả hai đều có thể thêm mục tải xuống.
 
 <a id="install"></a>
 
@@ -58,11 +79,22 @@ Làm theo các bước trong Mac Download Manager để kết nối Chrome:
 
 ## Tính năng
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/main-vi-dark.webp">
+  <img src="images/main-vi.webp" width="900" alt="Mac Download Manager">
+</picture>
+
+</div>
+
+- **Nhanh.** Chia tệp lớn thành nhiều đoạn, tối đa 32 kết nối cho mỗi tệp.
 - **Tải xuống:** nhiều địa chỉ cho một tệp, hàng đợi và lịch, liên kết hàng loạt và đánh số, Metalink, BitTorrent và liên kết magnet, kiểm tra MD5 và SHA.
 - **Nguồn:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, công cụ lấy trang web và plug-in.
 - **Video và âm thanh:** ghi phát trực tiếp HLS, cắt đoạn, phụ đề, danh sách phát, M4A và MP3, nén HEVC, GIF và tạo phụ đề từ lời nói ngay trên Mac (macOS 26 trở lên).
 - **Sắp xếp và tự động:** danh mục, đặt tên tự động, quy tắc cho trang web, giải nén, tìm tệp trùng, đăng ký theo dõi, giới hạn tốc độ theo giờ, phím tắt và sao lưu cài đặt.
 - **Điều khiển:** điện thoại, dòng lệnh, trợ lý AI (MCP) và tập lệnh aria2. Ban đầu tất cả đều tắt.
+- **Riêng tư.** Không tài khoản, không quảng cáo, không phân tích sử dụng. Tiện ích không đọc cookie.
 
 <a id="limits"></a>
 
@@ -92,4 +124,4 @@ Chỉ miễn phí cho mục đích phi thương mại. Không được bán, thu
 
 Chỉ tải nội dung thuộc về bạn hoặc bạn được phép tải. Phần mềm được cung cấp nguyên trạng, không bảo hành. Dự án không liên kết với Apple Inc. Mac và macOS là nhãn hiệu của Apple Inc.
 
-[Điều khoản sử dụng](../../TERMS.md) · [Chính sách quyền riêng tư](../../PRIVACY.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)
+[Điều khoản sử dụng](../legal/TERMS.vi.md) · [Chính sách quyền riêng tư](../legal/PRIVACY.vi.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)

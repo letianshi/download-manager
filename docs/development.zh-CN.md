@@ -48,7 +48,10 @@ bash test.sh
 | install.sh | 终端安装脚本 |
 | Installer/ | 安装窗口的背景、布局和各种语言的安装说明 |
 | Locale/ | 各语言译文，`python3 Locale/build.py` 重新生成扩展的语言包 |
+| docs/i18n/、docs/legal/ | 其他语言的 README、用户协议和隐私政策 |
 
 ## 翻译
 
 修改 `Locale/语言.tsv`：第一列是中文原文，第二列是译文。第一列不要改。
+
+用户协议和隐私政策的英文正本是 `TERMS.md` 和 `PRIVACY.md`，译文在 `docs/legal/`，应用按界面语言显示。含义有变化时，要同时改各语言的文件、每个文件里的日期和 `Source/legal.swift` 的 `legalVersion`，应用会请用户重新同意。`Tests/legal.py` 会检查它们是否一致。

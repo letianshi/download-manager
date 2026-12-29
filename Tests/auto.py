@@ -70,7 +70,7 @@ with tempfile.TemporaryDirectory(prefix='flux-auto-') as t:
     env=dict(HOME=str(H),CFFIXED_USER_HOME=str(H),PATH='/usr/bin:/bin');app=subprocess.Popen([A/'MacOS/MacDownloadMgr'],env=env,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
     cli=lambda *a:subprocess.run([A/'Resources/mdm',*a],env=env,capture_output=True,text=True,timeout=60)
     def items():
-        try:return {x['id'][-2:]:x for x in json.loads((D/'items.json').read_text())}
+        try:return {x['id']:x for x in json.loads((D/'items.json').read_text())}
         except (ValueError,OSError):return {}
     def wait(f,why,n=400):
         for _ in range(n):
@@ -78,7 +78,7 @@ with tempfile.TemporaryDirectory(prefix='flux-auto-') as t:
             if v:return v
             time.sleep(.1)
         raise AssertionError((why,cli('list','--json').stdout[-3000:],items()))
-    I=lambda n:items().get(f'{n:02d}',{})
+    I=lambda n:items().get(f'00000000-0000-4000-8000-{n:012d}',{})
     live=lambda:json.loads(cli('list','--json').stdout or '[]')
     try:
         C=D/'control.json';wait(lambda:C.exists() and json.loads(C.read_text())['port'],'没有启动')
@@ -90,7 +90,7 @@ with tempfile.TemporaryDirectory(prefix='flux-auto-') as t:
         wait(lambda:(out/'locked/x.txt').exists(),'没有自动解压');assert (out/'locked/x.txt').read_text()=='inside'
         wait(lambda:I(4)['state']!='已完成' and I(4).get('file'),'密码不对应说明',80);assert not (out/'other').exists() and '密码' in I(4)['state'],I(4)
         wait(lambda:(out/'sub/127.0.0.1/127.0.0.1 New show.mp3').exists(),'订阅没有下载');assert not any(p=='/old.mp3' for p,_ in seen);f=json.loads((D/'feeds.json').read_text())[0];assert f['checked'] and set(f['seen'])=={'n','old'}
-        n=cli('add',U+'two.bin').stdout.strip();same=out/'sub/127.0.0.1/127.0.0.1 two.bin';wait(lambda:same.exists(),'自动命名');wait(lambda:items()[n[-2:]]['state']=='已完成 · 内容与已有文件相同','没有提示内容重复',60)
+        n=cli('add',U+'two.bin').stdout.strip();same=out/'sub/127.0.0.1/127.0.0.1 two.bin';wait(lambda:same.exists(),'自动命名');wait(lambda:items().get(n,{}).get('state')=='已完成 · 内容与已有文件相同','没有提示内容重复',60)
         s=json.loads((D/'stats.json').read_text())['days'];assert sum(v['127.0.0.1'][1] for v in s.values())>=6 and (D/'stats.json').stat().st_size<500
         if port_free:
             key=wait(lambda:json.loads(C.read_text()).get('aria'),'没有密钥');assert C.stat().st_mode&0o777==0o600

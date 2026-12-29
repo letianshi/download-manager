@@ -4,25 +4,46 @@
 
 # Mac Download Manager
 
-1つのファイルを複数の接続でダウンロードする、macOS用ダウンロードマネージャ。
+**Mac 用の無料ダウンロードマネージャ。**<br>Web の動画を好きな画質で保存でき、大きなダウンロードも止まったところから続けられます。
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[Mac Download Manager をインストール](#install) · [機能](#features) · [制限](#limits) · [ドキュメント](#documentation)
+[できること](#use) · [Mac Download Manager をインストール](#install) · [機能](#features) · [制限](#limits) · [ドキュメント](#documentation)
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · **日本語** · [한국어](README.ko.md)</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/main-ja-dark.webp">
-  <img src="images/main-ja.webp" width="900" alt="Mac Download Manager">
-</picture>
+<img src="../images/demo-video-en.gif" width="900" alt="見ている動画を保存する">
+
+<sub>サンプル映像を使ってアプリで実際に録画しました。ダウンロード中は早送りしています。</sub>
 
 </div>
 
-- **速い。** 大きなファイルを分割し、1ファイルあたり最大32接続でダウンロードします。
-- **中断に強い。** 通信が切れたりスリープしたりしても続きから再開します。リンクの期限が切れたら、新しいリンクを指定すれば続けられます。結合する前に、ファイルが変わっていないか確認します。
-- **ブラウザと連携。** Chromeのダウンロードを引き継ぎ、動画の画質はページ上で選べます。
-- **プライバシーを尊重。** アカウント登録、広告、利用状況の収集はありません。拡張機能はCookieを読み取りません。
+<a id="use"></a>
+
+## できること
+
+### 見ている動画を保存する
+
+動画を再生し、プレーヤー上のボタンをクリックして画質を選びます。
+
+### 大きなダウンロードを、やり直さずに終わらせる
+
+Wi-Fi が切れたり、Mac がスリープしたりしても、アプリが自動で続けます。一時停止して、あとで再開することもできます。リンクの期限が切れたら、新しいリンクを貼り付ければ同じ位置から続けられます。
+
+<div align="center">
+
+<img src="../images/demo-resume-en.gif" width="900" alt="大きなダウンロードを、やり直さずに終わらせる">
+
+</div>
+
+### ほかの使い方
+
+- **ページにあるものをまとめて残す。** 画像、動画、ファイルが一覧に出るので、ほしいものにチェックを入れます。
+- **ポッドキャスト、チャンネル、再生リストを追う。** 一度購読すれば、アプリを開いている間に新しいものがダウンロードされます。
+- **夜のうちにダウンロードする。** キューに入れて開始時刻を設定します。終わったら Mac をシステム終了することもできます。
+- **音声だけ、または 1 シーンだけ残す。** M4A や MP3 で保存し、クリップを切り出し、音声から字幕を作れます。
+- **GitHub、Hugging Face、Google Drive からファイルを選ぶ。** リンクを貼り付けて、ほしいものにチェックを入れます。
+- **スマートフォンや AI アシスタントを使う。** どちらからもダウンロードを追加できます。
 
 <a id="install"></a>
 
@@ -58,11 +79,22 @@ Mac Download Manager の案内に従って Chrome を接続します。
 
 ## 機能
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/main-ja-dark.webp">
+  <img src="images/main-ja.webp" width="900" alt="Mac Download Manager">
+</picture>
+
+</div>
+
+- **速い。** 大きなファイルを分割し、1ファイルあたり最大32接続でダウンロードします。
 - **ダウンロード：** 複数アドレスからの同時取得、キューとスケジューラ、一括リンクと番号付きリンク、Metalink、BitTorrentとマグネットリンク、MD5とSHAの確認。
 - **入手元：** GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive、pixeldrain、WebDAV、SFTP、サイトの一括取得、プラグイン。
 - **動画と音声：** HLSライブの録画、切り抜き、字幕、再生リスト、M4AとMP3、HEVC圧縮、GIF、Mac上での音声からの字幕作成（macOS 26以降）。
 - **整理と自動化：** カテゴリ、自動命名、サイト別ルール、解凍、重複ファイルの検索、購読、時間帯ごとの速度制限、ショートカット、設定のバックアップ。
 - **操作：** スマートフォン、コマンドライン、AIアシスタント（MCP）、aria2用スクリプト。最初はすべてオフです。
+- **プライバシーを尊重。** アカウント登録、広告、利用状況の収集はありません。拡張機能はCookieを読み取りません。
 
 <a id="limits"></a>
 
@@ -92,4 +124,4 @@ Copyright © 2026 lts. [PolyForm Noncommercial 1.0.0](../../LICENSE)
 
 自分のコンテンツか、ダウンロードを許可されているコンテンツだけをダウンロードしてください。ソフトウェアは現状のまま、無保証で提供されます。このプロジェクトはApple Inc.とは関係ありません。MacとmacOSはApple Inc.の商標です。
 
-[利用規約](../../TERMS.md) · [プライバシーポリシー](../../PRIVACY.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)
+[利用規約](../legal/TERMS.ja.md) · [プライバシーポリシー](../legal/PRIVACY.ja.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)

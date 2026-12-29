@@ -4,25 +4,46 @@
 
 # Mac Download Manager
 
-Download manager para sa macOS na may maraming koneksyon bawat file.
+**Libreng download manager para sa Mac.**<br>I-save ang mga video sa web sa kalidad na gusto mo, at ituloy ang malalaking download kung saan natigil.
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[I-install ang Mac Download Manager](#install) · [Mga feature](#features) · [Mga limitasyon](#limits) · [Dokumentasyon](#documentation)
+[Ang puwede mong gawin](#use) · [I-install ang Mac Download Manager](#install) · [Mga feature](#features) · [Mga limitasyon](#limits) · [Dokumentasyon](#documentation)
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · **Filipino** · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/main-fil-dark.webp">
-  <img src="images/main-fil.webp" width="900" alt="Mac Download Manager">
-</picture>
+<img src="../images/demo-video-en.gif" width="900" alt="I-save ang video na pinapanood mo">
+
+<sub>Ni-record sa app gamit ang halimbawang pelikula. Pinabilis ang mismong pag-download.</sub>
 
 </div>
 
-- **Mabilis.** Hinahati ang malalaking file sa mga segment, hanggang 32 koneksyon bawat file.
-- **Tuloy kahit maputol.** Nagpapatuloy pagkatapos mawala ang koneksyon o matulog ang Mac. Kung nag-expire ang link, magbigay ng bago at magpatuloy. Bago pagsamahin ang mga bahagi, sinusuri kung hindi nagbago ang file.
-- **Gumagana kasama ng browser.** Kinukuha ang mga download ng Chrome at makakapili ka ng kalidad ng video sa mismong page.
-- **Pribado.** Walang account, ad, o pagsusuri ng paggamit. Hindi nagbabasa ng cookies ang extension.
+<a id="use"></a>
+
+## Ang puwede mong gawin
+
+### I-save ang video na pinapanood mo
+
+I-play ito, i-click ang button sa player, at pumili ng kalidad.
+
+### Tapusin ang malalaking download nang hindi nagsisimula ulit
+
+Nawala ang Wi-Fi, o natulog ang Mac? Kusang nagpapatuloy ang app. Puwede mo ring i-pause at balikan mamaya. Kung nag-expire ang link, mag-paste ng bago at magpatuloy mula sa parehong punto.
+
+<div align="center">
+
+<img src="../images/demo-resume-en.gif" width="900" alt="Tapusin ang malalaking download nang hindi nagsisimula ulit">
+
+</div>
+
+### Iba pang ideya
+
+- **Itago ang lahat ng nasa isang pahina.** Inililista nito ang mga larawan, video, at file para ma-tsek mo ang gusto mo.
+- **Sundan ang podcast, channel, o playlist.** Mag-subscribe nang isang beses, at mada-download ang mga bagong episode habang bukas ang app.
+- **Mag-download sa gabi.** Ilagay ang lahat sa pila at magtakda ng oras ng simula. Puwedeng mag-shut down ang Mac kapag tapos na.
+- **Itago ang tunog lang, o isang eksena.** Nagse-save ng M4A o MP3, pumuputol ng mga clip, at gumagawa ng subtitle mula sa pananalita.
+- **Pumili ng file mula sa GitHub, Hugging Face, o Google Drive.** I-paste ang link at i-tsek ang gusto mo.
+- **Gamitin ang telepono o isang AI assistant.** Parehong puwedeng magdagdag ng download.
 
 <a id="install"></a>
 
@@ -58,11 +79,22 @@ Sundin ang mga hakbang sa Mac Download Manager para ikonekta ang Chrome:
 
 ## Mga feature
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/main-fil-dark.webp">
+  <img src="images/main-fil.webp" width="900" alt="Mac Download Manager">
+</picture>
+
+</div>
+
+- **Mabilis.** Hinahati ang malalaking file sa mga segment, hanggang 32 koneksyon bawat file.
 - **Pag-download:** maraming address para sa isang file, mga queue at scheduler, maramihan at may numerong link, Metalink, BitTorrent at mga magnet link, pagsusuri ng MD5 at SHA.
 - **Mga pinagmulan:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, site grabber, at mga plug-in.
 - **Video at audio:** pag-record ng HLS live, mga clip, subtitle, playlist, M4A at MP3, HEVC compression, GIF, at subtitle mula sa pananalita sa iyong Mac (macOS 26 o mas bago).
 - **Pag-aayos at automation:** mga kategorya, awtomatikong pangalan, mga patakaran sa site, pag-extract ng archive, paghahanap ng duplicate, mga subscription, limitasyon ng bilis ayon sa oras, mga shortcut, at backup ng mga setting.
 - **Kontrol:** telepono, command line, mga AI assistant (MCP), at mga script para sa aria2. Naka-off ang lahat sa simula.
+- **Pribado.** Walang account, ad, o pagsusuri ng paggamit. Hindi nagbabasa ng cookies ang extension.
 
 <a id="limits"></a>
 
@@ -92,4 +124,4 @@ Libre para sa hindi pangkomersiyong paggamit lamang. Bawal itong ibenta, singili
 
 Mag-download lamang ng nilalamang pag-aari mo o pinapayagan kang i-download. Ibinibigay ang software nang walang garantiya. Hindi kaugnay ng Apple Inc. ang proyektong ito. Mga trademark ng Apple Inc. ang Mac at macOS.
 
-[Mga Tuntunin ng Paggamit](../../TERMS.md) · [Patakaran sa Privacy](../../PRIVACY.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)
+[Mga Tuntunin ng Paggamit](../legal/TERMS.fil.md) · [Patakaran sa Privacy](../legal/PRIVACY.fil.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)

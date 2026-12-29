@@ -4,25 +4,46 @@
 
 # Mac Download Manager
 
-Un manager de descărcări pentru macOS, cu mai multe conexiuni pe fișier.
+**Un manager de descărcări gratuit pentru Mac.**<br>Salvează videoclipuri de pe web la calitatea dorită și reia descărcările mari de unde au rămas.
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
-[Instalați Mac Download Manager](#install) · [Funcții](#features) · [Limite](#limits) · [Documentație](#documentation)
+[Ce poți face cu el](#use) · [Instalați Mac Download Manager](#install) · [Funcții](#features) · [Limite](#limits) · [Documentație](#documentation)
 
 <sub>[English](../../README.md) · [简体中文](../../README.zh-CN.md) · [繁體中文](README.zh-Hant.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Italiano](README.it.md) · [Português](README.pt.md) · [Nederlands](README.nl.md) · [Svenska](README.sv.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Magyar](README.hu.md) · **Română** · [Ελληνικά](README.el.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [فارسی](README.fa.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [தமிழ்](README.ta.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [日本語](README.ja.md) · [한국어](README.ko.md)</sub>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/main-ro-dark.webp">
-  <img src="images/main-ro.webp" width="900" alt="Mac Download Manager">
-</picture>
+<img src="../images/demo-video-en.gif" width="900" alt="Salvează videoclipul la care te uiți">
+
+<sub>Înregistrat în aplicație cu un film de exemplu. Descărcarea este accelerată.</sub>
 
 </div>
 
-- **Rapid.** Împarte fișierele mari în segmente, cu până la 32 de conexiuni pe fișier.
-- **Rezistent la întreruperi.** Continuă după pierderea conexiunii sau după repaus. Dacă un link expiră, dă unul nou și mergi mai departe. Înainte de a uni părțile verifică dacă fișierul nu s-a schimbat.
-- **Lucrează cu browserul.** Preia descărcările din Chrome și te lasă să alegi calitatea videoclipului direct în pagină.
-- **Privat.** Fără cont, fără reclame și fără analiza utilizării. Extensia nu citește cookie-urile.
+<a id="use"></a>
+
+## Ce poți face cu el
+
+### Salvează videoclipul la care te uiți
+
+Pornește-l, fă clic pe butonul de pe player și alege calitatea.
+
+### Termină descărcările mari fără să o iei de la capăt
+
+A căzut Wi-Fi-ul sau Mac-ul a intrat în repaus? Aplicația continuă singură. Poți și să pui pauză și să revii mai târziu. Dacă un link a expirat, lipește unul nou și continuă din același punct.
+
+<div align="center">
+
+<img src="../images/demo-resume-en.gif" width="900" alt="Termină descărcările mari fără să o iei de la capăt">
+
+</div>
+
+### Alte idei
+
+- **Păstrează tot ce este pe o pagină.** Îi listează imaginile, videoclipurile și fișierele, iar tu bifezi ce vrei.
+- **Urmărește un podcast, un canal sau o listă de redare.** Abonează-te o dată, iar noutățile se descarcă cât timp aplicația este deschisă.
+- **Descarcă peste noapte.** Pune totul în coadă și alege o oră de început. La final, Mac-ul se poate închide.
+- **Păstrează doar sunetul sau o scenă.** Salvează M4A sau MP3, decupează fragmente și face subtitrări din vorbire.
+- **Alege fișiere de pe GitHub, Hugging Face sau Google Drive.** Lipește linkul și bifează ce vrei.
+- **Folosește telefonul sau un asistent AI.** Amândoi pot adăuga descărcări.
 
 <a id="install"></a>
 
@@ -58,11 +79,22 @@ Urmați pașii din Mac Download Manager pentru a conecta Chrome:
 
 ## Funcții
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/main-ro-dark.webp">
+  <img src="images/main-ro.webp" width="900" alt="Mac Download Manager">
+</picture>
+
+</div>
+
+- **Rapid.** Împarte fișierele mari în segmente, cu până la 32 de conexiuni pe fișier.
 - **Descărcare:** mai multe adrese pentru un fișier, cozi și planificator, linkuri multiple și numerotate, Metalink, BitTorrent și linkuri magnet, sume MD5 și SHA.
 - **Surse:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, captură de site-uri și pluginuri.
 - **Video și sunet:** înregistrare HLS în direct, fragmente, subtitrări, liste de redare, M4A și MP3, compresie HEVC, GIF și subtitrări din vorbire pe Mac (macOS 26 sau mai nou).
 - **Organizare și automatizare:** categorii, nume automate, reguli pe site, extragerea arhivelor, căutarea duplicatelor, abonamente, limite de viteză pe ore, scurtături și copie a setărilor.
 - **Control:** telefon, linie de comandă, asistenți AI (MCP) și scripturi aria2. La început totul este dezactivat.
+- **Privat.** Fără cont, fără reclame și fără analiza utilizării. Extensia nu citește cookie-urile.
 
 <a id="limits"></a>
 
@@ -92,4 +124,4 @@ Gratuit doar pentru uz necomercial. Nu este permis să o vinzi, să ceri bani pe
 
 Descarcă doar conținut care îți aparține sau pe care ai voie să îl descarci. Software-ul este oferit ca atare, fără garanție. Proiectul nu este afiliat cu Apple Inc. Mac și macOS sunt mărci comerciale ale Apple Inc.
 
-[Termeni de utilizare](../../TERMS.md) · [Politica de confidențialitate](../../PRIVACY.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)
+[Termeni de utilizare](../legal/TERMS.ro.md) · [Politica de confidențialitate](../legal/PRIVACY.ro.md) · [THIRD_PARTY.md](../../THIRD_PARTY.md)

@@ -2,7 +2,7 @@
 """BT 下载：种子和磁力链接的解析（含损坏和恶意内容），用本地追踪服务器和做种端走完选文件、暂停、续传、收尾。不连接外部网络。"""
 import base64,hashlib,http.server,json,os,plistlib,random,re,socket,subprocess,tempfile,threading,time,urllib.parse,uuid
 from pathlib import Path
-G=Path(__file__).resolve().parents[1];A=Path(os.environ.get('FLUX_TEST_APP') or G/'MacDownloadManager.app').resolve()/'Contents';ARIA=A/'MacOS/aria2c'
+G=Path(__file__).resolve().parents[1];A=Path(os.environ.get('FLUX_TEST_APP') or G/'DownloadManager.app').resolve()/'Contents';ARIA=A/'MacOS/aria2c'
 def enc(x):
     if isinstance(x,int):return b'i%de'%x
     if isinstance(x,str):x=x.encode()
@@ -39,7 +39,7 @@ with tempfile.TemporaryDirectory(prefix='flux-bt-') as d:
     day=re.search(r'legalVersion="([\d-]+)"',(G/'Source/legal.swift').read_text())[1];(R/'state.plist').write_bytes(plistlib.dumps(dict(agreedTerms=day)));(R/'settings.json').write_text(json.dumps(dict(adaptive=True,sound=False,completed=False,clip=False,compact=False,autoClassify=True,retries=1,timeout=10,fragments=4,proxy='',exceptions='',skipped='',directory=str(out),extensions='zip',progressView='不显示',btSeed=1.0,btUpload=5000)))
     row=dict(id=I,url='magnet:?xt=urn:btih:'+HASH,name='x',count=1,done=0,total=len(files[1][1])+len(files[2][1]),speed=0,state='等待中',folder=out.as_uri()+'/',torrent=True,select=[2,3],queued=False)
     (R/'items.json').write_text(json.dumps([row]))
-    def start():return subprocess.Popen([A/'MacOS/MacDownloadMgr'],env=dict(HOME=str(h),CFFIXED_USER_HOME=str(h),PATH='/usr/bin:/bin'),stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+    def start():return subprocess.Popen([A/'MacOS/DownloadManager'],env=dict(HOME=str(h),CFFIXED_USER_HOME=str(h),PATH='/usr/bin:/bin'),stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
     def got():
         try:return json.loads((R/'items.json').read_text())[0]
         except (ValueError,OSError):return {}
@@ -53,8 +53,8 @@ with tempfile.TemporaryDirectory(prefix='flux-bt-') as d:
     p=start()
     try:
         wait(lambda:held()>3<<20,'没有开始下载')
-        # 直接结束 Mac Download Manager，aria2 应自己停下并留下断点
-        p.kill();p.wait();wait(lambda:not mine(),'Mac Download Manager 结束后 aria2 还在运行',100);assert list((R/I/'bt').glob('*.aria2')) and held()>3<<20
+        # 直接结束 Download Manager，aria2 应自己停下并留下断点
+        p.kill();p.wait();wait(lambda:not mine(),'Download Manager 结束后 aria2 还在运行',100);assert list((R/I/'bt').glob('*.aria2')) and held()>3<<20
         x=got();x['state']='等待中';(R/'items.json').write_text(json.dumps([x]));p=start();wait(lambda:got().get('file'),'没有下载完成')
         # 完成后继续做种：原来的做种端退出，另一个下载端仍能取得完整文件；用户改动自己的文件不影响做种
         wait(lambda:got()['state']=='已完成 · 正在做种','没有做种');assert not got().get('active');s.terminate();s.wait();(out/'Pack 包/c.txt').write_bytes(b'mine')
@@ -66,7 +66,7 @@ with tempfile.TemporaryDirectory(prefix='flux-bt-') as d:
         s.terminate();s.wait()
     f=out/'Pack 包';assert urllib.parse.unquote(got()['file']).rstrip('/').endswith(str(f)) and got()['name']=='Pack 包' and got()['state']=='已完成'
     assert sorted(str(q.relative_to(f)) for q in f.rglob('*') if q.is_file())==sorted(['子目录/b.bin','c.txt']) and all((f/n).read_bytes()==b for n,b in files[1:])
-    assert b'Mac Download Manager' in subprocess.run(['xattr','-p','com.apple.quarantine',f/'c.txt'],capture_output=True).stdout and not (R/I).exists() and not (R/'dht.dat').exists()
+    assert b'Download Manager' in subprocess.run(['xattr','-p','com.apple.quarantine',f/'c.txt'],capture_output=True).stdout and not (R/I).exists() and not (R/'dht.dat').exists()
     assert build.wait()==0
     ok=enc({'announce':TR,'announce-list':[[TR,'udp://t.example.org:80'],['file:///etc/x']],'info':info('n',[('a',b'1'*10),('.pad/6',b'0'*6)])})
     pad=info('n',[('a',b'1'*10),('.pad/6',b'0'*6)]);pad['files'][1]['attr']='p';one={'name':'../e\u202evil:1','length':5,'piece length':16384,'pieces':b'x'*20}

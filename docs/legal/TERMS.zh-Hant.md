@@ -1,8 +1,8 @@
-# 使用者條款 · Mac Download Manager
+# 使用者條款 · Download Manager
 
 <!--nav-->
 
-[隱私政策](PRIVACY.zh-Hant.md) · [Mac Download Manager](../i18n/README.zh-Hant.md)
+[隱私政策](PRIVACY.zh-Hant.md) · [Download Manager](../i18n/README.zh-Hant.md)
 
 <sub>[English](../../TERMS.md) · [简体中文](TERMS.zh-Hans.md) · **繁體中文** · [Español](TERMS.es.md) · [Français](TERMS.fr.md) · [Deutsch](TERMS.de.md) · [Italiano](TERMS.it.md) · [Português](TERMS.pt.md) · [Nederlands](TERMS.nl.md) · [Svenska](TERMS.sv.md) · [Polski](TERMS.pl.md) · [Čeština](TERMS.cs.md) · [Magyar](TERMS.hu.md) · [Română](TERMS.ro.md) · [Ελληνικά](TERMS.el.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [Türkçe](TERMS.tr.md) · [العربية](TERMS.ar.md) · [فارسی](TERMS.fa.md) · [עברית](TERMS.he.md) · [اردو](TERMS.ur.md) · [हिन्दी](TERMS.hi.md) · [বাংলা](TERMS.bn.md) · [தமிழ்](TERMS.ta.md) · [ไทย](TERMS.th.md) · [Tiếng Việt](TERMS.vi.md) · [Bahasa Indonesia](TERMS.id.md) · [Bahasa Melayu](TERMS.ms.md) · [Filipino](TERMS.fil.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md)</sub>
 
@@ -21,7 +21,7 @@
 
 ## 1. 關於本條款
 
-本條款由你與 Mac Download Manager 的作者（以下稱「作者」）訂立，適用於應用程式及其瀏覽器擴充功能（以下合稱「本 App」）。勾選同意並繼續，表示你接受本條款。如果不同意，請不要使用，並刪除本 App。**粗體內容限制你的使用方式或作者的責任，請特別留意。**
+本條款由你與 Download Manager 的作者（以下稱「作者」）訂立，適用於應用程式及其瀏覽器擴充功能（以下合稱「本 App」）。勾選同意並繼續，表示你接受本條款。如果不同意，請不要使用，並刪除本 App。**粗體內容限制你的使用方式或作者的責任，請特別留意。**
 
 - 「內容」是指你用本 App 下載、錄製、轉換或上傳的一切，例如檔案、影片、聲音、圖片和文字。
 - 「網站」是指因為你的操作或設定而被本 App 連線的任何網站、伺服器、線上服務或其他電腦。

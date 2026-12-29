@@ -1,8 +1,8 @@
-# 用户协议 · Mac Download Manager
+# 用户协议 · Download Manager
 
 <!--nav-->
 
-[隐私政策](PRIVACY.zh-Hans.md) · [Mac Download Manager](../../README.zh-CN.md)
+[隐私政策](PRIVACY.zh-Hans.md) · [Download Manager](../../README.zh-CN.md)
 
 <sub>[English](../../TERMS.md) · **简体中文** · [繁體中文](TERMS.zh-Hant.md) · [Español](TERMS.es.md) · [Français](TERMS.fr.md) · [Deutsch](TERMS.de.md) · [Italiano](TERMS.it.md) · [Português](TERMS.pt.md) · [Nederlands](TERMS.nl.md) · [Svenska](TERMS.sv.md) · [Polski](TERMS.pl.md) · [Čeština](TERMS.cs.md) · [Magyar](TERMS.hu.md) · [Română](TERMS.ro.md) · [Ελληνικά](TERMS.el.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [Türkçe](TERMS.tr.md) · [العربية](TERMS.ar.md) · [فارسی](TERMS.fa.md) · [עברית](TERMS.he.md) · [اردو](TERMS.ur.md) · [हिन्दी](TERMS.hi.md) · [বাংলা](TERMS.bn.md) · [தமிழ்](TERMS.ta.md) · [ไทย](TERMS.th.md) · [Tiếng Việt](TERMS.vi.md) · [Bahasa Indonesia](TERMS.id.md) · [Bahasa Melayu](TERMS.ms.md) · [Filipino](TERMS.fil.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md)</sub>
 
@@ -21,7 +21,7 @@
 
 ## 1. 关于本协议
 
-本协议由你与 Mac Download Manager 的作者（以下称“作者”）订立，适用于应用和它的浏览器扩展（以下合称“本应用”）。勾选同意并继续，表示你接受本协议。如果不同意，请不要使用，并删除本应用。**加粗的内容限制你的使用方式或作者的责任，请重点阅读。**
+本协议由你与 Download Manager 的作者（以下称“作者”）订立，适用于应用和它的浏览器扩展（以下合称“本应用”）。勾选同意并继续，表示你接受本协议。如果不同意，请不要使用，并删除本应用。**加粗的内容限制你的使用方式或作者的责任，请重点阅读。**
 
 - “内容”指你用本应用下载、录制、转换或上传的一切，例如文件、视频、声音、图片和文字。
 - “网站”指因为你的操作或设置而被本应用连接的任何网站、服务器、在线服务或其他电脑。

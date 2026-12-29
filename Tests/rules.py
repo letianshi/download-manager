@@ -3,7 +3,7 @@
 """自动命名、订阅、重试、统计、字幕分行，以及读取订阅和带密码的压缩包。编译 Source/rules.swift 单独运行，只用本机服务器。"""
 import http.server,json,os,subprocess,tempfile,threading
 from pathlib import Path
-G=Path(__file__).resolve().parents[1];R=G/'MacDownloadManager.app/Contents/Resources';PY=R/'python/bin/python3'
+G=Path(__file__).resolve().parents[1];R=G/'DownloadManager.app/Contents/Resources';PY=R/'python/bin/python3'
 MAIN='''import Foundation
 func check(_ ok:Bool,_ why:String){if !ok{print("FAIL",why);exit(1)}}
 var utc=DateComponents();utc.year=2026;utc.month=3;utc.day=9;utc.hour=12;let day=Calendar.current.date(from:utc)!

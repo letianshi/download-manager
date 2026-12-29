@@ -3,31 +3,31 @@
 "message": "hi"
 },
 "name": {
-"message": "Mac Download Manager · डाउनलोड और वीडियो"
+"message": "Download Manager · डाउनलोड और वीडियो"
 },
 "description": {
-"message": "सामान्य फ़ाइलों के डाउनलोड लेता है, मौजूदा पेज के वीडियो खोजता है और उन्हें आपके Mac के Mac Download Manager ऐप में भेजता है।"
+"message": "सामान्य फ़ाइलों के डाउनलोड लेता है, मौजूदा पेज के वीडियो खोजता है और उन्हें आपके Mac के Download Manager ऐप में भेजता है।"
 },
 "force": {
-"message": "अगला डाउनलोड Mac Download Manager को भेजें (15 सेकंड)"
+"message": "अगला डाउनलोड Download Manager को भेजें (15 सेकंड)"
 },
 "bypass": {
 "message": "अगला डाउनलोड Chrome को करने दें (15 सेकंड)"
 },
 "menuLink": {
-"message": "Mac Download Manager से डाउनलोड करें"
+"message": "Download Manager से डाउनलोड करें"
 },
 "menuSingle": {
-"message": "Mac Download Manager से एक ही अनुरोध में डाउनलोड करें (एक बार वाले लिंक)"
+"message": "Download Manager से एक ही अनुरोध में डाउनलोड करें (एक बार वाले लिंक)"
 },
 "menuSelected": {
-"message": "चुने गए लिंक Mac Download Manager से डाउनलोड करें"
+"message": "चुने गए लिंक Download Manager से डाउनलोड करें"
 },
 "menuAll": {
-"message": "सभी लिंक Mac Download Manager से डाउनलोड करें"
+"message": "सभी लिंक Download Manager से डाउनलोड करें"
 },
 "menuMedia": {
-"message": "इस पेज की तस्वीरें और वीडियो Mac Download Manager से डाउनलोड करें"
+"message": "इस पेज की तस्वीरें और वीडियो Download Manager से डाउनलोड करें"
 },
 "s0": {
 "message": "डाउनलोड"
@@ -189,7 +189,7 @@
 "message": "सहेजा गया"
 },
 "s53": {
-"message": "Mac Download Manager से कनेक्टेड · Chrome से डाउनलोड करने के लिए Option दबाकर लिंक पर क्लिक करें"
+"message": "Download Manager से कनेक्टेड · Chrome से डाउनलोड करने के लिए Option दबाकर लिंक पर क्लिक करें"
 },
 "s54": {
 "message": "इस साइट पर वीडियो पैनल फिर दिखाएँ"
@@ -201,7 +201,7 @@
 "message": "पेज से उपलब्ध"
 },
 "s57": {
-"message": "Mac Download Manager को भेजा गया"
+"message": "Download Manager को भेजा गया"
 },
 "s58": {
 "message": "लिंक बदल गया या भेजना विफल रहा। यह पैनल फिर खोलें।"
@@ -213,7 +213,7 @@
 "message": "अलग डाउनलोड"
 },
 "s61": {
-"message": "चलाना ज़रूरी नहीं। Mac Download Manager को डाउनलोड मिलने के बाद पेज बंद कर सकते हैं।"
+"message": "चलाना ज़रूरी नहीं। Download Manager को डाउनलोड मिलने के बाद पेज बंद कर सकते हैं।"
 },
 "s62": {
 "message": "वीडियो पेज रीलोड करके फिर कोशिश करें।"
@@ -231,7 +231,7 @@
 "message": "सबसे अच्छी क्वालिटी"
 },
 "s67": {
-"message": "Mac Download Manager को भेजें"
+"message": "Download Manager को भेजें"
 },
 "s68": {
 "message": "भेजा गया"
@@ -297,7 +297,7 @@
 "message": "यह पेज समर्थित नहीं है।"
 },
 "s89": {
-"message": "यह वीडियो कॉपी से सुरक्षित है। Mac Download Manager इसे डाउनलोड नहीं करता।"
+"message": "यह वीडियो कॉपी से सुरक्षित है। Download Manager इसे डाउनलोड नहीं करता।"
 },
 "s90": {
 "message": "क्वालिटी जाँचने में समय समाप्त हुआ। बाद में फिर कोशिश करें।"
@@ -321,7 +321,7 @@
 "message": "अवधि {}"
 },
 "s97": {
-"message": "Mac Download Manager: यह वीडियो डाउनलोड करें"
+"message": "Download Manager: यह वीडियो डाउनलोड करें"
 },
 "s98": {
 "message": "यह वीडियो डाउनलोड करें"
@@ -330,10 +330,10 @@
 "message": "पैनल छिपाएँ"
 },
 "s100": {
-"message": "Mac Download Manager को भेजा गया"
+"message": "Download Manager को भेजा गया"
 },
 "s101": {
-"message": "भेजना विफल रहा। Mac Download Manager जाँचें।"
+"message": "भेजना विफल रहा। Download Manager जाँचें।"
 },
 "s102": {
 "message": "शुरू नहीं हो सका। फिर कोशिश करें।"
@@ -372,7 +372,7 @@
 "message": "जो चल रहा है वह इस पेज का मुख्य वीडियो नहीं है। शायद विज्ञापन चल रहा है।"
 },
 "s114": {
-"message": "Mac Download Manager को पूरी फ़ाइल या क्वालिटी सूची नहीं मिली।"
+"message": "Download Manager को पूरी फ़ाइल या क्वालिटी सूची नहीं मिली।"
 },
 "s115": {
 "message": "क्वालिटी फिर जाँचें"
@@ -399,7 +399,7 @@
 "message": "सहेजा गया {}"
 },
 "s123": {
-"message": "{} से {} तक बाक़ी है। Mac Download Manager इस हिस्से पर अपने आप लौटेगा।"
+"message": "{} से {} तक बाक़ी है। Download Manager इस हिस्से पर अपने आप लौटेगा।"
 },
 "s124": {
 "message": "वीडियो लिया जा रहा है। पेज बंद या रीलोड न करें।"
@@ -441,7 +441,7 @@
 "message": "इस साइट पर कभी न दिखाएँ"
 },
 "s137": {
-"message": "चुने गए लिंक Mac Download Manager से डाउनलोड करें ({})"
+"message": "चुने गए लिंक Download Manager से डाउनलोड करें ({})"
 },
 "s138": {
 "message": "वीडियो कॉपी से सुरक्षित है। रोका गया, कुछ नहीं सहेजा गया।"
@@ -459,22 +459,22 @@
 "message": "सहेजना विफल रहा। फिर कोशिश करें।"
 },
 "s143": {
-"message": "Mac Download Manager को भेजा जा रहा है"
+"message": "Download Manager को भेजा जा रहा है"
 },
 "s144": {
-"message": "भेजा गया। Mac Download Manager में डाउनलोड की पुष्टि करें।"
+"message": "भेजा गया। Download Manager में डाउनलोड की पुष्टि करें।"
 },
 "s145": {
 "message": "हिस्सों में लेना विफल रहा। एक साथ फिर कोशिश हो रही है।"
 },
 "s146": {
-"message": "Mac Download Manager ऐप नहीं मिला। उसे फिर इंस्टॉल करें।"
+"message": "Download Manager ऐप नहीं मिला। उसे फिर इंस्टॉल करें।"
 },
 "s147": {
-"message": "Mac Download Manager से कनेक्ट नहीं है। Mac Download Manager ऐप एक बार खोलें।"
+"message": "Download Manager से कनेक्ट नहीं है। Download Manager ऐप एक बार खोलें।"
 },
 "s148": {
-"message": "Mac Download Manager से कनेक्ट नहीं है। Mac Download Manager ऐप एक बार खोलें।"
+"message": "Download Manager से कनेक्ट नहीं है। Download Manager ऐप एक बार खोलें।"
 },
 "s149": {
 "message": "तेज़, हिस्सों में"
@@ -486,7 +486,7 @@
 "message": "बदलने के लिए क्लिक करें"
 },
 "s152": {
-"message": "नीचे बाईं ओर छोटे प्लेयर में लिया जाता है। पूरा होने पर Mac Download Manager में पुष्टि करें।"
+"message": "नीचे बाईं ओर छोटे प्लेयर में लिया जाता है। पूरा होने पर Download Manager में पुष्टि करें।"
 },
 "s153": {
 "message": "YouTube साइन इन माँग रहा है, इसलिए अलग डाउनलोड उपलब्ध नहीं है। ऊपर “चलते समय सहेजें” इस्तेमाल करें।"
@@ -507,10 +507,10 @@
 "message": "विज्ञापन ख़त्म होने की प्रतीक्षा"
 },
 "s159": {
-"message": "Mac Download Manager से कनेक्शन टूट गया। डाउनलोड सूची देखकर फिर कोशिश करें।"
+"message": "Download Manager से कनेक्शन टूट गया। डाउनलोड सूची देखकर फिर कोशिश करें।"
 },
 "s160": {
-"message": "ट्रांसफ़र पूरा हुआ। नतीजा Mac Download Manager में देखें।"
+"message": "ट्रांसफ़र पूरा हुआ। नतीजा Download Manager में देखें।"
 },
 "s161": {
 "message": "कॉपी करें"

@@ -2,13 +2,13 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Mac Download Manager
+# Download Manager
 
 **Mac için ücretsiz bir indirme yöneticisi.**<br>Web videolarını seçtiğiniz kalitede kaydedin, büyük indirmeleri kaldıkları yerden sürdürün.
 
-<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="../images/buttons/download-tr.webp" height="60" alt="Mac için indir"></a>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-tr.webp" height="60" alt="Mac için indir"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -32,7 +32,7 @@
 </tr>
 </table>
 
-[Neler yapabilirsiniz](#use) · [Mac Download Manager’ı yükleyin](#install) · [Özellikler](#features) · [Sınırlar](#limits) · [Sık sorulan sorular](#faq) · [Belgeler](#documentation)
+[Neler yapabilirsiniz](#use) · [Download Manager’ı yükleyin](#install) · [Özellikler](#features) · [Sınırlar](#limits) · [Sık sorulan sorular](#faq) · [Belgeler](#documentation)
 
 </div>
 
@@ -84,33 +84,33 @@ Wi-Fi koptu veya Mac uykuya mı geçti? Uygulama kendiliğinden devam eder. Dura
 
 <a id="install"></a>
 
-## Mac Download Manager’ı yükleyin
+## Download Manager’ı yükleyin
 
 Apple çipli bir Mac (M1 veya sonrası) ve macOS 14 veya sonrası gerekir.
 
 ### Terminal
 
 ```bash
-curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh | bash
+curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | bash
 ```
 
 Betik en yeni sürümü indirir, SHA-256 değerini denetler ve kurar. Güncellemek için uygulamadan çıkıp aynı satırı yeniden çalıştırın. Bu yöntem genellikle macOS’in indirilen uygulamalara yaptığı denetimi atlar, bu yüzden önce [install.sh](../../install.sh) dosyasını okuyabilirsiniz.
 
 ### Disk görüntüsü
 
-1. [Disk görüntüsü (.dmg)](https://github.com/letianshi/mac-download-manager/releases/latest)
-2. Mac Download Manager’ı “**Uygulamalar**” klasörüne sürükleyin.
-3. Mac Download Manager’ı “**Uygulamalar**” klasöründen açın. macOS geliştiricinin doğrulanamadığını bildirir. “**Bitti**” düğmesine tıklayın.
-4. “**Sistem Ayarları**” → “**Gizlilik ve Güvenlik**” bölümünü açın, aşağı kaydırıp Mac Download Manager’ı bulun ve “**Yine de Aç**” düğmesine tıklayın. Bunu yalnızca bir kez yaparsınız.
+1. [Disk görüntüsü (.dmg)](https://github.com/letianshi/download-manager/releases/latest)
+2. Download Manager’ı “**Uygulamalar**” klasörüne sürükleyin.
+3. Download Manager’ı “**Uygulamalar**” klasöründen açın. macOS geliştiricinin doğrulanamadığını bildirir. “**Bitti**” düğmesine tıklayın.
+4. “**Sistem Ayarları**” → “**Gizlilik ve Güvenlik**” bölümünü açın, aşağı kaydırıp Download Manager’ı bulun ve “**Yine de Aç**” düğmesine tıklayın. Bunu yalnızca bir kez yaparsınız.
 5. Dilinizi seçin, koşulları okuyup kabul edin.
 
 ### Tarayıcı bağla
 
-Chrome’u bağlamak için Mac Download Manager’daki adımları izleyin:
+Chrome’u bağlamak için Download Manager’daki adımları izleyin:
 
 1. Chrome’u açın, adres çubuğuna chrome://extensions yapıştırın ve Return tuşuna basın.
 2. Sayfanın sağ üstündeki “Geliştirici modu”nu açın ve açık bırakın.
-3. Mac Download Manager Extension klasörünü Finder’dan bu sayfaya sürükleyin.
+3. Download Manager Extension klasörünü Finder’dan bu sayfaya sürükleyin.
 
 <a id="features"></a>
 
@@ -120,7 +120,7 @@ Chrome’u bağlamak için Mac Download Manager’daki adımları izleyin:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/main-tr-dark.webp">
-  <img src="images/main-tr.webp" width="900" alt="Mac Download Manager">
+  <img src="images/main-tr.webp" width="900" alt="Download Manager">
 </picture>
 
 </div>

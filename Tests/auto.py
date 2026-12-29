@@ -1,9 +1,9 @@
 # Copyright ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠(c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
 # Copyright (c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
-"""在隔离环境里启动 Mac Download Manager：断线后自动接着下、订阅、自动命名、只存声音、带密码自动解压、内容重复、统计和 aria2 接口。另查屏蔽 BT 客户端和本机字幕。只用本机服务器。"""
+"""在隔离环境里启动 Download Manager：断线后自动接着下、订阅、自动命名、只存声音、带密码自动解压、内容重复、统计和 aria2 接口。另查屏蔽 BT 客户端和本机字幕。只用本机服务器。"""
 import hashlib,http.client,http.server,json,os,plistlib,re,shutil,socket,subprocess,sys,tempfile,threading,time
 from pathlib import Path
-G=Path(__file__).resolve().parents[1];A=G/'MacDownloadManager.app/Contents';FF=os.environ.get('FLUX_TEST_FFMPEG') or shutil.which('ffmpeg') or sys.exit('测试需要带 libx264 的 ffmpeg：brew install ffmpeg')
+G=Path(__file__).resolve().parents[1];A=G/'DownloadManager.app/Contents';FF=os.environ.get('FLUX_TEST_FFMPEG') or shutil.which('ffmpeg') or sys.exit('测试需要带 libx264 的 ffmpeg：brew install ffmpeg')
 BIG=os.urandom(8<<20);SAME=os.urandom(300000);down=[False];seen=[]
 class S(http.server.BaseHTTPRequestHandler):
     def log_message(*a):pass
@@ -67,8 +67,8 @@ with tempfile.TemporaryDirectory(prefix='flux-auto-') as t:
     def item(n,**k):return dict(dict(id=f'00000000-0000-4000-8000-{n:012d}',name=f'{n}.mp4',count=4,total=0,done=0,speed=0,state='等待中',queued=True,folder=out.as_uri()+'/'),**k)
     (D/'items.json').write_text(json.dumps([item(1,url=U+'big.bin',name='big.bin'),item(2,url=U+'v/a.m3u8',name='clip.mp4',stream=True,options=dict(**{'from':'','to':'','lang':'','cover':False,'cap':720,'sound':'mp3'})),
         item(3,url=U+'locked.zip',name='locked.zip'),item(4,url=U+'other.zip',name='other.zip'),item(5,url=U+'one.bin',name='one.bin')]))
-    env=dict(HOME=str(H),CFFIXED_USER_HOME=str(H),PATH='/usr/bin:/bin');app=subprocess.Popen([A/'MacOS/MacDownloadMgr'],env=env,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
-    cli=lambda *a:subprocess.run([A/'Resources/mdm',*a],env=env,capture_output=True,text=True,timeout=60)
+    env=dict(HOME=str(H),CFFIXED_USER_HOME=str(H),PATH='/usr/bin:/bin');app=subprocess.Popen([A/'MacOS/DownloadManager'],env=env,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+    cli=lambda *a:subprocess.run([A/'Resources/dm',*a],env=env,capture_output=True,text=True,timeout=60)
     def items():
         try:return {x['id']:x for x in json.loads((D/'items.json').read_text())}
         except (ValueError,OSError):return {}

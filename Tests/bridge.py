@@ -1,5 +1,5 @@
 # Copyright ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠(c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
-"""Run the native host in a temporary profile with a simulated Mac Download Manager recipient."""
+"""Run the native host in a temporary profile with a simulated Download Manager recipient."""
 from pathlib import Path
 import subprocess,tempfile,struct,json,sys
 src=(Path(__file__).resolve().parents[1]/'Source/bridge.py').read_text()

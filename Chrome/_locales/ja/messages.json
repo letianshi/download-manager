@@ -3,31 +3,31 @@
 "message": "ja"
 },
 "name": {
-"message": "Mac Download Manager · ダウンロードと動画"
+"message": "Download Manager · ダウンロードと動画"
 },
 "description": {
-"message": "一般的なファイルのダウンロードを引き継ぎ、表示中のページの動画を見つけて Mac の Mac Download Manager アプリに送ります。"
+"message": "一般的なファイルのダウンロードを引き継ぎ、表示中のページの動画を見つけて Mac の Download Manager アプリに送ります。"
 },
 "force": {
-"message": "次のダウンロードを Mac Download Manager に送る（15 秒間）"
+"message": "次のダウンロードを Download Manager に送る（15 秒間）"
 },
 "bypass": {
 "message": "次のダウンロードを Chrome に任せる（15 秒間）"
 },
 "menuLink": {
-"message": "Mac Download Manager でダウンロード"
+"message": "Download Manager でダウンロード"
 },
 "menuSingle": {
-"message": "Mac Download Manager で 1 回のリクエストでダウンロード（使い切りリンク）"
+"message": "Download Manager で 1 回のリクエストでダウンロード（使い切りリンク）"
 },
 "menuSelected": {
-"message": "選択したリンクを Mac Download Manager でダウンロード"
+"message": "選択したリンクを Download Manager でダウンロード"
 },
 "menuAll": {
-"message": "すべてのリンクを Mac Download Manager でダウンロード"
+"message": "すべてのリンクを Download Manager でダウンロード"
 },
 "menuMedia": {
-"message": "このページの画像と動画をMac Download Managerでダウンロード"
+"message": "このページの画像と動画をDownload Managerでダウンロード"
 },
 "s0": {
 "message": "ダウンロード"
@@ -189,7 +189,7 @@
 "message": "保存しました"
 },
 "s53": {
-"message": "Mac Download Manager に接続済み · Chrome でダウンロードするには Option を押しながらリンクをクリック"
+"message": "Download Manager に接続済み · Chrome でダウンロードするには Option を押しながらリンクをクリック"
 },
 "s54": {
 "message": "このサイトで動画パネルを再び表示"
@@ -201,7 +201,7 @@
 "message": "ページが提供"
 },
 "s57": {
-"message": "Mac Download Manager に送信しました"
+"message": "Download Manager に送信しました"
 },
 "s58": {
 "message": "リンクが変わったか、送信に失敗しました。このパネルを開き直してください。"
@@ -213,7 +213,7 @@
 "message": "個別ダウンロード"
 },
 "s61": {
-"message": "再生は不要です。Mac Download Manager がダウンロードを受け取ったらページを閉じてかまいません。"
+"message": "再生は不要です。Download Manager がダウンロードを受け取ったらページを閉じてかまいません。"
 },
 "s62": {
 "message": "動画ページを再読み込みしてやり直してください。"
@@ -231,7 +231,7 @@
 "message": "最高画質"
 },
 "s67": {
-"message": "Mac Download Manager に送信"
+"message": "Download Manager に送信"
 },
 "s68": {
 "message": "送信済み"
@@ -297,7 +297,7 @@
 "message": "このページには対応していません。"
 },
 "s89": {
-"message": "この動画はコピー防止で保護されています。Mac Download Manager ではダウンロードしません。"
+"message": "この動画はコピー防止で保護されています。Download Manager ではダウンロードしません。"
 },
 "s90": {
 "message": "画質の確認が時間切れになりました。しばらくしてからやり直してください。"
@@ -321,7 +321,7 @@
 "message": "長さ {}"
 },
 "s97": {
-"message": "Mac Download Manager: この動画をダウンロード"
+"message": "Download Manager: この動画をダウンロード"
 },
 "s98": {
 "message": "この動画をダウンロード"
@@ -330,10 +330,10 @@
 "message": "パネルを隠す"
 },
 "s100": {
-"message": "Mac Download Manager に送信しました"
+"message": "Download Manager に送信しました"
 },
 "s101": {
-"message": "送信に失敗しました。Mac Download Manager を確認してください。"
+"message": "送信に失敗しました。Download Manager を確認してください。"
 },
 "s102": {
 "message": "開始できませんでした。やり直してください。"
@@ -441,7 +441,7 @@
 "message": "このサイトでは今後表示しない"
 },
 "s137": {
-"message": "選択したリンクを Mac Download Manager でダウンロード ({})"
+"message": "選択したリンクを Download Manager でダウンロード ({})"
 },
 "s138": {
 "message": "動画はコピー防止で保護されています。停止し、何も保存していません。"
@@ -459,22 +459,22 @@
 "message": "保存に失敗しました。やり直してください。"
 },
 "s143": {
-"message": "Mac Download Manager に送信しています"
+"message": "Download Manager に送信しています"
 },
 "s144": {
-"message": "送信しました。Mac Download Manager でダウンロードを確認してください。"
+"message": "送信しました。Download Manager でダウンロードを確認してください。"
 },
 "s145": {
 "message": "分割での取得に失敗しました。一括でやり直しています。"
 },
 "s146": {
-"message": "Mac Download Manager アプリが見つかりません。もう一度インストールしてください。"
+"message": "Download Manager アプリが見つかりません。もう一度インストールしてください。"
 },
 "s147": {
-"message": "Mac Download Manager に接続していません。Mac Download Manager アプリを一度開いてください。"
+"message": "Download Manager に接続していません。Download Manager アプリを一度開いてください。"
 },
 "s148": {
-"message": "Mac Download Manager に接続していません。Mac Download Manager アプリを一度開いてください。"
+"message": "Download Manager に接続していません。Download Manager アプリを一度開いてください。"
 },
 "s149": {
 "message": "分割で高速取得"
@@ -486,7 +486,7 @@
 "message": "クリックして変更"
 },
 "s152": {
-"message": "左下の小さいプレーヤーで取得します。終わったら Mac Download Manager で確認してください。"
+"message": "左下の小さいプレーヤーで取得します。終わったら Download Manager で確認してください。"
 },
 "s153": {
 "message": "YouTube がログインを求めているため、個別ダウンロードは使えません。上の「再生しながら保存」を使ってください。"
@@ -507,10 +507,10 @@
 "message": "広告の終了を待っています"
 },
 "s159": {
-"message": "Mac Download Manager との接続が切れました。ダウンロード一覧を確認してやり直してください。"
+"message": "Download Manager との接続が切れました。ダウンロード一覧を確認してやり直してください。"
 },
 "s160": {
-"message": "転送が終わりました。結果は Mac Download Manager で確認できます。"
+"message": "転送が終わりました。結果は Download Manager で確認できます。"
 },
 "s161": {
 "message": "コピー"

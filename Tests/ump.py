@@ -3,7 +3,7 @@
 from pathlib import Path
 import os,shutil,sys,tempfile,subprocess,re
 base=Path(__file__).resolve().parents[1]
-app=base/'MacDownloadManager.app'
+app=base/'DownloadManager.app'
 src=(base/'Source/bridge.py').read_text()
 exec(src[src.index('def join_ump'):src.index('def relay(')])
 ff=os.environ.get('FLUX_TEST_FFMPEG') or shutil.which('ffmpeg') or sys.exit('测试需要带 libx264 的 ffmpeg：brew install ffmpeg')

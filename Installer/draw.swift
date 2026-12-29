@@ -1,6 +1,6 @@
 // Copyright ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠(c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
 import AppKit
-// 画安装窗⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠口的背景：上面是从 Mac Download Manager 指向“应用程序”的箭头，下面用各种语言写同一句话。用法：draw text.json 输出目录
+// 画安装窗⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠口的背景：上面是从 Download Manager 指向“应用程序”的箭头，下面用各种语言写同一句话。用法：draw text.json 输出目录
 let W=720.0,H=660.0,out=URL(fileURLWithPath:CommandLine.arguments[2])
 let all=try! JSONSerialization.jsonObject(with:Data(contentsOf:URL(fileURLWithPath:CommandLine.arguments[1]))) as! [String:[String:Any]]
 let first=["en","zh-Hans","zh-Hant","ja","ko","es","fr","de","it","pt","nl","sv","pl","cs","hu","ro","el","ru","uk","tr","ar","fa","he","ur","hi","bn","ta","th","vi","id","ms","fil"]

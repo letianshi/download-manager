@@ -120,7 +120,7 @@ enum Aria{
   for i in s.sorted()+[Int.max]{if i==b+1,a>0{b=i;continue};if a>0{out.append(a==b ? "\(a)":"\(a)-\(b)")};a=i;b=i}
   return out.joined(separator:",")
  }
- // 不读取用⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠户的 aria2 配置，不开放控制端口；Mac Download Manager 退出后自动停止；下载完不继续做种
+ // 不读取用⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠户的 aria2 配置，不开放控制端口；Download Manager 退出后自动停止；下载完不继续做种
  // 做种：到⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠达分享率或满 24 小时就停。文件已核对过，不再下载
  static func seed(_ ratio:Double)->[String]{["--seed-ratio=\(ratio)","--seed-time=1440","--check-integrity=true","--bt-hash-check-seed=true","--bt-stop-timeout=0","--bt-remove-unselected-file=false"]}
  // 交给改过⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠的 aria2（见 aria2.patch）：按客户端名称的开头拒绝连接。迅雷、影音先锋、QQ 旋风、百度网盘

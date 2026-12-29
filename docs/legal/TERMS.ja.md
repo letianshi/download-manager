@@ -1,8 +1,8 @@
-# 利用規約 · Mac Download Manager
+# 利用規約 · Download Manager
 
 <!--nav-->
 
-[プライバシーポリシー](PRIVACY.ja.md) · [Mac Download Manager](../i18n/README.ja.md)
+[プライバシーポリシー](PRIVACY.ja.md) · [Download Manager](../i18n/README.ja.md)
 
 <sub>[English](../../TERMS.md) · [简体中文](TERMS.zh-Hans.md) · [繁體中文](TERMS.zh-Hant.md) · [Español](TERMS.es.md) · [Français](TERMS.fr.md) · [Deutsch](TERMS.de.md) · [Italiano](TERMS.it.md) · [Português](TERMS.pt.md) · [Nederlands](TERMS.nl.md) · [Svenska](TERMS.sv.md) · [Polski](TERMS.pl.md) · [Čeština](TERMS.cs.md) · [Magyar](TERMS.hu.md) · [Română](TERMS.ro.md) · [Ελληνικά](TERMS.el.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [Türkçe](TERMS.tr.md) · [العربية](TERMS.ar.md) · [فارسی](TERMS.fa.md) · [עברית](TERMS.he.md) · [اردو](TERMS.ur.md) · [हिन्दी](TERMS.hi.md) · [বাংলা](TERMS.bn.md) · [தமிழ்](TERMS.ta.md) · [ไทย](TERMS.th.md) · [Tiếng Việt](TERMS.vi.md) · [Bahasa Indonesia](TERMS.id.md) · [Bahasa Melayu](TERMS.ms.md) · [Filipino](TERMS.fil.md) · **日本語** · [한국어](TERMS.ko.md)</sub>
 
@@ -21,7 +21,7 @@
 
 ## 1. 本規約について
 
-本規約は、あなたと Mac Download Manager の作者（以下「作者」）との間の合意です。アプリとそのブラウザ拡張機能（以下あわせて「本アプリ」）に適用されます。チェックボックスにチェックを入れて先に進むと、本規約に同意したことになります。同意しない場合は、本アプリを使用せず、削除してください。**太字の部分は、あなたができることや作者の責任を制限するものです。よくお読みください。**
+本規約は、あなたと Download Manager の作者（以下「作者」）との間の合意です。アプリとそのブラウザ拡張機能（以下あわせて「本アプリ」）に適用されます。チェックボックスにチェックを入れて先に進むと、本規約に同意したことになります。同意しない場合は、本アプリを使用せず、削除してください。**太字の部分は、あなたができることや作者の責任を制限するものです。よくお読みください。**
 
 - 「コンテンツ」とは、ファイル、動画、音声、画像、文章など、あなたが本アプリでダウンロード、録画、変換、アップロードするすべてのものをいいます。
 - 「サイト」とは、あなたの操作や設定によって本アプリが接続するウェブサイト、サーバー、オンラインサービス、その他のコンピューターをいいます。

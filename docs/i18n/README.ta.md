@@ -2,13 +2,13 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Mac Download Manager
+# Download Manager
 
 **Mac கணினிக்கான இலவசப் பதிவிறக்க மேலாளர்.**<br>இணைய வீடியோக்களை விரும்பிய தரத்தில் சேமியுங்கள்; பெரிய பதிவிறக்கங்களை நின்ற இடத்திலிருந்தே தொடருங்கள்.
 
-<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="../images/buttons/download-ta.webp" height="60" alt="Mac பதிப்பைப் பதிவிறக்கு"></a>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-ta.webp" height="60" alt="Mac பதிப்பைப் பதிவிறக்கு"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -32,7 +32,7 @@
 </tr>
 </table>
 
-[இதைக் கொண்டு என்ன செய்யலாம்](#use) · [Mac Download Manager ஐ நிறுவவும்](#install) · [அம்சங்கள்](#features) · [வரம்புகள்](#limits) · [அடிக்கடி கேட்கப்படும் கேள்விகள்](#faq) · [ஆவணங்கள்](#documentation)
+[இதைக் கொண்டு என்ன செய்யலாம்](#use) · [Download Manager ஐ நிறுவவும்](#install) · [அம்சங்கள்](#features) · [வரம்புகள்](#limits) · [அடிக்கடி கேட்கப்படும் கேள்விகள்](#faq) · [ஆவணங்கள்](#documentation)
 
 </div>
 
@@ -84,33 +84,33 @@ Wi-Fi துண்டிக்கப்பட்டதா, அல்லது Ma
 
 <a id="install"></a>
 
-## Mac Download Manager ஐ நிறுவவும்
+## Download Manager ஐ நிறுவவும்
 
 Apple சிப் கொண்ட Mac (M1 அல்லது புதியது), macOS 14 அல்லது புதியது தேவை.
 
 ### டெர்மினல்
 
 ```bash
-curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh | bash
+curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | bash
 ```
 
 இந்த ஸ்கிரிப்ட் புதிய பதிப்பைப் பதிவிறக்கி, SHA-256 ஐச் சரிபார்த்து நிறுவுகிறது. புதுப்பிக்க, செயலியை விட்டு வெளியேறி அதே வரியை மீண்டும் இயக்கவும். இம்முறை பதிவிறக்கிய செயலிகளுக்கான macOS சோதனையைப் பொதுவாகத் தவிர்க்கும், எனவே முதலில் [install.sh](../../install.sh) ஐப் படிக்கலாம்.
 
 ### வட்டுப் படம்
 
-1. [வட்டுப் படம் (.dmg)](https://github.com/letianshi/mac-download-manager/releases/latest)
-2. Mac Download Manager ஐ “**Applications**” கோப்புறைக்கு இழுக்கவும்.
-3. “**Applications**” இலிருந்து Mac Download Manager ஐத் திறக்கவும். உருவாக்குநரைச் சரிபார்க்க முடியவில்லை என macOS தெரிவிக்கும். “**Done**” ஐக் கிளிக் செய்யவும்.
-4. “**System Settings**” → “**Privacy & Security**” ஐத் திறந்து, கீழே Mac Download Manager வரை சென்று “**Open Anyway**” ஐக் கிளிக் செய்யவும். இதை ஒரு முறை மட்டும் செய்தால் போதும்.
+1. [வட்டுப் படம் (.dmg)](https://github.com/letianshi/download-manager/releases/latest)
+2. Download Manager ஐ “**Applications**” கோப்புறைக்கு இழுக்கவும்.
+3. “**Applications**” இலிருந்து Download Manager ஐத் திறக்கவும். உருவாக்குநரைச் சரிபார்க்க முடியவில்லை என macOS தெரிவிக்கும். “**Done**” ஐக் கிளிக் செய்யவும்.
+4. “**System Settings**” → “**Privacy & Security**” ஐத் திறந்து, கீழே Download Manager வரை சென்று “**Open Anyway**” ஐக் கிளிக் செய்யவும். இதை ஒரு முறை மட்டும் செய்தால் போதும்.
 5. உங்கள் மொழியைத் தேர்ந்தெடுத்து, விதிமுறைகளைப் படித்து ஏற்கவும்.
 
 ### உலாவியை இணைக்கவும்
 
-Chrome ஐ இணைக்க Mac Download Manager இல் உள்ள படிகளைப் பின்பற்றவும்:
+Chrome ஐ இணைக்க Download Manager இல் உள்ள படிகளைப் பின்பற்றவும்:
 
 1. Chrome ஐத் திறந்து, முகவரிப் பட்டியில் chrome://extensions ஐ ஒட்டி, Return ஐ அழுத்தவும்.
 2. பக்கத்தின் மேல் வலப்பக்கத்தில் “டெவெலப்பர் பயன்முறை” ஐ இயக்கி, அப்படியே வைத்திருக்கவும்.
-3. Mac Download Manager Extension கோப்புறையை Finder இலிருந்து அந்தப் பக்கத்துக்கு இழுக்கவும்.
+3. Download Manager Extension கோப்புறையை Finder இலிருந்து அந்தப் பக்கத்துக்கு இழுக்கவும்.
 
 <a id="features"></a>
 
@@ -120,7 +120,7 @@ Chrome ஐ இணைக்க Mac Download Manager இல் உள்ள பட
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/main-ta-dark.webp">
-  <img src="images/main-ta.webp" width="900" alt="Mac Download Manager">
+  <img src="images/main-ta.webp" width="900" alt="Download Manager">
 </picture>
 
 </div>

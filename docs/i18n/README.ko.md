@@ -2,13 +2,13 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Mac Download Manager
+# Download Manager
 
 **Mac용 무료 다운로드 관리자.**<br>웹 동영상을 원하는 화질로 저장하고, 큰 다운로드는 멈춘 곳부터 이어받으세요.
 
-<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="../images/buttons/download-ko.webp" height="60" alt="Mac용 다운로드"></a>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-ko.webp" height="60" alt="Mac용 다운로드"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -32,7 +32,7 @@
 </tr>
 </table>
 
-[할 수 있는 일](#use) · [Mac Download Manager 설치](#install) · [기능](#features) · [제한 사항](#limits) · [자주 묻는 질문](#faq) · [문서](#documentation)
+[할 수 있는 일](#use) · [Download Manager 설치](#install) · [기능](#features) · [제한 사항](#limits) · [자주 묻는 질문](#faq) · [문서](#documentation)
 
 </div>
 
@@ -84,33 +84,33 @@ Wi-Fi가 끊기거나 Mac이 잠자기에 들어갔나요? 앱이 알아서 이�
 
 <a id="install"></a>
 
-## Mac Download Manager 설치
+## Download Manager 설치
 
 Apple 칩이 탑재된 Mac(M1 이상)과 macOS 14 이상이 필요합니다.
 
 ### 터미널
 
 ```bash
-curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh | bash
+curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | bash
 ```
 
 스크립트가 최신 버전을 받아 SHA-256을 확인한 뒤 설치합니다. 업데이트하려면 앱을 종료하고 같은 줄을 다시 실행하세요. 이 방법은 보통 다운로드한 앱에 대한 macOS의 확인을 건너뛰므로, 먼저 [install.sh](../../install.sh) 파일을 읽어 보셔도 됩니다.
 
 ### 디스크 이미지
 
-1. [디스크 이미지 (.dmg)](https://github.com/letianshi/mac-download-manager/releases/latest)
-2. Mac Download Manager를 ‘**응용 프로그램**’ 폴더로 드래그하세요.
-3. ‘**응용 프로그램**’에서 Mac Download Manager를 여세요. macOS에서 개발자를 확인할 수 없다고 표시하면 ‘**완료**’를 클릭하세요.
-4. ‘**시스템 설정**’ → ‘**개인정보 보호 및 보안**’을 열고 아래로 스크롤하여 Mac Download Manager의 ‘**그래도 열기**’를 클릭하세요. 한 번만 하면 됩니다.
+1. [디스크 이미지 (.dmg)](https://github.com/letianshi/download-manager/releases/latest)
+2. Download Manager를 ‘**응용 프로그램**’ 폴더로 드래그하세요.
+3. ‘**응용 프로그램**’에서 Download Manager를 여세요. macOS에서 개발자를 확인할 수 없다고 표시하면 ‘**완료**’를 클릭하세요.
+4. ‘**시스템 설정**’ → ‘**개인정보 보호 및 보안**’을 열고 아래로 스크롤하여 Download Manager의 ‘**그래도 열기**’를 클릭하세요. 한 번만 하면 됩니다.
 5. 언어를 선택하고 약관을 읽은 후 동의하세요.
 
 ### 브라우저 연결
 
-Mac Download Manager의 안내에 따라 Chrome을 연결하세요:
+Download Manager의 안내에 따라 Chrome을 연결하세요:
 
 1. Chrome을 열고 주소창에 chrome://extensions를 붙여넣은 뒤 Return 키를 누르세요.
 2. 페이지 오른쪽 위의 ‘개발자 모드’를 켜고 계속 켜 두세요.
-3. Finder에서 Mac Download Manager Extension 폴더를 그 페이지로 드래그하세요.
+3. Finder에서 Download Manager Extension 폴더를 그 페이지로 드래그하세요.
 
 <a id="features"></a>
 
@@ -120,7 +120,7 @@ Mac Download Manager의 안내에 따라 Chrome을 연결하세요:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/main-ko-dark.webp">
-  <img src="images/main-ko.webp" width="900" alt="Mac Download Manager">
+  <img src="images/main-ko.webp" width="900" alt="Download Manager">
 </picture>
 
 </div>

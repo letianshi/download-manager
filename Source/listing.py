@@ -13,7 +13,7 @@ class Same(R.HTTPRedirectHandler):
         return super().redirect_request(q,f,c,m,h,new)
 def get(url,method='GET',headers={},cap=24<<20):
     try:
-        with R.build_opener(Same).open(R.Request(url,method=method,headers={'User-Agent':'MacDownloadManager',**headers}),timeout=25) as r:
+        with R.build_opener(Same).open(R.Request(url,method=method,headers={'User-Agent':'DownloadManager',**headers}),timeout=25) as r:
             d=r.read(cap+1)
             if len(d)>cap:raise Stop('big')
             return d,r.headers
@@ -106,7 +106,7 @@ def sftp(url,user,pw,commands,root,extra=()):
     if pw:env.update(SSH_ASKPASS=os.path.join(os.path.dirname(os.path.abspath(__file__)),'askpass'),SSH_ASKPASS_REQUIRE='force',FLUX_PW=pw,DISPLAY=':0')
     return subprocess.Popen(a+['-b','-','--',f'[{u.hostname}]' if ':' in u.hostname else u.hostname],stdin=subprocess.PIPE,stdout=subprocess.PIPE,stderr=subprocess.PIPE,env=env),commands
 def talk(p,commands,limit=60):
-    # 被暂停或 ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠Mac Download Manager 退出时，把 sftp 一起结束
+    # 被暂停或 ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠Download Manager 退出时，把 sftp 一起结束
     signal.signal(signal.SIGTERM,lambda *_:(p.kill(),os._exit(1)));home=os.getppid();end=time.time()+limit if limit else None;send='\n'.join(commands).encode()+b'\n'
     while True:
         try:o,e=p.communicate(send,1);break

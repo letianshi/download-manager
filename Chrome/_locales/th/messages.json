@@ -3,31 +3,31 @@
 "message": "th"
 },
 "name": {
-"message": "Mac Download Manager · ดาวน์โหลดและวิดีโอ"
+"message": "Download Manager · ดาวน์โหลดและวิดีโอ"
 },
 "description": {
-"message": "รับช่วงการดาวน์โหลดไฟล์ทั่วไป ค้นหาวิดีโอในหน้าปัจจุบัน แล้วส่งไปที่แอป Mac Download Manager บน Mac ของคุณ"
+"message": "รับช่วงการดาวน์โหลดไฟล์ทั่วไป ค้นหาวิดีโอในหน้าปัจจุบัน แล้วส่งไปที่แอป Download Manager บน Mac ของคุณ"
 },
 "force": {
-"message": "ส่งดาวน์โหลดถัดไปไปที่ Mac Download Manager (15 วินาที)"
+"message": "ส่งดาวน์โหลดถัดไปไปที่ Download Manager (15 วินาที)"
 },
 "bypass": {
 "message": "ให้ Chrome จัดการดาวน์โหลดถัดไป (15 วินาที)"
 },
 "menuLink": {
-"message": "ดาวน์โหลดด้วย Mac Download Manager"
+"message": "ดาวน์โหลดด้วย Download Manager"
 },
 "menuSingle": {
-"message": "ดาวน์โหลดด้วย Mac Download Manager ในคำขอเดียว (ลิงก์ใช้ครั้งเดียว)"
+"message": "ดาวน์โหลดด้วย Download Manager ในคำขอเดียว (ลิงก์ใช้ครั้งเดียว)"
 },
 "menuSelected": {
-"message": "ดาวน์โหลดลิงก์ที่เลือกด้วย Mac Download Manager"
+"message": "ดาวน์โหลดลิงก์ที่เลือกด้วย Download Manager"
 },
 "menuAll": {
-"message": "ดาวน์โหลดลิงก์ทั้งหมดด้วย Mac Download Manager"
+"message": "ดาวน์โหลดลิงก์ทั้งหมดด้วย Download Manager"
 },
 "menuMedia": {
-"message": "ดาวน์โหลดรูปภาพและวิดีโอในหน้านี้ด้วย Mac Download Manager"
+"message": "ดาวน์โหลดรูปภาพและวิดีโอในหน้านี้ด้วย Download Manager"
 },
 "s0": {
 "message": "ดาวน์โหลด"
@@ -189,7 +189,7 @@
 "message": "บันทึกแล้ว"
 },
 "s53": {
-"message": "เชื่อมต่อกับ Mac Download Manager แล้ว · กด Option แล้วคลิกลิงก์เพื่อดาวน์โหลดด้วย Chrome"
+"message": "เชื่อมต่อกับ Download Manager แล้ว · กด Option แล้วคลิกลิงก์เพื่อดาวน์โหลดด้วย Chrome"
 },
 "s54": {
 "message": "แสดงแผงวิดีโอบนเว็บไซต์นี้อีกครั้ง"
@@ -201,7 +201,7 @@
 "message": "หน้านี้มีให้ดาวน์โหลด"
 },
 "s57": {
-"message": "ส่งไปที่ Mac Download Manager แล้ว"
+"message": "ส่งไปที่ Download Manager แล้ว"
 },
 "s58": {
 "message": "ลิงก์เปลี่ยนไปหรือส่งไม่สำเร็จ โปรดเปิดแผงนี้ใหม่"
@@ -213,7 +213,7 @@
 "message": "ดาวน์โหลดแยก"
 },
 "s61": {
-"message": "ไม่ต้องเล่นวิดีโอ ปิดหน้าได้เมื่อ Mac Download Manager ได้รับรายการแล้ว"
+"message": "ไม่ต้องเล่นวิดีโอ ปิดหน้าได้เมื่อ Download Manager ได้รับรายการแล้ว"
 },
 "s62": {
 "message": "โหลดหน้าวิดีโอใหม่แล้วลองอีกครั้ง"
@@ -231,7 +231,7 @@
 "message": "คุณภาพดีที่สุด"
 },
 "s67": {
-"message": "ส่งไปที่ Mac Download Manager"
+"message": "ส่งไปที่ Download Manager"
 },
 "s68": {
 "message": "ส่งแล้ว"
@@ -297,7 +297,7 @@
 "message": "ไม่รองรับหน้านี้"
 },
 "s89": {
-"message": "วิดีโอนี้มีการป้องกันการคัดลอก Mac Download Manager จะไม่ดาวน์โหลด"
+"message": "วิดีโอนี้มีการป้องกันการคัดลอก Download Manager จะไม่ดาวน์โหลด"
 },
 "s90": {
 "message": "การตรวจสอบคุณภาพหมดเวลา โปรดลองใหม่ภายหลัง"
@@ -321,7 +321,7 @@
 "message": "ความยาว {}"
 },
 "s97": {
-"message": "Mac Download Manager: ดาวน์โหลดวิดีโอนี้"
+"message": "Download Manager: ดาวน์โหลดวิดีโอนี้"
 },
 "s98": {
 "message": "ดาวน์โหลดวิดีโอนี้"
@@ -330,10 +330,10 @@
 "message": "ซ่อนแผง"
 },
 "s100": {
-"message": "ส่งไปที่ Mac Download Manager แล้ว"
+"message": "ส่งไปที่ Download Manager แล้ว"
 },
 "s101": {
-"message": "ส่งไม่สำเร็จ โปรดตรวจสอบ Mac Download Manager"
+"message": "ส่งไม่สำเร็จ โปรดตรวจสอบ Download Manager"
 },
 "s102": {
 "message": "เริ่มไม่ได้ โปรดลองใหม่"
@@ -372,7 +372,7 @@
 "message": "วิดีโอหลักของหน้านี้ไม่ใช่วิดีโอที่กำลังเล่น อาจกำลังเล่นโฆษณา"
 },
 "s114": {
-"message": "Mac Download Manager ไม่พบไฟล์ที่สมบูรณ์หรือรายการคุณภาพ"
+"message": "Download Manager ไม่พบไฟล์ที่สมบูรณ์หรือรายการคุณภาพ"
 },
 "s115": {
 "message": "ตรวจสอบคุณภาพอีกครั้ง"
@@ -399,7 +399,7 @@
 "message": "บันทึกแล้ว {}"
 },
 "s123": {
-"message": "ขาดช่วง {} ถึง {} Mac Download Manager จะกลับมาเก็บส่วนนี้โดยอัตโนมัติ"
+"message": "ขาดช่วง {} ถึง {} Download Manager จะกลับมาเก็บส่วนนี้โดยอัตโนมัติ"
 },
 "s124": {
 "message": "กำลังดึงวิดีโอ อย่าปิดหรือโหลดหน้าใหม่"
@@ -441,7 +441,7 @@
 "message": "ไม่แสดงบนเว็บไซต์นี้อีก"
 },
 "s137": {
-"message": "ดาวน์โหลดลิงก์ที่เลือกด้วย Mac Download Manager ({})"
+"message": "ดาวน์โหลดลิงก์ที่เลือกด้วย Download Manager ({})"
 },
 "s138": {
 "message": "วิดีโอมีการป้องกันการคัดลอก หยุดแล้วและไม่ได้บันทึก"
@@ -459,22 +459,22 @@
 "message": "บันทึกไม่สำเร็จ โปรดลองใหม่"
 },
 "s143": {
-"message": "กำลังส่งไปที่ Mac Download Manager"
+"message": "กำลังส่งไปที่ Download Manager"
 },
 "s144": {
-"message": "ส่งแล้ว โปรดยืนยันการดาวน์โหลดใน Mac Download Manager"
+"message": "ส่งแล้ว โปรดยืนยันการดาวน์โหลดใน Download Manager"
 },
 "s145": {
 "message": "ดึงข้อมูลแบบแบ่งส่วนไม่สำเร็จ กำลังลองใหม่แบบต่อเนื่อง"
 },
 "s146": {
-"message": "ไม่พบแอป Mac Download Manager โปรดติดตั้งใหม่"
+"message": "ไม่พบแอป Download Manager โปรดติดตั้งใหม่"
 },
 "s147": {
-"message": "ยังไม่ได้เชื่อมต่อกับ Mac Download Manager โปรดเปิดแอป Mac Download Manager หนึ่งครั้ง"
+"message": "ยังไม่ได้เชื่อมต่อกับ Download Manager โปรดเปิดแอป Download Manager หนึ่งครั้ง"
 },
 "s148": {
-"message": "ยังไม่ได้เชื่อมต่อกับ Mac Download Manager โปรดเปิดแอป Mac Download Manager หนึ่งครั้ง"
+"message": "ยังไม่ได้เชื่อมต่อกับ Download Manager โปรดเปิดแอป Download Manager หนึ่งครั้ง"
 },
 "s149": {
 "message": "เร็ว แบบแบ่งส่วน"
@@ -486,7 +486,7 @@
 "message": "คลิกเพื่อเปลี่ยน"
 },
 "s152": {
-"message": "ดึงข้อมูลด้วยเครื่องเล่นขนาดเล็กที่มุมซ้ายล่าง เมื่อเสร็จให้ยืนยันใน Mac Download Manager"
+"message": "ดึงข้อมูลด้วยเครื่องเล่นขนาดเล็กที่มุมซ้ายล่าง เมื่อเสร็จให้ยืนยันใน Download Manager"
 },
 "s153": {
 "message": "YouTube ขอให้เข้าสู่ระบบ จึงดาวน์โหลดแยกไม่ได้ โปรดใช้ “บันทึกขณะเล่น” ด้านบน"
@@ -507,10 +507,10 @@
 "message": "กำลังรอโฆษณาจบ"
 },
 "s159": {
-"message": "การเชื่อมต่อกับ Mac Download Manager ขาดหาย โปรดตรวจสอบรายการดาวน์โหลดแล้วลองใหม่"
+"message": "การเชื่อมต่อกับ Download Manager ขาดหาย โปรดตรวจสอบรายการดาวน์โหลดแล้วลองใหม่"
 },
 "s160": {
-"message": "ถ่ายโอนเสร็จแล้ว ดูผลลัพธ์ใน Mac Download Manager"
+"message": "ถ่ายโอนเสร็จแล้ว ดูผลลัพธ์ใน Download Manager"
 },
 "s161": {
 "message": "คัดลอก"

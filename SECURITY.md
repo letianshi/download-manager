@@ -4,13 +4,13 @@ English | [简体中文](docs/security.zh-CN.md) | [Back to README](README.md)
 
 ## Which versions are supported
 
-Only the [latest release](https://github.com/letianshi/mac-download-manager/releases/latest) gets fixes. Please check whether the problem is still there before you report it.
+Only the [latest release](https://github.com/letianshi/download-manager/releases/latest) gets fixes. Please check whether the problem is still there before you report it.
 
 ## Report a problem privately
 
 Please don't describe a security problem in a public issue.
 
-1. Open the [Security tab](https://github.com/letianshi/mac-download-manager/security) of the project and choose **Report a vulnerability**. Only the author can read what you write there.
+1. Open the [Security tab](https://github.com/letianshi/download-manager/security) of the project and choose **Report a vulnerability**. Only the author can read what you write there.
 2. If that button isn't available, open an issue that says only that you have found a security problem and need a private way to send it. Don't add any details.
 
 Useful information:
@@ -30,7 +30,7 @@ Please give the author a reasonable time to fix the problem before you publish i
 
 ## What is in scope
 
-- The app, the browser extension, the `mdm` command, the phone page and the aria2 interface
+- The app, the browser extension, the `dm` command, the phone page and the aria2 interface
 - The installer and the install script
 - The way the app uses FFmpeg, yt-dlp, aria2 and Python
 

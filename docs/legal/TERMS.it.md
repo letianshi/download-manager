@@ -1,8 +1,8 @@
-# Termini di utilizzo · Mac Download Manager
+# Termini di utilizzo · Download Manager
 
 <!--nav-->
 
-[Informativa sulla privacy](PRIVACY.it.md) · [Mac Download Manager](../i18n/README.it.md)
+[Informativa sulla privacy](PRIVACY.it.md) · [Download Manager](../i18n/README.it.md)
 
 <sub>[English](../../TERMS.md) · [简体中文](TERMS.zh-Hans.md) · [繁體中文](TERMS.zh-Hant.md) · [Español](TERMS.es.md) · [Français](TERMS.fr.md) · [Deutsch](TERMS.de.md) · **Italiano** · [Português](TERMS.pt.md) · [Nederlands](TERMS.nl.md) · [Svenska](TERMS.sv.md) · [Polski](TERMS.pl.md) · [Čeština](TERMS.cs.md) · [Magyar](TERMS.hu.md) · [Română](TERMS.ro.md) · [Ελληνικά](TERMS.el.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [Türkçe](TERMS.tr.md) · [العربية](TERMS.ar.md) · [فارسی](TERMS.fa.md) · [עברית](TERMS.he.md) · [اردو](TERMS.ur.md) · [हिन्दी](TERMS.hi.md) · [বাংলা](TERMS.bn.md) · [தமிழ்](TERMS.ta.md) · [ไทย](TERMS.th.md) · [Tiếng Việt](TERMS.vi.md) · [Bahasa Indonesia](TERMS.id.md) · [Bahasa Melayu](TERMS.ms.md) · [Filipino](TERMS.fil.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md)</sub>
 
@@ -21,7 +21,7 @@ Questo riepilogo è solo una guida. Valgono i termini completi riportati sotto.
 
 ## 1. Informazioni su questi termini
 
-Questi termini sono un accordo tra te e l’autore di Mac Download Manager (“l’autore”). Riguardano l’app e la sua estensione per il browser (insieme, “l’app”). Li accetti spuntando la casella e proseguendo. Se non sei d’accordo, non usare l’app ed eliminala. **Le parti in grassetto limitano ciò che puoi fare o la responsabilità dell’autore: leggile con attenzione.**
+Questi termini sono un accordo tra te e l’autore di Download Manager (“l’autore”). Riguardano l’app e la sua estensione per il browser (insieme, “l’app”). Li accetti spuntando la casella e proseguendo. Se non sei d’accordo, non usare l’app ed eliminala. **Le parti in grassetto limitano ciò che puoi fare o la responsabilità dell’autore: leggile con attenzione.**
 
 - Per “contenuto” si intende tutto ciò che scarichi, registri, converti o carichi con l'app, come file, video, audio, immagini e testi.
 - Per “sito” si intende qualsiasi sito web, server, servizio online o altro computer a cui l'app si collega per qualcosa che fai o imposti.

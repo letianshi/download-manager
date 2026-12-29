@@ -1,8 +1,8 @@
-# Használati feltételek · Mac Download Manager
+# Használati feltételek · Download Manager
 
 <!--nav-->
 
-[Adatvédelmi irányelvek](PRIVACY.hu.md) · [Mac Download Manager](../i18n/README.hu.md)
+[Adatvédelmi irányelvek](PRIVACY.hu.md) · [Download Manager](../i18n/README.hu.md)
 
 <sub>[English](../../TERMS.md) · [简体中文](TERMS.zh-Hans.md) · [繁體中文](TERMS.zh-Hant.md) · [Español](TERMS.es.md) · [Français](TERMS.fr.md) · [Deutsch](TERMS.de.md) · [Italiano](TERMS.it.md) · [Português](TERMS.pt.md) · [Nederlands](TERMS.nl.md) · [Svenska](TERMS.sv.md) · [Polski](TERMS.pl.md) · [Čeština](TERMS.cs.md) · **Magyar** · [Română](TERMS.ro.md) · [Ελληνικά](TERMS.el.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [Türkçe](TERMS.tr.md) · [العربية](TERMS.ar.md) · [فارسی](TERMS.fa.md) · [עברית](TERMS.he.md) · [اردو](TERMS.ur.md) · [हिन्दी](TERMS.hi.md) · [বাংলা](TERMS.bn.md) · [தமிழ்](TERMS.ta.md) · [ไทย](TERMS.th.md) · [Tiếng Việt](TERMS.vi.md) · [Bahasa Indonesia](TERMS.id.md) · [Bahasa Melayu](TERMS.ms.md) · [Filipino](TERMS.fil.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md)</sub>
 
@@ -21,7 +21,7 @@ Ez az összefoglaló csak útmutató. Az alábbi teljes feltételek érvényesek
 
 ## 1. A feltételekről
 
-Ezek a feltételek megállapodást jelentenek Ön és a Mac Download Manager szerzője („a szerző”) között. Az appra és annak böngészőbővítményére vonatkoznak (együtt „az app”). A négyzet bejelölésével és a folytatással fogadja el őket. Ha nem ért egyet, ne használja az appot, és törölje. **A félkövér részek korlátozzák, hogy Ön mit tehet, vagy hogy a szerző miért felel, ezért olvassa el őket figyelmesen.**
+Ezek a feltételek megállapodást jelentenek Ön és a Download Manager szerzője („a szerző”) között. Az appra és annak böngészőbővítményére vonatkoznak (együtt „az app”). A négyzet bejelölésével és a folytatással fogadja el őket. Ha nem ért egyet, ne használja az appot, és törölje. **A félkövér részek korlátozzák, hogy Ön mit tehet, vagy hogy a szerző miért felel, ezért olvassa el őket figyelmesen.**
 
 - A „tartalom” minden, amit az appal letölt, rögzít, átalakít vagy feltölt, például fájlok, videók, hangok, képek és szövegek.
 - A „webhely” minden olyan webhely, kiszolgáló, online szolgáltatás vagy másik számítógép, amelyhez az app az Ön művelete vagy beállítása miatt csatlakozik.

@@ -57,7 +57,7 @@ private struct LanguageList:View{
     List(Self.all,id:\.0,selection:Binding(get:{code},set:{if let c=$0{pick.code=c}})){Text(verbatim:$0.1).padding(.vertical,2)}
      .onAppear{pane.scrollTo(code,anchor:.center)}
    }.border(Color.gray.opacity(0.3)).environment(\.layoutDirection,.leftToRight)
-   if !first{Text(say("退出并重新打开 Mac Download Manager 后生效")).font(.callout).foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)}
+   if !first{Text(say("退出并重新打开 Download Manager 后生效")).font(.callout).foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)}
    HStack{Spacer()
     if !first{Button(say("取消")){done(nil)}.keyboardShortcut(.cancelAction)}
     Button(say("确定")){done(code)}.keyboardShortcut(.defaultAction)
@@ -69,7 +69,7 @@ private struct LanguageList:View{
 func chooseLanguage(first:Bool)->String?{
  var picked:String?
  let w=NSWindow(contentRect:NSRect(x:0,y:0,width:380,height:460),styleMask:[.titled],backing:.buffered,defer:false)
- w.title="Mac Download Manager";w.isReleasedWhenClosed=false;w.appearance=NSAppearance(named:.aqua)
+ w.title="Download Manager";w.isReleasedWhenClosed=false;w.appearance=NSAppearance(named:.aqua)
  w.contentView=NSHostingView(rootView:LanguageList(pick:Pick(first ? "en":language),first:first){picked=$0;NSApp.stopModal()})
  w.center();NSApp.activate(ignoringOtherApps:true);NSApp.runModal(for:w);w.orderOut(nil)
  if let c=picked{UserDefaults.standard.set([c],forKey:"AppleLanguages");UserDefaults.standard.synchronize();store.set(c,forKey:"language")}

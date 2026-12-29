@@ -1,8 +1,8 @@
-# Kullanım koşulları · Mac Download Manager
+# Kullanım koşulları · Download Manager
 
 <!--nav-->
 
-[Gizlilik politikası](PRIVACY.tr.md) · [Mac Download Manager](../i18n/README.tr.md)
+[Gizlilik politikası](PRIVACY.tr.md) · [Download Manager](../i18n/README.tr.md)
 
 <sub>[English](../../TERMS.md) · [简体中文](TERMS.zh-Hans.md) · [繁體中文](TERMS.zh-Hant.md) · [Español](TERMS.es.md) · [Français](TERMS.fr.md) · [Deutsch](TERMS.de.md) · [Italiano](TERMS.it.md) · [Português](TERMS.pt.md) · [Nederlands](TERMS.nl.md) · [Svenska](TERMS.sv.md) · [Polski](TERMS.pl.md) · [Čeština](TERMS.cs.md) · [Magyar](TERMS.hu.md) · [Română](TERMS.ro.md) · [Ελληνικά](TERMS.el.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · **Türkçe** · [العربية](TERMS.ar.md) · [فارسی](TERMS.fa.md) · [עברית](TERMS.he.md) · [اردو](TERMS.ur.md) · [हिन्दी](TERMS.hi.md) · [বাংলা](TERMS.bn.md) · [தமிழ்](TERMS.ta.md) · [ไทย](TERMS.th.md) · [Tiếng Việt](TERMS.vi.md) · [Bahasa Indonesia](TERMS.id.md) · [Bahasa Melayu](TERMS.ms.md) · [Filipino](TERMS.fil.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md)</sub>
 
@@ -21,7 +21,7 @@ Bu özet yalnızca yol göstermek içindir. Geçerli olan, aşağıdaki koşulla
 
 ## 1. Bu koşullar hakkında
 
-Bu koşullar, sizinle Mac Download Manager yazarı (“yazar”) arasında bir sözleşmedir. Uygulamayı ve tarayıcı uzantısını (birlikte “uygulama”) kapsar. Kutuyu işaretleyip devam ederek koşulları kabul etmiş olursunuz. Kabul etmiyorsanız uygulamayı kullanmayın ve silin. **Kalın yazılan bölümler neler yapabileceğinizi veya yazarın sorumluluğunu sınırlar, bu yüzden lütfen dikkatle okuyun.**
+Bu koşullar, sizinle Download Manager yazarı (“yazar”) arasında bir sözleşmedir. Uygulamayı ve tarayıcı uzantısını (birlikte “uygulama”) kapsar. Kutuyu işaretleyip devam ederek koşulları kabul etmiş olursunuz. Kabul etmiyorsanız uygulamayı kullanmayın ve silin. **Kalın yazılan bölümler neler yapabileceğinizi veya yazarın sorumluluğunu sınırlar, bu yüzden lütfen dikkatle okuyun.**
 
 - “İçerik”, uygulamayla indirdiğiniz, kaydettiğiniz, dönüştürdüğünüz veya yüklediğiniz her şeydir; örneğin dosyalar, videolar, sesler, görseller ve metinler.
 - “Site”, yaptığınız veya ayarladığınız bir şey nedeniyle uygulamanın bağlandığı her web sitesi, sunucu, çevrimiçi hizmet veya başka bilgisayardır.

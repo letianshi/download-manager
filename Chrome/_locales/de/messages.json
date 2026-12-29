@@ -3,31 +3,31 @@
 "message": "de"
 },
 "name": {
-"message": "Mac Download Manager · Downloads und Video"
+"message": "Download Manager · Downloads und Video"
 },
 "description": {
-"message": "Übernimmt Downloads gängiger Dateien, findet Videos auf der aktuellen Seite und sendet sie an die Mac-Download-Manager-App auf Ihrem Mac."
+"message": "Übernimmt Downloads gängiger Dateien, findet Videos auf der aktuellen Seite und sendet sie an die Download-Manager-App auf Ihrem Mac."
 },
 "force": {
-"message": "Nächsten Download an Mac Download Manager senden (15 Sekunden)"
+"message": "Nächsten Download an Download Manager senden (15 Sekunden)"
 },
 "bypass": {
 "message": "Nächsten Download Chrome überlassen (15 Sekunden)"
 },
 "menuLink": {
-"message": "Mit Mac Download Manager laden"
+"message": "Mit Download Manager laden"
 },
 "menuSingle": {
-"message": "Mit Mac Download Manager in einer Anfrage laden (Einmal-Links)"
+"message": "Mit Download Manager in einer Anfrage laden (Einmal-Links)"
 },
 "menuSelected": {
-"message": "Ausgewählte Links mit Mac Download Manager laden"
+"message": "Ausgewählte Links mit Download Manager laden"
 },
 "menuAll": {
-"message": "Alle Links mit Mac Download Manager laden"
+"message": "Alle Links mit Download Manager laden"
 },
 "menuMedia": {
-"message": "Bilder und Videos dieser Seite mit Mac Download Manager laden"
+"message": "Bilder und Videos dieser Seite mit Download Manager laden"
 },
 "s0": {
 "message": "Downloads"
@@ -189,7 +189,7 @@
 "message": "Gespeichert"
 },
 "s53": {
-"message": "Mit Mac Download Manager verbunden · Link mit gedrückter Wahltaste anklicken, um mit Chrome zu laden"
+"message": "Mit Download Manager verbunden · Link mit gedrückter Wahltaste anklicken, um mit Chrome zu laden"
 },
 "s54": {
 "message": "Videofeld auf dieser Website wieder anzeigen"
@@ -201,7 +201,7 @@
 "message": "Von der Seite angeboten"
 },
 "s57": {
-"message": "An Mac Download Manager gesendet"
+"message": "An Download Manager gesendet"
 },
 "s58": {
 "message": "Der Link hat sich geändert oder das Senden ist fehlgeschlagen. Öffnen Sie dieses Feld erneut."
@@ -213,7 +213,7 @@
 "message": "Separater Download"
 },
 "s61": {
-"message": "Abspielen ist nicht nötig. Sie können die Seite schließen, sobald Mac Download Manager den Download hat."
+"message": "Abspielen ist nicht nötig. Sie können die Seite schließen, sobald Download Manager den Download hat."
 },
 "s62": {
 "message": "Laden Sie die Videoseite neu und versuchen Sie es erneut."
@@ -231,7 +231,7 @@
 "message": "Beste Qualität"
 },
 "s67": {
-"message": "An Mac Download Manager senden"
+"message": "An Download Manager senden"
 },
 "s68": {
 "message": "Gesendet"
@@ -297,7 +297,7 @@
 "message": "Diese Seite wird nicht unterstützt."
 },
 "s89": {
-"message": "Dieses Video ist kopiergeschützt. Mac Download Manager lädt es nicht."
+"message": "Dieses Video ist kopiergeschützt. Download Manager lädt es nicht."
 },
 "s90": {
 "message": "Zeitüberschreitung beim Prüfen der Qualitäten. Versuchen Sie es später erneut."
@@ -321,7 +321,7 @@
 "message": "Länge {}"
 },
 "s97": {
-"message": "Mac Download Manager: Dieses Video laden"
+"message": "Download Manager: Dieses Video laden"
 },
 "s98": {
 "message": "Dieses Video laden"
@@ -330,10 +330,10 @@
 "message": "Feld ausblenden"
 },
 "s100": {
-"message": "An Mac Download Manager gesendet"
+"message": "An Download Manager gesendet"
 },
 "s101": {
-"message": "Senden fehlgeschlagen. Prüfen Sie Mac Download Manager."
+"message": "Senden fehlgeschlagen. Prüfen Sie Download Manager."
 },
 "s102": {
 "message": "Start nicht möglich. Versuchen Sie es erneut."
@@ -372,7 +372,7 @@
 "message": "Das Hauptvideo dieser Seite ist nicht das laufende. Möglicherweise läuft Werbung."
 },
 "s114": {
-"message": "Mac Download Manager hat keine vollständige Datei oder Qualitätsliste gefunden."
+"message": "Download Manager hat keine vollständige Datei oder Qualitätsliste gefunden."
 },
 "s115": {
 "message": "Qualitäten erneut prüfen"
@@ -399,7 +399,7 @@
 "message": "Gespeichert {}"
 },
 "s123": {
-"message": "{} bis {} fehlt. Mac Download Manager holt diesen Teil automatisch nach."
+"message": "{} bis {} fehlt. Download Manager holt diesen Teil automatisch nach."
 },
 "s124": {
 "message": "Video wird geholt. Schließen oder laden Sie die Seite nicht neu."
@@ -441,7 +441,7 @@
 "message": "Auf dieser Website nie anzeigen"
 },
 "s137": {
-"message": "Ausgewählte Links mit Mac Download Manager laden ({})"
+"message": "Ausgewählte Links mit Download Manager laden ({})"
 },
 "s138": {
 "message": "Das Video ist kopiergeschützt. Gestoppt, nichts gespeichert."
@@ -459,22 +459,22 @@
 "message": "Speichern fehlgeschlagen. Versuchen Sie es erneut."
 },
 "s143": {
-"message": "Wird an Mac Download Manager gesendet"
+"message": "Wird an Download Manager gesendet"
 },
 "s144": {
-"message": "Gesendet. Bestätigen Sie den Download in Mac Download Manager."
+"message": "Gesendet. Bestätigen Sie den Download in Download Manager."
 },
 "s145": {
 "message": "Laden in Teilen fehlgeschlagen. Neuer Versuch am Stück."
 },
 "s146": {
-"message": "Die Mac-Download-Manager-App wurde nicht gefunden. Installieren Sie sie neu."
+"message": "Die Download-Manager-App wurde nicht gefunden. Installieren Sie sie neu."
 },
 "s147": {
-"message": "Nicht mit Mac Download Manager verbunden. Öffnen Sie die Mac-Download-Manager-App einmal."
+"message": "Nicht mit Download Manager verbunden. Öffnen Sie die Download-Manager-App einmal."
 },
 "s148": {
-"message": "Nicht mit Mac Download Manager verbunden. Öffnen Sie die Mac-Download-Manager-App einmal."
+"message": "Nicht mit Download Manager verbunden. Öffnen Sie die Download-Manager-App einmal."
 },
 "s149": {
 "message": "Schnell, in Teilen"
@@ -486,7 +486,7 @@
 "message": "Zum Ändern klicken"
 },
 "s152": {
-"message": "Lädt in kleinen Playern unten links. Bestätigen Sie danach in Mac Download Manager."
+"message": "Lädt in kleinen Playern unten links. Bestätigen Sie danach in Download Manager."
 },
 "s153": {
 "message": "YouTube verlangt eine Anmeldung, daher ist der separate Download nicht verfügbar. Nutzen Sie oben „Beim Abspielen speichern“."
@@ -507,10 +507,10 @@
 "message": "wartet auf das Ende der Werbung"
 },
 "s159": {
-"message": "Die Verbindung zu Mac Download Manager ging verloren. Prüfen Sie die Downloadliste und versuchen Sie es erneut."
+"message": "Die Verbindung zu Download Manager ging verloren. Prüfen Sie die Downloadliste und versuchen Sie es erneut."
 },
 "s160": {
-"message": "Übertragung beendet. Das Ergebnis sehen Sie in Mac Download Manager."
+"message": "Übertragung beendet. Das Ergebnis sehen Sie in Download Manager."
 },
 "s161": {
 "message": "Kopieren"

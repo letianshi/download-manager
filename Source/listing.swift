@@ -13,7 +13,7 @@ struct Listed:Decodable{
 // 插件是一⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠个 .js 文件，开头的注释写明名称、适用网站和允许访问的网站：
 //   //⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ @name 名称    // @match example.org    // @host cdn.example.org
 // 其中的 ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠resolve(url) 返回 {title,files:[{path,url,size,sum}]}。插件在单独的进程里运行，不能读写文件，
-// 只能用 ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠mdm.get(url) 以 https 读取自己声明的网站，最长 40 秒
+// 只能用 ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠dm.get(url) 以 https 读取自己声明的网站，最长 40 秒
 struct Plugin:Identifiable{
  var file:URL,name:String,match:[String],hosts:[String];var id:String{file.lastPathComponent}
  static let folder=root.appendingPathComponent("Plugins")
@@ -42,14 +42,14 @@ private final class PluginNet:NSObject,URLSessionTaskDelegate{
   done.wait();session.invalidateAndCancel();return out
  }
 }
-// Mac Download Manager --resolve 插件文件，网址从标准输入读取
+// Download Manager --resolve 插件文件，网址从标准输入读取
 func runPlugin(_ path:String)->Never{
  alarm(40)
  func end(_ s:String)->Never{print(s);exit(s.contains("\"error\"") ? 3:0)}
  let bad="{\"error\":\"plugin\"}"
  guard let p=Plugin(URL(fileURLWithPath:path)),let code=try? String(contentsOf:p.file,encoding:.utf8),let link=readLine(),let js=JSContext() else{end(bad)}
  let net=PluginNet(p.hosts),get:@convention(block)(String)->String?={net.get($0)}
- let api=JSValue(newObjectIn:js);api?.setObject(get,forKeyedSubscript:"get" as NSString);js.setObject(api,forKeyedSubscript:"mdm" as NSString)
+ let api=JSValue(newObjectIn:js);api?.setObject(get,forKeyedSubscript:"get" as NSString);for n in ["dm","mdm"]{js.setObject(api,forKeyedSubscript:n as NSString)} // mdm 是改名前的叫法，旧插件还在用
  js.evaluateScript(code)
  guard js.exception==nil,let v=js.objectForKeyedSubscript("resolve")?.call(withArguments:[link]),js.exception==nil,let o=v.toObject() as? [String:Any],JSONSerialization.isValidJSONObject(o),let d=try? JSONSerialization.data(withJSONObject:o) else{end(bad)}
  end(String(decoding:d,as:UTF8.self))
@@ -138,7 +138,7 @@ extension Model{
  func addPlugin(){
   let p=NSOpenPanel();p.allowedContentTypes=[.init(filenameExtension:"js") ?? .data]
   guard p.runModal() == .OK,let f=p.url else{return}
-  guard let g=Plugin(f) else{tell("这不是有效的 Mac Download Manager 插件");return}
+  guard let g=Plugin(f) else{tell("这不是有效的 Download Manager 插件");return}
   let a=NSAlert();a.messageText=tr("要添加插件“\(g.name)”吗？");a.informativeText=tr("只添加你信任的插件。它可以访问以下网站：")+"\n"+Array(Set(g.hosts)).sorted().joined(separator:"\n")
   a.addButton(withTitle:tr("添加"));a.addButton(withTitle:tr("取消"));guard a.runModal() == .alertFirstButtonReturn else{return}
   try? fm.createDirectory(at:Plugin.folder,withIntermediateDirectories:true)
@@ -179,7 +179,7 @@ struct PluginPage:View{
  var body:some View{
   let all=Plugin.all
   VStack(alignment:.leading,spacing:10){
-   Text("插件让 Mac Download Manager 支持更多网站。它们不能读写你的文件，只能访问自己声明的网站。").foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
+   Text("插件让 Download Manager 支持更多网站。它们不能读写你的文件，只能访问自己声明的网站。").foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
    ScrollView{VStack(alignment:.leading,spacing:6){ForEach(all){p in
     HStack{Text(verbatim:p.name).lineLimit(1);Text(verbatim:p.match.joined(separator:" ")).lineLimit(1).foregroundStyle(.secondary);Spacer();Button("删除"){try? fm.removeItem(at:p.file);m.objectWillChange.send()}}
    }}.frame(maxWidth:.infinity,alignment:.leading).padding(8)}.frame(height:140).background(Color.paper).border(Color.track)

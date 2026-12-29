@@ -16,12 +16,12 @@ body:
   - type: input
     id: version
     attributes:
-      label: Mac Download Manager and macOS versions / Mac Download Manager 和 macOS 版本
-      description: The Mac Download Manager version is under Help → About Mac Download Manager / Mac Download Manager 版本在“帮助 → 关于 Mac Download Manager”
+      label: Download Manager and macOS versions / Download Manager 和 macOS 版本
+      description: The Download Manager version is under Help → About Download Manager / Download Manager 版本在“帮助 → 关于 Download Manager”
     validations:
       required: true
   - type: textarea
     id: report
     attributes:
       label: Diagnostics / 诊断信息
-      description: For video problems, choose “Copy Diagnostics” in the Mac Download Manager menu on the page and paste it here. It includes the site name but no full links / 视频问题可以在网页的 Mac Download Manager 菜单里点“复制诊断信息”，粘贴到这里。其中包含网站名称，不含完整链接
+      description: For video problems, choose “Copy Diagnostics” in the Download Manager menu on the page and paste it here. It includes the site name but no full links / 视频问题可以在网页的 Download Manager 菜单里点“复制诊断信息”，粘贴到这里。其中包含网站名称，不含完整链接

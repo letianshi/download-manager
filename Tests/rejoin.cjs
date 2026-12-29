@@ -1,12 +1,12 @@
 // Copyright ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠(c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
-// 第 14 轮：浏览器或 Mac Download Manager 重启后，扩展按资料标识找回保存的会话断点并续传。
-// 运行真实的 Source/bridge.py（临时目录），由本测试扮演 Mac Download Manager 一侧，扩展代码为真实的 Chrome/worker.js。
+// 第 14 轮：浏览器或 Download Manager 重启后，扩展按资料标识找回保存的会话断点并续传。
+// 运行真实的 Source/bridge.py（临时目录），由本测试扮演 Download Manager 一侧，扩展代码为真实的 Chrome/worker.js。
 const fs=require('node:fs'),os=require('node:os'),vm=require('node:vm'),path=require('node:path'),cp=require('node:child_process'),assert=require('node:assert/strict')
 const root=fs.mkdtempSync(path.join(os.tmpdir(),'flux-rejoin-'))
 const host=path.join(root,'host.py')
 let src=fs.readFileSync(path.join(__dirname,'../Source/bridge.py'),'utf8')
 src=src.replace("Path.home()/'Library/Application Support/FluxLocal'",'Path('+JSON.stringify(root)+')')
- .split("subprocess.run(['/usr/bin/pgrep','-x','MacDownloadMgr'],stdout=subprocess.DEVNULL).returncode").join('0')
+ .split("subprocess.run(['/usr/bin/pgrep','-x','DownloadManager'],stdout=subprocess.DEVNULL).returncode").join('0')
 fs.writeFileSync(host,src)
 const size=6*1048576+5,offset=2*1048576,tag='"r1"',start='https://site.test/files/big.bin',cdn='https://cdn.test/big.bin'
 const body=Buffer.alloc(size);for(let i=0;i<size;i++)body[i]=(i*13+7)%251
@@ -49,12 +49,12 @@ function job(id,state,anon=false,extra={}){
 const inbox=f=>path.join(root,'Inbox',f)
 ;(async()=>{
  fs.mkdirSync(path.join(root,'Inbox'))
- // 1 正常续传：重连 → Mac Download Manager 请求数据 → 扩展从断点按 If-Range 续传 → 结果与原文件一致
+ // 1 正常续传：重连 → Download Manager 请求数据 → 扩展从断点按 If-Range 续传 → 结果与原文件一致
  const A='A1B2C3D4-0000-4000-8000-000000000001'
  job(A,'会话中断，已保存断点')
  await ctx.resumeSaved()
- assert(await until(()=>fs.existsSync(inbox(A+'.rejoin'))),'桥接程序应通知 Mac Download Manager 重新接入')
- fs.writeFileSync(inbox(A+'.need'),'')          // Mac Download Manager 开始这个任务
+ assert(await until(()=>fs.existsSync(inbox(A+'.rejoin'))),'桥接程序应通知 Download Manager 重新接入')
+ fs.writeFileSync(inbox(A+'.need'),'')          // Download Manager 开始这个任务
  assert(await until(()=>fs.existsSync(inbox(A+'.ready'))),'应生成完整文件')
  assert.deepEqual(fs.readFileSync(inbox(A+'.ready')),body)
  assert.equal(calls[0].range,`bytes=${offset}-${offset+1048575}`)
@@ -69,7 +69,7 @@ const inbox=f=>path.join(root,'Inbox',f)
  assert(await until(()=>fs.existsSync(inbox(B+'.rejoin'))))
  fs.writeFileSync(inbox(B+'.need'),'')
  assert(await until(()=>fs.existsSync(inbox(B+'.error'))||!fs.existsSync(inbox(B+'.watch'))),'应报错')
- // 结束后不得残留标记，否则 Mac Download Manager 会一直等待已经退出的桥接进程
+ // 结束后不得残留标记，否则 Download Manager 会一直等待已经退出的桥接进程
  assert(await until(()=>![A,B].some(x=>fs.existsSync(inbox(x+'.watch'))||fs.existsSync(inbox(x+'.lock')))),'不得残留 .watch/.lock')
  assert(calls.length&&calls.every(c=>c.cred==='omit'))
  assert(!fs.existsSync(inbox(B+'.ready')),'不得生成成品')

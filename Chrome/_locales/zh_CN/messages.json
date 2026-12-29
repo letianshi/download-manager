@@ -3,30 +3,30 @@
 "message": "zh_CN"
 },
 "name": {
-"message": "Mac Download Manager · 下载与视频"
+"message": "Download Manager · 下载与视频"
 },
 "description": {
-"message": "自动接管常见文件，识别当前页面的视频并发送至本机 Mac Download Manager。"
+"message": "自动接管常见文件，识别当前页面的视频并发送至本机 Download Manager。"
 },
 "force": {
-"message": "下一次下载强制交给 Mac Download Manager（15 秒）"
+"message": "下一次下载强制交给 Download Manager（15 秒）"
 },
 "bypass": {
 "message": "下一次下载交给 Chrome（15 秒）"
 },
 "menuLink": {
-"message": "用 Mac Download Manager 下载"
+"message": "用 Download Manager 下载"
 },
 "menuSingle": {
-"message": "Mac Download Manager 单次请求下载（一次性链接）"
+"message": "Download Manager 单次请求下载（一次性链接）"
 },
 "menuSelected": {
-"message": "用 Mac Download Manager 下载所选链接"
+"message": "用 Download Manager 下载所选链接"
 },
 "menuAll": {
-"message": "用 Mac Download Manager 下载全部链接"
+"message": "用 Download Manager 下载全部链接"
 },
 "menuMedia": {
-"message": "用 Mac Download Manager 下载本页的图片和视频"
+"message": "用 Download Manager 下载本页的图片和视频"
 }
 }

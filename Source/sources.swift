@@ -53,7 +53,7 @@ extension Model{
   guard editing==nil,!media,!auth,incoming?.sessionSource != true,["http","https"].contains(url.scheme?.lowercased()),
    let old=items.first(where:{$0.file==nil && active[$0.id]==nil && $0.id != incoming?.id && $0.state != "等待中 · 确认" && $0.stream != true && $0.torrent != true && $0.sessionSource != true && $0.url != url && $0.done>0 && ($0.name==filename || $0.url.lastPathComponent==url.lastPathComponent) && (expected<=0 || $0.total<=0 || $0.total==expected)}) else{return false}
   let a=NSAlert();a.messageText=tr("列表里有一个未完成的同名文件，要用新地址接着下载吗？")
-  a.informativeText="“\(old.name)”    "+tr(old.status)+"\n"+tr("Mac Download Manager 会先核对内容，一致才接着下载。")
+  a.informativeText="“\(old.name)”    "+tr(old.status)+"\n"+tr("Download Manager 会先核对内容，一致才接着下载。")
   for t in ["接着下载","作为新任务添加","取消"]{a.addButton(withTitle:tr(t))}
   switch a.runModal(){
   case .alertFirstButtonReturn:renew(old.id,url);return true

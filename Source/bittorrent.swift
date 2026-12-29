@@ -69,7 +69,7 @@ extension Worker{
   let made=try fm.contentsOfDirectory(at:out,includingPropertiesForKeys:nil)
   guard made.count==1,let one=made.first else{throw Failure("BT 下载失败，请稍后再试")}
   Seeds.shared.prepare(item.id,meta,one,t.secret,item.select,prefs)
-  FileTools.mark(one,Array(("0083;"+String(Int(Date().timeIntervalSince1970),radix:16)+";Mac Download Manager;").utf8))
+  FileTools.mark(one,Array(("0083;"+String(Int(Date().timeIntervalSince1970),radix:16)+";Download Manager;").utf8))
   var x=item;x.name=Torrent.fileName(one.lastPathComponent)
   return try finish(x,one,d)
  }
@@ -93,7 +93,7 @@ enum Trackers{
   }.resume()
  }
 }
-// 下载完成⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠后继续做种。用克隆的副本，不会改动用户的文件；退出 Mac Download Manager 即停止
+// 下载完成⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠后继续做种。用克隆的副本，不会改动用户的文件；退出 Download Manager 即停止
 final class Seeds:ObservableObject{
  static let shared=Seeds()
  private let base=root.appendingPathComponent("Seeds"),lock=NSLock()

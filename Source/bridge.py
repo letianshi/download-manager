@@ -5,7 +5,7 @@ from pathlib import Path
 os.umask(0o077)
 root=Path.home()/'Library/Application Support/FluxLocal'
 revision='6c7473fb00aff6741f8c'
-# 随应用一起⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠打包：MacDownloadManager.app/Contents/Resources/bridge.py
+# 随应用一起⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠打包：DownloadManager.app/Contents/Resources/bridge.py
 app=Path(__file__).resolve().parents[2]
 pointer=Path(__file__).with_name('app-path')
 if pointer.exists():app=Path(pointer.read_text())
@@ -236,7 +236,7 @@ def join_capture(path,info,stopped=lambda:False,held=lambda:False,progress=lambd
    if graph:cmd+=['-filter_complex',';'.join(graph)]
    cmd+=['-map',f'{vi[0]}:v:0',*sound_map,'-c:v','copy']
   cmd+=['-c:a','aac','-map_metadata','-1','-avoid_negative_ts','make_zero','-movflags','+faststart','-f','mp4','out.mp4']
-  # 合并期间报⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠告进度；在 Mac Download Manager 里暂停时冻结编码，移除任务时立即结束
+  # 合并期间报⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠告进度；在 Download Manager 里暂停时冻结编码，移除任务时立即结束
   def encode(cmd):
    import signal
    log=d/'progress';log.unlink(missing_ok=True);frozen=False
@@ -302,7 +302,7 @@ def relay(path,obj):
   def wait_resume():
    while hold.exists():
     if path.with_suffix('.reply').exists() or not path.with_suffix('.watch').exists():raise InterruptedError()
-    if subprocess.run(['/usr/bin/pgrep','-x','MacDownloadMgr'],stdout=subprocess.DEVNULL).returncode:raise InterruptedError()
+    if subprocess.run(['/usr/bin/pgrep','-x','DownloadManager'],stdout=subprocess.DEVNULL).returncode:raise InterruptedError()
     if select.select([sys.stdin.buffer],[],[],.3)[0]:raise EOFError()
   with partial.open('r+b' if cp else 'x+b') as f:
    if cp:
@@ -419,7 +419,7 @@ def connected(obj):
  except OSError:pass
 def latest_extension():
  # 应用放在固⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠定文件夹里的扩展版本；扩展发现更新后自己重新载入
- try:return str(json.loads((root/'Mac Download Manager Extension/manifest.json').read_text())['version'])
+ try:return str(json.loads((root/'Download Manager Extension/manifest.json').read_text())['version'])
  except (OSError,ValueError,KeyError,TypeError):return ''
 def main():
  n=struct.unpack('<I',sys.stdin.buffer.read(4))[0]
@@ -488,7 +488,7 @@ def main():
  return wait_task(path,obj)
 def wait_task(path,obj):
  # 先清理临时⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠标记再发送最终状态：扩展收到最终状态就会断开，Chrome 随即结束本进程，
- # 若先发送，⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠.watch 等标记可能残留，Mac Download Manager 会一直等待已经不存在的桥接进程
+ # 若先发送，⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠.watch 等标记可能残留，Download Manager 会一直等待已经不存在的桥接进程
  try:status=outcome(path,obj)
  finally:
   for suffix in (".need",".partial",".ready",".error",".total",".hold",".rejoin",".merge",".mergenext"):path.with_suffix(suffix).unlink(missing_ok=True)
@@ -519,7 +519,7 @@ def outcome(path,obj):
    if task and not obj.get('_saved') and not task['state'].startswith(('连接中','下载中','已暂停','等待中')):return 'handled' if used else 'failed'
    if not task and _>15:return 'failed'
   except (OSError,ValueError):pass
-  if _%25==20 and subprocess.run(['/usr/bin/pgrep','-x','MacDownloadMgr'],stdout=subprocess.DEVNULL).returncode:return 'failed'
+  if _%25==20 and subprocess.run(['/usr/bin/pgrep','-x','DownloadManager'],stdout=subprocess.DEVNULL).returncode:return 'failed'
   time.sleep(.2)
  return 'failed'
 main()

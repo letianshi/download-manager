@@ -3,7 +3,7 @@
 import base64,http.server,json,os,shutil,socket,subprocess,sys,tempfile,threading,time,urllib.parse as U
 from pathlib import Path
 sys.dont_write_bytecode=True
-G=Path(__file__).resolve().parents[1];A=G/'MacDownloadManager.app/Contents';L=A/'Resources/listing.py'
+G=Path(__file__).resolve().parents[1];A=G/'DownloadManager.app/Contents';L=A/'Resources/listing.py'
 def call(job,code=0):
     r=subprocess.run([sys.executable,'-I','-B',L],input=json.dumps(job)+'\n',capture_output=True,text=True,timeout=60);assert r.returncode==code,(job,r);return [json.loads(x) for x in r.stdout.splitlines()]
 class Dav(http.server.BaseHTTPRequestHandler):
@@ -47,9 +47,9 @@ with tempfile.TemporaryDirectory(prefix='flux-ls-') as t:
     finally:p.terminate();p.wait()
     # 插件
     def plugin(body,head='// @name 示例\n// @match example.org\n'):
-        f=t/'p.js';f.write_text(head+body);r=subprocess.run([A/'MacOS/MacDownloadMgr','--resolve',f],input='https://example.org/a\n',capture_output=True,text=True,timeout=60,env=dict(HOME=str(t),CFFIXED_USER_HOME=str(t),PATH='/usr/bin:/bin'));return r.returncode,r.stdout
+        f=t/'p.js';f.write_text(head+body);r=subprocess.run([A/'MacOS/DownloadManager','--resolve',f],input='https://example.org/a\n',capture_output=True,text=True,timeout=60,env=dict(HOME=str(t),CFFIXED_USER_HOME=str(t),PATH='/usr/bin:/bin'));return r.returncode,r.stdout
     c,o=plugin("function resolve(u){return{title:'T',files:[{path:'x.bin',url:u+'/x.bin',size:3}]}}");assert c==0 and json.loads(o)['files'][0]['url']=='https://example.org/a/x.bin',o
-    c,o=plugin(f"function resolve(u){{return{{files:[],a:[mdm.get('{D}'),mdm.get('https://other.example/'),mdm.get('file:///etc/hosts')].map(x=>x===null||x===undefined),b:typeof require,c:typeof ObjC,d:typeof XMLHttpRequest}}}}");o=json.loads(o);assert o['a']==[True]*3 and {o[k] for k in'bcd'}=={'undefined'},o
+    c,o=plugin(f"function resolve(u){{return{{files:[],a:[dm.get('{D}'),mdm.get('{D}'),dm.get('https://other.example/'),dm.get('file:///etc/hosts')].map(x=>x===null||x===undefined),b:typeof require,c:typeof ObjC,d:typeof XMLHttpRequest}}}}");o=json.loads(o);assert o['a']==[True]*4 and {o[k] for k in'bcd'}=={'undefined'},o
     assert plugin("function resolve(u){throw 1}")[0]==3 and plugin("x",'// @name a\n')[0]==3
     assert not (t/'Library').exists() or not list((t/'Library').rglob('items.json'))
 print('PASS WebDAV、SFTP 和插件')

@@ -4,13 +4,13 @@
 
 ## 支持的版本
 
-只修复[最新版本](https://github.com/letianshi/mac-download-manager/releases/latest)。报告之前，请先确认最新版本里问题仍然存在。
+只修复[最新版本](https://github.com/letianshi/download-manager/releases/latest)。报告之前，请先确认最新版本里问题仍然存在。
 
 ## 私下报告
 
 请不要在公开的 Issue 里描述安全问题。
 
-1. 打开项目的 [Security 页面](https://github.com/letianshi/mac-download-manager/security)，点“**Report a vulnerability**”。你在那里写的内容只有作者能看到。
+1. 打开项目的 [Security 页面](https://github.com/letianshi/download-manager/security)，点“**Report a vulnerability**”。你在那里写的内容只有作者能看到。
 2. 如果没有这个按钮，请提交一个 Issue，只写明你发现了安全问题、需要私下发送的方式，不要写任何细节。
 
 有用的信息：
@@ -30,7 +30,7 @@
 
 ## 涵盖范围
 
-- 应用、浏览器扩展、`mdm` 命令、手机页面和 aria2 接口
+- 应用、浏览器扩展、`dm` 命令、手机页面和 aria2 接口
 - 安装包和安装脚本
 - 应用使用 FFmpeg、yt-dlp、aria2 和 Python 的方式
 

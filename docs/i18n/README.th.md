@@ -2,13 +2,13 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Mac Download Manager
+# Download Manager
 
 **โปรแกรมจัดการดาวน์โหลดฟรีสำหรับ Mac**<br>บันทึกวิดีโอจากเว็บด้วยความคมชัดที่คุณเลือก และดาวน์โหลดไฟล์ใหญ่ต่อจากจุดที่ค้างไว้
 
-<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="../images/buttons/download-th.webp" height="60" alt="ดาวน์โหลดสำหรับ Mac"></a>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-th.webp" height="60" alt="ดาวน์โหลดสำหรับ Mac"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -32,7 +32,7 @@
 </tr>
 </table>
 
-[ใช้ทำอะไรได้บ้าง](#use) · [ติดตั้ง Mac Download Manager](#install) · [คุณสมบัติ](#features) · [ข้อจำกัด](#limits) · [คำถามที่พบบ่อย](#faq) · [เอกสาร](#documentation)
+[ใช้ทำอะไรได้บ้าง](#use) · [ติดตั้ง Download Manager](#install) · [คุณสมบัติ](#features) · [ข้อจำกัด](#limits) · [คำถามที่พบบ่อย](#faq) · [เอกสาร](#documentation)
 
 </div>
 
@@ -84,33 +84,33 @@ Wi-Fi หลุดหรือ Mac หลับไป แอปจะทำต�
 
 <a id="install"></a>
 
-## ติดตั้ง Mac Download Manager
+## ติดตั้ง Download Manager
 
 ต้องใช้ Mac ที่มีชิป Apple (M1 ขึ้นไป) และ macOS 14 ขึ้นไป
 
 ### เทอร์มินัล
 
 ```bash
-curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh | bash
+curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | bash
 ```
 
 สคริปต์จะดาวน์โหลดเวอร์ชันล่าสุด ตรวจ SHA-256 แล้วติดตั้ง หากต้องการอัปเดต ให้ออกจากแอปแล้วรันบรรทัดเดิมอีกครั้ง วิธีนี้มักข้ามการตรวจแอปที่ดาวน์โหลดมาของ macOS จึงอ่าน [install.sh](../../install.sh) ก่อนได้
 
 ### ไฟล์ดิสก์อิมเมจ
 
-1. [ไฟล์ดิสก์อิมเมจ (.dmg)](https://github.com/letianshi/mac-download-manager/releases/latest)
-2. ลาก Mac Download Manager ไปยังโฟลเดอร์ “**แอปพลิเคชัน**”
-3. เปิด Mac Download Manager จาก “**แอปพลิเคชัน**” macOS จะแจ้งว่าไม่สามารถตรวจสอบยืนยันผู้พัฒนาได้ ให้คลิก “**เสร็จสิ้น**”
-4. เปิด “**การตั้งค่าระบบ**” → “**ความเป็นส่วนตัวและความปลอดภัย**” เลื่อนลงไปที่ Mac Download Manager แล้วคลิก “**ยืนยันจะเปิด**” ทำเพียงครั้งเดียว
+1. [ไฟล์ดิสก์อิมเมจ (.dmg)](https://github.com/letianshi/download-manager/releases/latest)
+2. ลาก Download Manager ไปยังโฟลเดอร์ “**แอปพลิเคชัน**”
+3. เปิด Download Manager จาก “**แอปพลิเคชัน**” macOS จะแจ้งว่าไม่สามารถตรวจสอบยืนยันผู้พัฒนาได้ ให้คลิก “**เสร็จสิ้น**”
+4. เปิด “**การตั้งค่าระบบ**” → “**ความเป็นส่วนตัวและความปลอดภัย**” เลื่อนลงไปที่ Download Manager แล้วคลิก “**ยืนยันจะเปิด**” ทำเพียงครั้งเดียว
 5. เลือกภาษา แล้วอ่านและยอมรับข้อกำหนด
 
 ### เชื่อมต่อเบราว์เซอร์
 
-ทำตามขั้นตอนใน Mac Download Manager เพื่อเชื่อมต่อ Chrome:
+ทำตามขั้นตอนใน Download Manager เพื่อเชื่อมต่อ Chrome:
 
 1. เปิด Chrome วาง chrome://extensions ในแถบที่อยู่ แล้วกด Return
 2. เปิด “โหมดนักพัฒนาซอฟต์แวร์” ที่มุมขวาบนของหน้า และเปิดไว้ตลอด
-3. ลากโฟลเดอร์ Mac Download Manager Extension จาก Finder ไปที่หน้านั้น
+3. ลากโฟลเดอร์ Download Manager Extension จาก Finder ไปที่หน้านั้น
 
 <a id="features"></a>
 
@@ -120,7 +120,7 @@ curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/main-th-dark.webp">
-  <img src="images/main-th.webp" width="900" alt="Mac Download Manager">
+  <img src="images/main-th.webp" width="900" alt="Download Manager">
 </picture>
 
 </div>

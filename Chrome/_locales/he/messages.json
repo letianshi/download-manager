@@ -3,31 +3,31 @@
 "message": "he"
 },
 "name": {
-"message": "Mac Download Manager · הורדות ווידאו"
+"message": "Download Manager · הורדות ווידאו"
 },
 "description": {
-"message": "לוקח הורדות של קבצים נפוצים, מוצא סרטונים בדף הנוכחי ושולח אותם ליישום Mac Download Manager ב‑Mac."
+"message": "לוקח הורדות של קבצים נפוצים, מוצא סרטונים בדף הנוכחי ושולח אותם ליישום Download Manager ב‑Mac."
 },
 "force": {
-"message": "שליחת ההורדה הבאה ל‑Mac Download Manager (15 שניות)"
+"message": "שליחת ההורדה הבאה ל‑Download Manager (15 שניות)"
 },
 "bypass": {
 "message": "השארת ההורדה הבאה ל‑Chrome (15 שניות)"
 },
 "menuLink": {
-"message": "הורדה עם Mac Download Manager"
+"message": "הורדה עם Download Manager"
 },
 "menuSingle": {
-"message": "הורדה עם Mac Download Manager בבקשה אחת (קישורים חד־פעמיים)"
+"message": "הורדה עם Download Manager בבקשה אחת (קישורים חד־פעמיים)"
 },
 "menuSelected": {
-"message": "הורדת הקישורים שנבחרו עם Mac Download Manager"
+"message": "הורדת הקישורים שנבחרו עם Download Manager"
 },
 "menuAll": {
-"message": "הורדת כל הקישורים עם Mac Download Manager"
+"message": "הורדת כל הקישורים עם Download Manager"
 },
 "menuMedia": {
-"message": "הורדת התמונות והסרטונים בדף זה עם Mac Download Manager"
+"message": "הורדת התמונות והסרטונים בדף זה עם Download Manager"
 },
 "s0": {
 "message": "הורדות"
@@ -189,7 +189,7 @@
 "message": "נשמר"
 },
 "s53": {
-"message": "מחובר ל‑Mac Download Manager · לחיצה על קישור עם Option מורידה ב‑Chrome"
+"message": "מחובר ל‑Download Manager · לחיצה על קישור עם Option מורידה ב‑Chrome"
 },
 "s54": {
 "message": "הצגת חלונית הווידאו שוב באתר זה"
@@ -201,7 +201,7 @@
 "message": "מוצע על ידי הדף"
 },
 "s57": {
-"message": "נשלח ל‑Mac Download Manager"
+"message": "נשלח ל‑Download Manager"
 },
 "s58": {
 "message": "הקישור השתנה או שהשליחה נכשלה. יש לפתוח שוב את החלונית."
@@ -213,7 +213,7 @@
 "message": "הורדה נפרדת"
 },
 "s61": {
-"message": "אין צורך לנגן. אפשר לסגור את הדף אחרי ש‑Mac Download Manager קיבל את ההורדה."
+"message": "אין צורך לנגן. אפשר לסגור את הדף אחרי ש‑Download Manager קיבל את ההורדה."
 },
 "s62": {
 "message": "יש לטעון מחדש את דף הווידאו ולנסות שוב."
@@ -231,7 +231,7 @@
 "message": "האיכות הטובה ביותר"
 },
 "s67": {
-"message": "שליחה ל‑Mac Download Manager"
+"message": "שליחה ל‑Download Manager"
 },
 "s68": {
 "message": "נשלח"
@@ -297,7 +297,7 @@
 "message": "דף זה אינו נתמך."
 },
 "s89": {
-"message": "סרטון זה מוגן מפני העתקה. ‏Mac Download Manager אינו מוריד אותו."
+"message": "סרטון זה מוגן מפני העתקה. ‏Download Manager אינו מוריד אותו."
 },
 "s90": {
 "message": "זמן בדיקת האיכויות פג. יש לנסות שוב מאוחר יותר."
@@ -321,7 +321,7 @@
 "message": "אורך {}"
 },
 "s97": {
-"message": "Mac Download Manager: הורדת סרטון זה"
+"message": "Download Manager: הורדת סרטון זה"
 },
 "s98": {
 "message": "הורדת סרטון זה"
@@ -330,10 +330,10 @@
 "message": "הסתרת החלונית"
 },
 "s100": {
-"message": "נשלח ל‑Mac Download Manager"
+"message": "נשלח ל‑Download Manager"
 },
 "s101": {
-"message": "השליחה נכשלה. יש לבדוק את Mac Download Manager."
+"message": "השליחה נכשלה. יש לבדוק את Download Manager."
 },
 "s102": {
 "message": "לא ניתן להתחיל. יש לנסות שוב."
@@ -372,7 +372,7 @@
 "message": "הסרטון שמתנגן אינו הסרטון הראשי בדף. ייתכן שמתנגנת פרסומת."
 },
 "s114": {
-"message": "‏Mac Download Manager לא מצא קובץ שלם או רשימת איכויות."
+"message": "‏Download Manager לא מצא קובץ שלם או רשימת איכויות."
 },
 "s115": {
 "message": "בדיקת האיכויות שוב"
@@ -399,7 +399,7 @@
 "message": "נשמר {}"
 },
 "s123": {
-"message": "חסר מ־{} עד {}. ‏Mac Download Manager יחזור לחלק זה אוטומטית."
+"message": "חסר מ־{} עד {}. ‏Download Manager יחזור לחלק זה אוטומטית."
 },
 "s124": {
 "message": "מקבל את הסרטון. אין לסגור או לטעון מחדש את הדף."
@@ -441,7 +441,7 @@
 "message": "לעולם לא להציג באתר זה"
 },
 "s137": {
-"message": "הורדת הקישורים שנבחרו עם Mac Download Manager ({})"
+"message": "הורדת הקישורים שנבחרו עם Download Manager ({})"
 },
 "s138": {
 "message": "הסרטון מוגן מפני העתקה. נעצר, לא נשמר דבר."
@@ -459,22 +459,22 @@
 "message": "השמירה נכשלה. יש לנסות שוב."
 },
 "s143": {
-"message": "שולח ל‑Mac Download Manager"
+"message": "שולח ל‑Download Manager"
 },
 "s144": {
-"message": "נשלח. יש לאשר את ההורדה ב‑Mac Download Manager."
+"message": "נשלח. יש לאשר את ההורדה ב‑Download Manager."
 },
 "s145": {
 "message": "הקבלה בחלקים נכשלה. מנסה שוב ברצף אחד."
 },
 "s146": {
-"message": "היישום Mac Download Manager לא נמצא. יש להתקין אותו מחדש."
+"message": "היישום Download Manager לא נמצא. יש להתקין אותו מחדש."
 },
 "s147": {
-"message": "אין חיבור ל‑Mac Download Manager. יש לפתוח את היישום Mac Download Manager פעם אחת."
+"message": "אין חיבור ל‑Download Manager. יש לפתוח את היישום Download Manager פעם אחת."
 },
 "s148": {
-"message": "אין חיבור ל‑Mac Download Manager. יש לפתוח את היישום Mac Download Manager פעם אחת."
+"message": "אין חיבור ל‑Download Manager. יש לפתוח את היישום Download Manager פעם אחת."
 },
 "s149": {
 "message": "מהיר, בחלקים"
@@ -486,7 +486,7 @@
 "message": "לחיצה לשינוי"
 },
 "s152": {
-"message": "מתקבל בנגנים קטנים למטה משמאל. בסיום יש לאשר ב‑Mac Download Manager."
+"message": "מתקבל בנגנים קטנים למטה משמאל. בסיום יש לאשר ב‑Download Manager."
 },
 "s153": {
 "message": "‏YouTube מבקש כניסה, ולכן הורדה נפרדת אינה זמינה. יש להשתמש ב”שמירה בזמן ניגון“ למעלה."
@@ -507,10 +507,10 @@
 "message": "ממתין לסיום הפרסומת"
 },
 "s159": {
-"message": "החיבור ל‑Mac Download Manager נותק. יש לבדוק את רשימת ההורדות ולנסות שוב."
+"message": "החיבור ל‑Download Manager נותק. יש לבדוק את רשימת ההורדות ולנסות שוב."
 },
 "s160": {
-"message": "ההעברה הסתיימה. אפשר לראות את התוצאה ב‑Mac Download Manager."
+"message": "ההעברה הסתיימה. אפשר לראות את התוצאה ב‑Download Manager."
 },
 "s161": {
 "message": "העתקה"

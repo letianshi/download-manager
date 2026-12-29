@@ -1,8 +1,8 @@
-# ব্যবহারের শর্ত · Mac Download Manager
+# ব্যবহারের শর্ত · Download Manager
 
 <!--nav-->
 
-[গোপনীয়তা নীতি](PRIVACY.bn.md) · [Mac Download Manager](../i18n/README.bn.md)
+[গোপনীয়তা নীতি](PRIVACY.bn.md) · [Download Manager](../i18n/README.bn.md)
 
 <sub>[English](../../TERMS.md) · [简体中文](TERMS.zh-Hans.md) · [繁體中文](TERMS.zh-Hant.md) · [Español](TERMS.es.md) · [Français](TERMS.fr.md) · [Deutsch](TERMS.de.md) · [Italiano](TERMS.it.md) · [Português](TERMS.pt.md) · [Nederlands](TERMS.nl.md) · [Svenska](TERMS.sv.md) · [Polski](TERMS.pl.md) · [Čeština](TERMS.cs.md) · [Magyar](TERMS.hu.md) · [Română](TERMS.ro.md) · [Ελληνικά](TERMS.el.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [Türkçe](TERMS.tr.md) · [العربية](TERMS.ar.md) · [فارسی](TERMS.fa.md) · [עברית](TERMS.he.md) · [اردو](TERMS.ur.md) · [हिन्दी](TERMS.hi.md) · **বাংলা** · [தமிழ்](TERMS.ta.md) · [ไทย](TERMS.th.md) · [Tiếng Việt](TERMS.vi.md) · [Bahasa Indonesia](TERMS.id.md) · [Bahasa Melayu](TERMS.ms.md) · [Filipino](TERMS.fil.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md)</sub>
 
@@ -21,7 +21,7 @@
 
 ## 1. এই শর্তাবলি সম্পর্কে
 
-এই শর্তাবলি আপনার এবং Mac Download Manager-এর লেখকের (“লেখক”) মধ্যে একটি চুক্তি। এগুলো অ্যাপ ও তার ব্রাউজার এক্সটেনশনের (একসঙ্গে “অ্যাপ”) ক্ষেত্রে প্রযোজ্য। বক্সে টিক দিয়ে এগিয়ে গেলে আপনি এগুলো মেনে নেন। আপনি সম্মত না হলে অ্যাপটি ব্যবহার করবেন না এবং মুছে ফেলুন। **মোটা হরফের অংশগুলো আপনি কী করতে পারেন বা লেখক কীসের জন্য দায়ী তা সীমিত করে, তাই মন দিয়ে পড়ুন।**
+এই শর্তাবলি আপনার এবং Download Manager-এর লেখকের (“লেখক”) মধ্যে একটি চুক্তি। এগুলো অ্যাপ ও তার ব্রাউজার এক্সটেনশনের (একসঙ্গে “অ্যাপ”) ক্ষেত্রে প্রযোজ্য। বক্সে টিক দিয়ে এগিয়ে গেলে আপনি এগুলো মেনে নেন। আপনি সম্মত না হলে অ্যাপটি ব্যবহার করবেন না এবং মুছে ফেলুন। **মোটা হরফের অংশগুলো আপনি কী করতে পারেন বা লেখক কীসের জন্য দায়ী তা সীমিত করে, তাই মন দিয়ে পড়ুন।**
 
 - “কনটেন্ট” বলতে অ্যাপ দিয়ে আপনি যা কিছু ডাউনলোড, রেকর্ড, রূপান্তর বা আপলোড করেন তা বোঝায়, যেমন ফাইল, ভিডিও, শব্দ, ছবি ও লেখা।
 - “সাইট” বলতে এমন যেকোনো ওয়েবসাইট, সার্ভার, অনলাইন পরিষেবা বা অন্য কম্পিউটার বোঝায়, যার সঙ্গে আপনার কোনো কাজ বা সেটিংয়ের কারণে অ্যাপ সংযুক্ত হয়।

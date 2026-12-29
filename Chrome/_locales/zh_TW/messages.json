@@ -3,31 +3,31 @@
 "message": "zh_TW"
 },
 "name": {
-"message": "Mac Download Manager · 下載與影片"
+"message": "Download Manager · 下載與影片"
 },
 "description": {
-"message": "自動接管常見檔案，識別目前頁面的影片並傳送至本機 Mac Download Manager。"
+"message": "自動接管常見檔案，識別目前頁面的影片並傳送至本機 Download Manager。"
 },
 "force": {
-"message": "下一次下載強制交給 Mac Download Manager（15 秒）"
+"message": "下一次下載強制交給 Download Manager（15 秒）"
 },
 "bypass": {
 "message": "下一次下載交給 Chrome（15 秒）"
 },
 "menuLink": {
-"message": "用 Mac Download Manager 下載"
+"message": "用 Download Manager 下載"
 },
 "menuSingle": {
-"message": "Mac Download Manager 單次請求下載（一次性連結）"
+"message": "Download Manager 單次請求下載（一次性連結）"
 },
 "menuSelected": {
-"message": "用 Mac Download Manager 下載所選連結"
+"message": "用 Download Manager 下載所選連結"
 },
 "menuAll": {
-"message": "用 Mac Download Manager 下載全部連結"
+"message": "用 Download Manager 下載全部連結"
 },
 "menuMedia": {
-"message": "用 Mac Download Manager 下載本頁的圖片和影片"
+"message": "用 Download Manager 下載本頁的圖片和影片"
 },
 "s0": {
 "message": "下載"
@@ -201,7 +201,7 @@
 "message": "網頁提供下載"
 },
 "s57": {
-"message": "已傳送至 Mac Download Manager"
+"message": "已傳送至 Download Manager"
 },
 "s58": {
 "message": "連結已變化或傳送失敗，請重新開啟面板"
@@ -213,7 +213,7 @@
 "message": "單獨下載"
 },
 "s61": {
-"message": "無需播放。請在 Mac Download Manager 接收任務後關閉網頁。"
+"message": "無需播放。請在 Download Manager 接收任務後關閉網頁。"
 },
 "s62": {
 "message": "請重新整理影片頁後重試。"
@@ -231,7 +231,7 @@
 "message": "自動選擇最高畫質"
 },
 "s67": {
-"message": "傳送至 Mac Download Manager"
+"message": "傳送至 Download Manager"
 },
 "s68": {
 "message": "已傳送"
@@ -282,7 +282,7 @@
 "message": "畫質未知"
 },
 "s84": {
-"message": "網站要求登入或驗證，Mac Download Manager 未取得可下載的畫質。"
+"message": "網站要求登入或驗證，Download Manager 未取得可下載的畫質。"
 },
 "s85": {
 "message": "影片頁面發生跳轉，連結可能失效或需要登入。"
@@ -297,7 +297,7 @@
 "message": "下載引擎不支援這個網頁。"
 },
 "s89": {
-"message": "此影片受版權保護，Mac Download Manager 不會下載。"
+"message": "此影片受版權保護，Download Manager 不會下載。"
 },
 "s90": {
 "message": "畫質查詢逾時，請稍後重試。"
@@ -321,7 +321,7 @@
 "message": "時長 {}"
 },
 "s97": {
-"message": "Mac Download Manager：下載此影片"
+"message": "Download Manager：下載此影片"
 },
 "s98": {
 "message": "下載此影片"
@@ -330,10 +330,10 @@
 "message": "隱藏面板"
 },
 "s100": {
-"message": "已傳送到 Mac Download Manager"
+"message": "已傳送到 Download Manager"
 },
 "s101": {
-"message": "傳送失敗，請檢查 Mac Download Manager"
+"message": "傳送失敗，請檢查 Download Manager"
 },
 "s102": {
 "message": "無法啟動，請重試"
@@ -372,7 +372,7 @@
 "message": "網頁上的主影片和正在播放的不是同一段，可能在播廣告。"
 },
 "s114": {
-"message": "Mac Download Manager 檢測不到完整檔案或可用畫質清單。"
+"message": "Download Manager 檢測不到完整檔案或可用畫質清單。"
 },
 "s115": {
 "message": "重新查詢畫質"
@@ -441,7 +441,7 @@
 "message": "在此網站不再顯示"
 },
 "s137": {
-"message": "用 Mac Download Manager 下載所選的 {} 個連結"
+"message": "用 Download Manager 下載所選的 {} 個連結"
 },
 "s138": {
 "message": "影片受版權保護，已停止且未儲存"
@@ -459,22 +459,22 @@
 "message": "儲存失敗，請重試"
 },
 "s143": {
-"message": "正在傳送到 Mac Download Manager"
+"message": "正在傳送到 Download Manager"
 },
 "s144": {
-"message": "已傳送，請在 Mac Download Manager 確認儲存"
+"message": "已傳送，請在 Download Manager 確認儲存"
 },
 "s145": {
 "message": "分段取資料失敗，改為單段重試"
 },
 "s146": {
-"message": "找不到 Mac Download Manager 應用程式，請重新安裝"
+"message": "找不到 Download Manager 應用程式，請重新安裝"
 },
 "s147": {
-"message": "沒有連上 Mac Download Manager，請先開啟一次 Mac Download Manager 應用程式"
+"message": "沒有連上 Download Manager，請先開啟一次 Download Manager 應用程式"
 },
 "s148": {
-"message": "沒有連上 Mac Download Manager，請先開啟一次 Mac Download Manager 應用程式。"
+"message": "沒有連上 Download Manager，請先開啟一次 Download Manager 應用程式。"
 },
 "s149": {
 "message": "分段快取"
@@ -486,7 +486,7 @@
 "message": "點此更改"
 },
 "s152": {
-"message": "在頁面左下角分段取，存完在 Mac Download Manager 確認。"
+"message": "在頁面左下角分段取，存完在 Download Manager 確認。"
 },
 "s153": {
 "message": "YouTube 要求登入，單獨下載不可用。請用上面的「邊播邊存」。"
@@ -507,10 +507,10 @@
 "message": "等待廣告結束"
 },
 "s159": {
-"message": "Mac Download Manager 連線已斷開，請檢查下載列表後重試"
+"message": "Download Manager 連線已斷開，請檢查下載列表後重試"
 },
 "s160": {
-"message": "已結束傳輸，請在 Mac Download Manager 檢視結果"
+"message": "已結束傳輸，請在 Download Manager 檢視結果"
 },
 "s161": {
 "message": "拷貝"

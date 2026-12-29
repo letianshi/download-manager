@@ -18,7 +18,7 @@ if len(sys.argv)>1:
         d=R/(lang+'.lproj');d.mkdir(exist_ok=True);rows={k:v for k,v in t.items() if k[0]!='@'}
         (d/'Localizable.strings').write_text(''.join(f'{q(k)} = {q(v)};\n' for k,v in rows.items() if '{}' not in k))
         # 其他应用“⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠服务”菜单里的名称
-        (d/'ServicesMenu.strings').write_text(f'"Download with Mac Download Manager" = {q(t.get("@menuLink") or "用 Mac Download Manager 下载")};\n')
+        (d/'ServicesMenu.strings').write_text(f'"Download with Download Manager" = {q(t.get("@menuLink") or "用 Download Manager 下载")};\n')
         if lang!='zh-Hans':(d/'Phrases.tsv').write_text(''.join(f'{k}\t{v}\n' for k,v in rows.items()))
 else:
     C=G/'Chrome';text='\n'.join((C/f).read_text() for f in('capture.js','popup.js','quality.js','video.js','popup.html'))

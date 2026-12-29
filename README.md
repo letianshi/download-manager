@@ -2,15 +2,15 @@
 
 <img src="docs/images/icon.png" width="112" alt="">
 
-# Mac Download Manager
+# Download Manager
 
 **A free download manager for Mac.**<br>Save web videos in the quality you choose, and pick up big downloads where they stopped.
 
-<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="docs/images/buttons/download-en.webp" height="60" alt="Download for Mac"></a>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="docs/images/buttons/download-en.webp" height="60" alt="Download for Mac"></a>
 
 or [install it with one line in Terminal](#install)
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -42,11 +42,11 @@ or [install it with one line in Terminal](#install)
 
 ### Save the video you're watching
 
-Play it, ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠click the button on the player and choose a quality, as shown above. If a page only offers segments, Mac Download Manager can save the video while it plays.
+Play it, ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠click the button on the player and choose a quality, as shown above. If a page only offers segments, Download Manager can save the video while it plays.
 
 ### Finish big downloads without starting over
 
-Wi-Fi dropped, or the Mac went to sleep? Mac Download Manager continues by itself. You can also pause and come back later. If a link has expired, paste a new one and carry on from the same point.
+Wi-Fi dropped, or the Mac went to sleep? Download Manager continues by itself. You can also pause and come back later. If a link has expired, paste a new one and carry on from the same point.
 
 <div align="center">
 
@@ -56,7 +56,7 @@ Wi-Fi dropped, or the Mac went to sleep? Mac Download Manager continues by itsel
 
 ### More ideas
 
-| You want to… | What Mac Download Manager does |
+| You want to… | What Download Manager does |
 | --- | --- |
 | **Keep everything on a page** | Lists its images, videos and files, so you can tick the ones you want |
 | **Follow a podcast, channel or playlist** | Subscribe once, and new episodes download while the app is open |
@@ -64,7 +64,7 @@ Wi-Fi dropped, or the Mac went to sleep? Mac Download Manager continues by itsel
 | **Keep only the sound, or one scene** | Saves M4A or MP3, cuts clips, and turns speech into subtitles on your Mac |
 | **Pick files from GitHub, Hugging Face or Google Drive** | Paste the link and tick the files you want |
 | **Add a download from your phone** | Open the page your Mac shows on your own network and paste the link |
-| **Let an AI assistant do it** | Connect one through MCP, or use the `mdm` command |
+| **Let an AI assistant do it** | Connect one through MCP, or use the `dm` command |
 
 > [!IMPORTANT]
 > Only download what you have the right to save.
@@ -95,7 +95,7 @@ Requires ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​�
 ### Terminal
 
 ```bash
-curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh | bash
+curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | bash
 ```
 
 The script downloads the latest release, checks its SHA-256 and installs it to Applications. It needs no administrator password and changes no system settings. To update, quit the app and run the same line again.
@@ -104,9 +104,9 @@ Installin⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​�
 
 ### Disk image
 
-1. Download the dmg from [Releases](https://github.com/letianshi/mac-download-manager/releases/latest), open it and drag Mac Download Manager to Applications.
+1. Download the dmg from [Releases](https://github.com/letianshi/download-manager/releases/latest), open it and drag Download Manager to Applications.
 2. Open the app. It isn't notarized by Apple, so macOS says it can't verify the developer. Click **Done**.
-3. Go to **System Settings → Privacy & Security**, scroll down to Mac Download Manager and click **Open Anyway**. You only do this once.
+3. Go to **System Settings → Privacy & Security**, scroll down to Download Manager and click **Open Anyway**. You only do this once.
 
 The disk image includes an install guide in 32 languages. To update, quit the app and replace the copy in Applications. Your downloads and settings are kept.
 
@@ -139,7 +139,7 @@ Microsoft Edge, Brave, Vivaldi, Opera, Arc and Chromium can use the same extensi
 
 ## Limits
 
-- DRM-protected media, such as Netflix and Spotify, isn't supported. Mac Download Manager doesn't get around payment, sign-in or human verification.
+- DRM-protected media, such as Netflix and Spotify, isn't supported. Download Manager doesn't get around payment, sign-in or human verification.
 - Sites change often, so not every site will work.
 - DASH live streams aren't supported yet.
 - So far the app has been tested on one Mac. Reports from other models and from macOS 14 are welcome.
@@ -196,7 +196,7 @@ More answers are in [Common questions](docs/faq.md).
 | Guide | Contents |
 | --- | --- |
 | [Common questions](docs/faq.md) | Fixes, limits, updating and uninstalling |
-| [Command line, AI assistants and phone](docs/automation.md) | `mdm` commands, MCP, aria2 and phone control |
+| [Command line, AI assistants and phone](docs/automation.md) | `dm` commands, MCP, aria2 and phone control |
 | [Writing a plug-in](docs/plugins.md) | Add support for a site |
 | [Development](docs/development.md) | Build, tests and source layout |
 | [Contributing](CONTRIBUTING.md) | Sending changes, and the rights you give |
@@ -218,7 +218,7 @@ The app, ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​�
 
 ## Contributing
 
-[Open an issue](https://github.com/letianshi/mac-download-manager/issues/new/choose) to report a problem or suggest something. Issues are public, so leave out passwords and signed links. Translation fixes are especially welcome.
+[Open an issue](https://github.com/letianshi/download-manager/issues/new/choose) to report a problem or suggest something. Issues are public, so leave out passwords and signed links. Translation fixes are especially welcome.
 
 Before you send code or a translation, read [CONTRIBUTING.md](CONTRIBUTING.md). It explains which rights you give. Report security problems privately, as described in [SECURITY.md](SECURITY.md).
 
@@ -228,7 +228,7 @@ Copyright⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​�
 
 You may study, use, change and share it for noncommercial purposes. **Commercial use is not allowed**, including selling it, charging for access or putting it in a paid product. Keep the Required Notice from LICENSE when you share it. This makes it source-available software, not open source as the OSI defines it.
 
-Mac Downl⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠oad Manager is built with [yt-dlp](https://github.com/yt-dlp/yt-dlp), [FFmpeg](https://ffmpeg.org), [LAME](https://lame.sourceforge.io) and [aria2](https://aria2.github.io). See [THIRD_PARTY.md](THIRD_PARTY.md) for their licenses.
+Download ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠Manager is built with [yt-dlp](https://github.com/yt-dlp/yt-dlp), [FFmpeg](https://ffmpeg.org), [LAME](https://lame.sourceforge.io) and [aria2](https://aria2.github.io). See [THIRD_PARTY.md](THIRD_PARTY.md) for their licenses.
 
 ## Legal
 

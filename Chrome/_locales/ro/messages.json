@@ -3,31 +3,31 @@
 "message": "ro"
 },
 "name": {
-"message": "Mac Download Manager · Descărcări și video"
+"message": "Download Manager · Descărcări și video"
 },
 "description": {
-"message": "Preia descărcările de fișiere obișnuite, găsește videoclipurile din pagina curentă și le trimite la aplicația Mac Download Manager de pe Mac."
+"message": "Preia descărcările de fișiere obișnuite, găsește videoclipurile din pagina curentă și le trimite la aplicația Download Manager de pe Mac."
 },
 "force": {
-"message": "Trimite următoarea descărcare la Mac Download Manager (15 secunde)"
+"message": "Trimite următoarea descărcare la Download Manager (15 secunde)"
 },
 "bypass": {
 "message": "Lasă următoarea descărcare în seama Chrome (15 secunde)"
 },
 "menuLink": {
-"message": "Descarcă cu Mac Download Manager"
+"message": "Descarcă cu Download Manager"
 },
 "menuSingle": {
-"message": "Descarcă cu Mac Download Manager într-o singură cerere (linkuri de unică folosință)"
+"message": "Descarcă cu Download Manager într-o singură cerere (linkuri de unică folosință)"
 },
 "menuSelected": {
-"message": "Descarcă linkurile selectate cu Mac Download Manager"
+"message": "Descarcă linkurile selectate cu Download Manager"
 },
 "menuAll": {
-"message": "Descarcă toate linkurile cu Mac Download Manager"
+"message": "Descarcă toate linkurile cu Download Manager"
 },
 "menuMedia": {
-"message": "Descarcă imaginile și videoclipurile de pe această pagină cu Mac Download Manager"
+"message": "Descarcă imaginile și videoclipurile de pe această pagină cu Download Manager"
 },
 "s0": {
 "message": "Descărcări"
@@ -189,7 +189,7 @@
 "message": "Salvat"
 },
 "s53": {
-"message": "Conectat la Mac Download Manager · Option-clic pe un link pentru a descărca cu Chrome"
+"message": "Conectat la Download Manager · Option-clic pe un link pentru a descărca cu Chrome"
 },
 "s54": {
 "message": "Afișează din nou panoul video pe acest site"
@@ -201,7 +201,7 @@
 "message": "Oferit de pagină"
 },
 "s57": {
-"message": "Trimis la Mac Download Manager"
+"message": "Trimis la Download Manager"
 },
 "s58": {
 "message": "Linkul s-a schimbat sau trimiterea a eșuat. Deschideți din nou panoul."
@@ -213,7 +213,7 @@
 "message": "Descărcare separată"
 },
 "s61": {
-"message": "Nu este nevoie de redare. Puteți închide pagina după ce Mac Download Manager primește descărcarea."
+"message": "Nu este nevoie de redare. Puteți închide pagina după ce Download Manager primește descărcarea."
 },
 "s62": {
 "message": "Reîncărcați pagina video și încercați din nou."
@@ -231,7 +231,7 @@
 "message": "Cea mai bună calitate"
 },
 "s67": {
-"message": "Trimite la Mac Download Manager"
+"message": "Trimite la Download Manager"
 },
 "s68": {
 "message": "Trimis"
@@ -297,7 +297,7 @@
 "message": "Această pagină nu este acceptată."
 },
 "s89": {
-"message": "Acest videoclip este protejat la copiere. Mac Download Manager nu îl descarcă."
+"message": "Acest videoclip este protejat la copiere. Download Manager nu îl descarcă."
 },
 "s90": {
 "message": "Verificarea calităților a durat prea mult. Reîncercați mai târziu."
@@ -309,10 +309,10 @@
 "message": "Calitățile video nu au putut fi obținute. Verificați linkul și accesul la site."
 },
 "s93": {
-"message": "Mac Download Manager video al playerului"
+"message": "Download Manager video al playerului"
 },
 "s94": {
-"message": "Mac Download Manager video {}"
+"message": "Download Manager video {}"
 },
 "s95": {
 "message": "Doar imagine. Reîncărcați pagina pentru videoclipul complet."
@@ -321,7 +321,7 @@
 "message": "Durată {}"
 },
 "s97": {
-"message": "Mac Download Manager: Descarcă acest videoclip"
+"message": "Download Manager: Descarcă acest videoclip"
 },
 "s98": {
 "message": "Descarcă acest videoclip"
@@ -330,10 +330,10 @@
 "message": "Ascunde panoul"
 },
 "s100": {
-"message": "Trimis la Mac Download Manager"
+"message": "Trimis la Download Manager"
 },
 "s101": {
-"message": "Trimiterea a eșuat. Verificați Mac Download Manager."
+"message": "Trimiterea a eșuat. Verificați Download Manager."
 },
 "s102": {
 "message": "Nu s-a putut porni. Reîncercați."
@@ -372,7 +372,7 @@
 "message": "Ce se redă nu este videoclipul principal al paginii. Poate rulează o reclamă."
 },
 "s114": {
-"message": "Mac Download Manager nu a găsit un fișier complet sau o listă de calități."
+"message": "Download Manager nu a găsit un fișier complet sau o listă de calități."
 },
 "s115": {
 "message": "Verifică din nou calitățile"
@@ -399,7 +399,7 @@
 "message": "Salvat {}"
 },
 "s123": {
-"message": "Lipsește de la {} la {}. Mac Download Manager revine automat la această parte."
+"message": "Lipsește de la {} la {}. Download Manager revine automat la această parte."
 },
 "s124": {
 "message": "Se obține videoclipul. Nu închideți și nu reîncărcați pagina."
@@ -441,7 +441,7 @@
 "message": "Nu afișa niciodată pe acest site"
 },
 "s137": {
-"message": "Descarcă linkurile selectate cu Mac Download Manager ({})"
+"message": "Descarcă linkurile selectate cu Download Manager ({})"
 },
 "s138": {
 "message": "Videoclipul este protejat la copiere. Oprit, nu s-a salvat nimic."
@@ -459,22 +459,22 @@
 "message": "Salvarea a eșuat. Reîncercați."
 },
 "s143": {
-"message": "Se trimite la Mac Download Manager"
+"message": "Se trimite la Download Manager"
 },
 "s144": {
-"message": "Trimis. Confirmați descărcarea în Mac Download Manager."
+"message": "Trimis. Confirmați descărcarea în Download Manager."
 },
 "s145": {
 "message": "Preluarea pe părți a eșuat. Se reîncearcă dintr-o bucată."
 },
 "s146": {
-"message": "Aplicația Mac Download Manager nu a fost găsită. Reinstalați-o."
+"message": "Aplicația Download Manager nu a fost găsită. Reinstalați-o."
 },
 "s147": {
-"message": "Neconectat la Mac Download Manager. Deschideți o dată aplicația Mac Download Manager."
+"message": "Neconectat la Download Manager. Deschideți o dată aplicația Download Manager."
 },
 "s148": {
-"message": "Neconectat la Mac Download Manager. Deschideți o dată aplicația Mac Download Manager."
+"message": "Neconectat la Download Manager. Deschideți o dată aplicația Download Manager."
 },
 "s149": {
 "message": "Rapid, pe părți"
@@ -486,7 +486,7 @@
 "message": "Apăsați pentru a schimba"
 },
 "s152": {
-"message": "Se preia în playere mici, în stânga jos. Confirmați în Mac Download Manager la final."
+"message": "Se preia în playere mici, în stânga jos. Confirmați în Download Manager la final."
 },
 "s153": {
 "message": "YouTube cere autentificare, așa că descărcarea separată nu este disponibilă. Folosiți „Salvează în timpul redării” de mai sus."
@@ -507,10 +507,10 @@
 "message": "se așteaptă sfârșitul reclamei"
 },
 "s159": {
-"message": "Conexiunea cu Mac Download Manager s-a pierdut. Verificați lista de descărcări și reîncercați."
+"message": "Conexiunea cu Download Manager s-a pierdut. Verificați lista de descărcări și reîncercați."
 },
 "s160": {
-"message": "Transfer finalizat. Vedeți rezultatul în Mac Download Manager."
+"message": "Transfer finalizat. Vedeți rezultatul în Download Manager."
 },
 "s161": {
 "message": "Copiază"

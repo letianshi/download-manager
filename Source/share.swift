@@ -2,7 +2,7 @@
 import AppKit
 import UniformTypeIdentifiers
 
-// 共享菜单⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠里的“Mac Download Manager”：把网址交给 Mac Download Manager，不读取网页内容
+// 共享菜单⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠里的“Download Manager”：把网址交给 Download Manager，不读取网页内容
 @objc(ShareLink) final class ShareLink:NSViewController{
  override func loadView(){view=NSView(frame:NSRect(x:0,y:0,width:1,height:1))}
  override func viewDidAppear(){

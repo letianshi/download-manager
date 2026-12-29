@@ -3,10 +3,10 @@
 <plist version="1.0">
 <dict>
 	<key>CFBundleDevelopmentRegion</key><string>en</string>
-	<key>CFBundleDisplayName</key><string>Mac Download Manager</string>
+	<key>CFBundleDisplayName</key><string>Download Manager</string>
 	<key>CFBundleExecutable</key><string>Share</string>
 	<key>CFBundleIdentifier</key><string>local.flux.macdownload.share</string>
-	<key>CFBundleName</key><string>Mac Download Manager</string>
+	<key>CFBundleName</key><string>Download Manager</string>
 	<key>CFBundlePackageType</key><string>XPC!</string>
 	<key>CFBundleShortVersionString</key><string>0</string>
 	<key>CFBundleVersion</key><string>0</string>

@@ -3,31 +3,31 @@
 "message": "fil"
 },
 "name": {
-"message": "Mac Download Manager · Mga Download at Video"
+"message": "Download Manager · Mga Download at Video"
 },
 "description": {
-"message": "Kinukuha ang mga download ng karaniwang file, naghahanap ng mga video sa kasalukuyang page, at ipinapadala ang mga ito sa Mac Download Manager app sa Mac mo."
+"message": "Kinukuha ang mga download ng karaniwang file, naghahanap ng mga video sa kasalukuyang page, at ipinapadala ang mga ito sa Download Manager app sa Mac mo."
 },
 "force": {
-"message": "Ipadala sa Mac Download Manager ang susunod na download (15 segundo)"
+"message": "Ipadala sa Download Manager ang susunod na download (15 segundo)"
 },
 "bypass": {
 "message": "Hayaan ang Chrome sa susunod na download (15 segundo)"
 },
 "menuLink": {
-"message": "I-download gamit ang Mac Download Manager"
+"message": "I-download gamit ang Download Manager"
 },
 "menuSingle": {
-"message": "I-download gamit ang Mac Download Manager sa isang kahilingan (mga link na pang-isang gamit)"
+"message": "I-download gamit ang Download Manager sa isang kahilingan (mga link na pang-isang gamit)"
 },
 "menuSelected": {
-"message": "I-download ang mga piniling link gamit ang Mac Download Manager"
+"message": "I-download ang mga piniling link gamit ang Download Manager"
 },
 "menuAll": {
-"message": "I-download ang lahat ng link gamit ang Mac Download Manager"
+"message": "I-download ang lahat ng link gamit ang Download Manager"
 },
 "menuMedia": {
-"message": "I-download ang mga larawan at video sa page na ito gamit ang Mac Download Manager"
+"message": "I-download ang mga larawan at video sa page na ito gamit ang Download Manager"
 },
 "s0": {
 "message": "Mga Download"
@@ -189,7 +189,7 @@
 "message": "Na-save"
 },
 "s53": {
-"message": "Nakakonekta sa Mac Download Manager · Mag-Option-click sa link para i-download gamit ang Chrome"
+"message": "Nakakonekta sa Download Manager · Mag-Option-click sa link para i-download gamit ang Chrome"
 },
 "s54": {
 "message": "Ipakita ulit ang panel ng video sa site na ito"
@@ -201,7 +201,7 @@
 "message": "Iniaalok ng page"
 },
 "s57": {
-"message": "Naipadala sa Mac Download Manager"
+"message": "Naipadala sa Download Manager"
 },
 "s58": {
 "message": "Nagbago ang link o hindi naipadala. Buksan ulit ang panel na ito."
@@ -213,7 +213,7 @@
 "message": "Hiwalay na download"
 },
 "s61": {
-"message": "Hindi kailangang i-play. Puwede mong isara ang page kapag natanggap na ng Mac Download Manager ang download."
+"message": "Hindi kailangang i-play. Puwede mong isara ang page kapag natanggap na ng Download Manager ang download."
 },
 "s62": {
 "message": "I-reload ang page ng video at subukan ulit."
@@ -231,7 +231,7 @@
 "message": "Pinakamagandang kalidad"
 },
 "s67": {
-"message": "Ipadala sa Mac Download Manager"
+"message": "Ipadala sa Download Manager"
 },
 "s68": {
 "message": "Naipadala"
@@ -297,7 +297,7 @@
 "message": "Hindi suportado ang page na ito."
 },
 "s89": {
-"message": "Protektado laban sa pagkopya ang video na ito. Hindi ito dina-download ng Mac Download Manager."
+"message": "Protektado laban sa pagkopya ang video na ito. Hindi ito dina-download ng Download Manager."
 },
 "s90": {
 "message": "Masyadong tumagal ang pagsuri ng mga kalidad. Subukan ulit mamaya."
@@ -321,7 +321,7 @@
 "message": "Haba {}"
 },
 "s97": {
-"message": "Mac Download Manager: I-download ang video na ito"
+"message": "Download Manager: I-download ang video na ito"
 },
 "s98": {
 "message": "I-download ang video na ito"
@@ -330,10 +330,10 @@
 "message": "Itago ang panel"
 },
 "s100": {
-"message": "Naipadala sa Mac Download Manager"
+"message": "Naipadala sa Download Manager"
 },
 "s101": {
-"message": "Hindi naipadala. Tingnan ang Mac Download Manager."
+"message": "Hindi naipadala. Tingnan ang Download Manager."
 },
 "s102": {
 "message": "Hindi masimulan. Subukan ulit."
@@ -372,7 +372,7 @@
 "message": "Hindi pangunahing video ng page na ito ang pine-play. Maaaring may ad na nagpe-play."
 },
 "s114": {
-"message": "Walang nakitang buong file o listahan ng kalidad ang Mac Download Manager."
+"message": "Walang nakitang buong file o listahan ng kalidad ang Download Manager."
 },
 "s115": {
 "message": "Suriin ulit ang mga kalidad"
@@ -399,7 +399,7 @@
 "message": "Na-save {}"
 },
 "s123": {
-"message": "Kulang ang {} hanggang {}. Awtomatikong babalik ang Mac Download Manager sa bahaging ito."
+"message": "Kulang ang {} hanggang {}. Awtomatikong babalik ang Download Manager sa bahaging ito."
 },
 "s124": {
 "message": "Kinukuha ang video. Huwag isara o i-reload ang page."
@@ -441,7 +441,7 @@
 "message": "Huwag kailanman ipakita sa site na ito"
 },
 "s137": {
-"message": "I-download ang mga piniling link gamit ang Mac Download Manager ({})"
+"message": "I-download ang mga piniling link gamit ang Download Manager ({})"
 },
 "s138": {
 "message": "Protektado laban sa pagkopya ang video. Inihinto, walang na-save."
@@ -459,22 +459,22 @@
 "message": "Hindi na-save. Subukan ulit."
 },
 "s143": {
-"message": "Ipinapadala sa Mac Download Manager"
+"message": "Ipinapadala sa Download Manager"
 },
 "s144": {
-"message": "Naipadala. Kumpirmahin ang download sa Mac Download Manager."
+"message": "Naipadala. Kumpirmahin ang download sa Download Manager."
 },
 "s145": {
 "message": "Hindi nakuha nang bahagi-bahagi. Sinusubukan ulit nang isang buo."
 },
 "s146": {
-"message": "Hindi nakita ang Mac Download Manager app. I-install itong muli."
+"message": "Hindi nakita ang Download Manager app. I-install itong muli."
 },
 "s147": {
-"message": "Hindi nakakonekta sa Mac Download Manager. Buksan nang isang beses ang Mac Download Manager app."
+"message": "Hindi nakakonekta sa Download Manager. Buksan nang isang beses ang Download Manager app."
 },
 "s148": {
-"message": "Hindi nakakonekta sa Mac Download Manager. Buksan nang isang beses ang Mac Download Manager app."
+"message": "Hindi nakakonekta sa Download Manager. Buksan nang isang beses ang Download Manager app."
 },
 "s149": {
 "message": "Mabilis, bahagi-bahagi"
@@ -486,7 +486,7 @@
 "message": "I-click para baguhin"
 },
 "s152": {
-"message": "Kinukuha sa maliliit na player sa kaliwang ibaba. Kumpirmahin sa Mac Download Manager kapag tapos na."
+"message": "Kinukuha sa maliliit na player sa kaliwang ibaba. Kumpirmahin sa Download Manager kapag tapos na."
 },
 "s153": {
 "message": "Humihingi ng sign-in ang YouTube, kaya hindi available ang hiwalay na download. Gamitin ang “I-save habang nagpe-play” sa itaas."
@@ -507,10 +507,10 @@
 "message": "hinihintay matapos ang ad"
 },
 "s159": {
-"message": "Naputol ang koneksyon sa Mac Download Manager. Tingnan ang listahan ng download at subukan ulit."
+"message": "Naputol ang koneksyon sa Download Manager. Tingnan ang listahan ng download at subukan ulit."
 },
 "s160": {
-"message": "Tapos na ang paglilipat. Tingnan ang resulta sa Mac Download Manager."
+"message": "Tapos na ang paglilipat. Tingnan ang resulta sa Download Manager."
 },
 "s161": {
 "message": "Kopyahin"

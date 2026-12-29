@@ -1,8 +1,8 @@
-# Mga Tuntunin ng Paggamit · Mac Download Manager
+# Mga Tuntunin ng Paggamit · Download Manager
 
 <!--nav-->
 
-[Patakaran sa Privacy](PRIVACY.fil.md) · [Mac Download Manager](../i18n/README.fil.md)
+[Patakaran sa Privacy](PRIVACY.fil.md) · [Download Manager](../i18n/README.fil.md)
 
 <sub>[English](../../TERMS.md) · [简体中文](TERMS.zh-Hans.md) · [繁體中文](TERMS.zh-Hant.md) · [Español](TERMS.es.md) · [Français](TERMS.fr.md) · [Deutsch](TERMS.de.md) · [Italiano](TERMS.it.md) · [Português](TERMS.pt.md) · [Nederlands](TERMS.nl.md) · [Svenska](TERMS.sv.md) · [Polski](TERMS.pl.md) · [Čeština](TERMS.cs.md) · [Magyar](TERMS.hu.md) · [Română](TERMS.ro.md) · [Ελληνικά](TERMS.el.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [Türkçe](TERMS.tr.md) · [العربية](TERMS.ar.md) · [فارسی](TERMS.fa.md) · [עברית](TERMS.he.md) · [اردو](TERMS.ur.md) · [हिन्दी](TERMS.hi.md) · [বাংলা](TERMS.bn.md) · [தமிழ்](TERMS.ta.md) · [ไทย](TERMS.th.md) · [Tiếng Việt](TERMS.vi.md) · [Bahasa Indonesia](TERMS.id.md) · [Bahasa Melayu](TERMS.ms.md) · **Filipino** · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md)</sub>
 
@@ -21,7 +21,7 @@ Gabay lang ang buod na ito. Ang buong mga tuntunin sa ibaba ang umiiral.
 
 ## 1. Tungkol sa mga tuntuning ito
 
-Ang mga tuntuning ito ay kasunduan sa pagitan mo at ng may-akda ng Mac Download Manager (“ang may-akda”). Saklaw nito ang app at ang extension nito sa browser (pareho, “ang app”). Tinatanggap mo ang mga ito sa paglalagay ng tsek sa kahon at pagpapatuloy. Kung hindi ka sumasang-ayon, huwag gamitin ang app at burahin ito. **Nililimitahan ng mga bahaging naka-bold ang puwede mong gawin o ang pananagutan ng may-akda, kaya basahin nang mabuti ang mga ito.**
+Ang mga tuntuning ito ay kasunduan sa pagitan mo at ng may-akda ng Download Manager (“ang may-akda”). Saklaw nito ang app at ang extension nito sa browser (pareho, “ang app”). Tinatanggap mo ang mga ito sa paglalagay ng tsek sa kahon at pagpapatuloy. Kung hindi ka sumasang-ayon, huwag gamitin ang app at burahin ito. **Nililimitahan ng mga bahaging naka-bold ang puwede mong gawin o ang pananagutan ng may-akda, kaya basahin nang mabuti ang mga ito.**
 
 - Ang “nilalaman” ay lahat ng dina-download, nire-record, kino-convert, o ina-upload mo gamit ang app, tulad ng mga file, video, tunog, larawan, at teksto.
 - Ang “site” ay anumang website, server, serbisyong online, o iba pang computer na kinokonektahan ng app dahil sa ginawa o itinakda mo.

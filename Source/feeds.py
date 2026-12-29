@@ -42,7 +42,7 @@ def main(url):
     p=U.urlsplit(url)
     if p.scheme not in('http','https') or not p.hostname or p.username:return dict(error='bad')
     try:
-        with R.urlopen(R.Request(url,headers={'User-Agent':'MacDownloadManager','Accept':'application/rss+xml,application/atom+xml,application/xml;q=0.9,*/*;q=0.5'}),timeout=25) as r:d,base=r.read(8<<20),r.geturl()
+        with R.urlopen(R.Request(url,headers={'User-Agent':'DownloadManager','Accept':'application/rss+xml,application/atom+xml,application/xml;q=0.9,*/*;q=0.5'}),timeout=25) as r:d,base=r.read(8<<20),r.geturl()
     except urllib.error.HTTPError as e:return dict(error={401:'login',403:'login',404:'missing',429:'busy'}.get(e.code,'network'))
     except (OSError,ValueError):return dict(error='network')
     try:return parse(d,base)
@@ -54,7 +54,7 @@ def main(url):
             u=U.urljoin(base,h[1].replace('&amp;','&'))
             if u!=url and U.urlsplit(u).scheme in('http','https'):
                 try:
-                    with R.urlopen(R.Request(u,headers={'User-Agent':'MacDownloadManager'}),timeout=25) as r:return parse(r.read(8<<20),r.geturl())
+                    with R.urlopen(R.Request(u,headers={'User-Agent':'DownloadManager'}),timeout=25) as r:return parse(r.read(8<<20),r.geturl())
                 except (OSError,ValueError,X.ParseError):break
     return dict(page=True)
 if __name__=='__main__':print(json.dumps(main(sys.stdin.read().strip()),ensure_ascii=False))

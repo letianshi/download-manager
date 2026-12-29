@@ -3,31 +3,31 @@
 "message": "nl"
 },
 "name": {
-"message": "Mac Download Manager · Downloads en video"
+"message": "Download Manager · Downloads en video"
 },
 "description": {
-"message": "Neemt downloads van gangbare bestanden over, vindt video’s op de huidige pagina en stuurt ze naar de Mac Download Manager-app op je Mac."
+"message": "Neemt downloads van gangbare bestanden over, vindt video’s op de huidige pagina en stuurt ze naar de Download Manager-app op je Mac."
 },
 "force": {
-"message": "Stuur de volgende download naar Mac Download Manager (15 seconden)"
+"message": "Stuur de volgende download naar Download Manager (15 seconden)"
 },
 "bypass": {
 "message": "Laat Chrome de volgende download doen (15 seconden)"
 },
 "menuLink": {
-"message": "Downloaden met Mac Download Manager"
+"message": "Downloaden met Download Manager"
 },
 "menuSingle": {
-"message": "Downloaden met Mac Download Manager in één verzoek (eenmalige links)"
+"message": "Downloaden met Download Manager in één verzoek (eenmalige links)"
 },
 "menuSelected": {
-"message": "Geselecteerde links downloaden met Mac Download Manager"
+"message": "Geselecteerde links downloaden met Download Manager"
 },
 "menuAll": {
-"message": "Alle links downloaden met Mac Download Manager"
+"message": "Alle links downloaden met Download Manager"
 },
 "menuMedia": {
-"message": "Afbeeldingen en video’s op deze pagina downloaden met Mac Download Manager"
+"message": "Afbeeldingen en video’s op deze pagina downloaden met Download Manager"
 },
 "s0": {
 "message": "Downloads"
@@ -189,7 +189,7 @@
 "message": "Bewaard"
 },
 "s53": {
-"message": "Verbonden met Mac Download Manager · Option-klik op een link om met Chrome te downloaden"
+"message": "Verbonden met Download Manager · Option-klik op een link om met Chrome te downloaden"
 },
 "s54": {
 "message": "Videopaneel weer tonen op deze site"
@@ -201,7 +201,7 @@
 "message": "Aangeboden door de pagina"
 },
 "s57": {
-"message": "Verstuurd naar Mac Download Manager"
+"message": "Verstuurd naar Download Manager"
 },
 "s58": {
 "message": "De link is gewijzigd of versturen is mislukt. Open dit paneel opnieuw."
@@ -213,7 +213,7 @@
 "message": "Aparte download"
 },
 "s61": {
-"message": "Afspelen is niet nodig. Je kunt de pagina sluiten zodra Mac Download Manager de download heeft."
+"message": "Afspelen is niet nodig. Je kunt de pagina sluiten zodra Download Manager de download heeft."
 },
 "s62": {
 "message": "Laad de videopagina opnieuw en probeer het nog eens."
@@ -231,7 +231,7 @@
 "message": "Beste kwaliteit"
 },
 "s67": {
-"message": "Stuur naar Mac Download Manager"
+"message": "Stuur naar Download Manager"
 },
 "s68": {
 "message": "Verstuurd"
@@ -297,7 +297,7 @@
 "message": "Deze pagina wordt niet ondersteund."
 },
 "s89": {
-"message": "Deze video is tegen kopiëren beveiligd. Mac Download Manager downloadt hem niet."
+"message": "Deze video is tegen kopiëren beveiligd. Download Manager downloadt hem niet."
 },
 "s90": {
 "message": "Kwaliteiten controleren duurde te lang. Probeer het later opnieuw."
@@ -321,7 +321,7 @@
 "message": "Duur {}"
 },
 "s97": {
-"message": "Mac Download Manager: Download deze video"
+"message": "Download Manager: Download deze video"
 },
 "s98": {
 "message": "Download deze video"
@@ -330,10 +330,10 @@
 "message": "Verberg paneel"
 },
 "s100": {
-"message": "Verstuurd naar Mac Download Manager"
+"message": "Verstuurd naar Download Manager"
 },
 "s101": {
-"message": "Versturen mislukt. Controleer Mac Download Manager."
+"message": "Versturen mislukt. Controleer Download Manager."
 },
 "s102": {
 "message": "Kan niet starten. Probeer het opnieuw."
@@ -372,7 +372,7 @@
 "message": "De hoofdvideo van deze pagina wordt niet afgespeeld. Mogelijk speelt er een advertentie."
 },
 "s114": {
-"message": "Mac Download Manager vond geen volledig bestand of kwaliteitenlijst."
+"message": "Download Manager vond geen volledig bestand of kwaliteitenlijst."
 },
 "s115": {
 "message": "Kwaliteiten opnieuw controleren"
@@ -399,7 +399,7 @@
 "message": "Bewaard {}"
 },
 "s123": {
-"message": "{} tot {} ontbreekt. Mac Download Manager haalt dit deel later automatisch op."
+"message": "{} tot {} ontbreekt. Download Manager haalt dit deel later automatisch op."
 },
 "s124": {
 "message": "Video ophalen. Sluit of herlaad de pagina niet."
@@ -441,7 +441,7 @@
 "message": "Nooit tonen op deze site"
 },
 "s137": {
-"message": "Geselecteerde links downloaden met Mac Download Manager ({})"
+"message": "Geselecteerde links downloaden met Download Manager ({})"
 },
 "s138": {
 "message": "De video is tegen kopiëren beveiligd. Gestopt, niets bewaard."
@@ -459,22 +459,22 @@
 "message": "Bewaren mislukt. Probeer het opnieuw."
 },
 "s143": {
-"message": "Versturen naar Mac Download Manager"
+"message": "Versturen naar Download Manager"
 },
 "s144": {
-"message": "Verstuurd. Bevestig de download in Mac Download Manager."
+"message": "Verstuurd. Bevestig de download in Download Manager."
 },
 "s145": {
 "message": "Ophalen in delen mislukt. Opnieuw proberen in één keer."
 },
 "s146": {
-"message": "De Mac Download Manager-app is niet gevonden. Installeer hem opnieuw."
+"message": "De Download Manager-app is niet gevonden. Installeer hem opnieuw."
 },
 "s147": {
-"message": "Niet verbonden met Mac Download Manager. Open de Mac Download Manager-app één keer."
+"message": "Niet verbonden met Download Manager. Open de Download Manager-app één keer."
 },
 "s148": {
-"message": "Niet verbonden met Mac Download Manager. Open de Mac Download Manager-app één keer."
+"message": "Niet verbonden met Download Manager. Open de Download Manager-app één keer."
 },
 "s149": {
 "message": "Snel, in delen"
@@ -486,7 +486,7 @@
 "message": "Klik om te wijzigen"
 },
 "s152": {
-"message": "Haalt op in kleine spelers linksonder. Bevestig daarna in Mac Download Manager."
+"message": "Haalt op in kleine spelers linksonder. Bevestig daarna in Download Manager."
 },
 "s153": {
 "message": "YouTube vraagt om inloggen, dus een aparte download kan niet. Gebruik hierboven ‘Bewaren tijdens afspelen’."
@@ -507,10 +507,10 @@
 "message": "wacht op het einde van de advertentie"
 },
 "s159": {
-"message": "De verbinding met Mac Download Manager is verbroken. Controleer de downloadlijst en probeer het opnieuw."
+"message": "De verbinding met Download Manager is verbroken. Controleer de downloadlijst en probeer het opnieuw."
 },
 "s160": {
-"message": "Overdracht klaar. Bekijk het resultaat in Mac Download Manager."
+"message": "Overdracht klaar. Bekijk het resultaat in Download Manager."
 },
 "s161": {
 "message": "Kopiëren"

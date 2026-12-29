@@ -3,31 +3,31 @@
 "message": "hu"
 },
 "name": {
-"message": "Mac Download Manager · Letöltések és videó"
+"message": "Download Manager · Letöltések és videó"
 },
 "description": {
-"message": "Átveszi a gyakori fájlok letöltését, megkeresi az aktuális oldal videóit, és elküldi őket a Macen futó Mac Download Manager alkalmazásnak."
+"message": "Átveszi a gyakori fájlok letöltését, megkeresi az aktuális oldal videóit, és elküldi őket a Macen futó Download Manager alkalmazásnak."
 },
 "force": {
-"message": "A következő letöltés küldése a Mac Download Managernek (15 másodperc)"
+"message": "A következő letöltés küldése a Download Managernek (15 másodperc)"
 },
 "bypass": {
 "message": "A következő letöltést a Chrome kezelje (15 másodperc)"
 },
 "menuLink": {
-"message": "Letöltés Mac Download Managerrel"
+"message": "Letöltés Download Managerrel"
 },
 "menuSingle": {
-"message": "Letöltés Mac Download Managerrel egyetlen kéréssel (egyszer használható linkek)"
+"message": "Letöltés Download Managerrel egyetlen kéréssel (egyszer használható linkek)"
 },
 "menuSelected": {
-"message": "Kijelölt linkek letöltése Mac Download Managerrel"
+"message": "Kijelölt linkek letöltése Download Managerrel"
 },
 "menuAll": {
-"message": "Összes link letöltése Mac Download Managerrel"
+"message": "Összes link letöltése Download Managerrel"
 },
 "menuMedia": {
-"message": "Az oldal képeinek és videóinak letöltése a Mac Download Managerrel"
+"message": "Az oldal képeinek és videóinak letöltése a Download Managerrel"
 },
 "s0": {
 "message": "Letöltések"
@@ -189,7 +189,7 @@
 "message": "Mentve"
 },
 "s53": {
-"message": "Csatlakoztatva a Mac Download Managerhez · Option-kattintás a linkre: letöltés Chrome-mal"
+"message": "Csatlakoztatva a Download Managerhez · Option-kattintás a linkre: letöltés Chrome-mal"
 },
 "s54": {
 "message": "Videópanel ismételt megjelenítése ezen a webhelyen"
@@ -201,7 +201,7 @@
 "message": "Az oldal által kínált"
 },
 "s57": {
-"message": "Elküldve a Mac Download Managernek"
+"message": "Elküldve a Download Managernek"
 },
 "s58": {
 "message": "A link megváltozott, vagy a küldés sikertelen. Nyissa meg újra a panelt."
@@ -213,7 +213,7 @@
 "message": "Külön letöltés"
 },
 "s61": {
-"message": "Nem kell lejátszani. Miután a Mac Download Manager megkapta a letöltést, bezárhatja az oldalt."
+"message": "Nem kell lejátszani. Miután a Download Manager megkapta a letöltést, bezárhatja az oldalt."
 },
 "s62": {
 "message": "Töltse újra a videó oldalát, és próbálja újra."
@@ -231,7 +231,7 @@
 "message": "Legjobb minőség"
 },
 "s67": {
-"message": "Küldés a Mac Download Managernek"
+"message": "Küldés a Download Managernek"
 },
 "s68": {
 "message": "Elküldve"
@@ -297,7 +297,7 @@
 "message": "Ez az oldal nem támogatott."
 },
 "s89": {
-"message": "Ez a videó másolásvédett. A Mac Download Manager nem tölti le."
+"message": "Ez a videó másolásvédett. A Download Manager nem tölti le."
 },
 "s90": {
 "message": "A minőségek ellenőrzése túllépte az időkorlátot. Próbálja újra később."
@@ -321,7 +321,7 @@
 "message": "Hossz: {}"
 },
 "s97": {
-"message": "Mac Download Manager: Videó letöltése"
+"message": "Download Manager: Videó letöltése"
 },
 "s98": {
 "message": "Videó letöltése"
@@ -330,10 +330,10 @@
 "message": "Panel elrejtése"
 },
 "s100": {
-"message": "Elküldve a Mac Download Managernek"
+"message": "Elküldve a Download Managernek"
 },
 "s101": {
-"message": "A küldés sikertelen. Ellenőrizze a Mac Download Managert."
+"message": "A küldés sikertelen. Ellenőrizze a Download Managert."
 },
 "s102": {
 "message": "Nem indítható. Próbálja újra."
@@ -372,7 +372,7 @@
 "message": "Nem az oldal fő videója játszódik le. Lehet, hogy hirdetés megy."
 },
 "s114": {
-"message": "A Mac Download Manager nem talált teljes fájlt vagy minőséglistát."
+"message": "A Download Manager nem talált teljes fájlt vagy minőséglistát."
 },
 "s115": {
 "message": "Minőségek újbóli ellenőrzése"
@@ -399,7 +399,7 @@
 "message": "Mentve: {}"
 },
 "s123": {
-"message": "Hiányzik: {} – {}. A Mac Download Manager automatikusan visszatér ehhez a részhez."
+"message": "Hiányzik: {} – {}. A Download Manager automatikusan visszatér ehhez a részhez."
 },
 "s124": {
 "message": "Videó lekérése. Ne zárja be és ne töltse újra az oldalt."
@@ -441,7 +441,7 @@
 "message": "Soha ne jelenjen meg ezen a webhelyen"
 },
 "s137": {
-"message": "Kijelölt linkek letöltése Mac Download Managerrel ({})"
+"message": "Kijelölt linkek letöltése Download Managerrel ({})"
 },
 "s138": {
 "message": "A videó másolásvédett. Leállítva, semmi sem lett mentve."
@@ -459,22 +459,22 @@
 "message": "A mentés sikertelen. Próbálja újra."
 },
 "s143": {
-"message": "Küldés a Mac Download Managernek folyamatban"
+"message": "Küldés a Download Managernek folyamatban"
 },
 "s144": {
-"message": "Elküldve. Erősítse meg a letöltést a Mac Download Managerben."
+"message": "Elküldve. Erősítse meg a letöltést a Download Managerben."
 },
 "s145": {
 "message": "A részenkénti lekérés sikertelen. Újrapróbálás egyben."
 },
 "s146": {
-"message": "A Mac Download Manager alkalmazás nem található. Telepítse újra."
+"message": "A Download Manager alkalmazás nem található. Telepítse újra."
 },
 "s147": {
-"message": "Nincs kapcsolat a Mac Download Managerrel. Nyissa meg egyszer a Mac Download Manager alkalmazást."
+"message": "Nincs kapcsolat a Download Managerrel. Nyissa meg egyszer a Download Manager alkalmazást."
 },
 "s148": {
-"message": "Nincs kapcsolat a Mac Download Managerrel. Nyissa meg egyszer a Mac Download Manager alkalmazást."
+"message": "Nincs kapcsolat a Download Managerrel. Nyissa meg egyszer a Download Manager alkalmazást."
 },
 "s149": {
 "message": "Gyors, részenként"
@@ -486,7 +486,7 @@
 "message": "Kattintson a módosításhoz"
 },
 "s152": {
-"message": "Kis lejátszókban töltődik a bal alsó sarokban. A végén erősítse meg a Mac Download Managerben."
+"message": "Kis lejátszókban töltődik a bal alsó sarokban. A végén erősítse meg a Download Managerben."
 },
 "s153": {
 "message": "A YouTube bejelentkezést kér, ezért a külön letöltés nem érhető el. Használja a fenti „Mentés lejátszás közben” lehetőséget."
@@ -507,10 +507,10 @@
 "message": "várakozás a hirdetés végére"
 },
 "s159": {
-"message": "Megszakadt a kapcsolat a Mac Download Managerrel. Ellenőrizze a letöltési listát, és próbálja újra."
+"message": "Megszakadt a kapcsolat a Download Managerrel. Ellenőrizze a letöltési listát, és próbálja újra."
 },
 "s160": {
-"message": "Az átvitel kész. Az eredmény a Mac Download Managerben látható."
+"message": "Az átvitel kész. Az eredmény a Download Managerben látható."
 },
 "s161": {
 "message": "Másolás"

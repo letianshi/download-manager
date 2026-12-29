@@ -3,7 +3,7 @@
 """编号链接、Metalink、版本比较，以及压缩、GIF 和把字幕放进视频。编译需要的源文件单独运行，用应用自带的 FFmpeg。"""
 import os,re,shutil,subprocess,sys,tempfile
 from pathlib import Path
-G=Path(__file__).resolve().parents[1];A=G/'MacDownloadManager.app/Contents/MacOS/ffmpeg';FF=os.environ.get('FLUX_TEST_FFMPEG') or shutil.which('ffmpeg') or sys.exit('测试需要带 libx264 的 ffmpeg：brew install ffmpeg')
+G=Path(__file__).resolve().parents[1];A=G/'DownloadManager.app/Contents/MacOS/ffmpeg';FF=os.environ.get('FLUX_TEST_FFMPEG') or shutil.which('ffmpeg') or sys.exit('测试需要带 libx264 的 ffmpeg：brew install ffmpeg')
 MAIN='''import Foundation
 let a=CommandLine.arguments
 func check(_ ok:Bool,_ why:String){if !ok{print("FAIL",why);exit(1)}}

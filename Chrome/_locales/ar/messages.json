@@ -3,31 +3,31 @@
 "message": "ar"
 },
 "name": {
-"message": "Mac Download Manager · التنزيلات والفيديو"
+"message": "Download Manager · التنزيلات والفيديو"
 },
 "description": {
-"message": "يأخذ تنزيلات الملفات الشائعة ويجد الفيديوهات في الصفحة الحالية ويرسلها إلى تطبيق Mac Download Manager على الـ Mac."
+"message": "يأخذ تنزيلات الملفات الشائعة ويجد الفيديوهات في الصفحة الحالية ويرسلها إلى تطبيق Download Manager على الـ Mac."
 },
 "force": {
-"message": "إرسال التنزيل التالي إلى Mac Download Manager (15 ثانية)"
+"message": "إرسال التنزيل التالي إلى Download Manager (15 ثانية)"
 },
 "bypass": {
 "message": "ترك التنزيل التالي لـ Chrome (15 ثانية)"
 },
 "menuLink": {
-"message": "التنزيل باستخدام Mac Download Manager"
+"message": "التنزيل باستخدام Download Manager"
 },
 "menuSingle": {
-"message": "التنزيل باستخدام Mac Download Manager في طلب واحد (روابط تُستخدم مرة واحدة)"
+"message": "التنزيل باستخدام Download Manager في طلب واحد (روابط تُستخدم مرة واحدة)"
 },
 "menuSelected": {
-"message": "تنزيل الروابط المحددة باستخدام Mac Download Manager"
+"message": "تنزيل الروابط المحددة باستخدام Download Manager"
 },
 "menuAll": {
-"message": "تنزيل كل الروابط باستخدام Mac Download Manager"
+"message": "تنزيل كل الروابط باستخدام Download Manager"
 },
 "menuMedia": {
-"message": "تنزيل صور هذه الصفحة ومقاطع الفيديو باستخدام Mac Download Manager"
+"message": "تنزيل صور هذه الصفحة ومقاطع الفيديو باستخدام Download Manager"
 },
 "s0": {
 "message": "التنزيلات"
@@ -189,7 +189,7 @@
 "message": "محفوظ"
 },
 "s53": {
-"message": "متصل بـ Mac Download Manager · انقر على الرابط مع Option للتنزيل باستخدام Chrome"
+"message": "متصل بـ Download Manager · انقر على الرابط مع Option للتنزيل باستخدام Chrome"
 },
 "s54": {
 "message": "إظهار لوحة الفيديو على هذا الموقع مجددًا"
@@ -201,7 +201,7 @@
 "message": "مقدّم من الصفحة"
 },
 "s57": {
-"message": "أُرسل إلى Mac Download Manager"
+"message": "أُرسل إلى Download Manager"
 },
 "s58": {
 "message": "تغيّر الرابط أو فشل الإرسال. افتح هذه اللوحة مجددًا."
@@ -213,7 +213,7 @@
 "message": "تنزيل منفصل"
 },
 "s61": {
-"message": "لا حاجة إلى التشغيل. يمكنك إغلاق الصفحة بعد أن يستلم Mac Download Manager التنزيل."
+"message": "لا حاجة إلى التشغيل. يمكنك إغلاق الصفحة بعد أن يستلم Download Manager التنزيل."
 },
 "s62": {
 "message": "أعد تحميل صفحة الفيديو وحاول مجددًا."
@@ -231,7 +231,7 @@
 "message": "أفضل جودة"
 },
 "s67": {
-"message": "إرسال إلى Mac Download Manager"
+"message": "إرسال إلى Download Manager"
 },
 "s68": {
 "message": "أُرسل"
@@ -297,7 +297,7 @@
 "message": "هذه الصفحة غير مدعومة."
 },
 "s89": {
-"message": "هذا الفيديو محمي من النسخ. لا ينزّله Mac Download Manager."
+"message": "هذا الفيديو محمي من النسخ. لا ينزّله Download Manager."
 },
 "s90": {
 "message": "انتهت مهلة فحص الجودات. حاول لاحقًا."
@@ -321,7 +321,7 @@
 "message": "المدة {}"
 },
 "s97": {
-"message": "Mac Download Manager: تنزيل هذا الفيديو"
+"message": "Download Manager: تنزيل هذا الفيديو"
 },
 "s98": {
 "message": "تنزيل هذا الفيديو"
@@ -330,10 +330,10 @@
 "message": "إخفاء اللوحة"
 },
 "s100": {
-"message": "أُرسل إلى Mac Download Manager"
+"message": "أُرسل إلى Download Manager"
 },
 "s101": {
-"message": "فشل الإرسال. تحقق من Mac Download Manager."
+"message": "فشل الإرسال. تحقق من Download Manager."
 },
 "s102": {
 "message": "تعذر البدء. حاول مجددًا."
@@ -372,7 +372,7 @@
 "message": "الفيديو قيد التشغيل ليس الفيديو الرئيسي في هذه الصفحة. ربما يُعرض إعلان."
 },
 "s114": {
-"message": "لم يعثر Mac Download Manager على ملف كامل أو قائمة جودات."
+"message": "لم يعثر Download Manager على ملف كامل أو قائمة جودات."
 },
 "s115": {
 "message": "فحص الجودات مجددًا"
@@ -399,7 +399,7 @@
 "message": "حُفظ {}"
 },
 "s123": {
-"message": "ينقص من {} إلى {}. سيعود Mac Download Manager إلى هذا الجزء تلقائيًا."
+"message": "ينقص من {} إلى {}. سيعود Download Manager إلى هذا الجزء تلقائيًا."
 },
 "s124": {
 "message": "جارٍ جلب الفيديو. لا تغلق الصفحة أو تعد تحميلها."
@@ -441,7 +441,7 @@
 "message": "عدم الإظهار على هذا الموقع أبدًا"
 },
 "s137": {
-"message": "تنزيل الروابط المحددة باستخدام Mac Download Manager ({})"
+"message": "تنزيل الروابط المحددة باستخدام Download Manager ({})"
 },
 "s138": {
 "message": "الفيديو محمي من النسخ. تم الإيقاف ولم يُحفظ شيء."
@@ -459,22 +459,22 @@
 "message": "فشل الحفظ. حاول مجددًا."
 },
 "s143": {
-"message": "جارٍ الإرسال إلى Mac Download Manager"
+"message": "جارٍ الإرسال إلى Download Manager"
 },
 "s144": {
-"message": "أُرسل. أكّد التنزيل في Mac Download Manager."
+"message": "أُرسل. أكّد التنزيل في Download Manager."
 },
 "s145": {
 "message": "فشل الجلب على أجزاء. تُعاد المحاولة دفعة واحدة."
 },
 "s146": {
-"message": "لم يُعثر على تطبيق Mac Download Manager. أعد تثبيته."
+"message": "لم يُعثر على تطبيق Download Manager. أعد تثبيته."
 },
 "s147": {
-"message": "غير متصل بـ Mac Download Manager. افتح تطبيق Mac Download Manager مرة واحدة."
+"message": "غير متصل بـ Download Manager. افتح تطبيق Download Manager مرة واحدة."
 },
 "s148": {
-"message": "غير متصل بـ Mac Download Manager. افتح تطبيق Mac Download Manager مرة واحدة."
+"message": "غير متصل بـ Download Manager. افتح تطبيق Download Manager مرة واحدة."
 },
 "s149": {
 "message": "سريع، على أجزاء"
@@ -486,7 +486,7 @@
 "message": "انقر للتغيير"
 },
 "s152": {
-"message": "يُجلب في مشغّلات صغيرة أسفل اليسار. أكّد في Mac Download Manager عند الانتهاء."
+"message": "يُجلب في مشغّلات صغيرة أسفل اليسار. أكّد في Download Manager عند الانتهاء."
 },
 "s153": {
 "message": "يطلب YouTube تسجيل الدخول، لذا لا يتوفر التنزيل المنفصل. استخدم «الحفظ أثناء التشغيل» أعلاه."
@@ -507,10 +507,10 @@
 "message": "في انتظار انتهاء الإعلان"
 },
 "s159": {
-"message": "انقطع الاتصال بـ Mac Download Manager. تحقق من قائمة التنزيلات وحاول مجددًا."
+"message": "انقطع الاتصال بـ Download Manager. تحقق من قائمة التنزيلات وحاول مجددًا."
 },
 "s160": {
-"message": "انتهى النقل. اطلع على النتيجة في Mac Download Manager."
+"message": "انتهى النقل. اطلع على النتيجة في Download Manager."
 },
 "s161": {
 "message": "نسخ"

@@ -3,31 +3,31 @@
 "message": "es"
 },
 "name": {
-"message": "Mac Download Manager · Descargas y vídeo"
+"message": "Download Manager · Descargas y vídeo"
 },
 "description": {
-"message": "Toma las descargas de archivos comunes, detecta los vídeos de la página actual y los envía a la app Mac Download Manager de tu Mac."
+"message": "Toma las descargas de archivos comunes, detecta los vídeos de la página actual y los envía a la app Download Manager de tu Mac."
 },
 "force": {
-"message": "Enviar la próxima descarga a Mac Download Manager (15 segundos)"
+"message": "Enviar la próxima descarga a Download Manager (15 segundos)"
 },
 "bypass": {
 "message": "Dejar que Chrome gestione la próxima descarga (15 segundos)"
 },
 "menuLink": {
-"message": "Descargar con Mac Download Manager"
+"message": "Descargar con Download Manager"
 },
 "menuSingle": {
-"message": "Descargar con Mac Download Manager en una sola solicitud (enlaces de un solo uso)"
+"message": "Descargar con Download Manager en una sola solicitud (enlaces de un solo uso)"
 },
 "menuSelected": {
-"message": "Descargar los enlaces seleccionados con Mac Download Manager"
+"message": "Descargar los enlaces seleccionados con Download Manager"
 },
 "menuAll": {
-"message": "Descargar todos los enlaces con Mac Download Manager"
+"message": "Descargar todos los enlaces con Download Manager"
 },
 "menuMedia": {
-"message": "Descargar las imágenes y vídeos de esta página con Mac Download Manager"
+"message": "Descargar las imágenes y vídeos de esta página con Download Manager"
 },
 "s0": {
 "message": "Descargas"
@@ -189,7 +189,7 @@
 "message": "Guardado"
 },
 "s53": {
-"message": "Conectado a Mac Download Manager · Haz clic con Opción en un enlace para descargarlo con Chrome"
+"message": "Conectado a Download Manager · Haz clic con Opción en un enlace para descargarlo con Chrome"
 },
 "s54": {
 "message": "Volver a mostrar el panel de vídeo en este sitio"
@@ -201,7 +201,7 @@
 "message": "Ofrecido por la página"
 },
 "s57": {
-"message": "Enviado a Mac Download Manager"
+"message": "Enviado a Download Manager"
 },
 "s58": {
 "message": "El enlace cambió o falló el envío. Abre de nuevo este panel."
@@ -213,7 +213,7 @@
 "message": "Descarga independiente"
 },
 "s61": {
-"message": "No hace falta reproducirlo. Puedes cerrar la página cuando Mac Download Manager tenga la descarga."
+"message": "No hace falta reproducirlo. Puedes cerrar la página cuando Download Manager tenga la descarga."
 },
 "s62": {
 "message": "Recarga la página del vídeo e inténtalo de nuevo."
@@ -231,7 +231,7 @@
 "message": "Mejor calidad"
 },
 "s67": {
-"message": "Enviar a Mac Download Manager"
+"message": "Enviar a Download Manager"
 },
 "s68": {
 "message": "Enviado"
@@ -297,7 +297,7 @@
 "message": "Esta página no es compatible."
 },
 "s89": {
-"message": "Este vídeo está protegido contra copia. Mac Download Manager no lo descarga."
+"message": "Este vídeo está protegido contra copia. Download Manager no lo descarga."
 },
 "s90": {
 "message": "Se agotó el tiempo al comprobar las calidades. Inténtalo más tarde."
@@ -321,7 +321,7 @@
 "message": "Duración {}"
 },
 "s97": {
-"message": "Mac Download Manager: Descargar este vídeo"
+"message": "Download Manager: Descargar este vídeo"
 },
 "s98": {
 "message": "Descargar este vídeo"
@@ -330,10 +330,10 @@
 "message": "Ocultar panel"
 },
 "s100": {
-"message": "Enviado a Mac Download Manager"
+"message": "Enviado a Download Manager"
 },
 "s101": {
-"message": "Error al enviar. Comprueba Mac Download Manager."
+"message": "Error al enviar. Comprueba Download Manager."
 },
 "s102": {
 "message": "No se pudo iniciar. Inténtalo de nuevo."
@@ -372,7 +372,7 @@
 "message": "El vídeo principal de esta página no es el que se está reproduciendo. Puede ser un anuncio."
 },
 "s114": {
-"message": "Mac Download Manager no encontró un archivo completo ni una lista de calidades."
+"message": "Download Manager no encontró un archivo completo ni una lista de calidades."
 },
 "s115": {
 "message": "Volver a comprobar las calidades"
@@ -399,7 +399,7 @@
 "message": "Guardado {}"
 },
 "s123": {
-"message": "Falta de {} a {}. Mac Download Manager volverá a esta parte automáticamente."
+"message": "Falta de {} a {}. Download Manager volverá a esta parte automáticamente."
 },
 "s124": {
 "message": "Obteniendo el vídeo. No cierres ni recargues la página."
@@ -441,7 +441,7 @@
 "message": "No mostrar nunca en este sitio"
 },
 "s137": {
-"message": "Descargar los enlaces seleccionados con Mac Download Manager ({})"
+"message": "Descargar los enlaces seleccionados con Download Manager ({})"
 },
 "s138": {
 "message": "El vídeo está protegido contra copia. Detenido; no se guardó nada."
@@ -459,22 +459,22 @@
 "message": "Error al guardar. Inténtalo de nuevo."
 },
 "s143": {
-"message": "Enviando a Mac Download Manager"
+"message": "Enviando a Download Manager"
 },
 "s144": {
-"message": "Enviado. Confirma la descarga en Mac Download Manager."
+"message": "Enviado. Confirma la descarga en Download Manager."
 },
 "s145": {
 "message": "Falló la obtención por partes. Reintentando de una sola vez."
 },
 "s146": {
-"message": "No se encontró la app Mac Download Manager. Vuelve a instalarla."
+"message": "No se encontró la app Download Manager. Vuelve a instalarla."
 },
 "s147": {
-"message": "Sin conexión con Mac Download Manager. Abre una vez la app Mac Download Manager."
+"message": "Sin conexión con Download Manager. Abre una vez la app Download Manager."
 },
 "s148": {
-"message": "Sin conexión con Mac Download Manager. Abre una vez la app Mac Download Manager."
+"message": "Sin conexión con Download Manager. Abre una vez la app Download Manager."
 },
 "s149": {
 "message": "Rápido, por partes"
@@ -486,7 +486,7 @@
 "message": "Haz clic para cambiar"
 },
 "s152": {
-"message": "Se obtiene con reproductores pequeños abajo a la izquierda. Confirma en Mac Download Manager al terminar."
+"message": "Se obtiene con reproductores pequeños abajo a la izquierda. Confirma en Download Manager al terminar."
 },
 "s153": {
 "message": "YouTube pide iniciar sesión, así que la descarga independiente no está disponible. Usa «Guardar mientras se reproduce», arriba."
@@ -507,10 +507,10 @@
 "message": "esperando a que termine el anuncio"
 },
 "s159": {
-"message": "Se perdió la conexión con Mac Download Manager. Revisa la lista de descargas e inténtalo de nuevo."
+"message": "Se perdió la conexión con Download Manager. Revisa la lista de descargas e inténtalo de nuevo."
 },
 "s160": {
-"message": "Transferencia terminada. Mira el resultado en Mac Download Manager."
+"message": "Transferencia terminada. Mira el resultado en Download Manager."
 },
 "s161": {
 "message": "Copiar"

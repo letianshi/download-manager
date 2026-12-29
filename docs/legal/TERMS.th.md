@@ -1,8 +1,8 @@
-# ข้อกำหนดการใช้งาน · Mac Download Manager
+# ข้อกำหนดการใช้งาน · Download Manager
 
 <!--nav-->
 
-[นโยบายความเป็นส่วนตัว](PRIVACY.th.md) · [Mac Download Manager](../i18n/README.th.md)
+[นโยบายความเป็นส่วนตัว](PRIVACY.th.md) · [Download Manager](../i18n/README.th.md)
 
 <sub>[English](../../TERMS.md) · [简体中文](TERMS.zh-Hans.md) · [繁體中文](TERMS.zh-Hant.md) · [Español](TERMS.es.md) · [Français](TERMS.fr.md) · [Deutsch](TERMS.de.md) · [Italiano](TERMS.it.md) · [Português](TERMS.pt.md) · [Nederlands](TERMS.nl.md) · [Svenska](TERMS.sv.md) · [Polski](TERMS.pl.md) · [Čeština](TERMS.cs.md) · [Magyar](TERMS.hu.md) · [Română](TERMS.ro.md) · [Ελληνικά](TERMS.el.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [Türkçe](TERMS.tr.md) · [العربية](TERMS.ar.md) · [فارسی](TERMS.fa.md) · [עברית](TERMS.he.md) · [اردو](TERMS.ur.md) · [हिन्दी](TERMS.hi.md) · [বাংলা](TERMS.bn.md) · [தமிழ்](TERMS.ta.md) · **ไทย** · [Tiếng Việt](TERMS.vi.md) · [Bahasa Indonesia](TERMS.id.md) · [Bahasa Melayu](TERMS.ms.md) · [Filipino](TERMS.fil.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md)</sub>
 
@@ -21,7 +21,7 @@
 
 ## 1. เกี่ยวกับข้อกำหนดนี้
 
-ข้อกำหนดนี้เป็นข้อตกลงระหว่างคุณกับผู้พัฒนา Mac Download Manager (“ผู้พัฒนา”) ครอบคลุมแอปและส่วนขยายเบราว์เซอร์ของแอป (รวมเรียกว่า “แอป”) คุณยอมรับข้อกำหนดโดยทำเครื่องหมายในช่องแล้วดำเนินการต่อ หากไม่ยอมรับ โปรดอย่าใช้แอปและลบแอปออก **ส่วนที่เป็นตัวหนาจำกัดสิ่งที่คุณทำได้หรือความรับผิดของผู้พัฒนา โปรดอ่านอย่างละเอียด**
+ข้อกำหนดนี้เป็นข้อตกลงระหว่างคุณกับผู้พัฒนา Download Manager (“ผู้พัฒนา”) ครอบคลุมแอปและส่วนขยายเบราว์เซอร์ของแอป (รวมเรียกว่า “แอป”) คุณยอมรับข้อกำหนดโดยทำเครื่องหมายในช่องแล้วดำเนินการต่อ หากไม่ยอมรับ โปรดอย่าใช้แอปและลบแอปออก **ส่วนที่เป็นตัวหนาจำกัดสิ่งที่คุณทำได้หรือความรับผิดของผู้พัฒนา โปรดอ่านอย่างละเอียด**
 
 - “เนื้อหา” หมายถึงทุกสิ่งที่คุณดาวน์โหลด บันทึก แปลง หรืออัปโหลดด้วยแอป เช่น ไฟล์ วิดีโอ เสียง ภาพ และข้อความ
 - “เว็บไซต์” หมายถึงเว็บไซต์ เซิร์ฟเวอร์ บริการออนไลน์ หรือคอมพิวเตอร์เครื่องอื่นใดที่แอปเชื่อมต่อเพราะสิ่งที่คุณทำหรือตั้งค่าไว้

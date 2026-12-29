@@ -1,8 +1,8 @@
-# 개인정보 처리방침 · Mac Download Manager
+# 개인정보 처리방침 · Download Manager
 
 <!--nav-->
 
-[이용 약관](TERMS.ko.md) · [Mac Download Manager](../i18n/README.ko.md)
+[이용 약관](TERMS.ko.md) · [Download Manager](../i18n/README.ko.md)
 
 <sub>[English](../../PRIVACY.md) · [简体中文](PRIVACY.zh-Hans.md) · [繁體中文](PRIVACY.zh-Hant.md) · [Español](PRIVACY.es.md) · [Français](PRIVACY.fr.md) · [Deutsch](PRIVACY.de.md) · [Italiano](PRIVACY.it.md) · [Português](PRIVACY.pt.md) · [Nederlands](PRIVACY.nl.md) · [Svenska](PRIVACY.sv.md) · [Polski](PRIVACY.pl.md) · [Čeština](PRIVACY.cs.md) · [Magyar](PRIVACY.hu.md) · [Română](PRIVACY.ro.md) · [Ελληνικά](PRIVACY.el.md) · [Русский](PRIVACY.ru.md) · [Українська](PRIVACY.uk.md) · [Türkçe](PRIVACY.tr.md) · [العربية](PRIVACY.ar.md) · [فارسی](PRIVACY.fa.md) · [עברית](PRIVACY.he.md) · [اردو](PRIVACY.ur.md) · [हिन्दी](PRIVACY.hi.md) · [বাংলা](PRIVACY.bn.md) · [தமிழ்](PRIVACY.ta.md) · [ไทย](PRIVACY.th.md) · [Tiếng Việt](PRIVACY.vi.md) · [Bahasa Indonesia](PRIVACY.id.md) · [Bahasa Melayu](PRIVACY.ms.md) · [Filipino](PRIVACY.fil.md) · [日本語](PRIVACY.ja.md) · **한국어**</sub>
 
@@ -17,7 +17,7 @@
 - 다운로드, 기록, 설정은 사용자의 Mac에 남습니다.
 - 앱은 사용자가 다운로드하는 사이트와 사용하기로 선택한 서비스에만 연결합니다.
 
-이 정책은 Mac Download Manager(“앱”)와 그 브라우저 확장 프로그램에 적용됩니다.
+이 정책은 Download Manager(“앱”)와 그 브라우저 확장 프로그램에 적용됩니다.
 
 ## 1. 데이터에 대한 책임
 

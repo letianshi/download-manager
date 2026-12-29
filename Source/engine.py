@@ -89,7 +89,7 @@ def load_tracks(path):
         formats.append(f)
     print('FLUXSIZE',total,flush=True)
     info=path+'.info'
-    with open(os.open(info,os.O_WRONLY|os.O_CREAT|os.O_TRUNC,0o600),'w') as f:json.dump(dict(id='media',title='media',extractor='flux',extractor_key='Mac Download Manager',formats=formats),f)
+    with open(os.open(info,os.O_WRONLY|os.O_CREAT|os.O_TRUNC,0o600),'w') as f:json.dump(dict(id='media',title='media',extractor='flux',extractor_key='Download Manager',formats=formats),f)
     both=len(formats)>1
     return ['-f','video+audio' if both else 'video','--fixup','never',*(['--postprocessor-args',('Merger' if both else 'VideoRemuxer')+':-tag:v hvc1'] if job.get('hevc') else []),'--load-info-json',info]
 if __name__=='__main__':

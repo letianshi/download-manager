@@ -3,31 +3,31 @@
 "message": "sv"
 },
 "name": {
-"message": "Mac Download Manager · Hämtningar och video"
+"message": "Download Manager · Hämtningar och video"
 },
 "description": {
-"message": "Tar över hämtningar av vanliga filer, hittar videor på den aktuella sidan och skickar dem till Mac Download Manager-appen på din Mac."
+"message": "Tar över hämtningar av vanliga filer, hittar videor på den aktuella sidan och skickar dem till Download Manager-appen på din Mac."
 },
 "force": {
-"message": "Skicka nästa hämtning till Mac Download Manager (15 sekunder)"
+"message": "Skicka nästa hämtning till Download Manager (15 sekunder)"
 },
 "bypass": {
 "message": "Låt Chrome sköta nästa hämtning (15 sekunder)"
 },
 "menuLink": {
-"message": "Hämta med Mac Download Manager"
+"message": "Hämta med Download Manager"
 },
 "menuSingle": {
-"message": "Hämta med Mac Download Manager i en enda förfrågan (engångslänkar)"
+"message": "Hämta med Download Manager i en enda förfrågan (engångslänkar)"
 },
 "menuSelected": {
-"message": "Hämta markerade länkar med Mac Download Manager"
+"message": "Hämta markerade länkar med Download Manager"
 },
 "menuAll": {
-"message": "Hämta alla länkar med Mac Download Manager"
+"message": "Hämta alla länkar med Download Manager"
 },
 "menuMedia": {
-"message": "Hämta bilder och videor på sidan med Mac Download Manager"
+"message": "Hämta bilder och videor på sidan med Download Manager"
 },
 "s0": {
 "message": "Hämtningar"
@@ -189,7 +189,7 @@
 "message": "Sparat"
 },
 "s53": {
-"message": "Ansluten till Mac Download Manager · Option-klicka på en länk för att hämta med Chrome"
+"message": "Ansluten till Download Manager · Option-klicka på en länk för att hämta med Chrome"
 },
 "s54": {
 "message": "Visa videopanelen på den här webbplatsen igen"
@@ -201,7 +201,7 @@
 "message": "Erbjuds av sidan"
 },
 "s57": {
-"message": "Skickat till Mac Download Manager"
+"message": "Skickat till Download Manager"
 },
 "s58": {
 "message": "Länken ändrades eller så misslyckades sändningen. Öppna panelen igen."
@@ -213,7 +213,7 @@
 "message": "Separat hämtning"
 },
 "s61": {
-"message": "Ingen uppspelning behövs. Du kan stänga sidan när Mac Download Manager har tagit emot hämtningen."
+"message": "Ingen uppspelning behövs. Du kan stänga sidan när Download Manager har tagit emot hämtningen."
 },
 "s62": {
 "message": "Ladda om videosidan och försök igen."
@@ -231,7 +231,7 @@
 "message": "Bästa kvalitet"
 },
 "s67": {
-"message": "Skicka till Mac Download Manager"
+"message": "Skicka till Download Manager"
 },
 "s68": {
 "message": "Skickat"
@@ -297,7 +297,7 @@
 "message": "Den här sidan stöds inte."
 },
 "s89": {
-"message": "Videon är kopieringsskyddad. Mac Download Manager hämtar den inte."
+"message": "Videon är kopieringsskyddad. Download Manager hämtar den inte."
 },
 "s90": {
 "message": "Kvalitetskontrollen tog för lång tid. Försök igen senare."
@@ -321,7 +321,7 @@
 "message": "Längd {}"
 },
 "s97": {
-"message": "Mac Download Manager: Hämta den här videon"
+"message": "Download Manager: Hämta den här videon"
 },
 "s98": {
 "message": "Hämta den här videon"
@@ -330,10 +330,10 @@
 "message": "Dölj panelen"
 },
 "s100": {
-"message": "Skickat till Mac Download Manager"
+"message": "Skickat till Download Manager"
 },
 "s101": {
-"message": "Sändningen misslyckades. Kontrollera Mac Download Manager."
+"message": "Sändningen misslyckades. Kontrollera Download Manager."
 },
 "s102": {
 "message": "Kunde inte starta. Försök igen."
@@ -372,7 +372,7 @@
 "message": "Det som spelas är inte sidans huvudvideo. En annons kanske spelas."
 },
 "s114": {
-"message": "Mac Download Manager hittade ingen komplett fil eller kvalitetslista."
+"message": "Download Manager hittade ingen komplett fil eller kvalitetslista."
 },
 "s115": {
 "message": "Kontrollera kvaliteter igen"
@@ -399,7 +399,7 @@
 "message": "Sparat {}"
 },
 "s123": {
-"message": "Saknar {} till {}. Mac Download Manager återvänder till den här delen automatiskt."
+"message": "Saknar {} till {}. Download Manager återvänder till den här delen automatiskt."
 },
 "s124": {
 "message": "Hämtar videon. Stäng inte sidan och ladda inte om den."
@@ -441,7 +441,7 @@
 "message": "Visa aldrig på den här webbplatsen"
 },
 "s137": {
-"message": "Hämta markerade länkar med Mac Download Manager ({})"
+"message": "Hämta markerade länkar med Download Manager ({})"
 },
 "s138": {
 "message": "Videon är kopieringsskyddad. Stoppat, inget sparades."
@@ -459,22 +459,22 @@
 "message": "Det gick inte att spara. Försök igen."
 },
 "s143": {
-"message": "Skickar till Mac Download Manager"
+"message": "Skickar till Download Manager"
 },
 "s144": {
-"message": "Skickat. Bekräfta hämtningen i Mac Download Manager."
+"message": "Skickat. Bekräfta hämtningen i Download Manager."
 },
 "s145": {
 "message": "Hämtning i delar misslyckades. Försöker igen i ett stycke."
 },
 "s146": {
-"message": "Mac Download Manager-appen hittades inte. Installera om den."
+"message": "Download Manager-appen hittades inte. Installera om den."
 },
 "s147": {
-"message": "Inte ansluten till Mac Download Manager. Öppna Mac Download Manager-appen en gång."
+"message": "Inte ansluten till Download Manager. Öppna Download Manager-appen en gång."
 },
 "s148": {
-"message": "Inte ansluten till Mac Download Manager. Öppna Mac Download Manager-appen en gång."
+"message": "Inte ansluten till Download Manager. Öppna Download Manager-appen en gång."
 },
 "s149": {
 "message": "Snabbt, i delar"
@@ -486,7 +486,7 @@
 "message": "Klicka för att ändra"
 },
 "s152": {
-"message": "Hämtas i små spelare nere till vänster. Bekräfta i Mac Download Manager när det är klart."
+"message": "Hämtas i små spelare nere till vänster. Bekräfta i Download Manager när det är klart."
 },
 "s153": {
 "message": "YouTube kräver inloggning, så separat hämtning är inte tillgänglig. Använd ”Spara under uppspelning” ovan."
@@ -507,10 +507,10 @@
 "message": "väntar på att annonsen ska ta slut"
 },
 "s159": {
-"message": "Anslutningen till Mac Download Manager bröts. Kontrollera hämtningslistan och försök igen."
+"message": "Anslutningen till Download Manager bröts. Kontrollera hämtningslistan och försök igen."
 },
 "s160": {
-"message": "Överföringen är klar. Se resultatet i Mac Download Manager."
+"message": "Överföringen är klar. Se resultatet i Download Manager."
 },
 "s161": {
 "message": "Kopiera"

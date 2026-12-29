@@ -34,7 +34,7 @@ check(page('www.tiktok.com','/foryou').ask(video([{item:post}],null,'xgwrapper-0
 check(page('www.tiktok.com','/@a/video/'+A,JSON.stringify({__DEFAULT_SCOPE__:{'webapp.video-detail':{itemInfo:{itemStruct:post}}}})).ask(video([],null)))
 assert.equal(page('www.example.com','/').on['flux-post'],undefined,'其他网站不启用')
 for(const u of ['http://v26-web.douyinvod.com/video/tos/a','https://douyinvod.com.evil.test/video/tos/a','https://a@v.douyinvod.com/video/tos/a','https://v.douyinvod.com/video/tos/a/media-audio-und-mp4a/','https://www.tiktok.com/aweme/v1/play/'])assert.equal(q.clipURL(u),undefined,u)
-// 发给 Mac Download Manager：完整文件、不带 Cookie、用视频标题命名
+// 发给 Download Manager：完整文件、不带 Cookie、用视频标题命名
 const w=read('worker.js'),k=vm.createContext({URL,TextEncoder}),cut=n=>{const i=w.indexOf('function '+n);return w.slice(i,w.indexOf('\n}\n',i)+3)}
 vm.runInContext(['titleName','samePlayer','videoPayload'].map(cut).join('\n'),k)
 const p=k.videoPayload(rows[1],'https://www.douyin.com',undefined,rows[1].title);assert.equal(p.name,'七十个字.mp4');assert(p.anon&&p.session&&!p.stream)

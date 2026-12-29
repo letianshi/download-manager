@@ -111,13 +111,13 @@ async function pageOptions(pageURL,tabId){
  const result=await chrome.runtime.sendMessage({pageLevels:true,pageURL,tabId}).catch(()=>null)
  if(result?.levels?.length||result?.site)return {url:pageURL,kind:'PAGE',levels:result.levels||[],title:result.title,seconds:result.seconds,site:result.site}
  const messages={
-  login:'站点要求登录或验证，Mac Download Manager 未获取可下载的画质。',
+  login:'站点要求登录或验证，Download Manager 未获取可下载的画质。',
   redirect:'视频页面发生跳转，链接可能失效或需要登录。',
   denied:'站点拒绝访问视频。',limited:'请求过于频繁，请稍后重试。',
-  unsupported:'下载引擎没有适配这个网页。',protected:'此视频受版权保护，Mac Download Manager 不会下载。',
+  unsupported:'下载引擎没有适配这个网页。',protected:'此视频受版权保护，Download Manager 不会下载。',
   timeout:'画质查询超时，请稍后重试。',ready:'未找到可合并的音视频格式。'
  }
- return {status:result?.status||'bridge',error:result?(messages[result.status]||'未获取完整视频画质，请检查链接及站点访问权限。'):'没有连上 Mac Download Manager，请先打开一次 Mac Download Manager 应用。'}
+ return {status:result?.status||'bridge',error:result?(messages[result.status]||'未获取完整视频画质，请检查链接及站点访问权限。'):'没有连上 Download Manager，请先打开一次 Download Manager 应用。'}
 }
 // 交给引擎⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠解析的网页地址。信息流里先找这个视频所在帖子的链接，否则用当前网页
 const postPaths=[

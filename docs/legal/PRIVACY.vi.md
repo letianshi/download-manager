@@ -1,8 +1,8 @@
-# Chính sách quyền riêng tư · Mac Download Manager
+# Chính sách quyền riêng tư · Download Manager
 
 <!--nav-->
 
-[Điều khoản sử dụng](TERMS.vi.md) · [Mac Download Manager](../i18n/README.vi.md)
+[Điều khoản sử dụng](TERMS.vi.md) · [Download Manager](../i18n/README.vi.md)
 
 <sub>[English](../../PRIVACY.md) · [简体中文](PRIVACY.zh-Hans.md) · [繁體中文](PRIVACY.zh-Hant.md) · [Español](PRIVACY.es.md) · [Français](PRIVACY.fr.md) · [Deutsch](PRIVACY.de.md) · [Italiano](PRIVACY.it.md) · [Português](PRIVACY.pt.md) · [Nederlands](PRIVACY.nl.md) · [Svenska](PRIVACY.sv.md) · [Polski](PRIVACY.pl.md) · [Čeština](PRIVACY.cs.md) · [Magyar](PRIVACY.hu.md) · [Română](PRIVACY.ro.md) · [Ελληνικά](PRIVACY.el.md) · [Русский](PRIVACY.ru.md) · [Українська](PRIVACY.uk.md) · [Türkçe](PRIVACY.tr.md) · [العربية](PRIVACY.ar.md) · [فارسی](PRIVACY.fa.md) · [עברית](PRIVACY.he.md) · [اردو](PRIVACY.ur.md) · [हिन्दी](PRIVACY.hi.md) · [বাংলা](PRIVACY.bn.md) · [தமிழ்](PRIVACY.ta.md) · [ไทย](PRIVACY.th.md) · **Tiếng Việt** · [Bahasa Indonesia](PRIVACY.id.md) · [Bahasa Melayu](PRIVACY.ms.md) · [Filipino](PRIVACY.fil.md) · [日本語](PRIVACY.ja.md) · [한국어](PRIVACY.ko.md)</sub>
 
@@ -17,7 +17,7 @@ Ngày có hiệu lực: 2026-12-31
 - Các mục tải xuống, lịch sử và cài đặt của bạn ở lại trên máy Mac của bạn.
 - Ứng dụng chỉ kết nối với các trang web bạn tải xuống và các dịch vụ bạn chọn dùng.
 
-Chính sách này áp dụng cho Mac Download Manager (“ứng dụng”) và tiện ích trình duyệt của ứng dụng.
+Chính sách này áp dụng cho Download Manager (“ứng dụng”) và tiện ích trình duyệt của ứng dụng.
 
 ## 1. Ai chịu trách nhiệm về dữ liệu của bạn
 

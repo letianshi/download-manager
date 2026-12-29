@@ -3,31 +3,31 @@
 "message": "ko"
 },
 "name": {
-"message": "Mac Download Manager · 다운로드 및 동영상"
+"message": "Download Manager · 다운로드 및 동영상"
 },
 "description": {
-"message": "일반 파일 다운로드를 넘겨받고, 현재 페이지의 동영상을 찾아 Mac의 Mac Download Manager 앱으로 보냅니다."
+"message": "일반 파일 다운로드를 넘겨받고, 현재 페이지의 동영상을 찾아 Mac의 Download Manager 앱으로 보냅니다."
 },
 "force": {
-"message": "다음 다운로드를 Mac Download Manager로 보내기(15초)"
+"message": "다음 다운로드를 Download Manager로 보내기(15초)"
 },
 "bypass": {
 "message": "다음 다운로드를 Chrome에 맡기기(15초)"
 },
 "menuLink": {
-"message": "Mac Download Manager로 다운로드"
+"message": "Download Manager로 다운로드"
 },
 "menuSingle": {
-"message": "Mac Download Manager로 한 번의 요청으로 다운로드(일회용 링크)"
+"message": "Download Manager로 한 번의 요청으로 다운로드(일회용 링크)"
 },
 "menuSelected": {
-"message": "선택한 링크를 Mac Download Manager로 다운로드"
+"message": "선택한 링크를 Download Manager로 다운로드"
 },
 "menuAll": {
-"message": "모든 링크를 Mac Download Manager로 다운로드"
+"message": "모든 링크를 Download Manager로 다운로드"
 },
 "menuMedia": {
-"message": "Mac Download Manager로 이 페이지의 이미지와 동영상 다운로드"
+"message": "Download Manager로 이 페이지의 이미지와 동영상 다운로드"
 },
 "s0": {
 "message": "다운로드"
@@ -189,7 +189,7 @@
 "message": "저장됨"
 },
 "s53": {
-"message": "Mac Download Manager에 연결됨 · Chrome으로 받으려면 Option을 누른 채 링크 클릭"
+"message": "Download Manager에 연결됨 · Chrome으로 받으려면 Option을 누른 채 링크 클릭"
 },
 "s54": {
 "message": "이 사이트에서 동영상 패널 다시 표시"
@@ -201,7 +201,7 @@
 "message": "페이지에서 제공"
 },
 "s57": {
-"message": "Mac Download Manager로 보냄"
+"message": "Download Manager로 보냄"
 },
 "s58": {
 "message": "링크가 바뀌었거나 보내지 못했습니다. 이 패널을 다시 여세요."
@@ -213,7 +213,7 @@
 "message": "개별 다운로드"
 },
 "s61": {
-"message": "재생할 필요가 없습니다. Mac Download Manager가 다운로드를 받으면 페이지를 닫아도 됩니다."
+"message": "재생할 필요가 없습니다. Download Manager가 다운로드를 받으면 페이지를 닫아도 됩니다."
 },
 "s62": {
 "message": "동영상 페이지를 새로 고친 뒤 다시 시도하세요."
@@ -231,7 +231,7 @@
 "message": "최고 화질"
 },
 "s67": {
-"message": "Mac Download Manager로 보내기"
+"message": "Download Manager로 보내기"
 },
 "s68": {
 "message": "보냄"
@@ -297,7 +297,7 @@
 "message": "지원하지 않는 페이지입니다."
 },
 "s89": {
-"message": "복사 방지된 동영상입니다. Mac Download Manager는 이 동영상을 다운로드하지 않습니다."
+"message": "복사 방지된 동영상입니다. Download Manager는 이 동영상을 다운로드하지 않습니다."
 },
 "s90": {
 "message": "화질 확인 시간이 초과되었습니다. 나중에 다시 시도하세요."
@@ -321,7 +321,7 @@
 "message": "길이 {}"
 },
 "s97": {
-"message": "Mac Download Manager: 이 동영상 다운로드"
+"message": "Download Manager: 이 동영상 다운로드"
 },
 "s98": {
 "message": "이 동영상 다운로드"
@@ -330,10 +330,10 @@
 "message": "패널 숨기기"
 },
 "s100": {
-"message": "Mac Download Manager로 보냄"
+"message": "Download Manager로 보냄"
 },
 "s101": {
-"message": "보내지 못했습니다. Mac Download Manager를 확인하세요."
+"message": "보내지 못했습니다. Download Manager를 확인하세요."
 },
 "s102": {
 "message": "시작할 수 없습니다. 다시 시도하세요."
@@ -441,7 +441,7 @@
 "message": "이 사이트에서 표시 안 함"
 },
 "s137": {
-"message": "선택한 링크를 Mac Download Manager로 다운로드 ({})"
+"message": "선택한 링크를 Download Manager로 다운로드 ({})"
 },
 "s138": {
 "message": "복사 방지된 동영상입니다. 중지했으며 저장한 것은 없습니다."
@@ -459,22 +459,22 @@
 "message": "저장하지 못했습니다. 다시 시도하세요."
 },
 "s143": {
-"message": "Mac Download Manager로 보내는 중"
+"message": "Download Manager로 보내는 중"
 },
 "s144": {
-"message": "보냈습니다. Mac Download Manager에서 다운로드를 확인하세요."
+"message": "보냈습니다. Download Manager에서 다운로드를 확인하세요."
 },
 "s145": {
 "message": "나누어 받지 못했습니다. 한 번에 다시 받습니다."
 },
 "s146": {
-"message": "Mac Download Manager 앱을 찾을 수 없습니다. 다시 설치하세요."
+"message": "Download Manager 앱을 찾을 수 없습니다. 다시 설치하세요."
 },
 "s147": {
-"message": "Mac Download Manager에 연결되지 않았습니다. Mac Download Manager 앱을 한 번 여세요."
+"message": "Download Manager에 연결되지 않았습니다. Download Manager 앱을 한 번 여세요."
 },
 "s148": {
-"message": "Mac Download Manager에 연결되지 않았습니다. Mac Download Manager 앱을 한 번 여세요."
+"message": "Download Manager에 연결되지 않았습니다. Download Manager 앱을 한 번 여세요."
 },
 "s149": {
 "message": "나누어 빠르게 받기"
@@ -486,7 +486,7 @@
 "message": "클릭하여 변경"
 },
 "s152": {
-"message": "왼쪽 아래의 작은 플레이어로 받습니다. 끝나면 Mac Download Manager에서 확인하세요."
+"message": "왼쪽 아래의 작은 플레이어로 받습니다. 끝나면 Download Manager에서 확인하세요."
 },
 "s153": {
 "message": "YouTube가 로그인을 요구해 개별 다운로드를 쓸 수 없습니다. 위의 ‘재생하면서 저장’을 사용하세요."
@@ -507,10 +507,10 @@
 "message": "광고가 끝나기를 기다리는 중"
 },
 "s159": {
-"message": "Mac Download Manager와의 연결이 끊어졌습니다. 다운로드 목록을 확인하고 다시 시도하세요."
+"message": "Download Manager와의 연결이 끊어졌습니다. 다운로드 목록을 확인하고 다시 시도하세요."
 },
 "s160": {
-"message": "전송이 끝났습니다. Mac Download Manager에서 결과를 확인하세요."
+"message": "전송이 끝났습니다. Download Manager에서 결과를 확인하세요."
 },
 "s161": {
 "message": "복사"

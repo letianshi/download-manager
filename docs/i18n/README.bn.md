@@ -2,13 +2,13 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Mac Download Manager
+# Download Manager
 
 **Mac-এর জন্য বিনামূল্যের ডাউনলোড ম্যানেজার।**<br>ওয়েব ভিডিও পছন্দের মানে সংরক্ষণ করুন, আর বড় ডাউনলোড যেখানে থেমেছিল সেখান থেকেই চালিয়ে যান।
 
-<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="../images/buttons/download-bn.webp" height="60" alt="Mac-এর জন্য ডাউনলোড করুন"></a>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-bn.webp" height="60" alt="Mac-এর জন্য ডাউনলোড করুন"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -32,7 +32,7 @@
 </tr>
 </table>
 
-[এটি দিয়ে যা করতে পারেন](#use) · [Mac Download Manager ইনস্টল করুন](#install) · [সুবিধা](#features) · [সীমাবদ্ধতা](#limits) · [সাধারণ প্রশ্ন](#faq) · [নথিপত্র](#documentation)
+[এটি দিয়ে যা করতে পারেন](#use) · [Download Manager ইনস্টল করুন](#install) · [সুবিধা](#features) · [সীমাবদ্ধতা](#limits) · [সাধারণ প্রশ্ন](#faq) · [নথিপত্র](#documentation)
 
 </div>
 
@@ -84,33 +84,33 @@ Wi-Fi চলে গেছে, বা Mac স্লিপে গেছে? অ্
 
 <a id="install"></a>
 
-## Mac Download Manager ইনস্টল করুন
+## Download Manager ইনস্টল করুন
 
 Apple চিপযুক্ত Mac (M1 বা নতুন) এবং macOS 14 বা নতুন প্রয়োজন।
 
 ### টার্মিনাল
 
 ```bash
-curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh | bash
+curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | bash
 ```
 
 স্ক্রিপ্টটি সর্বশেষ সংস্করণ নামায়, SHA-256 যাচাই করে এবং ইনস্টল করে। আপডেট করতে অ্যাপ বন্ধ করে একই লাইন আবার চালান। এভাবে ডাউনলোড করা অ্যাপে macOS-এর যাচাই সাধারণত হয় না, তাই আগে [install.sh](../../install.sh) পড়ে নিতে পারেন।
 
 ### ডিস্ক ইমেজ
 
-1. [ডিস্ক ইমেজ (.dmg)](https://github.com/letianshi/mac-download-manager/releases/latest)
-2. Mac Download Manager কে “**Applications**” ফোল্ডারে টেনে আনুন।
-3. “**Applications**” থেকে Mac Download Manager খুলুন। macOS জানাবে যে ডেভেলপারকে যাচাই করা যাচ্ছে না। “**Done**” এ ক্লিক করুন।
-4. “**System Settings**” → “**Privacy & Security**” খুলুন, নিচে Mac Download Manager পর্যন্ত যান এবং “**Open Anyway**” এ ক্লিক করুন। এটি শুধু একবার করতে হয়।
+1. [ডিস্ক ইমেজ (.dmg)](https://github.com/letianshi/download-manager/releases/latest)
+2. Download Manager কে “**Applications**” ফোল্ডারে টেনে আনুন।
+3. “**Applications**” থেকে Download Manager খুলুন। macOS জানাবে যে ডেভেলপারকে যাচাই করা যাচ্ছে না। “**Done**” এ ক্লিক করুন।
+4. “**System Settings**” → “**Privacy & Security**” খুলুন, নিচে Download Manager পর্যন্ত যান এবং “**Open Anyway**” এ ক্লিক করুন। এটি শুধু একবার করতে হয়।
 5. আপনার ভাষা বেছে নিন, তারপর শর্তাবলি পড়ে সম্মতি দিন।
 
 ### একটি ব্রাউজার সংযুক্ত করুন
 
-Chrome সংযুক্ত করতে Mac Download Manager এর ধাপগুলো অনুসরণ করুন:
+Chrome সংযুক্ত করতে Download Manager এর ধাপগুলো অনুসরণ করুন:
 
 1. Chrome খুলে ঠিকানা বারে chrome://extensions পেস্ট করুন এবং Return চাপুন।
 2. পৃষ্ঠার উপরে ডানদিকে “ডেভেলপার মোড” চালু করুন এবং চালু রাখুন।
-3. Mac Download Manager Extension ফোল্ডারটি Finder থেকে ওই পৃষ্ঠায় টেনে আনুন।
+3. Download Manager Extension ফোল্ডারটি Finder থেকে ওই পৃষ্ঠায় টেনে আনুন।
 
 <a id="features"></a>
 
@@ -120,7 +120,7 @@ Chrome সংযুক্ত করতে Mac Download Manager এর ধাপ�
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/main-bn-dark.webp">
-  <img src="images/main-bn.webp" width="900" alt="Mac Download Manager">
+  <img src="images/main-bn.webp" width="900" alt="Download Manager">
 </picture>
 
 </div>

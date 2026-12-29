@@ -3,31 +3,31 @@
 "message": "id"
 },
 "name": {
-"message": "Mac Download Manager · Unduhan dan Video"
+"message": "Download Manager · Unduhan dan Video"
 },
 "description": {
-"message": "Mengambil alih unduhan file umum, menemukan video di halaman ini, dan mengirimnya ke aplikasi Mac Download Manager di Mac Anda."
+"message": "Mengambil alih unduhan file umum, menemukan video di halaman ini, dan mengirimnya ke aplikasi Download Manager di Mac Anda."
 },
 "force": {
-"message": "Kirim unduhan berikutnya ke Mac Download Manager (15 detik)"
+"message": "Kirim unduhan berikutnya ke Download Manager (15 detik)"
 },
 "bypass": {
 "message": "Biarkan Chrome menangani unduhan berikutnya (15 detik)"
 },
 "menuLink": {
-"message": "Unduh dengan Mac Download Manager"
+"message": "Unduh dengan Download Manager"
 },
 "menuSingle": {
-"message": "Unduh dengan Mac Download Manager dalam satu permintaan (tautan sekali pakai)"
+"message": "Unduh dengan Download Manager dalam satu permintaan (tautan sekali pakai)"
 },
 "menuSelected": {
-"message": "Unduh tautan terpilih dengan Mac Download Manager"
+"message": "Unduh tautan terpilih dengan Download Manager"
 },
 "menuAll": {
-"message": "Unduh semua tautan dengan Mac Download Manager"
+"message": "Unduh semua tautan dengan Download Manager"
 },
 "menuMedia": {
-"message": "Unduh gambar dan video di halaman ini dengan Mac Download Manager"
+"message": "Unduh gambar dan video di halaman ini dengan Download Manager"
 },
 "s0": {
 "message": "Unduhan"
@@ -189,7 +189,7 @@
 "message": "Tersimpan"
 },
 "s53": {
-"message": "Terhubung ke Mac Download Manager · Option-klik tautan untuk mengunduh dengan Chrome"
+"message": "Terhubung ke Download Manager · Option-klik tautan untuk mengunduh dengan Chrome"
 },
 "s54": {
 "message": "Tampilkan lagi panel video di situs ini"
@@ -201,7 +201,7 @@
 "message": "Disediakan halaman"
 },
 "s57": {
-"message": "Terkirim ke Mac Download Manager"
+"message": "Terkirim ke Download Manager"
 },
 "s58": {
 "message": "Tautan berubah atau pengiriman gagal. Buka lagi panel ini."
@@ -213,7 +213,7 @@
 "message": "Unduhan terpisah"
 },
 "s61": {
-"message": "Tidak perlu diputar. Anda boleh menutup halaman setelah Mac Download Manager menerima unduhan."
+"message": "Tidak perlu diputar. Anda boleh menutup halaman setelah Download Manager menerima unduhan."
 },
 "s62": {
 "message": "Muat ulang halaman video dan coba lagi."
@@ -231,7 +231,7 @@
 "message": "Kualitas terbaik"
 },
 "s67": {
-"message": "Kirim ke Mac Download Manager"
+"message": "Kirim ke Download Manager"
 },
 "s68": {
 "message": "Terkirim"
@@ -297,7 +297,7 @@
 "message": "Halaman ini tidak didukung."
 },
 "s89": {
-"message": "Video ini dilindungi dari penyalinan. Mac Download Manager tidak mengunduhnya."
+"message": "Video ini dilindungi dari penyalinan. Download Manager tidak mengunduhnya."
 },
 "s90": {
 "message": "Pemeriksaan kualitas terlalu lama. Coba lagi nanti."
@@ -321,7 +321,7 @@
 "message": "Durasi {}"
 },
 "s97": {
-"message": "Mac Download Manager: Unduh video ini"
+"message": "Download Manager: Unduh video ini"
 },
 "s98": {
 "message": "Unduh video ini"
@@ -330,10 +330,10 @@
 "message": "Sembunyikan panel"
 },
 "s100": {
-"message": "Terkirim ke Mac Download Manager"
+"message": "Terkirim ke Download Manager"
 },
 "s101": {
-"message": "Pengiriman gagal. Periksa Mac Download Manager."
+"message": "Pengiriman gagal. Periksa Download Manager."
 },
 "s102": {
 "message": "Tidak dapat memulai. Coba lagi."
@@ -372,7 +372,7 @@
 "message": "Video utama halaman ini bukan yang sedang diputar. Mungkin sedang ada iklan."
 },
 "s114": {
-"message": "Mac Download Manager tidak menemukan file lengkap atau daftar kualitas."
+"message": "Download Manager tidak menemukan file lengkap atau daftar kualitas."
 },
 "s115": {
 "message": "Periksa lagi kualitas"
@@ -399,7 +399,7 @@
 "message": "Tersimpan {}"
 },
 "s123": {
-"message": "Kurang {} sampai {}. Mac Download Manager akan kembali ke bagian ini secara otomatis."
+"message": "Kurang {} sampai {}. Download Manager akan kembali ke bagian ini secara otomatis."
 },
 "s124": {
 "message": "Mengambil video. Jangan tutup atau muat ulang halaman."
@@ -441,7 +441,7 @@
 "message": "Jangan pernah tampilkan di situs ini"
 },
 "s137": {
-"message": "Unduh tautan terpilih dengan Mac Download Manager ({})"
+"message": "Unduh tautan terpilih dengan Download Manager ({})"
 },
 "s138": {
 "message": "Video dilindungi dari penyalinan. Dihentikan, tidak ada yang disimpan."
@@ -459,22 +459,22 @@
 "message": "Gagal menyimpan. Coba lagi."
 },
 "s143": {
-"message": "Mengirim ke Mac Download Manager"
+"message": "Mengirim ke Download Manager"
 },
 "s144": {
-"message": "Terkirim. Konfirmasi unduhan di Mac Download Manager."
+"message": "Terkirim. Konfirmasi unduhan di Download Manager."
 },
 "s145": {
 "message": "Pengambilan per bagian gagal. Mencoba lagi sekaligus."
 },
 "s146": {
-"message": "Aplikasi Mac Download Manager tidak ditemukan. Pasang ulang."
+"message": "Aplikasi Download Manager tidak ditemukan. Pasang ulang."
 },
 "s147": {
-"message": "Tidak terhubung ke Mac Download Manager. Buka aplikasi Mac Download Manager sekali."
+"message": "Tidak terhubung ke Download Manager. Buka aplikasi Download Manager sekali."
 },
 "s148": {
-"message": "Tidak terhubung ke Mac Download Manager. Buka aplikasi Mac Download Manager sekali."
+"message": "Tidak terhubung ke Download Manager. Buka aplikasi Download Manager sekali."
 },
 "s149": {
 "message": "Cepat, per bagian"
@@ -486,7 +486,7 @@
 "message": "Klik untuk mengubah"
 },
 "s152": {
-"message": "Mengambil lewat pemutar kecil di kiri bawah. Konfirmasi di Mac Download Manager setelah selesai."
+"message": "Mengambil lewat pemutar kecil di kiri bawah. Konfirmasi di Download Manager setelah selesai."
 },
 "s153": {
 "message": "YouTube meminta login, jadi unduhan terpisah tidak tersedia. Gunakan “Simpan sambil diputar” di atas."
@@ -507,10 +507,10 @@
 "message": "menunggu iklan selesai"
 },
 "s159": {
-"message": "Koneksi ke Mac Download Manager terputus. Periksa daftar unduhan dan coba lagi."
+"message": "Koneksi ke Download Manager terputus. Periksa daftar unduhan dan coba lagi."
 },
 "s160": {
-"message": "Transfer selesai. Lihat hasilnya di Mac Download Manager."
+"message": "Transfer selesai. Lihat hasilnya di Download Manager."
 },
 "s161": {
 "message": "Salin"

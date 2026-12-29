@@ -1,8 +1,8 @@
-# Terma Penggunaan · Mac Download Manager
+# Terma Penggunaan · Download Manager
 
 <!--nav-->
 
-[Dasar Privasi](PRIVACY.ms.md) · [Mac Download Manager](../i18n/README.ms.md)
+[Dasar Privasi](PRIVACY.ms.md) · [Download Manager](../i18n/README.ms.md)
 
 <sub>[English](../../TERMS.md) · [简体中文](TERMS.zh-Hans.md) · [繁體中文](TERMS.zh-Hant.md) · [Español](TERMS.es.md) · [Français](TERMS.fr.md) · [Deutsch](TERMS.de.md) · [Italiano](TERMS.it.md) · [Português](TERMS.pt.md) · [Nederlands](TERMS.nl.md) · [Svenska](TERMS.sv.md) · [Polski](TERMS.pl.md) · [Čeština](TERMS.cs.md) · [Magyar](TERMS.hu.md) · [Română](TERMS.ro.md) · [Ελληνικά](TERMS.el.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [Türkçe](TERMS.tr.md) · [العربية](TERMS.ar.md) · [فارسی](TERMS.fa.md) · [עברית](TERMS.he.md) · [اردو](TERMS.ur.md) · [हिन्दी](TERMS.hi.md) · [বাংলা](TERMS.bn.md) · [தமிழ்](TERMS.ta.md) · [ไทย](TERMS.th.md) · [Tiếng Việt](TERMS.vi.md) · [Bahasa Indonesia](TERMS.id.md) · **Bahasa Melayu** · [Filipino](TERMS.fil.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md)</sub>
 
@@ -21,7 +21,7 @@ Ringkasan ini hanya panduan. Terma penuh di bawah ialah yang terpakai.
 
 ## 1. Tentang terma ini
 
-Terma ini ialah perjanjian antara anda dengan pembuat Mac Download Manager (“pembuat”). Terma ini meliputi aplikasi dan sambungan pelayarnya (bersama-sama, “aplikasi”). Anda menerimanya dengan menandai kotak dan meneruskan. Jika anda tidak bersetuju, jangan gunakan aplikasi dan padamkannya. **Bahagian dalam huruf tebal mengehadkan perkara yang boleh anda lakukan atau liabiliti pembuat, jadi sila baca dengan teliti.**
+Terma ini ialah perjanjian antara anda dengan pembuat Download Manager (“pembuat”). Terma ini meliputi aplikasi dan sambungan pelayarnya (bersama-sama, “aplikasi”). Anda menerimanya dengan menandai kotak dan meneruskan. Jika anda tidak bersetuju, jangan gunakan aplikasi dan padamkannya. **Bahagian dalam huruf tebal mengehadkan perkara yang boleh anda lakukan atau liabiliti pembuat, jadi sila baca dengan teliti.**
 
 - “Kandungan” ialah segala yang anda muat turun, rakam, tukar atau muat naik dengan aplikasi, contohnya fail, video, bunyi, gambar dan teks.
 - “Laman” ialah mana-mana laman web, pelayan, perkhidmatan dalam talian atau komputer lain yang dihubungi aplikasi kerana sesuatu yang anda lakukan atau tetapkan.

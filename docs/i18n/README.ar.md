@@ -2,13 +2,13 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Mac Download Manager
+# Download Manager
 
 <span dir="rtl">**مدير تنزيلات مجاني لأجهزة Mac.**<br>احفظ مقاطع الفيديو من الويب بالجودة التي تختارها، وتابع التنزيلات الكبيرة من حيث توقفت.</span>
 
-<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="../images/buttons/download-ar.webp" height="60" alt="تنزيل لنظام Mac"></a>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-ar.webp" height="60" alt="تنزيل لنظام Mac"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -32,7 +32,7 @@
 </tr>
 </table>
 
-[ما يمكنك فعله](#use) · [تثبيت Mac Download Manager](#install) · [الميزات](#features) · [الحدود](#limits) · [أسئلة شائعة](#faq) · [الوثائق](#documentation)
+[ما يمكنك فعله](#use) · [تثبيت Download Manager](#install) · [الميزات](#features) · [الحدود](#limits) · [أسئلة شائعة](#faq) · [الوثائق](#documentation)
 
 </div>
 
@@ -86,7 +86,7 @@
 
 <a id="install"></a>
 
-## تثبيت Mac Download Manager
+## تثبيت Download Manager
 
 يتطلب جهاز Mac بشريحة Apple (‏M1 أو أحدث) و macOS 14 أو أحدث.
 
@@ -95,7 +95,7 @@
 </div>
 
 ```bash
-curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh | bash
+curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | bash
 ```
 
 <div dir="rtl">
@@ -104,19 +104,19 @@ curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh
 
 ### صورة القرص
 
-1. [صورة القرص (.dmg)](https://github.com/letianshi/mac-download-manager/releases/latest)
-2. اسحب Mac Download Manager إلى مجلد «**التطبيقات**».
-3. افتح Mac Download Manager من «**التطبيقات**». سيخبرك macOS بأنه لا يمكن التحقق من المطوّر. انقر على «**تم**».
-4. افتح «**إعدادات النظام**» ثم «**الخصوصية والأمن**»، ومرّر لأسفل إلى Mac Download Manager وانقر على «**فتح على أية حال**». تفعل ذلك مرة واحدة فقط.
+1. [صورة القرص (.dmg)](https://github.com/letianshi/download-manager/releases/latest)
+2. اسحب Download Manager إلى مجلد «**التطبيقات**».
+3. افتح Download Manager من «**التطبيقات**». سيخبرك macOS بأنه لا يمكن التحقق من المطوّر. انقر على «**تم**».
+4. افتح «**إعدادات النظام**» ثم «**الخصوصية والأمن**»، ومرّر لأسفل إلى Download Manager وانقر على «**فتح على أية حال**». تفعل ذلك مرة واحدة فقط.
 5. اختر لغتك، ثم اقرأ الشروط ووافق عليها.
 
 ### توصيل متصفح
 
-اتبع الخطوات في Mac Download Manager لتوصيل Chrome:
+اتبع الخطوات في Download Manager لتوصيل Chrome:
 
 1. افتح Chrome والصق chrome://extensions في شريط العنوان واضغط Return.
 2. شغّل «وضع المطوّر» أعلى الصفحة وأبقه مشغّلًا.
-3. اسحب مجلد Mac Download Manager Extension من Finder إلى تلك الصفحة.
+3. اسحب مجلد Download Manager Extension من Finder إلى تلك الصفحة.
 
 <a id="features"></a>
 
@@ -126,7 +126,7 @@ curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/main-ar-dark.webp">
-  <img src="images/main-ar.webp" width="900" alt="Mac Download Manager">
+  <img src="images/main-ar.webp" width="900" alt="Download Manager">
 </picture>
 
 </div>

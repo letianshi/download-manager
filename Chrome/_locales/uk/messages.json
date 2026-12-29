@@ -3,31 +3,31 @@
 "message": "uk"
 },
 "name": {
-"message": "Mac Download Manager · Завантаження та відео"
+"message": "Download Manager · Завантаження та відео"
 },
 "description": {
-"message": "Перехоплює завантаження звичайних файлів, знаходить відео на сторінці й надсилає їх у програму Mac Download Manager на Mac."
+"message": "Перехоплює завантаження звичайних файлів, знаходить відео на сторінці й надсилає їх у програму Download Manager на Mac."
 },
 "force": {
-"message": "Передати наступне завантаження у Mac Download Manager (15 секунд)"
+"message": "Передати наступне завантаження у Download Manager (15 секунд)"
 },
 "bypass": {
 "message": "Залишити наступне завантаження Chrome (15 секунд)"
 },
 "menuLink": {
-"message": "Завантажити через Mac Download Manager"
+"message": "Завантажити через Download Manager"
 },
 "menuSingle": {
-"message": "Завантажити через Mac Download Manager одним запитом (одноразові посилання)"
+"message": "Завантажити через Download Manager одним запитом (одноразові посилання)"
 },
 "menuSelected": {
-"message": "Завантажити вибрані посилання через Mac Download Manager"
+"message": "Завантажити вибрані посилання через Download Manager"
 },
 "menuAll": {
-"message": "Завантажити всі посилання через Mac Download Manager"
+"message": "Завантажити всі посилання через Download Manager"
 },
 "menuMedia": {
-"message": "Завантажити зображення й відео з цієї сторінки через Mac Download Manager"
+"message": "Завантажити зображення й відео з цієї сторінки через Download Manager"
 },
 "s0": {
 "message": "Завантаження"
@@ -189,7 +189,7 @@
 "message": "Збережено"
 },
 "s53": {
-"message": "Зв’язок із Mac Download Manager є · Клацання посилання з Option — завантаження в Chrome"
+"message": "Зв’язок із Download Manager є · Клацання посилання з Option — завантаження в Chrome"
 },
 "s54": {
 "message": "Знову показувати панель відео на цьому сайті"
@@ -201,7 +201,7 @@
 "message": "Пропонує сторінка"
 },
 "s57": {
-"message": "Надіслано у Mac Download Manager"
+"message": "Надіслано у Download Manager"
 },
 "s58": {
 "message": "Посилання змінилося або надсилання не вдалося. Відкрийте панель знову."
@@ -213,7 +213,7 @@
 "message": "Окреме завантаження"
 },
 "s61": {
-"message": "Відтворювати не потрібно. Сторінку можна закрити, коли Mac Download Manager отримає завантаження."
+"message": "Відтворювати не потрібно. Сторінку можна закрити, коли Download Manager отримає завантаження."
 },
 "s62": {
 "message": "Перезавантажте сторінку відео й повторіть."
@@ -231,7 +231,7 @@
 "message": "Найкраща якість"
 },
 "s67": {
-"message": "Надіслати у Mac Download Manager"
+"message": "Надіслати у Download Manager"
 },
 "s68": {
 "message": "Надіслано"
@@ -297,7 +297,7 @@
 "message": "Ця сторінка не підтримується."
 },
 "s89": {
-"message": "Відео захищене від копіювання. Mac Download Manager його не завантажує."
+"message": "Відео захищене від копіювання. Download Manager його не завантажує."
 },
 "s90": {
 "message": "Час перевірки якості минув. Повторіть пізніше."
@@ -321,7 +321,7 @@
 "message": "Тривалість {}"
 },
 "s97": {
-"message": "Mac Download Manager: Завантажити це відео"
+"message": "Download Manager: Завантажити це відео"
 },
 "s98": {
 "message": "Завантажити це відео"
@@ -330,10 +330,10 @@
 "message": "Сховати панель"
 },
 "s100": {
-"message": "Надіслано у Mac Download Manager"
+"message": "Надіслано у Download Manager"
 },
 "s101": {
-"message": "Не вдалося надіслати. Перевірте Mac Download Manager."
+"message": "Не вдалося надіслати. Перевірте Download Manager."
 },
 "s102": {
 "message": "Не вдалося почати. Повторіть спробу."
@@ -372,7 +372,7 @@
 "message": "Зараз відтворюється не основне відео сторінки. Можливо, триває реклама."
 },
 "s114": {
-"message": "Mac Download Manager не знайшов повного файлу або списку якості."
+"message": "Download Manager не знайшов повного файлу або списку якості."
 },
 "s115": {
 "message": "Перевірити якість знову"
@@ -399,7 +399,7 @@
 "message": "Збережено {}"
 },
 "s123": {
-"message": "Бракує з {} до {}. Mac Download Manager автоматично повернеться до цієї частини."
+"message": "Бракує з {} до {}. Download Manager автоматично повернеться до цієї частини."
 },
 "s124": {
 "message": "Триває отримання відео. Не закривайте й не перезавантажуйте сторінку."
@@ -441,7 +441,7 @@
 "message": "Ніколи на цьому сайті"
 },
 "s137": {
-"message": "Завантажити вибрані посилання через Mac Download Manager ({})"
+"message": "Завантажити вибрані посилання через Download Manager ({})"
 },
 "s138": {
 "message": "Відео захищене від копіювання. Зупинено, нічого не збережено."
@@ -459,22 +459,22 @@
 "message": "Не вдалося зберегти. Повторіть спробу."
 },
 "s143": {
-"message": "Надсилання у Mac Download Manager"
+"message": "Надсилання у Download Manager"
 },
 "s144": {
-"message": "Надіслано. Підтвердьте завантаження у Mac Download Manager."
+"message": "Надіслано. Підтвердьте завантаження у Download Manager."
 },
 "s145": {
 "message": "Не вдалося отримати частинами. Повтор однією частиною."
 },
 "s146": {
-"message": "Програму Mac Download Manager не знайдено. Встановіть її знову."
+"message": "Програму Download Manager не знайдено. Встановіть її знову."
 },
 "s147": {
-"message": "Немає зв’язку з Mac Download Manager. Відкрийте програму Mac Download Manager один раз."
+"message": "Немає зв’язку з Download Manager. Відкрийте програму Download Manager один раз."
 },
 "s148": {
-"message": "Немає зв’язку з Mac Download Manager. Відкрийте програму Mac Download Manager один раз."
+"message": "Немає зв’язку з Download Manager. Відкрийте програму Download Manager один раз."
 },
 "s149": {
 "message": "Швидко, частинами"
@@ -486,7 +486,7 @@
 "message": "Натисніть, щоб змінити"
 },
 "s152": {
-"message": "Отримання через малі плеєри внизу ліворуч. Після завершення підтвердьте у Mac Download Manager."
+"message": "Отримання через малі плеєри внизу ліворуч. Після завершення підтвердьте у Download Manager."
 },
 "s153": {
 "message": "YouTube вимагає входу, тому окреме завантаження недоступне. Скористайтеся «Зберігати під час перегляду» вище."
@@ -507,10 +507,10 @@
 "message": "очікування кінця реклами"
 },
 "s159": {
-"message": "Зв’язок із Mac Download Manager втрачено. Перевірте список завантажень і повторіть."
+"message": "Зв’язок із Download Manager втрачено. Перевірте список завантажень і повторіть."
 },
 "s160": {
-"message": "Передачу завершено. Результат дивіться у Mac Download Manager."
+"message": "Передачу завершено. Результат дивіться у Download Manager."
 },
 "s161": {
 "message": "Копіювати"

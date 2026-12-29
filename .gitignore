@@ -3,6 +3,6 @@ __pycache__/
 *.pyc
 /build/
 /vendor/
-/MacDownloadManager.app/
+/DownloadManager.app/
 /.env
 *.pem

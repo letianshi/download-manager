@@ -1,8 +1,8 @@
-# Privacy Policy · Mac Download Manager
+# Privacy Policy · Download Manager
 
 <!--nav-->
 
-[Terms of Use](TERMS.md) · [Mac Download Manager](README.md)
+[Terms of Use](TERMS.md) · [Download Manager](README.md)
 
 <sub>**English** · [简体中文](docs/legal/PRIVACY.zh-Hans.md) · [繁體中文](docs/legal/PRIVACY.zh-Hant.md) · [Español](docs/legal/PRIVACY.es.md) · [Français](docs/legal/PRIVACY.fr.md) · [Deutsch](docs/legal/PRIVACY.de.md) · [Italiano](docs/legal/PRIVACY.it.md) · [Português](docs/legal/PRIVACY.pt.md) · [Nederlands](docs/legal/PRIVACY.nl.md) · [Svenska](docs/legal/PRIVACY.sv.md) · [Polski](docs/legal/PRIVACY.pl.md) · [Čeština](docs/legal/PRIVACY.cs.md) · [Magyar](docs/legal/PRIVACY.hu.md) · [Română](docs/legal/PRIVACY.ro.md) · [Ελληνικά](docs/legal/PRIVACY.el.md) · [Русский](docs/legal/PRIVACY.ru.md) · [Українська](docs/legal/PRIVACY.uk.md) · [Türkçe](docs/legal/PRIVACY.tr.md) · [العربية](docs/legal/PRIVACY.ar.md) · [فارسی](docs/legal/PRIVACY.fa.md) · [עברית](docs/legal/PRIVACY.he.md) · [اردو](docs/legal/PRIVACY.ur.md) · [हिन्दी](docs/legal/PRIVACY.hi.md) · [বাংলা](docs/legal/PRIVACY.bn.md) · [தமிழ்](docs/legal/PRIVACY.ta.md) · [ไทย](docs/legal/PRIVACY.th.md) · [Tiếng Việt](docs/legal/PRIVACY.vi.md) · [Bahasa Indonesia](docs/legal/PRIVACY.id.md) · [Bahasa Melayu](docs/legal/PRIVACY.ms.md) · [Filipino](docs/legal/PRIVACY.fil.md) · [日本語](docs/legal/PRIVACY.ja.md) · [한국어](docs/legal/PRIVACY.ko.md)</sub>
 
@@ -17,7 +17,7 @@ Effective⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​�
 - Your downloads, history and settings stay on your Mac.
 - The app connects only to the sites you download from and the services you choose to use.
 
-This policy covers Mac Download Manager (“the app”) and its browser extension.
+This policy covers Download Manager (“the app”) and its browser extension.
 
 ## 1. Who is responsible for your data
 

@@ -3,8 +3,8 @@
 3. 设置页面和文件过滤器	3. Atur filter halaman dan file
 4. 选择要下载的文件	4. Pilih file yang akan diunduh
 Chrome 自动接管的扩展名（空格分隔）	Jenis file yang diambil alih dari Chrome (pisahkan dengan spasi)
-Mac Download Manager	Mac Download Manager
-Mac Download Manager 是一款适用于 macOS 的下载管理器，支持多连接下载、断点续传、视频合并和站点抓取。	Mac Download Manager adalah pengelola unduhan untuk macOS dengan banyak koneksi, lanjutan unduhan, penggabungan video, dan pengambil situs.
+Download Manager	Download Manager
+Download Manager 是一款适用于 macOS 的下载管理器，支持多连接下载、断点续传、视频合并和站点抓取。	Download Manager adalah pengelola unduhan untuk macOS dengan banyak koneksi, lanjutan unduhan, penggabungan video, dan pengambil situs.
 FTP 使用被动模式（PASV）	Gunakan mode pasif (PASV) untuk FTP
 http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
 上一步	Kembali
@@ -27,7 +27,7 @@ http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
 仅检查起始页同源的公开链接，遵守 robots.txt。项目设置会保存在本机。	Hanya memeriksa tautan publik di situs yang sama dengan halaman awal dan mematuhi robots.txt. Pengaturan proyek disimpan di Mac ini.
 从文本导入链接…	Impor Tautan dari Teks…
 从队列移除	Hapus dari Antrean
-以下站点通过浏览器登录会话接入 Mac Download Manager	Situs yang memakai login browser Anda dengan Mac Download Manager
+以下站点通过浏览器登录会话接入 Download Manager	Situs yang memakai login browser Anda dengan Download Manager
 任务	Tugas
 优先下载	Unduh Lebih Dulu
 优先使用各分类记住的目录	Utamakan folder yang diingat untuk tiap kategori
@@ -37,7 +37,7 @@ http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
 使用系统代理设置	Gunakan Pengaturan Proxy Sistem
 使用说明	Panduan Pengguna
 例如 example.org example.net	Contoh: example.org example.net
-例如 example.org 包括其子域名。请先在 Chrome 登录。Mac Download Manager 只接收文件内容，不保存浏览器的登录凭据。	Contohnya, example.org mencakup subdomainnya. Masuk dulu di Chrome. Mac Download Manager hanya menerima isi file dan tidak menyimpan data login browser Anda.
+例如 example.org 包括其子域名。请先在 Chrome 登录。Download Manager 只接收文件内容，不保存浏览器的登录凭据。	Contohnya, example.org mencakup subdomainnya. Masuk dulu di Chrome. Download Manager hanya menerima isi file dan tidak menyimpan data login browser Anda.
 保存到	Simpan ke
 保存项目…	Simpan Proyek…
 保留站点目录结构	Pertahankan struktur folder situs
@@ -48,7 +48,7 @@ http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
 全选	Pilih Semua
 全部停止	Hentikan Semua
 共 %lld 个文件	File: %lld
-关于 Mac Download Manager	Tentang Mac Download Manager
+关于 Download Manager	Tentang Download Manager
 关闭	Tutup
 分段视频没有固定大小，总大小按已下载的分段估算	Video bersegmen tidak punya ukuran tetap. Totalnya diperkirakan dari segmen yang sudah diunduh.
 分段进度    %lld 个分片    最多 %lld 个连接	Segmen: %lld    Koneksi maks.: %lld
@@ -201,7 +201,7 @@ http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
 主下载队列	Antrean utama
 约 {}	Sekitar {}
 未知	Tidak diketahui
-请先把 Mac Download Manager 移到「应用程序」文件夹	Pindahkan dulu Mac Download Manager ke folder Aplikasi
+请先把 Download Manager 移到「应用程序」文件夹	Pindahkan dulu Download Manager ke folder Aplikasi
 从那里打开后，才能连接浏览器扩展。	Buka dari sana agar ekstensi browser dapat terhubung.
 需要登录，请在 Chrome 中继续	Perlu login. Lanjutkan di Chrome.
 无权访问，请检查登录状态	Akses ditolak. Pastikan Anda sudah login.
@@ -210,7 +210,7 @@ http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
 传输中断，已保留分段，请重试	Transfer terputus. Bagian yang terunduh tetap disimpan. Coba lagi.
 分段不完整	Segmen tidak lengkap
 浏览器文件大小不匹配	Ukuran file tidak cocok dengan browser
-Mac Download Manager 项目.json	Proyek Mac Download Manager.json
+Download Manager 项目.json	Proyek Download Manager.json
 站点抓取器	Pengambil Situs
 正在保存静态页面和资源…	Menyimpan halaman dan sumber daya…
 正在分析页面…	Menganalisis halaman…
@@ -239,14 +239,14 @@ Mac Download Manager 项目.json	Proyek Mac Download Manager.json
 网络错误	Kesalahan jaringan
 会话中断，已保存断点	Sesi terputus. Kemajuan disimpan.
 请在原网页重新发起此下载	Mulai lagi unduhan ini dari halaman web asalnya
-登录已失效，请在 Chrome 重新登录后从 Mac Download Manager 扩展继续	Login Anda kedaluwarsa. Masuk lagi di Chrome, lalu lanjutkan dari ekstensi Mac Download Manager.
+登录已失效，请在 Chrome 重新登录后从 Download Manager 扩展继续	Login Anda kedaluwarsa. Masuk lagi di Chrome, lalu lanjutkan dari ekstensi Download Manager.
 无法读取会话文件，请登录后重新点击下载	Tidak dapat membaca file. Masuk lalu klik lagi unduhannya.
 是（验证文件版本）	Ya (versi file terverifikasi)
 是（FTP REST）	Ya (FTP REST)
 是	Ya
 否	Tidak
 会话文件长度不一致	Panjang file tidak cocok
-视频页对 Mac Download Manager 返回跳转，请在网页播放后从浮窗选择画质	Halaman video mengalihkan Mac Download Manager. Putar video di halaman, lalu pilih kualitas dari panel video.
+视频页对 Download Manager 返回跳转，请在网页播放后从浮窗选择画质	Halaman video mengalihkan Download Manager. Putar video di halaman, lalu pilih kualitas dari panel video.
 视频地址已失效或被站点拒绝，请回到网页重新点击下载	Tautan video kedaluwarsa atau ditolak situs. Kembali ke halaman dan klik unduh lagi.
 站点限流，请稍后继续	Situs membatasi permintaan. Lanjutkan nanti.
 视频合并失败，请检查链接、访问权限或媒体格式	Tidak dapat menggabungkan video. Periksa tautan, akses, atau format media.
@@ -259,7 +259,7 @@ FTP 文件长度不一致，已保留已下载部分	Panjang file FTP tidak coco
 合并长度错误	Panjang file gabungan salah
 无法写入下载安全标记	Tidak dapat menulis tanda keamanan unduhan
 编辑分类	Edit Kategori
-Mac Download Manager 下载列表.txt	Tautan Mac Download Manager.txt
+Download Manager 下载列表.txt	Tautan Download Manager.txt
 批量下载	Unduhan Massal
 请输入有效的 HTTPS 域名或 ftp:// 地址，账号密码不能含控制字符	Masukkan domain HTTPS atau alamat ftp:// yang valid. Nama pengguna dan kata sandi tidak boleh memuat karakter kontrol.
 钥匙串保存失败，站点设置未更改	Tidak dapat menyimpan ke rantai kunci. Pengaturan situs tidak berubah.
@@ -279,7 +279,7 @@ Mac Download Manager 下载列表.txt	Tautan Mac Download Manager.txt
 队列“{}”已完成	Antrean “{}” selesai
 60 秒后将{}。	Dalam 60 detik: {}.
 立即执行	Lakukan Sekarang
-退出 Mac Download Manager	Keluar dari Mac Download Manager
+退出 Download Manager	Keluar dari Download Manager
 关闭计算机	Matikan komputer
 添加 URL	Tambah URL
 文件属性	Properti File
@@ -301,8 +301,8 @@ Mac Download Manager 下载列表.txt	Tautan Mac Download Manager.txt
 全部下载	Semua Unduhan
 队列	Antrean
 抓取项目	Pengambil
-打开 Mac Download Manager	Buka Mac Download Manager
-欢迎使用 Mac Download Manager	Selamat datang di Mac Download Manager
+打开 Download Manager	Buka Download Manager
+欢迎使用 Download Manager	Selamat datang di Download Manager
 用户协议	Ketentuan Penggunaan
 隐私政策	Kebijakan Privasi
 第三方许可	Lisensi Pihak Ketiga
@@ -310,13 +310,13 @@ Mac Download Manager 下载列表.txt	Tautan Mac Download Manager.txt
 版本 %@	Versi %@
 连接浏览器	Hubungkan browser
 连接浏览器…	Hubungkan browser…
-装上扩展后，在 Chrome 里点下载会交给 Mac Download Manager，网页视频上会出现下载按钮。只需要设置一次。	Dengan ekstensi ini, unduhan yang Anda klik di Chrome masuk ke Mac Download Manager dan video web mendapat tombol unduh. Cukup diatur sekali.
+装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。只需要设置一次。	Dengan ekstensi ini, unduhan yang Anda klik di Chrome masuk ke Download Manager dan video web mendapat tombol unduh. Cukup diatur sekali.
 打开 Chrome，把地址 chrome://extensions 粘贴到地址栏并按回车。	Buka Chrome, tempel chrome://extensions di bilah alamat, lalu tekan Return.
 复制地址	Salin Alamat
 打开 Chrome	Buka Chrome
 没有找到 Chrome，请先安装。	Chrome tidak ditemukan. Pasang dulu.
 打开页面右上角的“开发者模式”，之后请保持打开。	Aktifkan “Mode developer” di kanan atas halaman dan biarkan tetap aktif.
-把访达里的 Mac Download Manager Extension 文件夹拖到这个页面上。	Seret folder Mac Download Manager Extension dari Finder ke halaman itu.
+把访达里的 Download Manager Extension 文件夹拖到这个页面上。	Seret folder Download Manager Extension dari Finder ke halaman itu.
 在访达中显示文件夹	Tampilkan Folder di Finder
 已连接，扩展版本 {}	Terhubung, versi ekstensi {}
 以前连接过，现在没有收到扩展的消息。请打开 Chrome，确认“开发者模式”仍开着，再等一分钟。	Sebelumnya terhubung, tetapi ekstensi tidak merespons sekarang. Buka Chrome, pastikan mode developer masih aktif, dan tunggu satu menit.
@@ -342,21 +342,21 @@ KB 的普通视频	KB
 当前页面的视频	Video di halaman ini
 请检查格式名称	Periksa nama format
 已保存	Tersimpan
-本机桥接正常 · 按 Option 点击可绕过接管	Terhubung ke Mac Download Manager · Option-klik tautan untuk mengunduh dengan Chrome
+本机桥接正常 · 按 Option 点击可绕过接管	Terhubung ke Download Manager · Option-klik tautan untuk mengunduh dengan Chrome
 在此网站恢复视频面板	Tampilkan lagi panel video di situs ini
 已恢复，刷新页面后生效	Dipulihkan. Muat ulang halaman untuk melihatnya.
 网页提供下载	Disediakan halaman
-已发送至 Mac Download Manager	Terkirim ke Mac Download Manager
+已发送至 Download Manager	Terkirim ke Download Manager
 链接已变化或发送失败，请重新打开面板	Tautan berubah atau pengiriman gagal. Buka lagi panel ini.
 媒体受保护，无法独立下载。	Media ini dilindungi dan tidak dapat diunduh.
 独立下载	Unduhan terpisah
-无需播放。请在 Mac Download Manager 接收任务后关闭网页。	Tidak perlu diputar. Anda boleh menutup halaman setelah Mac Download Manager menerima unduhan.
+无需播放。请在 Download Manager 接收任务后关闭网页。	Tidak perlu diputar. Anda boleh menutup halaman setelah Download Manager menerima unduhan.
 请刷新视频页后重试。	Muat ulang halaman video dan coba lagi.
 查询独立下载画质	Cari kualitas yang tersedia
 正在查询…	Memeriksa…
 {} 点击重试	{} Klik untuk mencoba lagi.
 自动选择最高画质	Kualitas terbaik
-发送至 Mac Download Manager	Kirim ke Mac Download Manager
+发送至 Download Manager	Kirim ke Download Manager
 已发送	Terkirim
 发送失败，请重试	Pengiriman gagal. Coba lagi.
 请刷新页面并播放视频，再打开此面板。	Muat ulang halaman, putar video, lalu buka lagi panel ini.
@@ -374,12 +374,12 @@ KB 的普通视频	KB
 正在验证文件版本…	Memeriksa versi file…
 请重新打开面板再试	Buka lagi panel ini dan coba ulang
 清晰度未知	Kualitas tidak diketahui
-站点要求登录或验证，Mac Download Manager 未获取可下载的画质。	Situs meminta login atau verifikasi. Tidak ada kualitas yang dapat diunduh.
+站点要求登录或验证，Download Manager 未获取可下载的画质。	Situs meminta login atau verifikasi. Tidak ada kualitas yang dapat diunduh.
 视频页面发生跳转，链接可能失效或需要登录。	Halaman video dialihkan. Tautan mungkin kedaluwarsa atau perlu login.
 站点拒绝访问视频。	Situs menolak akses ke video.
 请求过于频繁，请稍后重试。	Terlalu banyak permintaan. Coba lagi nanti.
 下载引擎没有适配这个网页。	Halaman ini tidak didukung.
-此视频受版权保护，Mac Download Manager 不会下载。	Video ini dilindungi dari penyalinan. Mac Download Manager tidak mengunduhnya.
+此视频受版权保护，Download Manager 不会下载。	Video ini dilindungi dari penyalinan. Download Manager tidak mengunduhnya.
 画质查询超时，请稍后重试。	Pemeriksaan kualitas terlalu lama. Coba lagi nanti.
 未找到可合并的音视频格式。	Tidak ditemukan format audio dan video yang dapat digabung.
 未获取完整视频画质，请检查链接及站点访问权限。	Tidak dapat memperoleh kualitas video. Periksa tautan dan akses Anda ke situs.
@@ -389,11 +389,11 @@ KB 的普通视频	KB
 {} 流	Stream {}
 仅画面，刷新网页可取完整视频	Hanya gambar. Muat ulang halaman untuk video lengkap.
 时长 {}	Durasi {}
-Mac Download Manager：下载此视频	Mac Download Manager: Unduh video ini
+Download Manager：下载此视频	Download Manager: Unduh video ini
 下载此视频	Unduh video ini
 隐藏面板	Sembunyikan panel
-已发送到 Mac Download Manager	Terkirim ke Mac Download Manager
-发送失败，请检查 Mac Download Manager	Pengiriman gagal. Periksa Mac Download Manager.
+已发送到 Download Manager	Terkirim ke Download Manager
+发送失败，请检查 Download Manager	Pengiriman gagal. Periksa Download Manager.
 无法启动，请重试	Tidak dapat memulai. Coba lagi.
 边播边存	Simpan sambil diputar
 静音快进，存完自动停	Diputar cepat tanpa suara, berhenti setelah tersimpan
@@ -406,7 +406,7 @@ Mac Download Manager：下载此视频	Mac Download Manager: Unduh video ini
 可能只有画面或声音	Mungkin hanya gambar atau suara
 正在向网站查询清晰度…	Menanyakan kualitas ke situs…
 网页上的主视频和正在播放的不是同一段，可能在播广告。	Video utama halaman ini bukan yang sedang diputar. Mungkin sedang ada iklan.
-Mac Download Manager 检测不到完整文件或可用画质清单。	Mac Download Manager tidak menemukan file lengkap atau daftar kualitas.
+Download Manager 检测不到完整文件或可用画质清单。	Download Manager tidak menemukan file lengkap atau daftar kualitas.
 重新查询画质	Periksa lagi kualitas
 当前格式或大小设置已过滤所有来源。	Pengaturan format atau ukuran menyembunyikan semua sumber.
 没有检测到可下载的视频地址。请先播放视频，或刷新页面后重试。	Tidak ada video yang dapat diunduh. Putar dulu videonya, atau muat ulang halaman dan coba lagi.
@@ -415,7 +415,7 @@ Mac Download Manager 检测不到完整文件或可用画质清单。	Mac Downlo
 不含 Cookie 和链接	Tanpa cookie dan tautan
 复制失败	Gagal menyalin
 已保存 {}	Tersimpan {}
-还缺 {} 到 {}，稍后会自动回到这一段补上。	Kurang {} sampai {}. Mac Download Manager akan kembali ke bagian ini secara otomatis.
+还缺 {} 到 {}，稍后会自动回到这一段补上。	Kurang {} sampai {}. Download Manager akan kembali ke bagian ini secara otomatis.
 正在快进取数据，请不要关闭或刷新页面。	Mengambil video. Jangan tutup atau muat ulang halaman.
 停止保存	Berhenti menyimpan
 不保留已保存的部分	Membuang yang sudah disimpan
@@ -429,22 +429,22 @@ Mac Download Manager 检测不到完整文件或可用画质清单。	Mac Downlo
 隐藏此面板	Sembunyikan panel ini
 仅本页	Hanya halaman ini
 在此网站不再显示	Jangan pernah tampilkan di situs ini
-用 Mac Download Manager 下载所选的 {} 个链接	Unduh tautan terpilih dengan Mac Download Manager ({})
+用 Download Manager 下载所选的 {} 个链接	Unduh tautan terpilih dengan Download Manager ({})
 视频受版权保护，已停止且未保存	Video dilindungi dari penyalinan. Dihentikan, tidak ada yang disimpan.
 视频超过 2 GB，已停止	Video lebih dari 2 GB. Dihentikan.
 页面已切换到别的视频，已停止	Halaman beralih ke video lain. Dihentikan.
 已停止	Dihentikan
 保存失败，请重试	Gagal menyimpan. Coba lagi.
-正在发送到 Mac Download Manager	Mengirim ke Mac Download Manager
-已发送，请在 Mac Download Manager 确认保存	Terkirim. Konfirmasi unduhan di Mac Download Manager.
-@name	Mac Download Manager · Unduhan dan Video
-@description	Mengambil alih unduhan file umum, menemukan video di halaman ini, dan mengirimnya ke aplikasi Mac Download Manager di Mac Anda.
-@force	Kirim unduhan berikutnya ke Mac Download Manager (15 detik)
+正在发送到 Download Manager	Mengirim ke Download Manager
+已发送，请在 Download Manager 确认保存	Terkirim. Konfirmasi unduhan di Download Manager.
+@name	Download Manager · Unduhan dan Video
+@description	Mengambil alih unduhan file umum, menemukan video di halaman ini, dan mengirimnya ke aplikasi Download Manager di Mac Anda.
+@force	Kirim unduhan berikutnya ke Download Manager (15 detik)
 @bypass	Biarkan Chrome menangani unduhan berikutnya (15 detik)
-@menuLink	Unduh dengan Mac Download Manager
-@menuSingle	Unduh dengan Mac Download Manager dalam satu permintaan (tautan sekali pakai)
-@menuSelected	Unduh tautan terpilih dengan Mac Download Manager
-@menuAll	Unduh semua tautan dengan Mac Download Manager
+@menuLink	Unduh dengan Download Manager
+@menuSingle	Unduh dengan Download Manager dalam satu permintaan (tautan sekali pakai)
+@menuSelected	Unduh tautan terpilih dengan Download Manager
+@menuAll	Unduh semua tautan dengan Download Manager
 macOS 下载管理器，免费，仅限非商业用途。	Pengelola unduhan untuk macOS. Gratis, hanya untuk penggunaan nonkomersial.
 查看新版本	Periksa versi baru
 反馈问题	Laporkan masalah
@@ -452,23 +452,23 @@ macOS 下载管理器，免费，仅限非商业用途。	Pengelola unduhan untu
 同意并继续	Setuju dan Lanjutkan
 不同意并退出	Tolak dan Keluar
 分段取数据失败，改为单段重试	Pengambilan per bagian gagal. Mencoba lagi sekaligus.
-找不到 Mac Download Manager 应用，请重新安装	Aplikasi Mac Download Manager tidak ditemukan. Pasang ulang.
-没有连上 Mac Download Manager，请先打开一次 Mac Download Manager 应用	Tidak terhubung ke Mac Download Manager. Buka aplikasi Mac Download Manager sekali.
-没有连上 Mac Download Manager，请先打开一次 Mac Download Manager 应用。	Tidak terhubung ke Mac Download Manager. Buka aplikasi Mac Download Manager sekali.
+找不到 Download Manager 应用，请重新安装	Aplikasi Download Manager tidak ditemukan. Pasang ulang.
+没有连上 Download Manager，请先打开一次 Download Manager 应用	Tidak terhubung ke Download Manager. Buka aplikasi Download Manager sekali.
+没有连上 Download Manager，请先打开一次 Download Manager 应用。	Tidak terhubung ke Download Manager. Buka aplikasi Download Manager sekali.
 分段快取	Cepat, per bagian
 小播放器数量：{} 个	Pemutar kecil: {}
 点此更改	Klik untuk mengubah
-在页面左下角分段取，存完在 Mac Download Manager 确认。	Mengambil lewat pemutar kecil di kiri bawah. Konfirmasi di Mac Download Manager setelah selesai.
+在页面左下角分段取，存完在 Download Manager 确认。	Mengambil lewat pemutar kecil di kiri bawah. Konfirmasi di Download Manager setelah selesai.
 YouTube 要求登录，独立下载不可用。请用上面的「边播边存」。	YouTube meminta login, jadi unduhan terpisah tidak tersedia. Gunakan “Simpan sambil diputar” di atas.
 {} 个	{}
 ✓ {} 个	✓ {}
 默认	Default
 网速够时，开得越多通常越快，但更占内存和网速。如果画质下降、反复重取，请调少。短视频会自动少开。	Dengan koneksi cepat, lebih banyak pemutar biasanya lebih cepat, tetapi memakai lebih banyak memori dan bandwidth. Kurangi jika kualitas turun atau bagian diambil ulang. Video pendek otomatis memakai lebih sedikit.
 等待广告结束	menunggu iklan selesai
-Mac Download Manager 连接已断开，请检查下载列表后重试	Koneksi ke Mac Download Manager terputus. Periksa daftar unduhan dan coba lagi.
-已结束传输，请在 Mac Download Manager 查看结果	Transfer selesai. Lihat hasilnya di Mac Download Manager.
+Download Manager 连接已断开，请检查下载列表后重试	Koneksi ke Download Manager terputus. Periksa daftar unduhan dan coba lagi.
+已结束传输，请在 Download Manager 查看结果	Transfer selesai. Lihat hasilnya di Download Manager.
 选择语言	Pilih bahasa
-退出并重新打开 Mac Download Manager 后生效	Berlaku setelah Anda keluar dan membuka kembali Mac Download Manager
+退出并重新打开 Download Manager 后生效	Berlaku setelah Anda keluar dan membuka kembali Download Manager
 核对文件…	Verifikasi file…
 粘贴网站给出的 MD5、SHA-1、SHA-256 或 SHA-512 校验值	Tempel nilai MD5, SHA-1, SHA-256, atau SHA-512 dari situs web
 文件与校验值一致	File cocok
@@ -489,7 +489,7 @@ BT 下载	Unduhan BitTorrent
 打开种子文件…	Buka file torrent…
 正在获取种子信息	Mengambil info torrent
 无法读取种子文件	File torrent tidak dapat dibaca
-下载时会向其他用户上传已下载的部分，对方能看到你的 IP 地址。BT 不使用代理。	Saat mengunduh, Mac Download Manager mengunggah bagian yang sudah Anda miliki ke orang lain, dan mereka dapat melihat alamat IP Anda. BitTorrent tidak menggunakan proxy.
+下载时会向其他用户上传已下载的部分，对方能看到你的 IP 地址。BT 不使用代理。	Saat mengunduh, Download Manager mengunggah bagian yang sudah Anda miliki ke orang lain, dan mereka dapat melihat alamat IP Anda. BitTorrent tidak menggunakan proxy.
 BT 上传上限	Batas unggah BitTorrent
 暂时没有人提供此文件，已保留进度，请稍后再试	Saat ini tidak ada yang membagikan file ini. Progres Anda disimpan. Coba lagi nanti.
 BT 下载失败，请稍后再试	Unduhan BitTorrent gagal. Coba lagi nanti.
@@ -497,7 +497,7 @@ BT 下载失败，请稍后再试	Unduhan BitTorrent gagal. Coba lagi nanti.
 可不填。同一文件的其他下载地址，用空格分隔	Opsional. Tautan lain ke file yang sama, dipisahkan spasi
 更换下载地址…	Ubah alamat unduhan…
 列表里有一个未完成的同名文件，要用新地址接着下载吗？	Ada unduhan belum selesai dengan nama yang sama. Lanjutkan dengan alamat baru?
-Mac Download Manager 会先核对内容，一致才接着下载。	Mac Download Manager memeriksa isinya dulu, dan hanya melanjutkan jika cocok.
+Download Manager 会先核对内容，一致才接着下载。	Download Manager memeriksa isinya dulu, dan hanya melanjutkan jika cocok.
 接着下载	Lanjutkan unduhan itu
 作为新任务添加	Tambahkan sebagai unduhan baru
 这个地址的文件与已下载的部分不一致，原来的进度已保留	File di alamat ini tidak cocok dengan yang sudah diunduh. Progres Anda tetap disimpan.
@@ -531,12 +531,12 @@ BT 下载完成后做种	Bagikan setelah torrent selesai
 到分享率 %@	Hingga rasio %@
 每天更新公共 Tracker 列表	Perbarui daftar tracker publik setiap hari
 请在 Mac 上重新扫描二维码	Pindai lagi kode QR di Mac Anda
-允许用手机控制 Mac Download Manager	Izinkan ponsel mengontrol Mac Download Manager
+允许用手机控制 Download Manager	Izinkan ponsel mengontrol Download Manager
 手机和 Mac 连同一个 Wi-Fi，扫码后可以查看、添加、暂停和继续下载。同一网络里的人可能看到文件名，请只在信任的网络使用。	Hubungkan ponsel ke Wi-Fi yang sama dan pindai kode untuk melihat, menambah, menjeda, dan melanjutkan unduhan. Orang lain di jaringan itu mungkin dapat melihat nama file, jadi gunakan hanya di jaringan yang Anda percayai.
 取消所有手机的权限	Cabut akses semua ponsel
 用手机相机扫描二维码	Pindai dengan kamera ponsel
 请先连接 Wi-Fi	Hubungkan ke Wi-Fi dulu
-允许命令行和 AI 助手控制 Mac Download Manager	Izinkan baris perintah dan asisten AI mengontrol Mac Download Manager
+允许命令行和 AI 助手控制 Download Manager	Izinkan baris perintah dan asisten AI mengontrol Download Manager
 只对这台 Mac 上的程序开放，可以查看、添加、暂停和继续下载，不能删除。	Hanya untuk program di Mac ini. Program dapat melihat, menambah, menjeda, dan melanjutkan unduhan, tetapi tidak dapat menghapusnya.
 对这些网站和它们的子域名，使用单独的连接数、限速和保存目录。	Gunakan koneksi, batas kecepatan, dan folder tersendiri untuk situs ini dan subdomainnya.
 域名，例如 example.org	Domain, misalnya example.org
@@ -544,15 +544,15 @@ BT 下载完成后做种	Bagikan setelah torrent selesai
 把链接拖到这里下载	Seret tautan ke sini untuk mengunduh
 下载时不让 Mac 自动睡眠	Jaga Mac tetap aktif saat mengunduh
 下载完成或失败时发系统通知	Beri tahu saat unduhan selesai atau gagal
-登录 Mac 时自动打开 Mac Download Manager	Buka Mac Download Manager saat masuk
+登录 Mac 时自动打开 Download Manager	Buka Download Manager saat masuk
 没有找到文件，请检查链接	File tidak ditemukan. Periksa tautannya.
 服务器的身份与上次不同，已停止连接	Identitas server berubah sejak terakhir kali. Koneksi dihentikan.
 连接失败，请稍后再试	Koneksi gagal. Coba lagi nanti.
-这不是有效的 Mac Download Manager 插件	Ini bukan plugin Mac Download Manager yang valid
+这不是有效的 Download Manager 插件	Ini bukan plugin Download Manager yang valid
 只添加你信任的插件。它可以访问以下网站：	Tambahkan hanya plugin yang Anda percayai. Plugin ini dapat mengakses:
 要添加插件“%@”吗？	Tambahkan plugin “%@”?
 支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV 和 SFTP 文件夹。	Mendukung tautan publik dari GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, dan pixeldrain, serta folder WebDAV dan SFTP.
-插件让 Mac Download Manager 支持更多网站。它们不能读写你的文件，只能访问自己声明的网站。	Plugin menambah dukungan untuk lebih banyak situs. Plugin tidak dapat membaca atau mengubah file Anda dan hanya dapat mengakses situs yang dinyatakannya.
+插件让 Download Manager 支持更多网站。它们不能读写你的文件，只能访问自己声明的网站。	Plugin menambah dukungan untuk lebih banyak situs. Plugin tidak dapat membaca atau mengubah file Anda dan hanya dapat mengakses situs yang dinyatakannya.
 添加插件…	Tambah plugin…
 截取片段…	Potong klip…
 去掉标记的广告片段	Hapus segmen sponsor yang ditandai
@@ -562,7 +562,7 @@ BT 下载完成后做种	Bagikan setelah torrent selesai
 无法截取，请检查时间	Klip tidak dapat dipotong. Periksa waktunya.
 这个视频没有标记的广告片段	Video ini tidak memiliki segmen sponsor yang ditandai
 时间写成 1:30 这样，留空表示从头或到尾。原视频会保留，起点会对齐到前面最近的关键画面。	Tulis waktu seperti 1:30, atau kosongkan untuk memakai awal atau akhir. Video asli tetap disimpan, dan klip dimulai dari keyframe sebelumnya yang terdekat.
-@menuMedia	Unduh gambar dan video di halaman ini dengan Mac Download Manager
+@menuMedia	Unduh gambar dan video di halaman ini dengan Download Manager
 复制	Salin
 显示文件	Tampilkan file
 另存为音频（MP3）	Simpan sebagai audio (MP3)
@@ -578,7 +578,7 @@ BT 下载完成后做种	Bagikan setelah torrent selesai
 自动生成字幕…	Buat subtitle…
 网络中断或睡眠后自动继续下载	Lanjutkan unduhan setelah jaringan putus atau tidur
 网络中断，恢复后自动继续	Jaringan terputus. Akan dilanjutkan otomatis.
-播客、RSS、视频频道或播放列表有新内容时，自动加入当前队列。每小时检查一次，Mac Download Manager 需要开着。	Item baru dari podcast, RSS, kanal video, atau daftar putar masuk ke antrean saat ini. Diperiksa setiap jam selama Mac Download Manager terbuka.
+播客、RSS、视频频道或播放列表有新内容时，自动加入当前队列。每小时检查一次，Download Manager 需要开着。	Item baru dari podcast, RSS, kanal video, atau daftar putar masuk ke antrean saat ini. Diperiksa setiap jam selama Download Manager terbuka.
 标题要包含的词，用空格分隔；前面加 - 表示不要	Kata yang harus ada di judul. Beri - sebelum kata untuk mengecualikannya.
 先下载已有的	Item lama yang diunduh
 不下载	Tidak ada
@@ -626,6 +626,6 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 做成 GIF…	Buat GIF…
 把字幕放进视频	Tambahkan subtitle ke file video
 时间写成 1:30 这样。留空表示从头开始，长 10 秒。最长 30 秒，原视频会保留。	Tulis waktu seperti 1:30. Kosongkan untuk 10 detik pertama. Maksimal 30 detik. File asli disimpan.
-这不是 Mac Download Manager 的设置备份	Ini bukan cadangan pengaturan Mac Download Manager
+这不是 Download Manager 的设置备份	Ini bukan cadangan pengaturan Download Manager
 现有设置会被替换，下载任务和密码不变。	Pengaturan saat ini akan diganti. Unduhan dan kata sandi tidak berubah.
 设置已恢复	Pengaturan dipulihkan

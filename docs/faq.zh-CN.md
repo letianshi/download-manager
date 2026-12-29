@@ -6,7 +6,7 @@
 
 ### 网页上没有下载按钮
 
-先播放视频，再刷新网页试一次。仍然没有时，点 Chrome 工具栏上的 Mac Download Manager 查看连接状态，并确认“开发者模式”还开着。
+先播放视频，再刷新网页试一次。仍然没有时，点 Chrome 工具栏上的 Download Manager 查看连接状态，并确认“开发者模式”还开着。
 
 ### 某个网站下载不了
 
@@ -28,11 +28,11 @@
 
 ### SFTP
 
-使用你自己的 SSH 密钥，或你填写的用户名和密码。服务器的身份变了，Mac Download Manager 会拒绝连接。
+使用你自己的 SSH 密钥，或你填写的用户名和密码。服务器的身份变了，Download Manager 会拒绝连接。
 
 ### 订阅
 
-Mac Download Manager 开着时每小时检查一次，只能找到不登录就能访问的内容。
+Download Manager 开着时每小时检查一次，只能找到不登录就能访问的内容。
 
 ### 怎么核对下载的文件
 
@@ -60,11 +60,11 @@ Mac Download Manager 开着时每小时检查一次，只能找到不登录就�
 
 ### BT 很慢或一直没有进度
 
-速度取决于有没有人在分享。如果 macOS 询问是否允许 Mac Download Manager 或 aria2c 接受传入连接，允许后通常会更快。Mac Download Manager 边下载边上传，没有打开做种时，下载完成后停止上传，BT 不使用你设置的代理。
+速度取决于有没有人在分享。如果 macOS 询问是否允许 Download Manager 或 aria2c 接受传入连接，允许后通常会更快。Download Manager 边下载边上传，没有打开做种时，下载完成后停止上传，BT 不使用你设置的代理。
 
 ### BT 边下边看
 
-Mac Download Manager 可以先下载开头和结尾，但不能严格按顺序下载，预览可能停在还没下载的地方。
+Download Manager 可以先下载开头和结尾，但不能严格按顺序下载，预览可能停在还没下载的地方。
 
 ### 拒绝只下载不上传的客户端
 
@@ -74,21 +74,21 @@ Mac Download Manager 可以先下载开头和结尾，但不能严格按顺序�
 
 ### 怎么看有没有新版本
 
-点“帮助 → 关于 Mac Download Manager → 查看新版本”。也可以在选项里打开每天检查，默认关闭。它只提示，不会自动下载或安装。
+点“帮助 → 关于 Download Manager → 查看新版本”。也可以在选项里打开每天检查，默认关闭。它只提示，不会自动下载或安装。
 
-### 共享菜单里没有 Mac Download Manager
+### 共享菜单里没有 Download Manager
 
-先打开一次 Mac Download Manager，再到“系统设置 → 通用 → 登录项与扩展 → 共享”里打开。
+先打开一次 Download Manager，再到“系统设置 → 通用 → 登录项与扩展 → 共享”里打开。
 
 ### 设置备份
 
-包含设置、分类、网站规则和订阅，不含密码、站点登录和下载记录。能运行程序或让别人控制 Mac Download Manager 的选项也不含，换 Mac 后需要重新打开。
+包含设置、分类、网站规则和订阅，不含密码、站点登录和下载记录。能运行程序或让别人控制 Download Manager 的选项也不含，换 Mac 后需要重新打开。
 
 ### 怎么卸载
 
 1. 如果保存过站点登录，先在“选项 → 站点登录”里删除，钥匙串里的密码会一起删除。
-2. 在 Chrome 的扩展页面移除 Mac Download Manager。
-3. 退出 Mac Download Manager，再从“应用程序”里删除它。
+2. 在 Chrome 的扩展页面移除 Download Manager。
+3. 退出 Download Manager，再从“应用程序”里删除它。
 4. 要清除下载记录和设置，删除个人文件夹里的 `Library/Application Support/FluxLocal` 文件夹。
 5. 要清除所有痕迹，再删除 `Library/Preferences` 里的 `local.flux.macdownload.plist`，以及每个浏览器的 `NativeMessagingHosts` 文件夹里的 `local.flux.bridge.json`。Chrome 的这个文件夹在 `Library/Application Support/Google/Chrome`。
 

@@ -67,7 +67,7 @@ def mirror(opts,docs,assets,read,rules,agent,site):
     if not docs:raise ValueError('没有可保存的 HTML 页面')
     folder=Path(opts['folder'])
     folder.mkdir(parents=True,exist_ok=True)
-    dest=Path(tempfile.mkdtemp(prefix='MacDownloadManager-Offline-',dir=folder))
+    dest=Path(tempfile.mkdtemp(prefix='DownloadManager-Offline-',dir=folder))
     names={u:('index.html' if i==0 else f'page-{i}.html') for i,u in enumerate(docs)}
     saved=failed=volume=0
     styles={}
@@ -96,14 +96,14 @@ def mirror(opts,docs,assets,read,rules,agent,site):
     for url,(base,text) in docs.items():
         page=StaticPage(base,names);page.feed(text);page.close()
         file=dest/names[url];file.write_text(''.join(page.result))
-        if sys.platform=='darwin':subprocess.run(['/usr/bin/xattr','-w','com.apple.quarantine',f'0083;{int(time.time()):x};Mac Download Manager;',str(file)],check=True)
+        if sys.platform=='darwin':subprocess.run(['/usr/bin/xattr','-w','com.apple.quarantine',f'0083;{int(time.time()):x};Download Manager;',str(file)],check=True)
     return dict(index=str(dest/'index.html'),resources=saved,skipped=failed+len(assets))
 
 def scan(opts):
     root=opts['start']
     site=origin(root)
     if not site:raise ValueError('请输入有效的 HTTP 或 HTTPS 起始页')
-    agent='MacDownloadManager'
+    agent='DownloadManager'
     rules=robots.RobotFileParser()
     rules.parse([])
     class Redirect(request.HTTPRedirectHandler):

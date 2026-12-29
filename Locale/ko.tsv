@@ -3,8 +3,8 @@
 3. 设置页面和文件过滤器	3. 페이지 및 파일 필터 설정
 4. 选择要下载的文件	4. 다운로드할 파일 선택
 Chrome 自动接管的扩展名（空格分隔）	Chrome에서 넘겨받을 파일 유형(공백으로 구분)
-Mac Download Manager	Mac Download Manager
-Mac Download Manager 是一款适用于 macOS 的下载管理器，支持多连接下载、断点续传、视频合并和站点抓取。	Mac Download Manager는 다중 연결 다운로드, 이어받기, 동영상 병합, 사이트 수집을 지원하는 macOS용 다운로드 관리자입니다.
+Download Manager	Download Manager
+Download Manager 是一款适用于 macOS 的下载管理器，支持多连接下载、断点续传、视频合并和站点抓取。	Download Manager는 다중 연결 다운로드, 이어받기, 동영상 병합, 사이트 수집을 지원하는 macOS용 다운로드 관리자입니다.
 FTP 使用被动模式（PASV）	FTP에 수동 모드(PASV) 사용
 http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
 上一步	이전
@@ -27,7 +27,7 @@ http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
 仅检查起始页同源的公开链接，遵守 robots.txt。项目设置会保存在本机。	시작 페이지와 같은 사이트의 공개 링크만 확인하며 robots.txt를 따릅니다. 프로젝트 설정은 이 Mac에 저장됩니다.
 从文本导入链接…	텍스트에서 링크 가져오기…
 从队列移除	대기열에서 제거
-以下站点通过浏览器登录会话接入 Mac Download Manager	Mac Download Manager에서 브라우저 로그인을 사용하는 사이트
+以下站点通过浏览器登录会话接入 Download Manager	Download Manager에서 브라우저 로그인을 사용하는 사이트
 任务	작업
 优先下载	먼저 다운로드
 优先使用各分类记住的目录	분류마다 기억한 폴더를 우선 사용
@@ -37,7 +37,7 @@ http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
 使用系统代理设置	시스템 프록시 설정 사용
 使用说明	사용 설명서
 例如 example.org example.net	예: example.org example.net
-例如 example.org 包括其子域名。请先在 Chrome 登录。Mac Download Manager 只接收文件内容，不保存浏览器的登录凭据。	예를 들어 example.org에는 하위 도메인이 포함됩니다. 먼저 Chrome에서 로그인하세요. Mac Download Manager는 파일 내용만 받으며 브라우저 로그인 정보는 저장하지 않습니다.
+例如 example.org 包括其子域名。请先在 Chrome 登录。Download Manager 只接收文件内容，不保存浏览器的登录凭据。	예를 들어 example.org에는 하위 도메인이 포함됩니다. 먼저 Chrome에서 로그인하세요. Download Manager는 파일 내용만 받으며 브라우저 로그인 정보는 저장하지 않습니다.
 保存到	저장 위치
 保存项目…	프로젝트 저장…
 保留站点目录结构	사이트 폴더 구조 유지
@@ -48,7 +48,7 @@ http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
 全选	모두 선택
 全部停止	모두 중지
 共 %lld 个文件	파일: %lld개
-关于 Mac Download Manager	Mac Download Manager에 관하여
+关于 Download Manager	Download Manager에 관하여
 关闭	닫기
 分段视频没有固定大小，总大小按已下载的分段估算	분할된 동영상은 크기가 정해져 있지 않습니다. 전체 크기는 지금까지 받은 조각으로 추정합니다.
 分段进度    %lld 个分片    最多 %lld 个连接	조각: %lld    최대 연결: %lld
@@ -201,7 +201,7 @@ http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
 主下载队列	기본 대기열
 约 {}	약 {}
 未知	알 수 없음
-请先把 Mac Download Manager 移到「应用程序」文件夹	먼저 Mac Download Manager를 응용 프로그램 폴더로 옮기세요
+请先把 Download Manager 移到「应用程序」文件夹	먼저 Download Manager를 응용 프로그램 폴더로 옮기세요
 从那里打开后，才能连接浏览器扩展。	브라우저 확장 프로그램이 연결할 수 있도록 그 폴더에서 여세요.
 需要登录，请在 Chrome 中继续	로그인이 필요합니다. Chrome에서 계속하세요.
 无权访问，请检查登录状态	접근이 거부되었습니다. 로그인했는지 확인하세요.
@@ -210,7 +210,7 @@ http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
 传输中断，已保留分段，请重试	전송이 중단되었습니다. 받은 부분은 유지됩니다. 다시 시도하세요.
 分段不完整	조각이 완전하지 않음
 浏览器文件大小不匹配	파일 크기가 브라우저의 값과 다릅니다
-Mac Download Manager 项目.json	Mac Download Manager 프로젝트.json
+Download Manager 项目.json	Download Manager 프로젝트.json
 站点抓取器	사이트 수집기
 正在保存静态页面和资源…	페이지와 리소스를 저장하는 중…
 正在分析页面…	페이지를 분석하는 중…
@@ -239,14 +239,14 @@ Mac Download Manager 项目.json	Mac Download Manager 프로젝트.json
 网络错误	네트워크 오류
 会话中断，已保存断点	세션이 중단되었습니다. 진행 상황을 저장했습니다.
 请在原网页重新发起此下载	원래 웹페이지에서 이 다운로드를 다시 시작하세요
-登录已失效，请在 Chrome 重新登录后从 Mac Download Manager 扩展继续	로그인이 만료되었습니다. Chrome에서 다시 로그인한 뒤 Mac Download Manager 확장 프로그램에서 계속하세요.
+登录已失效，请在 Chrome 重新登录后从 Download Manager 扩展继续	로그인이 만료되었습니다. Chrome에서 다시 로그인한 뒤 Download Manager 확장 프로그램에서 계속하세요.
 无法读取会话文件，请登录后重新点击下载	파일을 읽을 수 없습니다. 로그인한 뒤 다운로드를 다시 클릭하세요.
 是（验证文件版本）	예(파일 버전 확인됨)
 是（FTP REST）	예 (FTP REST)
 是	예
 否	아니요
 会话文件长度不一致	파일 길이가 일치하지 않습니다
-视频页对 Mac Download Manager 返回跳转，请在网页播放后从浮窗选择画质	동영상 페이지가 Mac Download Manager를 다른 곳으로 보냈습니다. 페이지에서 동영상을 재생한 뒤 동영상 패널에서 화질을 선택하세요.
+视频页对 Download Manager 返回跳转，请在网页播放后从浮窗选择画质	동영상 페이지가 Download Manager를 다른 곳으로 보냈습니다. 페이지에서 동영상을 재생한 뒤 동영상 패널에서 화질을 선택하세요.
 视频地址已失效或被站点拒绝，请回到网页重新点击下载	동영상 링크가 만료되었거나 사이트에서 거부했습니다. 페이지로 돌아가 다운로드를 다시 클릭하세요.
 站点限流，请稍后继续	사이트가 요청을 제한하고 있습니다. 나중에 계속하세요.
 视频合并失败，请检查链接、访问权限或媒体格式	동영상을 병합할 수 없습니다. 링크, 접근 권한 또는 미디어 형식을 확인하세요.
@@ -259,7 +259,7 @@ FTP 文件长度不一致，已保留已下载部分	FTP 파일 길이가 일치
 合并长度错误	병합한 파일의 길이가 잘못되었습니다
 无法写入下载安全标记	다운로드 보안 표시를 쓸 수 없습니다
 编辑分类	분류 편집
-Mac Download Manager 下载列表.txt	Mac Download Manager 링크.txt
+Download Manager 下载列表.txt	Download Manager 링크.txt
 批量下载	일괄 다운로드
 请输入有效的 HTTPS 域名或 ftp:// 地址，账号密码不能含控制字符	올바른 HTTPS 도메인 또는 ftp:// 주소를 입력하세요. 사용자 이름과 암호에는 제어 문자를 쓸 수 없습니다.
 钥匙串保存失败，站点设置未更改	키체인에 저장할 수 없습니다. 사이트 설정은 바뀌지 않았습니다.
@@ -279,7 +279,7 @@ Mac Download Manager 下载列表.txt	Mac Download Manager 링크.txt
 队列“{}”已完成	대기열 ‘{}’ 완료
 60 秒后将{}。	60초 후: {}.
 立即执行	지금 실행
-退出 Mac Download Manager	Mac Download Manager 종료
+退出 Download Manager	Download Manager 종료
 关闭计算机	컴퓨터 끄기
 添加 URL	URL 추가
 文件属性	파일 속성
@@ -301,8 +301,8 @@ Mac Download Manager 下载列表.txt	Mac Download Manager 링크.txt
 全部下载	모든 다운로드
 队列	대기열
 抓取项目	수집
-打开 Mac Download Manager	Mac Download Manager 열기
-欢迎使用 Mac Download Manager	Mac Download Manager에 오신 것을 환영합니다
+打开 Download Manager	Download Manager 열기
+欢迎使用 Download Manager	Download Manager에 오신 것을 환영합니다
 用户协议	이용 약관
 隐私政策	개인정보 처리방침
 第三方许可	타사 라이선스
@@ -310,13 +310,13 @@ Mac Download Manager 下载列表.txt	Mac Download Manager 링크.txt
 版本 %@	버전 %@
 连接浏览器	브라우저 연결
 连接浏览器…	브라우저 연결…
-装上扩展后，在 Chrome 里点下载会交给 Mac Download Manager，网页视频上会出现下载按钮。只需要设置一次。	확장 프로그램을 설치하면 Chrome에서 클릭한 다운로드가 Mac Download Manager로 전달되고 웹 동영상에 다운로드 버튼이 나타납니다. 한 번만 설정하면 됩니다.
+装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。只需要设置一次。	확장 프로그램을 설치하면 Chrome에서 클릭한 다운로드가 Download Manager로 전달되고 웹 동영상에 다운로드 버튼이 나타납니다. 한 번만 설정하면 됩니다.
 打开 Chrome，把地址 chrome://extensions 粘贴到地址栏并按回车。	Chrome을 열고 주소창에 chrome://extensions를 붙여넣은 뒤 Return 키를 누르세요.
 复制地址	주소 복사
 打开 Chrome	Chrome 열기
 没有找到 Chrome，请先安装。	Chrome을 찾을 수 없습니다. 먼저 설치하세요.
 打开页面右上角的“开发者模式”，之后请保持打开。	페이지 오른쪽 위의 ‘개발자 모드’를 켜고 계속 켜 두세요.
-把访达里的 Mac Download Manager Extension 文件夹拖到这个页面上。	Finder에서 Mac Download Manager Extension 폴더를 그 페이지로 드래그하세요.
+把访达里的 Download Manager Extension 文件夹拖到这个页面上。	Finder에서 Download Manager Extension 폴더를 그 페이지로 드래그하세요.
 在访达中显示文件夹	Finder에서 폴더 보기
 已连接，扩展版本 {}	연결됨, 확장 프로그램 버전 {}
 以前连接过，现在没有收到扩展的消息。请打开 Chrome，确认“开发者模式”仍开着，再等一分钟。	이전에는 연결되었지만 지금은 확장 프로그램이 응답하지 않습니다. Chrome을 열어 개발자 모드가 켜져 있는지 확인하고 1분 정도 기다리세요.
@@ -342,21 +342,21 @@ KB 的普通视频	KB
 当前页面的视频	이 페이지의 동영상
 请检查格式名称	형식 이름을 확인하세요
 已保存	저장됨
-本机桥接正常 · 按 Option 点击可绕过接管	Mac Download Manager에 연결됨 · Chrome으로 받으려면 Option을 누른 채 링크 클릭
+本机桥接正常 · 按 Option 点击可绕过接管	Download Manager에 연결됨 · Chrome으로 받으려면 Option을 누른 채 링크 클릭
 在此网站恢复视频面板	이 사이트에서 동영상 패널 다시 표시
 已恢复，刷新页面后生效	복원했습니다. 페이지를 새로 고치면 보입니다.
 网页提供下载	페이지에서 제공
-已发送至 Mac Download Manager	Mac Download Manager로 보냄
+已发送至 Download Manager	Download Manager로 보냄
 链接已变化或发送失败，请重新打开面板	링크가 바뀌었거나 보내지 못했습니다. 이 패널을 다시 여세요.
 媒体受保护，无法独立下载。	보호된 미디어라 다운로드할 수 없습니다.
 独立下载	개별 다운로드
-无需播放。请在 Mac Download Manager 接收任务后关闭网页。	재생할 필요가 없습니다. Mac Download Manager가 다운로드를 받으면 페이지를 닫아도 됩니다.
+无需播放。请在 Download Manager 接收任务后关闭网页。	재생할 필요가 없습니다. Download Manager가 다운로드를 받으면 페이지를 닫아도 됩니다.
 请刷新视频页后重试。	동영상 페이지를 새로 고친 뒤 다시 시도하세요.
 查询独立下载画质	사용 가능한 화질 찾기
 正在查询…	확인 중…
 {} 点击重试	{} 클릭하여 다시 시도하세요.
 自动选择最高画质	최고 화질
-发送至 Mac Download Manager	Mac Download Manager로 보내기
+发送至 Download Manager	Download Manager로 보내기
 已发送	보냄
 发送失败，请重试	보내지 못했습니다. 다시 시도하세요.
 请刷新页面并播放视频，再打开此面板。	페이지를 새로 고치고 동영상을 재생한 뒤 이 패널을 다시 여세요.
@@ -374,12 +374,12 @@ KB 的普通视频	KB
 正在验证文件版本…	파일 버전을 확인하는 중…
 请重新打开面板再试	이 패널을 다시 열고 시도하세요
 清晰度未知	알 수 없는 화질
-站点要求登录或验证，Mac Download Manager 未获取可下载的画质。	사이트에서 로그인이나 인증을 요구합니다. 다운로드할 수 있는 화질을 찾지 못했습니다.
+站点要求登录或验证，Download Manager 未获取可下载的画质。	사이트에서 로그인이나 인증을 요구합니다. 다운로드할 수 있는 화질을 찾지 못했습니다.
 视频页面发生跳转，链接可能失效或需要登录。	동영상 페이지가 다른 곳으로 이동했습니다. 링크가 만료되었거나 로그인이 필요할 수 있습니다.
 站点拒绝访问视频。	사이트가 동영상 접근을 거부했습니다.
 请求过于频繁，请稍后重试。	요청이 너무 많습니다. 나중에 다시 시도하세요.
 下载引擎没有适配这个网页。	지원하지 않는 페이지입니다.
-此视频受版权保护，Mac Download Manager 不会下载。	복사 방지된 동영상입니다. Mac Download Manager는 이 동영상을 다운로드하지 않습니다.
+此视频受版权保护，Download Manager 不会下载。	복사 방지된 동영상입니다. Download Manager는 이 동영상을 다운로드하지 않습니다.
 画质查询超时，请稍后重试。	화질 확인 시간이 초과되었습니다. 나중에 다시 시도하세요.
 未找到可合并的音视频格式。	병합할 수 있는 오디오와 동영상 형식을 찾지 못했습니다.
 未获取完整视频画质，请检查链接及站点访问权限。	동영상 화질을 가져올 수 없습니다. 링크와 사이트 접근 권한을 확인하세요.
@@ -389,11 +389,11 @@ KB 的普通视频	KB
 {} 流	{} 스트림
 仅画面，刷新网页可取完整视频	화면만 있습니다. 전체 동영상을 받으려면 페이지를 새로 고치세요.
 时长 {}	길이 {}
-Mac Download Manager：下载此视频	Mac Download Manager: 이 동영상 다운로드
+Download Manager：下载此视频	Download Manager: 이 동영상 다운로드
 下载此视频	이 동영상 다운로드
 隐藏面板	패널 숨기기
-已发送到 Mac Download Manager	Mac Download Manager로 보냄
-发送失败，请检查 Mac Download Manager	보내지 못했습니다. Mac Download Manager를 확인하세요.
+已发送到 Download Manager	Download Manager로 보냄
+发送失败，请检查 Download Manager	보내지 못했습니다. Download Manager를 확인하세요.
 无法启动，请重试	시작할 수 없습니다. 다시 시도하세요.
 边播边存	재생하면서 저장
 静音快进，存完自动停	음소거로 빠르게 재생하고 저장이 끝나면 멈춤
@@ -406,7 +406,7 @@ Mac Download Manager：下载此视频	Mac Download Manager: 이 동영상 다�
 可能只有画面或声音	화면 또는 소리만 있을 수 있음
 正在向网站查询清晰度…	사이트에 화질을 문의하는 중…
 网页上的主视频和正在播放的不是同一段，可能在播广告。	재생 중인 것은 이 페이지의 주요 동영상이 아닙니다. 광고일 수 있습니다.
-Mac Download Manager 检测不到完整文件或可用画质清单。	완전한 파일이나 화질 목록을 찾지 못했습니다.
+Download Manager 检测不到完整文件或可用画质清单。	완전한 파일이나 화질 목록을 찾지 못했습니다.
 重新查询画质	화질 다시 확인
 当前格式或大小设置已过滤所有来源。	형식 또는 크기 설정 때문에 모든 항목이 숨겨졌습니다.
 没有检测到可下载的视频地址。请先播放视频，或刷新页面后重试。	다운로드할 동영상을 찾지 못했습니다. 먼저 동영상을 재생하거나 페이지를 새로 고친 뒤 다시 시도하세요.
@@ -429,22 +429,22 @@ Mac Download Manager 检测不到完整文件或可用画质清单。	완전한 
 隐藏此面板	이 패널 숨기기
 仅本页	이 페이지만
 在此网站不再显示	이 사이트에서 표시 안 함
-用 Mac Download Manager 下载所选的 {} 个链接	선택한 링크를 Mac Download Manager로 다운로드 ({})
+用 Download Manager 下载所选的 {} 个链接	선택한 링크를 Download Manager로 다운로드 ({})
 视频受版权保护，已停止且未保存	복사 방지된 동영상입니다. 중지했으며 저장한 것은 없습니다.
 视频超过 2 GB，已停止	동영상이 2GB를 넘습니다. 중지했습니다.
 页面已切换到别的视频，已停止	페이지가 다른 동영상으로 바뀌었습니다. 중지했습니다.
 已停止	중지됨
 保存失败，请重试	저장하지 못했습니다. 다시 시도하세요.
-正在发送到 Mac Download Manager	Mac Download Manager로 보내는 중
-已发送，请在 Mac Download Manager 确认保存	보냈습니다. Mac Download Manager에서 다운로드를 확인하세요.
-@name	Mac Download Manager · 다운로드 및 동영상
-@description	일반 파일 다운로드를 넘겨받고, 현재 페이지의 동영상을 찾아 Mac의 Mac Download Manager 앱으로 보냅니다.
-@force	다음 다운로드를 Mac Download Manager로 보내기(15초)
+正在发送到 Download Manager	Download Manager로 보내는 중
+已发送，请在 Download Manager 确认保存	보냈습니다. Download Manager에서 다운로드를 확인하세요.
+@name	Download Manager · 다운로드 및 동영상
+@description	일반 파일 다운로드를 넘겨받고, 현재 페이지의 동영상을 찾아 Mac의 Download Manager 앱으로 보냅니다.
+@force	다음 다운로드를 Download Manager로 보내기(15초)
 @bypass	다음 다운로드를 Chrome에 맡기기(15초)
-@menuLink	Mac Download Manager로 다운로드
-@menuSingle	Mac Download Manager로 한 번의 요청으로 다운로드(일회용 링크)
-@menuSelected	선택한 링크를 Mac Download Manager로 다운로드
-@menuAll	모든 링크를 Mac Download Manager로 다운로드
+@menuLink	Download Manager로 다운로드
+@menuSingle	Download Manager로 한 번의 요청으로 다운로드(일회용 링크)
+@menuSelected	선택한 링크를 Download Manager로 다운로드
+@menuAll	모든 링크를 Download Manager로 다운로드
 macOS 下载管理器，免费，仅限非商业用途。	macOS용 다운로드 관리자. 무료, 비상업적 용도로만 사용 가능.
 查看新版本	새 버전 확인
 反馈问题	문제 신고
@@ -452,23 +452,23 @@ macOS 下载管理器，免费，仅限非商业用途。	macOS용 다운로드 
 同意并继续	동의하고 계속
 不同意并退出	거부하고 종료
 分段取数据失败，改为单段重试	나누어 받지 못했습니다. 한 번에 다시 받습니다.
-找不到 Mac Download Manager 应用，请重新安装	Mac Download Manager 앱을 찾을 수 없습니다. 다시 설치하세요.
-没有连上 Mac Download Manager，请先打开一次 Mac Download Manager 应用	Mac Download Manager에 연결되지 않았습니다. Mac Download Manager 앱을 한 번 여세요.
-没有连上 Mac Download Manager，请先打开一次 Mac Download Manager 应用。	Mac Download Manager에 연결되지 않았습니다. Mac Download Manager 앱을 한 번 여세요.
+找不到 Download Manager 应用，请重新安装	Download Manager 앱을 찾을 수 없습니다. 다시 설치하세요.
+没有连上 Download Manager，请先打开一次 Download Manager 应用	Download Manager에 연결되지 않았습니다. Download Manager 앱을 한 번 여세요.
+没有连上 Download Manager，请先打开一次 Download Manager 应用。	Download Manager에 연결되지 않았습니다. Download Manager 앱을 한 번 여세요.
 分段快取	나누어 빠르게 받기
 小播放器数量：{} 个	작은 플레이어: {}개
 点此更改	클릭하여 변경
-在页面左下角分段取，存完在 Mac Download Manager 确认。	왼쪽 아래의 작은 플레이어로 받습니다. 끝나면 Mac Download Manager에서 확인하세요.
+在页面左下角分段取，存完在 Download Manager 确认。	왼쪽 아래의 작은 플레이어로 받습니다. 끝나면 Download Manager에서 확인하세요.
 YouTube 要求登录，独立下载不可用。请用上面的「边播边存」。	YouTube가 로그인을 요구해 개별 다운로드를 쓸 수 없습니다. 위의 ‘재생하면서 저장’을 사용하세요.
 {} 个	{}
 ✓ {} 个	✓ {}
 默认	기본값
 网速够时，开得越多通常越快，但更占内存和网速。如果画质下降、反复重取，请调少。短视频会自动少开。	인터넷이 빠르면 플레이어가 많을수록 대체로 빠르지만 메모리와 데이터를 더 씁니다. 화질이 떨어지거나 다시 받는 일이 잦으면 줄이세요. 짧은 동영상은 자동으로 적게 사용합니다.
 等待广告结束	광고가 끝나기를 기다리는 중
-Mac Download Manager 连接已断开，请检查下载列表后重试	Mac Download Manager와의 연결이 끊어졌습니다. 다운로드 목록을 확인하고 다시 시도하세요.
-已结束传输，请在 Mac Download Manager 查看结果	전송이 끝났습니다. Mac Download Manager에서 결과를 확인하세요.
+Download Manager 连接已断开，请检查下载列表后重试	Download Manager와의 연결이 끊어졌습니다. 다운로드 목록을 확인하고 다시 시도하세요.
+已结束传输，请在 Download Manager 查看结果	전송이 끝났습니다. Download Manager에서 결과를 확인하세요.
 选择语言	언어 선택
-退出并重新打开 Mac Download Manager 后生效	Mac Download Manager를 종료했다가 다시 열면 적용됩니다
+退出并重新打开 Download Manager 后生效	Download Manager를 종료했다가 다시 열면 적용됩니다
 核对文件…	파일 검증…
 粘贴网站给出的 MD5、SHA-1、SHA-256 或 SHA-512 校验值	웹사이트에 있는 MD5, SHA-1, SHA-256 또는 SHA-512 값을 붙여넣으세요
 文件与校验值一致	파일이 일치합니다
@@ -497,7 +497,7 @@ BT 下载失败，请稍后再试	BitTorrent 다운로드에 실패했습니다.
 可不填。同一文件的其他下载地址，用空格分隔	선택 사항. 같은 파일의 다른 링크(공백으로 구분)
 更换下载地址…	다운로드 주소 변경…
 列表里有一个未完成的同名文件，要用新地址接着下载吗？	같은 이름의 완료되지 않은 다운로드가 있습니다. 새 주소로 계속할까요?
-Mac Download Manager 会先核对内容，一致才接着下载。	Mac Download Manager가 먼저 내용을 확인하고, 일치할 때만 계속합니다.
+Download Manager 会先核对内容，一致才接着下载。	Download Manager가 먼저 내용을 확인하고, 일치할 때만 계속합니다.
 接着下载	해당 다운로드 계속
 作为新任务添加	새 다운로드로 추가
 这个地址的文件与已下载的部分不一致，原来的进度已保留	이 주소의 파일이 이미 받은 부분과 일치하지 않습니다. 진행 상황은 유지됩니다.
@@ -531,12 +531,12 @@ BT 下载完成后做种	토렌트 완료 후 시드
 到分享率 %@	공유 비율 %@까지
 每天更新公共 Tracker 列表	공개 트래커 목록을 매일 업데이트
 请在 Mac 上重新扫描二维码	Mac에서 QR 코드를 다시 스캔하세요
-允许用手机控制 Mac Download Manager	휴대폰으로 Mac Download Manager 제어 허용
+允许用手机控制 Download Manager	휴대폰으로 Download Manager 제어 허용
 手机和 Mac 连同一个 Wi-Fi，扫码后可以查看、添加、暂停和继续下载。同一网络里的人可能看到文件名，请只在信任的网络使用。	휴대폰을 같은 Wi-Fi에 연결하고 코드를 스캔하면 다운로드를 보고, 추가하고, 일시 정지하고, 재개할 수 있습니다. 같은 네트워크의 다른 사람이 파일 이름을 볼 수 있으므로 신뢰하는 네트워크에서만 사용하세요.
 取消所有手机的权限	모든 휴대폰의 접근 권한 취소
 用手机相机扫描二维码	휴대폰 카메라로 스캔하세요
 请先连接 Wi-Fi	먼저 Wi-Fi에 연결하세요
-允许命令行和 AI 助手控制 Mac Download Manager	명령줄과 AI 도우미의 Mac Download Manager 제어 허용
+允许命令行和 AI 助手控制 Download Manager	명령줄과 AI 도우미의 Download Manager 제어 허용
 只对这台 Mac 上的程序开放，可以查看、添加、暂停和继续下载，不能删除。	이 Mac의 프로그램만 사용할 수 있습니다. 다운로드를 보고, 추가하고, 일시 정지하고, 재개할 수 있지만 삭제할 수는 없습니다.
 对这些网站和它们的子域名，使用单独的连接数、限速和保存目录。	이 사이트와 하위 도메인에 별도의 연결 수, 속도 제한 및 폴더를 사용합니다.
 域名，例如 example.org	도메인(예: example.org)
@@ -544,15 +544,15 @@ BT 下载完成后做种	토렌트 완료 후 시드
 把链接拖到这里下载	링크를 여기로 끌어 다운로드
 下载时不让 Mac 自动睡眠	다운로드 중 Mac을 잠자지 않게 유지
 下载完成或失败时发系统通知	다운로드가 완료되거나 실패하면 알림
-登录 Mac 时自动打开 Mac Download Manager	로그인할 때 Mac Download Manager 열기
+登录 Mac 时自动打开 Download Manager	로그인할 때 Download Manager 열기
 没有找到文件，请检查链接	파일을 찾을 수 없습니다. 링크를 확인하세요.
 服务器的身份与上次不同，已停止连接	서버의 신원이 지난번과 달라 연결을 중단했습니다.
 连接失败，请稍后再试	연결하지 못했습니다. 나중에 다시 시도하세요.
-这不是有效的 Mac Download Manager 插件	올바른 Mac Download Manager 플러그인이 아닙니다
+这不是有效的 Download Manager 插件	올바른 Download Manager 플러그인이 아닙니다
 只添加你信任的插件。它可以访问以下网站：	신뢰하는 플러그인만 추가하세요. 이 플러그인이 접근할 수 있는 사이트:
 要添加插件“%@”吗？	플러그인 “%@”을(를) 추가할까요?
 支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV 和 SFTP 文件夹。	GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain의 공개 링크와 WebDAV 및 SFTP 폴더를 지원합니다.
-插件让 Mac Download Manager 支持更多网站。它们不能读写你的文件，只能访问自己声明的网站。	플러그인으로 더 많은 사이트를 지원할 수 있습니다. 파일을 읽거나 변경할 수 없으며 선언한 사이트에만 접근할 수 있습니다.
+插件让 Download Manager 支持更多网站。它们不能读写你的文件，只能访问自己声明的网站。	플러그인으로 더 많은 사이트를 지원할 수 있습니다. 파일을 읽거나 변경할 수 없으며 선언한 사이트에만 접근할 수 있습니다.
 添加插件…	플러그인 추가…
 截取片段…	클립 자르기…
 去掉标记的广告片段	표시된 광고 구간 제거
@@ -562,7 +562,7 @@ BT 下载完成后做种	토렌트 완료 후 시드
 无法截取，请检查时间	클립을 자르지 못했습니다. 시간을 확인하세요.
 这个视频没有标记的广告片段	이 동영상에는 표시된 광고 구간이 없습니다
 时间写成 1:30 这样，留空表示从头或到尾。原视频会保留，起点会对齐到前面最近的关键画面。	시간은 1:30처럼 입력하고, 비워 두면 처음이나 끝을 사용합니다. 원본 동영상은 유지되며 클립은 가장 가까운 이전 키프레임에서 시작합니다.
-@menuMedia	Mac Download Manager로 이 페이지의 이미지와 동영상 다운로드
+@menuMedia	Download Manager로 이 페이지의 이미지와 동영상 다운로드
 复制	복사
 显示文件	파일 표시
 另存为音频（MP3）	오디오로 저장(MP3)
@@ -578,7 +578,7 @@ BT 下载完成后做种	토렌트 완료 후 시드
 自动生成字幕…	자막 자동 생성…
 网络中断或睡眠后自动继续下载	네트워크 끊김이나 잠자기 후 자동으로 이어받기
 网络中断，恢复后自动继续	네트워크가 끊겼습니다. 복구되면 자동으로 계속합니다
-播客、RSS、视频频道或播放列表有新内容时，自动加入当前队列。每小时检查一次，Mac Download Manager 需要开着。	팟캐스트, RSS, 동영상 채널, 재생목록의 새 항목을 현재 대기열에 추가합니다. Mac Download Manager가 열려 있는 동안 1시간마다 확인합니다.
+播客、RSS、视频频道或播放列表有新内容时，自动加入当前队列。每小时检查一次，Download Manager 需要开着。	팟캐스트, RSS, 동영상 채널, 재생목록의 새 항목을 현재 대기열에 추가합니다. Download Manager가 열려 있는 동안 1시간마다 확인합니다.
 标题要包含的词，用空格分隔；前面加 - 表示不要	제목에 포함할 단어. 제외하려면 단어 앞에 - 를 붙이세요
 先下载已有的	기존 항목 다운로드
 不下载	없음
@@ -626,6 +626,6 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 做成 GIF…	GIF 만들기…
 把字幕放进视频	자막을 동영상 파일에 넣기
 时间写成 1:30 这样。留空表示从头开始，长 10 秒。最长 30 秒，原视频会保留。	시간은 1:30처럼 쓰세요. 비워 두면 처음 10초입니다. 최대 30초이며 원본은 유지됩니다.
-这不是 Mac Download Manager 的设置备份	Mac Download Manager 설정 백업이 아닙니다
+这不是 Download Manager 的设置备份	Download Manager 설정 백업이 아닙니다
 现有设置会被替换，下载任务和密码不变。	현재 설정이 바뀝니다. 다운로드와 암호는 그대로입니다.
 设置已恢复	설정을 복원했습니다

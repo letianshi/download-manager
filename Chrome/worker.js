@@ -4,11 +4,11 @@ const host='local.flux.bridge'
 chrome.runtime.onInstalled.addListener(()=>{
  chrome.runtime.sendNativeMessage(host,{ping:true,installed:chrome.runtime.getManifest().version}).catch(()=>{})
  chrome.contextMenus.removeAll(()=>{
-  chrome.contextMenus.create({id:'flux',title:chrome.i18n?.getMessage('menuLink')||'用 Mac Download Manager 下载',contexts:['link','video','audio','image'],targetUrlPatterns:['https://*/*','http://*/*']})
-  chrome.contextMenus.create({id:'single',title:chrome.i18n?.getMessage('menuSingle')||'Mac Download Manager 单次请求下载（一次性链接）',contexts:['link'],targetUrlPatterns:['https://*/*','http://*/*']})
-  chrome.contextMenus.create({id:'selected',title:chrome.i18n?.getMessage('menuSelected')||'用 Mac Download Manager 下载所选链接',contexts:['selection']})
-  chrome.contextMenus.create({id:'all',title:chrome.i18n?.getMessage('menuAll')||'用 Mac Download Manager 下载全部链接',contexts:['page']})
-  chrome.contextMenus.create({id:'media',title:chrome.i18n?.getMessage('menuMedia')||'用 Mac Download Manager 下载本页的图片和视频',contexts:['page','image']})
+  chrome.contextMenus.create({id:'flux',title:chrome.i18n?.getMessage('menuLink')||'用 Download Manager 下载',contexts:['link','video','audio','image'],targetUrlPatterns:['https://*/*','http://*/*']})
+  chrome.contextMenus.create({id:'single',title:chrome.i18n?.getMessage('menuSingle')||'Download Manager 单次请求下载（一次性链接）',contexts:['link'],targetUrlPatterns:['https://*/*','http://*/*']})
+  chrome.contextMenus.create({id:'selected',title:chrome.i18n?.getMessage('menuSelected')||'用 Download Manager 下载所选链接',contexts:['selection']})
+  chrome.contextMenus.create({id:'all',title:chrome.i18n?.getMessage('menuAll')||'用 Download Manager 下载全部链接',contexts:['page']})
+  chrome.contextMenus.create({id:'media',title:chrome.i18n?.getMessage('menuMedia')||'用 Download Manager 下载本页的图片和视频',contexts:['page','image']})
  })
 })
 function handoff(tab,url){
@@ -31,7 +31,7 @@ chrome.contextMenus.onClicked.addListener((info,tab)=>{
  if(!eligible(name.includes('.')?name:name+'.bin'))return
  bridge({url:u.href,name:name.includes('.')?name:name+'.bin',single:true,direct:true,force:true,size:-1}).catch(()=>{})
 })
-// 选中多个⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠链接或整页链接交给 Mac Download Manager 的批量下载确认
+// 选中多个⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠链接或整页链接交给 Download Manager 的批量下载确认
 function batchLinks(urls){
  const seen=new Set()
  for(const u of Array.isArray(urls)?urls:[]){if(typeof u==='string'&&/^(https?|ftp):\/\//i.test(u)&&u.length<4096)seen.add(u.split('#')[0])}
@@ -258,12 +258,12 @@ async function readProfile(){
  if(!/^[a-f0-9-]{36}$/.test(profile||'')){profile=crypto.randomUUID();await chrome.storage.local.set({profile})}
  return profile
 }
-// 会话下载⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠带上资料标识，桥接程序据此在 Mac Download Manager 任务目录里保存可续传的断点
+// 会话下载⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠带上资料标识，桥接程序据此在 Download Manager 任务目录里保存可续传的断点
 async function bridge(payload,blob){
  if(!blob&&!payload.single&&!payload.profile)payload={...payload,profile:await profileId()}
  return connect(payload,blob)
 }
-// 浏览器或 Mac Download Manager 重启后，把本资料保存过断点的会话任务重新接上
+// 浏览器或 Download Manager 重启后，把本资料保存过断点的会话任务重新接上
 chrome.runtime.onMessage.addListener((m,sender,reply)=>{
  if(!m.authTasks||sender.url!==chrome.runtime.getURL('popup.html'))return
  ;(async()=>{
@@ -308,7 +308,7 @@ function connect(payload,blob){
    if(['read','next','restart','reopen'].includes(m.status)){
     try{
      if(m.status==='restart'||m.status==='reopen'){
-      // reopen：桥接程序从保存的断点重新打开；restart：Mac Download Manager 暂停后继续
+      // reopen：桥接程序从保存的断点重新打开；restart：Download Manager 暂停后继续
       if(m.status==='reopen'){endpoint=m.url;payload={...payload,anon:m.anon!==false,page:originOf(m.page)}}
       await stream?.return()
       stream=receiveFile({...payload,url:endpoint},controller.signal,blob,m)
@@ -456,7 +456,7 @@ async function take(id){
    paused=false
    await chrome.downloads.cancel(id)
   }
- }catch(e){console.warn('Mac Download Manager 接管失败',e?.message)}
+ }catch(e){console.warn('Download Manager 接管失败',e?.message)}
  finally{if(paused)await chrome.downloads.resume(id).catch(()=>{});busy.delete(id);if(pending.delete(id)&&!attempted)take(id)}
 }
 chrome.downloads.onCreated.addListener(d=>take(d.id))
@@ -710,7 +710,7 @@ chrome.runtime.onMessage.addListener((m,sender,reply)=>{
  return true
 })
 
-// B 站：画面和声音地址由网页里的播放器取得，Mac Download Manager 不需要登录信息。只接受 B 站页面和它的媒体服务器
+// B 站：画面和声音地址由网页里的播放器取得，Download Manager 不需要登录信息。只接受 B 站页面和它的媒体服务器
 function trackPayload(m,page){
  const base=new URL(page),good=raw=>{
   const u=new URL(raw)

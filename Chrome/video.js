@@ -132,7 +132,7 @@ function diagnosticText(v){
  const shape=location.pathname.split('/').map(p=>!p||/^[a-z]{1,12}$/.test(p)?p:'*').join('/')
  const lists=typeof fluxLists==='undefined'?[]:[...fluxLists.values()]
  const src=v.currentSrc
- return ['Mac Download Manager 诊断 '+chrome.runtime.getManifest().version,
+ return ['Download Manager 诊断 '+chrome.runtime.getManifest().version,
   '时间 '+new Date().toISOString().slice(0,16),
   '网站 '+location.hostname+shape+(window===window.top?'':'（嵌入框架）'),
   '播放器 '+(src.startsWith('blob:')?'blob':src?hostOf(src):v.srcObject?'srcObject':'无')+' '+v.videoWidth+'×'+v.videoHeight+' 时长 '+(Number.isFinite(v.duration)?Math.round(v.duration):v.duration)+' 状态 '+v.readyState+(v.error?' 错误 '+v.error.code:''),
@@ -153,7 +153,7 @@ function makePanel(v){
  const holder=document.createElement('flux-video-panel')
  holder.style.cssText='direction:'+direction+';all:initial;position:fixed;z-index:2147483647;display:none'
  const root=holder.attachShadow({mode:'closed'})
- root.innerHTML=`<style>${panelCSS}</style><div class="bar" title="${say('Mac Download Manager：下载此视频')}">${icon}<span class="label">${say('下载此视频')}</span><span class="more">▼</span><span class="close" title="${say('隐藏面板')}">✕</span></div><div class="menu" hidden></div>`
+ root.innerHTML=`<style>${panelCSS}</style><div class="bar" title="${say('Download Manager：下载此视频')}">${icon}<span class="label">${say('下载此视频')}</span><span class="more">▼</span><span class="close" title="${say('隐藏面板')}">✕</span></div><div class="menu" hidden></div>`
  const bar=root.querySelector('.bar'),label=root.querySelector('.label'),menu=root.querySelector('.menu'),close=root.querySelector('.close')
  function accessible(el,name){
   el.tabIndex=0
@@ -195,7 +195,7 @@ function makePanel(v){
  function note(text){const n=document.createElement('div');n.className='note';n.textContent=say(text);menu.append(n)}
  async function send(x){
   const ok=await chrome.runtime.sendMessage(x.kind==='TRACKS'?{trackDownload:true,id:x.id,height:x.height,codec:x.codec,video:x.video,audio:x.audio,title:document.title.replace(/_哔哩哔哩_bilibili$/,'')}:x.kind==='PAGE'?{pageDownload:true,pageURL:x.url,height:x.height,title:x.title}:{video:true,url:x.url,kind:x.kind,mime:x.mime,height:x.height,title:x.title}).catch(()=>false)
-  flash(ok?'已发送到 Mac Download Manager':'发送失败，请检查 Mac Download Manager')
+  flash(ok?'已发送到 Download Manager':'发送失败，请检查 Download Manager')
  }
  let generation=0
  // 按记住的清晰度直接开始；没有合适的就列出来让用户选
@@ -231,7 +231,7 @@ function makePanel(v){
    const id=new URL(page).searchParams.get('v')
    for(const h of levels.length?levels:[height()])entry(h+'p · MP4','分段快取',()=>startParts(id,v.duration,h,partCount).then(report))
    entry('小播放器数量：'+partCount+' 个','点此更改',countMenu)
-   note('在页面左下角分段取，存完在 Mac Download Manager 确认。')
+   note('在页面左下角分段取，存完在 Download Manager 确认。')
    openMenu();pickNow(more);return
   }
   if(first)capture()
@@ -348,9 +348,9 @@ function makePanel(v){
   if(problem&&first&&!found)note('YouTube 要求登录，独立下载不可用。请用上面的「边播边存」。')
   else if(problem){
    note(problem)
-   if(!found)note('Mac Download Manager 检测不到完整文件或可用画质清单。')
+   if(!found)note('Download Manager 检测不到完整文件或可用画质清单。')
    entry('重新查询画质','',()=>choose())
-  }else if(!found)note(locked?'此视频受版权保护，Mac Download Manager 不会下载。':candidates.length?'当前格式或大小设置已过滤所有来源。':'没有检测到可下载的视频地址。请先播放视频，或刷新页面后重试。')
+  }else if(!found)note(locked?'此视频受版权保护，Download Manager 不会下载。':candidates.length?'当前格式或大小设置已过滤所有来源。':'没有检测到可下载的视频地址。请先播放视频，或刷新页面后重试。')
   if((!found||more===true)&&reason&&!locked)note(reason)
   if(!page&&!ask&&!locked&&list.some(x=>x.url===current)&&enginePageFor(v,location.href))entry('查询更多清晰度','向网站查询',()=>choose(true))
   if(!first&&!locked&&capturable())capture()
@@ -544,7 +544,7 @@ window.addEventListener('click',event=>{
  event.preventDefault()
  chrome.runtime.sendMessage({direct:true,url:url.href,name,bypass:event.altKey,force:event.ctrlKey}).then(ok=>{
   if(ok===false)location.assign(url.href)
- }).catch(()=>console.warn('Mac Download Manager 连接已断开，请检查下载列表后重试'))
+ }).catch(()=>console.warn('Download Manager 连接已断开，请检查下载列表后重试'))
 })
 
 // Only the extension worker can ask this isolated content script for a
@@ -566,7 +566,7 @@ chrome.runtime.onMessage.addListener((m,sender,reply)=>{
  if(m.fluxClose){
   fluxObjects.delete(m.fluxClose)
   if(typeof umpState!=='undefined'&&umpState.key===m.fluxClose){
-   umpState.key=null;umpState.status='已结束传输，请在 Mac Download Manager 查看结果'
+   umpState.key=null;umpState.status='已结束传输，请在 Download Manager 查看结果'
   }
   return
  }
@@ -616,18 +616,18 @@ function showSelect(x,y,links){
   selectHost=document.createElement('flux-select-panel')
   selectHost.style.cssText='direction:'+direction+';all:initial;position:fixed;z-index:2147483647;display:none'
   selectRoot=selectHost.attachShadow({mode:'closed'})
-  selectRoot.innerHTML=`<style>${panelCSS}</style><div class="bar" title="Mac Download Manager">${icon}<span class="label"></span></div>`
+  selectRoot.innerHTML=`<style>${panelCSS}</style><div class="bar" title="Download Manager">${icon}<span class="label"></span></div>`
   selectRoot.querySelector('.bar').addEventListener('click',async e=>{
    if(!e.isTrusted)return
    e.stopPropagation()
    const ok=await chrome.runtime.sendMessage({batch:true,urls:selectLinks}).catch(()=>false)
-   selectRoot.querySelector('.label').textContent=say(ok?'已发送到 Mac Download Manager':'发送失败，请检查 Mac Download Manager')
+   selectRoot.querySelector('.label').textContent=say(ok?'已发送到 Download Manager':'发送失败，请检查 Download Manager')
    setTimeout(hideSelect,1500)
   })
   document.documentElement.appendChild(selectHost)
  }
  selectLinks=links
- selectRoot.querySelector('.label').textContent=say(`用 Mac Download Manager 下载所选的 ${links.length} 个链接`)
+ selectRoot.querySelector('.label').textContent=say(`用 Download Manager 下载所选的 ${links.length} 个链接`)
  selectHost.style.display='block'
  selectHost.style.left=Math.max(0,Math.min(innerWidth-260,x+8))+'px'
  selectHost.style.top=Math.max(0,Math.min(innerHeight-32,y+12))+'px'

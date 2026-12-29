@@ -1,10 +1,10 @@
 <div dir="rtl">
 
-# استعمال کی شرائط · Mac Download Manager
+# استعمال کی شرائط · Download Manager
 
 <!--nav-->
 
-[رازداری کی پالیسی](PRIVACY.ur.md) · [Mac Download Manager](../i18n/README.ur.md)
+[رازداری کی پالیسی](PRIVACY.ur.md) · [Download Manager](../i18n/README.ur.md)
 
 <sub>[English](../../TERMS.md) · [简体中文](TERMS.zh-Hans.md) · [繁體中文](TERMS.zh-Hant.md) · [Español](TERMS.es.md) · [Français](TERMS.fr.md) · [Deutsch](TERMS.de.md) · [Italiano](TERMS.it.md) · [Português](TERMS.pt.md) · [Nederlands](TERMS.nl.md) · [Svenska](TERMS.sv.md) · [Polski](TERMS.pl.md) · [Čeština](TERMS.cs.md) · [Magyar](TERMS.hu.md) · [Română](TERMS.ro.md) · [Ελληνικά](TERMS.el.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [Türkçe](TERMS.tr.md) · [العربية](TERMS.ar.md) · [فارسی](TERMS.fa.md) · [עברית](TERMS.he.md) · **اردو** · [हिन्दी](TERMS.hi.md) · [বাংলা](TERMS.bn.md) · [தமிழ்](TERMS.ta.md) · [ไทย](TERMS.th.md) · [Tiếng Việt](TERMS.vi.md) · [Bahasa Indonesia](TERMS.id.md) · [Bahasa Melayu](TERMS.ms.md) · [Filipino](TERMS.fil.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md)</sub>
 
@@ -23,7 +23,7 @@
 
 ## 1. ان شرائط کے بارے میں
 
-یہ شرائط آپ اور Mac Download Manager کے مصنف (”مصنف“) کے درمیان معاہدہ ہیں۔ یہ ایپ اور اس کی براؤزر ایکسٹینشن (دونوں مل کر ”ایپ“) پر لاگو ہوتی ہیں۔ خانے پر نشان لگا کر آگے بڑھنے سے آپ انہیں قبول کرتے ہیں۔ اگر آپ متفق نہیں تو ایپ استعمال نہ کریں اور اسے حذف کر دیں۔ **موٹے حروف والے حصے اس بات کو محدود کرتے ہیں کہ آپ کیا کر سکتے ہیں یا مصنف کس چیز کا ذمہ دار ہے، اس لیے انہیں غور سے پڑھیں۔**
+یہ شرائط آپ اور Download Manager کے مصنف (”مصنف“) کے درمیان معاہدہ ہیں۔ یہ ایپ اور اس کی براؤزر ایکسٹینشن (دونوں مل کر ”ایپ“) پر لاگو ہوتی ہیں۔ خانے پر نشان لگا کر آگے بڑھنے سے آپ انہیں قبول کرتے ہیں۔ اگر آپ متفق نہیں تو ایپ استعمال نہ کریں اور اسے حذف کر دیں۔ **موٹے حروف والے حصے اس بات کو محدود کرتے ہیں کہ آپ کیا کر سکتے ہیں یا مصنف کس چیز کا ذمہ دار ہے، اس لیے انہیں غور سے پڑھیں۔**
 
 - ”مواد“ سے مراد ہر وہ چیز ہے جو آپ ایپ سے ڈاؤن لوڈ، ریکارڈ، تبدیل یا اپ لوڈ کرتے ہیں، مثلاً فائلیں، ویڈیوز، آواز، تصاویر اور تحریر۔
 - ”سائٹ“ سے مراد ہر وہ ویب سائٹ، سرور، آن لائن سروس یا دوسرا کمپیوٹر ہے جس سے ایپ آپ کے کسی عمل یا ترتیب کی وجہ سے جڑتی ہے۔

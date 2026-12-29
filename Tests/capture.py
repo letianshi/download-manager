@@ -5,7 +5,7 @@ from pathlib import Path
 R=Path(__file__).resolve().parent.parent;FF=os.environ.get('FLUX_TEST_FFMPEG') or shutil.which('ffmpeg') or sys.exit('测试需要带 libx264 的 ffmpeg：brew install ffmpeg')
 sys.dont_write_bytecode=True
 src=(R/'Source/bridge.py').read_text();assert src.endswith('main()\n')
-B=types.ModuleType('bridge');B.__file__=str(R/'Source/bridge.py');exec(src[:-len('main()\n')],B.__dict__);B.app=R/'MacDownloadManager.app'
+B=types.ModuleType('bridge');B.__file__=str(R/'Source/bridge.py');exec(src[:-len('main()\n')],B.__dict__);B.app=R/'DownloadManager.app'
 def ff(*a,cwd):subprocess.run([FF,'-v','error','-nostdin',*map(str,a)],cwd=cwd,check=True)
 def parts(path):
     with path.open('rb') as f:

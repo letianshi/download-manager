@@ -2,13 +2,13 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Mac Download Manager
+# Download Manager
 
 **Безкоштовний менеджер завантажень для Mac.**<br>Зберігайте відео із сайтів у потрібній якості та продовжуйте великі завантаження з того місця, де вони перервалися.
 
-<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="../images/buttons/download-uk.webp" height="60" alt="Завантажити для Mac"></a>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-uk.webp" height="60" alt="Завантажити для Mac"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -32,7 +32,7 @@
 </tr>
 </table>
 
-[Що можна робити](#use) · [Установлення Mac Download Manager](#install) · [Можливості](#features) · [Обмеження](#limits) · [Часті запитання](#faq) · [Документація](#documentation)
+[Що можна робити](#use) · [Установлення Download Manager](#install) · [Можливості](#features) · [Обмеження](#limits) · [Часті запитання](#faq) · [Документація](#documentation)
 
 </div>
 
@@ -84,33 +84,33 @@
 
 <a id="install"></a>
 
-## Установлення Mac Download Manager
+## Установлення Download Manager
 
 Потрібен Mac із чипом Apple (M1 або новішим) і macOS 14 або новіша.
 
 ### Термінал
 
 ```bash
-curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh | bash
+curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | bash
 ```
 
 Скрипт завантажує останню версію, перевіряє її SHA-256 і встановлює. Щоб оновити, завершіть програму й запустіть той самий рядок. Такий спосіб зазвичай оминає перевірку macOS для завантажених програм, тож спершу можна прочитати [install.sh](../../install.sh).
 
 ### Образ диска
 
-1. [Образ диска (.dmg)](https://github.com/letianshi/mac-download-manager/releases/latest)
-2. Перетягніть Mac Download Manager до папки «**Програми**».
-3. Відкрийте Mac Download Manager із папки «**Програми**». macOS повідомить, що не може перевірити розробника. Натисніть «**Готово**».
-4. Відкрийте «**Системні параметри**» → «**Приватність і безпека**», прокрутіть униз до Mac Download Manager і натисніть «**Все одно відкрити**». Це потрібно зробити лише один раз.
+1. [Образ диска (.dmg)](https://github.com/letianshi/download-manager/releases/latest)
+2. Перетягніть Download Manager до папки «**Програми**».
+3. Відкрийте Download Manager із папки «**Програми**». macOS повідомить, що не може перевірити розробника. Натисніть «**Готово**».
+4. Відкрийте «**Системні параметри**» → «**Приватність і безпека**», прокрутіть униз до Download Manager і натисніть «**Все одно відкрити**». Це потрібно зробити лише один раз.
 5. Виберіть мову, прочитайте та прийміть умови.
 
 ### Підключити браузер
 
-Підключіть Chrome за підказками у Mac Download Manager:
+Підключіть Chrome за підказками у Download Manager:
 
 1. Відкрийте Chrome, вставте chrome://extensions в адресний рядок і натисніть Return.
 2. Увімкніть «Режим розробника» вгорі праворуч на сторінці й не вимикайте його.
-3. Перетягніть папку Mac Download Manager Extension із Finder на цю сторінку.
+3. Перетягніть папку Download Manager Extension із Finder на цю сторінку.
 
 <a id="features"></a>
 
@@ -120,7 +120,7 @@ curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/main-uk-dark.webp">
-  <img src="images/main-uk.webp" width="900" alt="Mac Download Manager">
+  <img src="images/main-uk.webp" width="900" alt="Download Manager">
 </picture>
 
 </div>

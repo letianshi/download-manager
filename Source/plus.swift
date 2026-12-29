@@ -65,7 +65,9 @@ extension Model{
 }
 // 备份和恢⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠复设置。不含密码、站点登录、下载记录
 struct Backup:Codable{
- var app="Mac Download Manager",format=1
+ var app="Download Manager",format=1
+ // 也接受改⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠名前（0.25.4 及以前）的备份
+ var ours:Bool{["Download Manager","Mac Download Manager"].contains(app)}
  var prefs:Preferences
  var feeds:[Feed]
  var groups:[String:String]
@@ -75,14 +77,14 @@ struct Backup:Codable{
  var rate:Int
  static func clean(_ p:Preferences)->Preferences{
   var p=p;p.siteLogins=nil;p.tempDirectory=nil
-  // 能运行程⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠序或让别人控制 Mac Download Manager 的选项只能在这台 Mac 上亲手打开
+  // 能运行程⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠序或让别人控制 Download Manager 的选项只能在这台 Mac 上亲手打开
   p.scanPath=nil;p.scanArgs=nil;p.shortcut=nil;p.cli=nil;p.phone=nil;p.aria=nil;return p
  }
 }
 extension Model{
  var backup:Backup{Backup(prefs:Backup.clean(prefs),feeds:Feeds.shared.list,groups:custom,sites:customSites,limit:limit,connections:connections,rate:rate)}
  func restore(_ b:Backup)->Bool{
-  guard b.app=="Mac Download Manager",b.format==1,b.prefs.proxyOK else{return false}
+  guard b.ours,b.format==1,b.prefs.proxyOK else{return false}
   var p=Backup.clean(b.prefs),dir:ObjCBool=false;let old=prefs
   p.siteLogins=old.siteLogins;p.tempDirectory=old.tempDirectory;p.scanPath=old.scanPath;p.scanArgs=old.scanArgs;p.shortcut=old.shortcut;p.cli=old.cli;p.phone=old.phone;p.aria=old.aria
   if !fm.fileExists(atPath:p.directory,isDirectory:&dir) || !dir.boolValue{p.directory=old.directory}
@@ -93,14 +95,14 @@ extension Model{
   Feeds.shared.merge(b.feeds);Control.shared.apply();return true
  }
  func saveBackup(){
-  let p=NSSavePanel();p.allowedContentTypes=[.json];p.nameFieldStringValue="Mac Download Manager.json"
+  let p=NSSavePanel();p.allowedContentTypes=[.json];p.nameFieldStringValue="Download Manager.json"
   if p.runModal() == .OK,let f=p.url{do{let e=JSONEncoder();e.outputFormatting=[.prettyPrinted,.sortedKeys];try e.encode(backup).write(to:f,options:.atomic)}catch{NSApp.presentError(error)}}
  }
  func loadBackup(){
   let p=NSOpenPanel();p.allowedContentTypes=[.json];guard p.runModal() == .OK,let f=p.url else{return}
-  guard let d=try? Data(contentsOf:f),d.count<20<<20,let b=try? JSONDecoder().decode(Backup.self,from:d),b.app=="Mac Download Manager" else{tell("这不是 Mac Download Manager 的设置备份");return}
+  guard let d=try? Data(contentsOf:f),d.count<20<<20,let b=try? JSONDecoder().decode(Backup.self,from:d),b.ours else{tell("这不是 Download Manager 的设置备份");return}
   let a=NSAlert();a.messageText=tr("恢复设置…");a.informativeText=tr("现有设置会被替换，下载任务和密码不变。");a.addButton(withTitle:tr("确定"));a.addButton(withTitle:tr("取消"))
-  if a.runModal() == .alertFirstButtonReturn{tell(restore(b) ? "设置已恢复":"这不是 Mac Download Manager 的设置备份")}
+  if a.runModal() == .alertFirstButtonReturn{tell(restore(b) ? "设置已恢复":"这不是 Download Manager 的设置备份")}
  }
 }
 extension Feeds{

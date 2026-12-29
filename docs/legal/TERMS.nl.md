@@ -1,8 +1,8 @@
-# Gebruiksvoorwaarden · Mac Download Manager
+# Gebruiksvoorwaarden · Download Manager
 
 <!--nav-->
 
-[Privacybeleid](PRIVACY.nl.md) · [Mac Download Manager](../i18n/README.nl.md)
+[Privacybeleid](PRIVACY.nl.md) · [Download Manager](../i18n/README.nl.md)
 
 <sub>[English](../../TERMS.md) · [简体中文](TERMS.zh-Hans.md) · [繁體中文](TERMS.zh-Hant.md) · [Español](TERMS.es.md) · [Français](TERMS.fr.md) · [Deutsch](TERMS.de.md) · [Italiano](TERMS.it.md) · [Português](TERMS.pt.md) · **Nederlands** · [Svenska](TERMS.sv.md) · [Polski](TERMS.pl.md) · [Čeština](TERMS.cs.md) · [Magyar](TERMS.hu.md) · [Română](TERMS.ro.md) · [Ελληνικά](TERMS.el.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [Türkçe](TERMS.tr.md) · [العربية](TERMS.ar.md) · [فارسی](TERMS.fa.md) · [עברית](TERMS.he.md) · [اردو](TERMS.ur.md) · [हिन्दी](TERMS.hi.md) · [বাংলা](TERMS.bn.md) · [தமிழ்](TERMS.ta.md) · [ไทย](TERMS.th.md) · [Tiếng Việt](TERMS.vi.md) · [Bahasa Indonesia](TERMS.id.md) · [Bahasa Melayu](TERMS.ms.md) · [Filipino](TERMS.fil.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md)</sub>
 
@@ -21,7 +21,7 @@ Deze samenvatting is alleen een hulpmiddel. De volledige voorwaarden hieronder g
 
 ## 1. Over deze voorwaarden
 
-Deze voorwaarden zijn een overeenkomst tussen jou en de maker van Mac Download Manager (‘de maker’). Ze gelden voor de app en de bijbehorende browserextensie (samen ‘de app’). Je accepteert ze door het vakje aan te vinken en door te gaan. Ga je niet akkoord, gebruik de app dan niet en verwijder hem. **De vetgedrukte delen beperken wat je mag doen of waarvoor de maker aansprakelijk is. Lees ze dus goed.**
+Deze voorwaarden zijn een overeenkomst tussen jou en de maker van Download Manager (‘de maker’). Ze gelden voor de app en de bijbehorende browserextensie (samen ‘de app’). Je accepteert ze door het vakje aan te vinken en door te gaan. Ga je niet akkoord, gebruik de app dan niet en verwijder hem. **De vetgedrukte delen beperken wat je mag doen of waarvoor de maker aansprakelijk is. Lees ze dus goed.**
 
 - Met “inhoud” bedoelen we alles wat je met de app downloadt, opneemt, omzet of uploadt, zoals bestanden, video's, geluid, afbeeldingen en tekst.
 - Met “site” bedoelen we elke website, server, onlinedienst of andere computer waarmee de app verbinding maakt door iets wat jij doet of instelt.

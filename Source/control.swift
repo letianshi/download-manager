@@ -146,14 +146,14 @@ extension Model{
 struct ControlPage:View{
  @ObservedObject var m:Model
  @ObservedObject var c=Control.shared
- private var tool:String{(Bundle.main.resourceURL ?? Bundle.main.bundleURL).appendingPathComponent("mdm").path}
+ private var tool:String{(Bundle.main.resourceURL ?? Bundle.main.bundleURL).appendingPathComponent("dm").path}
  private func toggle(_ k:WritableKeyPath<Preferences,Bool?>)->Binding<Bool>{Binding(get:{m.prefs[keyPath:k] ?? false},set:{m.prefs[keyPath:k]=$0;m.storePrefs();c.apply()})}
  private func copy(_ s:String)->some View{
   HStack{Text(verbatim:s).font(.system(size:11,design:.monospaced)).lineLimit(1).truncationMode(.middle).textSelection(.enabled);Spacer();Button("复制"){NSPasteboard.general.clearContents();NSPasteboard.general.setString(s,forType:.string)}}.padding(6).background(Color.paper).environment(\.layoutDirection,.leftToRight)
  }
  var body:some View{
   VStack(alignment:.leading,spacing:10){
-   Toggle("允许用手机控制 Mac Download Manager",isOn:toggle(\.phone))
+   Toggle("允许用手机控制 Download Manager",isOn:toggle(\.phone))
    Text("手机和 Mac 连同一个 Wi-Fi，扫码后可以查看、添加、暂停和继续下载。同一网络里的人可能看到文件名，请只在信任的网络使用。").font(.caption).foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
    if m.prefs.phone==true{
     HStack(alignment:.top,spacing:14){
@@ -165,11 +165,11 @@ struct ControlPage:View{
     }
    }
    Divider()
-   Toggle("允许命令行和 AI 助手控制 Mac Download Manager",isOn:toggle(\.cli))
+   Toggle("允许命令行和 AI 助手控制 Download Manager",isOn:toggle(\.cli))
    Text("只对这台 Mac 上的程序开放，可以查看、添加、暂停和继续下载，不能删除。").font(.caption).foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
    if m.prefs.cli==true{
     copy("'\(tool)' add https://example.org/file.zip")
-    Text(verbatim:"MCP · Claude Code");copy("claude mcp add mdm -- '\(tool)' mcp")
+    Text(verbatim:"MCP · Claude Code");copy("claude mcp add dm -- '\(tool)' mcp")
    }
    Divider()
    Toggle("允许支持 aria2 的脚本和扩展添加下载",isOn:toggle(\.aria))

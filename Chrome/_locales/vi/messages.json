@@ -3,31 +3,31 @@
 "message": "vi"
 },
 "name": {
-"message": "Mac Download Manager · Tải xuống và video"
+"message": "Download Manager · Tải xuống và video"
 },
 "description": {
-"message": "Nhận lượt tải các tệp phổ biến, tìm video trên trang hiện tại và gửi đến ứng dụng Mac Download Manager trên máy Mac."
+"message": "Nhận lượt tải các tệp phổ biến, tìm video trên trang hiện tại và gửi đến ứng dụng Download Manager trên máy Mac."
 },
 "force": {
-"message": "Gửi lượt tải tiếp theo đến Mac Download Manager (15 giây)"
+"message": "Gửi lượt tải tiếp theo đến Download Manager (15 giây)"
 },
 "bypass": {
 "message": "Để Chrome xử lý lượt tải tiếp theo (15 giây)"
 },
 "menuLink": {
-"message": "Tải bằng Mac Download Manager"
+"message": "Tải bằng Download Manager"
 },
 "menuSingle": {
-"message": "Tải bằng Mac Download Manager trong một yêu cầu (liên kết dùng một lần)"
+"message": "Tải bằng Download Manager trong một yêu cầu (liên kết dùng một lần)"
 },
 "menuSelected": {
-"message": "Tải các liên kết đã chọn bằng Mac Download Manager"
+"message": "Tải các liên kết đã chọn bằng Download Manager"
 },
 "menuAll": {
-"message": "Tải tất cả liên kết bằng Mac Download Manager"
+"message": "Tải tất cả liên kết bằng Download Manager"
 },
 "menuMedia": {
-"message": "Tải hình ảnh và video trên trang này bằng Mac Download Manager"
+"message": "Tải hình ảnh và video trên trang này bằng Download Manager"
 },
 "s0": {
 "message": "Tải xuống"
@@ -189,7 +189,7 @@
 "message": "Đã lưu"
 },
 "s53": {
-"message": "Đã kết nối với Mac Download Manager · Giữ Option và bấm liên kết để tải bằng Chrome"
+"message": "Đã kết nối với Download Manager · Giữ Option và bấm liên kết để tải bằng Chrome"
 },
 "s54": {
 "message": "Hiện lại bảng video trên trang này"
@@ -201,7 +201,7 @@
 "message": "Do trang cung cấp"
 },
 "s57": {
-"message": "Đã gửi đến Mac Download Manager"
+"message": "Đã gửi đến Download Manager"
 },
 "s58": {
 "message": "Liên kết đã đổi hoặc gửi thất bại. Hãy mở lại bảng này."
@@ -213,7 +213,7 @@
 "message": "Tải riêng"
 },
 "s61": {
-"message": "Không cần phát. Bạn có thể đóng trang khi Mac Download Manager đã nhận lượt tải."
+"message": "Không cần phát. Bạn có thể đóng trang khi Download Manager đã nhận lượt tải."
 },
 "s62": {
 "message": "Tải lại trang video rồi thử lại."
@@ -231,7 +231,7 @@
 "message": "Chất lượng tốt nhất"
 },
 "s67": {
-"message": "Gửi đến Mac Download Manager"
+"message": "Gửi đến Download Manager"
 },
 "s68": {
 "message": "Đã gửi"
@@ -297,7 +297,7 @@
 "message": "Trang này không được hỗ trợ."
 },
 "s89": {
-"message": "Video này được chống sao chép. Mac Download Manager không tải."
+"message": "Video này được chống sao chép. Download Manager không tải."
 },
 "s90": {
 "message": "Kiểm tra chất lượng quá lâu. Hãy thử lại sau."
@@ -321,7 +321,7 @@
 "message": "Thời lượng {}"
 },
 "s97": {
-"message": "Mac Download Manager: Tải video này"
+"message": "Download Manager: Tải video này"
 },
 "s98": {
 "message": "Tải video này"
@@ -330,10 +330,10 @@
 "message": "Ẩn bảng"
 },
 "s100": {
-"message": "Đã gửi đến Mac Download Manager"
+"message": "Đã gửi đến Download Manager"
 },
 "s101": {
-"message": "Gửi thất bại. Hãy kiểm tra Mac Download Manager."
+"message": "Gửi thất bại. Hãy kiểm tra Download Manager."
 },
 "s102": {
 "message": "Không bắt đầu được. Hãy thử lại."
@@ -372,7 +372,7 @@
 "message": "Video chính của trang không phải video đang phát. Có thể đang phát quảng cáo."
 },
 "s114": {
-"message": "Mac Download Manager không tìm thấy tệp đầy đủ hoặc danh sách chất lượng."
+"message": "Download Manager không tìm thấy tệp đầy đủ hoặc danh sách chất lượng."
 },
 "s115": {
 "message": "Kiểm tra lại chất lượng"
@@ -399,7 +399,7 @@
 "message": "Đã lưu {}"
 },
 "s123": {
-"message": "Còn thiếu {} đến {}. Mac Download Manager sẽ tự quay lại phần này."
+"message": "Còn thiếu {} đến {}. Download Manager sẽ tự quay lại phần này."
 },
 "s124": {
 "message": "Đang lấy video. Đừng đóng hoặc tải lại trang."
@@ -441,7 +441,7 @@
 "message": "Không bao giờ hiện trên trang web này"
 },
 "s137": {
-"message": "Tải các liên kết đã chọn bằng Mac Download Manager ({})"
+"message": "Tải các liên kết đã chọn bằng Download Manager ({})"
 },
 "s138": {
 "message": "Video được chống sao chép. Đã dừng, không lưu gì."
@@ -459,22 +459,22 @@
 "message": "Lưu thất bại. Hãy thử lại."
 },
 "s143": {
-"message": "Đang gửi đến Mac Download Manager"
+"message": "Đang gửi đến Download Manager"
 },
 "s144": {
-"message": "Đã gửi. Hãy xác nhận lượt tải trong Mac Download Manager."
+"message": "Đã gửi. Hãy xác nhận lượt tải trong Download Manager."
 },
 "s145": {
 "message": "Lấy theo từng phần thất bại. Đang thử lại một lượt."
 },
 "s146": {
-"message": "Không tìm thấy ứng dụng Mac Download Manager. Hãy cài đặt lại."
+"message": "Không tìm thấy ứng dụng Download Manager. Hãy cài đặt lại."
 },
 "s147": {
-"message": "Chưa kết nối với Mac Download Manager. Hãy mở ứng dụng Mac Download Manager một lần."
+"message": "Chưa kết nối với Download Manager. Hãy mở ứng dụng Download Manager một lần."
 },
 "s148": {
-"message": "Chưa kết nối với Mac Download Manager. Hãy mở ứng dụng Mac Download Manager một lần."
+"message": "Chưa kết nối với Download Manager. Hãy mở ứng dụng Download Manager một lần."
 },
 "s149": {
 "message": "Nhanh, theo từng phần"
@@ -486,7 +486,7 @@
 "message": "Bấm để thay đổi"
 },
 "s152": {
-"message": "Lấy bằng các trình phát nhỏ ở góc dưới bên trái. Xác nhận trong Mac Download Manager khi xong."
+"message": "Lấy bằng các trình phát nhỏ ở góc dưới bên trái. Xác nhận trong Download Manager khi xong."
 },
 "s153": {
 "message": "YouTube yêu cầu đăng nhập nên không tải riêng được. Hãy dùng “Lưu khi đang phát” ở trên."
@@ -507,10 +507,10 @@
 "message": "đang chờ quảng cáo kết thúc"
 },
 "s159": {
-"message": "Mất kết nối với Mac Download Manager. Kiểm tra danh sách tải rồi thử lại."
+"message": "Mất kết nối với Download Manager. Kiểm tra danh sách tải rồi thử lại."
 },
 "s160": {
-"message": "Truyền tải đã xong. Xem kết quả trong Mac Download Manager."
+"message": "Truyền tải đã xong. Xem kết quả trong Download Manager."
 },
 "s161": {
 "message": "Sao chép"

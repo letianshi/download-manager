@@ -3,31 +3,31 @@
 "message": "ru"
 },
 "name": {
-"message": "Mac Download Manager · Загрузки и видео"
+"message": "Download Manager · Загрузки и видео"
 },
 "description": {
-"message": "Перехватывает загрузки обычных файлов, находит видео на странице и отправляет их в приложение Mac Download Manager на Mac."
+"message": "Перехватывает загрузки обычных файлов, находит видео на странице и отправляет их в приложение Download Manager на Mac."
 },
 "force": {
-"message": "Передать следующую загрузку во Mac Download Manager (15 секунд)"
+"message": "Передать следующую загрузку во Download Manager (15 секунд)"
 },
 "bypass": {
 "message": "Оставить следующую загрузку Chrome (15 секунд)"
 },
 "menuLink": {
-"message": "Загрузить через Mac Download Manager"
+"message": "Загрузить через Download Manager"
 },
 "menuSingle": {
-"message": "Загрузить через Mac Download Manager одним запросом (одноразовые ссылки)"
+"message": "Загрузить через Download Manager одним запросом (одноразовые ссылки)"
 },
 "menuSelected": {
-"message": "Загрузить выбранные ссылки через Mac Download Manager"
+"message": "Загрузить выбранные ссылки через Download Manager"
 },
 "menuAll": {
-"message": "Загрузить все ссылки через Mac Download Manager"
+"message": "Загрузить все ссылки через Download Manager"
 },
 "menuMedia": {
-"message": "Загрузить изображения и видео с этой страницы через Mac Download Manager"
+"message": "Загрузить изображения и видео с этой страницы через Download Manager"
 },
 "s0": {
 "message": "Загрузки"
@@ -189,7 +189,7 @@
 "message": "Сохранено"
 },
 "s53": {
-"message": "Связь с Mac Download Manager есть · Щелчок по ссылке с Option — загрузка в Chrome"
+"message": "Связь с Download Manager есть · Щелчок по ссылке с Option — загрузка в Chrome"
 },
 "s54": {
 "message": "Снова показывать панель видео на этом сайте"
@@ -201,7 +201,7 @@
 "message": "Предлагается страницей"
 },
 "s57": {
-"message": "Отправлено во Mac Download Manager"
+"message": "Отправлено во Download Manager"
 },
 "s58": {
 "message": "Ссылка изменилась или отправка не удалась. Откройте панель заново."
@@ -213,7 +213,7 @@
 "message": "Отдельная загрузка"
 },
 "s61": {
-"message": "Воспроизводить не нужно. Страницу можно закрыть, когда Mac Download Manager получит загрузку."
+"message": "Воспроизводить не нужно. Страницу можно закрыть, когда Download Manager получит загрузку."
 },
 "s62": {
 "message": "Перезагрузите страницу видео и повторите."
@@ -231,7 +231,7 @@
 "message": "Лучшее качество"
 },
 "s67": {
-"message": "Отправить во Mac Download Manager"
+"message": "Отправить во Download Manager"
 },
 "s68": {
 "message": "Отправлено"
@@ -297,7 +297,7 @@
 "message": "Эта страница не поддерживается."
 },
 "s89": {
-"message": "Видео защищено от копирования. Mac Download Manager его не загружает."
+"message": "Видео защищено от копирования. Download Manager его не загружает."
 },
 "s90": {
 "message": "Истекло время проверки качества. Повторите позже."
@@ -321,7 +321,7 @@
 "message": "Длительность {}"
 },
 "s97": {
-"message": "Mac Download Manager: Загрузить это видео"
+"message": "Download Manager: Загрузить это видео"
 },
 "s98": {
 "message": "Загрузить это видео"
@@ -330,10 +330,10 @@
 "message": "Скрыть панель"
 },
 "s100": {
-"message": "Отправлено во Mac Download Manager"
+"message": "Отправлено во Download Manager"
 },
 "s101": {
-"message": "Не удалось отправить. Проверьте Mac Download Manager."
+"message": "Не удалось отправить. Проверьте Download Manager."
 },
 "s102": {
 "message": "Не удалось начать. Повторите попытку."
@@ -372,7 +372,7 @@
 "message": "Сейчас играет не основное видео страницы. Возможно, идёт реклама."
 },
 "s114": {
-"message": "Mac Download Manager не нашёл полного файла или списка качества."
+"message": "Download Manager не нашёл полного файла или списка качества."
 },
 "s115": {
 "message": "Проверить качество снова"
@@ -399,7 +399,7 @@
 "message": "Сохранено {}"
 },
 "s123": {
-"message": "Не хватает с {} до {}. Mac Download Manager автоматически вернётся к этой части."
+"message": "Не хватает с {} до {}. Download Manager автоматически вернётся к этой части."
 },
 "s124": {
 "message": "Идёт получение видео. Не закрывайте и не перезагружайте страницу."
@@ -441,7 +441,7 @@
 "message": "Никогда на этом сайте"
 },
 "s137": {
-"message": "Загрузить выбранные ссылки через Mac Download Manager ({})"
+"message": "Загрузить выбранные ссылки через Download Manager ({})"
 },
 "s138": {
 "message": "Видео защищено от копирования. Остановлено, ничего не сохранено."
@@ -459,22 +459,22 @@
 "message": "Не удалось сохранить. Повторите попытку."
 },
 "s143": {
-"message": "Отправка во Mac Download Manager"
+"message": "Отправка во Download Manager"
 },
 "s144": {
-"message": "Отправлено. Подтвердите загрузку во Mac Download Manager."
+"message": "Отправлено. Подтвердите загрузку во Download Manager."
 },
 "s145": {
 "message": "Не удалось получить по частям. Повтор одной частью."
 },
 "s146": {
-"message": "Приложение Mac Download Manager не найдено. Установите его заново."
+"message": "Приложение Download Manager не найдено. Установите его заново."
 },
 "s147": {
-"message": "Нет связи с Mac Download Manager. Откройте приложение Mac Download Manager один раз."
+"message": "Нет связи с Download Manager. Откройте приложение Download Manager один раз."
 },
 "s148": {
-"message": "Нет связи с Mac Download Manager. Откройте приложение Mac Download Manager один раз."
+"message": "Нет связи с Download Manager. Откройте приложение Download Manager один раз."
 },
 "s149": {
 "message": "Быстро, по частям"
@@ -486,7 +486,7 @@
 "message": "Нажмите, чтобы изменить"
 },
 "s152": {
-"message": "Получение через маленькие плееры внизу слева. По окончании подтвердите во Mac Download Manager."
+"message": "Получение через маленькие плееры внизу слева. По окончании подтвердите во Download Manager."
 },
 "s153": {
 "message": "YouTube требует входа, поэтому отдельная загрузка недоступна. Используйте «Сохранять при просмотре» выше."
@@ -507,10 +507,10 @@
 "message": "ожидание конца рекламы"
 },
 "s159": {
-"message": "Связь с Mac Download Manager потеряна. Проверьте список загрузок и повторите."
+"message": "Связь с Download Manager потеряна. Проверьте список загрузок и повторите."
 },
 "s160": {
-"message": "Передача завершена. Результат смотрите во Mac Download Manager."
+"message": "Передача завершена. Результат смотрите во Download Manager."
 },
 "s161": {
 "message": "Копировать"

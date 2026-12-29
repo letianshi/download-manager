@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "__MSG_name__",
-  "version": "0.25.4",
+  "version": "0.25.5",
   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxtSiX3JM78KpcZ3GLZr87f9modYaRIO8MaKslRfH0nMAAt7H9ySJywS3U4JwikGZHJnRtfchSz3giKjb1Oc3qSuhLrFBbUfdkYcSAH1/q+7CgWjKSBLCZQigrKWchP/Jyck91WJlFOenEeXwXV9YRtgO5QsFM71lWJYHllf3XhQVlJFAc4hhwL+aOy0omcw0g6B0bSvWJZYNf86G/ic+1h0BM+q8AHfjuGfKNOUS7YWZpii54TRx3iFFiqOpVok00+NOwue0hwVY2p/dtS0O4d4jpGQlSS8wdpCLECB2n/zm4pcraTKtwS/RI+1tNJYC9fd5D/7TMuIAOQ9EdJLb0wIDAQAB",
   "permissions": [
     "contextMenus",

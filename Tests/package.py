@@ -2,7 +2,7 @@
 """安装包：全新个人目录、禁止读取 Homebrew，启动应用后登记桥接、放好扩展、下载文件和 HLS 视频；已用 register.sh 登记的旧应用不受影响。"""
 import base64,hashlib,http.server,json,os,plistlib,re,shutil,struct,subprocess,sys,tempfile,threading,time,urllib.parse,uuid
 from pathlib import Path
-G=Path(__file__).resolve().parents[1];A=Path(os.environ.get('FLUX_TEST_APP') or G/'MacDownloadManager.app').resolve()/'Contents';E=A/'Resources/Extension';ID='knpplbgcnagfcnhepjaefcgjaeicjcai'
+G=Path(__file__).resolve().parents[1];A=Path(os.environ.get('FLUX_TEST_APP') or G/'DownloadManager.app').resolve()/'Contents';E=A/'Resources/Extension';ID='knpplbgcnagfcnhepjaefcgjaeicjcai'
 FF=os.environ.get('FLUX_TEST_FFMPEG') or shutil.which('ffmpeg') or sys.exit('测试需要带 libx264 的 ffmpeg：brew install ffmpeg')
 files=lambda d:{str(p.relative_to(d)):p.read_bytes() for p in d.rglob('*') if p.is_file() and p.name!='.DS_Store'}
 m=json.loads((E/'manifest.json').read_text());got=files(E);assert got==files(G/'Chrome')
@@ -11,7 +11,7 @@ assert (G/'TERMS.md').read_bytes()==(A/'Resources/TERMS.md').read_bytes()
 assert ''.join(chr(97+int(c,16)) for c in hashlib.sha256(base64.b64decode(m['key'])).hexdigest()[:32])==ID
 S='(version 1)(allow default)(deny file-read* (subpath "/opt/homebrew") (subpath "/usr/local"))'
 def start(h):
-    return subprocess.Popen(['/usr/bin/sandbox-exec','-p',S,str(A/'MacOS/MacDownloadMgr')],env=dict(HOME=str(h),CFFIXED_USER_HOME=str(h),PATH='/usr/bin:/bin'),stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+    return subprocess.Popen(['/usr/bin/sandbox-exec','-p',S,str(A/'MacOS/DownloadManager')],env=dict(HOME=str(h),CFFIXED_USER_HOME=str(h),PATH='/usr/bin:/bin'),stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
 def until(f,why,n=100):
     for _ in range(n):
         time.sleep(.3)
@@ -24,10 +24,10 @@ with tempfile.TemporaryDirectory(prefix='flux-package-') as t:
     for x in(w,out):x.mkdir(parents=True)
     # 同意协议之前什么都不登记；同意后才继续
     day=re.search(r'legalVersion="([\d-]+)"',(G/'Source/legal.swift').read_text())[1]
-    p=start(h);time.sleep(4);assert p.poll() is None and not J.exists() and not (R/'Mac Download Manager Extension').exists();p.terminate();p.wait(5)
+    p=start(h);time.sleep(4);assert p.poll() is None and not J.exists() and not (R/'Download Manager Extension').exists();p.terminate();p.wait(5)
     R.mkdir(parents=True,exist_ok=True);(R/'state.plist').write_bytes(plistlib.dumps(dict(agreedTerms=day)))
     p=start(h)
-    try:until(lambda:J.exists() and (R/'Mac Download Manager Extension').is_dir() and files(R/'Mac Download Manager Extension')==got and (R/'state.plist').exists() and b'extensionOffered' in (R/'state.plist').read_bytes(),'首次启动没有准备好')
+    try:until(lambda:J.exists() and (R/'Download Manager Extension').is_dir() and files(R/'Download Manager Extension')==got and (R/'state.plist').exists() and b'extensionOffered' in (R/'state.plist').read_bytes(),'首次启动没有准备好')
     finally:p.terminate();p.wait(5)
     j=json.loads(J.read_text());host=j['path'];assert Path(host)==A/'Resources/bridge-host' and j['allowed_origins']==[f'chrome-extension://{ID}/']
     if (R/'items.json').exists():(R/'items.json').unlink()
@@ -35,7 +35,9 @@ with tempfile.TemporaryDirectory(prefix='flux-package-') as t:
     assert r['status']=='pending' and r['ids']==[] and r['latest']==m['version'] and json.loads((R/'chrome-connected.json').read_text())['version']==m['version']
     (R/'chrome-connected.json').unlink();ask(h,host,origin='a'*32,pending=True,**me);assert not (R/'chrome-connected.json').exists();assert ask(h,host,ping=True)['status']=='ready'
     # 下载；同时把扩展文件夹弄坏，启动时应恢复
-    X=R/'Mac Download Manager Extension';(X/'video.js').unlink();(X/'extra.js').write_text('x')
+    # 改名前（0.25.4 及以前）装的扩展在旧文件夹里，Chrome 仍从那里加载：没有就不建，有就一起更新
+    Y=R/'Mac Download Manager Extension';assert not Y.exists();Y.mkdir();(Y/'manifest.json').write_text('{}')
+    X=R/'Download Manager Extension';(X/'video.js').unlink();(X/'extra.js').write_text('x')
     body=os.urandom(24<<20);(w/'big.bin').write_bytes(body);ranges=[]
     subprocess.run([FF,'-v','error','-f','lavfi','-i','testsrc2=size=640x360:rate=25:duration=8','-f','lavfi','-i','sine=duration=8','-c:v','libx264','-g','50','-c:a','aac','-hls_time','2','-hls_list_size','0',str(w/'v.m3u8')],check=True)
     class H(http.server.BaseHTTPRequestHandler):
@@ -63,7 +65,7 @@ with tempfile.TemporaryDirectory(prefix='flux-package-') as t:
         except ValueError:return False
         return all(x[i].get('file') for i in ids)
     p=start(h)
-    try:until(done,lambda:x,130);assert files(X)==got and not (R/'Extension.next').exists()
+    try:until(done,lambda:x,130);assert files(X)==got==files(Y) and not (R/'Extension.next').exists()
     except AssertionError:print([(v['name'],v['state']) for v in x.values()]);raise
     finally:p.terminate();p.wait(5)
     f=lambda i:Path(urllib.parse.unquote(urllib.parse.urlsplit(x[i]['file']).path))
@@ -76,7 +78,7 @@ with tempfile.TemporaryDirectory(prefix='flux-package-') as t:
     old.rmdir();p=start(h)
     try:until(lambda:json.loads(J.read_text())['path']==host,'旧应用不在时应接管')
     finally:p.terminate();p.wait(5)
-X=G/'MacDownloadManager.app/Contents'
+X=G/'DownloadManager.app/Contents'
 assert b'FLUX_BLOCK' in (X/'MacOS/aria2c').read_bytes(),'aria2 没有应用 aria2.patch'
 r=subprocess.run(['codesign','-d','--entitlements','-','--xml',X/'PlugIns/Share.appex'],capture_output=True);assert b'app-sandbox' in r.stdout,'共享扩展缺少沙盒'
 assert json.loads((X/'Info.plist').exists() and subprocess.run(['plutil','-convert','json','-o','-',X/'Info.plist'],capture_output=True).stdout)['NSServices'][0]['NSMessage']=='downloadWithFlux'

@@ -3,31 +3,31 @@
 "message": "en"
 },
 "name": {
-"message": "Mac Download Manager · Downloads and Video"
+"message": "Download Manager · Downloads and Video"
 },
 "description": {
-"message": "Takes over common file downloads, finds videos on the current page and sends them to the Mac Download Manager app on your Mac."
+"message": "Takes over common file downloads, finds videos on the current page and sends them to the Download Manager app on your Mac."
 },
 "force": {
-"message": "Send the next download to Mac Download Manager (15 seconds)"
+"message": "Send the next download to Download Manager (15 seconds)"
 },
 "bypass": {
 "message": "Let Chrome handle the next download (15 seconds)"
 },
 "menuLink": {
-"message": "Download with Mac Download Manager"
+"message": "Download with Download Manager"
 },
 "menuSingle": {
-"message": "Download with Mac Download Manager in one request (one-time links)"
+"message": "Download with Download Manager in one request (one-time links)"
 },
 "menuSelected": {
-"message": "Download selected links with Mac Download Manager"
+"message": "Download selected links with Download Manager"
 },
 "menuAll": {
-"message": "Download all links with Mac Download Manager"
+"message": "Download all links with Download Manager"
 },
 "menuMedia": {
-"message": "Download images and videos on this page with Mac Download Manager"
+"message": "Download images and videos on this page with Download Manager"
 },
 "s0": {
 "message": "Downloads"
@@ -189,7 +189,7 @@
 "message": "Saved"
 },
 "s53": {
-"message": "Connected to Mac Download Manager · Option-click a link to download with Chrome"
+"message": "Connected to Download Manager · Option-click a link to download with Chrome"
 },
 "s54": {
 "message": "Show the video panel on this site again"
@@ -201,7 +201,7 @@
 "message": "Offered by the page"
 },
 "s57": {
-"message": "Sent to Mac Download Manager"
+"message": "Sent to Download Manager"
 },
 "s58": {
 "message": "The link changed or sending failed. Open this panel again."
@@ -213,7 +213,7 @@
 "message": "Separate download"
 },
 "s61": {
-"message": "No need to play. You can close the page once Mac Download Manager has the download."
+"message": "No need to play. You can close the page once Download Manager has the download."
 },
 "s62": {
 "message": "Reload the video page and try again."
@@ -231,7 +231,7 @@
 "message": "Best quality"
 },
 "s67": {
-"message": "Send to Mac Download Manager"
+"message": "Send to Download Manager"
 },
 "s68": {
 "message": "Sent"
@@ -297,7 +297,7 @@
 "message": "This page is not supported."
 },
 "s89": {
-"message": "This video is copy-protected. Mac Download Manager does not download it."
+"message": "This video is copy-protected. Download Manager does not download it."
 },
 "s90": {
 "message": "Checking qualities timed out. Try again later."
@@ -321,7 +321,7 @@
 "message": "Length {}"
 },
 "s97": {
-"message": "Mac Download Manager: Download this video"
+"message": "Download Manager: Download this video"
 },
 "s98": {
 "message": "Download this video"
@@ -330,10 +330,10 @@
 "message": "Hide panel"
 },
 "s100": {
-"message": "Sent to Mac Download Manager"
+"message": "Sent to Download Manager"
 },
 "s101": {
-"message": "Sending failed. Check Mac Download Manager."
+"message": "Sending failed. Check Download Manager."
 },
 "s102": {
 "message": "Could not start. Try again."
@@ -372,7 +372,7 @@
 "message": "The main video on this page is not the one playing. An ad may be playing."
 },
 "s114": {
-"message": "Mac Download Manager found no complete file or quality list."
+"message": "Download Manager found no complete file or quality list."
 },
 "s115": {
 "message": "Check qualities again"
@@ -399,7 +399,7 @@
 "message": "Saved {}"
 },
 "s123": {
-"message": "Missing {} to {}. Mac Download Manager will go back for this part automatically."
+"message": "Missing {} to {}. Download Manager will go back for this part automatically."
 },
 "s124": {
 "message": "Fetching the video. Do not close or reload the page."
@@ -441,7 +441,7 @@
 "message": "Never show on this site"
 },
 "s137": {
-"message": "Download selected links with Mac Download Manager ({})"
+"message": "Download selected links with Download Manager ({})"
 },
 "s138": {
 "message": "The video is copy-protected. Stopped, nothing saved."
@@ -459,22 +459,22 @@
 "message": "Saving failed. Try again."
 },
 "s143": {
-"message": "Sending to Mac Download Manager"
+"message": "Sending to Download Manager"
 },
 "s144": {
-"message": "Sent. Confirm the download in Mac Download Manager."
+"message": "Sent. Confirm the download in Download Manager."
 },
 "s145": {
 "message": "Fetching in parts failed. Retrying in one piece."
 },
 "s146": {
-"message": "The Mac Download Manager app was not found. Reinstall it."
+"message": "The Download Manager app was not found. Reinstall it."
 },
 "s147": {
-"message": "Not connected to Mac Download Manager. Open the Mac Download Manager app once."
+"message": "Not connected to Download Manager. Open the Download Manager app once."
 },
 "s148": {
-"message": "Not connected to Mac Download Manager. Open the Mac Download Manager app once."
+"message": "Not connected to Download Manager. Open the Download Manager app once."
 },
 "s149": {
 "message": "Fast, in parts"
@@ -486,7 +486,7 @@
 "message": "Click to change"
 },
 "s152": {
-"message": "Fetches in small players at the bottom left. Confirm in Mac Download Manager when done."
+"message": "Fetches in small players at the bottom left. Confirm in Download Manager when done."
 },
 "s153": {
 "message": "YouTube asks for sign-in, so separate download is unavailable. Use “Save while playing” above."
@@ -507,10 +507,10 @@
 "message": "waiting for the ad to end"
 },
 "s159": {
-"message": "The connection to Mac Download Manager was lost. Check the download list and try again."
+"message": "The connection to Download Manager was lost. Check the download list and try again."
 },
 "s160": {
-"message": "Transfer finished. See the result in Mac Download Manager."
+"message": "Transfer finished. See the result in Download Manager."
 },
 "s161": {
 "message": "Copy"

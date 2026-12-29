@@ -1,8 +1,8 @@
-# Ketentuan Penggunaan · Mac Download Manager
+# Ketentuan Penggunaan · Download Manager
 
 <!--nav-->
 
-[Kebijakan Privasi](PRIVACY.id.md) · [Mac Download Manager](../i18n/README.id.md)
+[Kebijakan Privasi](PRIVACY.id.md) · [Download Manager](../i18n/README.id.md)
 
 <sub>[English](../../TERMS.md) · [简体中文](TERMS.zh-Hans.md) · [繁體中文](TERMS.zh-Hant.md) · [Español](TERMS.es.md) · [Français](TERMS.fr.md) · [Deutsch](TERMS.de.md) · [Italiano](TERMS.it.md) · [Português](TERMS.pt.md) · [Nederlands](TERMS.nl.md) · [Svenska](TERMS.sv.md) · [Polski](TERMS.pl.md) · [Čeština](TERMS.cs.md) · [Magyar](TERMS.hu.md) · [Română](TERMS.ro.md) · [Ελληνικά](TERMS.el.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [Türkçe](TERMS.tr.md) · [العربية](TERMS.ar.md) · [فارسی](TERMS.fa.md) · [עברית](TERMS.he.md) · [اردو](TERMS.ur.md) · [हिन्दी](TERMS.hi.md) · [বাংলা](TERMS.bn.md) · [தமிழ்](TERMS.ta.md) · [ไทย](TERMS.th.md) · [Tiếng Việt](TERMS.vi.md) · **Bahasa Indonesia** · [Bahasa Melayu](TERMS.ms.md) · [Filipino](TERMS.fil.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md)</sub>
 
@@ -21,7 +21,7 @@ Ringkasan ini hanya panduan. Yang berlaku adalah ketentuan lengkap di bawah.
 
 ## 1. Tentang ketentuan ini
 
-Ketentuan ini adalah perjanjian antara Anda dan pembuat Mac Download Manager (“pembuat”). Ketentuan ini mencakup aplikasi dan ekstensi perambannya (bersama-sama, “aplikasi”). Anda menerimanya dengan mencentang kotak dan melanjutkan. Jika tidak setuju, jangan gunakan aplikasi dan hapuslah. **Bagian yang dicetak tebal membatasi hal yang boleh Anda lakukan atau tanggung jawab pembuat, jadi bacalah dengan saksama.**
+Ketentuan ini adalah perjanjian antara Anda dan pembuat Download Manager (“pembuat”). Ketentuan ini mencakup aplikasi dan ekstensi perambannya (bersama-sama, “aplikasi”). Anda menerimanya dengan mencentang kotak dan melanjutkan. Jika tidak setuju, jangan gunakan aplikasi dan hapuslah. **Bagian yang dicetak tebal membatasi hal yang boleh Anda lakukan atau tanggung jawab pembuat, jadi bacalah dengan saksama.**
 
 - “Konten” adalah semua yang Anda unduh, rekam, konversi, atau unggah dengan aplikasi, misalnya file, video, suara, gambar, dan teks.
 - “Situs” adalah setiap situs web, server, layanan daring, atau komputer lain yang dihubungi aplikasi karena sesuatu yang Anda lakukan atau atur.

@@ -3,8 +3,8 @@
 3. 设置页面和文件过滤器	3. Ustaw filtry stron i plików
 4. 选择要下载的文件	4. Wybierz pliki do pobrania
 Chrome 自动接管的扩展名（空格分隔）	Typy plików przejmowane z Chrome (rozdzielone spacjami)
-Mac Download Manager	Mac Download Manager
-Mac Download Manager 是一款适用于 macOS 的下载管理器，支持多连接下载、断点续传、视频合并和站点抓取。	Mac Download Manager to menedżer pobierania dla macOS: wiele połączeń, wznawianie, łączenie wideo i pobieranie witryn.
+Download Manager	Download Manager
+Download Manager 是一款适用于 macOS 的下载管理器，支持多连接下载、断点续传、视频合并和站点抓取。	Download Manager to menedżer pobierania dla macOS: wiele połączeń, wznawianie, łączenie wideo i pobieranie witryn.
 FTP 使用被动模式（PASV）	Używaj trybu pasywnego (PASV) dla FTP
 http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
 上一步	Wstecz
@@ -27,7 +27,7 @@ http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
 仅检查起始页同源的公开链接，遵守 robots.txt。项目设置会保存在本机。	Sprawdza tylko publiczne odnośniki z witryny strony początkowej i przestrzega robots.txt. Ustawienia projektu są zapisywane na tym Macu.
 从文本导入链接…	Importuj odnośniki z tekstu…
 从队列移除	Usuń z kolejki
-以下站点通过浏览器登录会话接入 Mac Download Manager	Witryny korzystające z logowania w przeglądarce
+以下站点通过浏览器登录会话接入 Download Manager	Witryny korzystające z logowania w przeglądarce
 任务	Zadania
 优先下载	Pobierz najpierw
 优先使用各分类记住的目录	Preferuj folder zapamiętany dla kategorii
@@ -37,7 +37,7 @@ http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
 使用系统代理设置	Użyj systemowych ustawień proxy
 使用说明	Instrukcja
 例如 example.org example.net	Na przykład: example.org example.net
-例如 example.org 包括其子域名。请先在 Chrome 登录。Mac Download Manager 只接收文件内容，不保存浏览器的登录凭据。	Na przykład example.org obejmuje subdomeny. Najpierw zaloguj się w Chrome. Mac Download Manager odbiera tylko zawartość pliku i nie zapisuje danych logowania przeglądarki.
+例如 example.org 包括其子域名。请先在 Chrome 登录。Download Manager 只接收文件内容，不保存浏览器的登录凭据。	Na przykład example.org obejmuje subdomeny. Najpierw zaloguj się w Chrome. Download Manager odbiera tylko zawartość pliku i nie zapisuje danych logowania przeglądarki.
 保存到	Zapisz w
 保存项目…	Zapisz projekt…
 保留站点目录结构	Zachowaj strukturę folderów witryny
@@ -48,7 +48,7 @@ http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
 全选	Zaznacz wszystko
 全部停止	Zatrzymaj wszystko
 共 %lld 个文件	Pliki: %lld
-关于 Mac Download Manager	O programie Mac Download Manager
+关于 Download Manager	O programie Download Manager
 关闭	Zamknij
 分段视频没有固定大小，总大小按已下载的分段估算	Filmy w segmentach nie mają stałego rozmiaru. Całość jest szacowana na podstawie pobranych segmentów.
 分段进度    %lld 个分片    最多 %lld 个连接	Segmenty: %lld    Maks. połączeń: %lld
@@ -201,7 +201,7 @@ http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
 主下载队列	Główna kolejka
 约 {}	Około {}
 未知	Nieznany
-请先把 Mac Download Manager 移到「应用程序」文件夹	Najpierw przenieś Mac Download Manager do folderu Aplikacje
+请先把 Download Manager 移到「应用程序」文件夹	Najpierw przenieś Download Manager do folderu Aplikacje
 从那里打开后，才能连接浏览器扩展。	Otwórz go stamtąd, aby rozszerzenie przeglądarki mogło się połączyć.
 需要登录，请在 Chrome 中继续	Wymagane logowanie. Kontynuuj w Chrome.
 无权访问，请检查登录状态	Odmowa dostępu. Sprawdź, czy jesteś zalogowany.
@@ -210,7 +210,7 @@ http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
 传输中断，已保留分段，请重试	Transfer przerwany. Pobrane części są zachowane. Spróbuj ponownie.
 分段不完整	Niekompletne segmenty
 浏览器文件大小不匹配	Rozmiar pliku różni się od podanego przez przeglądarkę
-Mac Download Manager 项目.json	Projekt Mac Download Manager.json
+Download Manager 项目.json	Projekt Download Manager.json
 站点抓取器	Przechwytywanie witryn
 正在保存静态页面和资源…	Zapisywanie stron i zasobów…
 正在分析页面…	Analizowanie stron…
@@ -239,14 +239,14 @@ Mac Download Manager 项目.json	Projekt Mac Download Manager.json
 网络错误	Błąd sieci
 会话中断，已保存断点	Sesja przerwana. Postęp zapisano.
 请在原网页重新发起此下载	Rozpocznij to pobieranie ponownie z oryginalnej strony
-登录已失效，请在 Chrome 重新登录后从 Mac Download Manager 扩展继续	Logowanie wygasło. Zaloguj się ponownie w Chrome i kontynuuj z rozszerzenia Mac Download Manager.
+登录已失效，请在 Chrome 重新登录后从 Download Manager 扩展继续	Logowanie wygasło. Zaloguj się ponownie w Chrome i kontynuuj z rozszerzenia Download Manager.
 无法读取会话文件，请登录后重新点击下载	Nie udało się odczytać pliku. Zaloguj się i kliknij pobieranie ponownie.
 是（验证文件版本）	Tak (wersja pliku zweryfikowana)
 是（FTP REST）	Tak (FTP REST)
 是	Tak
 否	Nie
 会话文件长度不一致	Długość pliku się nie zgadza
-视频页对 Mac Download Manager 返回跳转，请在网页播放后从浮窗选择画质	Strona wideo przekierowała Mac Download Manager. Odtwórz film na stronie, a potem wybierz jakość w panelu wideo.
+视频页对 Download Manager 返回跳转，请在网页播放后从浮窗选择画质	Strona wideo przekierowała Download Manager. Odtwórz film na stronie, a potem wybierz jakość w panelu wideo.
 视频地址已失效或被站点拒绝，请回到网页重新点击下载	Odnośnik do filmu wygasł lub witryna go odrzuciła. Wróć na stronę i kliknij pobieranie ponownie.
 站点限流，请稍后继续	Witryna ogranicza żądania. Wznów później.
 视频合并失败，请检查链接、访问权限或媒体格式	Nie udało się połączyć wideo. Sprawdź odnośnik, dostęp lub format.
@@ -259,7 +259,7 @@ FTP 文件长度不一致，已保留已下载部分	Długość pliku FTP się n
 合并长度错误	Połączony plik ma niewłaściwą długość
 无法写入下载安全标记	Nie udało się zapisać znacznika bezpieczeństwa pobierania
 编辑分类	Edytuj kategorię
-Mac Download Manager 下载列表.txt	Odnośniki Mac Download Manager.txt
+Download Manager 下载列表.txt	Odnośniki Download Manager.txt
 批量下载	Pobieranie zbiorcze
 请输入有效的 HTTPS 域名或 ftp:// 地址，账号密码不能含控制字符	Podaj prawidłową domenę HTTPS lub adres ftp://. Nazwa użytkownika i hasło nie mogą zawierać znaków sterujących.
 钥匙串保存失败，站点设置未更改	Nie udało się zapisać w pęku kluczy. Ustawienia witryny bez zmian.
@@ -279,7 +279,7 @@ Mac Download Manager 下载列表.txt	Odnośniki Mac Download Manager.txt
 队列“{}”已完成	Kolejka „{}” ukończona
 60 秒后将{}。	Za 60 sekund: {}.
 立即执行	Wykonaj teraz
-退出 Mac Download Manager	Zakończ Mac Download Manager
+退出 Download Manager	Zakończ Download Manager
 关闭计算机	Wyłącz komputer
 添加 URL	Dodaj URL
 文件属性	Właściwości pliku
@@ -301,8 +301,8 @@ Mac Download Manager 下载列表.txt	Odnośniki Mac Download Manager.txt
 全部下载	Wszystkie pobrania
 队列	Kolejki
 抓取项目	Witryny
-打开 Mac Download Manager	Otwórz Mac Download Manager
-欢迎使用 Mac Download Manager	Witamy we Mac Download Manager
+打开 Download Manager	Otwórz Download Manager
+欢迎使用 Download Manager	Witamy we Download Manager
 用户协议	Warunki użytkowania
 隐私政策	Polityka prywatności
 第三方许可	Licencje innych firm
@@ -310,13 +310,13 @@ Mac Download Manager 下载列表.txt	Odnośniki Mac Download Manager.txt
 版本 %@	Wersja %@
 连接浏览器	Połącz przeglądarkę
 连接浏览器…	Połącz przeglądarkę…
-装上扩展后，在 Chrome 里点下载会交给 Mac Download Manager，网页视频上会出现下载按钮。只需要设置一次。	Dzięki rozszerzeniu pobrania klikane w Chrome trafiają do Mac Download Manager, a na filmach pojawia się przycisk pobierania. Konfigurujesz to tylko raz.
+装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。只需要设置一次。	Dzięki rozszerzeniu pobrania klikane w Chrome trafiają do Download Manager, a na filmach pojawia się przycisk pobierania. Konfigurujesz to tylko raz.
 打开 Chrome，把地址 chrome://extensions 粘贴到地址栏并按回车。	Otwórz Chrome, wklej chrome://extensions w pasku adresu i naciśnij Return.
 复制地址	Kopiuj adres
 打开 Chrome	Otwórz Chrome
 没有找到 Chrome，请先安装。	Nie znaleziono Chrome. Najpierw go zainstaluj.
 打开页面右上角的“开发者模式”，之后请保持打开。	Włącz „Tryb dewelopera” w prawym górnym rogu strony i pozostaw go włączonym.
-把访达里的 Mac Download Manager Extension 文件夹拖到这个页面上。	Przeciągnij folder Mac Download Manager Extension z Findera na tę stronę.
+把访达里的 Download Manager Extension 文件夹拖到这个页面上。	Przeciągnij folder Download Manager Extension z Findera na tę stronę.
 在访达中显示文件夹	Pokaż folder w Finderze
 已连接，扩展版本 {}	Połączono, wersja rozszerzenia {}
 以前连接过，现在没有收到扩展的消息。请打开 Chrome，确认“开发者模式”仍开着，再等一分钟。	Rozszerzenie łączyło się wcześniej, ale teraz nie odpowiada. Otwórz Chrome, sprawdź, czy tryb dewelopera jest włączony, i odczekaj minutę.
@@ -342,21 +342,21 @@ KB 的普通视频	KB
 当前页面的视频	Filmy na tej stronie
 请检查格式名称	Sprawdź nazwy formatów
 已保存	Zapisano
-本机桥接正常 · 按 Option 点击可绕过接管	Połączono z Mac Download Manager · Kliknij odnośnik z klawiszem Option, aby pobrać w Chrome
+本机桥接正常 · 按 Option 点击可绕过接管	Połączono z Download Manager · Kliknij odnośnik z klawiszem Option, aby pobrać w Chrome
 在此网站恢复视频面板	Pokazuj znów panel wideo w tej witrynie
 已恢复，刷新页面后生效	Przywrócono. Odśwież stronę, aby zobaczyć.
 网页提供下载	Oferowane przez stronę
-已发送至 Mac Download Manager	Wysłano do Mac Download Manager
+已发送至 Download Manager	Wysłano do Download Manager
 链接已变化或发送失败，请重新打开面板	Odnośnik się zmienił lub wysyłanie nie powiodło się. Otwórz panel ponownie.
 媒体受保护，无法独立下载。	Ta treść jest chroniona i nie można jej pobrać.
 独立下载	Osobne pobieranie
-无需播放。请在 Mac Download Manager 接收任务后关闭网页。	Nie trzeba odtwarzać. Stronę można zamknąć, gdy Mac Download Manager otrzyma pobieranie.
+无需播放。请在 Download Manager 接收任务后关闭网页。	Nie trzeba odtwarzać. Stronę można zamknąć, gdy Download Manager otrzyma pobieranie.
 请刷新视频页后重试。	Odśwież stronę filmu i spróbuj ponownie.
 查询独立下载画质	Znajdź dostępne jakości
 正在查询…	Sprawdzanie…
 {} 点击重试	{} Kliknij, aby ponowić.
 自动选择最高画质	Najlepsza jakość
-发送至 Mac Download Manager	Wyślij do Mac Download Manager
+发送至 Download Manager	Wyślij do Download Manager
 已发送	Wysłano
 发送失败，请重试	Wysyłanie nie powiodło się. Spróbuj ponownie.
 请刷新页面并播放视频，再打开此面板。	Odśwież stronę, odtwórz film i otwórz panel ponownie.
@@ -374,12 +374,12 @@ KB 的普通视频	KB
 正在验证文件版本…	Sprawdzanie wersji pliku…
 请重新打开面板再试	Otwórz panel ponownie i spróbuj jeszcze raz
 清晰度未知	Nieznana jakość
-站点要求登录或验证，Mac Download Manager 未获取可下载的画质。	Witryna wymaga logowania lub weryfikacji. Nie znaleziono jakości do pobrania.
+站点要求登录或验证，Download Manager 未获取可下载的画质。	Witryna wymaga logowania lub weryfikacji. Nie znaleziono jakości do pobrania.
 视频页面发生跳转，链接可能失效或需要登录。	Strona filmu została przekierowana. Odnośnik mógł wygasnąć lub wymaga logowania.
 站点拒绝访问视频。	Witryna odmówiła dostępu do filmu.
 请求过于频繁，请稍后重试。	Zbyt wiele żądań. Spróbuj później.
 下载引擎没有适配这个网页。	Ta strona nie jest obsługiwana.
-此视频受版权保护，Mac Download Manager 不会下载。	Ten film jest chroniony przed kopiowaniem. Mac Download Manager go nie pobiera.
+此视频受版权保护，Download Manager 不会下载。	Ten film jest chroniony przed kopiowaniem. Download Manager go nie pobiera.
 画质查询超时，请稍后重试。	Przekroczono czas sprawdzania jakości. Spróbuj później.
 未找到可合并的音视频格式。	Nie znaleziono formatów audio i wideo, które można połączyć.
 未获取完整视频画质，请检查链接及站点访问权限。	Nie udało się pobrać listy jakości. Sprawdź odnośnik i dostęp do witryny.
@@ -389,11 +389,11 @@ KB 的普通视频	KB
 {} 流	Strumień {}
 仅画面，刷新网页可取完整视频	Tylko obraz. Odśwież stronę, aby uzyskać pełny film.
 时长 {}	Długość {}
-Mac Download Manager：下载此视频	Mac Download Manager: Pobierz ten film
+Download Manager：下载此视频	Download Manager: Pobierz ten film
 下载此视频	Pobierz ten film
 隐藏面板	Ukryj panel
-已发送到 Mac Download Manager	Wysłano do Mac Download Manager
-发送失败，请检查 Mac Download Manager	Wysyłanie nie powiodło się. Sprawdź Mac Download Manager.
+已发送到 Download Manager	Wysłano do Download Manager
+发送失败，请检查 Download Manager	Wysyłanie nie powiodło się. Sprawdź Download Manager.
 无法启动，请重试	Nie udało się uruchomić. Spróbuj ponownie.
 边播边存	Zapisuj podczas odtwarzania
 静音快进，存完自动停	Odtwarza szybko i bez dźwięku, kończy po zapisaniu
@@ -406,7 +406,7 @@ Mac Download Manager：下载此视频	Mac Download Manager: Pobierz ten film
 可能只有画面或声音	Może zawierać tylko obraz lub dźwięk
 正在向网站查询清晰度…	Pytanie witryny o jakości…
 网页上的主视频和正在播放的不是同一段，可能在播广告。	Odtwarzany film nie jest głównym filmem strony. Może to być reklama.
-Mac Download Manager 检测不到完整文件或可用画质清单。	Mac Download Manager nie znalazł pełnego pliku ani listy jakości.
+Download Manager 检测不到完整文件或可用画质清单。	Download Manager nie znalazł pełnego pliku ani listy jakości.
 重新查询画质	Sprawdź jakości ponownie
 当前格式或大小设置已过滤所有来源。	Ustawienia formatu lub rozmiaru ukrywają wszystkie źródła.
 没有检测到可下载的视频地址。请先播放视频，或刷新页面后重试。	Nie znaleziono filmu do pobrania. Najpierw odtwórz film albo odśwież stronę i spróbuj ponownie.
@@ -415,7 +415,7 @@ Mac Download Manager 检测不到完整文件或可用画质清单。	Mac Downlo
 不含 Cookie 和链接	Bez plików cookie i odnośników
 复制失败	Kopiowanie nie powiodło się
 已保存 {}	Zapisano {}
-还缺 {} 到 {}，稍后会自动回到这一段补上。	Brakuje od {} do {}. Mac Download Manager automatycznie wróci do tej części.
+还缺 {} 到 {}，稍后会自动回到这一段补上。	Brakuje od {} do {}. Download Manager automatycznie wróci do tej części.
 正在快进取数据，请不要关闭或刷新页面。	Pobieranie filmu. Nie zamykaj ani nie odświeżaj strony.
 停止保存	Zatrzymaj zapisywanie
 不保留已保存的部分	Odrzuca zapisaną część
@@ -429,22 +429,22 @@ Mac Download Manager 检测不到完整文件或可用画质清单。	Mac Downlo
 隐藏此面板	Ukryj ten panel
 仅本页	Tylko ta strona
 在此网站不再显示	Nigdy w tej witrynie
-用 Mac Download Manager 下载所选的 {} 个链接	Pobierz zaznaczone odnośniki w Mac Download Manager ({})
+用 Download Manager 下载所选的 {} 个链接	Pobierz zaznaczone odnośniki w Download Manager ({})
 视频受版权保护，已停止且未保存	Film jest chroniony przed kopiowaniem. Zatrzymano, nic nie zapisano.
 视频超过 2 GB，已停止	Film ma ponad 2 GB. Zatrzymano.
 页面已切换到别的视频，已停止	Strona przełączyła się na inny film. Zatrzymano.
 已停止	Zatrzymano
 保存失败，请重试	Zapisywanie nie powiodło się. Spróbuj ponownie.
-正在发送到 Mac Download Manager	Wysyłanie do Mac Download Manager
-已发送，请在 Mac Download Manager 确认保存	Wysłano. Potwierdź pobieranie w Mac Download Manager.
-@name	Mac Download Manager · Pobieranie i wideo
-@description	Przejmuje pobieranie popularnych plików, znajduje filmy na bieżącej stronie i wysyła je do aplikacji Mac Download Manager na Macu.
-@force	Wyślij następne pobieranie do Mac Download Manager (15 sekund)
+正在发送到 Download Manager	Wysyłanie do Download Manager
+已发送，请在 Download Manager 确认保存	Wysłano. Potwierdź pobieranie w Download Manager.
+@name	Download Manager · Pobieranie i wideo
+@description	Przejmuje pobieranie popularnych plików, znajduje filmy na bieżącej stronie i wysyła je do aplikacji Download Manager na Macu.
+@force	Wyślij następne pobieranie do Download Manager (15 sekund)
 @bypass	Zostaw następne pobieranie Chrome (15 sekund)
-@menuLink	Pobierz w Mac Download Manager
-@menuSingle	Pobierz w Mac Download Manager jednym żądaniem (odnośniki jednorazowe)
-@menuSelected	Pobierz zaznaczone odnośniki w Mac Download Manager
-@menuAll	Pobierz wszystkie odnośniki w Mac Download Manager
+@menuLink	Pobierz w Download Manager
+@menuSingle	Pobierz w Download Manager jednym żądaniem (odnośniki jednorazowe)
+@menuSelected	Pobierz zaznaczone odnośniki w Download Manager
+@menuAll	Pobierz wszystkie odnośniki w Download Manager
 macOS 下载管理器，免费，仅限非商业用途。	Menedżer pobierania dla macOS. Darmowy, tylko do użytku niekomercyjnego.
 查看新版本	Sprawdź nowe wersje
 反馈问题	Zgłoś problem
@@ -452,23 +452,23 @@ macOS 下载管理器，免费，仅限非商业用途。	Menedżer pobierania d
 同意并继续	Akceptuj i kontynuuj
 不同意并退出	Odrzuć i zakończ
 分段取数据失败，改为单段重试	Pobieranie w częściach nie powiodło się. Ponawianie w całości.
-找不到 Mac Download Manager 应用，请重新安装	Nie znaleziono aplikacji Mac Download Manager. Zainstaluj ją ponownie.
-没有连上 Mac Download Manager，请先打开一次 Mac Download Manager 应用	Brak połączenia z Mac Download Manager. Otwórz raz aplikację Mac Download Manager.
-没有连上 Mac Download Manager，请先打开一次 Mac Download Manager 应用。	Brak połączenia z Mac Download Manager. Otwórz raz aplikację Mac Download Manager.
+找不到 Download Manager 应用，请重新安装	Nie znaleziono aplikacji Download Manager. Zainstaluj ją ponownie.
+没有连上 Download Manager，请先打开一次 Download Manager 应用	Brak połączenia z Download Manager. Otwórz raz aplikację Download Manager.
+没有连上 Download Manager，请先打开一次 Download Manager 应用。	Brak połączenia z Download Manager. Otwórz raz aplikację Download Manager.
 分段快取	Szybko, w częściach
 小播放器数量：{} 个	Małe odtwarzacze: {}
 点此更改	Kliknij, aby zmienić
-在页面左下角分段取，存完在 Mac Download Manager 确认。	Pobiera w małych odtwarzaczach w lewym dolnym rogu. Na koniec potwierdź w Mac Download Manager.
+在页面左下角分段取，存完在 Download Manager 确认。	Pobiera w małych odtwarzaczach w lewym dolnym rogu. Na koniec potwierdź w Download Manager.
 YouTube 要求登录，独立下载不可用。请用上面的「边播边存」。	YouTube wymaga logowania, więc osobne pobieranie jest niedostępne. Użyj powyżej „Zapisuj podczas odtwarzania”.
 {} 个	{}
 ✓ {} 个	✓ {}
 默认	Domyślne
 网速够时，开得越多通常越快，但更占内存和网速。如果画质下降、反复重取，请调少。短视频会自动少开。	Przy szybkim łączu więcej odtwarzaczy zwykle działa szybciej, ale zużywa więcej pamięci i transferu. Zmniejsz liczbę, gdy jakość spada lub części są pobierane ponownie. Krótkie filmy automatycznie używają mniej.
 等待广告结束	oczekiwanie na koniec reklamy
-Mac Download Manager 连接已断开，请检查下载列表后重试	Utracono połączenie z Mac Download Manager. Sprawdź listę pobierania i spróbuj ponownie.
-已结束传输，请在 Mac Download Manager 查看结果	Transfer zakończony. Wynik zobaczysz w Mac Download Manager.
+Download Manager 连接已断开，请检查下载列表后重试	Utracono połączenie z Download Manager. Sprawdź listę pobierania i spróbuj ponownie.
+已结束传输，请在 Download Manager 查看结果	Transfer zakończony. Wynik zobaczysz w Download Manager.
 选择语言	Wybierz język
-退出并重新打开 Mac Download Manager 后生效	Zacznie obowiązywać po zamknięciu i ponownym otwarciu Mac Download Manager
+退出并重新打开 Download Manager 后生效	Zacznie obowiązywać po zamknięciu i ponownym otwarciu Download Manager
 核对文件…	Sprawdź plik…
 粘贴网站给出的 MD5、SHA-1、SHA-256 或 SHA-512 校验值	Wklej wartość MD5, SHA-1, SHA-256 lub SHA-512 podaną na stronie
 文件与校验值一致	Plik jest zgodny
@@ -489,7 +489,7 @@ BT 下载	Pobieranie BitTorrent
 打开种子文件…	Otwórz plik torrent…
 正在获取种子信息	Pobieranie informacji o torrencie
 无法读取种子文件	Nie udało się odczytać pliku torrent
-下载时会向其他用户上传已下载的部分，对方能看到你的 IP 地址。BT 不使用代理。	Podczas pobierania Mac Download Manager wysyła innym osobom pobrane już części, a one mogą zobaczyć Twój adres IP. BitTorrent nie korzysta z serwera proxy.
+下载时会向其他用户上传已下载的部分，对方能看到你的 IP 地址。BT 不使用代理。	Podczas pobierania Download Manager wysyła innym osobom pobrane już części, a one mogą zobaczyć Twój adres IP. BitTorrent nie korzysta z serwera proxy.
 BT 上传上限	Limit wysyłania BitTorrent
 暂时没有人提供此文件，已保留进度，请稍后再试	Nikt teraz nie udostępnia tego pliku. Postęp został zachowany. Spróbuj później.
 BT 下载失败，请稍后再试	Pobieranie BitTorrent nie powiodło się. Spróbuj później.
@@ -497,7 +497,7 @@ BT 下载失败，请稍后再试	Pobieranie BitTorrent nie powiodło się. Spr�
 可不填。同一文件的其他下载地址，用空格分隔	Opcjonalnie. Inne linki do tego samego pliku, oddzielone spacjami
 更换下载地址…	Zmień adres pobierania…
 列表里有一个未完成的同名文件，要用新地址接着下载吗？	Istnieje nieukończone pobieranie o tej samej nazwie. Kontynuować je z nowym adresem?
-Mac Download Manager 会先核对内容，一致才接着下载。	Mac Download Manager najpierw sprawdza zawartość i kontynuuje tylko wtedy, gdy się zgadza.
+Download Manager 会先核对内容，一致才接着下载。	Download Manager najpierw sprawdza zawartość i kontynuuje tylko wtedy, gdy się zgadza.
 接着下载	Kontynuuj to pobieranie
 作为新任务添加	Dodaj jako nowe pobieranie
 这个地址的文件与已下载的部分不一致，原来的进度已保留	Plik pod tym adresem nie zgadza się z pobraną już częścią. Postęp został zachowany.
@@ -531,12 +531,12 @@ BT 下载完成后做种	Udostępniaj po pobraniu torrenta
 到分享率 %@	Do współczynnika %@
 每天更新公共 Tracker 列表	Codziennie aktualizuj publiczną listę trackerów
 请在 Mac 上重新扫描二维码	Zeskanuj ponownie kod QR na Macu
-允许用手机控制 Mac Download Manager	Pozwól telefonom sterować aplikacją Mac Download Manager
+允许用手机控制 Download Manager	Pozwól telefonom sterować aplikacją Download Manager
 手机和 Mac 连同一个 Wi-Fi，扫码后可以查看、添加、暂停和继续下载。同一网络里的人可能看到文件名，请只在信任的网络使用。	Połącz telefon z tą samą siecią Wi-Fi i zeskanuj kod, aby przeglądać, dodawać, wstrzymywać i wznawiać pobieranie. Inne osoby w tej sieci mogą zobaczyć nazwy plików, więc używaj tej funkcji tylko w zaufanych sieciach.
 取消所有手机的权限	Cofnij dostęp wszystkim telefonom
 用手机相机扫描二维码	Zeskanuj aparatem telefonu
 请先连接 Wi-Fi	Najpierw połącz się z Wi-Fi
-允许命令行和 AI 助手控制 Mac Download Manager	Pozwól wierszowi poleceń i asystentom AI sterować aplikacją Mac Download Manager
+允许命令行和 AI 助手控制 Download Manager	Pozwól wierszowi poleceń i asystentom AI sterować aplikacją Download Manager
 只对这台 Mac 上的程序开放，可以查看、添加、暂停和继续下载，不能删除。	Tylko dla programów na tym Macu. Mogą przeglądać, dodawać, wstrzymywać i wznawiać pobieranie, ale nie mogą usuwać.
 对这些网站和它们的子域名，使用单独的连接数、限速和保存目录。	Używaj osobnych połączeń, limitów prędkości i folderów dla tych witryn i ich subdomen.
 域名，例如 example.org	Domena, na przykład example.org
@@ -544,15 +544,15 @@ BT 下载完成后做种	Udostępniaj po pobraniu torrenta
 把链接拖到这里下载	Przeciągnij tu łącze, aby pobrać
 下载时不让 Mac 自动睡眠	Nie usypiaj Maca podczas pobierania
 下载完成或失败时发系统通知	Powiadamiaj o zakończeniu lub błędzie pobierania
-登录 Mac 时自动打开 Mac Download Manager	Otwieraj Mac Download Manager po zalogowaniu
+登录 Mac 时自动打开 Download Manager	Otwieraj Download Manager po zalogowaniu
 没有找到文件，请检查链接	Nie znaleziono plików. Sprawdź łącze.
 服务器的身份与上次不同，已停止连接	Tożsamość serwera zmieniła się od ostatniego razu. Połączenie przerwano.
 连接失败，请稍后再试	Połączenie nie powiodło się. Spróbuj później.
-这不是有效的 Mac Download Manager 插件	To nie jest prawidłowa wtyczka Mac Download Manager
+这不是有效的 Download Manager 插件	To nie jest prawidłowa wtyczka Download Manager
 只添加你信任的插件。它可以访问以下网站：	Dodawaj tylko zaufane wtyczki. Ta ma dostęp do:
 要添加插件“%@”吗？	Dodać wtyczkę „%@”?
 支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV 和 SFTP 文件夹。	Obsługuje publiczne łącza z GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive i pixeldrain oraz foldery WebDAV i SFTP.
-插件让 Mac Download Manager 支持更多网站。它们不能读写你的文件，只能访问自己声明的网站。	Wtyczki dodają obsługę kolejnych witryn. Nie mogą czytać ani zmieniać plików i mają dostęp tylko do witryn, które podają.
+插件让 Download Manager 支持更多网站。它们不能读写你的文件，只能访问自己声明的网站。	Wtyczki dodają obsługę kolejnych witryn. Nie mogą czytać ani zmieniać plików i mają dostęp tylko do witryn, które podają.
 添加插件…	Dodaj wtyczkę…
 截取片段…	Wytnij fragment…
 去掉标记的广告片段	Usuń oznaczone fragmenty sponsorowane
@@ -562,7 +562,7 @@ BT 下载完成后做种	Udostępniaj po pobraniu torrenta
 无法截取，请检查时间	Nie udało się wyciąć fragmentu. Sprawdź czasy.
 这个视频没有标记的广告片段	Ten film nie ma oznaczonych fragmentów sponsorowanych
 时间写成 1:30 这样，留空表示从头或到尾。原视频会保留，起点会对齐到前面最近的关键画面。	Wpisz czas w postaci 1:30 lub zostaw puste pole, aby użyć początku lub końca. Oryginalny film zostanie zachowany, a fragment zacznie się od najbliższej wcześniejszej klatki kluczowej.
-@menuMedia	Pobierz obrazy i filmy z tej strony za pomocą Mac Download Manager
+@menuMedia	Pobierz obrazy i filmy z tej strony za pomocą Download Manager
 复制	Kopiuj
 显示文件	Pokaż pliki
 另存为音频（MP3）	Zapisz jako dźwięk (MP3)
@@ -578,7 +578,7 @@ BT 下载完成后做种	Udostępniaj po pobraniu torrenta
 自动生成字幕…	Generuj napisy…
 网络中断或睡眠后自动继续下载	Wznawiaj pobieranie po utracie sieci lub uśpieniu
 网络中断，恢复后自动继续	Sieć przerwana. Pobieranie wznowi się automatycznie.
-播客、RSS、视频频道或播放列表有新内容时，自动加入当前队列。每小时检查一次，Mac Download Manager 需要开着。	Nowości z podcastów, RSS, kanałów wideo i playlist trafiają do bieżącej kolejki. Sprawdzane co godzinę, gdy Mac Download Manager jest otwarty.
+播客、RSS、视频频道或播放列表有新内容时，自动加入当前队列。每小时检查一次，Download Manager 需要开着。	Nowości z podcastów, RSS, kanałów wideo i playlist trafiają do bieżącej kolejki. Sprawdzane co godzinę, gdy Download Manager jest otwarty.
 标题要包含的词，用空格分隔；前面加 - 表示不要	Słowa, które musi zawierać tytuł. Wstaw - przed słowem, aby je wykluczyć.
 先下载已有的	Istniejące elementy do pobrania
 不下载	Brak
@@ -626,6 +626,6 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 做成 GIF…	Utwórz GIF…
 把字幕放进视频	Dodaj napisy do pliku wideo
 时间写成 1:30 这样。留空表示从头开始，长 10 秒。最长 30 秒，原视频会保留。	Czas wpisuj jak 1:30. Puste pole oznacza pierwsze 10 sekund. Najwyżej 30 sekund. Oryginał zostaje.
-这不是 Mac Download Manager 的设置备份	To nie jest kopia ustawień Mac Download Manager
+这不是 Download Manager 的设置备份	To nie jest kopia ustawień Download Manager
 现有设置会被替换，下载任务和密码不变。	Obecne ustawienia zostaną zastąpione. Pobrania i hasła się nie zmienią.
 设置已恢复	Przywrócono ustawienia

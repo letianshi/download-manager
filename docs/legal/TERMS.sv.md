@@ -1,8 +1,8 @@
-# Användarvillkor · Mac Download Manager
+# Användarvillkor · Download Manager
 
 <!--nav-->
 
-[Integritetspolicy](PRIVACY.sv.md) · [Mac Download Manager](../i18n/README.sv.md)
+[Integritetspolicy](PRIVACY.sv.md) · [Download Manager](../i18n/README.sv.md)
 
 <sub>[English](../../TERMS.md) · [简体中文](TERMS.zh-Hans.md) · [繁體中文](TERMS.zh-Hant.md) · [Español](TERMS.es.md) · [Français](TERMS.fr.md) · [Deutsch](TERMS.de.md) · [Italiano](TERMS.it.md) · [Português](TERMS.pt.md) · [Nederlands](TERMS.nl.md) · **Svenska** · [Polski](TERMS.pl.md) · [Čeština](TERMS.cs.md) · [Magyar](TERMS.hu.md) · [Română](TERMS.ro.md) · [Ελληνικά](TERMS.el.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [Türkçe](TERMS.tr.md) · [العربية](TERMS.ar.md) · [فارسی](TERMS.fa.md) · [עברית](TERMS.he.md) · [اردو](TERMS.ur.md) · [हिन्दी](TERMS.hi.md) · [বাংলা](TERMS.bn.md) · [தமிழ்](TERMS.ta.md) · [ไทย](TERMS.th.md) · [Tiếng Việt](TERMS.vi.md) · [Bahasa Indonesia](TERMS.id.md) · [Bahasa Melayu](TERMS.ms.md) · [Filipino](TERMS.fil.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md)</sub>
 
@@ -21,7 +21,7 @@ Den här sammanfattningen är bara en vägledning. Det är de fullständiga vill
 
 ## 1. Om de här villkoren
 
-Dessa villkor är ett avtal mellan dig och upphovspersonen till Mac Download Manager (”upphovspersonen”). De gäller appen och dess webbläsartillägg (tillsammans ”appen”). Du godkänner dem genom att markera rutan och fortsätta. Om du inte samtycker ska du inte använda appen, utan ta bort den. **Texten i fetstil begränsar vad du får göra eller vad upphovspersonen ansvarar för, så läs den noga.**
+Dessa villkor är ett avtal mellan dig och upphovspersonen till Download Manager (”upphovspersonen”). De gäller appen och dess webbläsartillägg (tillsammans ”appen”). Du godkänner dem genom att markera rutan och fortsätta. Om du inte samtycker ska du inte använda appen, utan ta bort den. **Texten i fetstil begränsar vad du får göra eller vad upphovspersonen ansvarar för, så läs den noga.**
 
 - ”Innehåll” är allt du hämtar, spelar in, konverterar eller laddar upp med appen, till exempel filer, videor, ljud, bilder och text.
 - ”Webbplats” är varje webbplats, server, onlinetjänst eller annan dator som appen ansluter till på grund av något du gör eller ställer in.

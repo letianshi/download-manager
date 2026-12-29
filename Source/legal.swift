@@ -31,7 +31,7 @@ private func document(_ name:String,original:Bool=false)->NSAttributedString{
  let files=((try? fm.contentsOfDirectory(at:dir.appendingPathComponent("LICENSES"),includingPropertiesForKeys:nil)) ?? []).sorted{$0.lastPathComponent.lowercased()<$1.lastPathComponent.lowercased()}
  // 说明在前⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠，许可全文在后
  let body=(files.filter{$0.pathExtension=="md"}+[dir.appendingPathComponent("LICENSE")]+files.filter{$0.pathExtension=="txt"}).compactMap{f in
-  (try? String(contentsOf:f,encoding:.utf8)).map{(f.pathExtension=="md" ? "":"\n\n━━━━━━  \(f.lastPathComponent=="LICENSE" ? "Mac Download Manager":f.deletingPathExtension().lastPathComponent)  ━━━━━━\n\n")+$0}
+  (try? String(contentsOf:f,encoding:.utf8)).map{(f.pathExtension=="md" ? "":"\n\n━━━━━━  \(f.lastPathComponent=="LICENSE" ? "Download Manager":f.deletingPathExtension().lastPathComponent)  ━━━━━━\n\n")+$0}
  }.joined()
  return NSAttributedString(string:body,attributes:[.font:NSFont.systemFont(ofSize:12),.foregroundColor:NSColor.textColor])
 }
@@ -73,7 +73,7 @@ final class Consent:NSObject{
  private let pane=Reader()
  override init(){
   super.init()
-  window.title=tr("欢迎使用 Mac Download Manager");window.appearance=NSAppearance(named:.aqua);window.isReleasedWhenClosed=false
+  window.title=tr("欢迎使用 Download Manager");window.appearance=NSAppearance(named:.aqua);window.isReleasedWhenClosed=false
   for (c,a) in [(tabs,#selector(pick)),(check,#selector(tick)),(accept,#selector(agree)),(quit,#selector(refuse))] as [(NSControl,Selector)]{c.target=self;c.action=a}
   tabs.selectedSegment=0;accept.isEnabled=false;accept.keyEquivalent="\r";quit.keyEquivalent="\u{1b}"
   let v=window.contentView!

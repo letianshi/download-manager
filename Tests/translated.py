@@ -4,7 +4,7 @@ import json,re,sys
 from pathlib import Path
 R=Path(__file__).resolve().parents[1];cj=re.compile('[\u4e00-\u9fff]')
 # 内部比较、文件或诊断用的词，不显示
-INTERNAL={'写入失败','Mac Download Manager 诊断','从视频开头收集','请在 Mac Download Manager 确认保存'}
+INTERNAL={'写入失败','Download Manager 诊断','从视频开头收集','请在 Download Manager 确认保存'}
 clean=lambda s:re.sub('[\u200b\u200c\u2060]','',s)
 hole=lambda s:re.sub(r'%(?:\d\$)?(?:lld|@)','{}',s)
 read=lambda f:[l.split('\t') for l in f.read_text().splitlines()]

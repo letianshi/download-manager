@@ -1,8 +1,8 @@
-# Nutzungsbedingungen · Mac Download Manager
+# Nutzungsbedingungen · Download Manager
 
 <!--nav-->
 
-[Datenschutzerklärung](PRIVACY.de.md) · [Mac Download Manager](../i18n/README.de.md)
+[Datenschutzerklärung](PRIVACY.de.md) · [Download Manager](../i18n/README.de.md)
 
 <sub>[English](../../TERMS.md) · [简体中文](TERMS.zh-Hans.md) · [繁體中文](TERMS.zh-Hant.md) · [Español](TERMS.es.md) · [Français](TERMS.fr.md) · **Deutsch** · [Italiano](TERMS.it.md) · [Português](TERMS.pt.md) · [Nederlands](TERMS.nl.md) · [Svenska](TERMS.sv.md) · [Polski](TERMS.pl.md) · [Čeština](TERMS.cs.md) · [Magyar](TERMS.hu.md) · [Română](TERMS.ro.md) · [Ελληνικά](TERMS.el.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [Türkçe](TERMS.tr.md) · [العربية](TERMS.ar.md) · [فارسی](TERMS.fa.md) · [עברית](TERMS.he.md) · [اردو](TERMS.ur.md) · [हिन्दी](TERMS.hi.md) · [বাংলা](TERMS.bn.md) · [தமிழ்](TERMS.ta.md) · [ไทย](TERMS.th.md) · [Tiếng Việt](TERMS.vi.md) · [Bahasa Indonesia](TERMS.id.md) · [Bahasa Melayu](TERMS.ms.md) · [Filipino](TERMS.fil.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md)</sub>
 
@@ -21,7 +21,7 @@ Diese Zusammenfassung dient nur der Orientierung. Es gelten die vollständigen B
 
 ## 1. Über diese Bedingungen
 
-Diese Bedingungen sind eine Vereinbarung zwischen Ihnen und dem Autor von Mac Download Manager („der Autor“). Sie gelten für die App und ihre Browsererweiterung (zusammen „die App“). Sie nehmen sie an, indem Sie das Kästchen ankreuzen und fortfahren. Wenn Sie nicht einverstanden sind, nutzen Sie die App nicht und löschen Sie sie. **Die fett gedruckten Stellen beschränken, was Sie tun dürfen oder wofür der Autor haftet. Bitte lesen Sie sie genau.**
+Diese Bedingungen sind eine Vereinbarung zwischen Ihnen und dem Autor von Download Manager („der Autor“). Sie gelten für die App und ihre Browsererweiterung (zusammen „die App“). Sie nehmen sie an, indem Sie das Kästchen ankreuzen und fortfahren. Wenn Sie nicht einverstanden sind, nutzen Sie die App nicht und löschen Sie sie. **Die fett gedruckten Stellen beschränken, was Sie tun dürfen oder wofür der Autor haftet. Bitte lesen Sie sie genau.**
 
 - „Inhalte“ sind alles, was Sie mit der App laden, aufnehmen, umwandeln oder hochladen, zum Beispiel Dateien, Videos, Ton, Bilder und Texte.
 - „Website“ meint jede Website, jeden Server, Onlinedienst oder anderen Computer, mit dem sich die App verbindet, weil Sie etwas tun oder einstellen.

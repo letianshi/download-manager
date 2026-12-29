@@ -1,8 +1,8 @@
-# Warunki użytkowania · Mac Download Manager
+# Warunki użytkowania · Download Manager
 
 <!--nav-->
 
-[Polityka prywatności](PRIVACY.pl.md) · [Mac Download Manager](../i18n/README.pl.md)
+[Polityka prywatności](PRIVACY.pl.md) · [Download Manager](../i18n/README.pl.md)
 
 <sub>[English](../../TERMS.md) · [简体中文](TERMS.zh-Hans.md) · [繁體中文](TERMS.zh-Hant.md) · [Español](TERMS.es.md) · [Français](TERMS.fr.md) · [Deutsch](TERMS.de.md) · [Italiano](TERMS.it.md) · [Português](TERMS.pt.md) · [Nederlands](TERMS.nl.md) · [Svenska](TERMS.sv.md) · **Polski** · [Čeština](TERMS.cs.md) · [Magyar](TERMS.hu.md) · [Română](TERMS.ro.md) · [Ελληνικά](TERMS.el.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [Türkçe](TERMS.tr.md) · [العربية](TERMS.ar.md) · [فارسی](TERMS.fa.md) · [עברית](TERMS.he.md) · [اردو](TERMS.ur.md) · [हिन्दी](TERMS.hi.md) · [বাংলা](TERMS.bn.md) · [தமிழ்](TERMS.ta.md) · [ไทย](TERMS.th.md) · [Tiếng Việt](TERMS.vi.md) · [Bahasa Indonesia](TERMS.id.md) · [Bahasa Melayu](TERMS.ms.md) · [Filipino](TERMS.fil.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md)</sub>
 
@@ -21,7 +21,7 @@ To podsumowanie jest tylko pomocą. Obowiązują pełne warunki poniżej.
 
 ## 1. O tych warunkach
 
-Te warunki są umową między tobą a autorem programu Mac Download Manager („autor”). Dotyczą aplikacji i jej rozszerzenia do przeglądarki (łącznie „aplikacja”). Akceptujesz je, zaznaczając pole i przechodząc dalej. Jeśli się nie zgadzasz, nie używaj aplikacji i usuń ją. **Pogrubione fragmenty ograniczają to, co wolno ci robić, lub odpowiedzialność autora, dlatego przeczytaj je uważnie.**
+Te warunki są umową między tobą a autorem programu Download Manager („autor”). Dotyczą aplikacji i jej rozszerzenia do przeglądarki (łącznie „aplikacja”). Akceptujesz je, zaznaczając pole i przechodząc dalej. Jeśli się nie zgadzasz, nie używaj aplikacji i usuń ją. **Pogrubione fragmenty ograniczają to, co wolno ci robić, lub odpowiedzialność autora, dlatego przeczytaj je uważnie.**
 
 - „Treść” oznacza wszystko, co za pomocą aplikacji pobierasz, nagrywasz, konwertujesz lub wysyłasz, na przykład pliki, filmy, dźwięk, obrazy i teksty.
 - „Strona” oznacza każdą witrynę, serwer, usługę internetową lub inny komputer, z którym aplikacja łączy się z powodu twoich działań lub ustawień.

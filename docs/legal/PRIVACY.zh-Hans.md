@@ -1,8 +1,8 @@
-# 隐私政策 · Mac Download Manager
+# 隐私政策 · Download Manager
 
 <!--nav-->
 
-[用户协议](TERMS.zh-Hans.md) · [Mac Download Manager](../../README.zh-CN.md)
+[用户协议](TERMS.zh-Hans.md) · [Download Manager](../../README.zh-CN.md)
 
 <sub>[English](../../PRIVACY.md) · **简体中文** · [繁體中文](PRIVACY.zh-Hant.md) · [Español](PRIVACY.es.md) · [Français](PRIVACY.fr.md) · [Deutsch](PRIVACY.de.md) · [Italiano](PRIVACY.it.md) · [Português](PRIVACY.pt.md) · [Nederlands](PRIVACY.nl.md) · [Svenska](PRIVACY.sv.md) · [Polski](PRIVACY.pl.md) · [Čeština](PRIVACY.cs.md) · [Magyar](PRIVACY.hu.md) · [Română](PRIVACY.ro.md) · [Ελληνικά](PRIVACY.el.md) · [Русский](PRIVACY.ru.md) · [Українська](PRIVACY.uk.md) · [Türkçe](PRIVACY.tr.md) · [العربية](PRIVACY.ar.md) · [فارسی](PRIVACY.fa.md) · [עברית](PRIVACY.he.md) · [اردو](PRIVACY.ur.md) · [हिन्दी](PRIVACY.hi.md) · [বাংলা](PRIVACY.bn.md) · [தமிழ்](PRIVACY.ta.md) · [ไทย](PRIVACY.th.md) · [Tiếng Việt](PRIVACY.vi.md) · [Bahasa Indonesia](PRIVACY.id.md) · [Bahasa Melayu](PRIVACY.ms.md) · [Filipino](PRIVACY.fil.md) · [日本語](PRIVACY.ja.md) · [한국어](PRIVACY.ko.md)</sub>
 
@@ -17,7 +17,7 @@
 - 下载内容、下载记录和设置都留在你的 Mac 上。
 - 本应用只连接你要下载的网站和你选择使用的服务。
 
-本政策适用于 Mac Download Manager（以下称“本应用”）和它的浏览器扩展。
+本政策适用于 Download Manager（以下称“本应用”）和它的浏览器扩展。
 
 ## 1. 谁对你的数据负责
 

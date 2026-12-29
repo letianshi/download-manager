@@ -1,8 +1,8 @@
-# उपयोग की शर्तें · Mac Download Manager
+# उपयोग की शर्तें · Download Manager
 
 <!--nav-->
 
-[निजता नीति](PRIVACY.hi.md) · [Mac Download Manager](../i18n/README.hi.md)
+[निजता नीति](PRIVACY.hi.md) · [Download Manager](../i18n/README.hi.md)
 
 <sub>[English](../../TERMS.md) · [简体中文](TERMS.zh-Hans.md) · [繁體中文](TERMS.zh-Hant.md) · [Español](TERMS.es.md) · [Français](TERMS.fr.md) · [Deutsch](TERMS.de.md) · [Italiano](TERMS.it.md) · [Português](TERMS.pt.md) · [Nederlands](TERMS.nl.md) · [Svenska](TERMS.sv.md) · [Polski](TERMS.pl.md) · [Čeština](TERMS.cs.md) · [Magyar](TERMS.hu.md) · [Română](TERMS.ro.md) · [Ελληνικά](TERMS.el.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [Türkçe](TERMS.tr.md) · [العربية](TERMS.ar.md) · [فارسی](TERMS.fa.md) · [עברית](TERMS.he.md) · [اردو](TERMS.ur.md) · **हिन्दी** · [বাংলা](TERMS.bn.md) · [தமிழ்](TERMS.ta.md) · [ไทย](TERMS.th.md) · [Tiếng Việt](TERMS.vi.md) · [Bahasa Indonesia](TERMS.id.md) · [Bahasa Melayu](TERMS.ms.md) · [Filipino](TERMS.fil.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md)</sub>
 
@@ -21,7 +21,7 @@
 
 ## 1. इन शर्तों के बारे में
 
-ये शर्तें आपके और Mac Download Manager के लेखक (“लेखक”) के बीच एक समझौता हैं। ये ऐप और उसके ब्राउज़र एक्सटेंशन (दोनों मिलकर “ऐप”) पर लागू होती हैं। बॉक्स पर निशान लगाकर आगे बढ़ने से आप इन्हें स्वीकार करते हैं। अगर आप सहमत नहीं हैं, तो ऐप का उपयोग न करें और उसे हटा दें। **मोटे अक्षरों वाले हिस्से यह सीमित करते हैं कि आप क्या कर सकते हैं या लेखक किसके लिए ज़िम्मेदार है, इसलिए कृपया उन्हें ध्यान से पढ़ें।**
+ये शर्तें आपके और Download Manager के लेखक (“लेखक”) के बीच एक समझौता हैं। ये ऐप और उसके ब्राउज़र एक्सटेंशन (दोनों मिलकर “ऐप”) पर लागू होती हैं। बॉक्स पर निशान लगाकर आगे बढ़ने से आप इन्हें स्वीकार करते हैं। अगर आप सहमत नहीं हैं, तो ऐप का उपयोग न करें और उसे हटा दें। **मोटे अक्षरों वाले हिस्से यह सीमित करते हैं कि आप क्या कर सकते हैं या लेखक किसके लिए ज़िम्मेदार है, इसलिए कृपया उन्हें ध्यान से पढ़ें।**
 
 - “सामग्री” वह सब है जो आप ऐप से डाउनलोड, रिकॉर्ड, परिवर्तित या अपलोड करते हैं, जैसे फ़ाइलें, वीडियो, आवाज़, चित्र और लेख।
 - “साइट” वह हर वेबसाइट, सर्वर, ऑनलाइन सेवा या दूसरा कंप्यूटर है जिससे ऐप आपके किसी काम या सेटिंग के कारण जुड़ता है।

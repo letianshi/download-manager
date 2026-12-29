@@ -1,8 +1,8 @@
-# Podmínky použití · Mac Download Manager
+# Podmínky použití · Download Manager
 
 <!--nav-->
 
-[Zásady ochrany soukromí](PRIVACY.cs.md) · [Mac Download Manager](../i18n/README.cs.md)
+[Zásady ochrany soukromí](PRIVACY.cs.md) · [Download Manager](../i18n/README.cs.md)
 
 <sub>[English](../../TERMS.md) · [简体中文](TERMS.zh-Hans.md) · [繁體中文](TERMS.zh-Hant.md) · [Español](TERMS.es.md) · [Français](TERMS.fr.md) · [Deutsch](TERMS.de.md) · [Italiano](TERMS.it.md) · [Português](TERMS.pt.md) · [Nederlands](TERMS.nl.md) · [Svenska](TERMS.sv.md) · [Polski](TERMS.pl.md) · **Čeština** · [Magyar](TERMS.hu.md) · [Română](TERMS.ro.md) · [Ελληνικά](TERMS.el.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [Türkçe](TERMS.tr.md) · [العربية](TERMS.ar.md) · [فارسی](TERMS.fa.md) · [עברית](TERMS.he.md) · [اردو](TERMS.ur.md) · [हिन्दी](TERMS.hi.md) · [বাংলা](TERMS.bn.md) · [தமிழ்](TERMS.ta.md) · [ไทย](TERMS.th.md) · [Tiếng Việt](TERMS.vi.md) · [Bahasa Indonesia](TERMS.id.md) · [Bahasa Melayu](TERMS.ms.md) · [Filipino](TERMS.fil.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md)</sub>
 
@@ -21,7 +21,7 @@ Tento souhrn je jen vodítko. Platí úplné podmínky níže.
 
 ## 1. O těchto podmínkách
 
-Tyto podmínky jsou dohodou mezi vámi a autorem programu Mac Download Manager („autor“). Vztahují se na aplikaci a její rozšíření pro prohlížeč (společně „aplikace“). Přijímáte je zaškrtnutím políčka a pokračováním. Pokud nesouhlasíte, aplikaci nepoužívejte a smažte ji. **Tučné části omezují, co smíte dělat nebo za co autor odpovídá, proto si je pozorně přečtěte.**
+Tyto podmínky jsou dohodou mezi vámi a autorem programu Download Manager („autor“). Vztahují se na aplikaci a její rozšíření pro prohlížeč (společně „aplikace“). Přijímáte je zaškrtnutím políčka a pokračováním. Pokud nesouhlasíte, aplikaci nepoužívejte a smažte ji. **Tučné části omezují, co smíte dělat nebo za co autor odpovídá, proto si je pozorně přečtěte.**
 
 - „Obsah“ je vše, co pomocí aplikace stahujete, nahráváte, převádíte nebo odesíláte, například soubory, videa, zvuk, obrázky a texty.
 - „Web“ je jakákoli webová stránka, server, online služba nebo jiný počítač, ke kterému se aplikace připojí kvůli něčemu, co uděláte nebo nastavíte.

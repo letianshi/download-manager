@@ -1,8 +1,8 @@
-# Conditions d’utilisation · Mac Download Manager
+# Conditions d’utilisation · Download Manager
 
 <!--nav-->
 
-[Politique de confidentialité](PRIVACY.fr.md) · [Mac Download Manager](../i18n/README.fr.md)
+[Politique de confidentialité](PRIVACY.fr.md) · [Download Manager](../i18n/README.fr.md)
 
 <sub>[English](../../TERMS.md) · [简体中文](TERMS.zh-Hans.md) · [繁體中文](TERMS.zh-Hant.md) · [Español](TERMS.es.md) · **Français** · [Deutsch](TERMS.de.md) · [Italiano](TERMS.it.md) · [Português](TERMS.pt.md) · [Nederlands](TERMS.nl.md) · [Svenska](TERMS.sv.md) · [Polski](TERMS.pl.md) · [Čeština](TERMS.cs.md) · [Magyar](TERMS.hu.md) · [Română](TERMS.ro.md) · [Ελληνικά](TERMS.el.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [Türkçe](TERMS.tr.md) · [العربية](TERMS.ar.md) · [فارسی](TERMS.fa.md) · [עברית](TERMS.he.md) · [اردو](TERMS.ur.md) · [हिन्दी](TERMS.hi.md) · [বাংলা](TERMS.bn.md) · [தமிழ்](TERMS.ta.md) · [ไทย](TERMS.th.md) · [Tiếng Việt](TERMS.vi.md) · [Bahasa Indonesia](TERMS.id.md) · [Bahasa Melayu](TERMS.ms.md) · [Filipino](TERMS.fil.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md)</sub>
 
@@ -21,7 +21,7 @@ Ce résumé n’est qu’un repère. Seules les conditions complètes ci-dessous
 
 ## 1. À propos de ces conditions
 
-Ces conditions constituent un accord entre vous et l’auteur de Mac Download Manager (« l’auteur »). Elles s’appliquent à l’app et à son extension de navigateur (ensemble, « l’app »). Vous les acceptez en cochant la case et en continuant. Si vous n’êtes pas d’accord, n’utilisez pas l’app et supprimez-la. **Les passages en gras limitent ce que vous pouvez faire ou la responsabilité de l’auteur : lisez-les attentivement.**
+Ces conditions constituent un accord entre vous et l’auteur de Download Manager (« l’auteur »). Elles s’appliquent à l’app et à son extension de navigateur (ensemble, « l’app »). Vous les acceptez en cochant la case et en continuant. Si vous n’êtes pas d’accord, n’utilisez pas l’app et supprimez-la. **Les passages en gras limitent ce que vous pouvez faire ou la responsabilité de l’auteur : lisez-les attentivement.**
 
 - « Contenu » désigne tout ce que vous téléchargez, enregistrez, convertissez ou envoyez avec l'app, par exemple des fichiers, des vidéos, du son, des images et du texte.
 - « Site » désigne tout site web, serveur, service en ligne ou autre ordinateur auquel l'app se connecte à cause de ce que vous faites ou réglez.

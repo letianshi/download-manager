@@ -1,8 +1,8 @@
-# Términos de uso · Mac Download Manager
+# Términos de uso · Download Manager
 
 <!--nav-->
 
-[Política de privacidad](PRIVACY.es.md) · [Mac Download Manager](../i18n/README.es.md)
+[Política de privacidad](PRIVACY.es.md) · [Download Manager](../i18n/README.es.md)
 
 <sub>[English](../../TERMS.md) · [简体中文](TERMS.zh-Hans.md) · [繁體中文](TERMS.zh-Hant.md) · **Español** · [Français](TERMS.fr.md) · [Deutsch](TERMS.de.md) · [Italiano](TERMS.it.md) · [Português](TERMS.pt.md) · [Nederlands](TERMS.nl.md) · [Svenska](TERMS.sv.md) · [Polski](TERMS.pl.md) · [Čeština](TERMS.cs.md) · [Magyar](TERMS.hu.md) · [Română](TERMS.ro.md) · [Ελληνικά](TERMS.el.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [Türkçe](TERMS.tr.md) · [العربية](TERMS.ar.md) · [فارسی](TERMS.fa.md) · [עברית](TERMS.he.md) · [اردو](TERMS.ur.md) · [हिन्दी](TERMS.hi.md) · [বাংলা](TERMS.bn.md) · [தமிழ்](TERMS.ta.md) · [ไทย](TERMS.th.md) · [Tiếng Việt](TERMS.vi.md) · [Bahasa Indonesia](TERMS.id.md) · [Bahasa Melayu](TERMS.ms.md) · [Filipino](TERMS.fil.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md)</sub>
 
@@ -21,7 +21,7 @@ Este resumen es solo una guía. Lo que se aplica son las condiciones completas q
 
 ## 1. Sobre estos términos
 
-Estos términos son un acuerdo entre tú y el autor de Mac Download Manager («el autor»). Se aplican a la app y a su extensión para el navegador (en conjunto, «la app»). Los aceptas al marcar la casilla y continuar. Si no estás de acuerdo, no uses la app y elimínala. **Las partes en negrita limitan lo que puedes hacer o la responsabilidad del autor, así que léelas con atención.**
+Estos términos son un acuerdo entre tú y el autor de Download Manager («el autor»). Se aplican a la app y a su extensión para el navegador (en conjunto, «la app»). Los aceptas al marcar la casilla y continuar. Si no estás de acuerdo, no uses la app y elimínala. **Las partes en negrita limitan lo que puedes hacer o la responsabilidad del autor, así que léelas con atención.**
 
 - «Contenido» es todo lo que descargas, grabas, conviertes o subes con la aplicación, como archivos, vídeos, sonido, imágenes y texto.
 - «Sitio» es cualquier sitio web, servidor, servicio en línea u otro ordenador al que la aplicación se conecta por algo que haces o configuras.

@@ -1,8 +1,8 @@
-# Terms of Use · Mac Download Manager
+# Terms of Use · Download Manager
 
 <!--nav-->
 
-[Privacy Policy](PRIVACY.md) · [Mac Download Manager](README.md)
+[Privacy Policy](PRIVACY.md) · [Download Manager](README.md)
 
 <sub>**English** · [简体中文](docs/legal/TERMS.zh-Hans.md) · [繁體中文](docs/legal/TERMS.zh-Hant.md) · [Español](docs/legal/TERMS.es.md) · [Français](docs/legal/TERMS.fr.md) · [Deutsch](docs/legal/TERMS.de.md) · [Italiano](docs/legal/TERMS.it.md) · [Português](docs/legal/TERMS.pt.md) · [Nederlands](docs/legal/TERMS.nl.md) · [Svenska](docs/legal/TERMS.sv.md) · [Polski](docs/legal/TERMS.pl.md) · [Čeština](docs/legal/TERMS.cs.md) · [Magyar](docs/legal/TERMS.hu.md) · [Română](docs/legal/TERMS.ro.md) · [Ελληνικά](docs/legal/TERMS.el.md) · [Русский](docs/legal/TERMS.ru.md) · [Українська](docs/legal/TERMS.uk.md) · [Türkçe](docs/legal/TERMS.tr.md) · [العربية](docs/legal/TERMS.ar.md) · [فارسی](docs/legal/TERMS.fa.md) · [עברית](docs/legal/TERMS.he.md) · [اردو](docs/legal/TERMS.ur.md) · [हिन्दी](docs/legal/TERMS.hi.md) · [বাংলা](docs/legal/TERMS.bn.md) · [தமிழ்](docs/legal/TERMS.ta.md) · [ไทย](docs/legal/TERMS.th.md) · [Tiếng Việt](docs/legal/TERMS.vi.md) · [Bahasa Indonesia](docs/legal/TERMS.id.md) · [Bahasa Melayu](docs/legal/TERMS.ms.md) · [Filipino](docs/legal/TERMS.fil.md) · [日本語](docs/legal/TERMS.ja.md) · [한국어](docs/legal/TERMS.ko.md)</sub>
 
@@ -21,7 +21,7 @@ This summary is only a guide. The full terms below are what apply.
 
 ## 1. About these terms
 
-These ter⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ms are an agreement between you and the author of Mac Download Manager (“the author”). They cover the app and its browser extension (together, “the app”). You accept them by ticking the box and continuing. If you don't agree, don't use the app and delete it. **The parts in bold limit what you may do or what the author is liable for, so please read them closely.**
+These ter⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ms are an agreement between you and the author of Download Manager (“the author”). They cover the app and its browser extension (together, “the app”). You accept them by ticking the box and continuing. If you don't agree, don't use the app and delete it. **The parts in bold limit what you may do or what the author is liable for, so please read them closely.**
 
 - “Content” means anything you download, record, convert or upload with the app, such as files, videos, sound, pictures and text.
 - “Site” means any website, server, online service or other computer that the app connects to because of something you do or set up.

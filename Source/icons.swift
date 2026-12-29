@@ -1,7 +1,7 @@
 // Copyright ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠(c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
 import AppKit
 let out=URL(fileURLWithPath:CommandLine.arguments[1])
-let names=["添加 URL","继续","停止","全部停止","删除","删除已完成","选项","计划任务","开始队列","停止队列","站点抓取","告诉朋友","Mac Download Manager"]
+let names=["添加 URL","继续","停止","全部停止","删除","删除已完成","选项","计划任务","开始队列","停止队列","站点抓取","告诉朋友","Download Manager"]
 func color(_ v:Int)->NSColor{NSColor(srgbRed:CGFloat(v>>16)/255,green:CGFloat(v>>8&255)/255,blue:CGFloat(v&255)/255,alpha:1)}
 func point(_ x:CGFloat,_ y:CGFloat)->NSPoint{NSPoint(x:x,y:y)}
 func path(_ a:[CGFloat],_ close:Bool=true)->NSBezierPath{

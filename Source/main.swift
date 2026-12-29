@@ -319,7 +319,7 @@ struct Project:Codable{
 struct CrawlResult:Decodable{var index:String?,resources:Int?,skipped:Int?,links:[String]?,pages:Int?,errors:Int?,error:String?}
 extension Model{
  func exportProject(){
-  let picker=NSSavePanel();picker.nameFieldStringValue=tr("Mac Download Manager 项目.json")
+  let picker=NSSavePanel();picker.nameFieldStringValue=tr("Download Manager 项目.json")
   if picker.runModal() == .OK,let u=picker.url{
    do{try JSONEncoder().encode(project).write(to:u,options:.atomic)}catch{NSApp.presentError(error)}
   }
@@ -514,9 +514,9 @@ struct Advanced:View{
    }.padding()
    }else if m.tab=="站点登录"{
    VStack(alignment:.leading,spacing:8){
-    Text("以下站点通过浏览器登录会话接入 Mac Download Manager").bold()
+    Text("以下站点通过浏览器登录会话接入 Download Manager").bold()
     TextField("域名，用空格分隔",text:Binding(get:{m.prefs.browserSites ?? ""},set:{m.prefs.browserSites=$0}))
-    Text(trBrowser("例如 example.org 包括其子域名。请先在 Chrome 登录。Mac Download Manager 只接收文件内容，不保存浏览器的登录凭据。")).font(.caption)
+    Text(trBrowser("例如 example.org 包括其子域名。请先在 Chrome 登录。Download Manager 只接收文件内容，不保存浏览器的登录凭据。")).font(.caption)
     Divider()
     Text("账号登录（默认 HTTPS，仅匹配指定主机和端口。子域用 *.example.org，明文 FTP 需写 ftp://）").bold()
     ScrollView{VStack(alignment:.leading,spacing:4){ForEach(m.prefs.siteLogins ?? [],id:\.self){l in HStack{Text(l.pattern).frame(width:220,alignment:.leading);Text(l.user);Spacer();Button("删除"){m.removeSiteLogin(l)}}}}}.frame(height:60)
@@ -613,7 +613,7 @@ class Worker: @unchecked Sendable {
    try Data().write(to:signal("need"))
    while !fm.fileExists(atPath:signal("ready").path){
     try check()
-    if fm.fileExists(atPath:item.dir.appendingPathComponent("session.auth").path){throw Failure("登录已失效，请在 Chrome 重新登录后从 Mac Download Manager 扩展继续")}
+    if fm.fileExists(atPath:item.dir.appendingPathComponent("session.auth").path){throw Failure("登录已失效，请在 Chrome 重新登录后从 Download Manager 扩展继续")}
     guard !fm.fileExists(atPath:signal("error").path),fm.fileExists(atPath:signal("watch").path),bridgeAlive(signal("lock")) else{throw Failure(fm.fileExists(atPath:item.dir.appendingPathComponent("session.json").path) ? "会话中断，已保存断点":"无法读取会话文件，请登录后重新点击下载")}
     if let m=try? String(contentsOf:signal("merge"),encoding:.utf8){
      let v=m.split(separator:" ").compactMap{Int64($0)}
@@ -699,7 +699,7 @@ class Worker: @unchecked Sendable {
    if p.terminationStatus != 0{
     // 日志可能含带签名的地址，只用于归类，读完即删
     let log=(try? String(contentsOf:logFile,encoding:.utf8)) ?? ""
-    if log.localizedCaseInsensitiveContains("redirection detected"){throw Failure("视频页对 Mac Download Manager 返回跳转，请在网页播放后从浮窗选择画质")}
+    if log.localizedCaseInsensitiveContains("redirection detected"){throw Failure("视频页对 Download Manager 返回跳转，请在网页播放后从浮窗选择画质")}
     if log.range(of:"HTTP Error (403|404|410|412)",options:.regularExpression) != nil{throw Failure("视频地址已失效或被站点拒绝，请回到网页重新点击下载")}
     if log.contains("HTTP Error 429") || log.contains("HTTP Error 503"){throw Failure("站点限流，请稍后继续")}
    }
@@ -836,7 +836,7 @@ class Worker: @unchecked Sendable {
   if let s=item.sum,try FileTools.digest(tmp,s.count) != s{try? fm.removeItem(at:d);throw Failure("文件与校验值不一致，请重新下载")}
   Self.outputLock.lock();defer{Self.outputLock.unlock()}
   try check()
-  let quarantine="0083;"+String(Int(Date().timeIntervalSince1970),radix:16)+";Mac Download Manager;"
+  let quarantine="0083;"+String(Int(Date().timeIntervalSince1970),radix:16)+";Download Manager;"
   guard setxattr(tmp.path,"com.apple.quarantine",quarantine,quarantine.utf8.count,0,0)==0 else {throw Failure("无法写入下载安全标记")}
   let destination=item.folder ?? downloads
   try fm.createDirectory(at:destination,withIntermediateDirectories:true)
@@ -921,7 +921,7 @@ class Model:ObservableObject{
  func exportLinks(){
   let list=selected.isEmpty ? visible:chosen
   guard !list.isEmpty else{return}
-  let panel=NSSavePanel();panel.nameFieldStringValue=tr("Mac Download Manager 下载列表.txt")
+  let panel=NSSavePanel();panel.nameFieldStringValue=tr("Download Manager 下载列表.txt")
   if panel.runModal() == .OK,let file=panel.url{
    do{try list.map{$0.url.absoluteString}.joined(separator:"\n").write(to:file,atomically:true,encoding:.utf8)}catch{NSApp.presentError(error)}
   }
@@ -1056,12 +1056,12 @@ class Model:ObservableObject{
  var probeToken=UUID()
  func probeSize(_ u:URL){
   let token=UUID();probeToken=token;probed="正在获取…"
-  var r=URLRequest(url:u,timeoutInterval:10);r.httpMethod="HEAD";r.setValue("MacDownloadManager/"+version,forHTTPHeaderField:"User-Agent")
+  var r=URLRequest(url:u,timeoutInterval:10);r.httpMethod="HEAD";r.setValue("DownloadManager/"+version,forHTTPHeaderField:"User-Agent")
   let show:(Int64?)->Void={n in DispatchQueue.main.async{if self.probeToken==token{self.probed=n.map(bytes) ?? "未知"}}}
   URLSession.shared.dataTask(with:r){_,response,_ in
    if let h=response as? HTTPURLResponse,(200..<300).contains(h.statusCode),h.expectedContentLength>0{return show(h.expectedContentLength)}
    // 部分服务⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠器不支持 HEAD：改用只取 1 字节的 Range 请求，收到响应头即取消
-   var g=URLRequest(url:u,timeoutInterval:10);g.setValue("bytes=0-0",forHTTPHeaderField:"Range");g.setValue("MacDownloadManager/"+version,forHTTPHeaderField:"User-Agent")
+   var g=URLRequest(url:u,timeoutInterval:10);g.setValue("bytes=0-0",forHTTPHeaderField:"Range");g.setValue("DownloadManager/"+version,forHTTPHeaderField:"User-Agent")
    let probe=SizeProbe(show)
    URLSession(configuration:.ephemeral,delegate:probe,delegateQueue:nil).dataTask(with:g).resume()
   }.resume()
@@ -1227,7 +1227,7 @@ class Model:ObservableObject{
   let r=a.runModal();t.invalidate()
   // 默认按钮⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠是取消；倒计时结束（abort）或点立即执行才执行
   guard r == .alertSecondButtonReturn || r == .abort else{return}
-  if action=="退出 Mac Download Manager"{NSApp.terminate(nil);return}
+  if action=="退出 Download Manager"{NSApp.terminate(nil);return}
   if action=="关闭计算机"{
    // 通过系统事件正常关机：其他应用仍可提示保存，不强制结束进程
    let p=Process();p.executableURL=URL(fileURLWithPath:"/usr/bin/osascript");p.arguments=["-e","tell application \"System Events\" to shut down"];try? p.run()
@@ -1411,7 +1411,7 @@ if entry.folder==nil{entry.folder=home(entry.kind,entry.url)};entry.added=Date()
   guard let i=items.firstIndex(where:{$0.id==id}),active[id]==nil else{return}
   if item.state=="等待中 · 确认"{return}
   if fm.fileExists(atPath:item.dir.appendingPathComponent("session.auth").path){
-   items[i].state="登录已失效，请在 Chrome 重新登录后从 Mac Download Manager 扩展继续";save();return
+   items[i].state="登录已失效，请在 Chrome 重新登录后从 Download Manager 扩展继续";save();return
   }
   if active.count>=limit {items[i].state="等待中";items[i].queued=true;save();return}
   items[i].scheduled=nil
@@ -1798,7 +1798,7 @@ struct Dialog:View{
     DatePicker("开始时间",selection:$m.when).disabled(!m.schedule)
     Toggle("在指定时间停止队列",isOn:$m.endEnabled)
     DatePicker("停止时间",selection:$m.endTime).disabled(!m.endEnabled)
-    Picker("队列完成后",selection:Binding(get:{m.doneActions[m.selectedQueue] ?? "无"},set:{m.doneActions[m.selectedQueue]=$0;store.set(m.doneActions,forKey:"queueDone")})){ForEach(["无","退出 Mac Download Manager","关闭计算机"],id:\.self){Text(tr($0))}}
+    Picker("队列完成后",selection:Binding(get:{m.doneActions[m.selectedQueue] ?? "无"},set:{m.doneActions[m.selectedQueue]=$0;store.set(m.doneActions,forKey:"queueDone")})){ForEach(["无","退出 Download Manager","关闭计算机"],id:\.self){Text(tr($0))}}
     Text("下载顺序（上方先开始）").font(.caption)
     List{ForEach(m.queueOrder(m.selectedQueue)){x in HStack{Text(x.name).lineLimit(1);Spacer();Text(tr(x.status)).foregroundStyle(.secondary);Button("↑"){m.moveInQueue(x,true)};Button("↓"){m.moveInQueue(x,false)}}}}.frame(height:110)
     Text("应用需保持打开。只安排标为 Q 的任务。失败的文件每 30 秒移到队尾重试，最多 5 次。").foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
@@ -1812,8 +1812,8 @@ struct Dialog:View{
      };m.save();m.page=""
     }.disabled(m.endEnabled && m.endTime <= (m.schedule ? m.when:Date())).keyboardShortcut(.defaultAction);cancel}
    case "告诉朋友":
-    Text("Mac Download Manager 是一款适用于 macOS 的下载管理器，支持多连接下载、断点续传、视频合并和站点抓取。").textSelection(.enabled)
-    HStack{Button("复制介绍"){NSPasteboard.general.clearContents();NSPasteboard.general.setString(tr("Mac Download Manager 是一款适用于 macOS 的下载管理器，支持多连接下载、断点续传、视频合并和站点抓取。")+homepage.absoluteString,forType:.string)};Spacer();cancel}
+    Text("Download Manager 是一款适用于 macOS 的下载管理器，支持多连接下载、断点续传、视频合并和站点抓取。").textSelection(.enabled)
+    HStack{Button("复制介绍"){NSPasteboard.general.clearContents();NSPasteboard.general.setString(tr("Download Manager 是一款适用于 macOS 的下载管理器，支持多连接下载、断点续传、视频合并和站点抓取。")+homepage.absoluteString,forType:.string)};Spacer();cancel}
    case "批量下载":
     Text("每行一个 HTTP、HTTPS 或 FTP 链接")
     TextEditor(text:$m.batch).frame(height:180).border(.gray)
@@ -1829,7 +1829,7 @@ struct Dialog:View{
    case "订阅":FeedsPage(m:m)
    case "下载统计":StatsPage(m:m)
    case "重复文件":DoublesPage(m:m)
-   case "关于 Mac Download Manager":About();ok
+   case "关于 Download Manager":About();ok
    default:EmptyView()
    }
   }.padding(20).frame(width:m.page=="选项" || m.page=="站点抓取器" || m.page=="添加 URL" ? (translated ? 760:650):580).background(Color.pane).directed()
@@ -1909,7 +1909,7 @@ struct Panel:View{
    Menu("文件"){Button("从文本导入链接…"){m.loadLinks()};Button("导出链接…"){m.exportLinks()};Button("重复文件…"){m.page="重复文件"};Button("压缩包密码…"){m.editPasswords()};Button("备份设置…"){m.saveBackup()};Button("恢复设置…"){m.loadBackup()};Divider();actions}
    Menu("下载"){limiterMenu;Divider();Button("新建队列…"){m.page="新建队列"};Button("全部停止"){m.pauseAll()};Button("开始队列"){startQueue()};Button("计划任务"){m.page="计划任务"};Button("网站规则…"){m.page="网站规则"};Button("分时段限速…"){m.page="分时段限速"};Button("自动命名…"){m.page="自动命名"};Divider();Button("手机和命令行…"){m.page="手机和命令行"};Button("插件…"){m.page="插件"};Button("选项"){m.page="选项"}}
    Menu("查看"){columnMenu;toolMenu;Button("恢复默认布局"){m.resetLayout()};Divider();Toggle("显示分类",isOn:$m.showTree);Toggle("悬浮小窗",isOn:Binding(get:{DropSpot.on},set:{DropSpot.show($0);m.objectWillChange.send()}));Button("下载统计…"){m.page="下载统计"};Button("刷新"){m.pump()};Divider();Button{_=chooseLanguage(first:false)}label:{Text(verbatim:"🌐 "+tr("选择语言")+"…")}}
-   Menu("帮助"){Button("关于 Mac Download Manager"){m.page="关于 Mac Download Manager"};Button("使用说明"){NSWorkspace.shared.open(homepage)};Button("连接浏览器…"){m.page="连接浏览器"};Divider();ForEach(["用户协议","隐私政策","第三方许可"],id:\.self){x in Button(x){showDocument(x)}}}
+   Menu("帮助"){Button("关于 Download Manager"){m.page="关于 Download Manager"};Button("使用说明"){NSWorkspace.shared.open(homepage)};Button("连接浏览器…"){m.page="连接浏览器"};Divider();ForEach(["用户协议","隐私政策","第三方许可"],id:\.self){x in Button(x){showDocument(x)}}}
    Spacer();UpdateHint()
   }.menuStyle(.borderlessButton).menuIndicator(.hidden).fixedSize(horizontal:true,vertical:false).padding(.horizontal,8).frame(maxWidth:.infinity,alignment:.leading).frame(height:23).background(LinearGradient(colors:[Color.paper,Color.bar],startPoint:.top,endPoint:.bottom))
  }
@@ -2125,17 +2125,17 @@ final class AppDelegate:NSObject,NSApplicationDelegate{
   RunLoop.main.add(t,forMode:.common);timer=t
   let s=NSStatusBar.system.statusItem(withLength:NSStatusItem.squareLength)
   s.button?.identifier=NSUserInterfaceItemIdentifier(revision)
-  s.button?.image=NSImage(systemSymbolName:"arrow.down.circle",accessibilityDescription:"Mac Download Manager")
+  s.button?.image=NSImage(systemSymbolName:"arrow.down.circle",accessibilityDescription:"Download Manager")
   let menu=NSMenu();if rightToLeft{menu.userInterfaceLayoutDirection = .rightToLeft}
   func add(_ title:String,_ f:@escaping()->Void){
    let a=MenuAction(f);actions.append(a)
    let item=NSMenuItem(title:tr(title),action:#selector(MenuAction.fire),keyEquivalent:"");item.target=a;menu.addItem(item)
   }
-  add("打开 Mac Download Manager"){model.showMain()}
+  add("打开 Download Manager"){model.showMain()}
   add("添加 URL…"){model.showMain();model.newURL()}
   add("全部停止"){model.pauseAll()}
   menu.addItem(.separator())
-  add("退出 Mac Download Manager"){NSApp.terminate(nil)}
+  add("退出 Download Manager"){NSApp.terminate(nil)}
   s.menu=menu;status=s
  }
  func applicationWillTerminate(_ notification:Notification){
@@ -2146,7 +2146,7 @@ final class AppDelegate:NSObject,NSApplicationDelegate{
 }
 struct Flux:App {
  @NSApplicationDelegateAdaptor(AppDelegate.self) var delegate
- var body:some Scene {Window("Mac Download Manager",id:"main"){Panel().directed().background{Curtain()}}.defaultSize(width:1300,height:620)}
+ var body:some Scene {Window("Download Manager",id:"main"){Panel().directed().background{Curtain()}}.defaultSize(width:1300,height:620)}
 }
 if CommandLine.arguments.count==3,CommandLine.arguments[1]=="--resolve"{runPlugin(CommandLine.arguments[2])}
 let model=Model()

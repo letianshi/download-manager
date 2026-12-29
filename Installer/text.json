@@ -1,11 +1,11 @@
 {
  "en": {
-  "title": "Install Mac Download Manager",
-  "drag": "Drag Mac Download Manager to the “{a}” folder.",
-  "open": "Open Mac Download Manager from “{a}”. macOS says it can’t verify the developer. Click “{d}”.",
-  "allow": "Open “{s}” → “{p}”, scroll down to Mac Download Manager and click “{o}”. You only do this once.",
+  "title": "Install Download Manager",
+  "drag": "Drag Download Manager to the “{a}” folder.",
+  "open": "Open Download Manager from “{a}”. macOS says it can’t verify the developer. Click “{d}”.",
+  "allow": "Open “{s}” → “{p}”, scroll down to Download Manager and click “{o}”. You only do this once.",
   "setup": "Choose your language, then read and accept the terms.",
-  "chrome": "Follow the steps in Mac Download Manager to connect Chrome:",
+  "chrome": "Follow the steps in Download Manager to connect Chrome:",
   "needs": "Requires a Mac with Apple silicon (M1 or later) and macOS 14 or later.",
   "names": {
    "a": "Applications",
@@ -16,12 +16,12 @@
   }
  },
  "zh-Hans": {
-  "title": "安装 Mac Download Manager",
-  "drag": "把 Mac Download Manager 拖到“{a}”文件夹。",
-  "open": "从“{a}”打开 Mac Download Manager。macOS 会提示无法验证开发者，点“{d}”。",
-  "allow": "打开“{s}”→“{p}”，向下滚动找到 Mac Download Manager，点“{o}”。只需要做一次。",
+  "title": "安装 Download Manager",
+  "drag": "把 Download Manager 拖到“{a}”文件夹。",
+  "open": "从“{a}”打开 Download Manager。macOS 会提示无法验证开发者，点“{d}”。",
+  "allow": "打开“{s}”→“{p}”，向下滚动找到 Download Manager，点“{o}”。只需要做一次。",
   "setup": "选择语言，阅读并同意协议。",
-  "chrome": "按 Mac Download Manager 里的提示连接 Chrome：",
+  "chrome": "按 Download Manager 里的提示连接 Chrome：",
   "needs": "需要 Apple 芯片的 Mac（M1 或更新）和 macOS 14 或更高版本。",
   "names": {
    "a": "应用程序",
@@ -32,12 +32,12 @@
   }
  },
  "zh-Hant": {
-  "title": "安裝 Mac Download Manager",
-  "drag": "將 Mac Download Manager 拖到「{a}」檔案夾。",
-  "open": "從「{a}」打開 Mac Download Manager。macOS 會提示無法驗證開發者，按「{d}」。",
-  "allow": "打開「{s}」→「{p}」，向下捲動找到 Mac Download Manager，按「{o}」。只需要做一次。",
+  "title": "安裝 Download Manager",
+  "drag": "將 Download Manager 拖到「{a}」檔案夾。",
+  "open": "從「{a}」打開 Download Manager。macOS 會提示無法驗證開發者，按「{d}」。",
+  "allow": "打開「{s}」→「{p}」，向下捲動找到 Download Manager，按「{o}」。只需要做一次。",
   "setup": "選擇語言，閱讀並同意協議。",
-  "chrome": "依照 Mac Download Manager 裡的提示連接 Chrome：",
+  "chrome": "依照 Download Manager 裡的提示連接 Chrome：",
   "needs": "需要 Apple 晶片的 Mac（M1 或更新）和 macOS 14 或以上版本。",
   "names": {
    "a": "應用程式",
@@ -48,12 +48,12 @@
   }
  },
  "es": {
-  "title": "Instalar Mac Download Manager",
-  "drag": "Arrastra Mac Download Manager a la carpeta «{a}».",
-  "open": "Abre Mac Download Manager desde «{a}». macOS avisará de que no puede verificar al desarrollador. Haz clic en «{d}».",
-  "allow": "Abre «{s}» → «{p}», baja hasta Mac Download Manager y haz clic en «{o}». Solo hay que hacerlo una vez.",
+  "title": "Instalar Download Manager",
+  "drag": "Arrastra Download Manager a la carpeta «{a}».",
+  "open": "Abre Download Manager desde «{a}». macOS avisará de que no puede verificar al desarrollador. Haz clic en «{d}».",
+  "allow": "Abre «{s}» → «{p}», baja hasta Download Manager y haz clic en «{o}». Solo hay que hacerlo una vez.",
   "setup": "Elige el idioma, lee los términos y acéptalos.",
-  "chrome": "Sigue los pasos de Mac Download Manager para conectar Chrome:",
+  "chrome": "Sigue los pasos de Download Manager para conectar Chrome:",
   "needs": "Requiere un Mac con chip de Apple (M1 o posterior) y macOS 14 o posterior.",
   "names": {
    "a": "Aplicaciones",
@@ -64,12 +64,12 @@
   }
  },
  "fr": {
-  "title": "Installer Mac Download Manager",
-  "drag": "Faites glisser Mac Download Manager dans le dossier « {a} ».",
-  "open": "Ouvrez Mac Download Manager depuis « {a} ». macOS indique que le développeur ne peut pas être vérifié. Cliquez sur « {d} ».",
-  "allow": "Ouvrez « {s} » → « {p} », descendez jusqu’à Mac Download Manager et cliquez sur « {o} ». À faire une seule fois.",
+  "title": "Installer Download Manager",
+  "drag": "Faites glisser Download Manager dans le dossier « {a} ».",
+  "open": "Ouvrez Download Manager depuis « {a} ». macOS indique que le développeur ne peut pas être vérifié. Cliquez sur « {d} ».",
+  "allow": "Ouvrez « {s} » → « {p} », descendez jusqu’à Download Manager et cliquez sur « {o} ». À faire une seule fois.",
   "setup": "Choisissez votre langue, puis lisez et acceptez les conditions.",
-  "chrome": "Suivez les étapes dans Mac Download Manager pour connecter Chrome :",
+  "chrome": "Suivez les étapes dans Download Manager pour connecter Chrome :",
   "needs": "Nécessite un Mac avec puce Apple (M1 ou ultérieure) et macOS 14 ou ultérieur.",
   "names": {
    "a": "Applications",
@@ -80,12 +80,12 @@
   }
  },
  "de": {
-  "title": "Mac Download Manager installieren",
-  "drag": "Ziehen Sie Mac Download Manager in den Ordner „{a}“.",
-  "open": "Öffnen Sie Mac Download Manager aus „{a}“. macOS meldet, dass der Entwickler nicht überprüft werden kann. Klicken Sie auf „{d}“.",
-  "allow": "Öffnen Sie „{s}“ → „{p}“, scrollen Sie nach unten zu Mac Download Manager und klicken Sie auf „{o}“. Das ist nur einmal nötig.",
+  "title": "Download Manager installieren",
+  "drag": "Ziehen Sie Download Manager in den Ordner „{a}“.",
+  "open": "Öffnen Sie Download Manager aus „{a}“. macOS meldet, dass der Entwickler nicht überprüft werden kann. Klicken Sie auf „{d}“.",
+  "allow": "Öffnen Sie „{s}“ → „{p}“, scrollen Sie nach unten zu Download Manager und klicken Sie auf „{o}“. Das ist nur einmal nötig.",
   "setup": "Wählen Sie Ihre Sprache, lesen und akzeptieren Sie die Bedingungen.",
-  "chrome": "Folgen Sie den Schritten in Mac Download Manager, um Chrome zu verbinden:",
+  "chrome": "Folgen Sie den Schritten in Download Manager, um Chrome zu verbinden:",
   "needs": "Erfordert einen Mac mit Apple-Chip (M1 oder neuer) und macOS 14 oder neuer.",
   "names": {
    "a": "Programme",
@@ -96,12 +96,12 @@
   }
  },
  "it": {
-  "title": "Installa Mac Download Manager",
-  "drag": "Trascina Mac Download Manager nella cartella “{a}”.",
-  "open": "Apri Mac Download Manager da “{a}”. macOS avvisa che non può verificare lo sviluppatore. Fai clic su “{d}”.",
-  "allow": "Apri “{s}” → “{p}”, scorri fino a Mac Download Manager e fai clic su “{o}”. Va fatto una sola volta.",
+  "title": "Installa Download Manager",
+  "drag": "Trascina Download Manager nella cartella “{a}”.",
+  "open": "Apri Download Manager da “{a}”. macOS avvisa che non può verificare lo sviluppatore. Fai clic su “{d}”.",
+  "allow": "Apri “{s}” → “{p}”, scorri fino a Download Manager e fai clic su “{o}”. Va fatto una sola volta.",
   "setup": "Scegli la lingua, poi leggi e accetta i termini.",
-  "chrome": "Segui i passaggi in Mac Download Manager per collegare Chrome:",
+  "chrome": "Segui i passaggi in Download Manager per collegare Chrome:",
   "needs": "Richiede un Mac con chip Apple (M1 o successivo) e macOS 14 o successivo.",
   "names": {
    "a": "Applicazioni",
@@ -112,12 +112,12 @@
   }
  },
  "pt": {
-  "title": "Instalar o Mac Download Manager",
-  "drag": "Arraste o Mac Download Manager para a pasta “{a}”.",
-  "open": "Abra o Mac Download Manager em “{a}”. O macOS avisa que não pode verificar o desenvolvedor. Clique em “{d}”.",
-  "allow": "Abra “{s}” → “{p}”, role até o Mac Download Manager e clique em “{o}”. Isso só precisa ser feito uma vez.",
+  "title": "Instalar o Download Manager",
+  "drag": "Arraste o Download Manager para a pasta “{a}”.",
+  "open": "Abra o Download Manager em “{a}”. O macOS avisa que não pode verificar o desenvolvedor. Clique em “{d}”.",
+  "allow": "Abra “{s}” → “{p}”, role até o Download Manager e clique em “{o}”. Isso só precisa ser feito uma vez.",
   "setup": "Escolha o idioma, leia e aceite os termos.",
-  "chrome": "Siga as etapas no Mac Download Manager para conectar o Chrome:",
+  "chrome": "Siga as etapas no Download Manager para conectar o Chrome:",
   "needs": "Requer um Mac com chip da Apple (M1 ou posterior) e macOS 14 ou posterior.",
   "names": {
    "a": "Aplicativos",
@@ -128,12 +128,12 @@
   }
  },
  "nl": {
-  "title": "Mac Download Manager installeren",
-  "drag": "Sleep Mac Download Manager naar de map ‘{a}’.",
-  "open": "Open Mac Download Manager vanuit ‘{a}’. macOS meldt dat de ontwikkelaar niet kan worden geverifieerd. Klik op ‘{d}’.",
-  "allow": "Open ‘{s}’ → ‘{p}’, scrol omlaag naar Mac Download Manager en klik op ‘{o}’. Dit hoeft maar één keer.",
+  "title": "Download Manager installeren",
+  "drag": "Sleep Download Manager naar de map ‘{a}’.",
+  "open": "Open Download Manager vanuit ‘{a}’. macOS meldt dat de ontwikkelaar niet kan worden geverifieerd. Klik op ‘{d}’.",
+  "allow": "Open ‘{s}’ → ‘{p}’, scrol omlaag naar Download Manager en klik op ‘{o}’. Dit hoeft maar één keer.",
   "setup": "Kies uw taal en lees en accepteer de voorwaarden.",
-  "chrome": "Volg de stappen in Mac Download Manager om Chrome te verbinden:",
+  "chrome": "Volg de stappen in Download Manager om Chrome te verbinden:",
   "needs": "Vereist een Mac met Apple-chip (M1 of nieuwer) en macOS 14 of nieuwer.",
   "names": {
    "a": "Apps",
@@ -144,12 +144,12 @@
   }
  },
  "sv": {
-  "title": "Installera Mac Download Manager",
-  "drag": "Dra Mac Download Manager till mappen ”{a}”.",
-  "open": "Öppna Mac Download Manager från ”{a}”. macOS meddelar att utvecklaren inte kan verifieras. Klicka på ”{d}”.",
-  "allow": "Öppna ”{s}” → ”{p}”, rulla ned till Mac Download Manager och klicka på ”{o}”. Det behövs bara en gång.",
+  "title": "Installera Download Manager",
+  "drag": "Dra Download Manager till mappen ”{a}”.",
+  "open": "Öppna Download Manager från ”{a}”. macOS meddelar att utvecklaren inte kan verifieras. Klicka på ”{d}”.",
+  "allow": "Öppna ”{s}” → ”{p}”, rulla ned till Download Manager och klicka på ”{o}”. Det behövs bara en gång.",
   "setup": "Välj språk och läs och godkänn villkoren.",
-  "chrome": "Följ stegen i Mac Download Manager för att ansluta Chrome:",
+  "chrome": "Följ stegen i Download Manager för att ansluta Chrome:",
   "needs": "Kräver en Mac med Apple-chip (M1 eller senare) och macOS 14 eller senare.",
   "names": {
    "a": "Appar",
@@ -160,12 +160,12 @@
   }
  },
  "pl": {
-  "title": "Zainstaluj Mac Download Manager",
-  "drag": "Przeciągnij Mac Download Manager do folderu „{a}”.",
-  "open": "Otwórz Mac Download Manager z folderu „{a}”. macOS poinformuje, że nie może zweryfikować dewelopera. Kliknij „{d}”.",
-  "allow": "Otwórz „{s}” → „{p}”, przewiń w dół do Mac Download Manager i kliknij „{o}”. Wystarczy zrobić to raz.",
+  "title": "Zainstaluj Download Manager",
+  "drag": "Przeciągnij Download Manager do folderu „{a}”.",
+  "open": "Otwórz Download Manager z folderu „{a}”. macOS poinformuje, że nie może zweryfikować dewelopera. Kliknij „{d}”.",
+  "allow": "Otwórz „{s}” → „{p}”, przewiń w dół do Download Manager i kliknij „{o}”. Wystarczy zrobić to raz.",
   "setup": "Wybierz język, a potem przeczytaj i zaakceptuj warunki.",
-  "chrome": "Wykonaj kroki podane we Mac Download Manager, aby połączyć Chrome:",
+  "chrome": "Wykonaj kroki podane we Download Manager, aby połączyć Chrome:",
   "needs": "Wymaga Maca z układem Apple (M1 lub nowszym) i systemu macOS 14 lub nowszego.",
   "names": {
    "a": "Aplikacje",
@@ -176,12 +176,12 @@
   }
  },
  "cs": {
-  "title": "Instalace Mac Download Manager",
-  "drag": "Přetáhněte Mac Download Manager do složky „{a}“.",
-  "open": "Otevřete Mac Download Manager ze složky „{a}“. macOS oznámí, že nemůže ověřit vývojáře. Klikněte na „{d}“.",
-  "allow": "Otevřete „{s}“ → „{p}“, sjeďte dolů k Mac Download Manager a klikněte na „{o}“. Stačí to udělat jednou.",
+  "title": "Instalace Download Manager",
+  "drag": "Přetáhněte Download Manager do složky „{a}“.",
+  "open": "Otevřete Download Manager ze složky „{a}“. macOS oznámí, že nemůže ověřit vývojáře. Klikněte na „{d}“.",
+  "allow": "Otevřete „{s}“ → „{p}“, sjeďte dolů k Download Manager a klikněte na „{o}“. Stačí to udělat jednou.",
   "setup": "Vyberte jazyk, přečtěte si podmínky a přijměte je.",
-  "chrome": "Podle kroků ve Mac Download Manager připojte Chrome:",
+  "chrome": "Podle kroků ve Download Manager připojte Chrome:",
   "needs": "Vyžaduje Mac s čipem Apple (M1 nebo novějším) a macOS 14 nebo novější.",
   "names": {
    "a": "Aplikace",
@@ -192,12 +192,12 @@
   }
  },
  "hu": {
-  "title": "A Mac Download Manager telepítése",
-  "drag": "Húzza a Mac Download Managert az „{a}” mappába.",
-  "open": "Nyissa meg a Mac Download Managert az „{a}” mappából. A macOS jelzi, hogy a fejlesztő nem ellenőrizhető. Kattintson a „{d}” gombra.",
-  "allow": "Nyissa meg: „{s}” → „{p}”, görgessen le a Mac Download Managerig, és kattintson a „{o}” gombra. Ezt csak egyszer kell megtenni.",
+  "title": "A Download Manager telepítése",
+  "drag": "Húzza a Download Managert az „{a}” mappába.",
+  "open": "Nyissa meg a Download Managert az „{a}” mappából. A macOS jelzi, hogy a fejlesztő nem ellenőrizhető. Kattintson a „{d}” gombra.",
+  "allow": "Nyissa meg: „{s}” → „{p}”, görgessen le a Download Managerig, és kattintson a „{o}” gombra. Ezt csak egyszer kell megtenni.",
   "setup": "Válasszon nyelvet, majd olvassa el és fogadja el a feltételeket.",
-  "chrome": "Kövesse a Mac Download Manager lépéseit a Chrome csatlakoztatásához:",
+  "chrome": "Kövesse a Download Manager lépéseit a Chrome csatlakoztatásához:",
   "needs": "Apple chipes Mac (M1 vagy újabb) és macOS 14 vagy újabb szükséges.",
   "names": {
    "a": "Alkalmazások",
@@ -208,12 +208,12 @@
   }
  },
  "ro": {
-  "title": "Instalați Mac Download Manager",
-  "drag": "Trageți Mac Download Manager în dosarul „{a}”.",
-  "open": "Deschideți Mac Download Manager din „{a}”. macOS anunță că nu poate verifica dezvoltatorul. Faceți clic pe „{d}”.",
-  "allow": "Deschideți „{s}” → „{p}”, derulați până la Mac Download Manager și faceți clic pe „{o}”. Se face o singură dată.",
+  "title": "Instalați Download Manager",
+  "drag": "Trageți Download Manager în dosarul „{a}”.",
+  "open": "Deschideți Download Manager din „{a}”. macOS anunță că nu poate verifica dezvoltatorul. Faceți clic pe „{d}”.",
+  "allow": "Deschideți „{s}” → „{p}”, derulați până la Download Manager și faceți clic pe „{o}”. Se face o singură dată.",
   "setup": "Alegeți limba, apoi citiți și acceptați termenii.",
-  "chrome": "Urmați pașii din Mac Download Manager pentru a conecta Chrome:",
+  "chrome": "Urmați pașii din Download Manager pentru a conecta Chrome:",
   "needs": "Necesită un Mac cu cip Apple (M1 sau mai nou) și macOS 14 sau mai nou.",
   "names": {
    "a": "Aplicații",
@@ -224,12 +224,12 @@
   }
  },
  "el": {
-  "title": "Εγκατάσταση του Mac Download Manager",
-  "drag": "Σύρετε το Mac Download Manager στον φάκελο «{a}».",
-  "open": "Ανοίξτε το Mac Download Manager από τον φάκελο «{a}». Το macOS θα αναφέρει ότι δεν μπορεί να επαληθεύσει τον προγραμματιστή. Κάντε κλικ στο «{d}».",
-  "allow": "Ανοίξτε «{s}» → «{p}», κάντε κύλιση μέχρι το Mac Download Manager και κλικ στο «{o}». Χρειάζεται μόνο μία φορά.",
+  "title": "Εγκατάσταση του Download Manager",
+  "drag": "Σύρετε το Download Manager στον φάκελο «{a}».",
+  "open": "Ανοίξτε το Download Manager από τον φάκελο «{a}». Το macOS θα αναφέρει ότι δεν μπορεί να επαληθεύσει τον προγραμματιστή. Κάντε κλικ στο «{d}».",
+  "allow": "Ανοίξτε «{s}» → «{p}», κάντε κύλιση μέχρι το Download Manager και κλικ στο «{o}». Χρειάζεται μόνο μία φορά.",
   "setup": "Επιλέξτε γλώσσα, διαβάστε και αποδεχτείτε τους όρους.",
-  "chrome": "Ακολουθήστε τα βήματα στο Mac Download Manager για να συνδέσετε το Chrome:",
+  "chrome": "Ακολουθήστε τα βήματα στο Download Manager για να συνδέσετε το Chrome:",
   "needs": "Απαιτείται Mac με chip Apple (M1 ή νεότερο) και macOS 14 ή νεότερο.",
   "names": {
    "a": "Εφαρμογές",
@@ -240,12 +240,12 @@
   }
  },
  "ru": {
-  "title": "Установка Mac Download Manager",
-  "drag": "Перетащите Mac Download Manager в папку «{a}».",
-  "open": "Откройте Mac Download Manager из папки «{a}». macOS сообщит, что не может проверить разработчика. Нажмите «{d}».",
-  "allow": "Откройте «{s}» → «{p}», прокрутите вниз до Mac Download Manager и нажмите «{o}». Это нужно сделать только один раз.",
+  "title": "Установка Download Manager",
+  "drag": "Перетащите Download Manager в папку «{a}».",
+  "open": "Откройте Download Manager из папки «{a}». macOS сообщит, что не может проверить разработчика. Нажмите «{d}».",
+  "allow": "Откройте «{s}» → «{p}», прокрутите вниз до Download Manager и нажмите «{o}». Это нужно сделать только один раз.",
   "setup": "Выберите язык, прочитайте и примите условия.",
-  "chrome": "Подключите Chrome, следуя подсказкам в Mac Download Manager:",
+  "chrome": "Подключите Chrome, следуя подсказкам в Download Manager:",
   "needs": "Нужен Mac с чипом Apple (M1 или новее) и macOS 14 или новее.",
   "names": {
    "a": "Программы",
@@ -256,12 +256,12 @@
   }
  },
  "uk": {
-  "title": "Установлення Mac Download Manager",
-  "drag": "Перетягніть Mac Download Manager до папки «{a}».",
-  "open": "Відкрийте Mac Download Manager із папки «{a}». macOS повідомить, що не може перевірити розробника. Натисніть «{d}».",
-  "allow": "Відкрийте «{s}» → «{p}», прокрутіть униз до Mac Download Manager і натисніть «{o}». Це потрібно зробити лише один раз.",
+  "title": "Установлення Download Manager",
+  "drag": "Перетягніть Download Manager до папки «{a}».",
+  "open": "Відкрийте Download Manager із папки «{a}». macOS повідомить, що не може перевірити розробника. Натисніть «{d}».",
+  "allow": "Відкрийте «{s}» → «{p}», прокрутіть униз до Download Manager і натисніть «{o}». Це потрібно зробити лише один раз.",
   "setup": "Виберіть мову, прочитайте та прийміть умови.",
-  "chrome": "Підключіть Chrome за підказками у Mac Download Manager:",
+  "chrome": "Підключіть Chrome за підказками у Download Manager:",
   "needs": "Потрібен Mac із чипом Apple (M1 або новішим) і macOS 14 або новіша.",
   "names": {
    "a": "Програми",
@@ -272,12 +272,12 @@
   }
  },
  "tr": {
-  "title": "Mac Download Manager’ı yükleyin",
-  "drag": "Mac Download Manager’ı “{a}” klasörüne sürükleyin.",
-  "open": "Mac Download Manager’ı “{a}” klasöründen açın. macOS geliştiricinin doğrulanamadığını bildirir. “{d}” düğmesine tıklayın.",
-  "allow": "“{s}” → “{p}” bölümünü açın, aşağı kaydırıp Mac Download Manager’ı bulun ve “{o}” düğmesine tıklayın. Bunu yalnızca bir kez yaparsınız.",
+  "title": "Download Manager’ı yükleyin",
+  "drag": "Download Manager’ı “{a}” klasörüne sürükleyin.",
+  "open": "Download Manager’ı “{a}” klasöründen açın. macOS geliştiricinin doğrulanamadığını bildirir. “{d}” düğmesine tıklayın.",
+  "allow": "“{s}” → “{p}” bölümünü açın, aşağı kaydırıp Download Manager’ı bulun ve “{o}” düğmesine tıklayın. Bunu yalnızca bir kez yaparsınız.",
   "setup": "Dilinizi seçin, koşulları okuyup kabul edin.",
-  "chrome": "Chrome’u bağlamak için Mac Download Manager’daki adımları izleyin:",
+  "chrome": "Chrome’u bağlamak için Download Manager’daki adımları izleyin:",
   "needs": "Apple çipli bir Mac (M1 veya sonrası) ve macOS 14 veya sonrası gerekir.",
   "names": {
    "a": "Uygulamalar",
@@ -288,12 +288,12 @@
   }
  },
  "ar": {
-  "title": "تثبيت Mac Download Manager",
-  "drag": "اسحب Mac Download Manager إلى مجلد «{a}».",
-  "open": "افتح Mac Download Manager من «{a}». سيخبرك macOS بأنه لا يمكن التحقق من المطوّر. انقر على «{d}».",
-  "allow": "افتح «{s}» ثم «{p}»، ومرّر لأسفل إلى Mac Download Manager وانقر على «{o}». تفعل ذلك مرة واحدة فقط.",
+  "title": "تثبيت Download Manager",
+  "drag": "اسحب Download Manager إلى مجلد «{a}».",
+  "open": "افتح Download Manager من «{a}». سيخبرك macOS بأنه لا يمكن التحقق من المطوّر. انقر على «{d}».",
+  "allow": "افتح «{s}» ثم «{p}»، ومرّر لأسفل إلى Download Manager وانقر على «{o}». تفعل ذلك مرة واحدة فقط.",
   "setup": "اختر لغتك، ثم اقرأ الشروط ووافق عليها.",
-  "chrome": "اتبع الخطوات في Mac Download Manager لتوصيل Chrome:",
+  "chrome": "اتبع الخطوات في Download Manager لتوصيل Chrome:",
   "needs": "يتطلب جهاز Mac بشريحة Apple (‏M1 أو أحدث) و macOS 14 أو أحدث.",
   "names": {
    "a": "التطبيقات",
@@ -304,12 +304,12 @@
   }
  },
  "fa": {
-  "title": "نصب Mac Download Manager",
-  "drag": "Mac Download Manager را به پوشهٔ «{a}» بکشید.",
-  "open": "Mac Download Manager را از «{a}» باز کنید. macOS می‌گوید نمی‌تواند سازنده را تأیید کند. روی «{d}» کلیک کنید.",
-  "allow": "«{s}» و سپس «{p}» را باز کنید، پایین بروید تا Mac Download Manager را ببینید و روی «{o}» کلیک کنید. فقط یک بار لازم است.",
+  "title": "نصب Download Manager",
+  "drag": "Download Manager را به پوشهٔ «{a}» بکشید.",
+  "open": "Download Manager را از «{a}» باز کنید. macOS می‌گوید نمی‌تواند سازنده را تأیید کند. روی «{d}» کلیک کنید.",
+  "allow": "«{s}» و سپس «{p}» را باز کنید، پایین بروید تا Download Manager را ببینید و روی «{o}» کلیک کنید. فقط یک بار لازم است.",
   "setup": "زبان خود را انتخاب کنید، شرایط را بخوانید و بپذیرید.",
-  "chrome": "برای اتصال Chrome مراحل داخل Mac Download Manager را دنبال کنید:",
+  "chrome": "برای اتصال Chrome مراحل داخل Download Manager را دنبال کنید:",
   "needs": "به مک با تراشهٔ Apple (‏M1 یا جدیدتر) و macOS 14 یا جدیدتر نیاز دارد.",
   "names": {
    "a": "Applications",
@@ -320,12 +320,12 @@
   }
  },
  "he": {
-  "title": "התקנת Mac Download Manager",
-  "drag": "יש לגרור את Mac Download Manager לתיקייה \"{a}\".",
-  "open": "יש לפתוח את Mac Download Manager מתוך \"{a}\". ב-macOS תופיע הודעה שלא ניתן לאמת את המפתח. יש ללחוץ על \"{d}\".",
-  "allow": "יש לפתוח את \"{s}\" ואז \"{p}\", לגלול מטה אל Mac Download Manager וללחוץ על \"{o}\". צריך לעשות זאת פעם אחת בלבד.",
+  "title": "התקנת Download Manager",
+  "drag": "יש לגרור את Download Manager לתיקייה \"{a}\".",
+  "open": "יש לפתוח את Download Manager מתוך \"{a}\". ב-macOS תופיע הודעה שלא ניתן לאמת את המפתח. יש ללחוץ על \"{d}\".",
+  "allow": "יש לפתוח את \"{s}\" ואז \"{p}\", לגלול מטה אל Download Manager וללחוץ על \"{o}\". צריך לעשות זאת פעם אחת בלבד.",
   "setup": "יש לבחור שפה, לקרוא את התנאים ולאשר אותם.",
-  "chrome": "כדי לחבר את Chrome, יש לבצע את השלבים שמוצגים ב-Mac Download Manager:",
+  "chrome": "כדי לחבר את Chrome, יש לבצע את השלבים שמוצגים ב-Download Manager:",
   "needs": "נדרש Mac עם שבב Apple (‏M1 ואילך) ו-macOS 14 ואילך.",
   "names": {
    "a": "יישומים",
@@ -336,12 +336,12 @@
   }
  },
  "ur": {
-  "title": "Mac Download Manager انسٹال کریں",
-  "drag": "Mac Download Manager کو “{a}” فولڈر میں گھسیٹیں۔",
-  "open": "“{a}” سے Mac Download Manager کھولیں۔ macOS بتائے گا کہ ڈیولپر کی تصدیق نہیں ہو سکتی۔ “{d}” پر کلک کریں۔",
-  "allow": "“{s}” اور پھر “{p}” کھولیں، نیچے Mac Download Manager تک جائیں اور “{o}” پر کلک کریں۔ یہ صرف ایک بار کرنا ہے۔",
+  "title": "Download Manager انسٹال کریں",
+  "drag": "Download Manager کو “{a}” فولڈر میں گھسیٹیں۔",
+  "open": "“{a}” سے Download Manager کھولیں۔ macOS بتائے گا کہ ڈیولپر کی تصدیق نہیں ہو سکتی۔ “{d}” پر کلک کریں۔",
+  "allow": "“{s}” اور پھر “{p}” کھولیں، نیچے Download Manager تک جائیں اور “{o}” پر کلک کریں۔ یہ صرف ایک بار کرنا ہے۔",
   "setup": "اپنی زبان منتخب کریں، پھر شرائط پڑھ کر قبول کریں۔",
-  "chrome": "Chrome کو جوڑنے کے لیے Mac Download Manager میں دیے گئے مراحل پر عمل کریں:",
+  "chrome": "Chrome کو جوڑنے کے لیے Download Manager میں دیے گئے مراحل پر عمل کریں:",
   "needs": "Apple چپ والا Mac (‏M1 یا نیا) اور macOS 14 یا نیا درکار ہے۔",
   "names": {
    "a": "Applications",
@@ -352,12 +352,12 @@
   }
  },
  "hi": {
-  "title": "Mac Download Manager इंस्टॉल करें",
-  "drag": "Mac Download Manager को “{a}” फ़ोल्डर में खींचें।",
-  "open": "“{a}” से Mac Download Manager खोलें। macOS बताएगा कि डेवलपर की पुष्टि नहीं हो सकती। “{d}” पर क्लिक करें।",
-  "allow": "“{s}” → “{p}” खोलें, नीचे Mac Download Manager तक जाएँ और “{o}” पर क्लिक करें। यह सिर्फ़ एक बार करना है।",
+  "title": "Download Manager इंस्टॉल करें",
+  "drag": "Download Manager को “{a}” फ़ोल्डर में खींचें।",
+  "open": "“{a}” से Download Manager खोलें। macOS बताएगा कि डेवलपर की पुष्टि नहीं हो सकती। “{d}” पर क्लिक करें।",
+  "allow": "“{s}” → “{p}” खोलें, नीचे Download Manager तक जाएँ और “{o}” पर क्लिक करें। यह सिर्फ़ एक बार करना है।",
   "setup": "अपनी भाषा चुनें, फिर शर्तें पढ़कर स्वीकार करें।",
-  "chrome": "Chrome को जोड़ने के लिए Mac Download Manager में दिए गए चरणों का पालन करें:",
+  "chrome": "Chrome को जोड़ने के लिए Download Manager में दिए गए चरणों का पालन करें:",
   "needs": "Apple चिप वाला Mac (M1 या नया) और macOS 14 या नया ज़रूरी है।",
   "names": {
    "a": "ऐप्लिकेशन",
@@ -368,12 +368,12 @@
   }
  },
  "bn": {
-  "title": "Mac Download Manager ইনস্টল করুন",
-  "drag": "Mac Download Manager কে “{a}” ফোল্ডারে টেনে আনুন।",
-  "open": "“{a}” থেকে Mac Download Manager খুলুন। macOS জানাবে যে ডেভেলপারকে যাচাই করা যাচ্ছে না। “{d}” এ ক্লিক করুন।",
-  "allow": "“{s}” → “{p}” খুলুন, নিচে Mac Download Manager পর্যন্ত যান এবং “{o}” এ ক্লিক করুন। এটি শুধু একবার করতে হয়।",
+  "title": "Download Manager ইনস্টল করুন",
+  "drag": "Download Manager কে “{a}” ফোল্ডারে টেনে আনুন।",
+  "open": "“{a}” থেকে Download Manager খুলুন। macOS জানাবে যে ডেভেলপারকে যাচাই করা যাচ্ছে না। “{d}” এ ক্লিক করুন।",
+  "allow": "“{s}” → “{p}” খুলুন, নিচে Download Manager পর্যন্ত যান এবং “{o}” এ ক্লিক করুন। এটি শুধু একবার করতে হয়।",
   "setup": "আপনার ভাষা বেছে নিন, তারপর শর্তাবলি পড়ে সম্মতি দিন।",
-  "chrome": "Chrome সংযুক্ত করতে Mac Download Manager এর ধাপগুলো অনুসরণ করুন:",
+  "chrome": "Chrome সংযুক্ত করতে Download Manager এর ধাপগুলো অনুসরণ করুন:",
   "needs": "Apple চিপযুক্ত Mac (M1 বা নতুন) এবং macOS 14 বা নতুন প্রয়োজন।",
   "names": {
    "a": "Applications",
@@ -384,12 +384,12 @@
   }
  },
  "ta": {
-  "title": "Mac Download Manager ஐ நிறுவவும்",
-  "drag": "Mac Download Manager ஐ “{a}” கோப்புறைக்கு இழுக்கவும்.",
-  "open": "“{a}” இலிருந்து Mac Download Manager ஐத் திறக்கவும். உருவாக்குநரைச் சரிபார்க்க முடியவில்லை என macOS தெரிவிக்கும். “{d}” ஐக் கிளிக் செய்யவும்.",
-  "allow": "“{s}” → “{p}” ஐத் திறந்து, கீழே Mac Download Manager வரை சென்று “{o}” ஐக் கிளிக் செய்யவும். இதை ஒரு முறை மட்டும் செய்தால் போதும்.",
+  "title": "Download Manager ஐ நிறுவவும்",
+  "drag": "Download Manager ஐ “{a}” கோப்புறைக்கு இழுக்கவும்.",
+  "open": "“{a}” இலிருந்து Download Manager ஐத் திறக்கவும். உருவாக்குநரைச் சரிபார்க்க முடியவில்லை என macOS தெரிவிக்கும். “{d}” ஐக் கிளிக் செய்யவும்.",
+  "allow": "“{s}” → “{p}” ஐத் திறந்து, கீழே Download Manager வரை சென்று “{o}” ஐக் கிளிக் செய்யவும். இதை ஒரு முறை மட்டும் செய்தால் போதும்.",
   "setup": "உங்கள் மொழியைத் தேர்ந்தெடுத்து, விதிமுறைகளைப் படித்து ஏற்கவும்.",
-  "chrome": "Chrome ஐ இணைக்க Mac Download Manager இல் உள்ள படிகளைப் பின்பற்றவும்:",
+  "chrome": "Chrome ஐ இணைக்க Download Manager இல் உள்ள படிகளைப் பின்பற்றவும்:",
   "needs": "Apple சிப் கொண்ட Mac (M1 அல்லது புதியது), macOS 14 அல்லது புதியது தேவை.",
   "names": {
    "a": "Applications",
@@ -400,12 +400,12 @@
   }
  },
  "th": {
-  "title": "ติดตั้ง Mac Download Manager",
-  "drag": "ลาก Mac Download Manager ไปยังโฟลเดอร์ “{a}”",
-  "open": "เปิด Mac Download Manager จาก “{a}” macOS จะแจ้งว่าไม่สามารถตรวจสอบยืนยันผู้พัฒนาได้ ให้คลิก “{d}”",
-  "allow": "เปิด “{s}” → “{p}” เลื่อนลงไปที่ Mac Download Manager แล้วคลิก “{o}” ทำเพียงครั้งเดียว",
+  "title": "ติดตั้ง Download Manager",
+  "drag": "ลาก Download Manager ไปยังโฟลเดอร์ “{a}”",
+  "open": "เปิด Download Manager จาก “{a}” macOS จะแจ้งว่าไม่สามารถตรวจสอบยืนยันผู้พัฒนาได้ ให้คลิก “{d}”",
+  "allow": "เปิด “{s}” → “{p}” เลื่อนลงไปที่ Download Manager แล้วคลิก “{o}” ทำเพียงครั้งเดียว",
   "setup": "เลือกภาษา แล้วอ่านและยอมรับข้อกำหนด",
-  "chrome": "ทำตามขั้นตอนใน Mac Download Manager เพื่อเชื่อมต่อ Chrome:",
+  "chrome": "ทำตามขั้นตอนใน Download Manager เพื่อเชื่อมต่อ Chrome:",
   "needs": "ต้องใช้ Mac ที่มีชิป Apple (M1 ขึ้นไป) และ macOS 14 ขึ้นไป",
   "names": {
    "a": "แอปพลิเคชัน",
@@ -416,12 +416,12 @@
   }
  },
  "vi": {
-  "title": "Cài đặt Mac Download Manager",
-  "drag": "Kéo Mac Download Manager vào thư mục “{a}”.",
-  "open": "Mở Mac Download Manager từ “{a}”. macOS sẽ báo không thể xác minh nhà phát triển. Bấm “{d}”.",
-  "allow": "Mở “{s}” → “{p}”, cuộn xuống Mac Download Manager rồi bấm “{o}”. Chỉ cần làm một lần.",
+  "title": "Cài đặt Download Manager",
+  "drag": "Kéo Download Manager vào thư mục “{a}”.",
+  "open": "Mở Download Manager từ “{a}”. macOS sẽ báo không thể xác minh nhà phát triển. Bấm “{d}”.",
+  "allow": "Mở “{s}” → “{p}”, cuộn xuống Download Manager rồi bấm “{o}”. Chỉ cần làm một lần.",
   "setup": "Chọn ngôn ngữ, sau đó đọc và chấp nhận điều khoản.",
-  "chrome": "Làm theo các bước trong Mac Download Manager để kết nối Chrome:",
+  "chrome": "Làm theo các bước trong Download Manager để kết nối Chrome:",
   "needs": "Cần máy Mac dùng chip Apple (M1 trở lên) và macOS 14 trở lên.",
   "names": {
    "a": "Ứng dụng",
@@ -432,12 +432,12 @@
   }
  },
  "id": {
-  "title": "Instal Mac Download Manager",
-  "drag": "Seret Mac Download Manager ke folder “{a}”.",
-  "open": "Buka Mac Download Manager dari “{a}”. macOS akan memberi tahu bahwa pengembang tidak dapat diverifikasi. Klik “{d}”.",
-  "allow": "Buka “{s}” → “{p}”, gulir ke bawah ke Mac Download Manager, lalu klik “{o}”. Ini hanya perlu dilakukan sekali.",
+  "title": "Instal Download Manager",
+  "drag": "Seret Download Manager ke folder “{a}”.",
+  "open": "Buka Download Manager dari “{a}”. macOS akan memberi tahu bahwa pengembang tidak dapat diverifikasi. Klik “{d}”.",
+  "allow": "Buka “{s}” → “{p}”, gulir ke bawah ke Download Manager, lalu klik “{o}”. Ini hanya perlu dilakukan sekali.",
   "setup": "Pilih bahasa, lalu baca dan setujui ketentuannya.",
-  "chrome": "Ikuti langkah di Mac Download Manager untuk menghubungkan Chrome:",
+  "chrome": "Ikuti langkah di Download Manager untuk menghubungkan Chrome:",
   "needs": "Memerlukan Mac dengan chip Apple (M1 atau lebih baru) dan macOS 14 atau lebih baru.",
   "names": {
    "a": "Aplikasi",
@@ -448,12 +448,12 @@
   }
  },
  "ms": {
-  "title": "Pasang Mac Download Manager",
-  "drag": "Seret Mac Download Manager ke folder “{a}”.",
-  "open": "Buka Mac Download Manager daripada “{a}”. macOS akan memaklumkan bahawa pembangun tidak dapat disahkan. Klik “{d}”.",
-  "allow": "Buka “{s}” → “{p}”, tatal ke bawah hingga Mac Download Manager dan klik “{o}”. Ini hanya perlu dibuat sekali.",
+  "title": "Pasang Download Manager",
+  "drag": "Seret Download Manager ke folder “{a}”.",
+  "open": "Buka Download Manager daripada “{a}”. macOS akan memaklumkan bahawa pembangun tidak dapat disahkan. Klik “{d}”.",
+  "allow": "Buka “{s}” → “{p}”, tatal ke bawah hingga Download Manager dan klik “{o}”. Ini hanya perlu dibuat sekali.",
   "setup": "Pilih bahasa anda, kemudian baca dan terima terma.",
-  "chrome": "Ikut langkah dalam Mac Download Manager untuk menyambungkan Chrome:",
+  "chrome": "Ikut langkah dalam Download Manager untuk menyambungkan Chrome:",
   "needs": "Memerlukan Mac dengan cip Apple (M1 atau lebih baharu) dan macOS 14 atau lebih baharu.",
   "names": {
    "a": "Aplikasi",
@@ -464,12 +464,12 @@
   }
  },
  "fil": {
-  "title": "I-install ang Mac Download Manager",
-  "drag": "I-drag ang Mac Download Manager sa folder na “{a}”.",
-  "open": "Buksan ang Mac Download Manager mula sa “{a}”. Sasabihin ng macOS na hindi ma-verify ang developer. I-click ang “{d}”.",
-  "allow": "Buksan ang “{s}” → “{p}”, mag-scroll pababa sa Mac Download Manager at i-click ang “{o}”. Isang beses lang ito gagawin.",
+  "title": "I-install ang Download Manager",
+  "drag": "I-drag ang Download Manager sa folder na “{a}”.",
+  "open": "Buksan ang Download Manager mula sa “{a}”. Sasabihin ng macOS na hindi ma-verify ang developer. I-click ang “{d}”.",
+  "allow": "Buksan ang “{s}” → “{p}”, mag-scroll pababa sa Download Manager at i-click ang “{o}”. Isang beses lang ito gagawin.",
   "setup": "Piliin ang iyong wika, saka basahin at tanggapin ang mga tuntunin.",
-  "chrome": "Sundin ang mga hakbang sa Mac Download Manager para ikonekta ang Chrome:",
+  "chrome": "Sundin ang mga hakbang sa Download Manager para ikonekta ang Chrome:",
   "needs": "Kailangan ng Mac na may Apple chip (M1 o mas bago) at macOS 14 o mas bago.",
   "names": {
    "a": "Applications",
@@ -480,12 +480,12 @@
   }
  },
  "ja": {
-  "title": "Mac Download Manager をインストール",
-  "drag": "Mac Download Manager を「{a}」にドラッグします。",
-  "open": "「{a}」から Mac Download Manager を開きます。開発元を検証できないと表示されたら「{d}」をクリックします。",
-  "allow": "「{s}」→「{p}」を開き、下にスクロールして Mac Download Manager の「{o}」をクリックします。この操作は一度だけです。",
+  "title": "Download Manager をインストール",
+  "drag": "Download Manager を「{a}」にドラッグします。",
+  "open": "「{a}」から Download Manager を開きます。開発元を検証できないと表示されたら「{d}」をクリックします。",
+  "allow": "「{s}」→「{p}」を開き、下にスクロールして Download Manager の「{o}」をクリックします。この操作は一度だけです。",
   "setup": "言語を選び、規約を読んで同意します。",
-  "chrome": "Mac Download Manager の案内に従って Chrome を接続します。",
+  "chrome": "Download Manager の案内に従って Chrome を接続します。",
   "needs": "Apple チップ搭載の Mac（M1 以降）と macOS 14 以降が必要です。",
   "names": {
    "a": "アプリケーション",
@@ -496,12 +496,12 @@
   }
  },
  "ko": {
-  "title": "Mac Download Manager 설치",
-  "drag": "Mac Download Manager를 ‘{a}’ 폴더로 드래그하세요.",
-  "open": "‘{a}’에서 Mac Download Manager를 여세요. macOS에서 개발자를 확인할 수 없다고 표시하면 ‘{d}’를 클릭하세요.",
-  "allow": "‘{s}’ → ‘{p}’을 열고 아래로 스크롤하여 Mac Download Manager의 ‘{o}’를 클릭하세요. 한 번만 하면 됩니다.",
+  "title": "Download Manager 설치",
+  "drag": "Download Manager를 ‘{a}’ 폴더로 드래그하세요.",
+  "open": "‘{a}’에서 Download Manager를 여세요. macOS에서 개발자를 확인할 수 없다고 표시하면 ‘{d}’를 클릭하세요.",
+  "allow": "‘{s}’ → ‘{p}’을 열고 아래로 스크롤하여 Download Manager의 ‘{o}’를 클릭하세요. 한 번만 하면 됩니다.",
   "setup": "언어를 선택하고 약관을 읽은 후 동의하세요.",
-  "chrome": "Mac Download Manager의 안내에 따라 Chrome을 연결하세요:",
+  "chrome": "Download Manager의 안내에 따라 Chrome을 연결하세요:",
   "needs": "Apple 칩이 탑재된 Mac(M1 이상)과 macOS 14 이상이 필요합니다.",
   "names": {
    "a": "응용 프로그램",

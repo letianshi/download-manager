@@ -9,11 +9,11 @@ final class Awake{
  static let shared=Awake()
  private var token:NSObjectProtocol?
  func update(_ on:Bool){
-  if on,token==nil{token=ProcessInfo.processInfo.beginActivity(options:.idleSystemSleepDisabled,reason:"Mac Download Manager downloads")}
+  if on,token==nil{token=ProcessInfo.processInfo.beginActivity(options:.idleSystemSleepDisabled,reason:"Download Manager downloads")}
   else if !on,let t=token{ProcessInfo.processInfo.endActivity(t);token=nil}
  }
 }
-// 系统通知⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠：Mac Download Manager 在前台时不发。第一次要发时才请求权限
+// 系统通知⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠：Download Manager 在前台时不发。第一次要发时才请求权限
 final class Notices:NSObject,UNUserNotificationCenterDelegate{
  static let shared=Notices()
  func setup(){if !isolated{UNUserNotificationCenter.current().delegate=self}}
@@ -50,7 +50,7 @@ struct DailyOptions:View{
   Toggle("网络中断或睡眠后自动继续下载",isOn:Binding(get:{m.prefs.autoResume != false},set:{m.prefs.autoResume=$0}))
   Toggle("下载时不让 Mac 自动睡眠",isOn:Binding(get:{m.prefs.keepAwake != false},set:{m.prefs.keepAwake=$0}))
   Toggle("下载完成或失败时发系统通知",isOn:Binding(get:{m.prefs.notify != false},set:{m.prefs.notify=$0}))
-  Toggle("登录 Mac 时自动打开 Mac Download Manager",isOn:Binding(get:{LoginItem.on},set:{LoginItem.set($0);m.objectWillChange.send()}))
+  Toggle("登录 Mac 时自动打开 Download Manager",isOn:Binding(get:{LoginItem.on},set:{LoginItem.set($0);m.objectWillChange.send()}))
   FinishOptions(m:m)
  }
 }

@@ -1,8 +1,8 @@
-# Gizlilik politikası · Mac Download Manager
+# Gizlilik politikası · Download Manager
 
 <!--nav-->
 
-[Kullanım koşulları](TERMS.tr.md) · [Mac Download Manager](../i18n/README.tr.md)
+[Kullanım koşulları](TERMS.tr.md) · [Download Manager](../i18n/README.tr.md)
 
 <sub>[English](../../PRIVACY.md) · [简体中文](PRIVACY.zh-Hans.md) · [繁體中文](PRIVACY.zh-Hant.md) · [Español](PRIVACY.es.md) · [Français](PRIVACY.fr.md) · [Deutsch](PRIVACY.de.md) · [Italiano](PRIVACY.it.md) · [Português](PRIVACY.pt.md) · [Nederlands](PRIVACY.nl.md) · [Svenska](PRIVACY.sv.md) · [Polski](PRIVACY.pl.md) · [Čeština](PRIVACY.cs.md) · [Magyar](PRIVACY.hu.md) · [Română](PRIVACY.ro.md) · [Ελληνικά](PRIVACY.el.md) · [Русский](PRIVACY.ru.md) · [Українська](PRIVACY.uk.md) · **Türkçe** · [العربية](PRIVACY.ar.md) · [فارسی](PRIVACY.fa.md) · [עברית](PRIVACY.he.md) · [اردو](PRIVACY.ur.md) · [हिन्दी](PRIVACY.hi.md) · [বাংলা](PRIVACY.bn.md) · [தமிழ்](PRIVACY.ta.md) · [ไทย](PRIVACY.th.md) · [Tiếng Việt](PRIVACY.vi.md) · [Bahasa Indonesia](PRIVACY.id.md) · [Bahasa Melayu](PRIVACY.ms.md) · [Filipino](PRIVACY.fil.md) · [日本語](PRIVACY.ja.md) · [한국어](PRIVACY.ko.md)</sub>
 
@@ -17,7 +17,7 @@ Yürürlük tarihi: 2026-12-31
 - İndirmeleriniz, geçmişiniz ve ayarlarınız Mac’inizde kalır.
 - Uygulama yalnızca indirme yaptığınız sitelere ve kullanmayı seçtiğiniz hizmetlere bağlanır.
 
-Bu politika Mac Download Manager (“uygulama”) ve tarayıcı uzantısını kapsar.
+Bu politika Download Manager (“uygulama”) ve tarayıcı uzantısını kapsar.
 
 ## 1. Verilerinizden kim sorumlu
 

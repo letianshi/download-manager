@@ -2,15 +2,15 @@
 
 <img src="docs/images/icon.png" width="112" alt="">
 
-# Mac Download Manager
+# Download Manager
 
 **Mac 上的免费下载管理器。**<br>网页视频选好清晰度就能保存，大文件断了可以接着下。
 
-<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="docs/images/buttons/download-zh-Hans.webp" height="60" alt="下载 Mac 版"></a>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="docs/images/buttons/download-zh-Hans.webp" height="60" alt="下载 Mac 版"></a>
 
 或者[在终端里用一行命令安装](#安装)
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=版本&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/语言-32-2e7d32) [![License](https://img.shields.io/badge/许可-PolyForm%20Noncommercial-8a6d3b)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=版本&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/语言-32-2e7d32) [![License](https://img.shields.io/badge/许可-PolyForm%20Noncommercial-8a6d3b)](LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -42,7 +42,7 @@
 
 ### 保存正在看的视频
 
-播放视频，点播放器上的按钮，选择清晰度，就像上面的演示。网页只提供分段时，Mac Download Manager 可以边播放边保存。
+播放视频，点播放器上的按钮，选择清晰度，就像上面的演示。网页只提供分段时，Download Manager 可以边播放边保存。
 
 ### 大文件断了不用重来
 
@@ -56,7 +56,7 @@
 
 ### 还能这样用
 
-| 你想… | Mac Download Manager 的做法 |
+| 你想… | Download Manager 的做法 |
 | --- | --- |
 | **保存网页上的所有内容** | 列出页面里的图片、视频和文件，勾选需要的 |
 | **追播客、频道或播放列表** | 订阅一次，应用打开时会自动下载新内容 |
@@ -64,7 +64,7 @@
 | **只要声音，或者只要一段** | 保存为 M4A 或 MP3，截取片段，还能在本机把语音转成字幕 |
 | **从 GitHub、Hugging Face 或 Google Drive 挑文件** | 粘贴链接，勾选要的文件 |
 | **用手机添加下载** | 在同一网络里打开 Mac 提供的网页，粘贴链接 |
-| **让 AI 助手来做** | 用 MCP 连接助手，或者用 `mdm` 命令 |
+| **让 AI 助手来做** | 用 MCP 连接助手，或者用 `dm` 命令 |
 
 > [!IMPORTANT]
 > 请只下载你有权保存的内容。
@@ -95,7 +95,7 @@
 ### 用终端安装
 
 ```bash
-curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh | bash
+curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | bash
 ```
 
 脚本会下载最新版本，核对 SHA-256，再装到“应用程序”。不需要管理员密码，也不改系统设置。更新时先退出应用，再运行同一行。
@@ -104,9 +104,9 @@ curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh
 
 ### 用安装包安装
 
-1. 在 [Releases](https://github.com/letianshi/mac-download-manager/releases/latest) 下载 dmg 文件，打开后把 Mac Download Manager 拖到“应用程序”。
+1. 在 [Releases](https://github.com/letianshi/download-manager/releases/latest) 下载 dmg 文件，打开后把 Download Manager 拖到“应用程序”。
 2. 打开应用。它没有经过苹果公证，macOS 会提示无法验证开发者，点“**完成**”。
-3. 到“**系统设置 → 隐私与安全**”，在页面下方找到 Mac Download Manager，点“**仍要打开**”。只需要一次。
+3. 到“**系统设置 → 隐私与安全**”，在页面下方找到 Download Manager，点“**仍要打开**”。只需要一次。
 
 安装包里有 32 种语言的安装说明。更新时先退出应用，再替换“应用程序”里的旧版本，下载记录和设置会保留。
 
@@ -139,7 +139,7 @@ Microsoft Edge、Brave、Vivaldi、Opera、Arc 和 Chromium 可以使用同一�
 
 ## 限制
 
-- 不支持受 DRM 保护的内容，例如 Netflix 和 Spotify。Mac Download Manager 不绕过付费、登录或人机验证。
+- 不支持受 DRM 保护的内容，例如 Netflix 和 Spotify。Download Manager 不绕过付费、登录或人机验证。
 - 网站经常变化，不保证每个网站都能用。
 - 暂不支持 DASH 直播。
 - 目前只在一台 Mac 上测试过，欢迎反馈其他机型和 macOS 14 的使用情况。
@@ -196,7 +196,7 @@ Microsoft Edge、Brave、Vivaldi、Opera、Arc 和 Chromium 可以使用同一�
 | 文档 | 内容 |
 | --- | --- |
 | [常见问题](docs/faq.zh-CN.md) | 解决问题、已知限制、更新和卸载 |
-| [命令行、AI 助手和手机](docs/automation.zh-CN.md) | `mdm` 命令、MCP、aria2 和手机控制 |
+| [命令行、AI 助手和手机](docs/automation.zh-CN.md) | `dm` 命令、MCP、aria2 和手机控制 |
 | [编写插件](docs/plugins.md) | 增加对某个网站的支持 |
 | [开发说明](docs/development.zh-CN.md) | 构建、测试和代码结构 |
 | [参与贡献](docs/contributing.zh-CN.md) | 怎样提交修改，以及你授予的权利 |
@@ -218,7 +218,7 @@ English、简体中文、繁體中文、Español、Français、Deutsch、Italian
 
 ## 参与
 
-遇到问题或有建议，欢迎[提交 Issue](https://github.com/letianshi/mac-download-manager/issues/new/choose)。Issue 是公开的，不要填写密码或带签名的链接。也特别欢迎改进译文。
+遇到问题或有建议，欢迎[提交 Issue](https://github.com/letianshi/download-manager/issues/new/choose)。Issue 是公开的，不要填写密码或带签名的链接。也特别欢迎改进译文。
 
 提交代码或译文之前，请先阅读[贡献规则](docs/contributing.zh-CN.md)，里面写明了你会授予哪些权利。安全问题请按[安全政策](docs/security.zh-CN.md)私下报告。
 
@@ -228,7 +228,7 @@ Copyright © 2026 lts。采用 [PolyForm Noncommercial 1.0.0](LICENSE)。
 
 可以学习、个人使用、修改和非商业分享。**不可以用于商业用途**，包括出售、收费提供、放进付费产品。再分发时必须保留 LICENSE 里的 Required Notice。因此它属于“源码可见”，不是 OSI 定义的开源软件。
 
-Mac Download Manager 使用了 [yt-dlp](https://github.com/yt-dlp/yt-dlp)、[FFmpeg](https://ffmpeg.org)、[LAME](https://lame.sourceforge.io) 和 [aria2](https://aria2.github.io)，它们的许可见 [THIRD_PARTY.md](THIRD_PARTY.md)。
+Download Manager 使用了 [yt-dlp](https://github.com/yt-dlp/yt-dlp)、[FFmpeg](https://ffmpeg.org)、[LAME](https://lame.sourceforge.io) 和 [aria2](https://aria2.github.io)，它们的许可见 [THIRD_PARTY.md](THIRD_PARTY.md)。
 
 ## 使用须知
 

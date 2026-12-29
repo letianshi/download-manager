@@ -2,7 +2,7 @@
 """文件处理：校验值、解压（含越界条目、损坏文件、安全标记）、取声音、播放列表和字幕。编译 Source/tools.swift 单独运行。"""
 import hashlib,http.server,io,json,os,re,shutil,subprocess,sys,tarfile,tempfile,threading,zipfile
 from pathlib import Path
-G=Path(__file__).resolve().parents[1];A=G/'MacDownloadManager.app/Contents'
+G=Path(__file__).resolve().parents[1];A=G/'DownloadManager.app/Contents'
 FF=os.environ.get('FLUX_TEST_FFMPEG') or shutil.which('ffmpeg') or sys.exit('测试需要 ffmpeg：brew install ffmpeg')
 MAIN='''import Foundation
 let a=CommandLine.arguments,u=URL(fileURLWithPath:a[2])
@@ -39,7 +39,7 @@ with tempfile.TemporaryDirectory() as d:
     assert go('sum',f,'xyz',32).startswith('nil ') and go('sum',f,'a'*33,32).startswith('nil ')
     z=d/'pack.zip'
     with zipfile.ZipFile(z,'w') as q:q.writestr('in/中文.txt','ok');q.writestr('b.txt','2')
-    mark='0083;0;Mac Download Manager;';subprocess.run(['xattr','-w','com.apple.quarantine',mark,z],check=True)
+    mark='0083;0;Download Manager;';subprocess.run(['xattr','-w','com.apple.quarantine',mark,z],check=True)
     for want in('pack','1-pack'):
         assert go('unpack',z)==str(d/want);assert (d/want/'in/中文.txt').read_text()=='ok'
         assert subprocess.run(['xattr','-p','com.apple.quarantine',d/want/'in/中文.txt'],capture_output=True,text=True).stdout.strip()==mark

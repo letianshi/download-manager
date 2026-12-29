@@ -2,13 +2,13 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Mac Download Manager
+# Download Manager
 
 **Pengurus muat turun percuma untuk Mac.**<br>Simpan video web dalam kualiti pilihan anda, dan sambung semula muat turun besar dari tempat ia terhenti.
 
-<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="../images/buttons/download-ms.webp" height="60" alt="Muat turun untuk Mac"></a>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-ms.webp" height="60" alt="Muat turun untuk Mac"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -32,7 +32,7 @@
 </tr>
 </table>
 
-[Apa yang boleh anda lakukan](#use) · [Pasang Mac Download Manager](#install) · [Ciri](#features) · [Had](#limits) · [Soalan lazim](#faq) · [Dokumentasi](#documentation)
+[Apa yang boleh anda lakukan](#use) · [Pasang Download Manager](#install) · [Ciri](#features) · [Had](#limits) · [Soalan lazim](#faq) · [Dokumentasi](#documentation)
 
 </div>
 
@@ -84,33 +84,33 @@ Wi-Fi terputus, atau Mac tidur? Aplikasi menyambungnya sendiri. Anda juga boleh 
 
 <a id="install"></a>
 
-## Pasang Mac Download Manager
+## Pasang Download Manager
 
 Memerlukan Mac dengan cip Apple (M1 atau lebih baharu) dan macOS 14 atau lebih baharu.
 
 ### Terminal
 
 ```bash
-curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh | bash
+curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | bash
 ```
 
 Skrip memuat turun versi terkini, menyemak SHA-256 dan memasangnya. Untuk mengemas kini, keluar daripada aplikasi dan jalankan baris yang sama. Cara ini biasanya melangkau semakan macOS bagi aplikasi yang dimuat turun, jadi anda boleh membaca [install.sh](../../install.sh) dahulu.
 
 ### Imej cakera
 
-1. [Imej cakera (.dmg)](https://github.com/letianshi/mac-download-manager/releases/latest)
-2. Seret Mac Download Manager ke folder “**Aplikasi**”.
-3. Buka Mac Download Manager daripada “**Aplikasi**”. macOS akan memaklumkan bahawa pembangun tidak dapat disahkan. Klik “**Selesai**”.
-4. Buka “**Seting Sistem**” → “**Privasi & Keselamatan**”, tatal ke bawah hingga Mac Download Manager dan klik “**Buka Juga**”. Ini hanya perlu dibuat sekali.
+1. [Imej cakera (.dmg)](https://github.com/letianshi/download-manager/releases/latest)
+2. Seret Download Manager ke folder “**Aplikasi**”.
+3. Buka Download Manager daripada “**Aplikasi**”. macOS akan memaklumkan bahawa pembangun tidak dapat disahkan. Klik “**Selesai**”.
+4. Buka “**Seting Sistem**” → “**Privasi & Keselamatan**”, tatal ke bawah hingga Download Manager dan klik “**Buka Juga**”. Ini hanya perlu dibuat sekali.
 5. Pilih bahasa anda, kemudian baca dan terima terma.
 
 ### Sambungkan pelayar
 
-Ikut langkah dalam Mac Download Manager untuk menyambungkan Chrome:
+Ikut langkah dalam Download Manager untuk menyambungkan Chrome:
 
 1. Buka Chrome, tampal chrome://extensions dalam bar alamat dan tekan Return.
 2. Hidupkan “Mod pembangun” di kanan atas halaman dan biarkan ia hidup.
-3. Seret folder Mac Download Manager Extension dari Finder ke halaman itu.
+3. Seret folder Download Manager Extension dari Finder ke halaman itu.
 
 <a id="features"></a>
 
@@ -120,7 +120,7 @@ Ikut langkah dalam Mac Download Manager untuk menyambungkan Chrome:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/main-ms-dark.webp">
-  <img src="images/main-ms.webp" width="900" alt="Mac Download Manager">
+  <img src="images/main-ms.webp" width="900" alt="Download Manager">
 </picture>
 
 </div>

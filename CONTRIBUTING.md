@@ -6,7 +6,7 @@ Thank you for helping. You can report a problem, suggest an idea, improve a tran
 
 ## Report a problem or suggest an idea
 
-[Open an issue](https://github.com/letianshi/mac-download-manager/issues/new/choose) and choose the matching form. Issues are public, so leave out passwords, signed links and personal data.
+[Open an issue](https://github.com/letianshi/download-manager/issues/new/choose) and choose the matching form. Issues are public, so leave out passwords, signed links and personal data.
 
 Security problems should not go into a public issue. Follow [SECURITY.md](SECURITY.md) instead.
 

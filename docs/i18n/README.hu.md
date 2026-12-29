@@ -2,13 +2,13 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Mac Download Manager
+# Download Manager
 
 **Ingyenes letöltéskezelő Macre.**<br>Mentsen webes videókat a kívánt minőségben, és folytassa a nagy letöltéseket ott, ahol abbamaradtak.
 
-<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="../images/buttons/download-hu.webp" height="60" alt="Letöltés Macre"></a>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-hu.webp" height="60" alt="Letöltés Macre"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -32,7 +32,7 @@
 </tr>
 </table>
 
-[Mire használhatja](#use) · [A Mac Download Manager telepítése](#install) · [Funkciók](#features) · [Korlátok](#limits) · [Gyakori kérdések](#faq) · [Dokumentáció](#documentation)
+[Mire használhatja](#use) · [A Download Manager telepítése](#install) · [Funkciók](#features) · [Korlátok](#limits) · [Gyakori kérdések](#faq) · [Dokumentáció](#documentation)
 
 </div>
 
@@ -84,33 +84,33 @@ Megszakadt a Wi-Fi, vagy elaludt a Mac? Az app magától folytatja. Szüneteltet
 
 <a id="install"></a>
 
-## A Mac Download Manager telepítése
+## A Download Manager telepítése
 
 Apple chipes Mac (M1 vagy újabb) és macOS 14 vagy újabb szükséges.
 
 ### Terminál
 
 ```bash
-curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh | bash
+curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | bash
 ```
 
 A szkript letölti a legújabb verziót, ellenőrzi az SHA-256 értékét, majd telepíti. Frissítéshez lépjen ki az appból, és futtassa újra ugyanazt a sort. Ez a mód általában kihagyja a macOS ellenőrzését a letöltött appoknál, ezért előtte elolvashatja az [install.sh](../../install.sh) fájlt.
 
 ### Lemezkép
 
-1. [Lemezkép (.dmg)](https://github.com/letianshi/mac-download-manager/releases/latest)
-2. Húzza a Mac Download Managert az „**Alkalmazások**” mappába.
-3. Nyissa meg a Mac Download Managert az „**Alkalmazások**” mappából. A macOS jelzi, hogy a fejlesztő nem ellenőrizhető. Kattintson a „**Kész**” gombra.
-4. Nyissa meg: „**Rendszerbeállítások**” → „**Adatvédelem és biztonság**”, görgessen le a Mac Download Managerig, és kattintson a „**Megnyitás mindenképp**” gombra. Ezt csak egyszer kell megtenni.
+1. [Lemezkép (.dmg)](https://github.com/letianshi/download-manager/releases/latest)
+2. Húzza a Download Managert az „**Alkalmazások**” mappába.
+3. Nyissa meg a Download Managert az „**Alkalmazások**” mappából. A macOS jelzi, hogy a fejlesztő nem ellenőrizhető. Kattintson a „**Kész**” gombra.
+4. Nyissa meg: „**Rendszerbeállítások**” → „**Adatvédelem és biztonság**”, görgessen le a Download Managerig, és kattintson a „**Megnyitás mindenképp**” gombra. Ezt csak egyszer kell megtenni.
 5. Válasszon nyelvet, majd olvassa el és fogadja el a feltételeket.
 
 ### Böngésző csatlakoztatása
 
-Kövesse a Mac Download Manager lépéseit a Chrome csatlakoztatásához:
+Kövesse a Download Manager lépéseit a Chrome csatlakoztatásához:
 
 1. Nyissa meg a Chrome-ot, illessze be a címsorba: chrome://extensions, majd nyomja meg a Return billentyűt.
 2. Az oldal jobb felső részén kapcsolja be a „Fejlesztői mód” lehetőséget, és hagyja bekapcsolva.
-3. Húzza a Mac Download Manager Extension mappát a Finderből az oldalra.
+3. Húzza a Download Manager Extension mappát a Finderből az oldalra.
 
 <a id="features"></a>
 
@@ -120,7 +120,7 @@ Kövesse a Mac Download Manager lépéseit a Chrome csatlakoztatásához:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/main-hu-dark.webp">
-  <img src="images/main-hu.webp" width="900" alt="Mac Download Manager">
+  <img src="images/main-hu.webp" width="900" alt="Download Manager">
 </picture>
 
 </div>

@@ -137,7 +137,7 @@ struct FeedsPage:View{
  }
  var body:some View{
   VStack(alignment:.leading,spacing:10){
-   Text("播客、RSS、视频频道或播放列表有新内容时，自动加入当前队列。每小时检查一次，Mac Download Manager 需要开着。").foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
+   Text("播客、RSS、视频频道或播放列表有新内容时，自动加入当前队列。每小时检查一次，Download Manager 需要开着。").foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
    ScrollView{VStack(alignment:.leading,spacing:6){ForEach(f.list){x in
     HStack{
      Toggle(isOn:Binding(get:{x.on},set:{v in f.change(x.id){$0.on=v}})){Text(verbatim:x.title).lineLimit(1)}.help(x.url.absoluteString)
@@ -293,7 +293,7 @@ final class Keys:NSObject{
  static let shared=Keys()
  private var monitor:Any?
  func start(){
-  NSRegisterServicesProvider(self,"Mac Download Manager")
+  NSRegisterServicesProvider(self,"Download Manager")
   monitor=NSEvent.addLocalMonitorForEvents(matching:.keyDown){e in
    guard e.keyCode==49,e.modifierFlags.intersection([.command,.option,.control,.shift]).isEmpty,let w=e.window,w.identifier?.rawValue.contains("main")==true,w.attachedSheet==nil,!(w.firstResponder is NSText),let f=model.current?.file,fm.fileExists(atPath:f.path) else{return e}
    model.look=model.look==nil ? f:nil;return nil

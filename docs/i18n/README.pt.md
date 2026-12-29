@@ -2,13 +2,13 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Mac Download Manager
+# Download Manager
 
 **Um gerenciador de downloads gratuito para Mac.**<br>Salve vídeos da web na qualidade que escolher e retome downloads grandes de onde pararam.
 
-<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="../images/buttons/download-pt.webp" height="60" alt="Baixar para Mac"></a>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-pt.webp" height="60" alt="Baixar para Mac"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -32,7 +32,7 @@
 </tr>
 </table>
 
-[O que você pode fazer](#use) · [Instalar o Mac Download Manager](#install) · [Recursos](#features) · [Limites](#limits) · [Perguntas frequentes](#faq) · [Documentação](#documentation)
+[O que você pode fazer](#use) · [Instalar o Download Manager](#install) · [Recursos](#features) · [Limites](#limits) · [Perguntas frequentes](#faq) · [Documentação](#documentation)
 
 </div>
 
@@ -84,33 +84,33 @@ O Wi-Fi caiu ou o Mac entrou em repouso? O app continua sozinho. Você também p
 
 <a id="install"></a>
 
-## Instalar o Mac Download Manager
+## Instalar o Download Manager
 
 Requer um Mac com chip da Apple (M1 ou posterior) e macOS 14 ou posterior.
 
 ### Terminal
 
 ```bash
-curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh | bash
+curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | bash
 ```
 
 O script baixa a versão mais recente, confere o SHA-256 e instala. Para atualizar, encerre o app e execute a mesma linha. Esse método costuma pular a verificação que o macOS faz em apps baixados, então você pode ler o [install.sh](../../install.sh) antes.
 
 ### Imagem de disco
 
-1. [Imagem de disco (.dmg)](https://github.com/letianshi/mac-download-manager/releases/latest)
-2. Arraste o Mac Download Manager para a pasta “**Aplicativos**”.
-3. Abra o Mac Download Manager em “**Aplicativos**”. O macOS avisa que não pode verificar o desenvolvedor. Clique em “**OK**”.
-4. Abra “**Ajustes**” → “**Privacidade e Segurança**”, role até o Mac Download Manager e clique em “**Abrir Mesmo Assim**”. Isso só precisa ser feito uma vez.
+1. [Imagem de disco (.dmg)](https://github.com/letianshi/download-manager/releases/latest)
+2. Arraste o Download Manager para a pasta “**Aplicativos**”.
+3. Abra o Download Manager em “**Aplicativos**”. O macOS avisa que não pode verificar o desenvolvedor. Clique em “**OK**”.
+4. Abra “**Ajustes**” → “**Privacidade e Segurança**”, role até o Download Manager e clique em “**Abrir Mesmo Assim**”. Isso só precisa ser feito uma vez.
 5. Escolha o idioma, leia e aceite os termos.
 
 ### Conectar um navegador
 
-Siga as etapas no Mac Download Manager para conectar o Chrome:
+Siga as etapas no Download Manager para conectar o Chrome:
 
 1. Abra o Chrome, cole chrome://extensions na barra de endereço e pressione Return.
 2. Ative o “Modo do desenvolvedor” no canto superior direito da página e deixe-o ativado.
-3. Arraste a pasta Mac Download Manager Extension do Finder para essa página.
+3. Arraste a pasta Download Manager Extension do Finder para essa página.
 
 <a id="features"></a>
 
@@ -120,7 +120,7 @@ Siga as etapas no Mac Download Manager para conectar o Chrome:
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/main-pt-dark.webp">
-  <img src="images/main-pt.webp" width="900" alt="Mac Download Manager">
+  <img src="images/main-pt.webp" width="900" alt="Download Manager">
 </picture>
 
 </div>

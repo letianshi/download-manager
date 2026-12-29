@@ -6,7 +6,7 @@
 
 ## 报告问题或提出建议
 
-[提交 Issue](https://github.com/letianshi/mac-download-manager/issues/new/choose)，选择对应的表单。Issue 是公开的，不要填写密码、带签名的链接和个人信息。
+[提交 Issue](https://github.com/letianshi/download-manager/issues/new/choose)，选择对应的表单。Issue 是公开的，不要填写密码、带签名的链接和个人信息。
 
 安全问题不要写在公开的 Issue 里，请按[安全政策](security.zh-CN.md)报告。
 

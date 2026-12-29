@@ -118,7 +118,7 @@ final class AriaServer{
    return ["downloadSpeed":"\(model.items.reduce(0){$0+$1.speed})","uploadSpeed":"0","numActive":n(["active"]),"numWaiting":n(["waiting","paused"]),"numStopped":n(["complete","error"]),"numStoppedTotal":n(["complete","error"])]
   case "aria2.getVersion":return ["version":"1.37.0","enabledFeatures":["HTTPS","BitTorrent"]] as [String:Any]
   case "aria2.getGlobalOption","aria2.getOption":return ["dir":model.prefs.directory,"max-concurrent-downloads":"\(model.limit)","split":"\(model.connections)"]
-  default:throw Refusal(Self.methods.contains(m) ? "Error":"Mac Download Manager does not allow \(m.prefix(60))")
+  default:throw Refusal(Self.methods.contains(m) ? "Error":"Download Manager does not allow \(m.prefix(60))")
   }
  }
  private static let methods=["addUri","tellStatus","tellActive","tellWaiting","tellStopped","getFiles","getUris","pause","forcePause","unpause","pauseAll","forcePauseAll","unpauseAll","getGlobalStat","getVersion","getGlobalOption","getOption"].map{"aria2."+$0}+["system.multicall","system.listMethods","system.listNotifications"]

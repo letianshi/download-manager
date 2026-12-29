@@ -1,8 +1,8 @@
-# Termos de uso · Mac Download Manager
+# Termos de uso · Download Manager
 
 <!--nav-->
 
-[Política de privacidade](PRIVACY.pt.md) · [Mac Download Manager](../i18n/README.pt.md)
+[Política de privacidade](PRIVACY.pt.md) · [Download Manager](../i18n/README.pt.md)
 
 <sub>[English](../../TERMS.md) · [简体中文](TERMS.zh-Hans.md) · [繁體中文](TERMS.zh-Hant.md) · [Español](TERMS.es.md) · [Français](TERMS.fr.md) · [Deutsch](TERMS.de.md) · [Italiano](TERMS.it.md) · **Português** · [Nederlands](TERMS.nl.md) · [Svenska](TERMS.sv.md) · [Polski](TERMS.pl.md) · [Čeština](TERMS.cs.md) · [Magyar](TERMS.hu.md) · [Română](TERMS.ro.md) · [Ελληνικά](TERMS.el.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [Türkçe](TERMS.tr.md) · [العربية](TERMS.ar.md) · [فارسی](TERMS.fa.md) · [עברית](TERMS.he.md) · [اردو](TERMS.ur.md) · [हिन्दी](TERMS.hi.md) · [বাংলা](TERMS.bn.md) · [தமிழ்](TERMS.ta.md) · [ไทย](TERMS.th.md) · [Tiếng Việt](TERMS.vi.md) · [Bahasa Indonesia](TERMS.id.md) · [Bahasa Melayu](TERMS.ms.md) · [Filipino](TERMS.fil.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md)</sub>
 
@@ -21,7 +21,7 @@ Este resumo é apenas um guia. O que vale são os termos completos abaixo.
 
 ## 1. Sobre estes termos
 
-Estes termos são um acordo entre você e o autor do Mac Download Manager (“o autor”). Eles se aplicam ao app e à sua extensão para o navegador (em conjunto, “o app”). Você os aceita ao marcar a caixa e continuar. Se não concordar, não use o app e apague-o. **As partes em negrito limitam o que você pode fazer ou a responsabilidade do autor, por isso leia-as com atenção.**
+Estes termos são um acordo entre você e o autor do Download Manager (“o autor”). Eles se aplicam ao app e à sua extensão para o navegador (em conjunto, “o app”). Você os aceita ao marcar a caixa e continuar. Se não concordar, não use o app e apague-o. **As partes em negrito limitam o que você pode fazer ou a responsabilidade do autor, por isso leia-as com atenção.**
 
 - “Conteúdo” é tudo o que você baixa, grava, converte ou envia com o app, como arquivos, vídeos, sons, imagens e textos.
 - “Site” é qualquer site, servidor, serviço on-line ou outro computador ao qual o app se conecta por causa de algo que você faz ou configura.

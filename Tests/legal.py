@@ -2,7 +2,7 @@
 """用户协议和隐私政策：每种界面语言都有译文，日期、标题和条目与英文正本一致，应用里带的是同一份。"""
 import os,re
 from pathlib import Path
-G=Path(__file__).resolve().parents[1];A=Path(os.environ.get('FLUX_TEST_APP') or G/'MacDownloadManager.app').resolve()/'Contents/Resources'
+G=Path(__file__).resolve().parents[1];A=Path(os.environ.get('FLUX_TEST_APP') or G/'DownloadManager.app').resolve()/'Contents/Resources'
 clean=lambda s:re.sub('[\u200b\u200c\u2060]','',s)
 day=re.search(r'legalVersion="([\d-]+)"',(G/'Source/legal.swift').read_text())[1]
 langs={f.stem for f in (G/'Locale').glob('*.tsv')}-{'en'}|{'zh-Hans'}

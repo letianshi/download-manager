@@ -3,31 +3,31 @@
 "message": "tr"
 },
 "name": {
-"message": "Mac Download Manager · İndirmeler ve video"
+"message": "Download Manager · İndirmeler ve video"
 },
 "description": {
-"message": "Yaygın dosya indirmelerini devralır, sayfadaki videoları bulur ve Mac’inizdeki Mac Download Manager uygulamasına gönderir."
+"message": "Yaygın dosya indirmelerini devralır, sayfadaki videoları bulur ve Mac’inizdeki Download Manager uygulamasına gönderir."
 },
 "force": {
-"message": "Sonraki indirmeyi Mac Download Manager’a gönder (15 saniye)"
+"message": "Sonraki indirmeyi Download Manager’a gönder (15 saniye)"
 },
 "bypass": {
 "message": "Sonraki indirmeyi Chrome’a bırak (15 saniye)"
 },
 "menuLink": {
-"message": "Mac Download Manager ile indir"
+"message": "Download Manager ile indir"
 },
 "menuSingle": {
-"message": "Mac Download Manager ile tek istekte indir (tek kullanımlık bağlantılar)"
+"message": "Download Manager ile tek istekte indir (tek kullanımlık bağlantılar)"
 },
 "menuSelected": {
-"message": "Seçili bağlantıları Mac Download Manager ile indir"
+"message": "Seçili bağlantıları Download Manager ile indir"
 },
 "menuAll": {
-"message": "Tüm bağlantıları Mac Download Manager ile indir"
+"message": "Tüm bağlantıları Download Manager ile indir"
 },
 "menuMedia": {
-"message": "Bu sayfadaki görselleri ve videoları Mac Download Manager ile indir"
+"message": "Bu sayfadaki görselleri ve videoları Download Manager ile indir"
 },
 "s0": {
 "message": "İndirilenler"
@@ -189,7 +189,7 @@
 "message": "Kaydedildi"
 },
 "s53": {
-"message": "Mac Download Manager’a bağlı · Chrome ile indirmek için bağlantıya Option ile tıklayın"
+"message": "Download Manager’a bağlı · Chrome ile indirmek için bağlantıya Option ile tıklayın"
 },
 "s54": {
 "message": "Video panelini bu sitede yeniden göster"
@@ -201,7 +201,7 @@
 "message": "Sayfanın sunduğu"
 },
 "s57": {
-"message": "Mac Download Manager’a gönderildi"
+"message": "Download Manager’a gönderildi"
 },
 "s58": {
 "message": "Bağlantı değişti veya gönderilemedi. Bu paneli yeniden açın."
@@ -213,7 +213,7 @@
 "message": "Ayrı indirme"
 },
 "s61": {
-"message": "Oynatmak gerekmez. Mac Download Manager indirmeyi alınca sayfayı kapatabilirsiniz."
+"message": "Oynatmak gerekmez. Download Manager indirmeyi alınca sayfayı kapatabilirsiniz."
 },
 "s62": {
 "message": "Video sayfasını yenileyip yeniden deneyin."
@@ -231,7 +231,7 @@
 "message": "En iyi kalite"
 },
 "s67": {
-"message": "Mac Download Manager’a gönder"
+"message": "Download Manager’a gönder"
 },
 "s68": {
 "message": "Gönderildi"
@@ -297,7 +297,7 @@
 "message": "Bu sayfa desteklenmiyor."
 },
 "s89": {
-"message": "Bu video kopya korumalı. Mac Download Manager bunu indirmez."
+"message": "Bu video kopya korumalı. Download Manager bunu indirmez."
 },
 "s90": {
 "message": "Kalite denetimi zaman aşımına uğradı. Daha sonra yeniden deneyin."
@@ -321,7 +321,7 @@
 "message": "Süre {}"
 },
 "s97": {
-"message": "Mac Download Manager: Bu videoyu indir"
+"message": "Download Manager: Bu videoyu indir"
 },
 "s98": {
 "message": "Bu videoyu indir"
@@ -330,10 +330,10 @@
 "message": "Paneli gizle"
 },
 "s100": {
-"message": "Mac Download Manager’a gönderildi"
+"message": "Download Manager’a gönderildi"
 },
 "s101": {
-"message": "Gönderilemedi. Mac Download Manager’ı denetleyin."
+"message": "Gönderilemedi. Download Manager’ı denetleyin."
 },
 "s102": {
 "message": "Başlatılamadı. Yeniden deneyin."
@@ -372,7 +372,7 @@
 "message": "Bu sayfanın ana videosu şu an oynatılan video değil. Reklam oynuyor olabilir."
 },
 "s114": {
-"message": "Mac Download Manager tam dosya veya kalite listesi bulamadı."
+"message": "Download Manager tam dosya veya kalite listesi bulamadı."
 },
 "s115": {
 "message": "Kaliteleri yeniden denetle"
@@ -399,7 +399,7 @@
 "message": "Kaydedilen {}"
 },
 "s123": {
-"message": "{} ile {} arası eksik. Mac Download Manager bu bölüme otomatik olarak döner."
+"message": "{} ile {} arası eksik. Download Manager bu bölüme otomatik olarak döner."
 },
 "s124": {
 "message": "Video alınıyor. Sayfayı kapatmayın veya yenilemeyin."
@@ -441,7 +441,7 @@
 "message": "Bu sitede asla gösterme"
 },
 "s137": {
-"message": "Seçili bağlantıları Mac Download Manager ile indir ({})"
+"message": "Seçili bağlantıları Download Manager ile indir ({})"
 },
 "s138": {
 "message": "Video kopya korumalı. Durduruldu, hiçbir şey kaydedilmedi."
@@ -459,22 +459,22 @@
 "message": "Kaydedilemedi. Yeniden deneyin."
 },
 "s143": {
-"message": "Mac Download Manager’a gönderiliyor"
+"message": "Download Manager’a gönderiliyor"
 },
 "s144": {
-"message": "Gönderildi. İndirmeyi Mac Download Manager’da onaylayın."
+"message": "Gönderildi. İndirmeyi Download Manager’da onaylayın."
 },
 "s145": {
 "message": "Bölümler halinde alınamadı. Tek parça olarak yeniden deneniyor."
 },
 "s146": {
-"message": "Mac Download Manager uygulaması bulunamadı. Yeniden yükleyin."
+"message": "Download Manager uygulaması bulunamadı. Yeniden yükleyin."
 },
 "s147": {
-"message": "Mac Download Manager’a bağlı değil. Mac Download Manager uygulamasını bir kez açın."
+"message": "Download Manager’a bağlı değil. Download Manager uygulamasını bir kez açın."
 },
 "s148": {
-"message": "Mac Download Manager’a bağlı değil. Mac Download Manager uygulamasını bir kez açın."
+"message": "Download Manager’a bağlı değil. Download Manager uygulamasını bir kez açın."
 },
 "s149": {
 "message": "Hızlı, bölümler halinde"
@@ -486,7 +486,7 @@
 "message": "Değiştirmek için tıklayın"
 },
 "s152": {
-"message": "Sol alttaki küçük oynatıcılarla alınır. Bitince Mac Download Manager’da onaylayın."
+"message": "Sol alttaki küçük oynatıcılarla alınır. Bitince Download Manager’da onaylayın."
 },
 "s153": {
 "message": "YouTube oturum açılmasını istiyor, bu yüzden ayrı indirme kullanılamıyor. Yukarıdaki “Oynatırken kaydet” seçeneğini kullanın."
@@ -507,10 +507,10 @@
 "message": "reklamın bitmesi bekleniyor"
 },
 "s159": {
-"message": "Mac Download Manager bağlantısı koptu. İndirme listesini denetleyip yeniden deneyin."
+"message": "Download Manager bağlantısı koptu. İndirme listesini denetleyip yeniden deneyin."
 },
 "s160": {
-"message": "Aktarım bitti. Sonucu Mac Download Manager’da görün."
+"message": "Aktarım bitti. Sonucu Download Manager’da görün."
 },
 "s161": {
 "message": "Kopyala"

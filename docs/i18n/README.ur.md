@@ -2,13 +2,13 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Mac Download Manager
+# Download Manager
 
 <span dir="rtl">**Mac کے لیے مفت ڈاؤن لوڈ مینیجر۔**<br>ویب ویڈیوز اپنی پسند کی کوالٹی میں محفوظ کریں، اور بڑے ڈاؤن لوڈ وہیں سے جاری رکھیں جہاں وہ رکے تھے۔</span>
 
-<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="../images/buttons/download-ur.webp" height="60" alt="ڈاؤن لوڈ برائے Mac"></a>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-ur.webp" height="60" alt="ڈاؤن لوڈ برائے Mac"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -32,7 +32,7 @@
 </tr>
 </table>
 
-[آپ اس سے کیا کر سکتے ہیں](#use) · [Mac Download Manager انسٹال کریں](#install) · [خصوصیات](#features) · [حدود](#limits) · [اکثر پوچھے گئے سوالات](#faq) · [دستاویزات](#documentation)
+[آپ اس سے کیا کر سکتے ہیں](#use) · [Download Manager انسٹال کریں](#install) · [خصوصیات](#features) · [حدود](#limits) · [اکثر پوچھے گئے سوالات](#faq) · [دستاویزات](#documentation)
 
 </div>
 
@@ -86,7 +86,7 @@
 
 <a id="install"></a>
 
-## ‏Mac Download Manager انسٹال کریں
+## ‏Download Manager انسٹال کریں
 
 ‏Apple چپ والا Mac (‏M1 یا نیا) اور macOS 14 یا نیا درکار ہے۔
 
@@ -95,7 +95,7 @@
 </div>
 
 ```bash
-curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh | bash
+curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | bash
 ```
 
 <div dir="rtl">
@@ -104,19 +104,19 @@ curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh
 
 ### ڈسک امیج
 
-1. [ڈسک امیج (.dmg)](https://github.com/letianshi/mac-download-manager/releases/latest)
-2. ‏Mac Download Manager کو “**Applications**” فولڈر میں گھسیٹیں۔
-3. ‏“**Applications**” سے Mac Download Manager کھولیں۔ macOS بتائے گا کہ ڈیولپر کی تصدیق نہیں ہو سکتی۔ “**Done**” پر کلک کریں۔
-4. ‏“**System Settings**” اور پھر “**Privacy & Security**” کھولیں، نیچے Mac Download Manager تک جائیں اور “**Open Anyway**” پر کلک کریں۔ یہ صرف ایک بار کرنا ہے۔
+1. [ڈسک امیج (.dmg)](https://github.com/letianshi/download-manager/releases/latest)
+2. ‏Download Manager کو “**Applications**” فولڈر میں گھسیٹیں۔
+3. ‏“**Applications**” سے Download Manager کھولیں۔ macOS بتائے گا کہ ڈیولپر کی تصدیق نہیں ہو سکتی۔ “**Done**” پر کلک کریں۔
+4. ‏“**System Settings**” اور پھر “**Privacy & Security**” کھولیں، نیچے Download Manager تک جائیں اور “**Open Anyway**” پر کلک کریں۔ یہ صرف ایک بار کرنا ہے۔
 5. اپنی زبان منتخب کریں، پھر شرائط پڑھ کر قبول کریں۔
 
 ### براؤزر منسلک کریں
 
-‏Chrome کو جوڑنے کے لیے Mac Download Manager میں دیے گئے مراحل پر عمل کریں:
+‏Chrome کو جوڑنے کے لیے Download Manager میں دیے گئے مراحل پر عمل کریں:
 
 1. ‏Chrome کھولیں، ایڈریس بار میں chrome://extensions پیسٹ کریں اور Return دبائیں۔
 2. صفحے کے اوپر ”ڈویلپر موڈ“ آن کریں اور آن ہی رہنے دیں۔
-3. ‏Mac Download Manager Extension فولڈر کو Finder سے اس صفحے پر گھسیٹیں۔
+3. ‏Download Manager Extension فولڈر کو Finder سے اس صفحے پر گھسیٹیں۔
 
 <a id="features"></a>
 
@@ -126,7 +126,7 @@ curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/main-ur-dark.webp">
-  <img src="images/main-ur.webp" width="900" alt="Mac Download Manager">
+  <img src="images/main-ur.webp" width="900" alt="Download Manager">
 </picture>
 
 </div>

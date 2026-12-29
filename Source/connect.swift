@@ -3,8 +3,10 @@ import SwiftUI
 import AppKit
 
 // 桥接、扩⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠展都随应用提供：启动时自动登记，用户只需要在 Chrome 里加载一次扩展
-let homepage=URL(string:"https://github.com/letianshi/mac-download-manager")!
-let extensionFolder=root.appendingPathComponent("Mac Download Manager Extension")
+let homepage=URL(string:"https://github.com/letianshi/download-manager")!
+let extensionFolder=root.appendingPathComponent("Download Manager Extension")
+// 0.25⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠.4 及以前的文件夹。Chrome 按路径加载扩展，已经装好的要在原处继续更新
+let oldExtensionFolder=root.appendingPathComponent("Mac Download Manager Extension")
 // 用 re⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠gister.sh 登记过、并且那份应用还在：保持原样，不抢走它的浏览器连接
 let registeredElsewhere:Bool={
  guard let path=try? String(contentsOf:root.appendingPathComponent("Runtime/app-path"),encoding:.utf8) else{return false}
@@ -41,11 +43,11 @@ func registerBridge(){
  let app=Bundle.main.bundleURL.path
  // 系统把刚⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠下载的应用放在随机的只读位置运行，此时登记的路径很快会失效
  if app.contains("/AppTranslocation/") || app.hasPrefix("/Volumes/"){
-  let a=NSAlert();a.messageText=tr("请先把 Mac Download Manager 移到「应用程序」文件夹")
+  let a=NSAlert();a.messageText=tr("请先把 Download Manager 移到「应用程序」文件夹")
   a.informativeText=tr("从那里打开后，才能连接浏览器扩展。");a.runModal();return
  }
  let host="local.flux.bridge"
- let info:[String:Any]=["name":host,"description":"Mac Download Manager download bridge","path":(Bundle.main.resourceURL ?? Bundle.main.bundleURL).appendingPathComponent("bridge-host").path,"type":"stdio","allowed_origins":["chrome-extension://knpplbgcnagfcnhepjaefcgjaeicjcai/"]]
+ let info:[String:Any]=["name":host,"description":"Download Manager download bridge","path":(Bundle.main.resourceURL ?? Bundle.main.bundleURL).appendingPathComponent("bridge-host").path,"type":"stdio","allowed_origins":["chrome-extension://knpplbgcnagfcnhepjaefcgjaeicjcai/"]]
  guard let data=try? JSONSerialization.data(withJSONObject:info,options:[.sortedKeys,.withoutEscapingSlashes]) else{return}
  let support=fm.urls(for:.applicationSupportDirectory,in:.userDomainMask)[0]
  for b in browsers where b.id==chromeID || b.app != nil{
@@ -57,14 +59,15 @@ func registerBridge(){
 }
 // 每次启动⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠把最新的扩展放到固定文件夹，扩展发现新版本后自己重新载入
 func installExtension(){
- guard let from=Bundle.main.resourceURL?.appendingPathComponent("Extension"),fm.fileExists(atPath:from.appendingPathComponent("manifest.json").path),
-  !fm.contentsEqual(atPath:from.path,andPath:extensionFolder.path) else{return}
+ guard let from=Bundle.main.resourceURL?.appendingPathComponent("Extension"),fm.fileExists(atPath:from.appendingPathComponent("manifest.json").path) else{return}
  let next=root.appendingPathComponent("Extension.next")
- try? fm.createDirectory(at:root,withIntermediateDirectories:true);try? fm.removeItem(at:next)
- do{
-  try fm.copyItem(at:from,to:next)
-  if fm.fileExists(atPath:extensionFolder.path){_=try fm.replaceItemAt(extensionFolder,withItemAt:next)}else{try fm.moveItem(at:next,to:extensionFolder)}
- }catch{try? fm.removeItem(at:next)}
+ for to in (fm.fileExists(atPath:oldExtensionFolder.path) ? [oldExtensionFolder]:[])+[extensionFolder] where !fm.contentsEqual(atPath:from.path,andPath:to.path){
+  try? fm.createDirectory(at:root,withIntermediateDirectories:true);try? fm.removeItem(at:next)
+  do{
+   try fm.copyItem(at:from,to:next)
+   if fm.fileExists(atPath:to.path){_=try fm.replaceItemAt(to,withItemAt:next)}else{try fm.moveItem(at:next,to:to)}
+  }catch{try? fm.removeItem(at:next)}
+ }
 }
 // 扩展每分⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠钟报到一次；从没连上过时返回 nil
 struct ChromeLink:Decodable{var version:String;var time:Double;var live:Bool{abs(Date().timeIntervalSince1970-time)<150}}
@@ -94,7 +97,7 @@ struct ConnectChrome:View{
  var body:some View{
   VStack(alignment:.leading,spacing:14){
    if found.count>1{Picker("浏览器",selection:Binding(get:{watch.pick.id},set:{id in if let b=found.first(where:{$0.id==id}){watch.pick=b}})){ForEach(found,id:\.id){b in Text(verbatim:b.name).tag(b.id)}}.fixedSize()}
-   Text(say("装上扩展后，在 Chrome 里点下载会交给 Mac Download Manager，网页视频上会出现下载按钮。只需要设置一次。")).foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
+   Text(say("装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。只需要设置一次。")).foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
    step(1,"打开 Chrome，把地址 chrome://extensions 粘贴到地址栏并按回车。"){
     HStack{
      Button("复制地址"){NSPasteboard.general.clearContents();NSPasteboard.general.setString(watch.pick.scheme+"://extensions",forType:.string)}
@@ -103,7 +106,7 @@ struct ConnectChrome:View{
     }
    }
    step(2,"打开页面右上角的“开发者模式”，之后请保持打开。"){EmptyView()}
-   step(3,"把访达里的 Mac Download Manager Extension 文件夹拖到这个页面上。"){
+   step(3,"把访达里的 Download Manager Extension 文件夹拖到这个页面上。"){
     Button("在访达中显示文件夹"){installExtension();NSWorkspace.shared.activateFileViewerSelecting([extensionFolder])}
    }
    Divider()
@@ -121,7 +124,7 @@ struct ConnectChrome:View{
 let version=Bundle.main.object(forInfoDictionaryKey:"CFBundleShortVersionString") as? String ?? "0"
 struct About:View{
  var body:some View{
-  Text("Mac Download Manager \(version)").font(.title2).bold()
+  Text("Download Manager \(version)").font(.title2).bold()
   Text("macOS 下载管理器，免费，仅限非商业用途。").foregroundStyle(.secondary)
   Text("© 2026 lts")
   // 只打开网⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠页，应用自己不联网检查

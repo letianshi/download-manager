@@ -1,8 +1,8 @@
-# Điều khoản sử dụng · Mac Download Manager
+# Điều khoản sử dụng · Download Manager
 
 <!--nav-->
 
-[Chính sách quyền riêng tư](PRIVACY.vi.md) · [Mac Download Manager](../i18n/README.vi.md)
+[Chính sách quyền riêng tư](PRIVACY.vi.md) · [Download Manager](../i18n/README.vi.md)
 
 <sub>[English](../../TERMS.md) · [简体中文](TERMS.zh-Hans.md) · [繁體中文](TERMS.zh-Hant.md) · [Español](TERMS.es.md) · [Français](TERMS.fr.md) · [Deutsch](TERMS.de.md) · [Italiano](TERMS.it.md) · [Português](TERMS.pt.md) · [Nederlands](TERMS.nl.md) · [Svenska](TERMS.sv.md) · [Polski](TERMS.pl.md) · [Čeština](TERMS.cs.md) · [Magyar](TERMS.hu.md) · [Română](TERMS.ro.md) · [Ελληνικά](TERMS.el.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [Türkçe](TERMS.tr.md) · [العربية](TERMS.ar.md) · [فارسی](TERMS.fa.md) · [עברית](TERMS.he.md) · [اردو](TERMS.ur.md) · [हिन्दी](TERMS.hi.md) · [বাংলা](TERMS.bn.md) · [தமிழ்](TERMS.ta.md) · [ไทย](TERMS.th.md) · **Tiếng Việt** · [Bahasa Indonesia](TERMS.id.md) · [Bahasa Melayu](TERMS.ms.md) · [Filipino](TERMS.fil.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md)</sub>
 
@@ -21,7 +21,7 @@ Phần tóm tắt này chỉ để hướng dẫn. Các điều khoản đầy �
 
 ## 1. Về các điều khoản này
 
-Các điều khoản này là thỏa thuận giữa bạn và tác giả của Mac Download Manager (“tác giả”). Chúng áp dụng cho ứng dụng và tiện ích trình duyệt của ứng dụng (gọi chung là “ứng dụng”). Bạn chấp nhận các điều khoản bằng cách đánh dấu vào ô và tiếp tục. Nếu không đồng ý, vui lòng không dùng ứng dụng và xóa ứng dụng. **Các phần in đậm giới hạn những gì bạn được làm hoặc trách nhiệm của tác giả, vì vậy hãy đọc kỹ.**
+Các điều khoản này là thỏa thuận giữa bạn và tác giả của Download Manager (“tác giả”). Chúng áp dụng cho ứng dụng và tiện ích trình duyệt của ứng dụng (gọi chung là “ứng dụng”). Bạn chấp nhận các điều khoản bằng cách đánh dấu vào ô và tiếp tục. Nếu không đồng ý, vui lòng không dùng ứng dụng và xóa ứng dụng. **Các phần in đậm giới hạn những gì bạn được làm hoặc trách nhiệm của tác giả, vì vậy hãy đọc kỹ.**
 
 - “Nội dung” là mọi thứ bạn tải xuống, ghi, chuyển đổi hoặc tải lên bằng ứng dụng, chẳng hạn tệp, video, âm thanh, hình ảnh và văn bản.
 - “Trang web” là bất kỳ trang web, máy chủ, dịch vụ trực tuyến hay máy tính khác nào mà ứng dụng kết nối tới do việc bạn làm hoặc thiết lập.

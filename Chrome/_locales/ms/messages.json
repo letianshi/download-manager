@@ -3,31 +3,31 @@
 "message": "ms"
 },
 "name": {
-"message": "Mac Download Manager · Muat Turun dan Video"
+"message": "Download Manager · Muat Turun dan Video"
 },
 "description": {
-"message": "Mengambil alih muat turun fail biasa, mencari video pada halaman semasa dan menghantarnya ke aplikasi Mac Download Manager pada Mac anda."
+"message": "Mengambil alih muat turun fail biasa, mencari video pada halaman semasa dan menghantarnya ke aplikasi Download Manager pada Mac anda."
 },
 "force": {
-"message": "Hantar muat turun seterusnya ke Mac Download Manager (15 saat)"
+"message": "Hantar muat turun seterusnya ke Download Manager (15 saat)"
 },
 "bypass": {
 "message": "Biar Chrome mengendalikan muat turun seterusnya (15 saat)"
 },
 "menuLink": {
-"message": "Muat turun dengan Mac Download Manager"
+"message": "Muat turun dengan Download Manager"
 },
 "menuSingle": {
-"message": "Muat turun dengan Mac Download Manager dalam satu permintaan (pautan sekali guna)"
+"message": "Muat turun dengan Download Manager dalam satu permintaan (pautan sekali guna)"
 },
 "menuSelected": {
-"message": "Muat turun pautan terpilih dengan Mac Download Manager"
+"message": "Muat turun pautan terpilih dengan Download Manager"
 },
 "menuAll": {
-"message": "Muat turun semua pautan dengan Mac Download Manager"
+"message": "Muat turun semua pautan dengan Download Manager"
 },
 "menuMedia": {
-"message": "Muat turun imej dan video pada halaman ini dengan Mac Download Manager"
+"message": "Muat turun imej dan video pada halaman ini dengan Download Manager"
 },
 "s0": {
 "message": "Muat turun"
@@ -189,7 +189,7 @@
 "message": "Disimpan"
 },
 "s53": {
-"message": "Bersambung ke Mac Download Manager · Option-klik pautan untuk memuat turun dengan Chrome"
+"message": "Bersambung ke Download Manager · Option-klik pautan untuk memuat turun dengan Chrome"
 },
 "s54": {
 "message": "Tunjukkan semula panel video di laman ini"
@@ -201,7 +201,7 @@
 "message": "Ditawarkan oleh halaman"
 },
 "s57": {
-"message": "Dihantar ke Mac Download Manager"
+"message": "Dihantar ke Download Manager"
 },
 "s58": {
 "message": "Pautan berubah atau penghantaran gagal. Buka panel ini sekali lagi."
@@ -213,7 +213,7 @@
 "message": "Muat turun berasingan"
 },
 "s61": {
-"message": "Tidak perlu dimainkan. Anda boleh menutup halaman selepas Mac Download Manager menerima muat turun."
+"message": "Tidak perlu dimainkan. Anda boleh menutup halaman selepas Download Manager menerima muat turun."
 },
 "s62": {
 "message": "Muat semula halaman video dan cuba lagi."
@@ -231,7 +231,7 @@
 "message": "Kualiti terbaik"
 },
 "s67": {
-"message": "Hantar ke Mac Download Manager"
+"message": "Hantar ke Download Manager"
 },
 "s68": {
 "message": "Dihantar"
@@ -297,7 +297,7 @@
 "message": "Halaman ini tidak disokong."
 },
 "s89": {
-"message": "Video ini dilindungi daripada disalin. Mac Download Manager tidak memuat turunnya."
+"message": "Video ini dilindungi daripada disalin. Download Manager tidak memuat turunnya."
 },
 "s90": {
 "message": "Pemeriksaan kualiti tamat masa. Cuba lagi kemudian."
@@ -321,7 +321,7 @@
 "message": "Tempoh {}"
 },
 "s97": {
-"message": "Mac Download Manager: Muat turun video ini"
+"message": "Download Manager: Muat turun video ini"
 },
 "s98": {
 "message": "Muat turun video ini"
@@ -330,10 +330,10 @@
 "message": "Sembunyikan panel"
 },
 "s100": {
-"message": "Dihantar ke Mac Download Manager"
+"message": "Dihantar ke Download Manager"
 },
 "s101": {
-"message": "Penghantaran gagal. Periksa Mac Download Manager."
+"message": "Penghantaran gagal. Periksa Download Manager."
 },
 "s102": {
 "message": "Tidak dapat bermula. Cuba lagi."
@@ -372,7 +372,7 @@
 "message": "Video utama halaman ini bukan yang sedang dimainkan. Mungkin iklan sedang dimainkan."
 },
 "s114": {
-"message": "Mac Download Manager tidak menemui fail lengkap atau senarai kualiti."
+"message": "Download Manager tidak menemui fail lengkap atau senarai kualiti."
 },
 "s115": {
 "message": "Periksa kualiti sekali lagi"
@@ -399,7 +399,7 @@
 "message": "Disimpan {}"
 },
 "s123": {
-"message": "Kurang {} hingga {}. Mac Download Manager akan kembali ke bahagian ini secara automatik."
+"message": "Kurang {} hingga {}. Download Manager akan kembali ke bahagian ini secara automatik."
 },
 "s124": {
 "message": "Mendapatkan video. Jangan tutup atau muat semula halaman."
@@ -441,7 +441,7 @@
 "message": "Jangan sekali-kali tunjukkan di laman ini"
 },
 "s137": {
-"message": "Muat turun pautan terpilih dengan Mac Download Manager ({})"
+"message": "Muat turun pautan terpilih dengan Download Manager ({})"
 },
 "s138": {
 "message": "Video dilindungi daripada disalin. Dihentikan, tiada yang disimpan."
@@ -459,22 +459,22 @@
 "message": "Gagal menyimpan. Cuba lagi."
 },
 "s143": {
-"message": "Menghantar ke Mac Download Manager"
+"message": "Menghantar ke Download Manager"
 },
 "s144": {
-"message": "Dihantar. Sahkan muat turun dalam Mac Download Manager."
+"message": "Dihantar. Sahkan muat turun dalam Download Manager."
 },
 "s145": {
 "message": "Pengambilan secara bahagian gagal. Mencuba semula sekali gus."
 },
 "s146": {
-"message": "Aplikasi Mac Download Manager tidak ditemui. Pasang semula."
+"message": "Aplikasi Download Manager tidak ditemui. Pasang semula."
 },
 "s147": {
-"message": "Tidak bersambung ke Mac Download Manager. Buka aplikasi Mac Download Manager sekali."
+"message": "Tidak bersambung ke Download Manager. Buka aplikasi Download Manager sekali."
 },
 "s148": {
-"message": "Tidak bersambung ke Mac Download Manager. Buka aplikasi Mac Download Manager sekali."
+"message": "Tidak bersambung ke Download Manager. Buka aplikasi Download Manager sekali."
 },
 "s149": {
 "message": "Pantas, secara bahagian"
@@ -486,7 +486,7 @@
 "message": "Klik untuk menukar"
 },
 "s152": {
-"message": "Diambil dalam pemain kecil di kiri bawah. Sahkan dalam Mac Download Manager apabila selesai."
+"message": "Diambil dalam pemain kecil di kiri bawah. Sahkan dalam Download Manager apabila selesai."
 },
 "s153": {
 "message": "YouTube meminta log masuk, jadi muat turun berasingan tidak tersedia. Guna “Simpan semasa dimainkan” di atas."
@@ -507,10 +507,10 @@
 "message": "menunggu iklan tamat"
 },
 "s159": {
-"message": "Sambungan ke Mac Download Manager terputus. Periksa senarai muat turun dan cuba lagi."
+"message": "Sambungan ke Download Manager terputus. Periksa senarai muat turun dan cuba lagi."
 },
 "s160": {
-"message": "Pemindahan selesai. Lihat hasilnya dalam Mac Download Manager."
+"message": "Pemindahan selesai. Lihat hasilnya dalam Download Manager."
 },
 "s161": {
 "message": "Salin"

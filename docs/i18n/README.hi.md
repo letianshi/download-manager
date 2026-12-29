@@ -2,13 +2,13 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Mac Download Manager
+# Download Manager
 
 **Mac के लिए मुफ़्त डाउनलोड मैनेजर।**<br>वेब वीडियो अपनी पसंद की गुणवत्ता में सहेजें, और बड़े डाउनलोड वहीं से जारी रखें जहाँ वे रुके थे।
 
-<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="../images/buttons/download-hi.webp" height="60" alt="Mac के लिए डाउनलोड करें"></a>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-hi.webp" height="60" alt="Mac के लिए डाउनलोड करें"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -32,7 +32,7 @@
 </tr>
 </table>
 
-[आप इससे क्या कर सकते हैं](#use) · [Mac Download Manager इंस्टॉल करें](#install) · [सुविधाएँ](#features) · [सीमाएँ](#limits) · [अक्सर पूछे जाने वाले सवाल](#faq) · [दस्तावेज़](#documentation)
+[आप इससे क्या कर सकते हैं](#use) · [Download Manager इंस्टॉल करें](#install) · [सुविधाएँ](#features) · [सीमाएँ](#limits) · [अक्सर पूछे जाने वाले सवाल](#faq) · [दस्तावेज़](#documentation)
 
 </div>
 
@@ -84,33 +84,33 @@ Wi-Fi चला गया, या Mac स्लीप में चला गय
 
 <a id="install"></a>
 
-## Mac Download Manager इंस्टॉल करें
+## Download Manager इंस्टॉल करें
 
 Apple चिप वाला Mac (M1 या नया) और macOS 14 या नया ज़रूरी है।
 
 ### टर्मिनल
 
 ```bash
-curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh | bash
+curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | bash
 ```
 
 स्क्रिप्ट नया संस्करण डाउनलोड करती है, उसका SHA-256 जाँचती है और इंस्टॉल करती है। अपडेट के लिए ऐप बंद करके वही लाइन फिर चलाएँ। इस तरीके में डाउनलोड किए गए ऐप पर macOS की जाँच आम तौर पर नहीं होती, इसलिए पहले [install.sh](../../install.sh) पढ़ सकते हैं।
 
 ### डिस्क इमेज
 
-1. [डिस्क इमेज (.dmg)](https://github.com/letianshi/mac-download-manager/releases/latest)
-2. Mac Download Manager को “**ऐप्लिकेशन**” फ़ोल्डर में खींचें।
-3. “**ऐप्लिकेशन**” से Mac Download Manager खोलें। macOS बताएगा कि डेवलपर की पुष्टि नहीं हो सकती। “**पूर्ण**” पर क्लिक करें।
-4. “**सिस्टम सेटिंग**” → “**गोपनीयता और सुरक्षा**” खोलें, नीचे Mac Download Manager तक जाएँ और “**फिर भी खोलें**” पर क्लिक करें। यह सिर्फ़ एक बार करना है।
+1. [डिस्क इमेज (.dmg)](https://github.com/letianshi/download-manager/releases/latest)
+2. Download Manager को “**ऐप्लिकेशन**” फ़ोल्डर में खींचें।
+3. “**ऐप्लिकेशन**” से Download Manager खोलें। macOS बताएगा कि डेवलपर की पुष्टि नहीं हो सकती। “**पूर्ण**” पर क्लिक करें।
+4. “**सिस्टम सेटिंग**” → “**गोपनीयता और सुरक्षा**” खोलें, नीचे Download Manager तक जाएँ और “**फिर भी खोलें**” पर क्लिक करें। यह सिर्फ़ एक बार करना है।
 5. अपनी भाषा चुनें, फिर शर्तें पढ़कर स्वीकार करें।
 
 ### ब्राउज़र कनेक्ट करें
 
-Chrome को जोड़ने के लिए Mac Download Manager में दिए गए चरणों का पालन करें:
+Chrome को जोड़ने के लिए Download Manager में दिए गए चरणों का पालन करें:
 
 1. Chrome खोलें, एड्रेस बार में chrome://extensions पेस्ट करें और Return दबाएँ।
 2. पेज के ऊपर दाईं ओर “डेवलपर मोड” चालू करें और उसे चालू रहने दें।
-3. Mac Download Manager Extension फ़ोल्डर को Finder से उस पेज पर खींचें।
+3. Download Manager Extension फ़ोल्डर को Finder से उस पेज पर खींचें।
 
 <a id="features"></a>
 
@@ -120,7 +120,7 @@ Chrome को जोड़ने के लिए Mac Download Manager में
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/main-hi-dark.webp">
-  <img src="images/main-hi.webp" width="900" alt="Mac Download Manager">
+  <img src="images/main-hi.webp" width="900" alt="Download Manager">
 </picture>
 
 </div>

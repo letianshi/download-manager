@@ -2,13 +2,13 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Mac Download Manager
+# Download Manager
 
 **Mac 上的免費下載管理程式。**<br>用想要的畫質存下網頁影片，大檔案中斷了也能接著下載。
 
-<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="../images/buttons/download-zh-Hant.webp" height="60" alt="下載 Mac 版"></a>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-zh-Hant.webp" height="60" alt="下載 Mac 版"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -32,7 +32,7 @@
 </tr>
 </table>
 
-[你可以用它做什麼](#use) · [安裝 Mac Download Manager](#install) · [功能](#features) · [限制](#limits) · [常見問題](#faq) · [文件](#documentation)
+[你可以用它做什麼](#use) · [安裝 Download Manager](#install) · [功能](#features) · [限制](#limits) · [常見問題](#faq) · [文件](#documentation)
 
 </div>
 
@@ -84,33 +84,33 @@ Wi-Fi 斷了，或 Mac 睡眠了？App 會自己接著下載。你也可以先�
 
 <a id="install"></a>
 
-## 安裝 Mac Download Manager
+## 安裝 Download Manager
 
 需要 Apple 晶片的 Mac（M1 或更新）和 macOS 14 或以上版本。
 
 ### 終端機
 
 ```bash
-curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh | bash
+curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | bash
 ```
 
 指令稿會下載最新版本，核對 SHA-256 後再安裝。更新時先結束 App，再執行同一行。這種方式通常會略過 macOS 對網路下載 App 的檢查，執行前可以先閱讀 [install.sh](../../install.sh)。
 
 ### 安裝映像檔
 
-1. [安裝映像檔 (.dmg)](https://github.com/letianshi/mac-download-manager/releases/latest)
-2. 將 Mac Download Manager 拖到「**應用程式**」檔案夾。
-3. 從「**應用程式**」打開 Mac Download Manager。macOS 會提示無法驗證開發者，按「**完成**」。
-4. 打開「**系統設定**」→「**隱私權與安全性**」，向下捲動找到 Mac Download Manager，按「**強制打開**」。只需要做一次。
+1. [安裝映像檔 (.dmg)](https://github.com/letianshi/download-manager/releases/latest)
+2. 將 Download Manager 拖到「**應用程式**」檔案夾。
+3. 從「**應用程式**」打開 Download Manager。macOS 會提示無法驗證開發者，按「**完成**」。
+4. 打開「**系統設定**」→「**隱私權與安全性**」，向下捲動找到 Download Manager，按「**強制打開**」。只需要做一次。
 5. 選擇語言，閱讀並同意協議。
 
 ### 連線瀏覽器
 
-依照 Mac Download Manager 裡的提示連接 Chrome：
+依照 Download Manager 裡的提示連接 Chrome：
 
 1. 開啟 Chrome，把網址 chrome://extensions 貼上到網址列並按 Return。
 2. 開啟頁面右上角的「開發人員模式」，之後請保持開啟。
-3. 把 Finder 裡的 Mac Download Manager Extension 資料夾拖到這個頁面上。
+3. 把 Finder 裡的 Download Manager Extension 資料夾拖到這個頁面上。
 
 <a id="features"></a>
 
@@ -120,7 +120,7 @@ curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/main-zh-Hant-dark.webp">
-  <img src="images/main-zh-Hant.webp" width="900" alt="Mac Download Manager">
+  <img src="images/main-zh-Hant.webp" width="900" alt="Download Manager">
 </picture>
 
 </div>

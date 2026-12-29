@@ -34,7 +34,7 @@ class Source:
         cls=http.client.HTTPSConnection if self.at.scheme=='https' else http.client.HTTPConnection
         return cls(self.at.hostname,self.at.port,timeout=self.cfg['timeout'])
     def ask(self,conn,start,end):
-        headers={'Range':f'bytes={start}-{end-1}','Accept-Encoding':'identity','User-Agent':self.cfg.get('ua') or 'MacDownloadManager/0.12'}
+        headers={'Range':f'bytes={start}-{end-1}','Accept-Encoding':'identity','User-Agent':self.cfg.get('ua') or 'DownloadManager/0.12'}
         if self.cfg.get('referer'):headers['Referer']=self.cfg['referer']
         # 空标识表示⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠用户选择续传时忽略修改时间：只按长度和区间校验
         if self.tag:headers['If-Range']=self.tag

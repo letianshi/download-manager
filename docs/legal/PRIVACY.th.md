@@ -1,8 +1,8 @@
-# นโยบายความเป็นส่วนตัว · Mac Download Manager
+# นโยบายความเป็นส่วนตัว · Download Manager
 
 <!--nav-->
 
-[ข้อกำหนดการใช้งาน](TERMS.th.md) · [Mac Download Manager](../i18n/README.th.md)
+[ข้อกำหนดการใช้งาน](TERMS.th.md) · [Download Manager](../i18n/README.th.md)
 
 <sub>[English](../../PRIVACY.md) · [简体中文](PRIVACY.zh-Hans.md) · [繁體中文](PRIVACY.zh-Hant.md) · [Español](PRIVACY.es.md) · [Français](PRIVACY.fr.md) · [Deutsch](PRIVACY.de.md) · [Italiano](PRIVACY.it.md) · [Português](PRIVACY.pt.md) · [Nederlands](PRIVACY.nl.md) · [Svenska](PRIVACY.sv.md) · [Polski](PRIVACY.pl.md) · [Čeština](PRIVACY.cs.md) · [Magyar](PRIVACY.hu.md) · [Română](PRIVACY.ro.md) · [Ελληνικά](PRIVACY.el.md) · [Русский](PRIVACY.ru.md) · [Українська](PRIVACY.uk.md) · [Türkçe](PRIVACY.tr.md) · [العربية](PRIVACY.ar.md) · [فارسی](PRIVACY.fa.md) · [עברית](PRIVACY.he.md) · [اردو](PRIVACY.ur.md) · [हिन्दी](PRIVACY.hi.md) · [বাংলা](PRIVACY.bn.md) · [தமிழ்](PRIVACY.ta.md) · **ไทย** · [Tiếng Việt](PRIVACY.vi.md) · [Bahasa Indonesia](PRIVACY.id.md) · [Bahasa Melayu](PRIVACY.ms.md) · [Filipino](PRIVACY.fil.md) · [日本語](PRIVACY.ja.md) · [한국어](PRIVACY.ko.md)</sub>
 
@@ -17,7 +17,7 @@
 - รายการดาวน์โหลด ประวัติ และการตั้งค่าของคุณอยู่บน Mac ของคุณ
 - แอปเชื่อมต่อเฉพาะเว็บไซต์ที่คุณดาวน์โหลดและบริการที่คุณเลือกใช้
 
-นโยบายนี้ครอบคลุม Mac Download Manager (“แอป”) และส่วนขยายเบราว์เซอร์ของแอป
+นโยบายนี้ครอบคลุม Download Manager (“แอป”) และส่วนขยายเบราว์เซอร์ของแอป
 
 ## 1. ใครรับผิดชอบข้อมูลของคุณ
 

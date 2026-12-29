@@ -3,31 +3,31 @@
 "message": "fa"
 },
 "name": {
-"message": "Mac Download Manager · دانلود و ویدیو"
+"message": "Download Manager · دانلود و ویدیو"
 },
 "description": {
-"message": "دانلود فایل‌های رایج را می‌گیرد، ویدیوهای صفحهٔ فعلی را پیدا می‌کند و به برنامهٔ Mac Download Manager روی Mac می‌فرستد."
+"message": "دانلود فایل‌های رایج را می‌گیرد، ویدیوهای صفحهٔ فعلی را پیدا می‌کند و به برنامهٔ Download Manager روی Mac می‌فرستد."
 },
 "force": {
-"message": "فرستادن دانلود بعدی به Mac Download Manager (۱۵ ثانیه)"
+"message": "فرستادن دانلود بعدی به Download Manager (۱۵ ثانیه)"
 },
 "bypass": {
 "message": "سپردن دانلود بعدی به Chrome (۱۵ ثانیه)"
 },
 "menuLink": {
-"message": "دانلود با Mac Download Manager"
+"message": "دانلود با Download Manager"
 },
 "menuSingle": {
-"message": "دانلود با Mac Download Manager در یک درخواست (پیوندهای یک‌بارمصرف)"
+"message": "دانلود با Download Manager در یک درخواست (پیوندهای یک‌بارمصرف)"
 },
 "menuSelected": {
-"message": "دانلود پیوندهای انتخاب‌شده با Mac Download Manager"
+"message": "دانلود پیوندهای انتخاب‌شده با Download Manager"
 },
 "menuAll": {
-"message": "دانلود همهٔ پیوندها با Mac Download Manager"
+"message": "دانلود همهٔ پیوندها با Download Manager"
 },
 "menuMedia": {
-"message": "دانلود تصاویر و ویدیوهای این صفحه با Mac Download Manager"
+"message": "دانلود تصاویر و ویدیوهای این صفحه با Download Manager"
 },
 "s0": {
 "message": "دانلودها"
@@ -189,7 +189,7 @@
 "message": "ذخیره شد"
 },
 "s53": {
-"message": "متصل به Mac Download Manager · برای دانلود با Chrome کلید Option را نگه دارید و روی پیوند کلیک کنید"
+"message": "متصل به Download Manager · برای دانلود با Chrome کلید Option را نگه دارید و روی پیوند کلیک کنید"
 },
 "s54": {
 "message": "نمایش دوبارهٔ پنل ویدیو در این سایت"
@@ -201,7 +201,7 @@
 "message": "ارائه‌شده در صفحه"
 },
 "s57": {
-"message": "به Mac Download Manager فرستاده شد"
+"message": "به Download Manager فرستاده شد"
 },
 "s58": {
 "message": "پیوند تغییر کرده یا ارسال ناموفق بود. این پنل را دوباره باز کنید."
@@ -213,7 +213,7 @@
 "message": "دانلود جداگانه"
 },
 "s61": {
-"message": "پخش لازم نیست. وقتی Mac Download Manager دانلود را گرفت، می‌توانید صفحه را ببندید."
+"message": "پخش لازم نیست. وقتی Download Manager دانلود را گرفت، می‌توانید صفحه را ببندید."
 },
 "s62": {
 "message": "صفحهٔ ویدیو را دوباره بارگذاری و دوباره تلاش کنید."
@@ -231,7 +231,7 @@
 "message": "بهترین کیفیت"
 },
 "s67": {
-"message": "فرستادن به Mac Download Manager"
+"message": "فرستادن به Download Manager"
 },
 "s68": {
 "message": "فرستاده شد"
@@ -297,7 +297,7 @@
 "message": "این صفحه پشتیبانی نمی‌شود."
 },
 "s89": {
-"message": "این ویدیو در برابر کپی محافظت شده است. Mac Download Manager آن را دانلود نمی‌کند."
+"message": "این ویدیو در برابر کپی محافظت شده است. Download Manager آن را دانلود نمی‌کند."
 },
 "s90": {
 "message": "زمان بررسی کیفیت‌ها تمام شد. بعداً دوباره تلاش کنید."
@@ -321,7 +321,7 @@
 "message": "مدت {}"
 },
 "s97": {
-"message": "Mac Download Manager: دانلود این ویدیو"
+"message": "Download Manager: دانلود این ویدیو"
 },
 "s98": {
 "message": "دانلود این ویدیو"
@@ -330,10 +330,10 @@
 "message": "پنهان کردن پنل"
 },
 "s100": {
-"message": "به Mac Download Manager فرستاده شد"
+"message": "به Download Manager فرستاده شد"
 },
 "s101": {
-"message": "ارسال ناموفق بود. Mac Download Manager را بررسی کنید."
+"message": "ارسال ناموفق بود. Download Manager را بررسی کنید."
 },
 "s102": {
 "message": "شروع نشد. دوباره تلاش کنید."
@@ -372,7 +372,7 @@
 "message": "ویدیوی در حال پخش ویدیوی اصلی این صفحه نیست. شاید تبلیغ پخش می‌شود."
 },
 "s114": {
-"message": "Mac Download Manager فایل کامل یا فهرست کیفیت پیدا نکرد."
+"message": "Download Manager فایل کامل یا فهرست کیفیت پیدا نکرد."
 },
 "s115": {
 "message": "بررسی دوبارهٔ کیفیت‌ها"
@@ -399,7 +399,7 @@
 "message": "ذخیره‌شده {}"
 },
 "s123": {
-"message": "از {} تا {} کم است. Mac Download Manager خودکار به این بخش برمی‌گردد."
+"message": "از {} تا {} کم است. Download Manager خودکار به این بخش برمی‌گردد."
 },
 "s124": {
 "message": "در حال دریافت ویدیو. صفحه را نبندید و دوباره بارگذاری نکنید."
@@ -441,7 +441,7 @@
 "message": "هرگز در این سایت نشان داده نشود"
 },
 "s137": {
-"message": "دانلود پیوندهای انتخاب‌شده با Mac Download Manager ({})"
+"message": "دانلود پیوندهای انتخاب‌شده با Download Manager ({})"
 },
 "s138": {
 "message": "ویدیو در برابر کپی محافظت شده است. متوقف شد و چیزی ذخیره نشد."
@@ -459,22 +459,22 @@
 "message": "ذخیره ناموفق بود. دوباره تلاش کنید."
 },
 "s143": {
-"message": "در حال فرستادن به Mac Download Manager"
+"message": "در حال فرستادن به Download Manager"
 },
 "s144": {
-"message": "فرستاده شد. دانلود را در Mac Download Manager تأیید کنید."
+"message": "فرستاده شد. دانلود را در Download Manager تأیید کنید."
 },
 "s145": {
 "message": "دریافت بخش‌بخش ناموفق بود. یکجا دوباره تلاش می‌شود."
 },
 "s146": {
-"message": "برنامهٔ Mac Download Manager پیدا نشد. دوباره نصبش کنید."
+"message": "برنامهٔ Download Manager پیدا نشد. دوباره نصبش کنید."
 },
 "s147": {
-"message": "به Mac Download Manager وصل نیست. برنامهٔ Mac Download Manager را یک بار باز کنید."
+"message": "به Download Manager وصل نیست. برنامهٔ Download Manager را یک بار باز کنید."
 },
 "s148": {
-"message": "به Mac Download Manager وصل نیست. برنامهٔ Mac Download Manager را یک بار باز کنید."
+"message": "به Download Manager وصل نیست. برنامهٔ Download Manager را یک بار باز کنید."
 },
 "s149": {
 "message": "سریع، بخش‌بخش"
@@ -486,7 +486,7 @@
 "message": "برای تغییر کلیک کنید"
 },
 "s152": {
-"message": "با پخش‌کننده‌های کوچک در پایین چپ دریافت می‌شود. در پایان در Mac Download Manager تأیید کنید."
+"message": "با پخش‌کننده‌های کوچک در پایین چپ دریافت می‌شود. در پایان در Download Manager تأیید کنید."
 },
 "s153": {
 "message": "YouTube ورود می‌خواهد، پس دانلود جداگانه ممکن نیست. از «ذخیره هنگام پخش» در بالا استفاده کنید."
@@ -507,10 +507,10 @@
 "message": "در انتظار پایان تبلیغ"
 },
 "s159": {
-"message": "اتصال به Mac Download Manager قطع شد. فهرست دانلود را بررسی و دوباره تلاش کنید."
+"message": "اتصال به Download Manager قطع شد. فهرست دانلود را بررسی و دوباره تلاش کنید."
 },
 "s160": {
-"message": "انتقال تمام شد. نتیجه را در Mac Download Manager ببینید."
+"message": "انتقال تمام شد. نتیجه را در Download Manager ببینید."
 },
 "s161": {
 "message": "کپی"

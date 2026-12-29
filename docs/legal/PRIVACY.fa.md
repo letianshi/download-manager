@@ -1,10 +1,10 @@
 <div dir="rtl">
 
-# سیاست حریم خصوصی · Mac Download Manager
+# سیاست حریم خصوصی · Download Manager
 
 <!--nav-->
 
-[شرایط استفاده](TERMS.fa.md) · [Mac Download Manager](../i18n/README.fa.md)
+[شرایط استفاده](TERMS.fa.md) · [Download Manager](../i18n/README.fa.md)
 
 <sub>[English](../../PRIVACY.md) · [简体中文](PRIVACY.zh-Hans.md) · [繁體中文](PRIVACY.zh-Hant.md) · [Español](PRIVACY.es.md) · [Français](PRIVACY.fr.md) · [Deutsch](PRIVACY.de.md) · [Italiano](PRIVACY.it.md) · [Português](PRIVACY.pt.md) · [Nederlands](PRIVACY.nl.md) · [Svenska](PRIVACY.sv.md) · [Polski](PRIVACY.pl.md) · [Čeština](PRIVACY.cs.md) · [Magyar](PRIVACY.hu.md) · [Română](PRIVACY.ro.md) · [Ελληνικά](PRIVACY.el.md) · [Русский](PRIVACY.ru.md) · [Українська](PRIVACY.uk.md) · [Türkçe](PRIVACY.tr.md) · [العربية](PRIVACY.ar.md) · **فارسی** · [עברית](PRIVACY.he.md) · [اردو](PRIVACY.ur.md) · [हिन्दी](PRIVACY.hi.md) · [বাংলা](PRIVACY.bn.md) · [தமிழ்](PRIVACY.ta.md) · [ไทย](PRIVACY.th.md) · [Tiếng Việt](PRIVACY.vi.md) · [Bahasa Indonesia](PRIVACY.id.md) · [Bahasa Melayu](PRIVACY.ms.md) · [Filipino](PRIVACY.fil.md) · [日本語](PRIVACY.ja.md) · [한국어](PRIVACY.ko.md)</sub>
 
@@ -19,7 +19,7 @@
 - بارگیری‌ها، تاریخچه و تنظیمات شما روی Mac خودتان می‌ماند.
 - برنامه فقط به سایت‌هایی که از آن‌ها بارگیری می‌کنید و سرویس‌هایی که خودتان انتخاب می‌کنید وصل می‌شود.
 
-این سیاست شامل Mac Download Manager («برنامه») و افزونهٔ مرورگر آن است.
+این سیاست شامل Download Manager («برنامه») و افزونهٔ مرورگر آن است.
 
 ## 1. چه کسی مسئول داده‌های شماست
 

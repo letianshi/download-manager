@@ -2,13 +2,13 @@
 
 <img src="../images/icon.png" width="112" alt="">
 
-# Mac Download Manager
+# Download Manager
 
 <span dir="rtl">**מנהל הורדות חינמי ל-Mac.**<br>שמרו סרטונים מהרשת באיכות שתבחרו והמשיכו הורדות גדולות מהמקום שבו נעצרו.</span>
 
-<a href="https://github.com/letianshi/mac-download-manager/releases/latest"><img src="../images/buttons/download-he.webp" height="60" alt="הורדה ל-Mac"></a>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-he.webp" height="60" alt="הורדה ל-Mac"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/mac-download-manager?label=release&color=1f6feb)](https://github.com/letianshi/mac-download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -32,7 +32,7 @@
 </tr>
 </table>
 
-[מה אפשר לעשות איתו](#use) · [התקנת Mac Download Manager](#install) · [תכונות](#features) · [מגבלות](#limits) · [שאלות נפוצות](#faq) · [תיעוד](#documentation)
+[מה אפשר לעשות איתו](#use) · [התקנת Download Manager](#install) · [תכונות](#features) · [מגבלות](#limits) · [שאלות נפוצות](#faq) · [תיעוד](#documentation)
 
 </div>
 
@@ -86,7 +86,7 @@
 
 <a id="install"></a>
 
-## התקנת Mac Download Manager
+## התקנת Download Manager
 
 נדרש Mac עם שבב Apple (‏M1 ואילך) ו-macOS 14 ואילך.
 
@@ -95,7 +95,7 @@
 </div>
 
 ```bash
-curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh | bash
+curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | bash
 ```
 
 <div dir="rtl">
@@ -104,19 +104,19 @@ curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh
 
 ### תמונת דיסק
 
-1. [תמונת דיסק (.dmg)](https://github.com/letianshi/mac-download-manager/releases/latest)
-2. יש לגרור את Mac Download Manager לתיקייה "**יישומים**".
-3. יש לפתוח את Mac Download Manager מתוך "**יישומים**". ב-macOS תופיע הודעה שלא ניתן לאמת את המפתח. יש ללחוץ על "**סיום**".
-4. יש לפתוח את "**הגדרות המערכת**" ואז "**פרטיות ואבטחה**", לגלול מטה אל Mac Download Manager וללחוץ על "**פתיחה בכל זאת**". צריך לעשות זאת פעם אחת בלבד.
+1. [תמונת דיסק (.dmg)](https://github.com/letianshi/download-manager/releases/latest)
+2. יש לגרור את Download Manager לתיקייה "**יישומים**".
+3. יש לפתוח את Download Manager מתוך "**יישומים**". ב-macOS תופיע הודעה שלא ניתן לאמת את המפתח. יש ללחוץ על "**סיום**".
+4. יש לפתוח את "**הגדרות המערכת**" ואז "**פרטיות ואבטחה**", לגלול מטה אל Download Manager וללחוץ על "**פתיחה בכל זאת**". צריך לעשות זאת פעם אחת בלבד.
 5. יש לבחור שפה, לקרוא את התנאים ולאשר אותם.
 
 ### חיבור דפדפן
 
-כדי לחבר את Chrome, יש לבצע את השלבים שמוצגים ב-Mac Download Manager:
+כדי לחבר את Chrome, יש לבצע את השלבים שמוצגים ב-Download Manager:
 
 1. יש לפתוח את Chrome, להדביק chrome://extensions בשורת הכתובת וללחוץ Return.
 2. יש להפעיל ”מצב מפתח“ בראש הדף ולהשאיר אותו פעיל.
-3. יש לגרור את התיקייה Mac Download Manager Extension מה‑Finder אל הדף.
+3. יש לגרור את התיקייה Download Manager Extension מה‑Finder אל הדף.
 
 <a id="features"></a>
 
@@ -126,7 +126,7 @@ curl -fsSL https://github.com/letianshi/mac-download-manager/raw/main/install.sh
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/main-he-dark.webp">
-  <img src="images/main-he.webp" width="900" alt="Mac Download Manager">
+  <img src="images/main-he.webp" width="900" alt="Download Manager">
 </picture>
 
 </div>

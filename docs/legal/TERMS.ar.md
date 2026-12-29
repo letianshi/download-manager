@@ -1,10 +1,10 @@
 <div dir="rtl">
 
-# شروط الاستخدام · Mac Download Manager
+# شروط الاستخدام · Download Manager
 
 <!--nav-->
 
-[سياسة الخصوصية](PRIVACY.ar.md) · [Mac Download Manager](../i18n/README.ar.md)
+[سياسة الخصوصية](PRIVACY.ar.md) · [Download Manager](../i18n/README.ar.md)
 
 <sub>[English](../../TERMS.md) · [简体中文](TERMS.zh-Hans.md) · [繁體中文](TERMS.zh-Hant.md) · [Español](TERMS.es.md) · [Français](TERMS.fr.md) · [Deutsch](TERMS.de.md) · [Italiano](TERMS.it.md) · [Português](TERMS.pt.md) · [Nederlands](TERMS.nl.md) · [Svenska](TERMS.sv.md) · [Polski](TERMS.pl.md) · [Čeština](TERMS.cs.md) · [Magyar](TERMS.hu.md) · [Română](TERMS.ro.md) · [Ελληνικά](TERMS.el.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [Türkçe](TERMS.tr.md) · **العربية** · [فارسی](TERMS.fa.md) · [עברית](TERMS.he.md) · [اردو](TERMS.ur.md) · [हिन्दी](TERMS.hi.md) · [বাংলা](TERMS.bn.md) · [தமிழ்](TERMS.ta.md) · [ไทย](TERMS.th.md) · [Tiếng Việt](TERMS.vi.md) · [Bahasa Indonesia](TERMS.id.md) · [Bahasa Melayu](TERMS.ms.md) · [Filipino](TERMS.fil.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md)</sub>
 
@@ -23,7 +23,7 @@
 
 ## 1. حول هذه الشروط
 
-هذه الشروط اتفاق بينك وبين مؤلف Mac Download Manager («المؤلف»). وهي تشمل التطبيق وإضافته للمتصفح (معًا «التطبيق»). تقبلها بتحديد المربع والمتابعة. إذا كنت لا توافق، فلا تستخدم التطبيق واحذفه. **الأجزاء المكتوبة بخط عريض تحدّ مما يمكنك فعله أو من مسؤولية المؤلف، لذا يُرجى قراءتها بعناية.**
+هذه الشروط اتفاق بينك وبين مؤلف Download Manager («المؤلف»). وهي تشمل التطبيق وإضافته للمتصفح (معًا «التطبيق»). تقبلها بتحديد المربع والمتابعة. إذا كنت لا توافق، فلا تستخدم التطبيق واحذفه. **الأجزاء المكتوبة بخط عريض تحدّ مما يمكنك فعله أو من مسؤولية المؤلف، لذا يُرجى قراءتها بعناية.**
 
 - «المحتوى» هو كل ما تنزّله أو تسجّله أو تحوّله أو ترفعه باستخدام التطبيق، مثل الملفات والفيديو والصوت والصور والنصوص.
 - «الموقع» هو أي موقع ويب أو خادم أو خدمة على الإنترنت أو حاسوب آخر يتصل به التطبيق بسبب شيء تفعله أو تضبطه.

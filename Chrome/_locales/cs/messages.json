@@ -3,31 +3,31 @@
 "message": "cs"
 },
 "name": {
-"message": "Mac Download Manager · Stahování a video"
+"message": "Download Manager · Stahování a video"
 },
 "description": {
-"message": "Přebírá stahování běžných souborů, hledá videa na aktuální stránce a posílá je do aplikace Mac Download Manager v Macu."
+"message": "Přebírá stahování běžných souborů, hledá videa na aktuální stránce a posílá je do aplikace Download Manager v Macu."
 },
 "force": {
-"message": "Poslat příští stahování do Mac Download Manager (15 sekund)"
+"message": "Poslat příští stahování do Download Manager (15 sekund)"
 },
 "bypass": {
 "message": "Příští stahování nechat na Chromu (15 sekund)"
 },
 "menuLink": {
-"message": "Stáhnout Mac Download Manager"
+"message": "Stáhnout Download Manager"
 },
 "menuSingle": {
-"message": "Stáhnout Mac Download Manager jedním požadavkem (jednorázové odkazy)"
+"message": "Stáhnout Download Manager jedním požadavkem (jednorázové odkazy)"
 },
 "menuSelected": {
-"message": "Stáhnout vybrané odkazy Mac Download Manager"
+"message": "Stáhnout vybrané odkazy Download Manager"
 },
 "menuAll": {
-"message": "Stáhnout všechny odkazy Mac Download Manager"
+"message": "Stáhnout všechny odkazy Download Manager"
 },
 "menuMedia": {
-"message": "Stáhnout obrázky a videa z této stránky pomocí Mac Download Manager"
+"message": "Stáhnout obrázky a videa z této stránky pomocí Download Manager"
 },
 "s0": {
 "message": "Stahování"
@@ -189,7 +189,7 @@
 "message": "Uloženo"
 },
 "s53": {
-"message": "Připojeno k Mac Download Manager · Kliknutím na odkaz s klávesou Option stáhnete Chromem"
+"message": "Připojeno k Download Manager · Kliknutím na odkaz s klávesou Option stáhnete Chromem"
 },
 "s54": {
 "message": "Znovu zobrazovat panel videa na tomto webu"
@@ -201,7 +201,7 @@
 "message": "Nabízeno stránkou"
 },
 "s57": {
-"message": "Odesláno do Mac Download Manager"
+"message": "Odesláno do Download Manager"
 },
 "s58": {
 "message": "Odkaz se změnil nebo se odeslání nezdařilo. Otevřete panel znovu."
@@ -213,7 +213,7 @@
 "message": "Samostatné stažení"
 },
 "s61": {
-"message": "Přehrávání není nutné. Až Mac Download Manager stahování převezme, můžete stránku zavřít."
+"message": "Přehrávání není nutné. Až Download Manager stahování převezme, můžete stránku zavřít."
 },
 "s62": {
 "message": "Načtěte stránku s videem znovu a zkuste to ještě jednou."
@@ -231,7 +231,7 @@
 "message": "Nejlepší kvalita"
 },
 "s67": {
-"message": "Odeslat do Mac Download Manager"
+"message": "Odeslat do Download Manager"
 },
 "s68": {
 "message": "Odesláno"
@@ -297,7 +297,7 @@
 "message": "Tato stránka není podporována."
 },
 "s89": {
-"message": "Toto video je chráněno proti kopírování. Mac Download Manager ho nestahuje."
+"message": "Toto video je chráněno proti kopírování. Download Manager ho nestahuje."
 },
 "s90": {
 "message": "Kontrola kvalit trvala příliš dlouho. Zkuste to později."
@@ -321,7 +321,7 @@
 "message": "Délka {}"
 },
 "s97": {
-"message": "Mac Download Manager: Stáhnout toto video"
+"message": "Download Manager: Stáhnout toto video"
 },
 "s98": {
 "message": "Stáhnout toto video"
@@ -330,10 +330,10 @@
 "message": "Skrýt panel"
 },
 "s100": {
-"message": "Odesláno do Mac Download Manager"
+"message": "Odesláno do Download Manager"
 },
 "s101": {
-"message": "Odeslání se nezdařilo. Zkontrolujte Mac Download Manager."
+"message": "Odeslání se nezdařilo. Zkontrolujte Download Manager."
 },
 "s102": {
 "message": "Nelze spustit. Zkuste to znovu."
@@ -372,7 +372,7 @@
 "message": "Přehrávané video není hlavním videem stránky. Možná se přehrává reklama."
 },
 "s114": {
-"message": "Mac Download Manager nenašel úplný soubor ani seznam kvalit."
+"message": "Download Manager nenašel úplný soubor ani seznam kvalit."
 },
 "s115": {
 "message": "Znovu zkontrolovat kvality"
@@ -399,7 +399,7 @@
 "message": "Uloženo {}"
 },
 "s123": {
-"message": "Chybí {} až {}. Mac Download Manager se k této části vrátí automaticky."
+"message": "Chybí {} až {}. Download Manager se k této části vrátí automaticky."
 },
 "s124": {
 "message": "Získávání videa. Stránku nezavírejte ani nenačítejte znovu."
@@ -441,7 +441,7 @@
 "message": "Na tomto webu nikdy nezobrazovat"
 },
 "s137": {
-"message": "Stáhnout vybrané odkazy Mac Download Manager ({})"
+"message": "Stáhnout vybrané odkazy Download Manager ({})"
 },
 "s138": {
 "message": "Video je chráněno proti kopírování. Zastaveno, nic se neuložilo."
@@ -459,22 +459,22 @@
 "message": "Uložení se nezdařilo. Zkuste to znovu."
 },
 "s143": {
-"message": "Odesílání do Mac Download Manager"
+"message": "Odesílání do Download Manager"
 },
 "s144": {
-"message": "Odesláno. Potvrďte stahování ve Mac Download Manager."
+"message": "Odesláno. Potvrďte stahování ve Download Manager."
 },
 "s145": {
 "message": "Načítání po částech se nezdařilo. Zkouší se znovu vcelku."
 },
 "s146": {
-"message": "Aplikace Mac Download Manager nebyla nalezena. Nainstalujte ji znovu."
+"message": "Aplikace Download Manager nebyla nalezena. Nainstalujte ji znovu."
 },
 "s147": {
-"message": "Není připojeno k Mac Download Manager. Otevřete jednou aplikaci Mac Download Manager."
+"message": "Není připojeno k Download Manager. Otevřete jednou aplikaci Download Manager."
 },
 "s148": {
-"message": "Není připojeno k Mac Download Manager. Otevřete jednou aplikaci Mac Download Manager."
+"message": "Není připojeno k Download Manager. Otevřete jednou aplikaci Download Manager."
 },
 "s149": {
 "message": "Rychle, po částech"
@@ -486,7 +486,7 @@
 "message": "Kliknutím změníte"
 },
 "s152": {
-"message": "Načítá se v malých přehrávačích vlevo dole. Po dokončení potvrďte ve Mac Download Manager."
+"message": "Načítá se v malých přehrávačích vlevo dole. Po dokončení potvrďte ve Download Manager."
 },
 "s153": {
 "message": "YouTube vyžaduje přihlášení, samostatné stažení proto není k dispozici. Použijte „Ukládat při přehrávání“ výše."
@@ -507,10 +507,10 @@
 "message": "čeká se na konec reklamy"
 },
 "s159": {
-"message": "Spojení s Mac Download Manager bylo ztraceno. Zkontrolujte seznam stahování a zkuste to znovu."
+"message": "Spojení s Download Manager bylo ztraceno. Zkontrolujte seznam stahování a zkuste to znovu."
 },
 "s160": {
-"message": "Přenos dokončen. Výsledek najdete ve Mac Download Manager."
+"message": "Přenos dokončen. Výsledek najdete ve Download Manager."
 },
 "s161": {
 "message": "Kopírovat"

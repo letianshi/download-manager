@@ -2,7 +2,7 @@
 """其他浏览器启动桥接程序时，连接状态记在各自的文件里。用假的浏览器应用启动，不需要安装它们。"""
 import json,os,plistlib,struct,subprocess,tempfile
 from pathlib import Path
-A=Path(__file__).resolve().parents[1]/'MacDownloadManager.app/Contents/Resources/bridge-host';ID='chrome-extension://knpplbgcnagfcnhepjaefcgjaeicjcai/'
+A=Path(__file__).resolve().parents[1]/'DownloadManager.app/Contents/Resources/bridge-host';ID='chrome-extension://knpplbgcnagfcnhepjaefcgjaeicjcai/'
 SRC='''#include <spawn.h>
 #include <sys/wait.h>
 extern char **environ;int main(int c,char**v){pid_t p;int s=1;if(posix_spawn(&p,v[1],0,0,v+1,environ))return 9;waitpid(p,&s,0);return WEXITSTATUS(s);}'''

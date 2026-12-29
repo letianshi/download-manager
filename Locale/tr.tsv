@@ -3,8 +3,8 @@
 3. 设置页面和文件过滤器	3. Sayfa ve dosya filtrelerini ayarlayın
 4. 选择要下载的文件	4. İndirilecek dosyaları seçin
 Chrome 自动接管的扩展名（空格分隔）	Chrome’dan devralınacak dosya türleri (boşlukla ayırın)
-Mac Download Manager	Mac Download Manager
-Mac Download Manager 是一款适用于 macOS 的下载管理器，支持多连接下载、断点续传、视频合并和站点抓取。	Mac Download Manager, macOS için çoklu bağlantı, sürdürme, video birleştirme ve site yakalama sunan bir indirme yöneticisidir.
+Download Manager	Download Manager
+Download Manager 是一款适用于 macOS 的下载管理器，支持多连接下载、断点续传、视频合并和站点抓取。	Download Manager, macOS için çoklu bağlantı, sürdürme, video birleştirme ve site yakalama sunan bir indirme yöneticisidir.
 FTP 使用被动模式（PASV）	FTP için pasif modu (PASV) kullan
 http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
 上一步	Geri
@@ -27,7 +27,7 @@ http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
 仅检查起始页同源的公开链接，遵守 robots.txt。项目设置会保存在本机。	Yalnızca başlangıç sayfasıyla aynı sitedeki herkese açık bağlantıları denetler ve robots.txt’ye uyar. Proje ayarları bu Mac’te saklanır.
 从文本导入链接…	Metinden bağlantı aktar…
 从队列移除	Kuyruktan çıkar
-以下站点通过浏览器登录会话接入 Mac Download Manager	Mac Download Manager ile tarayıcı oturumunuzu kullanan siteler
+以下站点通过浏览器登录会话接入 Download Manager	Download Manager ile tarayıcı oturumunuzu kullanan siteler
 任务	Görevler
 优先下载	Önce indir
 优先使用各分类记住的目录	Her kategori için hatırlanan klasörü tercih et
@@ -37,7 +37,7 @@ http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
 使用系统代理设置	Sistem proxy ayarlarını kullan
 使用说明	Kullanım kılavuzu
 例如 example.org example.net	Örneğin: example.org example.net
-例如 example.org 包括其子域名。请先在 Chrome 登录。Mac Download Manager 只接收文件内容，不保存浏览器的登录凭据。	Örneğin example.org, alt alan adlarını da kapsar. Önce Chrome’da oturum açın. Mac Download Manager yalnızca dosya içeriğini alır, tarayıcı oturum bilgilerinizi saklamaz.
+例如 example.org 包括其子域名。请先在 Chrome 登录。Download Manager 只接收文件内容，不保存浏览器的登录凭据。	Örneğin example.org, alt alan adlarını da kapsar. Önce Chrome’da oturum açın. Download Manager yalnızca dosya içeriğini alır, tarayıcı oturum bilgilerinizi saklamaz.
 保存到	Kayıt yeri
 保存项目…	Projeyi kaydet…
 保留站点目录结构	Sitenin klasör yapısını koru
@@ -48,7 +48,7 @@ http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
 全选	Tümünü seç
 全部停止	Tümünü durdur
 共 %lld 个文件	Dosya sayısı: %lld
-关于 Mac Download Manager	Mac Download Manager Hakkında
+关于 Download Manager	Download Manager Hakkında
 关闭	Kapat
 分段视频没有固定大小，总大小按已下载的分段估算	Parçalı videoların sabit boyutu yoktur. Toplam, indirilen parçalardan tahmin edilir.
 分段进度    %lld 个分片    最多 %lld 个连接	Parça: %lld    En fazla bağlantı: %lld
@@ -201,7 +201,7 @@ http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
 主下载队列	Ana kuyruk
 约 {}	Yaklaşık {}
 未知	Bilinmiyor
-请先把 Mac Download Manager 移到「应用程序」文件夹	Önce Mac Download Manager’ı Uygulamalar klasörüne taşıyın
+请先把 Download Manager 移到「应用程序」文件夹	Önce Download Manager’ı Uygulamalar klasörüne taşıyın
 从那里打开后，才能连接浏览器扩展。	Tarayıcı uzantısının bağlanabilmesi için uygulamayı oradan açın.
 需要登录，请在 Chrome 中继续	Oturum açmak gerekiyor. Chrome’da devam edin.
 无权访问，请检查登录状态	Erişim reddedildi. Oturumunuzun açık olduğunu denetleyin.
@@ -210,7 +210,7 @@ http://host:port 或 socks5h://host:port	http://host:port or socks5h://host:port
 传输中断，已保留分段，请重试	Aktarım kesildi. İndirilen bölümler korunur. Yeniden deneyin.
 分段不完整	Eksik parçalar
 浏览器文件大小不匹配	Dosya boyutu tarayıcıdakiyle uyuşmuyor
-Mac Download Manager 项目.json	Mac Download Manager Projesi.json
+Download Manager 项目.json	Download Manager Projesi.json
 站点抓取器	Site yakalayıcı
 正在保存静态页面和资源…	Sayfalar ve kaynaklar kaydediliyor…
 正在分析页面…	Sayfalar inceleniyor…
@@ -239,14 +239,14 @@ Mac Download Manager 项目.json	Mac Download Manager Projesi.json
 网络错误	Ağ hatası
 会话中断，已保存断点	Oturum kesildi. İlerleme kaydedildi.
 请在原网页重新发起此下载	Bu indirmeyi özgün web sayfasından yeniden başlatın
-登录已失效，请在 Chrome 重新登录后从 Mac Download Manager 扩展继续	Oturumunuzun süresi doldu. Chrome’da yeniden oturum açın ve Mac Download Manager uzantısından devam edin.
+登录已失效，请在 Chrome 重新登录后从 Download Manager 扩展继续	Oturumunuzun süresi doldu. Chrome’da yeniden oturum açın ve Download Manager uzantısından devam edin.
 无法读取会话文件，请登录后重新点击下载	Dosya okunamadı. Oturum açıp indirmeye yeniden tıklayın.
 是（验证文件版本）	Evet (dosya sürümü doğrulandı)
 是（FTP REST）	Evet (FTP REST)
 是	Evet
 否	Hayır
 会话文件长度不一致	Dosya uzunluğu uyuşmuyor
-视频页对 Mac Download Manager 返回跳转，请在网页播放后从浮窗选择画质	Video sayfası Mac Download Manager’ı yönlendirdi. Videoyu sayfada oynatın, sonra video panelinden kalite seçin.
+视频页对 Download Manager 返回跳转，请在网页播放后从浮窗选择画质	Video sayfası Download Manager’ı yönlendirdi. Videoyu sayfada oynatın, sonra video panelinden kalite seçin.
 视频地址已失效或被站点拒绝，请回到网页重新点击下载	Video bağlantısının süresi doldu veya site reddetti. Sayfaya dönüp indirmeye yeniden tıklayın.
 站点限流，请稍后继续	Site istekleri sınırlıyor. Daha sonra sürdürün.
 视频合并失败，请检查链接、访问权限或媒体格式	Video birleştirilemedi. Bağlantıyı, erişiminizi veya biçimi denetleyin.
@@ -259,7 +259,7 @@ FTP 文件长度不一致，已保留已下载部分	FTP dosya uzunluğu uyuşmu
 合并长度错误	Birleştirilen dosyanın uzunluğu yanlış
 无法写入下载安全标记	İndirme güvenlik işareti yazılamadı
 编辑分类	Kategoriyi düzenle
-Mac Download Manager 下载列表.txt	Mac Download Manager Bağlantıları.txt
+Download Manager 下载列表.txt	Download Manager Bağlantıları.txt
 批量下载	Toplu indirme
 请输入有效的 HTTPS 域名或 ftp:// 地址，账号密码不能含控制字符	Geçerli bir HTTPS alan adı veya ftp:// adresi girin. Kullanıcı adı ve parola denetim karakteri içeremez.
 钥匙串保存失败，站点设置未更改	Anahtar zincirine kaydedilemedi. Site ayarları değişmedi.
@@ -279,7 +279,7 @@ Mac Download Manager 下载列表.txt	Mac Download Manager Bağlantıları.txt
 队列“{}”已完成	“{}” kuyruğu bitti
 60 秒后将{}。	60 saniye içinde: {}.
 立即执行	Şimdi yap
-退出 Mac Download Manager	Mac Download Manager’dan çık
+退出 Download Manager	Download Manager’dan çık
 关闭计算机	Bilgisayarı kapat
 添加 URL	URL ekle
 文件属性	Dosya özellikleri
@@ -301,8 +301,8 @@ Mac Download Manager 下载列表.txt	Mac Download Manager Bağlantıları.txt
 全部下载	Tüm indirmeler
 队列	Kuyruklar
 抓取项目	Yakalayıcı
-打开 Mac Download Manager	Mac Download Manager’ı aç
-欢迎使用 Mac Download Manager	Mac Download Manager’a hoş geldiniz
+打开 Download Manager	Download Manager’ı aç
+欢迎使用 Download Manager	Download Manager’a hoş geldiniz
 用户协议	Kullanım koşulları
 隐私政策	Gizlilik politikası
 第三方许可	Üçüncü taraf lisansları
@@ -310,13 +310,13 @@ Mac Download Manager 下载列表.txt	Mac Download Manager Bağlantıları.txt
 版本 %@	Sürüm %@
 连接浏览器	Tarayıcı bağla
 连接浏览器…	Tarayıcı bağla…
-装上扩展后，在 Chrome 里点下载会交给 Mac Download Manager，网页视频上会出现下载按钮。只需要设置一次。	Uzantı ile Chrome’da tıkladığınız indirmeler Mac Download Manager’a gider, web videolarında indirme düğmesi görünür. Bunu yalnızca bir kez ayarlarsınız.
+装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。只需要设置一次。	Uzantı ile Chrome’da tıkladığınız indirmeler Download Manager’a gider, web videolarında indirme düğmesi görünür. Bunu yalnızca bir kez ayarlarsınız.
 打开 Chrome，把地址 chrome://extensions 粘贴到地址栏并按回车。	Chrome’u açın, adres çubuğuna chrome://extensions yapıştırın ve Return tuşuna basın.
 复制地址	Adresi kopyala
 打开 Chrome	Chrome’u aç
 没有找到 Chrome，请先安装。	Chrome bulunamadı. Önce yükleyin.
 打开页面右上角的“开发者模式”，之后请保持打开。	Sayfanın sağ üstündeki “Geliştirici modu”nu açın ve açık bırakın.
-把访达里的 Mac Download Manager Extension 文件夹拖到这个页面上。	Mac Download Manager Extension klasörünü Finder’dan bu sayfaya sürükleyin.
+把访达里的 Download Manager Extension 文件夹拖到这个页面上。	Download Manager Extension klasörünü Finder’dan bu sayfaya sürükleyin.
 在访达中显示文件夹	Klasörü Finder’da göster
 已连接，扩展版本 {}	Bağlı, uzantı sürümü {}
 以前连接过，现在没有收到扩展的消息。请打开 Chrome，确认“开发者模式”仍开着，再等一分钟。	Uzantı daha önce bağlandı ama şimdi yanıt vermiyor. Chrome’u açın, geliştirici modunun hâlâ açık olduğunu denetleyin ve bir dakika bekleyin.
@@ -342,21 +342,21 @@ KB 的普通视频	KB
 当前页面的视频	Bu sayfadaki videolar
 请检查格式名称	Biçim adlarını denetleyin
 已保存	Kaydedildi
-本机桥接正常 · 按 Option 点击可绕过接管	Mac Download Manager’a bağlı · Chrome ile indirmek için bağlantıya Option ile tıklayın
+本机桥接正常 · 按 Option 点击可绕过接管	Download Manager’a bağlı · Chrome ile indirmek için bağlantıya Option ile tıklayın
 在此网站恢复视频面板	Video panelini bu sitede yeniden göster
 已恢复，刷新页面后生效	Geri yüklendi. Görmek için sayfayı yenileyin.
 网页提供下载	Sayfanın sunduğu
-已发送至 Mac Download Manager	Mac Download Manager’a gönderildi
+已发送至 Download Manager	Download Manager’a gönderildi
 链接已变化或发送失败，请重新打开面板	Bağlantı değişti veya gönderilemedi. Bu paneli yeniden açın.
 媒体受保护，无法独立下载。	Bu içerik korumalı ve indirilemez.
 独立下载	Ayrı indirme
-无需播放。请在 Mac Download Manager 接收任务后关闭网页。	Oynatmak gerekmez. Mac Download Manager indirmeyi alınca sayfayı kapatabilirsiniz.
+无需播放。请在 Download Manager 接收任务后关闭网页。	Oynatmak gerekmez. Download Manager indirmeyi alınca sayfayı kapatabilirsiniz.
 请刷新视频页后重试。	Video sayfasını yenileyip yeniden deneyin.
 查询独立下载画质	Kullanılabilir kaliteleri bul
 正在查询…	Denetleniyor…
 {} 点击重试	{} Yeniden denemek için tıklayın.
 自动选择最高画质	En iyi kalite
-发送至 Mac Download Manager	Mac Download Manager’a gönder
+发送至 Download Manager	Download Manager’a gönder
 已发送	Gönderildi
 发送失败，请重试	Gönderilemedi. Yeniden deneyin.
 请刷新页面并播放视频，再打开此面板。	Sayfayı yenileyin, videoyu oynatın ve bu paneli yeniden açın.
@@ -374,12 +374,12 @@ KB 的普通视频	KB
 正在验证文件版本…	Dosya sürümü denetleniyor…
 请重新打开面板再试	Bu paneli yeniden açıp tekrar deneyin
 清晰度未知	Bilinmeyen kalite
-站点要求登录或验证，Mac Download Manager 未获取可下载的画质。	Site oturum açma veya doğrulama istiyor. İndirilebilir kalite bulunamadı.
+站点要求登录或验证，Download Manager 未获取可下载的画质。	Site oturum açma veya doğrulama istiyor. İndirilebilir kalite bulunamadı.
 视频页面发生跳转，链接可能失效或需要登录。	Video sayfası yönlendirildi. Bağlantının süresi dolmuş veya oturum gerekiyor olabilir.
 站点拒绝访问视频。	Site videoya erişimi reddetti.
 请求过于频繁，请稍后重试。	Çok fazla istek. Daha sonra yeniden deneyin.
 下载引擎没有适配这个网页。	Bu sayfa desteklenmiyor.
-此视频受版权保护，Mac Download Manager 不会下载。	Bu video kopya korumalı. Mac Download Manager bunu indirmez.
+此视频受版权保护，Download Manager 不会下载。	Bu video kopya korumalı. Download Manager bunu indirmez.
 画质查询超时，请稍后重试。	Kalite denetimi zaman aşımına uğradı. Daha sonra yeniden deneyin.
 未找到可合并的音视频格式。	Birleştirilebilecek ses ve video biçimi bulunamadı.
 未获取完整视频画质，请检查链接及站点访问权限。	Video kaliteleri alınamadı. Bağlantıyı ve siteye erişiminizi denetleyin.
@@ -389,11 +389,11 @@ KB 的普通视频	KB
 {} 流	{} akışı
 仅画面，刷新网页可取完整视频	Yalnızca görüntü. Tam video için sayfayı yenileyin.
 时长 {}	Süre {}
-Mac Download Manager：下载此视频	Mac Download Manager: Bu videoyu indir
+Download Manager：下载此视频	Download Manager: Bu videoyu indir
 下载此视频	Bu videoyu indir
 隐藏面板	Paneli gizle
-已发送到 Mac Download Manager	Mac Download Manager’a gönderildi
-发送失败，请检查 Mac Download Manager	Gönderilemedi. Mac Download Manager’ı denetleyin.
+已发送到 Download Manager	Download Manager’a gönderildi
+发送失败，请检查 Download Manager	Gönderilemedi. Download Manager’ı denetleyin.
 无法启动，请重试	Başlatılamadı. Yeniden deneyin.
 边播边存	Oynatırken kaydet
 静音快进，存完自动停	Sessiz ve hızlı oynatır, kaydedince durur
@@ -406,7 +406,7 @@ Mac Download Manager：下载此视频	Mac Download Manager: Bu videoyu indir
 可能只有画面或声音	Yalnızca görüntü veya ses olabilir
 正在向网站查询清晰度…	Kaliteler siteden soruluyor…
 网页上的主视频和正在播放的不是同一段，可能在播广告。	Bu sayfanın ana videosu şu an oynatılan video değil. Reklam oynuyor olabilir.
-Mac Download Manager 检测不到完整文件或可用画质清单。	Mac Download Manager tam dosya veya kalite listesi bulamadı.
+Download Manager 检测不到完整文件或可用画质清单。	Download Manager tam dosya veya kalite listesi bulamadı.
 重新查询画质	Kaliteleri yeniden denetle
 当前格式或大小设置已过滤所有来源。	Biçim veya boyut ayarlarınız tüm kaynakları gizliyor.
 没有检测到可下载的视频地址。请先播放视频，或刷新页面后重试。	İndirilebilir video bulunamadı. Önce videoyu oynatın veya sayfayı yenileyip yeniden deneyin.
@@ -415,7 +415,7 @@ Mac Download Manager 检测不到完整文件或可用画质清单。	Mac Downlo
 不含 Cookie 和链接	Çerez ve bağlantı içermez
 复制失败	Kopyalanamadı
 已保存 {}	Kaydedilen {}
-还缺 {} 到 {}，稍后会自动回到这一段补上。	{} ile {} arası eksik. Mac Download Manager bu bölüme otomatik olarak döner.
+还缺 {} 到 {}，稍后会自动回到这一段补上。	{} ile {} arası eksik. Download Manager bu bölüme otomatik olarak döner.
 正在快进取数据，请不要关闭或刷新页面。	Video alınıyor. Sayfayı kapatmayın veya yenilemeyin.
 停止保存	Kaydı durdur
 不保留已保存的部分	Kaydedilenleri siler
@@ -429,22 +429,22 @@ Mac Download Manager 检测不到完整文件或可用画质清单。	Mac Downlo
 隐藏此面板	Bu paneli gizle
 仅本页	Yalnızca bu sayfa
 在此网站不再显示	Bu sitede asla gösterme
-用 Mac Download Manager 下载所选的 {} 个链接	Seçili bağlantıları Mac Download Manager ile indir ({})
+用 Download Manager 下载所选的 {} 个链接	Seçili bağlantıları Download Manager ile indir ({})
 视频受版权保护，已停止且未保存	Video kopya korumalı. Durduruldu, hiçbir şey kaydedilmedi.
 视频超过 2 GB，已停止	Video 2 GB’tan büyük. Durduruldu.
 页面已切换到别的视频，已停止	Sayfa başka bir videoya geçti. Durduruldu.
 已停止	Durduruldu
 保存失败，请重试	Kaydedilemedi. Yeniden deneyin.
-正在发送到 Mac Download Manager	Mac Download Manager’a gönderiliyor
-已发送，请在 Mac Download Manager 确认保存	Gönderildi. İndirmeyi Mac Download Manager’da onaylayın.
-@name	Mac Download Manager · İndirmeler ve video
-@description	Yaygın dosya indirmelerini devralır, sayfadaki videoları bulur ve Mac’inizdeki Mac Download Manager uygulamasına gönderir.
-@force	Sonraki indirmeyi Mac Download Manager’a gönder (15 saniye)
+正在发送到 Download Manager	Download Manager’a gönderiliyor
+已发送，请在 Download Manager 确认保存	Gönderildi. İndirmeyi Download Manager’da onaylayın.
+@name	Download Manager · İndirmeler ve video
+@description	Yaygın dosya indirmelerini devralır, sayfadaki videoları bulur ve Mac’inizdeki Download Manager uygulamasına gönderir.
+@force	Sonraki indirmeyi Download Manager’a gönder (15 saniye)
 @bypass	Sonraki indirmeyi Chrome’a bırak (15 saniye)
-@menuLink	Mac Download Manager ile indir
-@menuSingle	Mac Download Manager ile tek istekte indir (tek kullanımlık bağlantılar)
-@menuSelected	Seçili bağlantıları Mac Download Manager ile indir
-@menuAll	Tüm bağlantıları Mac Download Manager ile indir
+@menuLink	Download Manager ile indir
+@menuSingle	Download Manager ile tek istekte indir (tek kullanımlık bağlantılar)
+@menuSelected	Seçili bağlantıları Download Manager ile indir
+@menuAll	Tüm bağlantıları Download Manager ile indir
 macOS 下载管理器，免费，仅限非商业用途。	macOS için indirme yöneticisi. Ücretsiz, yalnızca ticari olmayan kullanım için.
 查看新版本	Yeni sürümleri denetle
 反馈问题	Sorun bildir
@@ -452,23 +452,23 @@ macOS 下载管理器，免费，仅限非商业用途。	macOS için indirme y�
 同意并继续	Kabul et ve devam et
 不同意并退出	Reddet ve çık
 分段取数据失败，改为单段重试	Bölümler halinde alınamadı. Tek parça olarak yeniden deneniyor.
-找不到 Mac Download Manager 应用，请重新安装	Mac Download Manager uygulaması bulunamadı. Yeniden yükleyin.
-没有连上 Mac Download Manager，请先打开一次 Mac Download Manager 应用	Mac Download Manager’a bağlı değil. Mac Download Manager uygulamasını bir kez açın.
-没有连上 Mac Download Manager，请先打开一次 Mac Download Manager 应用。	Mac Download Manager’a bağlı değil. Mac Download Manager uygulamasını bir kez açın.
+找不到 Download Manager 应用，请重新安装	Download Manager uygulaması bulunamadı. Yeniden yükleyin.
+没有连上 Download Manager，请先打开一次 Download Manager 应用	Download Manager’a bağlı değil. Download Manager uygulamasını bir kez açın.
+没有连上 Download Manager，请先打开一次 Download Manager 应用。	Download Manager’a bağlı değil. Download Manager uygulamasını bir kez açın.
 分段快取	Hızlı, bölümler halinde
 小播放器数量：{} 个	Küçük oynatıcı: {}
 点此更改	Değiştirmek için tıklayın
-在页面左下角分段取，存完在 Mac Download Manager 确认。	Sol alttaki küçük oynatıcılarla alınır. Bitince Mac Download Manager’da onaylayın.
+在页面左下角分段取，存完在 Download Manager 确认。	Sol alttaki küçük oynatıcılarla alınır. Bitince Download Manager’da onaylayın.
 YouTube 要求登录，独立下载不可用。请用上面的「边播边存」。	YouTube oturum açılmasını istiyor, bu yüzden ayrı indirme kullanılamıyor. Yukarıdaki “Oynatırken kaydet” seçeneğini kullanın.
 {} 个	{}
 ✓ {} 个	✓ {}
 默认	Varsayılan
 网速够时，开得越多通常越快，但更占内存和网速。如果画质下降、反复重取，请调少。短视频会自动少开。	Hızlı bağlantıda daha çok oynatıcı genellikle daha hızlıdır ama daha çok bellek ve bant genişliği kullanır. Kalite düşerse veya bölümler yeniden alınırsa azaltın. Kısa videolar otomatik olarak daha az kullanır.
 等待广告结束	reklamın bitmesi bekleniyor
-Mac Download Manager 连接已断开，请检查下载列表后重试	Mac Download Manager bağlantısı koptu. İndirme listesini denetleyip yeniden deneyin.
-已结束传输，请在 Mac Download Manager 查看结果	Aktarım bitti. Sonucu Mac Download Manager’da görün.
+Download Manager 连接已断开，请检查下载列表后重试	Download Manager bağlantısı koptu. İndirme listesini denetleyip yeniden deneyin.
+已结束传输，请在 Download Manager 查看结果	Aktarım bitti. Sonucu Download Manager’da görün.
 选择语言	Dil seçin
-退出并重新打开 Mac Download Manager 后生效	Mac Download Manager'dan çıkıp yeniden açtığınızda geçerli olur
+退出并重新打开 Download Manager 后生效	Download Manager'dan çıkıp yeniden açtığınızda geçerli olur
 核对文件…	Dosyayı doğrula…
 粘贴网站给出的 MD5、SHA-1、SHA-256 或 SHA-512 校验值	Web sitesindeki MD5, SHA-1, SHA-256 veya SHA-512 değerini yapıştırın
 文件与校验值一致	Dosya eşleşiyor
@@ -489,7 +489,7 @@ BT 下载	BitTorrent indirme
 打开种子文件…	Torrent dosyası aç…
 正在获取种子信息	Torrent bilgileri alınıyor
 无法读取种子文件	Torrent dosyası okunamadı
-下载时会向其他用户上传已下载的部分，对方能看到你的 IP 地址。BT 不使用代理。	İndirme sırasında Mac Download Manager, elinizdeki parçaları başkalarına yükler ve onlar IP adresinizi görebilir. BitTorrent, proxy kullanmaz.
+下载时会向其他用户上传已下载的部分，对方能看到你的 IP 地址。BT 不使用代理。	İndirme sırasında Download Manager, elinizdeki parçaları başkalarına yükler ve onlar IP adresinizi görebilir. BitTorrent, proxy kullanmaz.
 BT 上传上限	BitTorrent yükleme sınırı
 暂时没有人提供此文件，已保留进度，请稍后再试	Şu anda bu dosyayı paylaşan yok. İlerlemeniz korundu. Daha sonra yeniden deneyin.
 BT 下载失败，请稍后再试	BitTorrent indirmesi başarısız oldu. Daha sonra yeniden deneyin.
@@ -497,7 +497,7 @@ BT 下载失败，请稍后再试	BitTorrent indirmesi başarısız oldu. Daha s
 可不填。同一文件的其他下载地址，用空格分隔	İsteğe bağlı. Aynı dosyanın diğer bağlantıları, boşlukla ayrılmış
 更换下载地址…	İndirme adresini değiştir…
 列表里有一个未完成的同名文件，要用新地址接着下载吗？	Aynı adda tamamlanmamış bir indirme var. Yeni adresle devam edilsin mi?
-Mac Download Manager 会先核对内容，一致才接着下载。	Mac Download Manager önce içeriği denetler ve yalnızca eşleşirse devam eder.
+Download Manager 会先核对内容，一致才接着下载。	Download Manager önce içeriği denetler ve yalnızca eşleşirse devam eder.
 接着下载	O indirmeye devam et
 作为新任务添加	Yeni indirme olarak ekle
 这个地址的文件与已下载的部分不一致，原来的进度已保留	Bu adresteki dosya, daha önce indirilen bölümle eşleşmiyor. İlerlemeniz korundu.
@@ -531,12 +531,12 @@ BT 下载完成后做种	Torrent tamamlanınca paylaş
 到分享率 %@	%@ oranına kadar
 每天更新公共 Tracker 列表	Herkese açık izleyici listesini her gün güncelle
 请在 Mac 上重新扫描二维码	Mac’inizdeki QR kodunu yeniden tarayın
-允许用手机控制 Mac Download Manager	Telefonların Mac Download Manager’ı denetlemesine izin ver
+允许用手机控制 Download Manager	Telefonların Download Manager’ı denetlemesine izin ver
 手机和 Mac 连同一个 Wi-Fi，扫码后可以查看、添加、暂停和继续下载。同一网络里的人可能看到文件名，请只在信任的网络使用。	Telefonunuzu aynı Wi-Fi ağına bağlayın ve indirmeleri görmek, eklemek, duraklatmak ve sürdürmek için kodu tarayın. Ağdaki diğer kişiler dosya adlarını görebilir; bunu yalnızca güvendiğiniz ağlarda kullanın.
 取消所有手机的权限	Tüm telefonların erişimini iptal et
 用手机相机扫描二维码	Telefonunuzun kamerasıyla tarayın
 请先连接 Wi-Fi	Önce Wi-Fi’ye bağlanın
-允许命令行和 AI 助手控制 Mac Download Manager	Komut satırının ve yapay zekâ asistanlarının Mac Download Manager’ı denetlemesine izin ver
+允许命令行和 AI 助手控制 Download Manager	Komut satırının ve yapay zekâ asistanlarının Download Manager’ı denetlemesine izin ver
 只对这台 Mac 上的程序开放，可以查看、添加、暂停和继续下载，不能删除。	Yalnızca bu Mac’teki programlara açıktır. İndirmeleri görebilir, ekleyebilir, duraklatabilir ve sürdürebilirler, ancak silemezler.
 对这些网站和它们的子域名，使用单独的连接数、限速和保存目录。	Bu siteler ve alt alan adları için ayrı bağlantı sayısı, hız sınırı ve klasör kullan.
 域名，例如 example.org	Alan adı, örneğin example.org
@@ -544,15 +544,15 @@ BT 下载完成后做种	Torrent tamamlanınca paylaş
 把链接拖到这里下载	İndirmek için bağlantıyı buraya sürükleyin
 下载时不让 Mac 自动睡眠	İndirirken Mac’i uyanık tut
 下载完成或失败时发系统通知	İndirme bittiğinde veya başarısız olduğunda bildir
-登录 Mac 时自动打开 Mac Download Manager	Oturum açınca Mac Download Manager’ı aç
+登录 Mac 时自动打开 Download Manager	Oturum açınca Download Manager’ı aç
 没有找到文件，请检查链接	Dosya bulunamadı. Bağlantıyı denetleyin.
 服务器的身份与上次不同，已停止连接	Sunucunun kimliği son seferden bu yana değişti. Bağlantı durduruldu.
 连接失败，请稍后再试	Bağlantı başarısız oldu. Daha sonra yeniden deneyin.
-这不是有效的 Mac Download Manager 插件	Bu geçerli bir Mac Download Manager eklentisi değil
+这不是有效的 Download Manager 插件	Bu geçerli bir Download Manager eklentisi değil
 只添加你信任的插件。它可以访问以下网站：	Yalnızca güvendiğiniz eklentileri ekleyin. Bu eklentinin erişebildiği siteler:
 要添加插件“%@”吗？	“%@” eklentisi eklensin mi?
 支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV 和 SFTP 文件夹。	GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive ve pixeldrain’in herkese açık bağlantılarını, ayrıca WebDAV ve SFTP klasörlerini destekler.
-插件让 Mac Download Manager 支持更多网站。它们不能读写你的文件，只能访问自己声明的网站。	Eklentiler daha fazla site desteği ekler. Dosyalarınızı okuyamaz veya değiştiremez, yalnızca bildirdikleri sitelere erişebilirler.
+插件让 Download Manager 支持更多网站。它们不能读写你的文件，只能访问自己声明的网站。	Eklentiler daha fazla site desteği ekler. Dosyalarınızı okuyamaz veya değiştiremez, yalnızca bildirdikleri sitelere erişebilirler.
 添加插件…	Eklenti ekle…
 截取片段…	Klip kes…
 去掉标记的广告片段	İşaretli sponsor bölümlerini kaldır
@@ -562,7 +562,7 @@ BT 下载完成后做种	Torrent tamamlanınca paylaş
 无法截取，请检查时间	Klip kesilemedi. Süreleri denetleyin.
 这个视频没有标记的广告片段	Bu videoda işaretli sponsor bölümü yok
 时间写成 1:30 这样，留空表示从头或到尾。原视频会保留，起点会对齐到前面最近的关键画面。	Süreleri 1:30 gibi yazın veya baştan ya da sona kadar kullanmak için boş bırakın. Özgün video korunur ve klip en yakın önceki ana kareden başlar.
-@menuMedia	Bu sayfadaki görselleri ve videoları Mac Download Manager ile indir
+@menuMedia	Bu sayfadaki görselleri ve videoları Download Manager ile indir
 复制	Kopyala
 显示文件	Dosyaları göster
 另存为音频（MP3）	Ses olarak kaydet (MP3)
@@ -578,7 +578,7 @@ BT 下载完成后做种	Torrent tamamlanınca paylaş
 自动生成字幕…	Altyazı oluştur…
 网络中断或睡眠后自动继续下载	Ağ kesintisi veya uykudan sonra indirmeleri sürdür
 网络中断，恢复后自动继续	Ağ kesildi. Otomatik olarak devam edecek.
-播客、RSS、视频频道或播放列表有新内容时，自动加入当前队列。每小时检查一次，Mac Download Manager 需要开着。	Podcast, RSS, video kanalı veya oynatma listelerindeki yenilikler geçerli kuyruğa eklenir. Mac Download Manager açıkken saatte bir denetlenir.
+播客、RSS、视频频道或播放列表有新内容时，自动加入当前队列。每小时检查一次，Download Manager 需要开着。	Podcast, RSS, video kanalı veya oynatma listelerindeki yenilikler geçerli kuyruğa eklenir. Download Manager açıkken saatte bir denetlenir.
 标题要包含的词，用空格分隔；前面加 - 表示不要	Başlıkta bulunması gereken sözcükler. Hariç tutmak için sözcüğün önüne - koyun.
 先下载已有的	İndirilecek mevcut öğeler
 不下载	Yok
@@ -626,6 +626,6 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 做成 GIF…	GIF oluştur…
 把字幕放进视频	Altyazıları video dosyasına ekle
 时间写成 1:30 这样。留空表示从头开始，长 10 秒。最长 30 秒，原视频会保留。	Süreyi 1:30 gibi yazın. Boş bırakılırsa ilk 10 saniye. En fazla 30 saniye. Özgün dosya korunur.
-这不是 Mac Download Manager 的设置备份	Bu bir Mac Download Manager ayar yedeği değil
+这不是 Download Manager 的设置备份	Bu bir Download Manager ayar yedeği değil
 现有设置会被替换，下载任务和密码不变。	Geçerli ayarlarınız değiştirilecek. İndirmeler ve parolalar aynı kalır.
 设置已恢复	Ayarlar geri yüklendi

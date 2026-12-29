@@ -1,8 +1,8 @@
 # Copyright ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠(c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
-"""在隔离环境里启动 Mac Download Manager，走一遍命令行、MCP、签名和重放、网站规则、校验值、来源网站、防睡眠、直播录制、视频片段和封面。只用本机服务器。"""
+"""在隔离环境里启动 Download Manager，走一遍命令行、MCP、签名和重放、网站规则、校验值、来源网站、防睡眠、直播录制、视频片段和封面。只用本机服务器。"""
 import hashlib,hmac,http.client,http.server,json,os,plistlib,re,shutil,subprocess,sys,tempfile,threading,time
 from pathlib import Path
-G=Path(__file__).resolve().parents[1];A=G/'MacDownloadManager.app/Contents';FF=os.environ.get('FLUX_TEST_FFMPEG') or shutil.which('ffmpeg') or sys.exit('测试需要带 libx264 的 ffmpeg：brew install ffmpeg')
+G=Path(__file__).resolve().parents[1];A=G/'DownloadManager.app/Contents';FF=os.environ.get('FLUX_TEST_FFMPEG') or shutil.which('ffmpeg') or sys.exit('测试需要带 libx264 的 ffmpeg：brew install ffmpeg')
 DATA=os.urandom(3<<20);SLOW=os.urandom(6<<20);seen=[];peak={'now':0,'max':0};lock=threading.Lock();start=time.time()
 class S(http.server.BaseHTTPRequestHandler):
     def handle(s):
@@ -52,8 +52,8 @@ with tempfile.TemporaryDirectory(prefix='flux-control-') as t:
         item(1,url=U+'live/live.m3u8',stream=True),item(2,url=U+'live/vod.m3u8',stream=True,options=dict(**{'from':'0:02','to':'5','lang':'','cover':False})),
         item(3,url=U+'ok.bin',name='good.bin',sum=hashlib.sha256(DATA).hexdigest()),item(4,url=U+'ok.bin?2',name='bad.bin',sum='0'*64),
         item(5,url=U+'hot.jpg',name='hot.jpg',referer='https://gallery.example/')]))
-    env=dict(HOME=str(H),CFFIXED_USER_HOME=str(H),PATH='/usr/bin:/bin');app=subprocess.Popen([A/'MacOS/MacDownloadMgr'],env=env,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
-    cli=lambda *a,**k:subprocess.run([A/'Resources/mdm',*a],env=env,capture_output=True,text=True,timeout=60,**k)
+    env=dict(HOME=str(H),CFFIXED_USER_HOME=str(H),PATH='/usr/bin:/bin');app=subprocess.Popen([A/'MacOS/DownloadManager'],env=env,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+    cli=lambda *a,**k:subprocess.run([A/'Resources/dm',*a],env=env,capture_output=True,text=True,timeout=60,**k)
     def wait(f,why,n=300):
         for _ in range(n):
             v=f()

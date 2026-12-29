@@ -1,10 +1,10 @@
 <div dir="rtl">
 
-# شرایط استفاده · Mac Download Manager
+# شرایط استفاده · Download Manager
 
 <!--nav-->
 
-[سیاست حریم خصوصی](PRIVACY.fa.md) · [Mac Download Manager](../i18n/README.fa.md)
+[سیاست حریم خصوصی](PRIVACY.fa.md) · [Download Manager](../i18n/README.fa.md)
 
 <sub>[English](../../TERMS.md) · [简体中文](TERMS.zh-Hans.md) · [繁體中文](TERMS.zh-Hant.md) · [Español](TERMS.es.md) · [Français](TERMS.fr.md) · [Deutsch](TERMS.de.md) · [Italiano](TERMS.it.md) · [Português](TERMS.pt.md) · [Nederlands](TERMS.nl.md) · [Svenska](TERMS.sv.md) · [Polski](TERMS.pl.md) · [Čeština](TERMS.cs.md) · [Magyar](TERMS.hu.md) · [Română](TERMS.ro.md) · [Ελληνικά](TERMS.el.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [Türkçe](TERMS.tr.md) · [العربية](TERMS.ar.md) · **فارسی** · [עברית](TERMS.he.md) · [اردو](TERMS.ur.md) · [हिन्दी](TERMS.hi.md) · [বাংলা](TERMS.bn.md) · [தமிழ்](TERMS.ta.md) · [ไทย](TERMS.th.md) · [Tiếng Việt](TERMS.vi.md) · [Bahasa Indonesia](TERMS.id.md) · [Bahasa Melayu](TERMS.ms.md) · [Filipino](TERMS.fil.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md)</sub>
 
@@ -23,7 +23,7 @@
 
 ## 1. دربارهٔ این شرایط
 
-این شرایط توافقی میان شما و پدیدآورندهٔ Mac Download Manager («پدیدآورنده») است. این شرایط برنامه و افزونهٔ مرورگر آن را در بر می‌گیرد (با هم «برنامه»). با علامت زدن کادر و ادامه دادن، آن را می‌پذیرید. اگر موافق نیستید، از برنامه استفاده نکنید و آن را حذف کنید. **بخش‌های پررنگ کارهایی را که می‌توانید انجام دهید یا مسئولیت پدیدآورنده را محدود می‌کند، پس لطفاً آن‌ها را با دقت بخوانید.**
+این شرایط توافقی میان شما و پدیدآورندهٔ Download Manager («پدیدآورنده») است. این شرایط برنامه و افزونهٔ مرورگر آن را در بر می‌گیرد (با هم «برنامه»). با علامت زدن کادر و ادامه دادن، آن را می‌پذیرید. اگر موافق نیستید، از برنامه استفاده نکنید و آن را حذف کنید. **بخش‌های پررنگ کارهایی را که می‌توانید انجام دهید یا مسئولیت پدیدآورنده را محدود می‌کند، پس لطفاً آن‌ها را با دقت بخوانید.**
 
 - «محتوا» هر چیزی است که با برنامه بارگیری، ضبط، تبدیل یا بارگذاری می‌کنید، مانند فایل، ویدیو، صدا، تصویر و متن.
 - «سایت» هر وب‌سایت، سرور، سرویس اینترنتی یا رایانهٔ دیگری است که برنامه به سبب کار یا تنظیم شما به آن وصل می‌شود.

@@ -3,31 +3,31 @@
 "message": "bn"
 },
 "name": {
-"message": "Mac Download Manager · ডাউনলোড ও ভিডিও"
+"message": "Download Manager · ডাউনলোড ও ভিডিও"
 },
 "description": {
-"message": "সাধারণ ফাইলের ডাউনলোড নেয়, বর্তমান পৃষ্ঠার ভিডিও খুঁজে আপনার Mac-এর Mac Download Manager অ্যাপে পাঠায়।"
+"message": "সাধারণ ফাইলের ডাউনলোড নেয়, বর্তমান পৃষ্ঠার ভিডিও খুঁজে আপনার Mac-এর Download Manager অ্যাপে পাঠায়।"
 },
 "force": {
-"message": "পরের ডাউনলোড Mac Download Manager-এ পাঠান (১৫ সেকেন্ড)"
+"message": "পরের ডাউনলোড Download Manager-এ পাঠান (১৫ সেকেন্ড)"
 },
 "bypass": {
 "message": "পরের ডাউনলোড Chrome-কে করতে দিন (১৫ সেকেন্ড)"
 },
 "menuLink": {
-"message": "Mac Download Manager দিয়ে ডাউনলোড"
+"message": "Download Manager দিয়ে ডাউনলোড"
 },
 "menuSingle": {
-"message": "Mac Download Manager দিয়ে এক অনুরোধে ডাউনলোড (একবারের লিংক)"
+"message": "Download Manager দিয়ে এক অনুরোধে ডাউনলোড (একবারের লিংক)"
 },
 "menuSelected": {
-"message": "বাছাই করা লিংক Mac Download Manager দিয়ে ডাউনলোড"
+"message": "বাছাই করা লিংক Download Manager দিয়ে ডাউনলোড"
 },
 "menuAll": {
-"message": "সব লিংক Mac Download Manager দিয়ে ডাউনলোড"
+"message": "সব লিংক Download Manager দিয়ে ডাউনলোড"
 },
 "menuMedia": {
-"message": "Mac Download Manager দিয়ে এই পেজের ছবি ও ভিডিও ডাউনলোড করুন"
+"message": "Download Manager দিয়ে এই পেজের ছবি ও ভিডিও ডাউনলোড করুন"
 },
 "s0": {
 "message": "ডাউনলোড"
@@ -189,7 +189,7 @@
 "message": "সংরক্ষিত"
 },
 "s53": {
-"message": "Mac Download Manager-এ সংযুক্ত · Chrome দিয়ে নামাতে Option চেপে লিংকে ক্লিক করুন"
+"message": "Download Manager-এ সংযুক্ত · Chrome দিয়ে নামাতে Option চেপে লিংকে ক্লিক করুন"
 },
 "s54": {
 "message": "এই সাইটে ভিডিও প্যানেল আবার দেখান"
@@ -201,7 +201,7 @@
 "message": "পৃষ্ঠার দেওয়া"
 },
 "s57": {
-"message": "Mac Download Manager-এ পাঠানো হয়েছে"
+"message": "Download Manager-এ পাঠানো হয়েছে"
 },
 "s58": {
 "message": "লিংক বদলেছে বা পাঠানো যায়নি। প্যানেলটি আবার খুলুন।"
@@ -213,7 +213,7 @@
 "message": "আলাদা ডাউনলোড"
 },
 "s61": {
-"message": "চালানোর দরকার নেই। Mac Download Manager ডাউনলোড পেলে পৃষ্ঠা বন্ধ করতে পারেন।"
+"message": "চালানোর দরকার নেই। Download Manager ডাউনলোড পেলে পৃষ্ঠা বন্ধ করতে পারেন।"
 },
 "s62": {
 "message": "ভিডিও পৃষ্ঠা রিলোড করে আবার চেষ্টা করুন।"
@@ -231,7 +231,7 @@
 "message": "সেরা মান"
 },
 "s67": {
-"message": "Mac Download Manager-এ পাঠান"
+"message": "Download Manager-এ পাঠান"
 },
 "s68": {
 "message": "পাঠানো হয়েছে"
@@ -297,7 +297,7 @@
 "message": "এই পৃষ্ঠা সমর্থিত নয়।"
 },
 "s89": {
-"message": "ভিডিওটি কপি-সুরক্ষিত। Mac Download Manager এটি ডাউনলোড করে না।"
+"message": "ভিডিওটি কপি-সুরক্ষিত। Download Manager এটি ডাউনলোড করে না।"
 },
 "s90": {
 "message": "মান যাচাইয়ের সময় শেষ। পরে আবার চেষ্টা করুন।"
@@ -321,7 +321,7 @@
 "message": "দৈর্ঘ্য {}"
 },
 "s97": {
-"message": "Mac Download Manager: এই ভিডিও ডাউনলোড করুন"
+"message": "Download Manager: এই ভিডিও ডাউনলোড করুন"
 },
 "s98": {
 "message": "এই ভিডিও ডাউনলোড করুন"
@@ -330,10 +330,10 @@
 "message": "প্যানেল লুকান"
 },
 "s100": {
-"message": "Mac Download Manager-এ পাঠানো হয়েছে"
+"message": "Download Manager-এ পাঠানো হয়েছে"
 },
 "s101": {
-"message": "পাঠানো যায়নি। Mac Download Manager দেখুন।"
+"message": "পাঠানো যায়নি। Download Manager দেখুন।"
 },
 "s102": {
 "message": "শুরু করা যায়নি। আবার চেষ্টা করুন।"
@@ -372,7 +372,7 @@
 "message": "যেটি চলছে সেটি এই পৃষ্ঠার মূল ভিডিও নয়। হয়তো বিজ্ঞাপন চলছে।"
 },
 "s114": {
-"message": "Mac Download Manager পুরো ফাইল বা মানের তালিকা পায়নি।"
+"message": "Download Manager পুরো ফাইল বা মানের তালিকা পায়নি।"
 },
 "s115": {
 "message": "মান আবার যাচাই করুন"
@@ -399,7 +399,7 @@
 "message": "সংরক্ষিত {}"
 },
 "s123": {
-"message": "{} থেকে {} বাকি। Mac Download Manager নিজে থেকেই এই অংশে ফিরবে।"
+"message": "{} থেকে {} বাকি। Download Manager নিজে থেকেই এই অংশে ফিরবে।"
 },
 "s124": {
 "message": "ভিডিও নেওয়া হচ্ছে। পৃষ্ঠা বন্ধ বা রিলোড করবেন না।"
@@ -441,7 +441,7 @@
 "message": "এই সাইটে কখনো দেখাবেন না"
 },
 "s137": {
-"message": "বাছাই করা লিংক Mac Download Manager দিয়ে ডাউনলোড ({})"
+"message": "বাছাই করা লিংক Download Manager দিয়ে ডাউনলোড ({})"
 },
 "s138": {
 "message": "ভিডিওটি কপি-সুরক্ষিত। থামানো হয়েছে, কিছু সংরক্ষিত হয়নি।"
@@ -459,22 +459,22 @@
 "message": "সংরক্ষণ করা যায়নি। আবার চেষ্টা করুন।"
 },
 "s143": {
-"message": "Mac Download Manager-এ পাঠানো হচ্ছে"
+"message": "Download Manager-এ পাঠানো হচ্ছে"
 },
 "s144": {
-"message": "পাঠানো হয়েছে। Mac Download Manager-এ ডাউনলোড নিশ্চিত করুন।"
+"message": "পাঠানো হয়েছে। Download Manager-এ ডাউনলোড নিশ্চিত করুন।"
 },
 "s145": {
 "message": "অংশে অংশে নেওয়া যায়নি। একবারে আবার চেষ্টা হচ্ছে।"
 },
 "s146": {
-"message": "Mac Download Manager অ্যাপ পাওয়া যায়নি। আবার ইনস্টল করুন।"
+"message": "Download Manager অ্যাপ পাওয়া যায়নি। আবার ইনস্টল করুন।"
 },
 "s147": {
-"message": "Mac Download Manager-এর সঙ্গে সংযোগ নেই। Mac Download Manager অ্যাপ একবার খুলুন।"
+"message": "Download Manager-এর সঙ্গে সংযোগ নেই। Download Manager অ্যাপ একবার খুলুন।"
 },
 "s148": {
-"message": "Mac Download Manager-এর সঙ্গে সংযোগ নেই। Mac Download Manager অ্যাপ একবার খুলুন।"
+"message": "Download Manager-এর সঙ্গে সংযোগ নেই। Download Manager অ্যাপ একবার খুলুন।"
 },
 "s149": {
 "message": "দ্রুত, অংশে অংশে"
@@ -486,7 +486,7 @@
 "message": "বদলাতে ক্লিক করুন"
 },
 "s152": {
-"message": "নিচে বামে ছোট প্লেয়ারে নেওয়া হয়। শেষ হলে Mac Download Manager-এ নিশ্চিত করুন।"
+"message": "নিচে বামে ছোট প্লেয়ারে নেওয়া হয়। শেষ হলে Download Manager-এ নিশ্চিত করুন।"
 },
 "s153": {
 "message": "YouTube সাইন ইন চাইছে, তাই আলাদা ডাউনলোড করা যাচ্ছে না। উপরের “চলার সময় সংরক্ষণ” ব্যবহার করুন।"
@@ -507,10 +507,10 @@
 "message": "বিজ্ঞাপন শেষ হওয়ার অপেক্ষা"
 },
 "s159": {
-"message": "Mac Download Manager-এর সংযোগ বিচ্ছিন্ন হয়েছে। ডাউনলোড তালিকা দেখে আবার চেষ্টা করুন।"
+"message": "Download Manager-এর সংযোগ বিচ্ছিন্ন হয়েছে। ডাউনলোড তালিকা দেখে আবার চেষ্টা করুন।"
 },
 "s160": {
-"message": "স্থানান্তর শেষ। ফলাফল Mac Download Manager-এ দেখুন।"
+"message": "স্থানান্তর শেষ। ফলাফল Download Manager-এ দেখুন।"
 },
 "s161": {
 "message": "কপি করুন"

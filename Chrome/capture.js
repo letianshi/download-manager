@@ -45,7 +45,7 @@ function deliver(info,payload,from){
   const key=crypto.randomUUID()
   fluxCapture.percent=100;fluxCapture.gap=null
   fluxCapture.sending=true
-  end('正在发送到 Mac Download Manager')
+  end('正在发送到 Download Manager')
   // 短视频可⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠能在 video.js 加载之前就存完，等它就绪再发送
   return objectsReady().then(ready=>{
    if(!ready)return false
@@ -54,7 +54,7 @@ function deliver(info,payload,from){
   }).catch(()=>false).then(ok=>{
    if(!ok&&typeof fluxObjects!=='undefined')fluxObjects.delete(key)
    fluxCapture.sending=false
-   fluxCapture.status=ok?'已发送，请在 Mac Download Manager 确认保存':'发送失败，请重试';fluxCapture.changed()
+   fluxCapture.status=ok?'已发送，请在 Download Manager 确认保存':'发送失败，请重试';fluxCapture.changed()
    return ok
   })
 }

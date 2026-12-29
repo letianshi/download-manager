@@ -1,8 +1,8 @@
-# Termeni de utilizare · Mac Download Manager
+# Termeni de utilizare · Download Manager
 
 <!--nav-->
 
-[Politica de confidențialitate](PRIVACY.ro.md) · [Mac Download Manager](../i18n/README.ro.md)
+[Politica de confidențialitate](PRIVACY.ro.md) · [Download Manager](../i18n/README.ro.md)
 
 <sub>[English](../../TERMS.md) · [简体中文](TERMS.zh-Hans.md) · [繁體中文](TERMS.zh-Hant.md) · [Español](TERMS.es.md) · [Français](TERMS.fr.md) · [Deutsch](TERMS.de.md) · [Italiano](TERMS.it.md) · [Português](TERMS.pt.md) · [Nederlands](TERMS.nl.md) · [Svenska](TERMS.sv.md) · [Polski](TERMS.pl.md) · [Čeština](TERMS.cs.md) · [Magyar](TERMS.hu.md) · **Română** · [Ελληνικά](TERMS.el.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [Türkçe](TERMS.tr.md) · [العربية](TERMS.ar.md) · [فارسی](TERMS.fa.md) · [עברית](TERMS.he.md) · [اردو](TERMS.ur.md) · [हिन्दी](TERMS.hi.md) · [বাংলা](TERMS.bn.md) · [தமிழ்](TERMS.ta.md) · [ไทย](TERMS.th.md) · [Tiếng Việt](TERMS.vi.md) · [Bahasa Indonesia](TERMS.id.md) · [Bahasa Melayu](TERMS.ms.md) · [Filipino](TERMS.fil.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md)</sub>
 
@@ -21,7 +21,7 @@ Acest rezumat este doar un ghid. Se aplică termenii compleți de mai jos.
 
 ## 1. Despre acești termeni
 
-Acești termeni sunt un acord între tine și autorul Mac Download Manager („autorul”). Ei se aplică aplicației și extensiei sale pentru browser (împreună, „aplicația”). Îi accepți bifând caseta și continuând. Dacă nu ești de acord, nu folosi aplicația și șterge-o. **Părțile cu litere aldine limitează ce poți face sau răspunderea autorului, așa că citește-le cu atenție.**
+Acești termeni sunt un acord între tine și autorul Download Manager („autorul”). Ei se aplică aplicației și extensiei sale pentru browser (împreună, „aplicația”). Îi accepți bifând caseta și continuând. Dacă nu ești de acord, nu folosi aplicația și șterge-o. **Părțile cu litere aldine limitează ce poți face sau răspunderea autorului, așa că citește-le cu atenție.**
 
 - „Conținut” înseamnă tot ce descarci, înregistrezi, convertești sau încarci cu aplicația, de exemplu fișiere, videoclipuri, sunet, imagini și texte.
 - „Site” înseamnă orice site web, server, serviciu online sau alt calculator la care aplicația se conectează din cauza a ceva ce faci sau setezi.

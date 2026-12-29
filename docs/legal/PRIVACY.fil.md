@@ -1,8 +1,8 @@
-# Patakaran sa Privacy · Mac Download Manager
+# Patakaran sa Privacy · Download Manager
 
 <!--nav-->
 
-[Mga Tuntunin ng Paggamit](TERMS.fil.md) · [Mac Download Manager](../i18n/README.fil.md)
+[Mga Tuntunin ng Paggamit](TERMS.fil.md) · [Download Manager](../i18n/README.fil.md)
 
 <sub>[English](../../PRIVACY.md) · [简体中文](PRIVACY.zh-Hans.md) · [繁體中文](PRIVACY.zh-Hant.md) · [Español](PRIVACY.es.md) · [Français](PRIVACY.fr.md) · [Deutsch](PRIVACY.de.md) · [Italiano](PRIVACY.it.md) · [Português](PRIVACY.pt.md) · [Nederlands](PRIVACY.nl.md) · [Svenska](PRIVACY.sv.md) · [Polski](PRIVACY.pl.md) · [Čeština](PRIVACY.cs.md) · [Magyar](PRIVACY.hu.md) · [Română](PRIVACY.ro.md) · [Ελληνικά](PRIVACY.el.md) · [Русский](PRIVACY.ru.md) · [Українська](PRIVACY.uk.md) · [Türkçe](PRIVACY.tr.md) · [العربية](PRIVACY.ar.md) · [فارسی](PRIVACY.fa.md) · [עברית](PRIVACY.he.md) · [اردو](PRIVACY.ur.md) · [हिन्दी](PRIVACY.hi.md) · [বাংলা](PRIVACY.bn.md) · [தமிழ்](PRIVACY.ta.md) · [ไทย](PRIVACY.th.md) · [Tiếng Việt](PRIVACY.vi.md) · [Bahasa Indonesia](PRIVACY.id.md) · [Bahasa Melayu](PRIVACY.ms.md) · **Filipino** · [日本語](PRIVACY.ja.md) · [한국어](PRIVACY.ko.md)</sub>
 
@@ -17,7 +17,7 @@ Petsa ng bisa: 2026-12-31
 - Nananatili sa Mac mo ang mga download, kasaysayan, at setting mo.
 - Kumokonekta lang ang app sa mga site na pinagda-download-an mo at sa mga serbisyong pinili mong gamitin.
 
-Saklaw ng patakarang ito ang Mac Download Manager (“ang app”) at ang extension nito sa browser.
+Saklaw ng patakarang ito ang Download Manager (“ang app”) at ang extension nito sa browser.
 
 ## 1. Sino ang may pananagutan sa data mo
 

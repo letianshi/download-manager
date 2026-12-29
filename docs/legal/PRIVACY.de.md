@@ -1,8 +1,8 @@
-# Datenschutzerklärung · Mac Download Manager
+# Datenschutzerklärung · Download Manager
 
 <!--nav-->
 
-[Nutzungsbedingungen](TERMS.de.md) · [Mac Download Manager](../i18n/README.de.md)
+[Nutzungsbedingungen](TERMS.de.md) · [Download Manager](../i18n/README.de.md)
 
 <sub>[English](../../PRIVACY.md) · [简体中文](PRIVACY.zh-Hans.md) · [繁體中文](PRIVACY.zh-Hant.md) · [Español](PRIVACY.es.md) · [Français](PRIVACY.fr.md) · **Deutsch** · [Italiano](PRIVACY.it.md) · [Português](PRIVACY.pt.md) · [Nederlands](PRIVACY.nl.md) · [Svenska](PRIVACY.sv.md) · [Polski](PRIVACY.pl.md) · [Čeština](PRIVACY.cs.md) · [Magyar](PRIVACY.hu.md) · [Română](PRIVACY.ro.md) · [Ελληνικά](PRIVACY.el.md) · [Русский](PRIVACY.ru.md) · [Українська](PRIVACY.uk.md) · [Türkçe](PRIVACY.tr.md) · [العربية](PRIVACY.ar.md) · [فارسی](PRIVACY.fa.md) · [עברית](PRIVACY.he.md) · [اردو](PRIVACY.ur.md) · [हिन्दी](PRIVACY.hi.md) · [বাংলা](PRIVACY.bn.md) · [தமிழ்](PRIVACY.ta.md) · [ไทย](PRIVACY.th.md) · [Tiếng Việt](PRIVACY.vi.md) · [Bahasa Indonesia](PRIVACY.id.md) · [Bahasa Melayu](PRIVACY.ms.md) · [Filipino](PRIVACY.fil.md) · [日本語](PRIVACY.ja.md) · [한국어](PRIVACY.ko.md)</sub>
 
@@ -17,7 +17,7 @@ Gültig ab: 2026-12-31
 - Ihre Downloads, Ihr Verlauf und Ihre Einstellungen bleiben auf Ihrem Mac.
 - Die App verbindet sich nur mit den Websites, von denen Sie herunterladen, und mit den Diensten, die Sie nutzen wollen.
 
-Diese Erklärung gilt für Mac Download Manager („die App“) und die zugehörige Browsererweiterung.
+Diese Erklärung gilt für Download Manager („die App“) und die zugehörige Browsererweiterung.
 
 ## 1. Wer für Ihre Daten verantwortlich ist
 

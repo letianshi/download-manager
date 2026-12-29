@@ -1,8 +1,8 @@
-# 이용 약관 · Mac Download Manager
+# 이용 약관 · Download Manager
 
 <!--nav-->
 
-[개인정보 처리방침](PRIVACY.ko.md) · [Mac Download Manager](../i18n/README.ko.md)
+[개인정보 처리방침](PRIVACY.ko.md) · [Download Manager](../i18n/README.ko.md)
 
 <sub>[English](../../TERMS.md) · [简体中文](TERMS.zh-Hans.md) · [繁體中文](TERMS.zh-Hant.md) · [Español](TERMS.es.md) · [Français](TERMS.fr.md) · [Deutsch](TERMS.de.md) · [Italiano](TERMS.it.md) · [Português](TERMS.pt.md) · [Nederlands](TERMS.nl.md) · [Svenska](TERMS.sv.md) · [Polski](TERMS.pl.md) · [Čeština](TERMS.cs.md) · [Magyar](TERMS.hu.md) · [Română](TERMS.ro.md) · [Ελληνικά](TERMS.el.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [Türkçe](TERMS.tr.md) · [العربية](TERMS.ar.md) · [فارسی](TERMS.fa.md) · [עברית](TERMS.he.md) · [اردو](TERMS.ur.md) · [हिन्दी](TERMS.hi.md) · [বাংলা](TERMS.bn.md) · [தமிழ்](TERMS.ta.md) · [ไทย](TERMS.th.md) · [Tiếng Việt](TERMS.vi.md) · [Bahasa Indonesia](TERMS.id.md) · [Bahasa Melayu](TERMS.ms.md) · [Filipino](TERMS.fil.md) · [日本語](TERMS.ja.md) · **한국어**</sub>
 
@@ -21,7 +21,7 @@
 
 ## 1. 이 약관에 대하여
 
-이 약관은 사용자와 Mac Download Manager 제작자(“제작자”) 사이의 합의입니다. 앱과 브라우저 확장 프로그램(합쳐서 “앱”)에 적용됩니다. 확인란을 선택하고 계속하면 약관에 동의하게 됩니다. 동의하지 않으면 앱을 사용하지 말고 삭제하세요. **굵게 표시된 부분은 사용자가 할 수 있는 일이나 제작자의 책임을 제한하므로 주의 깊게 읽어 주세요.**
+이 약관은 사용자와 Download Manager 제작자(“제작자”) 사이의 합의입니다. 앱과 브라우저 확장 프로그램(합쳐서 “앱”)에 적용됩니다. 확인란을 선택하고 계속하면 약관에 동의하게 됩니다. 동의하지 않으면 앱을 사용하지 말고 삭제하세요. **굵게 표시된 부분은 사용자가 할 수 있는 일이나 제작자의 책임을 제한하므로 주의 깊게 읽어 주세요.**
 
 - “콘텐츠”는 파일, 동영상, 소리, 이미지, 글 등 앱으로 다운로드, 녹화, 변환, 업로드하는 모든 것을 말합니다.
 - “사이트”는 사용자의 조작이나 설정 때문에 앱이 연결하는 모든 웹사이트, 서버, 온라인 서비스 또는 다른 컴퓨터를 말합니다.

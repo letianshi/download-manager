@@ -19,4 +19,7 @@ for kind in('TERMS','PRIVACY'):
         s=f.read_text();assert day in clean(s),f'{n} 的日期不是 {day}'
         assert shape(s)==want,f'{n} 的标题、条目或加粗与英文不同'
         assert app[n].read_bytes()==f.read_bytes(),f'应用里的 {n} 不是最新的，请重新构建'
+# 协议窗口的语言菜单列出应用里的每种语言，名称要和译文文件对得上
+have={d.stem for d in A.glob('*.lproj')}-{'Base'};assert have==langs|{'en'},have^(langs|{'en'})
+src=(G/'Source/legal.swift').read_text();assert 'for (c,n) in allLanguages{swap.addItem' in src and 'Legal/\\(kind).\\(code).md' in src
 print(f'PASS 用户协议和隐私政策：32 种语言，日期 {day}')

@@ -20,12 +20,12 @@ private func paper(_ source:String,rtl:Bool)->NSAttributedString{
  }
  return out
 }
-// 显示界面⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠语言的译文；original 为真或没有译文时显示英文正本
-private func document(_ name:String,original:Bool=false)->NSAttributedString{
+// 没有译文⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠时显示英文正本
+private func document(_ name:String,_ code:String)->NSAttributedString{
  let dir=Bundle.main.resourceURL ?? Bundle.main.bundleURL
  if name != "第三方许可"{
   let kind=name=="用户协议" ? "TERMS":"PRIVACY"
-  if !original,language != "en",let t=try? String(contentsOf:dir.appendingPathComponent("Legal/\(kind).\(language).md"),encoding:.utf8){return paper(t,rtl:rightToLeft)}
+  if code != "en",let t=try? String(contentsOf:dir.appendingPathComponent("Legal/\(kind).\(code).md"),encoding:.utf8){return paper(t,rtl:NSLocale.characterDirection(forLanguage:code) == .rightToLeft)}
   return paper((try? String(contentsOf:dir.appendingPathComponent(kind+".md"),encoding:.utf8)) ?? "",rtl:false)
  }
  let files=((try? fm.contentsOfDirectory(at:dir.appendingPathComponent("LICENSES"),includingPropertiesForKeys:nil)) ?? []).sorted{$0.lastPathComponent.lowercased()<$1.lastPathComponent.lowercased()}
@@ -36,23 +36,23 @@ private func document(_ name:String,original:Bool=false)->NSAttributedString{
  return NSAttributedString(string:body,attributes:[.font:NSFont.systemFont(ofSize:12),.foregroundColor:NSColor.textColor])
 }
 private final class Reader:NSObject{
- let scroll=NSTextView.scrollableTextView(),swap=NSButton(title:"English",target:nil,action:nil)
- private var name="",original=false
+ let scroll=NSTextView.scrollableTextView(),swap=NSPopUpButton()
+ private var name="",code=language
  var text:NSTextView{scroll.documentView as! NSTextView}
  override init(){
   super.init()
   // 旧版排版⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠先算好全文高度；新版边滚边估算，滚动条会跳
   _=text.layoutManager
   text.isEditable=false;text.textContainerInset=NSSize(width:20,height:16);text.backgroundColor = .textBackgroundColor
-  swap.image=NSImage(systemSymbolName:"globe",accessibilityDescription:nil);swap.imagePosition = .imageLeading;swap.isBordered=false;swap.contentTintColor = .linkColor;swap.target=self;swap.action=#selector(flip)
+  // 每种语言⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠都能看，不必先换界面语言
+  for (c,n) in allLanguages{swap.addItem(withTitle:n);swap.lastItem?.representedObject=c}
+  swap.selectItem(at:max(0,swap.indexOfItem(withRepresentedObject:code)));swap.target=self;swap.action=#selector(flip);swap.setAccessibilityLabel(tr("选择语言"))
  }
  func show(_ n:String){
-  name=n;swap.isHidden=language=="en" || n=="第三方许可"
-  let l=Locale(identifier:language),own=l.localizedString(forIdentifier:language) ?? language
-  swap.title=original ? own.prefix(1).uppercased(with:l)+own.dropFirst():"English"
-  text.textStorage?.setAttributedString(document(n,original:original));text.scrollToBeginningOfDocument(nil)
+  name=n;swap.isHidden=n=="第三方许可"
+  text.textStorage?.setAttributedString(document(n,code));text.scrollToBeginningOfDocument(nil)
  }
- @objc func flip(){original.toggle();show(name)}
+ @objc func flip(){code=swap.selectedItem?.representedObject as? String ?? language;show(name)}
 }
 private var papers=[String:(NSWindow,Reader)]()
 func showDocument(_ name:String){
@@ -61,7 +61,7 @@ func showDocument(_ name:String){
  let w=NSWindow(contentRect:NSRect(x:0,y:0,width:680,height:620),styleMask:[.titled,.closable,.resizable,.miniaturizable],backing:.buffered,defer:false)
  w.title=tr(name);w.contentView=r.scroll;w.isReleasedWhenClosed=false;w.appearance=NSAppearance(named:.aqua);w.center()
  if !r.swap.isHidden{
-  let bar=NSTitlebarAccessoryViewController(),box=NSStackView(views:[r.swap]);box.edgeInsets=NSEdgeInsets(top:0,left:10,bottom:0,right:12);box.frame.size=NSSize(width:130,height:28)
+  let bar=NSTitlebarAccessoryViewController(),box=NSStackView(views:[r.swap]);box.edgeInsets=NSEdgeInsets(top:0,left:10,bottom:0,right:12);box.frame.size=NSSize(width:r.swap.fittingSize.width+22,height:28)
   bar.view=box;bar.layoutAttribute = .trailing;w.addTitlebarAccessoryViewController(bar)
  }
  papers[name]=(w,r);w.makeKeyAndOrderFront(nil)

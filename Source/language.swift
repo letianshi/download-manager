@@ -36,6 +36,10 @@ func tr(_ s:String)->String{
 // 阿拉伯语⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠、波斯语、希伯来语和乌尔都语从右往左排
 extension View{func directed()->some View{environment(\.layoutDirection,rightToLeft ? .rightToLeft:.leftToRight)}}
 
+// 语言用它⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠自己的写法，英语排最前
+func nativeName(_ c:String)->String{let l=Locale(identifier:c),s=l.localizedString(forIdentifier:c) ?? c;return s.prefix(1).uppercased(with:l)+s.dropFirst()}
+let allLanguages=Bundle.main.localizations.filter{$0 != "Base"}.map{c in (c,nativeName(c))}.sorted{(x:(String,String),y:(String,String))->Bool in if x.0=="en" || y.0=="en"{return x.0=="en" && y.0 != "en"};return x.1.localizedStandardCompare(y.1) == .orderedAscending}
+
 // 选择语言⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠：第一次打开时先出现，默认选中英语，之后可在“查看”菜单更换。
 // 选择写进⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ macOS 的“单个应用语言”设置，与“系统设置 → 语言与地区 → 应用程序”是同一项
 private final class Pick:ObservableObject{
@@ -47,14 +51,12 @@ private struct LanguageList:View{
  @ObservedObject var pick:Pick
  let first:Bool,done:(String?)->Void
  private var code:String{pick.code}
- private static let all=Bundle.main.localizations.filter{$0 != "Base"}.map{c in (c,name(c))}.sorted{(x:(String,String),y:(String,String))->Bool in if x.0=="en" || y.0=="en"{return x.0=="en" && y.0 != "en"};return x.1.localizedStandardCompare(y.1) == .orderedAscending}
- private static func name(_ c:String)->String{let l=Locale(identifier:c),s=l.localizedString(forIdentifier:c) ?? c;return s.prefix(1).uppercased(with:l)+s.dropFirst()}
  private func say(_ s:String)->String{pick.words[s] ?? s}
  var body:some View{
   VStack(alignment:.leading,spacing:12){
    Label(say("选择语言"),systemImage:"globe").font(.title3.bold())
    ScrollViewReader{pane in
-    List(Self.all,id:\.0,selection:Binding(get:{code},set:{if let c=$0{pick.code=c}})){Text(verbatim:$0.1).padding(.vertical,2)}
+    List(allLanguages,id:\.0,selection:Binding(get:{code},set:{if let c=$0{pick.code=c}})){Text(verbatim:$0.1).padding(.vertical,2)}
      .onAppear{pane.scrollTo(code,anchor:.center)}
    }.border(Color.gray.opacity(0.3)).environment(\.layoutDirection,.leftToRight)
    if !first{Text(say("退出并重新打开 Download Manager 后生效")).font(.callout).foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)}

@@ -118,4 +118,6 @@ with tempfile.TemporaryDirectory(prefix='flux-mac-') as t:
         except BaseException as e:import traceback;errs.append(traceback.format_exc()[-1500:])
     q=threading.Thread(target=guard,args=(tools,W/'t'));q.start();guard(live,W/'l');q.join()
     if errs:sys.exit('\n'.join(errs))
+# 菜单栏图标的宽度要跟着百分比变，固定宽度会折成两行
+assert 's.length=NSStatusItem.variableLength' in (Path(__file__).resolve().parents[1]/'Source/mac.swift').read_text()
 print('PASS 校验值、签名、访达信息、改名移动、转 MP4、按网站代理和监视文件夹')

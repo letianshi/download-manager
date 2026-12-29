@@ -9,7 +9,9 @@ final class Bar:NSObject,NSMenuDelegate{
  private weak var button:NSStatusBarButton?
  private var actions=[MenuAction](),rows=[UUID:NSMenuItem](),speed:NSMenuItem?,shown=""
  func attach(_ s:NSStatusItem){
-  button=s.button;button?.imagePosition = .imageLeading;button?.font=NSFont.monospacedDigitSystemFont(ofSize:NSFont.systemFontSize(for:.small),weight:.regular)
+  // 原来是固⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠定的方形，放不下百分比，会折成两行
+  s.length=NSStatusItem.variableLength
+  button=s.button;button?.imagePosition = .imageLeading;button?.cell?.wraps=false;button?.cell?.lineBreakMode = .byClipping;button?.font=NSFont.monospacedDigitSystemFont(ofSize:NSFont.systemFontSize(for:.small),weight:.regular)
   let m=NSMenu();m.delegate=self;if rightToLeft{m.userInterfaceLayoutDirection = .rightToLeft};s.menu=m
  }
  static func title(_ v:Double?)->String{v.map{" \(Int(($0*100).rounded(.down)))%"} ?? ""}

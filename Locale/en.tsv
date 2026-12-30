@@ -671,3 +671,9 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 降序	Descending
 正在进行的下载会在重新打开后继续。	Active downloads continue after the app reopens.
 现在重新打开	Reopen Now
+加宽此列	Widen Column
+缩窄此列	Narrow Column
+点载入临时附加组件的按钮，选择访达里这个文件夹中的 manifest.json。	Click the button that loads a temporary add-on, and choose manifest.json in the folder shown in Finder.
+Firefox 关闭后会移除这样装的扩展，重新打开 Firefox 后需要再装一次。	Firefox removes an extension installed this way when it quits. Repeat these steps after you reopen Firefox.
+以前连接过，现在没有收到扩展的消息。如果 Firefox 重新打开过，请再装一次扩展。	Connected before, but the extension isn’t responding now. If Firefox was reopened, install the extension again.
+装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。	With the extension, downloads you click in Chrome go to Download Manager, and web videos get a download button.

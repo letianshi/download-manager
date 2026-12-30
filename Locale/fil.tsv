@@ -671,3 +671,9 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 降序	Pababa
 正在进行的下载会在重新打开后继续。	Magpapatuloy ang mga kasalukuyang download pagkatapos muling buksan.
 现在重新打开	Buksan muli ngayon
+加宽此列	Palaparin ang column
+缩窄此列	Paliitin ang column
+点载入临时附加组件的按钮，选择访达里这个文件夹中的 manifest.json。	I-click ang button na naglo-load ng pansamantalang add-on, saka piliin ang manifest.json sa folder na ipinapakita sa Finder.
+Firefox 关闭后会移除这样装的扩展，重新打开 Firefox 后需要再装一次。	Inaalis ng Firefox ang extension na ininstall nang ganito kapag isinara ito. Ulitin ang mga hakbang pagkatapos buksan muli ang Firefox.
+以前连接过，现在没有收到扩展的消息。如果 Firefox 重新打开过，请再装一次扩展。	Nakakonekta na dati, pero hindi tumutugon ang extension ngayon. Kung binuksan muli ang Firefox, i-install ulit ito.
+装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。	Sa extension, napupunta sa Download Manager ang mga download na kinlik mo sa Chrome at nagkakaroon ng button ng download ang mga web video.

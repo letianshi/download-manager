@@ -671,3 +671,9 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 降序	Decrescente
 正在进行的下载会在重新打开后继续。	I download in corso riprenderanno dopo la riapertura.
 现在重新打开	Riapri ora
+加宽此列	Allarga colonna
+缩窄此列	Restringi colonna
+点载入临时附加组件的按钮，选择访达里这个文件夹中的 manifest.json。	Fai clic sul pulsante che carica un componente aggiuntivo temporaneo e scegli manifest.json nella cartella mostrata nel Finder.
+Firefox 关闭后会移除这样装的扩展，重新打开 Firefox 后需要再装一次。	Alla chiusura Firefox rimuove le estensioni installate così. Ripeti questi passaggi dopo aver riaperto Firefox.
+以前连接过，现在没有收到扩展的消息。如果 Firefox 重新打开过，请再装一次扩展。	Era connessa, ma ora l’estensione non risponde. Se Firefox è stato riaperto, installala di nuovo.
+装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。	Con l’estensione, i download su cui fai clic in Chrome passano a Download Manager e i video web mostrano un pulsante di download.

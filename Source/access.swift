@@ -72,6 +72,24 @@ struct ListKeys:ViewModifier{
    .accessibilityElement(children:.contain).accessibilityLabel(tr("下载列表")).accessibilityHint(tr("按上下方向键选择，按回车键打开，按空格键预览或暂停。"))
  }
 }
+// 列宽：选⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠中列标题后按 Option 和左右方向键，或用旁白的操作菜单
+struct ColumnKeys:ViewModifier{
+ let m:Model,column:Int
+ private func resize(_ d:CGFloat){m.widths[column]=min(1200,max(column==1 ? 24:55,m.widths[column]+d));m.storeLayout()}
+ func body(content:Content)->some View{
+  content.onKeyPress(keys:[.leftArrow,.rightArrow],phases:[.down,.repeat]){k in
+    guard k.modifiers.contains(.option) else{return .ignored}
+    resize((k.key == .rightArrow) != rightToLeft ? 15:-15);return .handled
+   }
+   .accessibilityAction(named:Text(tr("加宽此列"))){resize(30)}.accessibilityAction(named:Text(tr("缩窄此列"))){resize(-30)}
+ }
+}
+// 开着对话⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠框时也能退出应用、关机；浏览器交来还没确认的下载会在退出时还给浏览器
+struct QuitFree:NSViewRepresentable{
+ final class Spot:NSView{override func viewDidMoveToWindow(){super.viewDidMoveToWindow();window?.preventsApplicationTerminationWhenModal=false}}
+ func makeNSView(context:Context)->Spot{Spot()}
+ func updateNSView(_ v:Spot,context:Context){}
+}
 // 主窗口右⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠上角的地球图标：直接列出全部语言
 struct LanguageButton:View{
  var body:some View{

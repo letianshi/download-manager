@@ -671,3 +671,9 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 降序	Sestupně
 正在进行的下载会在重新打开后继续。	Probíhající stahování budou po znovuotevření pokračovat.
 现在重新打开	Znovu otevřít teď
+加宽此列	Rozšířit sloupec
+缩窄此列	Zúžit sloupec
+点载入临时附加组件的按钮，选择访达里这个文件夹中的 manifest.json。	Klikněte na tlačítko pro načtení dočasného doplňku a ve složce zobrazené ve Finderu vyberte manifest.json.
+Firefox 关闭后会移除这样装的扩展，重新打开 Firefox 后需要再装一次。	Firefox takto nainstalované rozšíření při ukončení odebere. Po znovuotevření Firefoxu kroky zopakujte.
+以前连接过，现在没有收到扩展的消息。如果 Firefox 重新打开过，请再装一次扩展。	Dříve bylo připojeno, ale rozšíření teď neodpovídá. Pokud byl Firefox znovu otevřen, nainstalujte ho znovu.
+装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。	S rozšířením se stahování, na která kliknete v Chromu, posílají do Download Manager a u webových videí se objeví tlačítko stažení.

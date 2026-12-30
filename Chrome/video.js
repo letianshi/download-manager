@@ -163,7 +163,7 @@ function makePanel(v){
    if(!e.isTrusted||e.repeat||!['Enter',' '].includes(e.key))return
    e.preventDefault();e.stopPropagation()
    if(el===bar){if(menu.hidden)choose();else menu.hidden=true}
-   else{menu.hidden=true;el.activateChoice()}
+   else{menu.hidden=true;bar.focus();el.activateChoice()}
   })
  }
  accessible(bar,'下载此视频')
@@ -173,6 +173,8 @@ function makePanel(v){
   if(!e.isTrusted||e.detail!==0||e.composedPath().includes(close))return
   if(menu.hidden)choose();else menu.hidden=true
  })
+ bar.setAttribute('aria-haspopup','menu');bar.setAttribute('aria-expanded','false')
+ new MutationObserver(()=>bar.setAttribute('aria-expanded',String(!menu.hidden))).observe(menu,{attributes:true,attributeFilter:['hidden']})
  const p={v,holder,bar,menu,label}
  let timer
  function flash(text){clearTimeout(timer);bar.classList.add('feedback');label.textContent=say(text);live.textContent=say(text);sync();timer=setTimeout(()=>{label.textContent=say('下载此视频');bar.classList.remove('feedback');sync()},2500)}
@@ -426,7 +428,7 @@ function makePanel(v){
 addEventListener('keydown',e=>{
  if(e.key!=='Escape')return
  const open=[...panels.values()].filter(p=>!p.menu.hidden)
- for(const p of open)p.menu.hidden=true
+ for(const p of open){const inside=document.activeElement===p.holder||p.holder.getRootNode().activeElement===p.holder;p.menu.hidden=true;if(inside)p.bar.focus()}
  if(!open.length)leaveTheater()
 },true)
 addEventListener('pagehide',leaveTheater)
@@ -449,7 +451,7 @@ function findShadows(){
  for(const r of shadows)if(!r.host.isConnected)shadows.delete(r)
  const walk=root=>{for(const el of root.querySelectorAll('*')){
   if(!(el instanceof HTMLElement)||el.localName==='flux-video-panel')continue
-  const r=chrome.dom?.openOrClosedShadowRoot?chrome.dom.openOrClosedShadowRoot(el):el.shadowRoot
+  const r=chrome.dom?.openOrClosedShadowRoot?chrome.dom.openOrClosedShadowRoot(el):el.openOrClosedShadowRoot??el.shadowRoot
   if(!r||r instanceof ShadowRoot===false)continue
   if(!shadows.has(r)){
    shadows.add(r)
@@ -539,7 +541,7 @@ window.addEventListener('click',event=>{
  const armed=forceUntil>Date.now()
  forceUntil=0
  if(!automatic&&!gesture&&!armed)return
- const signed=[...url.searchParams.keys()].some(k=>/^(token|sig|signature|x-amz-signature|x-goog-signature|once|ticket|download_token|access_token)$/i.test(k))
+ const signed=url.search.slice(1).split('&').map(x=>x.split('=')[0]).some(k=>/^(token|sig|signature|x-amz-signature|x-goog-signature|once|ticket|download_token|access_token)$/i.test(k))
  if((url.origin!==location.origin&&!armed&&gesture!=='force'&&!signed)||target.target&&target.target!=='_self'&&!target.hasAttribute('download'))return signal()
  if(!((signed||armed||gesture==='force')&&/\.(txt|zip|csv|pdf|json|bin|xlsx|docx)$/i.test(name))&&!/^[^.][^:/\\\x00-\x1f]*\.(zip|7z|rar|tar|gz|xz|iso)$/i.test(name) &&
    !(target.hasAttribute('download')&&/^[^.][^:/\\\x00-\x1f]*\.(pdf|csv|bin|mp3|mp4|webm|png|jpg|jpeg)$/i.test(name)))return signal()
@@ -575,21 +577,20 @@ chrome.runtime.onMessage.addListener((m,sender,reply)=>{
  if(m.fluxRead){
   const file=fluxObjects.get(m.fluxRead)
   if(!file||!Number.isSafeInteger(m.pos)||m.pos<0)return
-  file.slice(m.pos,m.pos+262144).arrayBuffer().then(buf=>{
-   const bytes=new Uint8Array(buf)
-   let s=''
-   for(let i=0;i<bytes.length;i+=16384)s+=String.fromCharCode(...bytes.subarray(i,i+16384))
-   reply({data:btoa(s),n:bytes.length})
-  }).catch(()=>reply(null))
+  // Firefox 的内容脚本读不了 arrayBuffer() 的结果，改由浏览器直接给出 base64
+  const part=file.slice(m.pos,m.pos+262144),read=new FileReader
+  read.onload=()=>reply({data:read.result.slice(read.result.indexOf(',')+1),n:part.size})
+  read.onerror=()=>reply(null)
+  read.readAsDataURL(part)
   return true
  }
 })
 
-// 仅响应用户真实的鼠标或键盘选择
+// 仅响应用⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠户真实的鼠标或键盘选择
 let selectEnabled=true
 chrome.storage.local.get('selectPanel').then(v=>selectEnabled=v.selectPanel!==false)
 chrome.storage.onChanged.addListener((d,a)=>{if(a==='local'&&d.selectPanel)selectEnabled=d.selectPanel.newValue!==false})
-// 本页的图⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠片、视频和声音：图片取最大的一档，缩略图链接到原图时取原图，忽略小图标
+// 本页的图片、视频和声音：图片取最大的一档，缩略图链接到原图时取原图，忽略小图标
 function mediaList(root=document){
  const out=new Set(),add=u=>{try{u=new URL(u,location.href);if(/^https?:$/.test(u.protocol))out.add(u.href)}catch{}}
  for(const i of root.querySelectorAll('img')){
@@ -652,7 +653,7 @@ chrome.runtime.onMessage.addListener((m,sender,reply)=>{
 })
 
 let lastOffered=[]
-// Only report playback metadata to the extension. Never forward media URLs here.
+// Only⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ report playback metadata to the extension. Never forward media URLs here.
 chrome.runtime.onMessage.addListener((m,sender,reply)=>{
  if(sender.id!==chrome.runtime.id||!sender.url?.startsWith(chrome.runtime.getURL(''))||!m.playbackInfo)return
  const videos=allVideos().filter(v=>v.currentSrc)

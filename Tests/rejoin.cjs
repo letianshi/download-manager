@@ -25,7 +25,7 @@ const event=()=>{const fs=[];return {addListener:f=>fs.push(f),fire:(...a)=>fs.f
 const profile='0b7e3c3a-6a3e-4c55-9c0e-2b6f2a1d9e11'
 const chrome={
  declarativeNetRequest:{getSessionRules:async()=>rules,updateSessionRules:async o=>{rules=rules.filter(x=>!(o.removeRuleIds||[]).includes(x.id)).concat(o.addRules||[])}},
- runtime:{id:'x',onMessage:event(),onInstalled:event(),onStartup:event(),
+ runtime:{id:'x',getURL:p=>'chrome-extension://x/'+p,onMessage:event(),onInstalled:event(),onStartup:event(),
   connectNative(){
    const p=cp.spawn('python3',['-I',host]),port={onMessage:event(),onDisconnect:event(),postMessage:o=>p.stdin.write(frame(o)),disconnect:()=>p.kill()}
    reader(p.stdout,m=>port.onMessage.fire(m));p.on('exit',()=>port.onDisconnect.fire());return port},

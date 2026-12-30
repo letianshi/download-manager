@@ -671,3 +671,9 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 降序	Giảm dần
 正在进行的下载会在重新打开后继续。	Các lượt tải đang chạy sẽ tiếp tục sau khi mở lại.
 现在重新打开	Mở lại ngay
+加宽此列	Mở rộng cột
+缩窄此列	Thu hẹp cột
+点载入临时附加组件的按钮，选择访达里这个文件夹中的 manifest.json。	Bấm nút tải tiện ích tạm thời rồi chọn manifest.json trong thư mục hiển thị ở Finder.
+Firefox 关闭后会移除这样装的扩展，重新打开 Firefox 后需要再装一次。	Firefox sẽ gỡ tiện ích được cài theo cách này khi đóng. Hãy làm lại các bước này sau khi mở lại Firefox.
+以前连接过，现在没有收到扩展的消息。如果 Firefox 重新打开过，请再装一次扩展。	Đã từng kết nối nhưng tiện ích hiện không phản hồi. Nếu Firefox đã được mở lại, hãy cài lại tiện ích.
+装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。	Khi có tiện ích, các lượt tải bạn bấm trong Chrome sẽ chuyển sang Download Manager và video trên web có nút tải.

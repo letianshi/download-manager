@@ -12,6 +12,10 @@ Play the video, then reload the page and try again. If it still doesn't appear, 
 
 Sites change often, so not every site will work. DRM-protected media, such as Netflix and Spotify, is not supported.
 
+### The extension is gone from Firefox
+
+Firefox keeps an extension only if Mozilla has signed it, and this one isn't signed. Each time you reopen Firefox, choose Download Manager → Connect a Browser → Firefox and repeat the steps. Downloads that Download Manager already has aren't affected.
+
 ## Downloads
 
 ### A new address starts from zero
@@ -93,9 +97,9 @@ It contains your settings, categories, site rules and subscriptions, but no pass
 ### Uninstall
 
 1. If you saved site logins, delete them first under Options → Site logins. That removes their passwords from the keychain.
-2. Remove Download Manager on Chrome's extensions page.
+2. Remove Download Manager on your browser's extensions page.
 3. Quit Download Manager and delete it from Applications.
 4. To remove the downloads list and settings too, delete the folder `Library/Application Support/FluxLocal` in your home folder.
-5. To remove every trace, also delete `local.flux.macdownload.plist` in `Library/Preferences` and `local.flux.bridge.json` in the `NativeMessagingHosts` folder of each browser. For Chrome, that folder is in `Library/Application Support/Google/Chrome`.
+5. To remove every trace, also delete `local.flux.macdownload.plist` in `Library/Preferences` and `local.flux.bridge.json` in the `NativeMessagingHosts` folder of each browser. For Chrome, that folder is in `Library/Application Support/Google/Chrome`; for Firefox, in `Library/Application Support/Mozilla`.
 
 The files you downloaded stay where they are.

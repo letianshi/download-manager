@@ -47,6 +47,7 @@ bash test.sh
 | Source/bridge.py | Bridge between Chrome and the app |
 | Source/engine.py, grabber.py | Streaming engine and site grabber |
 | Chrome/ | Browser extension |
+| Firefox/make.py | Makes the Firefox extension from the Chrome folder |
 | install.sh | Terminal installer |
 | Installer/ | Background, layout and install guide for the disk image |
 | Locale/ | Translations. Run `python3 Locale/build.py` to rebuild the extension's language files |

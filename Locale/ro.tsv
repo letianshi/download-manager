@@ -671,3 +671,9 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 降序	Descrescător
 正在进行的下载会在重新打开后继续。	Descărcările în curs vor continua după redeschidere.
 现在重新打开	Redeschide acum
+加宽此列	Lățește coloana
+缩窄此列	Îngustează coloana
+点载入临时附加组件的按钮，选择访达里这个文件夹中的 manifest.json。	Apasă butonul care încarcă un supliment temporar și alege manifest.json din dosarul afișat în Finder.
+Firefox 关闭后会移除这样装的扩展，重新打开 Firefox 后需要再装一次。	Firefox elimină la închidere extensiile instalate astfel. Repetă pașii după ce redeschizi Firefox.
+以前连接过，现在没有收到扩展的消息。如果 Firefox 重新打开过，请再装一次扩展。	A fost conectată, dar extensia nu răspunde acum. Dacă Firefox a fost redeschis, instaleaz-o din nou.
+装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。	Cu extensia, descărcările pe care apăsați în Chrome ajung în Download Manager, iar videoclipurile web primesc un buton de descărcare.

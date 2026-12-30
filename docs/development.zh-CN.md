@@ -46,6 +46,7 @@ bash test.sh
 | Source/bridge.py | Chrome 与主程序之间的桥接 |
 | Source/engine.py、grabber.py | 流媒体引擎、站点抓取 |
 | Chrome/ | 浏览器扩展 |
+| Firefox/make.py | 由 Chrome 目录生成 Firefox 扩展 |
 | install.sh | 终端安装脚本 |
 | Installer/ | 安装窗口的背景、布局和各种语言的安装说明 |
 | Locale/ | 各语言译文，`python3 Locale/build.py` 重新生成扩展的语言包 |

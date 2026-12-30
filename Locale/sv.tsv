@@ -671,3 +671,9 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 降序	Fallande
 正在进行的下载会在重新打开后继续。	Pågående hämtningar fortsätter när appen öppnas igen.
 现在重新打开	Öppna igen nu
+加宽此列	Gör kolumnen bredare
+缩窄此列	Gör kolumnen smalare
+点载入临时附加组件的按钮，选择访达里这个文件夹中的 manifest.json。	Klicka på knappen som läser in ett tillfälligt tillägg och välj manifest.json i mappen som visas i Finder.
+Firefox 关闭后会移除这样装的扩展，重新打开 Firefox 后需要再装一次。	Firefox tar bort tillägg som installerats så här när det avslutas. Upprepa stegen när du har öppnat Firefox igen.
+以前连接过，现在没有收到扩展的消息。如果 Firefox 重新打开过，请再装一次扩展。	Har varit anslutet, men tillägget svarar inte nu. Installera det igen om Firefox har öppnats på nytt.
+装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。	Med tillägget skickas hämtningar du klickar på i Chrome till Download Manager, och webbvideor får en hämtningsknapp.

@@ -5,6 +5,7 @@ import AppKit
 // 桥接、扩⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠展都随应用提供：启动时自动登记，用户只需要在 Chrome 里加载一次扩展
 let homepage=URL(string:"https://github.com/letianshi/download-manager")!
 let extensionFolder=root.appendingPathComponent("Download Manager Extension")
+let firefoxFolder=root.appendingPathComponent("Download Manager Firefox Extension")
 // 0.25⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠.4 及以前的文件夹。Chrome 按路径加载扩展，已经装好的要在原处继续更新
 let oldExtensionFolder=root.appendingPathComponent("Mac Download Manager Extension")
 // 用 re⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠gister.sh 登记过、并且那份应用还在：保持原样，不抢走它的浏览器连接
@@ -16,6 +17,8 @@ let registeredElsewhere:Bool={
 // 与 Ch⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠rome 同类的浏览器可以装同一个扩展，只是登记的位置不同
 struct Browser{
  let id:String,name:String,folder:String,scheme:String
+ var gecko:Bool{folder=="Mozilla"}
+ var page:String{gecko ? "about:debugging#/runtime/this-firefox":scheme+"://extensions"}
  var app:URL?{NSWorkspace.shared.urlForApplication(withBundleIdentifier:id)}
  var link:ChromeLink?{(try? Data(contentsOf:root.appendingPathComponent(id==chromeID ? "chrome-connected.json":"connected-\(id).json"))).flatMap{try? JSONDecoder().decode(ChromeLink.self,from:$0)}}
 }
@@ -27,11 +30,14 @@ let browsers=[
  Browser(id:"com.vivaldi.Vivaldi",name:"Vivaldi",folder:"Vivaldi",scheme:"vivaldi"),
  Browser(id:"com.operasoftware.Opera",name:"Opera",folder:"com.operasoftware.Opera",scheme:"opera"),
  Browser(id:"company.thebrowser.Browser",name:"Arc",folder:"Arc/User Data",scheme:"arc"),
- Browser(id:"org.chromium.Chromium",name:"Chromium",folder:"Chromium",scheme:"chrome")]
+ Browser(id:"org.chromium.Chromium",name:"Chromium",folder:"Chromium",scheme:"chrome"),
+ // Fire⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠fox 的安装步骤要反复做，放在最后：都没连过时先选别的
+ Browser(id:"org.mozilla.firefox",name:"Firefox",folder:"Mozilla",scheme:"about"),
+ Browser(id:"org.mozilla.firefoxdeveloperedition",name:"Firefox Developer Edition",folder:"Mozilla",scheme:"about")]
 // 界面文字⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠按 Chrome 写；用的是别的浏览器时换成它的名字
 func named(_ s:String,_ b:Browser)->String{
  guard b.id != chromeID else{return s}
- return s.replacingOccurrences(of:"chrome://",with:b.scheme+"://").replacingOccurrences(of:#"\bChrom\p{L}*"#,with:b.name,options:.regularExpression)
+ return s.replacingOccurrences(of:"chrome://extensions",with:b.page).replacingOccurrences(of:#"\bChrom\p{L}*"#,with:b.name,options:.regularExpression)
 }
 // 最近连接⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠过的浏览器；都没连过时优先 Chrome，其次已安装的第一个
 func currentBrowser()->Browser{
@@ -47,10 +53,12 @@ func registerBridge(){
   a.informativeText=tr("从那里打开后，才能连接浏览器扩展。");a.runModal();return
  }
  let host="local.flux.bridge"
- let info:[String:Any]=["name":host,"description":"Download Manager download bridge","path":(Bundle.main.resourceURL ?? Bundle.main.bundleURL).appendingPathComponent("bridge-host").path,"type":"stdio","allowed_origins":["chrome-extension://knpplbgcnagfcnhepjaefcgjaeicjcai/"]]
- guard let data=try? JSONSerialization.data(withJSONObject:info,options:[.sortedKeys,.withoutEscapingSlashes]) else{return}
+ let base:[String:Any]=["name":host,"description":"Download Manager download bridge","path":(Bundle.main.resourceURL ?? Bundle.main.bundleURL).appendingPathComponent("bridge-host").path,"type":"stdio"]
  let support=fm.urls(for:.applicationSupportDirectory,in:.userDomainMask)[0]
  for b in browsers where b.id==chromeID || b.app != nil{
+  // Fire⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠fox 按扩展编号放行，写法与 Chrome 不同
+  let info=base.merging(b.gecko ? ["allowed_extensions":["download-manager@lts"]]:["allowed_origins":["chrome-extension://knpplbgcnagfcnhepjaefcgjaeicjcai/"]]){$1}
+  guard let data=try? JSONSerialization.data(withJSONObject:info,options:[.sortedKeys,.withoutEscapingSlashes]) else{continue}
   let dir=support.appendingPathComponent(b.folder+"/NativeMessagingHosts"),file=dir.appendingPathComponent(host+".json")
   if (try? Data(contentsOf:file))==data{continue}
   try? fm.createDirectory(at:dir,withIntermediateDirectories:true)
@@ -59,9 +67,14 @@ func registerBridge(){
 }
 // 每次启动⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠把最新的扩展放到固定文件夹，扩展发现新版本后自己重新载入
 func installExtension(){
- guard let from=Bundle.main.resourceURL?.appendingPathComponent("Extension"),fm.fileExists(atPath:from.appendingPathComponent("manifest.json").path) else{return}
+ place("Extension",(fm.fileExists(atPath:oldExtensionFolder.path) ? [oldExtensionFolder]:[])+[extensionFolder])
+ // 装了 F⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠irefox 才准备 Firefox 用的那一份
+ if fm.fileExists(atPath:firefoxFolder.path) || browsers.contains(where:{$0.gecko && $0.app != nil}){place("FirefoxExtension",[firefoxFolder])}
+}
+private func place(_ name:String,_ targets:[URL]){
+ guard let from=Bundle.main.resourceURL?.appendingPathComponent(name),fm.fileExists(atPath:from.appendingPathComponent("manifest.json").path) else{return}
  let next=root.appendingPathComponent("Extension.next")
- for to in (fm.fileExists(atPath:oldExtensionFolder.path) ? [oldExtensionFolder]:[])+[extensionFolder] where !fm.contentsEqual(atPath:from.path,andPath:to.path){
+ for to in targets where !fm.contentsEqual(atPath:from.path,andPath:to.path){
   try? fm.createDirectory(at:root,withIntermediateDirectories:true);try? fm.removeItem(at:next)
   do{
    try fm.copyItem(at:from,to:next)
@@ -97,23 +110,30 @@ struct ConnectChrome:View{
  var body:some View{
   VStack(alignment:.leading,spacing:14){
    if found.count>1{Picker("浏览器",selection:Binding(get:{watch.pick.id},set:{id in if let b=found.first(where:{$0.id==id}){watch.pick=b}})){ForEach(found,id:\.id){b in Text(verbatim:b.name).tag(b.id)}}.fixedSize()}
-   Text(say("装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。只需要设置一次。")).foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
+   Text(say(watch.pick.gecko ? "装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。":"装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。只需要设置一次。")).foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
    step(1,"打开 Chrome，把地址 chrome://extensions 粘贴到地址栏并按回车。"){
     HStack{
-     Button("复制地址"){NSPasteboard.general.clearContents();NSPasteboard.general.setString(watch.pick.scheme+"://extensions",forType:.string)}
+     Button("复制地址"){NSPasteboard.general.clearContents();NSPasteboard.general.setString(watch.pick.page,forType:.string)}
      if let app=watch.pick.app{Button(say("打开 Chrome")){NSWorkspace.shared.openApplication(at:app,configuration:NSWorkspace.OpenConfiguration())}}
      else{Text("没有找到 Chrome，请先安装。").foregroundStyle(.red)}
     }
    }
-   step(2,"打开页面右上角的“开发者模式”，之后请保持打开。"){EmptyView()}
-   step(3,"把访达里的 Download Manager Extension 文件夹拖到这个页面上。"){
-    Button("在访达中显示文件夹"){installExtension();NSWorkspace.shared.activateFileViewerSelecting([extensionFolder])}
+   if watch.pick.gecko{
+    step(2,"点载入临时附加组件的按钮，选择访达里这个文件夹中的 manifest.json。"){
+     Button("在访达中显示文件夹"){installExtension();NSWorkspace.shared.activateFileViewerSelecting([firefoxFolder.appendingPathComponent("manifest.json")])}
+    }
+    Text(tr("Firefox 关闭后会移除这样装的扩展，重新打开 Firefox 后需要再装一次。")).font(.callout).foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
+   }else{
+    step(2,"打开页面右上角的“开发者模式”，之后请保持打开。"){EmptyView()}
+    step(3,"把访达里的 Download Manager Extension 文件夹拖到这个页面上。"){
+     Button("在访达中显示文件夹"){installExtension();NSWorkspace.shared.activateFileViewerSelecting([extensionFolder])}
+    }
    }
    Divider()
    HStack{
     if let link=watch.link{
      Image(systemName:link.live ? "checkmark.circle.fill":"circle").foregroundStyle(link.live ? Color.green:Color.secondary)
-     Text(say(link.live ? "已连接，扩展版本 \(link.version)":"以前连接过，现在没有收到扩展的消息。请打开 Chrome，确认“开发者模式”仍开着，再等一分钟。")).fixedSize(horizontal:false,vertical:true)
+     Text(say(link.live ? "已连接，扩展版本 \(link.version)":watch.pick.gecko ? "以前连接过，现在没有收到扩展的消息。如果 Firefox 重新打开过，请再装一次扩展。":"以前连接过，现在没有收到扩展的消息。请打开 Chrome，确认“开发者模式”仍开着，再等一分钟。")).fixedSize(horizontal:false,vertical:true)
     }else{ProgressView().controlSize(.small);Text("正在等待扩展连接…")}
     Spacer()
     Button("关闭"){m.dismiss()}.keyboardShortcut(.cancelAction)

@@ -12,6 +12,10 @@
 
 网站经常变化，不保证都能用。受 DRM 保护的视频（例如 Netflix）不支持。
 
+### Firefox 里的扩展不见了
+
+Firefox 只保留经过 Mozilla 签名的扩展，这份扩展没有签名。每次重新打开 Firefox 后，在 Download Manager 里打开“连接浏览器”，选 Firefox，再按步骤装一次。已经交给 Download Manager 的下载不受影响。
+
 ## 下载
 
 ### 换新地址后从头开始
@@ -93,9 +97,9 @@ Download Manager 可以先下载开头和结尾，但不能严格按顺序下载
 ### 怎么卸载
 
 1. 如果保存过站点登录，先在“选项 → 站点登录”里删除，钥匙串里的密码会一起删除。
-2. 在 Chrome 的扩展页面移除 Download Manager。
+2. 在浏览器的扩展页面移除 Download Manager。
 3. 退出 Download Manager，再从“应用程序”里删除它。
 4. 要清除下载记录和设置，删除个人文件夹里的 `Library/Application Support/FluxLocal` 文件夹。
-5. 要清除所有痕迹，再删除 `Library/Preferences` 里的 `local.flux.macdownload.plist`，以及每个浏览器的 `NativeMessagingHosts` 文件夹里的 `local.flux.bridge.json`。Chrome 的这个文件夹在 `Library/Application Support/Google/Chrome`。
+5. 要清除所有痕迹，再删除 `Library/Preferences` 里的 `local.flux.macdownload.plist`，以及每个浏览器的 `NativeMessagingHosts` 文件夹里的 `local.flux.bridge.json`。Chrome 的这个文件夹在 `Library/Application Support/Google/Chrome`，Firefox 的在 `Library/Application Support/Mozilla`。
 
 下载好的文件不受影响。

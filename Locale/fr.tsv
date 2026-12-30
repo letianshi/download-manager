@@ -671,3 +671,9 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 降序	Ordre décroissant
 正在进行的下载会在重新打开后继续。	Les téléchargements en cours reprendront après la réouverture.
 现在重新打开	Rouvrir maintenant
+加宽此列	Élargir la colonne
+缩窄此列	Rétrécir la colonne
+点载入临时附加组件的按钮，选择访达里这个文件夹中的 manifest.json。	Cliquez sur le bouton qui charge un module complémentaire temporaire, puis choisissez manifest.json dans le dossier affiché par le Finder.
+Firefox 关闭后会移除这样装的扩展，重新打开 Firefox 后需要再装一次。	Firefox supprime une extension installée ainsi à sa fermeture. Recommencez ces étapes après avoir rouvert Firefox.
+以前连接过，现在没有收到扩展的消息。如果 Firefox 重新打开过，请再装一次扩展。	Déjà connectée auparavant, mais l’extension ne répond pas. Si Firefox a été rouvert, installez-la de nouveau.
+装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。	Avec l’extension, les téléchargements lancés dans Chrome passent par Download Manager et les vidéos web affichent un bouton de téléchargement.

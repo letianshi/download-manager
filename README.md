@@ -114,7 +114,9 @@ The disk image includes an install guide in 32 languages. To update, quit the ap
 
 On first ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠launch, follow **Connect a Browser**: turn on Developer mode on Chrome's extensions page, then drag in the folder the app shows you. Leave Developer mode on. The extension isn't in the Chrome Web Store.
 
-Microsoft Edge, Brave, Vivaldi, Opera, Arc and Chromium can use the same extension, but haven't been fully tested. Safari and Firefox aren't supported.
+Microsoft Edge, Brave, Vivaldi, Opera, Arc and Chromium can use the same extension, but haven't been fully tested. Safari isn't supported.
+
+**Firefox** 153 or later has its own version of the extension. Choose Firefox in **Connect a Browser** and follow the steps there. Mozilla hasn't signed it, so Firefox removes it when it quits, and you add it again the next time. Files that a page creates itself are saved by Firefox, not by the app.
 
 ## All features
 

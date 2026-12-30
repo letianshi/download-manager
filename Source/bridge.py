@@ -409,11 +409,11 @@ def browser():
   import plistlib
   name=plistlib.loads((Path(p[:p.index('.app/')+4])/'Contents/Info.plist').read_bytes()).get('CFBundleIdentifier')
  except (OSError,ValueError,subprocess.SubprocessError,AttributeError):return ''
- return name if name in ('com.microsoft.edgemac','com.brave.Browser','com.vivaldi.Vivaldi','com.operasoftware.Opera','company.thebrowser.Browser','org.chromium.Chromium') else ''
+ return name if name in ('org.mozilla.firefox','org.mozilla.firefoxdeveloperedition','com.microsoft.edgemac','com.brave.Browser','com.vivaldi.Vivaldi','com.operasoftware.Opera','company.thebrowser.Browser','org.chromium.Chromium') else ''
 def connected(obj):
  # 应用据此显⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠示扩展是否连上
  v=obj.get('installed')
- if not isinstance(v,str) or not re.fullmatch(r'[0-9.]{1,20}',v) or len(sys.argv)<2 or sys.argv[1]!='chrome-extension://knpplbgcnagfcnhepjaefcgjaeicjcai/':return
+ if not isinstance(v,str) or not re.fullmatch(r'[0-9.]{1,20}',v) or not ({'chrome-extension://knpplbgcnagfcnhepjaefcgjaeicjcai/','download-manager@lts'}&set(sys.argv[1:3])):return
  b=browser();file=root/(f'connected-{b}.json' if b else 'chrome-connected.json');tmp=root/f'connected.{os.getpid()}'
  try:tmp.write_text(json.dumps(dict(version=v,time=time.time())));tmp.replace(file)
  except OSError:pass

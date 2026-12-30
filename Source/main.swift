@@ -1836,7 +1836,7 @@ struct Dialog:View{
    case "关于 Download Manager":About();ok
    default:EmptyView()
    }
-  }.font(.system(size:13*zoom)).controlSize(zoom>1.2 ? .large:.regular).padding(20).frame(width:(m.page=="选项" || m.page=="站点抓取器" || m.page=="添加 URL" ? (translated ? 760:650):580)*zoom).background(Color.pane).directed()
+  }.font(.system(size:13*zoom)).controlSize(zoom>1.2 ? .large:.regular).background(QuitFree()).padding(20).frame(width:(m.page=="选项" || m.page=="站点抓取器" || m.page=="添加 URL" ? (translated ? 760:650):580)*zoom).background(Color.pane).directed()
  }
  var cancel:some View{Button("取消"){m.dismiss()}.keyboardShortcut(.cancelAction)}
  var ok:some View{HStack{Spacer();Button("确定"){m.page=""}.keyboardShortcut(.defaultAction)}}
@@ -1888,10 +1888,10 @@ struct Panel:View{
  @ViewBuilder func tool(_ title:String,_ icon:String,_ color:Color,_ enabled:Bool=true,_ action:@escaping()->Void)->some View{
   if !m.hiddenTools.contains(title){Button(action:action){VStack(spacing:4){
    if let img=classicImages[title]{
-    Image(nsImage:img).resizable().interpolation(.high).scaledToFit().frame(width:m.prefs.compact ? 23:37,height:m.prefs.compact ? 23:37).saturation(enabled ? 1:0).opacity(enabled ? 1:0.47)
+    Image(nsImage:img).resizable().interpolation(.high).scaledToFit().frame(width:(m.prefs.compact ? 23:37)*zoom,height:(m.prefs.compact ? 23:37)*zoom).saturation(enabled ? 1:0).opacity(enabled ? 1:0.47)
    }else{Image(systemName:icon).foregroundStyle(color)}
    if m.labels{Text(tr(title)).font(.system(size:(translated ? 11:12)*zoom)).lineLimit(1).minimumScaleFactor(0.8)}
-  }.padding(.horizontal,7).frame(minWidth:m.labels ? 73:36).frame(height:(m.prefs.compact ? 46:60)+(m.labels ? 16*(zoom-1):0)).contentShape(Rectangle())}.buttonStyle(.plain).disabled(!enabled).help(tr(title)).accessibilityLabel(tr(title))}
+  }.padding(.horizontal,7).frame(minWidth:m.labels ? 73:36*zoom).frame(height:(m.prefs.compact ? 46:60)*zoom).contentShape(Rectangle())}.buttonStyle(.plain).disabled(!enabled).help(tr(title)).accessibilityLabel(tr(title))}
  }
  func batch(){m.batchFrom=nil;m.batch=NSPasteboard.general.string(forType:.string) ?? "";m.page="批量下载"}
  func startQueue(){for i in m.items.indices where m.items[i].inQueue && m.items[i].queue==m.selectedQueue{m.items[i].scheduled=nil};m.resumeAll()}
@@ -1936,7 +1936,7 @@ struct Panel:View{
    tool("站点抓取","network",.blue){m.openSpider()}
    tool("告诉朋友","envelope",.blue){m.page="告诉朋友"}
    Spacer()
-  }.frame(height:(m.prefs.compact ? 50:66)+16*(zoom-1)).padding(.horizontal,6).background(Color.paper)
+  }.frame(height:(m.prefs.compact ? 50:66)*zoom).padding(.horizontal,6).background(Color.paper)
  }
  func select(_ i:Int,_ k:String){
   if i==3 && !k.isEmpty{m.chooseQueue(k)}
@@ -2035,7 +2035,7 @@ struct Panel:View{
     HStack(spacing:0){ForEach(columns,id:\.self){i in
      Button{if m.sortColumn==i{m.ascending.toggle()}else{m.sortColumn=i;m.ascending=true}}label:{
       Text(tr(headings[i])+(m.sortColumn==i ? (m.ascending ? " ▲":" ▼"):"")).padding(.leading,6).frame(width:m.widths[i]*zoom,height:25*zoom,alignment:.leading).contentShape(Rectangle())
-     }.buttonStyle(.plain).accessibilityLabel(tr(headings[i])).accessibilityValue(m.sortColumn==i ? tr(m.ascending ? "升序":"降序"):"").overlay(alignment:.trailing){grip(i).accessibilityHidden(true)}
+     }.buttonStyle(.plain).accessibilityLabel(tr(headings[i])).accessibilityValue(m.sortColumn==i ? tr(m.ascending ? "升序":"降序"):"").modifier(ColumnKeys(m:m,column:i)).overlay(alignment:.trailing){grip(i).accessibilityHidden(true)}
     }}.background(Color.pane).contextMenu{columnMenu;Button("恢复默认布局"){m.resetLayout()}}
     Divider()
     ScrollView{LazyVStack(spacing:0){ForEach(m.visible){x in row(x)}}}.modifier(ListKeys(m:m,pane:pane))

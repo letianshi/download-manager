@@ -26,7 +26,7 @@ plutil -replace LSMinimumSystemVersion -string 14.0 "$APP/Contents/Info.plist"
 cp vendor/ffmpeg vendor/aria2c "$APP/Contents/MacOS/";rsync -a --exclude /bin --exclude /share --exclude __pycache__ vendor/modules/ "$R/modules/"
 cp Remote/remote.html Remote/dm Remote/askpass Source/cli.py Source/listing.py Source/feeds.py Source/unlock.py "$R/";chmod 755 "$R/dm" "$R/askpass"
 cp Source/transfer.py Source/grabber.py Source/engine.py Source/bridge.py Source/bridge-host LICENSE THIRD_PARTY.md TERMS.md PRIVACY.md "$R/";cp -R docs/legal "$R/Legal";cp -R LICENSES "$R/";cp vendor/python/lib/python3.12/LICENSE.txt "$R/LICENSES/python.txt"
-$PY -I Locale/build.py "$R";cp -R Chrome "$R/Extension";find "$R" -name .DS_Store -delete;chmod 755 "$R/bridge-host"
+$PY -I Locale/build.py "$R";cp -R Chrome "$R/Extension";$PY -I Firefox/make.py "$R/FirefoxExtension";find "$R" -name .DS_Store -delete;chmod 755 "$R/bridge-host"
 # Python 只带运行需要的部分。python3.12 已包含解释器本身，不需要 libpython；应用不读浏览器 Cookie，不需要 sqlite
 rsync -a --exclude '/include' --exclude '/share' --exclude '/lib/tcl*' --exclude '/lib/tk*' --exclude '/lib/itcl*' --exclude '/lib/thread*' --exclude '/lib/libtcl*' --exclude '/lib/pkgconfig' --exclude '*.tbd.in' \
  --exclude '/lib/python3.12/site-packages/*' --exclude='/lib/python3.12/'{ensurepip,idlelib,tkinter,turtledemo,lib2to3,pydoc_data,test,config-3.12-darwin} --exclude '/lib/libpython*' --exclude='/lib/python3.12/'{unittest,doctest.py,pydoc.py,turtle.py,curses,sqlite3,wsgiref,dbm} --exclude='/lib/python3.12/lib-dynload/'{_sqlite3,_curses,_curses_panel,_dbm,_xxtestfuzz,xxsubtype}'.*' --exclude '_tkinter*.so' --exclude '__pycache__' \

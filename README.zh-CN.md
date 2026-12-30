@@ -114,7 +114,9 @@ curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | b
 
 第一次打开时按“**连接浏览器**”的提示操作：在 Chrome 的扩展程序页面打开开发者模式，再把应用显示的文件夹拖进去。开发者模式要一直开着。扩展没有上架 Chrome 应用商店。
 
-Microsoft Edge、Brave、Vivaldi、Opera、Arc 和 Chromium 可以使用同一个扩展，但还没有完整测试。不支持 Safari 和 Firefox。
+Microsoft Edge、Brave、Vivaldi、Opera、Arc 和 Chromium 可以使用同一个扩展，但还没有完整测试。不支持 Safari。
+
+**Firefox** 153 或更高版本使用单独的一份扩展：在“连接浏览器”里选 Firefox，按那里的步骤安装。这份扩展没有经过 Mozilla 签名，Firefox 退出时会移除它，下次打开后要再装一次。网页自己生成的文件由 Firefox 保存，不经过应用。
 
 ## 全部功能
 

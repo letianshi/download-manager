@@ -7,7 +7,7 @@ let fluxPatterns
 const fluxMessage=k=>{try{return chrome.i18n.getMessage(k)}catch{return ''}}
 const fluxOriginal=()=>['','zh_CN'].includes(fluxMessage('lang')||'')
 // 文字按 ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠Chrome 写，装在同类浏览器里时换成那个浏览器的名字
-const fluxBrand=(()=>{try{const b=(navigator.userAgentData?.brands||[]).map(x=>x.brand);return b.includes('Microsoft Edge')?'Microsoft Edge':b.includes('Brave')?'Brave':b.includes('Opera')?'Opera':''}catch{return ''}})()
+const fluxBrand=(()=>{try{if(/\bFirefox\//.test(navigator.userAgent))return 'Firefox';const b=(navigator.userAgentData?.brands||[]).map(x=>x.brand);return b.includes('Microsoft Edge')?'Microsoft Edge':b.includes('Brave')?'Brave':b.includes('Opera')?'Opera':''}catch{return ''}})()
 const fluxSay=s=>{const t=fluxPhrase(s);return fluxBrand&&typeof t==='string'?t.replace(/\bChrom\p{L}*/gu,fluxBrand):t}
 function fluxPhrase(s){
  if(typeof s!=='string'||!/[\u3000-\uffef]/.test(s)||fluxOriginal())return s

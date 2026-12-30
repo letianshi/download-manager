@@ -6,6 +6,7 @@ G=Path(__file__).resolve().parents[1];A=Path(os.environ.get('FLUX_TEST_APP') or 
 FF=os.environ.get('FLUX_TEST_FFMPEG') or shutil.which('ffmpeg') or sys.exit('测试需要带 libx264 的 ffmpeg：brew install ffmpeg')
 files=lambda d:{str(p.relative_to(d)):p.read_bytes() for p in d.rglob('*') if p.is_file() and p.name!='.DS_Store'}
 m=json.loads((E/'manifest.json').read_text());got=files(E);assert got==files(G/'Chrome')
+fox=A/'Resources/FirefoxExtension';assert json.loads((fox/'manifest.json').read_text())['version']==m['version'] and set(files(fox))==set(got)
 assert not any(b'register.sh' in v for v in got.values())
 assert (G/'TERMS.md').read_bytes()==(A/'Resources/TERMS.md').read_bytes()
 assert ''.join(chr(97+int(c,16)) for c in hashlib.sha256(base64.b64decode(m['key'])).hexdigest()[:32])==ID

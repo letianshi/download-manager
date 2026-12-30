@@ -260,7 +260,7 @@ function declaredFiles(doc,href){
   try{u=new URL(raw,href)}catch{return}
   if(u.protocol!=='https:'||u.port||u.username||u.password||u.href.length>16000)return
   if(u.hostname!==host&&!(page.includes('pornhub.com/')&&/\.phncdn\.com$/.test(u.hostname))&&!(page.includes('youtube.com/')&&/\.googlevideo\.com$/.test(u.hostname)))return
-  if([...u.searchParams.keys()].some(k=>/^(range|start|end|sq|part|segment|once|ticket|access_token)$/i.test(k)))return
+  if(u.search.slice(1).split('&').map(x=>x.split('=')[0]).some(k=>/^(range|start|end|sq|part|segment|once|ticket|access_token)$/i.test(k)))return
   const ext=u.pathname.match(/\.(mp4|m4v|webm|mov|m3u8|mpd)$/i)?.[1]?.toLowerCase()
   if(!ext||/(?:^|\/)(?:init|segment|chunk|frag|part)[-_]?\d*\./i.test(u.pathname))return
   const kind=ext==='m3u8'?'HLS':ext==='mpd'?'DASH':'视频'

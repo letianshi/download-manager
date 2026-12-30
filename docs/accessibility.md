@@ -9,9 +9,9 @@ Download Manager can be used with VoiceOver, from the keyboard alone, and with l
 - Each download is read as one item: file name, status or percentage, size, speed, time left and queue.
 - Press **VO-Space** on a download to open its progress or properties.
 - Open the Actions menu (**VO-Command-Space**) on a download to resume, stop, open, show in Finder, delete, or move it up and down in the queue.
-- Toolbar buttons, categories, column headers, menus and text fields all have names. Column headers also say which way the list is sorted.
+- Toolbar buttons, categories, column headers, menus and text fields all have names. Column headers also say which way the list is sorted, and their Actions menu can change the column width.
 - While VoiceOver is on, finished and failed downloads are announced, whether or not the app is in front. The setting “Notify when a download finishes or fails” doesn’t affect this.
-- In Chrome, the video panel and each quality in its menu can be reached with Tab and pressed with Return or Space. Results are read out.
+- In Chrome, the video panel and each quality in its menu can be reached with Tab and pressed with Return or Space. Esc closes the menu. Results are read out.
 
 ## Keyboard
 
@@ -28,12 +28,13 @@ Download Manager can be used with VoiceOver, from the keyboard alone, and with l
 | ⌘V | Download the copied link |
 | ⌘F | Search file names |
 | ⌘+ ⌘− | Make text bigger or smaller |
+| Option-← Option-→ | Make the selected column narrower or wider |
 
 To move between buttons and menus with Tab, turn on **System Settings > Keyboard > Keyboard navigation**.
 
 ## Text size
 
-Choose Standard, Large or Extra large in **Options > General > Text size**, or press ⌘+ and ⌘−. The main window, progress windows and dialogs all follow this setting. Long labels can still be shortened in a narrow window; point at a toolbar button to see its full name.
+Choose Standard, Large or Extra large in **Options > General > Text size**, or press ⌘+ and ⌘−. The main window, its toolbar, progress windows and dialogs all follow this setting. Long labels can still be shortened in a narrow window; point at a toolbar button to see its full name.
 
 ## Color, contrast and motion
 
@@ -44,8 +45,6 @@ Choose Standard, Large or Extra large in **Options > General > Text size**, or p
 
 ## Known limits
 
-- The classic toolbar pictures don’t get bigger with the text size setting.
-- Column widths can only be dragged with a pointer.
 - The floating drop target takes links by dragging only. Use ⌘V or ⌘N instead.
 
 If something can’t be reached or is read incorrectly, please [open an issue](https://github.com/letianshi/download-manager/issues) and say which macOS version and assistive technology you use.

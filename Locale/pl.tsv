@@ -671,3 +671,9 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 降序	Malejąco
 正在进行的下载会在重新打开后继续。	Trwające pobierania zostaną wznowione po ponownym otwarciu.
 现在重新打开	Otwórz ponownie teraz
+加宽此列	Poszerz kolumnę
+缩窄此列	Zwęź kolumnę
+点载入临时附加组件的按钮，选择访达里这个文件夹中的 manifest.json。	Kliknij przycisk wczytywania tymczasowego dodatku i wybierz manifest.json w folderze pokazanym w Finderze.
+Firefox 关闭后会移除这样装的扩展，重新打开 Firefox 后需要再装一次。	Firefox usuwa tak zainstalowane rozszerzenie przy zamykaniu. Powtórz te kroki po ponownym otwarciu Firefoksa.
+以前连接过，现在没有收到扩展的消息。如果 Firefox 重新打开过，请再装一次扩展。	Było połączone, ale rozszerzenie teraz nie odpowiada. Jeśli Firefox został ponownie otwarty, zainstaluj je jeszcze raz.
+装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。	Dzięki rozszerzeniu pobrania klikane w Chrome trafiają do Download Manager, a na filmach pojawia się przycisk pobierania.

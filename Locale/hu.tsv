@@ -671,3 +671,9 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 降序	Csökkenő
 正在进行的下载会在重新打开后继续。	A folyamatban lévő letöltések az újbóli megnyitás után folytatódnak.
 现在重新打开	Újranyitás most
+加宽此列	Oszlop szélesítése
+缩窄此列	Oszlop keskenyítése
+点载入临时附加组件的按钮，选择访达里这个文件夹中的 manifest.json。	Kattintson az ideiglenes kiegészítő betöltésére szolgáló gombra, és válassza ki a manifest.json fájlt a Finderben megjelenő mappában.
+Firefox 关闭后会移除这样装的扩展，重新打开 Firefox 后需要再装一次。	A Firefox bezáráskor eltávolítja az így telepített bővítményt. A Firefox újranyitása után ismételje meg a lépéseket.
+以前连接过，现在没有收到扩展的消息。如果 Firefox 重新打开过，请再装一次扩展。	Korábban csatlakozott, de a bővítmény most nem válaszol. Ha a Firefoxot újranyitotta, telepítse újra.
+装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。	A bővítménnyel a Chrome-ban indított letöltések a Download Managerbe kerülnek, a webes videókon pedig letöltésgomb jelenik meg.

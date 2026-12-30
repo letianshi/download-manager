@@ -671,3 +671,9 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 降序	Menurun
 正在进行的下载会在重新打开后继续。	Muat turun yang sedang berjalan akan disambung selepas dibuka semula.
 现在重新打开	Buka semula sekarang
+加宽此列	Lebarkan lajur
+缩窄此列	Sempitkan lajur
+点载入临时附加组件的按钮，选择访达里这个文件夹中的 manifest.json。	Klik butang yang memuatkan tambahan sementara, kemudian pilih manifest.json dalam folder yang ditunjukkan dalam Finder.
+Firefox 关闭后会移除这样装的扩展，重新打开 Firefox 后需要再装一次。	Firefox membuang sambungan yang dipasang begini apabila ditutup. Ulangi langkah ini selepas membuka semula Firefox.
+以前连接过，现在没有收到扩展的消息。如果 Firefox 重新打开过，请再装一次扩展。	Pernah disambungkan, tetapi sambungan tidak memberi respons sekarang. Jika Firefox dibuka semula, pasangnya sekali lagi.
+装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。	Dengan sambungan ini, muat turun yang anda klik dalam Chrome dihantar ke Download Manager dan video web mendapat butang muat turun.

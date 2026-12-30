@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Petsa ng bisa: 2027-01-01
+Petsa ng bisa: 2027-01-02
 
 ## Sa madaling salita
 
@@ -92,6 +92,7 @@ Ganoon din ang mga tuntunin kapag nakikipagpalitan ka ng file sa mga kalapit na 
 - Hindi sinusuri ng may-akda ang mga plug-in na gawa ng iba. Nililimitahan ng app ang naaabot ng plug-in, pero walang limitasyong perpekto. Magdagdag lang ng plug-in na pinagkakatiwalaan mo ang pinagmulan.
 - Kung bubuksan mo ang access mula sa telepono, command line, mga programang aria2, o AI assistant, makikita ng sinumang may key ang mga download mo at makapagdaragdag siya ng bago. Itago ang mga key at pairing code, at bawiin ang mga ito kapag hindi na kailangan.
 - Puwedeng magkamali ng intindi sa iyo ang AI assistant. Tingnan kung ano ang idinagdag nito bago ka umasa rito.
+- Kung ii-install mo ang server sa NAS o ibang computer, ikaw ang may pananagutan sa ligtas na pagpapatakbo nito. Gamitin lang ito sa network na pinagkakatiwalaan mo at huwag buksan ang port nito sa internet.
 - Kung itatakda mo, puwedeng magpatakbo ang app ng shortcut o patayin ang Mac kapag tapos na ang mga download. I-save muna ang iba mong gawain.
 
 ## 9. Resulta ng pagpoproseso

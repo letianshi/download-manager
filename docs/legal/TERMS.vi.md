@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Ngày có hiệu lực: 2027-01-01
+Ngày có hiệu lực: 2027-01-02
 
 ## Tóm tắt
 
@@ -92,6 +92,7 @@ Các quy tắc này cũng áp dụng khi bạn trao đổi tệp với thiết b
 - Tác giả không kiểm tra phần bổ trợ do người khác làm. Ứng dụng giới hạn những gì phần bổ trợ truy cập được, nhưng không giới hạn nào là hoàn hảo. Chỉ thêm phần bổ trợ có nguồn bạn tin tưởng.
 - Nếu bật quyền truy cập từ điện thoại, dòng lệnh, chương trình aria2 hoặc trợ lý AI, bất kỳ ai có khóa đều xem được lượt tải của bạn và thêm lượt mới. Hãy giữ kín khóa và mã ghép nối, và thu hồi khi không cần nữa.
 - Trợ lý AI có thể hiểu sai ý bạn. Hãy xem nó đã thêm gì trước khi tin vào đó.
+- Nếu bạn cài máy chủ trên NAS hoặc máy tính khác, bạn chịu trách nhiệm vận hành an toàn. Chỉ dùng trong mạng bạn tin tưởng và đừng mở cổng của nó ra internet.
 - Nếu bạn thiết lập, ứng dụng có thể chạy một phím tắt hoặc tắt máy Mac khi tải xong. Hãy lưu công việc khác trước.
 
 ## 9. Kết quả xử lý

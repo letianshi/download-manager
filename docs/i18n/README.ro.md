@@ -62,6 +62,7 @@ A căzut Wi-Fi-ul sau Mac-ul a intrat în repaus? Aplicația continuă singură.
 - **Păstrează doar sunetul sau o scenă.** Salvează M4A sau MP3, decupează fragmente și face subtitrări din vorbire.
 - **Alege fișiere de pe GitHub, Hugging Face sau Google Drive.** Lipește linkul și bifează ce vrei.
 - **Folosește telefonul sau un asistent AI.** Amândoi pot adăuga descărcări.
+- **Lăsați treaba unui NAS.** Instalați acolo micul server. Mac-ul sau telefonul trimite linkurile, iar el descarcă și cu Mac-ul oprit.
 
 <a id="look"></a>
 
@@ -132,6 +133,8 @@ Urmați pașii din Download Manager pentru a conecta Chrome:
 - **Organizare și automatizare:** categorii, nume automate, reguli pe site, extragerea arhivelor, căutarea duplicatelor, abonamente, limite de viteză pe ore, scurtături și copie a setărilor.
 - **Control:** telefon, linie de comandă, asistenți AI (MCP) și scripturi aria2. La început totul este dezactivat.
 - **În plus:** schimb de fișiere cu dispozitive din apropiere (LocalSend), descărcarea galeriilor de imagini, extragerea câtorva fișiere dintr-un ZIP online, traducerea subtitrărilor pe Mac (macOS 15 sau mai nou), împărțirea videoclipurilor pe capitole, crearea de torrente și descărcarea numai prin VPN.
+- Așteaptă începerea transmisiunilor anunțate, unește mai multe fragmente, încadrează un videoclip într-o dimensiune și salvează versuri, descrieri și date pentru biblioteca media.
+- Folosește mai multe rețele deodată, programează cozile pe zile ale săptămânii, limitează descărcările per site și trimite un mesaj la final.
 - **Privat.** Fără cont, fără reclame și fără analiza utilizării. Extensia nu citește cookie-urile.
 
 <a id="limits"></a>
@@ -189,6 +192,7 @@ Ghidurile detaliate sunt în engleză și chineză:
 
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
+- [Server for a NAS](../server.md)
 - [Plug-ins](../plugins.md)
 - [Development](../development.md)
 - [Contributing](../../CONTRIBUTING.md)

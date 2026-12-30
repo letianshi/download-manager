@@ -62,6 +62,7 @@ Wi-Fi koptu veya Mac uykuya mı geçti? Uygulama kendiliğinden devam eder. Dura
 - **Yalnızca sesi veya tek bir sahneyi saklayın.** M4A veya MP3 olarak kaydeder, bölüm keser ve konuşmadan altyazı oluşturur.
 - **GitHub, Hugging Face veya Google Drive’dan dosya seçin.** Bağlantıyı yapıştırıp istediklerinizi işaretleyin.
 - **Telefonunuzu veya bir yapay zekâ asistanını kullanın.** İkisi de indirme ekleyebilir.
+- **İşi bir NAS’a bırakın.** Küçük sunucuyu oraya kurun. Bağlantıları Mac’iniz veya telefonunuz gönderir, Mac kapalıyken de indirme sürer.
 
 <a id="look"></a>
 
@@ -132,6 +133,8 @@ Chrome’u bağlamak için Download Manager’daki adımları izleyin:
 - **Düzen ve otomasyon:** kategoriler, otomatik adlar, site kuralları, arşiv açma, yinelenen dosyaları bulma, abonelikler, saate göre hız sınırı, kestirmeler ve ayar yedeği.
 - **Denetim:** telefon, komut satırı, yapay zekâ asistanları (MCP) ve aria2 betikleri. Başlangıçta hepsi kapalıdır.
 - **Ayrıca:** yakındaki aygıtlarla dosya alışverişi (LocalSend), resim galerilerini indirme, çevrimiçi bir ZIP’ten tek tek dosya alma, altyazıları Mac’te çevirme (macOS 15 veya sonrası), videoları bölümlere ayırma, torrent oluşturma ve yalnızca VPN üzerinden indirme.
+- Duyurulan canlı yayınların başlamasını bekler, birkaç parçayı birleştirir, videoyu belirli boyuta sığdırır, şarkı sözlerini, açıklamaları ve medya kitaplığı bilgilerini kaydeder.
+- Birden çok ağı birlikte kullanır, kuyrukları haftanın gününe göre çalıştırır, site başına indirmeyi sınırlar ve bitince mesaj gönderir.
 - **Gizliliğe saygılı.** Hesap, reklam ve kullanım analizi yoktur. Uzantı çerezleri okumaz.
 
 <a id="limits"></a>
@@ -189,6 +192,7 @@ Ayrıntılı kılavuzlar İngilizce ve Çincedir:
 
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
+- [Server for a NAS](../server.md)
 - [Plug-ins](../plugins.md)
 - [Development](../development.md)
 - [Contributing](../../CONTRIBUTING.md)

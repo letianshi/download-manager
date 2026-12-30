@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Data de entrada em vigor: 2027-01-01
+Data de entrada em vigor: 2027-01-02
 
 ## Em resumo
 
@@ -36,7 +36,9 @@ Esta política se aplica ao Download Manager (“o app”) e à sua extensão pa
 - Estatísticas: quanto foi concluído por dia em cada site, por até 400 dias. Você pode limpá-las na página delas.
 - A fala usada para legendas. Ela é reconhecida no seu Mac e nunca é enviada. O macOS pode baixar um modelo de fala da Apple.
 - As legendas são traduzidas pelo macOS no seu Mac, e o app não envia nada. O macOS pode baixar idiomas da Apple.
+- Se você permitir que o Spotlight encontre seus downloads, o app entrega ao macOS os nomes, locais, sites e notas para a busca neste Mac. Ao desativar, o app os remove.
 - Cópias dos ajustes, salvas apenas onde você escolher. Elas listam suas assinaturas, regras de sites e pastas, então trate-as como privadas.
+- Comentários e descrições que você salva contêm o que outras pessoas escreveram, muitas vezes com seus nomes. Respeite a privacidade delas ao repassar esses arquivos.
 - O arquivo para mover downloads para outro Mac contém os links e as partes já baixadas. Entregue-o apenas a pessoas de confiança.
 - A área de transferência só é lida se você ativar “Observar a área de transferência em busca de links”.
 - Se você escolher um atalho para rodar após cada download, ele recebe o arquivo concluído.
@@ -77,6 +79,7 @@ A extensão não funciona em janelas anônimas, a menos que você permita isso n
 - O app se conecta diretamente ao site que hospeda o arquivo ou vídeo e aos servidores de conteúdo dele. Eles podem ver seu endereço IP e, às vezes, o endereço da página de origem, como quando você usa um navegador. Eles podem estar em outros países, e valem as políticas de privacidade deles.
 - Eles também veem detalhes técnicos como a hora, o arquivo solicitado, o número de conexões e um texto curto que identifica o app ou um navegador. Se você tiver feito login, eles podem associar o download à sua conta.
 - Se você informar vários endereços para um arquivo, ou se um plug-in ou uma lista indicar outros servidores, o app também se conecta a eles.
+- Se você deixar o app usar várias redes para um arquivo, o site vê o endereço IP de cada uma delas.
 - Se você configurar um proxy, os downloads de arquivos comuns passam por ele. Vídeos, o capturador de sites, listas de arquivos, assinaturas, plug-ins, SFTP e BitTorrent não o usam.
 - Alguns endereços começam com http e não com https. Os dados enviados a eles não são criptografados, e quem opera a sua rede pode vê-los.
 
@@ -92,6 +95,9 @@ A extensão não funciona em janelas anônimas, a menos que você permita isso n
 - Ao escolher arquivos de um link, a lista de arquivos é pedida ao GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain ou ao servidor que você informou.
 - Ao remover trechos de patrocínio, os quatro primeiros caracteres de uma impressão digital (SHA-256) do ID do vídeo do YouTube são enviados a sponsor.ajay.app. O app identifica o seu vídeo no seu Mac.
 - As assinaturas consultam cada endereço que você assinou uma vez por hora enquanto o app está aberto.
+- A busca de letras envia para lrclib.net o título e, se conhecido, o artista. Descrições, comentários e comentários flutuantes vêm do site do vídeo.
+- Enquanto espera uma transmissão ao vivo, o app pergunta ao site cerca de uma vez por minuto se ela começou.
+- Se você informar um endereço para mensagens, o app envia para lá o nome do arquivo, o tamanho, o nome do site e o resultado sempre que um download termina ou falha. O serviço escolhido pode guardar esses dados.
 - Se você ativar a lista pública de trackers, ela é baixada do GitHub uma vez por dia. Torrents privados não a usam.
 - Se você ativar a verificação de versão, o app pergunta ao GitHub o número da versão mais recente uma vez por dia.
 - Quando você atualiza o app, ele é baixado do GitHub. O motor de vídeo é baixado do PyPI quando você clica, ou uma vez por dia se ativar essa opção.
@@ -106,6 +112,7 @@ A extensão não funciona em janelas anônimas, a menos que você permita isso n
 - O navegador do celular guarda a própria chave para que você não precise ler o código de novo. Para removê-la, apague os dados dessa página no navegador. Use este recurso somente em redes confiáveis.
 - Enquanto a janela de dispositivos próximos está aberta, ou se você permitir receber arquivos depois de fechá-la, seu Mac informa o próprio nome e endereço à rede local. Outras pessoas nessa rede podem vê-los. Os arquivos vão direto de um dispositivo para o outro, sem passar por um servidor na internet.
 - As transferências entre dois apps são criptografadas, a menos que o outro dispositivo tenha desativado isso. A página para navegadores não é criptografada, por isso use-a apenas em redes de confiança.
+- Se você conectar um NAS, os links que enviar e a lista de downloads ficam guardados nele, e o próprio NAS se conecta aos sites. A chave fica na pasta FluxLocal até você desconectar o NAS. As solicitações são assinadas, mas não criptografadas. O servidor não envia nada ao autor.
 - Um assistente de IA que você conectar pode ver sua lista de downloads. A política de privacidade do provedor dele vale para o que ele fizer com ela.
 
 ## 9. O que o app não faz

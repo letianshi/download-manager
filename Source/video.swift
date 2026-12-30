@@ -4,11 +4,6 @@ import AppKit
 
 let ffmpegTool=Bundle.main.executableURL!.deletingLastPathComponent().appendingPathComponent("ffmpeg")
 extension Model{
- func cut(_ x:Item){
-  guard let r=askRange("截取片段…","时间写成 1:30 这样，留空表示从头或到尾。原视频会保留，起点会对齐到前面最近的关键画面。") else{return}
-  guard r.0>0 || r.1 != nil else{tell("无法截取，请检查时间");return}
-  process(x){[try FileTools.keep($0,[r],ffmpegTool)]}
- }
  func askRange(_ title:String,_ detail:String)->(Double,Double?)?{
   let a=NSAlert(),box=NSStackView(),from=NSTextField(),to=NSTextField()
   a.messageText=tr(title);a.informativeText=tr(detail)
@@ -52,6 +47,7 @@ struct VideoFields:View{
    HStack{Text("只下载片段");TextField("开始时间",text:$m.video.from).frame(width:90);Text(verbatim:"–");TextField("停止时间",text:$m.video.to).frame(width:90);Spacer()
     Text("音轨语言");TextField("en",text:$m.video.lang).frame(width:60)}
    Toggle("写入封面和章节",isOn:$m.video.cover)
+   if m.incoming==nil{Toggle("没开播就等着，开播后自动录制",isOn:Binding(get:{m.video.wait==true},set:{m.video.wait=$0 ? true:nil}))}
   }
  }
 }
@@ -76,9 +72,11 @@ extension Worker{
   lock.lock();wrapping=true;let p=processes.last;lock.unlock()
   if let p,p.isRunning{p.interrupt()}
  }
- func record(_ item:Item,_ url:URL,_ report:@escaping(Int64,Int64,Int)->Void)throws->URL{
+ func recorded(_ d:URL)->[URL]{((try? fm.contentsOfDirectory(at:d,includingPropertiesForKeys:nil)) ?? []).filter{$0.lastPathComponent.hasPrefix("live-") && size($0)>0}.sorted{$0.lastPathComponent<$1.lastPathComponent}}
+ func record(_ item:Item,_ from:URL?,_ report:@escaping(Int64,Int64,Int)->Void)throws->URL{
   let d=item.dir
-  func parts()->[URL]{((try? fm.contentsOfDirectory(at:d,includingPropertiesForKeys:nil)) ?? []).filter{$0.lastPathComponent.hasPrefix("live-") && size($0)>0}.sorted{$0.lastPathComponent<$1.lastPathComponent}}
+  func parts()->[URL]{recorded(d)}
+  guard let url=from else{return try assemble(item,parts()[0].pathExtension != "ts",report)}
   let old=parts(),out=d.appendingPathComponent(String(format:"live-%04d.ts",old.count)),base=old.map(size).reduce(0,+),dash=url.pathExtension.lowercased()=="mpd",feed=Pipe()
   var args=["-nostdin","-v","error","-y","-protocol_whitelist","http,https,tls,tcp,crypto","-rw_timeout","30000000"]
   if let r=item.referer{args+=["-referer",r]}
@@ -98,7 +96,10 @@ extension Worker{
   try check()
   lock.lock();let ended=wrapping || p.terminationStatus==0;lock.unlock()
   guard ended else{throw Failure("传输中断，已保留分段，请重试")}
-  let all=parts();guard !all.isEmpty else{throw Failure("视频合并失败，请检查链接、访问权限或媒体格式")}
+  return try assemble(item,dash,report)
+ }
+ private func assemble(_ item:Item,_ dash:Bool,_ report:@escaping(Int64,Int64,Int)->Void)throws->URL{
+  let d=item.dir,all=recorded(d);guard !all.isEmpty else{throw Failure("视频合并失败，请检查链接、访问权限或媒体格式")}
   let list=d.appendingPathComponent("live.txt"),made=d.appendingPathComponent("media.mp4")
   try all.map{"file '"+$0.lastPathComponent+"'\n"}.joined().write(to:list,atomically:true,encoding:.utf8)
   report(all.map(size).reduce(0,+),0,0)

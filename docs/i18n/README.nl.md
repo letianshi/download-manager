@@ -62,6 +62,7 @@ Wifi weggevallen of de Mac in sluimerstand? De app gaat vanzelf verder. Je kunt 
 - **Bewaar alleen het geluid of één scène.** Bewaart M4A of MP3, knipt fragmenten en maakt ondertitels van spraak.
 - **Kies bestanden van GitHub, Hugging Face of Google Drive.** Plak de link en vink aan wat je wilt.
 - **Gebruik je telefoon of een AI-assistent.** Beide kunnen downloads toevoegen.
+- **Overlaten aan een NAS.** Installeer daar de kleine server. Je Mac of telefoon stuurt de links en hij gaat door, ook als de Mac uit is.
 
 <a id="look"></a>
 
@@ -132,6 +133,8 @@ Volg de stappen in Download Manager om Chrome te verbinden:
 - **Ordenen en automatiseren:** categorieën, automatische namen, siteregels, uitpakken, dubbele bestanden zoeken, abonnementen, snelheidslimieten per tijdstip, opdrachten en reservekopie van instellingen.
 - **Bediening:** telefoon, opdrachtregel, AI-assistenten (MCP) en aria2-scripts. Alles staat standaard uit.
 - **En verder:** bestanden uitwisselen met apparaten in de buurt (LocalSend), afbeeldingsgalerijen downloaden, losse bestanden uit een online ZIP halen, ondertitels op je Mac vertalen (macOS 15 of nieuwer), video’s per hoofdstuk splitsen, torrents maken en alleen via een VPN downloaden.
+- Wacht op aangekondigde livestreams, voegt meerdere fragmenten samen, past een video aan een grootte aan en bewaart songteksten, beschrijvingen en info voor je mediabibliotheek.
+- Gebruikt meerdere netwerken tegelijk, plant wachtrijen per weekdag, beperkt downloads per site en stuurt een bericht als het klaar is.
 - **Privé.** Geen account, geen advertenties en geen gebruiksanalyse. De extensie leest geen cookies.
 
 <a id="limits"></a>
@@ -189,6 +192,7 @@ De uitgebreide handleidingen zijn in het Engels en Chinees:
 
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
+- [Server for a NAS](../server.md)
 - [Plug-ins](../plugins.md)
 - [Development](../development.md)
 - [Contributing](../../CONTRIBUTING.md)

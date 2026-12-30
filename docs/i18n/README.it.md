@@ -62,6 +62,7 @@ Avvialo, fai clic sul pulsante nel lettore e scegli la qualità.
 - **Tieni solo l’audio o una scena.** Salva in M4A o MP3, ritaglia clip e crea sottotitoli dal parlato.
 - **Scegli file da GitHub, Hugging Face o Google Drive.** Incolla il link e spunta quelli che vuoi.
 - **Usa il telefono o un assistente IA.** Entrambi possono aggiungere download.
+- **Affidarlo a un NAS.** Installa lì il piccolo server. Il Mac o il telefono invia i link, e lui continua a scaricare anche a Mac spento.
 
 <a id="look"></a>
 
@@ -132,6 +133,8 @@ Segui i passaggi in Download Manager per collegare Chrome:
 - **Organizzazione e automazione:** categorie, nomi automatici, regole per sito, estrazione di archivi, ricerca di duplicati, abbonamenti, limiti di velocità a orario, comandi rapidi e copia delle impostazioni.
 - **Controllo:** telefono, riga di comando, assistenti IA (MCP) e script aria2. All’inizio è tutto disattivato.
 - **E inoltre:** scambiare file con dispositivi vicini (LocalSend), scaricare gallerie di immagini, prendere singoli file da uno ZIP online, tradurre sottotitoli sul Mac (macOS 15 o successivo), dividere video per capitoli, creare torrent e scaricare solo tramite una VPN.
+- Aspetta l’inizio delle dirette annunciate, unisce più clip, adatta un video a una dimensione e salva testi, descrizioni e dati per la libreria multimediale.
+- Usa più reti insieme, pianifica le code per giorno della settimana, limita i download per sito e invia un messaggio al termine.
 - **Riservato.** Nessun account, nessuna pubblicità, nessuna analisi d’uso. L’estensione non legge i cookie.
 
 <a id="limits"></a>
@@ -189,6 +192,7 @@ Le guide dettagliate sono in inglese e cinese:
 
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
+- [Server for a NAS](../server.md)
 - [Plug-ins](../plugins.md)
 - [Development](../development.md)
 - [Contributing](../../CONTRIBUTING.md)

@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Data wejścia w życie: 2027-01-01
+Data wejścia w życie: 2027-01-02
 
 ## W skrócie
 
@@ -36,7 +36,9 @@ Ta polityka dotyczy programu Download Manager („aplikacja”) i jego rozszerze
 - Statystyki: ile ukończono każdego dnia z każdej witryny, przez maksymalnie 400 dni. Możesz je wyczyścić na ich stronie.
 - Mowa do napisów. Jest rozpoznawana na twoim Macu i nigdy nie jest wysyłana. macOS może pobrać model mowy od Apple.
 - Napisy tłumaczy macOS na twoim Macu, a aplikacja niczego nie wysyła. macOS może pobierać języki od Apple.
+- Jeśli pozwolisz Spotlight znajdować pobrane pliki, aplikacja przekaże macOS ich nazwy, położenie, witryny i notatki do wyszukiwania na tym Macu. Po wyłączeniu tej opcji aplikacja je usunie.
 - Kopie zapasowe ustawień, zapisywane tylko tam, gdzie wybierzesz. Zawierają subskrypcje, reguły witryn i foldery, więc traktuj je jako prywatne.
+- Zapisywane komentarze i opisy zawierają teksty innych osób, często z ich nazwami. Szanuj ich prywatność, gdy przekazujesz te pliki dalej.
 - Plik do przenoszenia pobrań na innego Maca zawiera linki i pobrane już części. Przekazuj go tylko zaufanym osobom.
 - Schowek jest odczytywany tylko po włączeniu „Obserwuj schowek w poszukiwaniu odnośników”.
 - Jeśli wybierzesz skrót uruchamiany po każdym pobraniu, otrzyma on ukończony plik.
@@ -77,6 +79,7 @@ Rozszerzenie nie działa w oknach prywatnych, chyba że pozwolisz na to w ustawi
 - Aplikacja łączy się bezpośrednio z witryną, na której znajduje się plik lub film, oraz z jej serwerami treści. Mogą one widzieć twój adres IP, a czasem adres strony źródłowej, tak jak przy korzystaniu z przeglądarki. Mogą znajdować się w innych krajach i obowiązują ich własne zasady prywatności.
 - Widzą też szczegóły techniczne, takie jak godzina, żądany plik, liczba połączeń i krótki tekst z nazwą aplikacji lub przeglądarki. Jeśli korzystasz z konta, mogą powiązać z nim pobieranie.
 - Jeśli podasz kilka adresów jednego pliku albo wtyczka lub lista wskaże inne serwery, aplikacja połączy się także z nimi.
+- Jeśli pozwolisz aplikacji używać kilku sieci do jednego pliku, witryna zobaczy adres IP każdej z nich.
 - Jeśli ustawisz proxy, zwykłe pobieranie plików będzie przez nie przechodzić. Filmy, pobieranie witryn, listy plików, subskrypcje, wtyczki, SFTP i BitTorrent go nie używają.
 - Niektóre adresy zaczynają się od http zamiast https. Wysyłane tam dane nie są szyfrowane, więc operator twojej sieci może je zobaczyć.
 
@@ -92,6 +95,9 @@ Rozszerzenie nie działa w oknach prywatnych, chyba że pozwolisz na to w ustawi
 - Przy wybieraniu plików z linku lista plików jest pobierana z GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain lub z podanego przez ciebie serwera.
 - Przy usuwaniu fragmentów sponsorowanych pierwsze cztery znaki odcisku (SHA-256) identyfikatora filmu z YouTube są wysyłane do sponsor.ajay.app. Aplikacja odnajduje twój film na twoim Macu.
 - Subskrypcje sprawdzają każdy subskrybowany adres raz na godzinę, gdy aplikacja jest otwarta.
+- Wyszukiwanie tekstu utworu wysyła do lrclib.net tytuł i wykonawcę, jeśli jest znany. Opisy, komentarze i pływające komentarze pochodzą z witryny filmu.
+- Gdy aplikacja czeka na transmisję, mniej więcej raz na minutę pyta witrynę, czy już się zaczęła.
+- Jeśli podasz adres do wiadomości, aplikacja wyśle tam nazwę pliku, rozmiar, nazwę witryny i wynik za każdym razem, gdy pobieranie się zakończy lub nie powiedzie. Wybrana usługa może to przechowywać.
 - Jeśli włączysz publiczną listę trackerów, jest ona pobierana z GitHub raz dziennie. Prywatne torrenty jej nie używają.
 - Jeśli włączysz sprawdzanie wersji, aplikacja raz dziennie pyta GitHub o numer najnowszej wersji.
 - Podczas aktualizacji aplikacja jest pobierana z GitHub. Silnik wideo jest pobierany z PyPI po kliknięciu albo raz dziennie, jeśli to włączysz.
@@ -106,6 +112,7 @@ Rozszerzenie nie działa w oknach prywatnych, chyba że pozwolisz na to w ustawi
 - Przeglądarka telefonu zapisuje swój klucz, aby nie trzeba było ponownie skanować kodu. Aby go usunąć, wyczyść w przeglądarce dane tej strony. Używaj tej funkcji tylko w sieciach, którym ufasz.
 - Gdy okno urządzeń w pobliżu jest otwarte albo gdy zezwolisz na odbieranie po jego zamknięciu, Mac podaje w sieci lokalnej swoją nazwę i adres. Inne osoby w tej sieci mogą je zobaczyć. Pliki trafiają bezpośrednio z urządzenia na urządzenie, bez serwera w internecie.
 - Transfery między dwiema aplikacjami są szyfrowane, chyba że drugie urządzenie to wyłączyło. Strona dla przeglądarek nie jest szyfrowana, więc używaj jej tylko w zaufanych sieciach.
+- Jeśli połączysz NAS, wysłane do niego linki i lista pobrań są przechowywane na nim, a NAS sam łączy się z witrynami. Klucz pozostaje w folderze FluxLocal, dopóki nie odłączysz NAS. Żądania są podpisane, ale nie szyfrowane. Serwer nic nie wysyła autorowi.
 - Podłączony asystent AI widzi twoją listę pobierania. Do tego, co z nią zrobi, stosuje się polityka prywatności jego dostawcy.
 
 ## 9. Czego aplikacja nie robi

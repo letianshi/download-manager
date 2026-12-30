@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Date d’entrée en vigueur : 2027-01-01
+Date d’entrée en vigueur : 2027-01-02
 
 ## En bref
 
@@ -92,6 +92,7 @@ Les mêmes règles valent lorsque vous échangez des fichiers avec des appareils
 - L'auteur ne vérifie pas les modules créés par d'autres. L'app limite ce à quoi un module peut accéder, mais aucune limite n'est parfaite. N'ajoutez que des modules dont l'origine vous inspire confiance.
 - Si vous activez l'accès depuis un téléphone, la ligne de commande, des programmes aria2 ou un assistant IA, toute personne qui possède la clé peut voir vos téléchargements et en ajouter. Gardez pour vous les clés et les codes d'association, et révoquez-les quand vous n'en avez plus besoin.
 - Un assistant IA peut mal vous comprendre. Vérifiez ce qu'il a ajouté avant de vous y fier.
+- Si vous installez le serveur sur un NAS ou un autre ordinateur, vous êtes responsable de son utilisation en toute sécurité. Utilisez-le uniquement sur un réseau de confiance et n’ouvrez pas son port à Internet.
 - L'app peut lancer un raccourci ou éteindre le Mac à la fin des téléchargements, si vous l'avez réglé ainsi. Enregistrez d'abord vos autres travaux.
 
 ## 9. Résultats des traitements

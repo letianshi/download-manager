@@ -62,6 +62,7 @@ O Wi-Fi caiu ou o Mac entrou em repouso? O app continua sozinho. Você também p
 - **Fique só com o som ou com uma cena.** Salva M4A ou MP3, corta trechos e cria legendas a partir da fala.
 - **Escolha arquivos do GitHub, Hugging Face ou Google Drive.** Cole o link e marque os que quiser.
 - **Use o celular ou um assistente de IA.** Os dois podem adicionar downloads.
+- **Deixar com um NAS.** Instale nele o pequeno servidor. Seu Mac ou telefone envia os links, e ele continua baixando com o Mac desligado.
 
 <a id="look"></a>
 
@@ -132,6 +133,8 @@ Siga as etapas no Download Manager para conectar o Chrome:
 - **Organização e automação:** categorias, nomes automáticos, regras por site, extração de arquivos, busca de duplicados, assinaturas, limites de velocidade por horário, atalhos e backup dos ajustes.
 - **Controle:** celular, linha de comando, assistentes de IA (MCP) e scripts do aria2. Tudo começa desativado.
 - **E mais:** trocar arquivos com dispositivos próximos (LocalSend), baixar galerias de imagens, tirar só alguns arquivos de um ZIP online, traduzir legendas no Mac (macOS 15 ou posterior), dividir vídeos por capítulos, criar torrents e baixar somente por uma VPN.
+- Espera o início de transmissões anunciadas, junta vários trechos, ajusta um vídeo a um tamanho e salva letras, descrições e dados para a biblioteca de mídia.
+- Usa várias redes ao mesmo tempo, agenda filas por dia da semana, limita downloads por site e envia uma mensagem ao concluir.
 - **Privado.** Sem conta, sem anúncios e sem análise de uso. A extensão não lê cookies.
 
 <a id="limits"></a>
@@ -189,6 +192,7 @@ Os guias detalhados estão em inglês e chinês:
 
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
+- [Server for a NAS](../server.md)
 - [Plug-ins](../plugins.md)
 - [Development](../development.md)
 - [Contributing](../../CONTRIBUTING.md)

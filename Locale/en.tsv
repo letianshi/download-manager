@@ -796,3 +796,73 @@ AV1（文件最小）	AV1 (smallest files)
 没有这种编码时，会选用网站提供的其他编码	If the site doesn’t offer this codec, another one is used
 用来和同一网络里的设备互传文件，以及从这些设备下载。	Lets you send files to and receive files from devices on your network, and download from them.
 更新	Updates
+这个视频没有弹幕	This video has no bullet comments
+这个文件已经比这个大小还小	The file is already smaller than that
+视频太长，压不到这么小	The video is too long to fit in that size
+这种格式不能放封面	This format can’t hold a cover
+没有取到视频说明	Couldn’t get the video’s details
+已经有同名的 NFO 文件	An NFO file with this name already exists
+没有取到评论	No comments found
+没有找到歌词	No lyrics found
+同时下载的文件数	Simultaneous downloads
+在这个时段限速	Limit speed during these hours
+影音库信息（NFO 和封面）	Media library info (NFO and poster)
+简介	Description
+简介和评论	Description and comments
+弹幕（B 站）	Bullet comments (Bilibili)
+歌词（向 LRCLIB 查询）	Lyrics (looked up on LRCLIB)
+一起保存	Also save
+统一音量	Even out volume
+编辑歌曲信息…	Edit song info…
+编辑歌曲信息	Edit song info
+歌名	Title
+歌手	Artist
+专辑	Album
+封面	Cover
+不改动	Keep current
+保存	Save
+完成后	When done
+下载完成后一起保存	Also save with finished downloads
+查歌词时，会把歌名、歌手发给 lrclib.net。	Looking up lyrics sends the song title and artist to lrclib.net.
+让聚焦搜索能找到下载过的文件	Show downloaded files in Spotlight
+完成后发消息到	Send a message when done to
+试一下	Test
+这是一条测试消息	This is a test message
+已发出	Sent
+没有发出，请检查网址	Not sent. Check the address.
+支持 Discord、Slack、Telegram、ntfy、Bark 和能接收 JSON 的服务。只发送文件名、大小、网站和结果。	Works with Discord, Slack, Telegram, ntfy, Bark and services that accept JSON. Only the file name, size, site and result are sent.
+等待开播	Waiting for the stream to start
+网站要求登录或验证，暂时看不到	The site asks for a sign-in or check, so its status is unknown
+预约直播…	Record a future live stream…
+粘贴直播间或直播预告的网址。还没开播就一直等着，开播后自动录制。Mac 要保持唤醒，也不要退出 Download Manager。	Paste the address of a channel or an upcoming stream. Recording starts by itself when it goes live. Keep your Mac awake and Download Manager open.
+直播	Live
+合成一个文件	Join into one file
+一行一段，例如 1:30-2:45。左边留空表示从头，右边留空表示到尾。原视频会保留，起点会对齐到前面最近的关键画面。	One part per line, like 1:30-2:45. Leave the left side empty to start at the beginning, or the right side to go to the end. The original is kept, and each part starts at the nearest earlier key frame.
+压到指定大小	Fit to a size
+填最大多少 MB。画质会随大小降低，原视频会保留。	Enter the largest size in MB. Smaller sizes lower the quality. The original is kept.
+请填 1 以上的数字	Enter a number of 1 or more
+其他…	Other…
+没开播就等着，开播后自动录制	If not live yet, wait and record when it starts
+用 NAS 下载…	Download on a NAS…
+交给 NAS 下载	Send to NAS
+已交给 NAS	Sent to NAS
+网址不对，请粘贴服务端显示的完整网址	Wrong address. Paste the full address shown by the server.
+密钥不对，或两台设备的时间相差太多	Wrong key, or the clocks of the two devices differ too much
+连不上 NAS，请检查网址和网络	Can’t reach the NAS. Check the address and your network.
+有的网址没有添加成功	Some addresses weren’t added
+让 NAS 或一直开着的电脑替你下载，Mac 关机也不影响。先在那台设备上装好服务端，再把它显示的完整网址粘贴到这里。	Let a NAS or an always-on computer download for you, even while your Mac is off. Set up the server there first, then paste the full address it shows here.
+怎么安装服务端…	How to set up the server…
+可用空间	Free space
+从列表移除	Remove from list
+断开这台 NAS	Disconnect this NAS
+同时使用多个网络下载一个文件	Use several networks for one file
+现在连着：	Connected now:
+比如 Wi-Fi 和网线，或 Wi-Fi 和用数据线连着的手机。会用手机流量。使用 VPN 或代理时不生效。	For example Wi-Fi and Ethernet, or Wi-Fi and a phone connected by cable. This uses mobile data. It has no effect with a VPN or proxy.
+每个网站同时下载的文件数	Simultaneous downloads per site
+不限	No limit
+按星期自动开始和停止这个队列	Start and stop this queue by day of the week
+需要登录或无权访问	Sign-in needed or no access
+文件不存在	File not found
+磁盘空间不足	Not enough disk space
+无法下载这个网址	This address can’t be downloaded
+服务器缺少 FFmpeg 或 yt-dlp	The server is missing FFmpeg or yt-dlp

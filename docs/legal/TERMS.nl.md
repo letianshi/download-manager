@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Geldig vanaf: 2027-01-01
+Geldig vanaf: 2027-01-02
 
 ## In het kort
 
@@ -92,6 +92,7 @@ Dezelfde regels gelden als je bestanden uitwisselt met apparaten in de buurt. St
 - De auteur controleert geen plug-ins die door anderen zijn gemaakt. De app beperkt waar een plug-in bij kan, maar geen enkele beperking is perfect. Voeg alleen plug-ins toe waarvan je de herkomst vertrouwt.
 - Als je toegang via een telefoon, de opdrachtregel, aria2-programma's of een AI-assistent inschakelt, kan iedereen met de sleutel je downloads zien en nieuwe toevoegen. Houd sleutels en koppelcodes voor jezelf en trek ze in als je ze niet meer nodig hebt.
 - Een AI-assistent kan je verkeerd begrijpen. Controleer wat hij heeft toegevoegd voordat je erop vertrouwt.
+- Als je de server op een NAS of een andere computer installeert, ben je zelf verantwoordelijk voor veilig gebruik. Gebruik hem alleen op een netwerk dat je vertrouwt en open de poort niet naar het internet.
 - De app kan een opdracht uitvoeren of de Mac uitzetten als downloads klaar zijn, als je dat instelt. Bewaar eerst je andere werk.
 
 ## 9. Resultaten van bewerkingen

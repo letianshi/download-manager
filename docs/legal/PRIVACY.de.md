@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Gültig ab: 2027-01-01
+Gültig ab: 2027-01-02
 
 ## Kurz gesagt
 
@@ -36,7 +36,9 @@ Diese Erklärung gilt für Download Manager („die App“) und die zugehörige 
 - Statistik: wie viel pro Tag von jeder Website fertig wurde, bis zu 400 Tage lang. Sie können sie auf ihrer Seite löschen.
 - Sprache für Untertitel. Sie wird auf Ihrem Mac erkannt und nie hochgeladen. macOS lädt eventuell ein Sprachmodell von Apple.
 - Untertitel werden von macOS auf Ihrem Mac übersetzt, und die App lädt nichts hoch. macOS kann Sprachen von Apple laden.
+- Wenn Spotlight Ihre Downloads finden darf, übergibt die App macOS deren Namen, Speicherorte, Websites und Notizen für die Suche auf diesem Mac. Schalten Sie dies aus, entfernt die App sie wieder.
 - Sicherungen der Einstellungen, die nur dort gespeichert werden, wo Sie es wollen. Sie enthalten Ihre Abos, Website-Regeln und Ordner. Behandeln Sie sie also vertraulich.
+- Gesicherte Kommentare und Beschreibungen enthalten Texte anderer Personen, oft mit deren Namen. Achten Sie deren Privatsphäre, wenn Sie diese Dateien weitergeben.
 - Die Datei zum Umziehen von Downloads auf einen anderen Mac enthält die Links und die schon geladenen Teile. Geben Sie sie nur Personen, denen Sie vertrauen.
 - Die Zwischenablage wird nur gelesen, wenn Sie „Zwischenablage auf Download-Links überwachen“ einschalten.
 - Wenn Sie einen Kurzbefehl wählen, der nach jedem Download läuft, erhält er die fertige Datei.
@@ -77,6 +79,7 @@ In privaten Fenstern arbeitet die Erweiterung nicht, es sei denn, Sie erlauben e
 - Die App verbindet sich direkt mit der Website, auf der die Datei oder das Video liegt, und mit deren Inhaltsservern. Diese können Ihre IP-Adresse und manchmal die Adresse der Quellseite sehen, wie bei der Nutzung eines Browsers. Sie können sich in anderen Ländern befinden, und es gelten ihre eigenen Datenschutzerklärungen.
 - Sie sehen auch technische Angaben wie die Uhrzeit, die angeforderte Datei, die Zahl der Verbindungen und einen kurzen Text, der die App oder einen Browser nennt. Wenn Sie angemeldet sind, können sie den Download Ihrem Konto zuordnen.
 - Wenn Sie für eine Datei mehrere Adressen eingeben oder ein Plug-in oder eine Liste andere Server nennt, verbindet sich die App auch mit diesen.
+- Wenn die App mehrere Netzwerke für eine Datei verwenden darf, sieht die Website die IP-Adresse jedes dieser Netzwerke.
 - Wenn Sie einen Proxy einstellen, laufen normale Datei-Downloads darüber. Videos, der Grabber, Dateilisten, Abos, Plug-ins, SFTP und BitTorrent nutzen ihn nicht.
 - Manche Adressen beginnen mit http statt mit https. Daten dorthin sind nicht verschlüsselt, der Betreiber Ihres Netzwerks kann sie also sehen.
 
@@ -92,6 +95,9 @@ In privaten Fenstern arbeitet die Erweiterung nicht, es sei denn, Sie erlauben e
 - Wenn Sie Dateien aus einem Link auswählen, wird die Dateiliste bei GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain oder dem von Ihnen angegebenen Server abgefragt.
 - Beim Entfernen von Sponsorenabschnitten werden die ersten vier Zeichen eines Fingerabdrucks (SHA-256) der YouTube-Video-ID an sponsor.ajay.app gesendet. Die App sucht Ihr Video auf Ihrem Mac heraus.
 - Abos fragen jede abonnierte Adresse einmal pro Stunde ab, solange die App geöffnet ist.
+- Bei der Suche nach Liedtexten werden der Titel und, falls bekannt, der Interpret an lrclib.net gesendet. Beschreibungen, Kommentare und Bullet-Kommentare stammen von der Website des Videos.
+- Wartet die App auf einen Livestream, fragt sie die Website etwa einmal pro Minute, ob er begonnen hat.
+- Wenn Sie eine Adresse für Nachrichten eingeben, sendet die App dorthin Dateiname, Größe, Name der Website und Ergebnis, sobald ein Download endet oder fehlschlägt. Der gewählte Dienst kann diese Angaben speichern.
 - Wenn Sie die öffentliche Trackerliste einschalten, wird sie einmal am Tag von GitHub geladen. Private Torrents nutzen sie nicht.
 - Wenn Sie die Versionsprüfung einschalten, fragt die App GitHub einmal am Tag nach der neuesten Versionsnummer.
 - Wenn Sie die App aktualisieren, wird sie von GitHub geladen. Die Video-Engine wird von PyPI geladen, wenn Sie klicken, oder einmal täglich, wenn Sie das einschalten.
@@ -106,6 +112,7 @@ In privaten Fenstern arbeitet die Erweiterung nicht, es sei denn, Sie erlauben e
 - Der Browser des Telefons speichert seinen Schlüssel, damit Sie den Code nicht erneut scannen müssen. Um ihn zu entfernen, löschen Sie im Browser die Daten dieser Seite. Nutzen Sie diese Funktion nur in Netzwerken, denen Sie vertrauen.
 - Solange das Fenster für Geräte in der Nähe geöffnet ist oder wenn Sie den Empfang nach dem Schließen erlauben, teilt Ihr Mac dem lokalen Netzwerk seinen Namen und seine Adresse mit. Andere in diesem Netzwerk können beides sehen. Dateien gehen direkt von Gerät zu Gerät, nicht über einen Server im Internet.
 - Übertragungen zwischen zwei Apps sind verschlüsselt, sofern das andere Gerät dies nicht ausgeschaltet hat. Die Seite für Browser ist nicht verschlüsselt. Verwenden Sie sie nur in Netzwerken, denen Sie vertrauen.
+- Wenn Sie ein NAS verbinden, werden die gesendeten Links und die Downloadliste dort gespeichert, und das NAS verbindet sich selbst mit den Websites. Der Schlüssel bleibt im Ordner FluxLocal, bis Sie das NAS trennen. Anfragen sind signiert, aber nicht verschlüsselt. Der Server sendet nichts an den Autor.
 - Ein KI-Assistent, den Sie verbinden, kann Ihre Download-Liste sehen. Für das, was er damit macht, gilt die Datenschutzerklärung seines Anbieters.
 
 ## 9. Was die App nicht tut

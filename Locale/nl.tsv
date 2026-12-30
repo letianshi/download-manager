@@ -796,3 +796,73 @@ AV1（文件最小）	AV1 (kleinste bestanden)
 没有这种编码时，会选用网站提供的其他编码	Als de site deze codec niet heeft, wordt een andere gebruikt
 用来和同一网络里的设备互传文件，以及从这些设备下载。	Hiermee kun je bestanden uitwisselen met apparaten in je netwerk en ervan downloaden.
 更新	Updates
+这个视频没有弹幕	Deze video heeft geen zwevende reacties
+这个文件已经比这个大小还小	Het bestand is al kleiner
+视频太长，压不到这么小	De video is te lang voor die grootte
+这种格式不能放封面	Dit formaat kan geen hoes bevatten
+没有取到视频说明	De gegevens van de video konden niet worden opgehaald
+已经有同名的 NFO 文件	Er bestaat al een NFO-bestand met deze naam
+没有取到评论	Geen reacties gevonden
+没有找到歌词	Geen songtekst gevonden
+同时下载的文件数	Gelijktijdige downloads
+在这个时段限速	Snelheid beperken tijdens deze uren
+影音库信息（NFO 和封面）	Info voor mediabibliotheek (NFO en poster)
+简介	Beschrijving
+简介和评论	Beschrijving en reacties
+弹幕（B 站）	Zwevende reacties (Bilibili)
+歌词（向 LRCLIB 查询）	Songtekst (opgezocht bij LRCLIB)
+一起保存	Ook bewaren
+统一音量	Volume gelijktrekken
+编辑歌曲信息…	Nummerinfo wijzigen…
+编辑歌曲信息	Nummerinfo wijzigen
+歌名	Titel
+歌手	Artiest
+专辑	Album
+封面	Hoes
+不改动	Niet wijzigen
+保存	Bewaar
+完成后	Na afloop
+下载完成后一起保存	Ook bewaren bij voltooide downloads
+查歌词时，会把歌名、歌手发给 lrclib.net。	Bij het opzoeken van songteksten worden titel en artiest naar lrclib.net gestuurd.
+让聚焦搜索能找到下载过的文件	Gedownloade bestanden tonen in Spotlight
+完成后发消息到	Na afloop bericht sturen naar
+试一下	Testen
+这是一条测试消息	Dit is een testbericht
+已发出	Verstuurd
+没有发出，请检查网址	Niet verzonden. Controleer het adres.
+支持 Discord、Slack、Telegram、ntfy、Bark 和能接收 JSON 的服务。只发送文件名、大小、网站和结果。	Werkt met Discord, Slack, Telegram, ntfy, Bark en diensten die JSON accepteren. Alleen bestandsnaam, grootte, site en resultaat worden verzonden.
+等待开播	Wacht op het begin van de livestream
+网站要求登录或验证，暂时看不到	De site vraagt om inloggen of een controle, dus de status is onbekend
+预约直播…	Toekomstige livestream opnemen…
+粘贴直播间或直播预告的网址。还没开播就一直等着，开播后自动录制。Mac 要保持唤醒，也不要退出 Download Manager。	Plak het adres van een kanaal of een aangekondigde livestream. De opname begint vanzelf zodra die live gaat. Houd je Mac wakker en Download Manager geopend.
+直播	Live
+合成一个文件	Samenvoegen tot één bestand
+一行一段，例如 1:30-2:45。左边留空表示从头，右边留空表示到尾。原视频会保留，起点会对齐到前面最近的关键画面。	Eén deel per regel, zoals 1:30-2:45. Laat links leeg om bij het begin te starten, of rechts om tot het einde te gaan. Het origineel blijft behouden en elk deel begint bij het dichtstbijzijnde eerdere sleutelbeeld.
+压到指定大小	Aanpassen aan een grootte
+填最大多少 MB。画质会随大小降低，原视频会保留。	Voer de maximale grootte in MB in. Kleiner betekent lagere kwaliteit. Het origineel blijft behouden.
+请填 1 以上的数字	Voer een getal van 1 of hoger in
+其他…	Anders…
+没开播就等着，开播后自动录制	Nog niet live? Wachten en opnemen zodra het begint
+用 NAS 下载…	Downloaden op een NAS…
+交给 NAS 下载	Naar NAS sturen
+已交给 NAS	Naar NAS gestuurd
+网址不对，请粘贴服务端显示的完整网址	Verkeerd adres. Plak het volledige adres dat de server toont.
+密钥不对，或两台设备的时间相差太多	Verkeerde sleutel, of de klokken van de twee apparaten lopen te ver uiteen
+连不上 NAS，请检查网址和网络	NAS niet bereikbaar. Controleer het adres en je netwerk.
+有的网址没有添加成功	Sommige adressen zijn niet toegevoegd
+让 NAS 或一直开着的电脑替你下载，Mac 关机也不影响。先在那台设备上装好服务端，再把它显示的完整网址粘贴到这里。	Laat een NAS of een computer die altijd aanstaat voor je downloaden, ook als je Mac uit is. Installeer daar eerst de server en plak hier daarna het volledige adres dat die toont.
+怎么安装服务端…	Zo installeer je de server…
+可用空间	Vrije ruimte
+从列表移除	Uit lijst verwijderen
+断开这台 NAS	Deze NAS loskoppelen
+同时使用多个网络下载一个文件	Meerdere netwerken voor één bestand gebruiken
+现在连着：	Nu verbonden:
+比如 Wi-Fi 和网线，或 Wi-Fi 和用数据线连着的手机。会用手机流量。使用 VPN 或代理时不生效。	Bijvoorbeeld wifi en ethernet, of wifi en een telefoon via een kabel. Dit gebruikt mobiele data. Heeft geen effect met een VPN of proxy.
+每个网站同时下载的文件数	Gelijktijdige downloads per site
+不限	Geen limiet
+按星期自动开始和停止这个队列	Deze wachtrij starten en stoppen per dag van de week
+需要登录或无权访问	Inloggen nodig of geen toegang
+文件不存在	Bestand niet gevonden
+磁盘空间不足	Onvoldoende schijfruimte
+无法下载这个网址	Dit adres kan niet worden gedownload
+服务器缺少 FFmpeg 或 yt-dlp	Op de server ontbreekt FFmpeg of yt-dlp

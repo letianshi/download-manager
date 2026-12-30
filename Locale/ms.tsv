@@ -796,3 +796,73 @@ AV1（文件最小）	AV1 (fail paling kecil)
 没有这种编码时，会选用网站提供的其他编码	Jika laman tiada codec ini, codec lain digunakan
 用来和同一网络里的设备互传文件，以及从这些设备下载。	Membolehkan anda bertukar fail dengan peranti pada rangkaian anda dan memuat turun daripadanya.
 更新	Kemas kini
+这个视频没有弹幕	Video ini tiada komen terapung
+这个文件已经比这个大小还小	Fail sudah lebih kecil daripada itu
+视频太长，压不到这么小	Video terlalu panjang untuk saiz itu
+这种格式不能放封面	Format ini tidak boleh memuatkan kulit
+没有取到视频说明	Butiran video tidak dapat diperoleh
+已经有同名的 NFO 文件	Fail NFO dengan nama ini sudah wujud
+没有取到评论	Tiada komen ditemui
+没有找到歌词	Tiada lirik ditemui
+同时下载的文件数	Muat turun serentak
+在这个时段限速	Hadkan kelajuan pada waktu ini
+影音库信息（NFO 和封面）	Maklumat pustaka media (NFO dan poster)
+简介	Perihalan
+简介和评论	Huraian dan komen
+弹幕（B 站）	Komen terapung (Bilibili)
+歌词（向 LRCLIB 查询）	Lirik (dicari di LRCLIB)
+一起保存	Simpan juga
+统一音量	Seragamkan kelantangan
+编辑歌曲信息…	Edit maklumat lagu…
+编辑歌曲信息	Edit maklumat lagu
+歌名	Tajuk
+歌手	Artis
+专辑	Album
+封面	Kulit
+不改动	Jangan ubah
+保存	Simpan
+完成后	Selepas selesai
+下载完成后一起保存	Simpan juga bersama muat turun yang selesai
+查歌词时，会把歌名、歌手发给 lrclib.net。	Carian lirik menghantar tajuk dan artis ke lrclib.net.
+让聚焦搜索能找到下载过的文件	Tunjukkan fail yang dimuat turun dalam Spotlight
+完成后发消息到	Selepas selesai, hantar mesej ke
+试一下	Uji
+这是一条测试消息	Ini mesej ujian
+已发出	Dihantar
+没有发出，请检查网址	Tidak dihantar. Semak alamat.
+支持 Discord、Slack、Telegram、ntfy、Bark 和能接收 JSON 的服务。只发送文件名、大小、网站和结果。	Berfungsi dengan Discord, Slack, Telegram, ntfy, Bark dan perkhidmatan yang menerima JSON. Hanya nama fail, saiz, laman dan hasil dihantar.
+等待开播	Menunggu siaran bermula
+网站要求登录或验证，暂时看不到	Laman meminta log masuk atau semakan, jadi statusnya tidak diketahui
+预约直播…	Rakam siaran langsung akan datang…
+粘贴直播间或直播预告的网址。还没开播就一直等着，开播后自动录制。Mac 要保持唤醒，也不要退出 Download Manager。	Tampal alamat saluran atau siaran yang akan datang. Rakaman bermula sendiri apabila siaran bermula. Pastikan Mac terjaga dan Download Manager terbuka.
+直播	Langsung
+合成一个文件	Gabungkan menjadi satu fail
+一行一段，例如 1:30-2:45。左边留空表示从头，右边留空表示到尾。原视频会保留，起点会对齐到前面最近的关键画面。	Satu bahagian setiap baris, contohnya 1:30-2:45. Kosongkan sebelah kiri untuk bermula dari awal, atau sebelah kanan untuk hingga ke akhir. Fail asal dikekalkan, dan setiap bahagian bermula pada bingkai utama terdekat sebelumnya.
+压到指定大小	Muatkan pada saiz
+填最大多少 MB。画质会随大小降低，原视频会保留。	Masukkan saiz terbesar dalam MB. Saiz lebih kecil menurunkan kualiti. Fail asal dikekalkan.
+请填 1 以上的数字	Masukkan nombor 1 atau lebih
+其他…	Lain-lain…
+没开播就等着，开播后自动录制	Jika belum bermula, tunggu dan rakam apabila bermula
+用 NAS 下载…	Muat turun di NAS…
+交给 NAS 下载	Hantar ke NAS
+已交给 NAS	Dihantar ke NAS
+网址不对，请粘贴服务端显示的完整网址	Alamat salah. Tampal alamat penuh yang ditunjukkan oleh pelayan.
+密钥不对，或两台设备的时间相差太多	Kunci salah, atau jam kedua-dua peranti terlalu berbeza
+连不上 NAS，请检查网址和网络	NAS tidak dapat dihubungi. Semak alamat dan rangkaian anda.
+有的网址没有添加成功	Sesetengah alamat tidak ditambah
+让 NAS 或一直开着的电脑替你下载，Mac 关机也不影响。先在那台设备上装好服务端，再把它显示的完整网址粘贴到这里。	Biarkan NAS atau komputer yang sentiasa hidup memuat turun untuk anda, walaupun Mac dimatikan. Pasang pelayan di sana dahulu, kemudian tampal alamat penuh yang ditunjukkannya di sini.
+怎么安装服务端…	Cara memasang pelayan…
+可用空间	Ruang kosong
+从列表移除	Alih keluar daripada senarai
+断开这台 NAS	Putuskan sambungan NAS ini
+同时使用多个网络下载一个文件	Gunakan beberapa rangkaian untuk satu fail
+现在连着：	Bersambung sekarang:
+比如 Wi-Fi 和网线，或 Wi-Fi 和用数据线连着的手机。会用手机流量。使用 VPN 或代理时不生效。	Contohnya Wi-Fi dan Ethernet, atau Wi-Fi dan telefon yang disambung dengan kabel. Ini menggunakan data mudah alih. Tiada kesan dengan VPN atau proksi.
+每个网站同时下载的文件数	Muat turun serentak setiap laman
+不限	Tiada had
+按星期自动开始和停止这个队列	Mulakan dan hentikan baris gilir ini mengikut hari
+需要登录或无权访问	Perlu log masuk atau tiada akses
+文件不存在	Fail tidak ditemui
+磁盘空间不足	Ruang cakera tidak mencukupi
+无法下载这个网址	Alamat ini tidak boleh dimuat turun
+服务器缺少 FFmpeg 或 yt-dlp	FFmpeg atau yt-dlp tiada pada pelayan

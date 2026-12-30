@@ -129,7 +129,7 @@ extension Model{
   save();pump()
  }
  func addRemote(_ s:String,_ video:Bool,name:String?=nil,referer:String?=nil,mirrors:[String]=[])->String?{
-  let t=s.trimmingCharacters(in:.whitespacesAndNewlines);guard t.count<16000 else{return nil}
+  guard s.count<16000 else{return nil};let read=Links.read(s),t=read.url,name=name ?? read.name,referer=referer ?? read.referer
   if let g=Magnet(t){addMagnet(g);return items.first{$0.btHash==g.hash}?.id.uuidString}
   guard let u=URL(string:t),["http","https","ftp"].contains(u.scheme?.lowercased() ?? ""),u.host != nil,u.user==nil,u.password==nil else{return nil}
   if let old=items.first(where:{$0.url==u && $0.file==nil}){return old.id.uuidString}

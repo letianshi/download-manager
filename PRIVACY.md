@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Effective⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ date: 2027-01-01
+Effective⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ date: 2027-01-02
 
 ## In short
 
@@ -36,7 +36,9 @@ This policy covers Download Manager (“the app”) and its browser extension.
 - Statistics: how much finished each day from each site, for up to 400 days. You can clear them on their page.
 - Speech for subtitles. It is recognised on your Mac and never uploaded. macOS may download a speech model from Apple.
 - Subtitles are translated by macOS on your Mac, and the app uploads nothing. macOS may download languages from Apple.
+- If you let Spotlight find your downloads, the app gives macOS their names, locations, sites and notes for search on this Mac. When you turn this off, the app removes them again.
 - Settings backups, saved only where you choose. They list your subscriptions, site rules and folders, so treat them as private.
+- Comments and descriptions you save contain what other people wrote, often with their names. Respect their privacy if you pass these files on.
 - The file for moving downloads to another Mac contains the links and the parts downloaded so far. Give it only to people you trust.
 - The clipboard is read only if you turn on “Watch the clipboard for download links”.
 - If you choose a shortcut to run after each download, the finished file is passed to it.
@@ -77,6 +79,7 @@ The extension doesn't work in private windows unless you allow it in the browser
 - The app connects directly to the site that hosts the file or video and to its content servers. They can see your IP address and sometimes the source page address, as they do when you use a browser. They may be in other countries, and their own privacy policies apply.
 - They also see technical details such as the time, the file requested, the number of connections and a short text that names the app or a browser. If you signed in, they can connect the download with your account.
 - If you enter several addresses for one file, or a plug-in or list names other servers, the app contacts those servers too.
+- If you let the app use several networks for one file, the site sees the IP address of each of them.
 - If you set a proxy, ordinary file downloads go through it. Videos, the site grabber, file lists, subscriptions, plug-ins, SFTP and BitTorrent don't use it.
 - Some addresses start with http and not https. Data sent to them isn't encrypted, so your network operator can see it.
 
@@ -92,6 +95,9 @@ The extension doesn't work in private windows unless you allow it in the browser
 - Choosing files from a link asks GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain or the server you entered for the file list.
 - Removing sponsor segments sends the first four characters of a fingerprint (SHA-256) of the YouTube video ID to sponsor.ajay.app. The app picks out your video on your Mac.
 - Subscriptions contact each address you subscribed to once an hour while the app is open.
+- Looking up lyrics sends the song title and, if known, the artist to lrclib.net. Descriptions, comments and bullet comments come from the site of the video.
+- If the app waits for a live stream, it asks the site about once a minute whether the stream has started.
+- If you enter an address for messages, the app sends the file name, size, site name and result there whenever a download finishes or fails. The service you chose may keep them.
 - If you turn on the public tracker list, it is downloaded from GitHub once a day. Private torrents don't use it.
 - If you turn on the version check, the app asks GitHub for the latest version number once a day.
 - When you update the app, it is downloaded from GitHub. The video engine is downloaded from PyPI when you click, or once a day if you turn that on.
@@ -106,6 +112,7 @@ The extension doesn't work in private windows unless you allow it in the browser
 - The phone's browser saves its key so that you don't have to scan the code again. Clear the browser's data for that page to remove it. Use this feature only on networks you trust.
 - While the window for nearby devices is open, or if you let the app receive files after you close it, your Mac tells your local network its name and address. Others on that network can see them. Files go straight from device to device, not through a server on the internet.
 - Transfers between two apps are encrypted unless the other device has turned that off. The page for browsers isn't encrypted, so use it only on networks you trust.
+- If you connect a NAS, the links you send it and the download list are stored there, and the NAS contacts the sites itself. The key stays in the FluxLocal folder until you disconnect the NAS. Requests are signed but not encrypted. The server sends nothing to the author.
 - An AI assistant you connect can see your download list. Its provider's privacy policy applies to what it does with it.
 
 ## 9. What the app doesn't do

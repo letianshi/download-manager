@@ -64,6 +64,9 @@ Wi-Fi dropped, or the Mac went to sleep? Download Manager continues by itself. Y
 | **Keep only the sound, or one scene** | Saves M4A or MP3, cuts clips, and turns speech into subtitles on your Mac |
 | **Pick files from GitHub, Hugging Face or Google Drive** | Paste the link and tick the files you want |
 | **Add a download from your phone** | Open the page your Mac shows on your own network and paste the link |
+| **Leave it to a NAS** | Install the [small server](docs/server.md) there. Your Mac or phone sends the links, and it keeps downloading while the Mac is off |
+| **Record a stream that hasn't started** | Paste its address now. Recording begins when it goes live |
+| **Send a video that's too big** | Fits it into the size you enter, and keeps the original |
 | **Take one file out of a huge ZIP** | Reads the list inside the online ZIP and downloads only what you tick |
 | **Send files between your devices** | Exchanges files with phones and computers on the same Wi‑Fi, also with the LocalSend app |
 | **Watch with subtitles in your language** | Translates subtitles on your Mac and can keep both languages |
@@ -134,12 +137,12 @@ Microsoft Edge, Brave, Vivaldi, Opera, Arc and Chromium can use the same extensi
 
 | Area | What you get |
 | --- | --- |
-| **Downloading** | Splits a file into segments, with up to 32 connections · checks that the file hasn't changed before continuing · several addresses for one file · speed limits you can change while downloading · queues and scheduler · batch and numbered links such as `photo[001-100].jpg` · Metalink · BitTorrent and magnet links · making torrents · MD5 and SHA checksums, including those a site publishes · speed graph · pausing on a phone hotspot · downloading only through a VPN · a check that explains why a site can't be reached |
+| **Downloading** | Splits a file into segments, with up to 32 connections · checks that the file hasn't changed before continuing · several addresses for one file · speed limits you can change while downloading · queues and scheduler · batch and numbered links such as `photo[001-100].jpg` · Metalink · BitTorrent and magnet links · making torrents · MD5 and SHA checksums, including those a site publishes · speed graph · Wi‑Fi, Ethernet and a phone together for one file · a limit for each site · links copied as Thunder, FlashGet, `curl` or `wget` · pausing on a phone hotspot · downloading only through a VPN · a check that explains why a site can't be reached |
 | **Sources** | Choose files from GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV and SFTP · single files from an online ZIP · image galleries · site grabber · all images and videos on a page · [plug-ins](docs/plugins.md) |
-| **Video and audio** | HLS and DASH live recording · H.264 or AV1 · clips · splitting by chapter · subtitles and playlists · M4A, MP3, FLAC and Opus · HEVC compression · GIF · MKV and TS to MP4 without re-encoding · embedded subtitles, covers and chapters · speech to subtitles on your Mac (macOS 26 or later) · subtitle translation on your Mac (macOS 15 or later) |
-| **Organizing** | Categories · naming patterns · site rules for speed, connections, proxy and folder · move and rename from the list · ZIP extraction with saved passwords · duplicate finder · reminder when you already have a file · statistics |
-| **Automation** | Subscriptions to podcasts, RSS, channels and playlists · speed limits by hour · shortcuts after each download · watched folder for torrents · settings backup · moving unfinished downloads to another Mac |
-| **Control** | [Phone, command line, AI assistants (MCP) and aria2 scripts](docs/automation.md) · exchanging files with nearby devices (LocalSend) · Share menu · Services · Shortcuts |
+| **Video and audio** | HLS and DASH live recording, also of streams that start later · H.264 or AV1 · one or several clips, joined if you like · fitting a video into a size limit · splitting by chapter · subtitles and playlists · M4A, MP3, FLAC and Opus · HEVC compression · GIF · MKV and TS to MP4 without re-encoding · embedded subtitles, covers and chapters · speech to subtitles on your Mac (macOS 26 or later) · subtitle translation on your Mac (macOS 15 or later) · Bilibili bullet comments as subtitles · lyrics · even volume |
+| **Organizing** | Categories · naming patterns · site rules for speed, connections, proxy and folder · move and rename from the list · ZIP extraction with saved passwords · duplicate finder · reminder when you already have a file · statistics · song title, artist, album and cover · descriptions, comments and media library info (NFO) · Spotlight search |
+| **Automation** | Subscriptions to podcasts, RSS, channels and playlists · speed limits by hour and weekday · queues that start and stop by weekday · messages to Discord, Slack, Telegram, ntfy and others when a download ends · shortcuts after each download · watched folder for torrents · settings backup · moving unfinished downloads to another Mac |
+| **Control** | [Phone, command line, AI assistants (MCP) and aria2 scripts](docs/automation.md) · [a NAS or always-on computer](docs/server.md) · exchanging files with nearby devices (LocalSend) · Share menu · Services · Shortcuts |
 | **Mac** | Light and dark appearance · Dock and menu bar progress · notifications · Quick Look · drag files out of the list · developer signature check · Finder tags · [VoiceOver, full keyboard control, larger text and higher contrast](docs/accessibility.md) · keeps the Mac awake while downloading · 32 languages |
 
 ## Limits
@@ -201,6 +204,7 @@ More answers are in [Common questions](docs/faq.md).
 | --- | --- |
 | [Common questions](docs/faq.md) | Fixes, limits, updating and uninstalling |
 | [Command line, AI assistants and phone](docs/automation.md) | `dm` commands, MCP, aria2 and phone control |
+| [Server for a NAS](docs/server.md) | Installing it with or without Docker, and connecting your Mac |
 | [Writing a plug-in](docs/plugins.md) | Add support for a site |
 | [Development](docs/development.md) | Build, tests and source layout |
 | [Contributing](CONTRIBUTING.md) | Sending changes, and the rights you give |

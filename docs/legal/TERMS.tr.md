@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Yürürlük tarihi: 2027-01-01
+Yürürlük tarihi: 2027-01-02
 
 ## Kısaca
 
@@ -92,6 +92,7 @@ Yakındaki aygıtlarla dosya alışverişinde de aynı kurallar geçerlidir. Yal
 - Yazar, başkalarının yaptığı eklentileri denetlemez. Uygulama bir eklentinin nelere erişebileceğini sınırlar ama hiçbir sınır kusursuz değildir. Yalnızca kaynağına güvendiğiniz eklentileri ekleyin.
 - Telefondan, komut satırından, aria2 programlarından veya bir yapay zekâ yardımcısından erişimi açarsanız anahtarı olan herkes indirmelerinizi görebilir ve yenilerini ekleyebilir. Anahtarları ve eşleştirme kodlarını kimseyle paylaşmayın, ihtiyacınız kalmayınca iptal edin.
 - Bir yapay zekâ yardımcısı sizi yanlış anlayabilir. Ona güvenmeden önce ne eklediğini kontrol edin.
+- Sunucuyu bir NAS’a veya başka bir bilgisayara kurarsanız güvenli çalışmasından siz sorumlusunuz. Yalnızca güvendiğiniz bir ağda kullanın ve bağlantı noktasını internete açmayın.
 - Ayarlarsanız uygulama, indirmeler bitince bir kestirme çalıştırabilir veya Mac'i kapatabilir. Önce diğer işlerinizi kaydedin.
 
 ## 9. İşleme sonuçları

@@ -1,0 +1,21 @@
+# docker compose -f Server/compose.yml up -d --build
+# docker compose -f Server/compose.yml logs     (shows the address with the key)
+services:
+  flux:
+    build:
+      context: ..
+      dockerfile: Server/Dockerfile
+    # Files are saved as this user. Change it to your own user and group number (run "id" to see them).
+    user: "1000:1000"
+    ports: ["47822:47822"]
+    environment:
+      DMS_LIMIT: "3"
+    volumes:
+      # Change the left side to the folder where downloads should go. Create both folders first.
+      - ./downloads:/downloads
+      - ./data:/data
+    restart: unless-stopped
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]

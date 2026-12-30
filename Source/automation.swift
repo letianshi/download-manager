@@ -5,7 +5,7 @@ import Network
 import CryptoKit
 
 let waitNote="网络中断，恢复后自动继续"
-extension Item{var waiting:Bool{state=="等待中" || state==waitNote || state==meterNote || state==tunnelNote}}
+extension Item{var waiting:Bool{state=="等待中" || state==waitNote || state==meterNote || state==tunnelNote || state.hasPrefix(liveNote)}}
 // 网络断开⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠、换 Wi-Fi 或睡眠后，把因此中断的任务接着下
 final class Link{
  static let shared=Link()
@@ -248,7 +248,7 @@ extension Model{
   Link.shared.forget(id)
   guard let i=items.firstIndex(where:{$0.id==id}) else{return}
   if items[i].options?.sound != nil{items[i].name=f.lastPathComponent}
-  Tally.shared.add(items[i]);finderInfo(items[i],f);Shortcuts.shared.run(f)
+  Tally.shared.add(items[i]);finderInfo(items[i],f);Shortcuts.shared.run(f);Hook.report(items[i],true,tr("下载完成"));gather(items[i])
   let n=items[i].total,others=items.filter{$0.id != id && $0.total==n}.compactMap(\.file)
   guard n>0,n<8<<30,!others.isEmpty else{return}
   DispatchQueue.global(qos:.utility).async{

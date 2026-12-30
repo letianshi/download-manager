@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Date d’entrée en vigueur : 2027-01-01
+Date d’entrée en vigueur : 2027-01-02
 
 ## En bref
 
@@ -36,7 +36,9 @@ Cette politique s’applique à Download Manager (« l’app ») et à son exten
 - Statistiques : ce qui a été terminé chaque jour depuis chaque site, pendant 400 jours au plus. Vous pouvez les effacer sur leur page.
 - La parole utilisée pour les sous-titres. Elle est reconnue sur votre Mac et jamais envoyée. macOS peut télécharger un modèle vocal auprès d’Apple.
 - Les sous-titres sont traduits par macOS sur votre Mac, et l’app n’envoie rien. macOS peut télécharger des langues auprès d’Apple.
+- Si vous autorisez Spotlight à trouver vos téléchargements, l’app transmet à macOS leurs noms, emplacements, sites et notes pour la recherche sur ce Mac. Si vous désactivez cette option, l’app les retire.
 - Les sauvegardes des réglages, enregistrées uniquement où vous le choisissez. Elles contiennent vos abonnements, règles de sites et dossiers : traitez-les comme privées.
+- Les commentaires et descriptions que vous enregistrez contiennent des textes écrits par d’autres personnes, souvent avec leur nom. Respectez leur vie privée si vous transmettez ces fichiers.
 - Le fichier servant à déplacer des téléchargements vers un autre Mac contient les liens et les parties déjà téléchargées. Ne le donnez qu’à des personnes de confiance.
 - Le presse-papiers n’est lu que si vous activez « Surveiller les liens de téléchargement dans le presse-papiers ».
 - Si vous choisissez un raccourci à exécuter après chaque téléchargement, le fichier terminé lui est transmis.
@@ -77,6 +79,7 @@ L'extension ne fonctionne pas dans les fenêtres privées, sauf si vous l'autori
 - L’app se connecte directement au site qui héberge le fichier ou la vidéo et à ses serveurs de contenu. Ils peuvent voir votre adresse IP et parfois l’adresse de la page d’origine, comme lorsque vous utilisez un navigateur. Ils peuvent se trouver dans d’autres pays, et leurs propres politiques de confidentialité s’appliquent.
 - Ils voient aussi des détails techniques comme l'heure, le fichier demandé, le nombre de connexions et un court texte qui nomme l'app ou un navigateur. Si vous êtes connecté, ils peuvent relier le téléchargement à votre compte.
 - Si vous indiquez plusieurs adresses pour un même fichier, ou si un module ou une liste nomme d'autres serveurs, l'app contacte aussi ces serveurs.
+- Si vous autorisez l’app à utiliser plusieurs réseaux pour un même fichier, le site voit l’adresse IP de chacun d’eux.
 - Si vous définissez un proxy, les téléchargements de fichiers ordinaires passent par lui. Les vidéos, l’aspirateur de sites, les listes de fichiers, les abonnements, les modules, SFTP et BitTorrent ne l’utilisent pas.
 - Certaines adresses commencent par http et non par https. Les données qui leur sont envoyées ne sont pas chiffrées, l'exploitant de votre réseau peut donc les voir.
 
@@ -92,6 +95,9 @@ L'extension ne fonctionne pas dans les fenêtres privées, sauf si vous l'autori
 - Quand vous choisissez des fichiers à partir d’un lien, la liste est demandée à GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain ou au serveur que vous avez saisi.
 - Quand vous retirez les passages sponsorisés, les quatre premiers caractères d’une empreinte (SHA-256) de l’identifiant de la vidéo YouTube sont envoyés à sponsor.ajay.app. L’app retrouve votre vidéo sur votre Mac.
 - Les abonnements consultent chaque adresse à laquelle vous êtes abonné une fois par heure tant que l’app est ouverte.
+- La recherche de paroles envoie le titre et, s’il est connu, l’artiste à lrclib.net. Les descriptions, les commentaires et les commentaires défilants proviennent du site de la vidéo.
+- Lorsque l’app attend un direct, elle demande au site environ une fois par minute s’il a commencé.
+- Si vous saisissez une adresse pour les messages, l’app y envoie le nom du fichier, la taille, le nom du site et le résultat chaque fois qu’un téléchargement se termine ou échoue. Le service choisi peut les conserver.
 - Si vous activez la liste publique de trackers, elle est téléchargée depuis GitHub une fois par jour. Les torrents privés ne l’utilisent pas.
 - Si vous activez la vérification de version, l’app demande à GitHub le numéro de la dernière version une fois par jour.
 - Quand vous mettez l’app à jour, elle est téléchargée depuis GitHub. Le moteur vidéo est téléchargé depuis PyPI quand vous cliquez, ou une fois par jour si vous l’activez.
@@ -106,6 +112,7 @@ L'extension ne fonctionne pas dans les fenêtres privées, sauf si vous l'autori
 - Le navigateur du téléphone enregistre sa clé pour vous éviter de scanner de nouveau le code. Pour la retirer, effacez les données de cette page dans le navigateur. N'utilisez cette fonction que sur des réseaux de confiance.
 - Tant que la fenêtre des appareils à proximité est ouverte, ou si vous autorisez la réception après sa fermeture, votre Mac communique son nom et son adresse au réseau local. Les autres personnes de ce réseau peuvent les voir. Les fichiers passent directement d’un appareil à l’autre, sans serveur sur internet.
 - Les transferts entre deux apps sont chiffrés, sauf si l’autre appareil a désactivé le chiffrement. La page pour navigateurs n’est pas chiffrée, utilisez-la donc uniquement sur des réseaux de confiance.
+- Si vous connectez un NAS, les liens que vous lui envoyez et la liste des téléchargements y sont conservés, et le NAS contacte lui-même les sites. La clé reste dans le dossier FluxLocal jusqu’à ce que vous déconnectiez le NAS. Les requêtes sont signées, mais pas chiffrées. Le serveur n’envoie rien à l’auteur.
 - Un assistant IA que vous connectez peut voir votre liste de téléchargements. La politique de confidentialité de son fournisseur s’applique à ce qu’il en fait.
 
 ## 9. Ce que l'app ne fait pas

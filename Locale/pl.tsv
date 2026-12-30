@@ -796,3 +796,73 @@ AV1（文件最小）	AV1 (najmniejsze pliki)
 没有这种编码时，会选用网站提供的其他编码	Jeśli witryna nie ma tego kodeka, zostanie użyty inny
 用来和同一网络里的设备互传文件，以及从这些设备下载。	Umożliwia wymianę plików z urządzeniami w sieci i pobieranie z nich.
 更新	Aktualizacje
+这个视频没有弹幕	Ten film nie ma pływających komentarzy
+这个文件已经比这个大小还小	Plik jest już mniejszy
+视频太长，压不到这么小	Film jest zbyt długi na taki rozmiar
+这种格式不能放封面	Ten format nie obsługuje okładki
+没有取到视频说明	Nie udało się pobrać informacji o filmie
+已经有同名的 NFO 文件	Plik NFO o tej nazwie już istnieje
+没有取到评论	Nie znaleziono komentarzy
+没有找到歌词	Nie znaleziono tekstu utworu
+同时下载的文件数	Jednoczesne pobierania
+在这个时段限速	Ogranicz prędkość w tych godzinach
+影音库信息（NFO 和封面）	Informacje dla biblioteki multimediów (NFO i plakat)
+简介	Opis
+简介和评论	Opis i komentarze
+弹幕（B 站）	Pływające komentarze (Bilibili)
+歌词（向 LRCLIB 查询）	Tekst utworu (wyszukiwanie w LRCLIB)
+一起保存	Zapisz także
+统一音量	Wyrównaj głośność
+编辑歌曲信息…	Edytuj informacje o utworze…
+编辑歌曲信息	Edytuj informacje o utworze
+歌名	Tytuł
+歌手	Wykonawca
+专辑	Album
+封面	Okładka
+不改动	Bez zmian
+保存	Zapisz
+完成后	Po zakończeniu
+下载完成后一起保存	Zapisuj także przy ukończonych pobraniach
+查歌词时，会把歌名、歌手发给 lrclib.net。	Wyszukiwanie tekstu wysyła tytuł i wykonawcę do lrclib.net.
+让聚焦搜索能找到下载过的文件	Pokazuj pobrane pliki w Spotlight
+完成后发消息到	Po zakończeniu wyślij wiadomość do
+试一下	Testuj
+这是一条测试消息	To jest wiadomość testowa
+已发出	Wysłano
+没有发出，请检查网址	Nie wysłano. Sprawdź adres.
+支持 Discord、Slack、Telegram、ntfy、Bark 和能接收 JSON 的服务。只发送文件名、大小、网站和结果。	Działa z Discordem, Slackiem, Telegramem, ntfy, Bark i usługami przyjmującymi JSON. Wysyłane są tylko nazwa pliku, rozmiar, witryna i wynik.
+等待开播	Oczekiwanie na początek transmisji
+网站要求登录或验证，暂时看不到	Witryna wymaga logowania lub weryfikacji, więc stan jest nieznany
+预约直播…	Nagraj przyszłą transmisję…
+粘贴直播间或直播预告的网址。还没开播就一直等着，开播后自动录制。Mac 要保持唤醒，也不要退出 Download Manager。	Wklej adres kanału lub zapowiedzianej transmisji. Nagrywanie zacznie się samo, gdy transmisja ruszy. Nie usypiaj Maca i nie zamykaj Download Manager.
+直播	Na żywo
+合成一个文件	Połącz w jeden plik
+一行一段，例如 1:30-2:45。左边留空表示从头，右边留空表示到尾。原视频会保留，起点会对齐到前面最近的关键画面。	Jeden fragment w wierszu, np. 1:30-2:45. Zostaw puste miejsce po lewej, aby zacząć od początku, lub po prawej, aby dojść do końca. Oryginał zostaje, a każdy fragment zaczyna się od najbliższej wcześniejszej klatki kluczowej.
+压到指定大小	Dopasuj do rozmiaru
+填最大多少 MB。画质会随大小降低，原视频会保留。	Podaj największy rozmiar w MB. Mniejszy rozmiar obniża jakość. Oryginał zostaje.
+请填 1 以上的数字	Podaj liczbę równą co najmniej 1
+其他…	Inny…
+没开播就等着，开播后自动录制	Jeśli transmisja jeszcze nie trwa, zaczekaj i nagraj od początku
+用 NAS 下载…	Pobierz na NAS…
+交给 NAS 下载	Przekaż do NAS
+已交给 NAS	Przekazano do NAS
+网址不对，请粘贴服务端显示的完整网址	Zły adres. Wklej pełny adres pokazany przez serwer.
+密钥不对，或两台设备的时间相差太多	Zły klucz albo zegary obu urządzeń zbyt się różnią
+连不上 NAS，请检查网址和网络	Nie można połączyć się z NAS. Sprawdź adres i sieć.
+有的网址没有添加成功	Niektórych adresów nie dodano
+让 NAS 或一直开着的电脑替你下载，Mac 关机也不影响。先在那台设备上装好服务端，再把它显示的完整网址粘贴到这里。	Niech NAS lub stale włączony komputer pobiera za Ciebie, nawet gdy Mac jest wyłączony. Najpierw zainstaluj tam serwer, a potem wklej tutaj pełny adres, który pokaże.
+怎么安装服务端…	Jak zainstalować serwer…
+可用空间	Wolne miejsce
+从列表移除	Usuń z listy
+断开这台 NAS	Odłącz ten NAS
+同时使用多个网络下载一个文件	Używaj kilku sieci do jednego pliku
+现在连着：	Teraz połączone:
+比如 Wi-Fi 和网线，或 Wi-Fi 和用数据线连着的手机。会用手机流量。使用 VPN 或代理时不生效。	Na przykład Wi-Fi i Ethernet albo Wi-Fi i telefon podłączony kablem. Zużywa to dane komórkowe. Nie działa z VPN ani proxy.
+每个网站同时下载的文件数	Jednoczesne pobierania na witrynę
+不限	Bez limitu
+按星期自动开始和停止这个队列	Uruchamiaj i zatrzymuj tę kolejkę według dni tygodnia
+需要登录或无权访问	Wymagane logowanie lub brak dostępu
+文件不存在	Nie znaleziono pliku
+磁盘空间不足	Za mało miejsca na dysku
+无法下载这个网址	Nie można pobrać tego adresu
+服务器缺少 FFmpeg 或 yt-dlp	Na serwerze brakuje FFmpeg lub yt-dlp

@@ -796,3 +796,73 @@ AV1（文件最小）	AV1 (kleinste Dateien)
 没有这种编码时，会选用网站提供的其他编码	Bietet die Website diesen Codec nicht an, wird ein anderer verwendet
 用来和同一网络里的设备互传文件，以及从这些设备下载。	Damit können Sie Dateien an Geräte in Ihrem Netzwerk senden, von ihnen empfangen und von ihnen laden.
 更新	Updates
+这个视频没有弹幕	Dieses Video hat keine Bullet-Kommentare
+这个文件已经比这个大小还小	Die Datei ist bereits kleiner
+视频太长，压不到这么小	Das Video ist zu lang für diese Größe
+这种格式不能放封面	Dieses Format kann kein Cover enthalten
+没有取到视频说明	Die Angaben zum Video konnten nicht geladen werden
+已经有同名的 NFO 文件	Eine NFO-Datei mit diesem Namen existiert bereits
+没有取到评论	Keine Kommentare gefunden
+没有找到歌词	Kein Liedtext gefunden
+同时下载的文件数	Gleichzeitige Downloads
+在这个时段限速	Tempo in diesen Stunden begrenzen
+影音库信息（NFO 和封面）	Infos für die Mediathek (NFO und Poster)
+简介	Beschreibung
+简介和评论	Beschreibung und Kommentare
+弹幕（B 站）	Bullet-Kommentare (Bilibili)
+歌词（向 LRCLIB 查询）	Liedtext (Suche bei LRCLIB)
+一起保存	Zusätzlich sichern
+统一音量	Lautstärke angleichen
+编辑歌曲信息…	Titelinfos bearbeiten…
+编辑歌曲信息	Titelinfos bearbeiten
+歌名	Titel
+歌手	Interpret
+专辑	Album
+封面	Cover
+不改动	Unverändert lassen
+保存	Sichern
+完成后	Nach Abschluss
+下载完成后一起保存	Nach dem Laden zusätzlich sichern
+查歌词时，会把歌名、歌手发给 lrclib.net。	Bei der Suche nach Liedtexten werden Titel und Interpret an lrclib.net gesendet.
+让聚焦搜索能找到下载过的文件	Geladene Dateien in Spotlight anzeigen
+完成后发消息到	Nach Abschluss Nachricht senden an
+试一下	Testen
+这是一条测试消息	Dies ist eine Testnachricht
+已发出	Gesendet
+没有发出，请检查网址	Nicht gesendet. Prüfen Sie die Adresse.
+支持 Discord、Slack、Telegram、ntfy、Bark 和能接收 JSON 的服务。只发送文件名、大小、网站和结果。	Funktioniert mit Discord, Slack, Telegram, ntfy, Bark und Diensten, die JSON annehmen. Gesendet werden nur Dateiname, Größe, Website und Ergebnis.
+等待开播	Wartet auf den Beginn des Streams
+网站要求登录或验证，暂时看不到	Die Website verlangt eine Anmeldung oder Prüfung, der Status ist daher unbekannt
+预约直播…	Künftigen Livestream aufnehmen…
+粘贴直播间或直播预告的网址。还没开播就一直等着，开播后自动录制。Mac 要保持唤醒，也不要退出 Download Manager。	Fügen Sie die Adresse eines Kanals oder eines angekündigten Streams ein. Die Aufnahme beginnt von selbst, sobald er live ist. Lassen Sie den Mac wach und Download Manager geöffnet.
+直播	Live
+合成一个文件	Zu einer Datei verbinden
+一行一段，例如 1:30-2:45。左边留空表示从头，右边留空表示到尾。原视频会保留，起点会对齐到前面最近的关键画面。	Ein Abschnitt pro Zeile, z. B. 1:30-2:45. Links leer lassen, um am Anfang zu beginnen, rechts leer lassen, um bis zum Ende zu gehen. Das Original bleibt erhalten, und jeder Abschnitt beginnt am nächstgelegenen früheren Schlüsselbild.
+压到指定大小	Auf eine Größe bringen
+填最大多少 MB。画质会随大小降低，原视频会保留。	Geben Sie die maximale Größe in MB ein. Kleinere Größen verringern die Qualität. Das Original bleibt erhalten.
+请填 1 以上的数字	Geben Sie eine Zahl ab 1 ein
+其他…	Andere…
+没开播就等着，开播后自动录制	Falls noch nicht live, warten und ab Beginn aufnehmen
+用 NAS 下载…	Auf einem NAS laden…
+交给 NAS 下载	An NAS übergeben
+已交给 NAS	An NAS übergeben
+网址不对，请粘贴服务端显示的完整网址	Falsche Adresse. Fügen Sie die vollständige Adresse ein, die der Server anzeigt.
+密钥不对，或两台设备的时间相差太多	Falscher Schlüssel, oder die Uhren der beiden Geräte weichen zu stark voneinander ab
+连不上 NAS，请检查网址和网络	NAS nicht erreichbar. Prüfen Sie die Adresse und Ihr Netzwerk.
+有的网址没有添加成功	Einige Adressen wurden nicht hinzugefügt
+让 NAS 或一直开着的电脑替你下载，Mac 关机也不影响。先在那台设备上装好服务端，再把它显示的完整网址粘贴到这里。	Lassen Sie ein NAS oder einen ständig laufenden Computer für Sie laden, auch wenn Ihr Mac aus ist. Richten Sie dort zuerst den Server ein und fügen Sie dann hier die vollständige Adresse ein, die er anzeigt.
+怎么安装服务端…	So richten Sie den Server ein…
+可用空间	Freier Speicher
+从列表移除	Aus der Liste entfernen
+断开这台 NAS	Dieses NAS trennen
+同时使用多个网络下载一个文件	Mehrere Netzwerke für eine Datei verwenden
+现在连着：	Jetzt verbunden:
+比如 Wi-Fi 和网线，或 Wi-Fi 和用数据线连着的手机。会用手机流量。使用 VPN 或代理时不生效。	Zum Beispiel WLAN und Ethernet oder WLAN und ein per Kabel verbundenes Telefon. Dabei werden mobile Daten verbraucht. Mit VPN oder Proxy ohne Wirkung.
+每个网站同时下载的文件数	Gleichzeitige Downloads pro Website
+不限	Unbegrenzt
+按星期自动开始和停止这个队列	Diese Warteschlange nach Wochentag starten und stoppen
+需要登录或无权访问	Anmeldung nötig oder kein Zugriff
+文件不存在	Datei nicht gefunden
+磁盘空间不足	Nicht genug Speicherplatz
+无法下载这个网址	Diese Adresse kann nicht geladen werden
+服务器缺少 FFmpeg 或 yt-dlp	Auf dem Server fehlt FFmpeg oder yt-dlp

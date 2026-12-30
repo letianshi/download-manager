@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Geldig vanaf: 2027-01-01
+Geldig vanaf: 2027-01-02
 
 ## In het kort
 
@@ -36,7 +36,9 @@ Dit beleid geldt voor Download Manager (‘de app’) en de bijbehorende browser
 - Statistieken: hoeveel er per dag van elke site klaar was, maximaal 400 dagen lang. Je kunt ze wissen op hun pagina.
 - Spraak voor ondertitels. Die wordt op je Mac herkend en nooit geüpload. macOS kan een spraakmodel van Apple downloaden.
 - Ondertitels worden door macOS op je Mac vertaald en de app uploadt niets. macOS kan talen van Apple downloaden.
+- Als je Spotlight je downloads laat vinden, geeft de app namen, locaties, sites en notities aan macOS door voor zoeken op deze Mac. Zet je dit uit, dan verwijdert de app ze weer.
 - Reservekopieën van de instellingen, alleen op de plek die je kiest. Er staan je abonnementen, siteregels en mappen in, dus behandel ze als privé.
+- Reacties en beschrijvingen die je bewaart, bevatten teksten van anderen, vaak met hun naam. Respecteer hun privacy als je deze bestanden doorgeeft.
 - Het bestand om downloads naar een andere Mac te verplaatsen bevat de links en de al gedownloade delen. Geef het alleen aan mensen die je vertrouwt.
 - Het klembord wordt alleen gelezen als je ‘Klembord controleren op downloadlinks’ aanzet.
 - Als je een opdracht kiest die na elke download wordt uitgevoerd, krijgt die het voltooide bestand.
@@ -77,6 +79,7 @@ De extensie werkt niet in privévensters, tenzij je dat in de browserinstellinge
 - De app maakt rechtstreeks verbinding met de site waar het bestand of de video staat en met de inhoudsservers daarvan. Die kunnen je IP-adres zien en soms het adres van de bronpagina, net als wanneer je een browser gebruikt. Ze kunnen in andere landen staan en hun eigen privacybeleid geldt.
 - Ze zien ook technische details zoals het tijdstip, het gevraagde bestand, het aantal verbindingen en een korte tekst die de app of een browser noemt. Als je bent aangemeld, kunnen ze de download aan je account koppelen.
 - Als je meer adressen voor één bestand invoert, of als een plug-in of lijst andere servers noemt, maakt de app ook met die servers verbinding.
+- Als je de app meerdere netwerken voor één bestand laat gebruiken, ziet de site het IP-adres van elk netwerk.
 - Als je een proxy instelt, lopen gewone bestandsdownloads daarlangs. Video’s, de grabber, bestandslijsten, abonnementen, plug-ins, SFTP en BitTorrent gebruiken die niet.
 - Sommige adressen beginnen met http en niet met https. Gegevens die daarheen gaan zijn niet versleuteld, dus je netwerkbeheerder kan ze zien.
 
@@ -92,6 +95,9 @@ De extensie werkt niet in privévensters, tenzij je dat in de browserinstellinge
 - Als je bestanden uit een link kiest, wordt de bestandslijst opgevraagd bij GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain of de server die je hebt ingevoerd.
 - Als je gesponsorde stukken verwijdert, worden de eerste vier tekens van een vingerafdruk (SHA-256) van de YouTube-video-ID naar sponsor.ajay.app gestuurd. De app zoekt jouw video op je Mac op.
 - Abonnementen controleren elk adres waarop je bent geabonneerd één keer per uur zolang de app open is.
+- Bij het opzoeken van songteksten worden de titel en, indien bekend, de artiest naar lrclib.net gestuurd. Beschrijvingen, reacties en zwevende reacties komen van de site van de video.
+- Als de app op een livestream wacht, vraagt ze de site ongeveer één keer per minuut of die is begonnen.
+- Als je een adres voor berichten invoert, stuurt de app daar de bestandsnaam, grootte, sitenaam en het resultaat naartoe zodra een download klaar is of mislukt. De gekozen dienst kan dit bewaren.
 - Als je de openbare trackerlijst aanzet, wordt die één keer per dag van GitHub gedownload. Privétorrents gebruiken die niet.
 - Als je de versiecontrole aanzet, vraagt de app GitHub één keer per dag naar het nieuwste versienummer.
 - Als je de app bijwerkt, wordt die van GitHub gedownload. De video-engine wordt van PyPI gedownload als je klikt, of één keer per dag als je dat aanzet.
@@ -106,6 +112,7 @@ De extensie werkt niet in privévensters, tenzij je dat in de browserinstellinge
 - De browser van de telefoon bewaart zijn sleutel, zodat je de code niet opnieuw hoeft te scannen. Wis de browsergegevens van die pagina om de sleutel te verwijderen. Gebruik deze functie alleen op netwerken die je vertrouwt.
 - Zolang het venster voor apparaten in de buurt open is, of als je ontvangen na het sluiten toestaat, maakt je Mac zijn naam en adres bekend in het lokale netwerk. Anderen in dat netwerk kunnen die zien. Bestanden gaan rechtstreeks van apparaat naar apparaat, niet via een server op internet.
 - Overdrachten tussen twee apps zijn versleuteld, tenzij het andere apparaat dat heeft uitgezet. De pagina voor browsers is niet versleuteld, dus gebruik die alleen op netwerken die je vertrouwt.
+- Als je een NAS verbindt, worden de links die je stuurt en de downloadlijst daar bewaard, en maakt de NAS zelf verbinding met de sites. De sleutel blijft in de map FluxLocal tot je de NAS loskoppelt. Verzoeken zijn ondertekend maar niet versleuteld. De server stuurt niets naar de auteur.
 - Een AI-assistent die je koppelt, kan je downloadlijst zien. Voor wat die ermee doet, geldt het privacybeleid van de aanbieder.
 
 ## 9. Wat de app niet doet

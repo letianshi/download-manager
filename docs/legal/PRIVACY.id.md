@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Tanggal berlaku: 2027-01-01
+Tanggal berlaku: 2027-01-02
 
 ## Ringkasnya
 
@@ -36,7 +36,9 @@ Kebijakan ini mencakup Download Manager (“aplikasi”) dan ekstensi perambanny
 - Statistik: berapa banyak yang selesai setiap hari dari setiap situs, hingga 400 hari. Anda dapat menghapusnya di halamannya.
 - Ucapan untuk takarir. Ucapan dikenali di Mac Anda dan tidak pernah diunggah. macOS mungkin mengunduh model ucapan dari Apple.
 - Subtitel diterjemahkan oleh macOS di Mac Anda, dan aplikasi tidak mengunggah apa pun. macOS mungkin mengunduh bahasa dari Apple.
+- Jika Anda mengizinkan Spotlight menemukan unduhan, aplikasi memberikan nama, lokasi, situs, dan catatannya kepada macOS untuk pencarian di Mac ini. Jika dimatikan, aplikasi menghapusnya lagi.
 - Cadangan pengaturan, yang hanya disimpan di tempat pilihan Anda. Isinya langganan, aturan situs, dan folder Anda, jadi perlakukan sebagai pribadi.
+- Komentar dan deskripsi yang Anda simpan berisi tulisan orang lain, sering kali beserta nama mereka. Hormati privasi mereka jika Anda membagikan file ini.
 - File untuk memindahkan unduhan ke Mac lain berisi tautan dan bagian yang sudah diunduh. Berikan hanya kepada orang yang Anda percaya.
 - Papan klip hanya dibaca jika Anda mengaktifkan “Pantau papan klip untuk tautan unduhan”.
 - Jika Anda memilih pintasan yang berjalan setelah setiap unduhan, file yang selesai diteruskan ke pintasan itu.
@@ -77,6 +79,7 @@ Ekstensi tidak berjalan di jendela pribadi kecuali Anda mengizinkannya di pengat
 - Aplikasi terhubung langsung ke situs yang menyimpan file atau video dan ke server kontennya. Mereka dapat melihat alamat IP Anda dan terkadang alamat halaman sumber, seperti saat Anda memakai peramban. Mereka mungkin berada di negara lain, dan kebijakan privasi mereka sendiri berlaku.
 - Mereka juga melihat rincian teknis seperti waktu, file yang diminta, jumlah koneksi, dan teks singkat yang menyebut aplikasi atau sebuah peramban. Jika Anda masuk, mereka dapat mengaitkan unduhan dengan akun Anda.
 - Jika Anda memasukkan beberapa alamat untuk satu file, atau jika plugin atau daftar menyebut server lain, aplikasi juga terhubung ke server itu.
+- Jika Anda mengizinkan aplikasi memakai beberapa jaringan untuk satu file, situs melihat alamat IP setiap jaringan.
 - Jika Anda mengatur proxy, unduhan file biasa melewatinya. Video, pengambil situs, daftar file, langganan, plugin, SFTP, dan BitTorrent tidak menggunakannya.
 - Beberapa alamat diawali http, bukan https. Data yang dikirim ke sana tidak dienkripsi, sehingga pengelola jaringan Anda dapat melihatnya.
 
@@ -92,6 +95,9 @@ Ekstensi tidak berjalan di jendela pribadi kecuali Anda mengizinkannya di pengat
 - Saat memilih file dari tautan, daftar file diminta dari GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain, atau server yang Anda masukkan.
 - Saat membuang segmen sponsor, empat karakter pertama dari sidik jari (SHA-256) ID video YouTube dikirim ke sponsor.ajay.app. Aplikasi mencari video Anda di Mac Anda.
 - Langganan menghubungi setiap alamat yang Anda ikuti sekali per jam selama aplikasi terbuka.
+- Pencarian lirik mengirim judul lagu dan, jika diketahui, artisnya ke lrclib.net. Deskripsi, komentar, dan komentar melayang berasal dari situs videonya.
+- Saat menunggu siaran langsung, aplikasi bertanya kepada situs kira-kira sekali per menit apakah siaran sudah dimulai.
+- Jika Anda memasukkan alamat untuk pesan, aplikasi mengirim nama file, ukuran, nama situs, dan hasil ke sana setiap kali unduhan selesai atau gagal. Layanan yang Anda pilih dapat menyimpannya.
 - Jika Anda mengaktifkan daftar tracker publik, daftar itu diunduh dari GitHub sekali sehari. Torrent pribadi tidak menggunakannya.
 - Jika Anda mengaktifkan pemeriksaan versi, aplikasi menanyakan nomor versi terbaru ke GitHub sekali sehari.
 - Saat Anda memperbarui aplikasi, aplikasi diunduh dari GitHub. Mesin video diunduh dari PyPI saat Anda mengeklik, atau sekali sehari jika Anda mengaktifkannya.
@@ -106,6 +112,7 @@ Ekstensi tidak berjalan di jendela pribadi kecuali Anda mengizinkannya di pengat
 - Peramban di ponsel menyimpan kuncinya sendiri agar Anda tidak perlu memindai kode lagi. Untuk menghapusnya, bersihkan data halaman itu di peramban. Gunakan fitur ini hanya di jaringan yang Anda percayai.
 - Selama jendela perangkat terdekat terbuka, atau jika Anda mengizinkan penerimaan setelah jendela ditutup, Mac Anda memberitahukan nama dan alamatnya ke jaringan lokal. Orang lain di jaringan itu dapat melihatnya. File berpindah langsung dari perangkat ke perangkat, tidak melalui server di internet.
 - Transfer antara dua aplikasi dienkripsi, kecuali perangkat lain menonaktifkannya. Halaman untuk browser tidak dienkripsi, jadi gunakan hanya di jaringan tepercaya.
+- Jika Anda menghubungkan NAS, tautan yang Anda kirim dan daftar unduhan disimpan di sana, dan NAS sendiri yang menghubungi situs. Kunci tetap ada di folder FluxLocal sampai Anda memutuskan NAS. Permintaan ditandatangani tetapi tidak dienkripsi. Server tidak mengirim apa pun kepada pembuatnya.
 - Asisten AI yang Anda hubungkan dapat melihat daftar unduhan Anda. Kebijakan privasi penyedianya berlaku untuk apa yang dilakukannya dengan daftar itu.
 
 ## 9. Yang tidak dilakukan aplikasi

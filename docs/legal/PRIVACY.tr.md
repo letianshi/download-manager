@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Yürürlük tarihi: 2027-01-01
+Yürürlük tarihi: 2027-01-02
 
 ## Kısaca
 
@@ -36,7 +36,9 @@ Bu politika Download Manager (“uygulama”) ve tarayıcı uzantısını kapsar
 - İstatistikler: her gün her siteden ne kadar indirmenin tamamlandığı, en fazla 400 gün boyunca. Bunları kendi sayfasından temizleyebilirsiniz.
 - Altyazı için konuşma. Mac’inizde tanınır ve hiçbir zaman yüklenmez. macOS, Apple sunucularından bir konuşma modeli indirebilir.
 - Altyazıları macOS, Mac’inizde çevirir ve uygulama hiçbir şey yüklemez. macOS, dilleri Apple üzerinden indirebilir.
+- Spotlight’ın indirmelerinizi bulmasına izin verirseniz uygulama, bu Mac’te arama için adlarını, konumlarını, sitelerini ve notlarını macOS’e verir. Bunu kapattığınızda uygulama onları kaldırır.
 - Ayar yedekleri; yalnızca sizin seçtiğiniz yere kaydedilir. Aboneliklerinizi, site kurallarınızı ve klasörlerinizi içerdikleri için gizli tutun.
+- Kaydettiğiniz yorumlar ve açıklamalar başkalarının yazdıklarını, çoğu zaman adlarıyla birlikte içerir. Bu dosyaları başkalarına verirseniz gizliliklerine saygı gösterin.
 - İndirmeleri başka bir Mac’e taşıma dosyası bağlantıları ve şimdiye kadar inen bölümleri içerir. Onu yalnızca güvendiğiniz kişilere verin.
 - Pano yalnızca “Panodaki indirme bağlantılarını izle” seçeneğini açarsanız okunur.
 - Her indirmeden sonra çalışacak bir kestirme seçerseniz tamamlanan dosya ona aktarılır.
@@ -77,6 +79,7 @@ Uzantı, tarayıcı ayarlarında izin vermedikçe gizli pencerelerde çalışmaz
 - Uygulama, dosyayı veya videoyu barındıran siteye ve içerik sunucularına doğrudan bağlanır. Bunlar, tarayıcı kullandığınızda olduğu gibi IP adresinizi ve bazen kaynak sayfanın adresini görebilir. Başka ülkelerde bulunabilirler ve kendi gizlilik politikaları geçerlidir.
 - Saat, istenen dosya, bağlantı sayısı ve uygulamayı ya da bir tarayıcıyı adlandıran kısa bir metin gibi teknik ayrıntıları da görürler. Oturum açtıysanız indirmeyi hesabınızla ilişkilendirebilirler.
 - Bir dosya için birden çok adres girerseniz ya da bir eklenti veya liste başka sunucular gösterirse uygulama onlara da bağlanır.
+- Uygulamanın bir dosya için birden çok ağ kullanmasına izin verirseniz site her birinin IP adresini görür.
 - Bir proxy ayarlarsanız olağan dosya indirmeleri onun üzerinden geçer. Videolar, site yakalayıcı, dosya listeleri, abonelikler, eklentiler, SFTP ve BitTorrent bunu kullanmaz.
 - Bazı adresler https yerine http ile başlar. Oraya gönderilen veriler şifrelenmez, bu yüzden ağınızı işleten kişi onları görebilir.
 
@@ -92,6 +95,9 @@ Uzantı, tarayıcı ayarlarında izin vermedikçe gizli pencerelerde çalışmaz
 - Bir bağlantıdan dosya seçerken dosya listesi GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain veya girdiğiniz sunucudan istenir.
 - Sponsorlu bölümler çıkarılırken YouTube video kimliğinden üretilen parmak izinin (SHA-256) ilk dört karakteri sponsor.ajay.app adresine gönderilir. Uygulama sizin videonuzu Mac’inizde bulur.
 - Abonelikler, uygulama açıkken abone olduğunuz her adrese saatte bir bağlanır.
+- Şarkı sözü aranırken lrclib.net’e şarkının adı ve biliniyorsa sanatçısı gönderilir. Açıklamalar, yorumlar ve kayan yorumlar videonun sitesinden gelir.
+- Uygulama bir canlı yayını beklerken siteye yaklaşık dakikada bir başlayıp başlamadığını sorar.
+- Mesajlar için bir adres girerseniz uygulama, bir indirme bittiğinde veya başarısız olduğunda oraya dosya adını, boyutu, site adını ve sonucu gönderir. Seçtiğiniz hizmet bunları saklayabilir.
 - Herkese açık izleyici listesini açarsanız liste günde bir kez GitHub üzerinden indirilir. Özel torrentler bunu kullanmaz.
 - Sürüm denetimini açarsanız uygulama günde bir kez GitHub üzerinden en son sürüm numarasını sorar.
 - Uygulamayı güncellediğinizde GitHub üzerinden indirilir. Video motoru, tıkladığınızda veya bunu açarsanız günde bir kez PyPI üzerinden indirilir.
@@ -106,6 +112,7 @@ Uzantı, tarayıcı ayarlarında izin vermedikçe gizli pencerelerde çalışmaz
 - Telefonun tarayıcısı, kodu yeniden taramamanız için kendi anahtarını saklar. Kaldırmak için tarayıcıda o sayfanın verilerini silin. Bu özelliği yalnızca güvendiğiniz ağlarda kullanın.
 - Yakındaki aygıtlar penceresi açıkken veya kapattıktan sonra da almaya izin verirseniz Mac’iniz adını ve adresini yerel ağa bildirir. Bu ağdaki başkaları bunları görebilir. Dosyalar internetteki bir sunucudan geçmeden doğrudan aygıttan aygıta gider.
 - İki uygulama arasındaki aktarımlar, diğer aygıt bunu kapatmadıysa şifrelidir. Tarayıcılar için olan sayfa şifreli değildir, bu yüzden onu yalnızca güvendiğiniz ağlarda kullanın.
+- Bir NAS bağlarsanız gönderdiğiniz bağlantılar ve indirme listesi orada saklanır, sitelere NAS kendisi bağlanır. Anahtar, NAS’ın bağlantısını kesene kadar FluxLocal klasöründe kalır. İstekler imzalıdır ama şifrelenmez. Sunucu yazara hiçbir şey göndermez.
 - Bağladığınız bir yapay zekâ asistanı indirme listenizi görebilir. Bununla ne yaptığı konusunda sağlayıcısının gizlilik politikası geçerlidir.
 
 ## 9. Uygulamanın yapmadıkları

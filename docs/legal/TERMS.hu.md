@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Hatályos: 2027-01-01
+Hatályos: 2027-01-02
 
 ## Röviden
 
@@ -92,6 +92,7 @@ Ugyanezek a szabályok érvényesek, ha közeli eszközökkel cserél fájlokat.
 - A szerző nem ellenőrzi a mások által készített bővítményeket. Az app korlátozza, mihez férhet hozzá egy bővítmény, de egyetlen korlát sem tökéletes. Csak olyan bővítményt adjon hozzá, amelynek az eredetében megbízik.
 - Ha bekapcsolja a telefonos, parancssori, aria2-programokon vagy MI-asszisztensen keresztüli hozzáférést, bárki, akinél ott van a kulcs, láthatja a letöltéseit, és újakat adhat hozzá. A kulcsokat és párosítókódokat ne adja ki, és vonja vissza őket, ha már nincs rájuk szükség.
 - Az MI-asszisztens félreértheti Önt. Ellenőrizze, mit adott hozzá, mielőtt megbízna benne.
+- Ha a kiszolgálót NAS-ra vagy másik számítógépre telepíti, Ön felel a biztonságos működtetéséért. Csak megbízható hálózaton használja, és ne nyissa meg a portját az internet felé.
 - Ha beállítja, az app a letöltések végén parancsot futtathat vagy kikapcsolhatja a Macet. Előbb mentse el a többi munkáját.
 
 ## 9. A feldolgozás eredményei

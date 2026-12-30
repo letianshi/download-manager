@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Data de entrada em vigor: 2027-01-01
+Data de entrada em vigor: 2027-01-02
 
 ## Em resumo
 
@@ -92,6 +92,7 @@ As mesmas regras valem quando você troca arquivos com dispositivos próximos. E
 - O autor não verifica plug-ins feitos por outras pessoas. O app limita o que um plug-in pode acessar, mas nenhum limite é perfeito. Adicione somente plug-ins de origem confiável.
 - Se você ativar o acesso por celular, linha de comando, programas do aria2 ou um assistente de IA, quem tiver a chave poderá ver os seus downloads e adicionar outros. Não compartilhe chaves nem códigos de pareamento e revogue-os quando não precisar mais deles.
 - Um assistente de IA pode entender você mal. Confira o que ele adicionou antes de confiar no resultado.
+- Se você instalar o servidor em um NAS ou em outro computador, será responsável por usá-lo com segurança. Use-o apenas em uma rede de confiança e não abra a porta dele para a internet.
 - O app pode executar um atalho ou desligar o Mac quando os downloads terminarem, se você configurar isso. Salve antes o restante do seu trabalho.
 
 ## 9. Resultados do processamento

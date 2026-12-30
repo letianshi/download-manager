@@ -62,6 +62,7 @@ Megszakadt a Wi-Fi, vagy elaludt a Mac? Az app magától folytatja. Szüneteltet
 - **Csak a hang vagy egy jelenet kell?** M4A vagy MP3 formátumban ment, részleteket vág ki, és beszédből feliratot készít.
 - **Válasszon fájlokat a GitHub, a Hugging Face vagy a Google Drive tárhelyéről.** Illessze be a linket, és jelölje be, amelyiket kéri.
 - **Használja a telefonját vagy egy MI-asszisztenst.** Mindkettővel felvehet letöltéseket.
+- **Bízza egy NAS-ra.** Telepítse rá a kis kiszolgálót. A hivatkozásokat a Mac vagy a telefon küldi, a letöltés pedig kikapcsolt Mac mellett is folytatódik.
 
 <a id="look"></a>
 
@@ -132,6 +133,8 @@ Kövesse a Download Manager lépéseit a Chrome csatlakoztatásához:
 - **Rendezés és automatizálás:** kategóriák, automatikus nevek, webhelyszabályok, kicsomagolás, duplikátumok keresése, feliratkozások, időszakos sebességkorlát, parancsok és a beállítások mentése.
 - **Vezérlés:** telefon, parancssor, MI-asszisztensek (MCP) és aria2-szkriptek. Alapból minden ki van kapcsolva.
 - **Továbbá:** fájlcsere közeli eszközökkel (LocalSend), képgalériák letöltése, egyes fájlok kivétele egy online ZIP-ből, feliratok fordítása a Macen (macOS 15 vagy újabb), videók felosztása fejezetenként, torrentek készítése és letöltés kizárólag VPN-en át.
+- Megvárja a meghirdetett élő adásokat, több részletet egyesít, adott méretre alakítja a videót, és menti a dalszövegeket, leírásokat és a médiatár adatait.
+- Több hálózatot használ egyszerre, a hét napjai szerint ütemezi a várólistákat, webhelyenként korlátozza a letöltéseket, és befejezéskor üzenetet küld.
 - **Magánszféra.** Nincs fiók, reklám és használatelemzés. A bővítmény nem olvassa a sütiket.
 
 <a id="limits"></a>
@@ -189,6 +192,7 @@ A részletes útmutatók angolul és kínaiul érhetők el:
 
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
+- [Server for a NAS](../server.md)
 - [Plug-ins](../plugins.md)
 - [Development](../development.md)
 - [Contributing](../../CONTRIBUTING.md)

@@ -71,6 +71,9 @@ with tempfile.TemporaryDirectory(prefix='flux-src-') as t:
     # 多个地址：都用上；大小或内容不同、过期、循环跳转、不支持分段的不用
     clean();bad=[U+x for x in('other','short','expired','loop','norange')]+['ftp://x/y','http://127.0.0.1:1/x'];run('a',mirrors=[U+'b',U+'jump2/../jump',*bad]);h=dict(hits);assert right(),h
     got={(x['state'],x['bytes']>0) for x in state()['sources']};use=[x for x in state()['sources'] if x['state']=='used'];assert len(use)==3 and all(x['bytes']>1<<20 for x in use) and got=={('used',True),('dropped',False)},state()['sources'];assert h.get('other',0)<300000;print('多地址',[x['bytes'] for x in use])
+    # 同一地址从另一个网络接口再连一遍：lo0 可用，不存在的接口停用，不影响结果
+    clean();run('a',nets=['lo0','en99']);assert right();got={x['net']:(x['state'],x['bytes']>1<<20) for x in state()['sources']};assert got=={'':('used',True),'lo0':('used',True),'en99':('dropped',False)},got
+    clean();run('jump',nets=['lo0'],follow=True);assert right() and sum(x['state']=='used' for x in state()['sources'])==2;print('两个网络')
     # 主地址中途失效，由其他地址完成；其他地址中途坏掉也不影响
     clean();run('dies',mirrors=[U+'b']);assert right();clean();run('a',mirrors=[U+'dies']);assert right() and any(x['state']=='dropped' and x['bytes'] for x in state()['sources']);print('来源失效后继续')
     clean();run('expired',want=11,mirrors=[U+'b']);clean();run('a',count=1,mirrors=[U+'b']);assert right()

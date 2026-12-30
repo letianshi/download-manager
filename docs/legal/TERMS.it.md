@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-In vigore dal: 2027-01-01
+In vigore dal: 2027-01-02
 
 ## In breve
 
@@ -92,6 +92,7 @@ Le stesse regole valgono quando scambi file con dispositivi vicini. Invia solo c
 - L'autore non controlla i plug-in creati da altri. L'app limita ciò a cui un plug-in può accedere, ma nessun limite è perfetto. Aggiungi solo plug-in di cui conosci e ritieni affidabile la provenienza.
 - Se attivi l'accesso da telefono, riga di comando, programmi per aria2 o un assistente IA, chi ha la chiave può vedere i tuoi download e aggiungerne altri. Tieni per te chiavi e codici di abbinamento e revocali quando non ti servono più.
 - Un assistente IA può fraintenderti. Controlla che cosa ha aggiunto prima di farci affidamento.
+- Se installi il server su un NAS o su un altro computer, sei responsabile del suo uso sicuro. Usalo solo su una rete di cui ti fidi e non aprire la sua porta a Internet.
 - L'app può eseguire un comando rapido o spegnere il Mac al termine dei download, se lo imposti. Salva prima il resto del tuo lavoro.
 
 ## 9. Risultati delle elaborazioni

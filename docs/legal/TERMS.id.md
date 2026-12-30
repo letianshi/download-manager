@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Tanggal berlaku: 2027-01-01
+Tanggal berlaku: 2027-01-02
 
 ## Ringkasnya
 
@@ -92,6 +92,7 @@ Aturan yang sama berlaku saat Anda bertukar file dengan perangkat terdekat. Kiri
 - Pembuat tidak memeriksa plugin buatan orang lain. Aplikasi membatasi apa yang dapat dijangkau plugin, tetapi tidak ada batas yang sempurna. Tambahkan hanya plugin yang sumbernya Anda percayai.
 - Jika Anda menyalakan akses dari ponsel, baris perintah, program aria2, atau asisten AI, siapa pun yang memegang kunci dapat melihat unduhan Anda dan menambah yang baru. Simpan sendiri kunci dan kode pemasangan, dan cabut jika tidak diperlukan lagi.
 - Asisten AI bisa salah memahami Anda. Periksa apa yang ditambahkannya sebelum mengandalkannya.
+- Jika Anda memasang server di NAS atau komputer lain, Anda bertanggung jawab menjalankannya dengan aman. Gunakan hanya di jaringan yang Anda percaya dan jangan buka portanya ke internet.
 - Aplikasi dapat menjalankan pintasan atau mematikan Mac saat unduhan selesai, jika Anda mengaturnya. Simpan dahulu pekerjaan Anda yang lain.
 
 ## 9. Hasil pemrosesan

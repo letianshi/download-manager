@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Gäller från: 2027-01-01
+Gäller från: 2027-01-02
 
 ## I korthet
 
@@ -36,7 +36,9 @@ Den här policyn gäller Download Manager (”appen”) och dess webbläsartill�
 - Statistik: hur mycket som blev klart varje dag från varje webbplats, i högst 400 dagar. Du kan rensa den på dess sida.
 - Tal för undertexter. Det tolkas på din Mac och laddas aldrig upp. macOS kan hämta en talmodell från Apple.
 - Undertexter översätts av macOS på din Mac, och appen laddar inte upp något. macOS kan hämta språk från Apple.
+- Om du låter Spotlight hitta dina hämtningar ger appen macOS deras namn, platser, webbplatser och anteckningar för sökning på den här datorn. Stänger du av det tar appen bort dem igen.
 - Säkerhetskopior av inställningarna, som bara sparas där du väljer. De innehåller dina prenumerationer, webbplatsregler och mappar, så behandla dem som privata.
+- Kommentarer och beskrivningar som du sparar innehåller det andra har skrivit, ofta med deras namn. Respektera deras integritet om du delar filerna vidare.
 - Filen för att flytta hämtningar till en annan Mac innehåller länkarna och de delar som redan hämtats. Ge den bara till personer du litar på.
 - Urklipp läses bara om du slår på ”Bevaka urklipp efter hämtningslänkar”.
 - Om du väljer en genväg som ska köras efter varje hämtning får den den färdiga filen.
@@ -77,6 +79,7 @@ Webbläsartillägget fungerar inte i privata fönster om du inte tillåter det i
 - Appen ansluter direkt till webbplatsen där filen eller videon finns och till dess innehållsservrar. De kan se din IP-adress och ibland källsidans adress, precis som när du använder en webbläsare. De kan finnas i andra länder, och deras egna integritetspolicyer gäller.
 - De ser också tekniska uppgifter som tidpunkt, begärd fil, antal anslutningar och en kort text som anger appen eller en webbläsare. Om du är inloggad kan de koppla hämtningen till ditt konto.
 - Om du anger flera adresser för en fil, eller om ett tillägg eller en lista anger andra servrar, ansluter appen även till dem.
+- Om du låter appen använda flera nätverk för en fil ser webbplatsen IP-adressen för vart och ett av dem.
 - Om du anger en proxy går vanliga filhämtningar genom den. Videor, webbhämtaren, fillistor, prenumerationer, tillägg, SFTP och BitTorrent använder den inte.
 - Vissa adresser börjar med http i stället för https. Data som skickas dit är inte krypterade, så den som driver ditt nätverk kan se dem.
 
@@ -92,6 +95,9 @@ Webbläsartillägget fungerar inte i privata fönster om du inte tillåter det i
 - När du väljer filer från en länk hämtas fillistan från GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain eller servern du angav.
 - När sponsrade avsnitt tas bort skickas de fyra första tecknen i ett fingeravtryck (SHA-256) av YouTube-videons ID till sponsor.ajay.app. Appen letar fram din video på din Mac.
 - Prenumerationer kontaktar varje adress du prenumererar på en gång i timmen medan appen är öppen.
+- När låttext söks skickas titeln och, om den är känd, artisten till lrclib.net. Beskrivningar, kommentarer och svävande kommentarer kommer från videons webbplats.
+- När appen väntar på en livesändning frågar den webbplatsen ungefär en gång i minuten om den har börjat.
+- Om du anger en adress för meddelanden skickar appen filnamn, storlek, webbplatsens namn och resultat dit varje gång en hämtning blir klar eller misslyckas. Tjänsten du valt kan spara uppgifterna.
 - Om du slår på den offentliga trackerlistan hämtas den från GitHub en gång om dagen. Privata torrenter använder den inte.
 - Om du slår på versionskontrollen frågar appen GitHub efter det senaste versionsnumret en gång om dagen.
 - När du uppdaterar appen hämtas den från GitHub. Videomotorn hämtas från PyPI när du klickar, eller en gång om dagen om du slår på det.
@@ -106,6 +112,7 @@ Webbläsartillägget fungerar inte i privata fönster om du inte tillåter det i
 - Telefonens webbläsare sparar sin nyckel så att du slipper skanna koden igen. Ta bort den genom att rensa webbläsarens data för sidan. Använd funktionen bara på nätverk du litar på.
 - Så länge fönstret för enheter i närheten är öppet, eller om du tillåter mottagning efter att det stängts, meddelar din Mac sitt namn och sin adress i det lokala nätverket. Andra i nätverket kan se dem. Filer går direkt från enhet till enhet, inte via en server på internet.
 - Överföringar mellan två appar är krypterade om inte den andra enheten har stängt av det. Sidan för webbläsare är inte krypterad, så använd den bara i nätverk du litar på.
+- Om du ansluter en NAS sparas länkarna du skickar och hämtningslistan där, och den kontaktar själv webbplatserna. Nyckeln ligger kvar i mappen FluxLocal tills du kopplar från din NAS. Förfrågningar är signerade men inte krypterade. Servern skickar inget till upphovspersonen.
 - En AI-assistent som du ansluter kan se din hämtningslista. Leverantörens integritetspolicy gäller för vad den gör med listan.
 
 ## 9. Vad appen inte gör

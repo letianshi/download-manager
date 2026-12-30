@@ -796,3 +796,73 @@ AV1（文件最小）	AV1 (nejmenší soubory)
 没有这种编码时，会选用网站提供的其他编码	Pokud web tento kodek nenabízí, použije se jiný
 用来和同一网络里的设备互传文件，以及从这些设备下载。	Umožňuje vyměňovat soubory se zařízeními v síti a stahovat z nich.
 更新	Aktualizace
+这个视频没有弹幕	Toto video nemá plovoucí komentáře
+这个文件已经比这个大小还小	Soubor je už menší
+视频太长，压不到这么小	Video je na tuto velikost příliš dlouhé
+这种格式不能放封面	Tento formát nemůže obsahovat obal
+没有取到视频说明	Údaje o videu se nepodařilo získat
+已经有同名的 NFO 文件	Soubor NFO s tímto názvem už existuje
+没有取到评论	Nenalezeny žádné komentáře
+没有找到歌词	Text písně nebyl nalezen
+同时下载的文件数	Souběžná stahování
+在这个时段限速	Omezit rychlost v těchto hodinách
+影音库信息（NFO 和封面）	Údaje pro knihovnu médií (NFO a plakát)
+简介	Popis
+简介和评论	Popis a komentáře
+弹幕（B 站）	Plovoucí komentáře (Bilibili)
+歌词（向 LRCLIB 查询）	Text písně (hledání na LRCLIB)
+一起保存	Uložit také
+统一音量	Vyrovnat hlasitost
+编辑歌曲信息…	Upravit údaje o skladbě…
+编辑歌曲信息	Upravit údaje o skladbě
+歌名	Název
+歌手	Interpret
+专辑	Album
+封面	Obal
+不改动	Neměnit
+保存	Uložit
+完成后	Po dokončení
+下载完成后一起保存	U dokončených stahování uložit také
+查歌词时，会把歌名、歌手发给 lrclib.net。	Při hledání textu se na lrclib.net odešle název a interpret.
+让聚焦搜索能找到下载过的文件	Zobrazovat stažené soubory ve Spotlightu
+完成后发消息到	Po dokončení poslat zprávu na
+试一下	Vyzkoušet
+这是一条测试消息	Toto je zkušební zpráva
+已发出	Odesláno
+没有发出，请检查网址	Neodesláno. Zkontrolujte adresu.
+支持 Discord、Slack、Telegram、ntfy、Bark 和能接收 JSON 的服务。只发送文件名、大小、网站和结果。	Funguje s Discordem, Slackem, Telegramem, ntfy, Barkem a službami, které přijímají JSON. Odesílá se jen název souboru, velikost, web a výsledek.
+等待开播	Čeká se na začátek vysílání
+网站要求登录或验证，暂时看不到	Web vyžaduje přihlášení nebo ověření, stav proto není znám
+预约直播…	Nahrát budoucí živé vysílání…
+粘贴直播间或直播预告的网址。还没开播就一直等着，开播后自动录制。Mac 要保持唤醒，也不要退出 Download Manager。	Vložte adresu kanálu nebo ohlášeného vysílání. Nahrávání začne samo, jakmile vysílání začne. Nechte Mac vzhůru a Download Manager otevřený.
+直播	Živě
+合成一个文件	Spojit do jednoho souboru
+一行一段，例如 1:30-2:45。左边留空表示从头，右边留空表示到尾。原视频会保留，起点会对齐到前面最近的关键画面。	Jedna část na řádek, například 1:30-2:45. Nechte levou stranu prázdnou pro začátek od začátku, nebo pravou pro pokračování do konce. Originál zůstane a každá část začíná na nejbližším předchozím klíčovém snímku.
+压到指定大小	Upravit na velikost
+填最大多少 MB。画质会随大小降低，原视频会保留。	Zadejte největší velikost v MB. Menší velikost snižuje kvalitu. Originál zůstane.
+请填 1 以上的数字	Zadejte číslo 1 nebo vyšší
+其他…	Jiná…
+没开播就等着，开播后自动录制	Pokud ještě nevysílá, počkat a nahrávat od začátku
+用 NAS 下载…	Stahovat na NAS…
+交给 NAS 下载	Předat na NAS
+已交给 NAS	Předáno na NAS
+网址不对，请粘贴服务端显示的完整网址	Nesprávná adresa. Vložte celou adresu, kterou server zobrazuje.
+密钥不对，或两台设备的时间相差太多	Nesprávný klíč, nebo se hodiny obou zařízení příliš liší
+连不上 NAS，请检查网址和网络	NAS není dostupný. Zkontrolujte adresu a síť.
+有的网址没有添加成功	Některé adresy nebyly přidány
+让 NAS 或一直开着的电脑替你下载，Mac 关机也不影响。先在那台设备上装好服务端，再把它显示的完整网址粘贴到这里。	Nechte za sebe stahovat NAS nebo stále zapnutý počítač, i když je Mac vypnutý. Nejprve tam nainstalujte server a potom sem vložte celou adresu, kterou zobrazí.
+怎么安装服务端…	Jak nainstalovat server…
+可用空间	Volné místo
+从列表移除	Odebrat ze seznamu
+断开这台 NAS	Odpojit tento NAS
+同时使用多个网络下载一个文件	Použít pro jeden soubor více sítí
+现在连着：	Nyní připojeno:
+比如 Wi-Fi 和网线，或 Wi-Fi 和用数据线连着的手机。会用手机流量。使用 VPN 或代理时不生效。	Například Wi-Fi a Ethernet, nebo Wi-Fi a telefon připojený kabelem. Spotřebovává to mobilní data. S VPN nebo proxy nemá účinek.
+每个网站同时下载的文件数	Souběžná stahování na web
+不限	Bez omezení
+按星期自动开始和停止这个队列	Spouštět a zastavovat tuto frontu podle dne v týdnu
+需要登录或无权访问	Vyžaduje přihlášení nebo chybí přístup
+文件不存在	Soubor nenalezen
+磁盘空间不足	Nedostatek místa na disku
+无法下载这个网址	Tuto adresu nelze stáhnout
+服务器缺少 FFmpeg 或 yt-dlp	Na serveru chybí FFmpeg nebo yt-dlp

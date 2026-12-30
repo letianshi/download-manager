@@ -796,3 +796,73 @@ AV1（文件最小）	AV1 (pinakamaliit na file)
 没有这种编码时，会选用网站提供的其他编码	Kung wala ang codec na ito sa site, iba ang gagamitin
 用来和同一网络里的设备互传文件，以及从这些设备下载。	Para makapagpalitan ka ng mga file sa mga device sa iyong network at makapag-download mula sa mga ito.
 更新	Mga update
+这个视频没有弹幕	Walang lumulutang na komento ang video na ito
+这个文件已经比这个大小还小	Mas maliit na ang file kaysa rito
+视频太长，压不到这么小	Masyadong mahaba ang video para sa laking iyon
+这种格式不能放封面	Hindi maaaring maglaman ng cover ang format na ito
+没有取到视频说明	Hindi makuha ang detalye ng video
+已经有同名的 NFO 文件	May NFO file na sa pangalang ito
+没有取到评论	Walang nakitang komento
+没有找到歌词	Walang nakitang lyrics
+同时下载的文件数	Sabay-sabay na download
+在这个时段限速	Limitahan ang bilis sa mga oras na ito
+影音库信息（NFO 和封面）	Impormasyon para sa media library (NFO at poster)
+简介	Paglalarawan
+简介和评论	Paglalarawan at mga komento
+弹幕（B 站）	Mga lumulutang na komento (Bilibili)
+歌词（向 LRCLIB 查询）	Lyrics (hinahanap sa LRCLIB)
+一起保存	I-save din
+统一音量	Pantayin ang volume
+编辑歌曲信息…	I-edit ang impormasyon ng kanta…
+编辑歌曲信息	I-edit ang impormasyon ng kanta
+歌名	Pamagat
+歌手	Artist
+专辑	Album
+封面	Cover
+不改动	Huwag baguhin
+保存	I-save
+完成后	Kapag tapos na
+下载完成后一起保存	I-save din kasama ng mga natapos na download
+查歌词时，会把歌名、歌手发给 lrclib.net。	Ipinapadala sa lrclib.net ang pamagat at artist kapag naghahanap ng lyrics.
+让聚焦搜索能找到下载过的文件	Ipakita sa Spotlight ang mga na-download na file
+完成后发消息到	Kapag tapos na, magpadala ng mensahe sa
+试一下	Subukan
+这是一条测试消息	Ito ay isang pagsubok na mensahe
+已发出	Naipadala
+没有发出，请检查网址	Hindi naipadala. Suriin ang address.
+支持 Discord、Slack、Telegram、ntfy、Bark 和能接收 JSON 的服务。只发送文件名、大小、网站和结果。	Gumagana sa Discord, Slack, Telegram, ntfy, Bark at mga serbisyong tumatanggap ng JSON. Pangalan ng file, laki, site at resulta lang ang ipinapadala.
+等待开播	Hinihintay magsimula ang stream
+网站要求登录或验证，暂时看不到	Humihingi ng pag-sign in o pagsusuri ang site, kaya hindi alam ang katayuan
+预约直播…	Mag-record ng paparating na live stream…
+粘贴直播间或直播预告的网址。还没开播就一直等着，开播后自动录制。Mac 要保持唤醒，也不要退出 Download Manager。	I-paste ang address ng channel o ng paparating na stream. Kusang magsisimula ang pag-record kapag live na. Panatilihing gising ang Mac at bukas ang Download Manager.
+直播	Live
+合成一个文件	Pagsamahin sa isang file
+一行一段，例如 1:30-2:45。左边留空表示从头，右边留空表示到尾。原视频会保留，起点会对齐到前面最近的关键画面。	Isang bahagi bawat linya, gaya ng 1:30-2:45. Iwang blangko ang kaliwa para magsimula sa umpisa, o ang kanan para umabot sa dulo. Mananatili ang orihinal, at nagsisimula ang bawat bahagi sa pinakamalapit na naunang key frame.
+压到指定大小	Pagkasyahin sa laki
+填最大多少 MB。画质会随大小降低，原视频会保留。	Ilagay ang pinakamalaking laki sa MB. Bumababa ang kalidad kapag mas maliit. Mananatili ang orihinal.
+请填 1 以上的数字	Maglagay ng numerong 1 o higit pa
+其他…	Iba pa…
+没开播就等着，开播后自动录制	Kung hindi pa live, maghintay at mag-record kapag nagsimula
+用 NAS 下载…	Mag-download sa NAS…
+交给 NAS 下载	Ipadala sa NAS
+已交给 NAS	Naipadala sa NAS
+网址不对，请粘贴服务端显示的完整网址	Maling address. I-paste ang buong address na ipinapakita ng server.
+密钥不对，或两台设备的时间相差太多	Maling key, o masyadong magkaiba ang oras ng dalawang device
+连不上 NAS，请检查网址和网络	Hindi maabot ang NAS. Suriin ang address at ang iyong network.
+有的网址没有添加成功	May mga address na hindi naidagdag
+让 NAS 或一直开着的电脑替你下载，Mac 关机也不影响。先在那台设备上装好服务端，再把它显示的完整网址粘贴到这里。	Hayaang ang NAS o computer na laging bukas ang mag-download para sa iyo, kahit nakapatay ang Mac. I-set up muna roon ang server, saka i-paste rito ang buong address na ipinapakita nito.
+怎么安装服务端…	Paano i-set up ang server…
+可用空间	Bakanteng espasyo
+从列表移除	Alisin sa listahan
+断开这台 NAS	Idiskonekta ang NAS na ito
+同时使用多个网络下载一个文件	Gumamit ng ilang network para sa isang file
+现在连着：	Nakakonekta ngayon:
+比如 Wi-Fi 和网线，或 Wi-Fi 和用数据线连着的手机。会用手机流量。使用 VPN 或代理时不生效。	Halimbawa, Wi-Fi at Ethernet, o Wi-Fi at teleponong nakakabit sa kable. Gumagamit ito ng mobile data. Walang epekto kapag may VPN o proxy.
+每个网站同时下载的文件数	Sabay-sabay na download bawat site
+不限	Walang limitasyon
+按星期自动开始和停止这个队列	Simulan at ihinto ang pilang ito ayon sa araw ng linggo
+需要登录或无权访问	Kailangang mag-sign in o walang access
+文件不存在	Hindi nakita ang file
+磁盘空间不足	Kulang ang espasyo sa disk
+无法下载这个网址	Hindi ma-download ang address na ito
+服务器缺少 FFmpeg 或 yt-dlp	Walang FFmpeg o yt-dlp sa server

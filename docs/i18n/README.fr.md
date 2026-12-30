@@ -62,6 +62,7 @@ Le Wi-Fi a coupé ou le Mac s’est mis en veille ? L’app continue toute seule
 - **Gardez seulement le son, ou une scène.** Enregistre en M4A ou MP3, découpe des extraits et crée des sous-titres à partir de la voix.
 - **Choisissez des fichiers sur GitHub, Hugging Face ou Google Drive.** Collez le lien et cochez ceux que vous voulez.
 - **Utilisez votre téléphone ou un assistant IA.** Les deux peuvent ajouter des téléchargements.
+- **Laisser un NAS télécharger.** Installez-y le petit serveur. Votre Mac ou votre téléphone envoie les liens, et il continue même quand le Mac est éteint.
 
 <a id="look"></a>
 
@@ -132,6 +133,8 @@ Suivez les étapes dans Download Manager pour connecter Chrome :
 - **Organisation et automatisation :** catégories, noms automatiques, règles par site, extraction d’archives, recherche de doublons, abonnements, limites de débit par horaire, raccourcis et sauvegarde des réglages.
 - **Contrôle :** téléphone, ligne de commande, assistants IA (MCP) et scripts aria2. Tout est désactivé par défaut.
 - **Et aussi :** échanger des fichiers avec des appareils à proximité (LocalSend), télécharger des galeries d’images, extraire quelques fichiers d’un ZIP en ligne, traduire des sous-titres sur votre Mac (macOS 15 ou ultérieur), découper des vidéos par chapitre, créer des torrents et télécharger uniquement via un VPN.
+- Attend le début des directs annoncés, réunit plusieurs extraits, ajuste une vidéo à une taille et enregistre paroles, descriptions et infos pour médiathèque.
+- Utilise plusieurs réseaux à la fois, planifie les files selon le jour, limite les téléchargements par site et envoie un message une fois terminé.
 - **Privé.** Ni compte, ni publicité, ni mesure d’audience. L’extension ne lit pas les cookies.
 
 <a id="limits"></a>
@@ -189,6 +192,7 @@ Les guides détaillés sont en anglais et en chinois :
 
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
+- [Server for a NAS](../server.md)
 - [Plug-ins](../plugins.md)
 - [Development](../development.md)
 - [Contributing](../../CONTRIBUTING.md)

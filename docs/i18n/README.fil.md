@@ -62,6 +62,7 @@ Nawala ang Wi-Fi, o natulog ang Mac? Kusang nagpapatuloy ang app. Puwede mo ring
 - **Itago ang tunog lang, o isang eksena.** Nagse-save ng M4A o MP3, pumuputol ng mga clip, at gumagawa ng subtitle mula sa pananalita.
 - **Pumili ng file mula sa GitHub, Hugging Face, o Google Drive.** I-paste ang link at i-tsek ang gusto mo.
 - **Gamitin ang telepono o isang AI assistant.** Parehong puwedeng magdagdag ng download.
+- **Ipaubaya sa NAS.** I-install doon ang maliit na server. Ang Mac o telepono mo ang nagpapadala ng mga link, at tuloy ang download kahit nakapatay ang Mac.
 
 <a id="look"></a>
 
@@ -132,6 +133,8 @@ Sundin ang mga hakbang sa Download Manager para ikonekta ang Chrome:
 - **Pag-aayos at automation:** mga kategorya, awtomatikong pangalan, mga patakaran sa site, pag-extract ng archive, paghahanap ng duplicate, mga subscription, limitasyon ng bilis ayon sa oras, mga shortcut, at backup ng mga setting.
 - **Kontrol:** telepono, command line, mga AI assistant (MCP), at mga script para sa aria2. Naka-off ang lahat sa simula.
 - **Bukod dito:** makipagpalitan ng file sa mga kalapit na device (LocalSend), mag-download ng mga gallery ng larawan, kumuha ng ilang file lang mula sa online na ZIP, magsalin ng subtitle sa Mac (macOS 15 o mas bago), hatiin ang video ayon sa kabanata, gumawa ng torrent at mag-download lang sa VPN.
+- Naghihintay sa mga paparating na live stream, pinagsasama ang ilang clip, pinagkakasya ang video sa laki, at sine-save ang lyrics, paglalarawan at impormasyon para sa media library.
+- Gumagamit ng ilang network nang sabay, nag-iiskedyul ng pila ayon sa araw, nililimitahan ang download bawat site, at nagpapadala ng mensahe kapag tapos na.
 - **Pribado.** Walang account, ad, o pagsusuri ng paggamit. Hindi nagbabasa ng cookies ang extension.
 
 <a id="limits"></a>
@@ -189,6 +192,7 @@ Nasa Ingles at Tsino ang mga detalyadong gabay:
 
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
+- [Server for a NAS](../server.md)
 - [Plug-ins](../plugins.md)
 - [Development](../development.md)
 - [Contributing](../../CONTRIBUTING.md)

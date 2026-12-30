@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Tarikh berkuat kuasa: 2027-01-01
+Tarikh berkuat kuasa: 2027-01-02
 
 ## Secara ringkas
 
@@ -36,7 +36,9 @@ Dasar ini meliputi Download Manager (“aplikasi”) dan sambungan pelayarnya.
 - Statistik: berapa banyak yang selesai setiap hari dari setiap laman, sehingga 400 hari. Anda boleh mengosongkannya di halamannya.
 - Pertuturan untuk sari kata. Pertuturan dikenali di Mac anda dan tidak sekali-kali dimuat naik. macOS mungkin memuat turun model pertuturan daripada Apple.
 - Sari kata diterjemah oleh macOS pada Mac anda, dan aplikasi tidak memuat naik apa-apa. macOS mungkin memuat turun bahasa daripada Apple.
+- Jika anda membenarkan Spotlight mencari muat turun anda, aplikasi memberikan nama, lokasi, laman dan notanya kepada macOS untuk carian pada Mac ini. Apabila dimatikan, aplikasi mengalih keluarnya semula.
 - Sandaran tetapan, yang disimpan hanya di tempat pilihan anda. Sandaran ini mengandungi langganan, peraturan laman dan folder anda, jadi anggaplah ia peribadi.
+- Komen dan huraian yang anda simpan mengandungi tulisan orang lain, selalunya dengan nama mereka. Hormati privasi mereka jika anda memberikan fail ini kepada orang lain.
 - Fail untuk memindahkan muat turun ke Mac lain mengandungi pautan dan bahagian yang sudah dimuat turun. Berikan hanya kepada orang yang anda percayai.
 - Papan klip hanya dibaca jika anda menghidupkan “Pantau papan klip untuk pautan muat turun”.
 - Jika anda memilih pintasan untuk berjalan selepas setiap muat turun, fail yang siap dihantar kepadanya.
@@ -77,6 +79,7 @@ Sambungan pelayar tidak berjalan dalam tetingkap peribadi melainkan anda membena
 - Aplikasi bersambung terus ke laman yang menyimpan fail atau video dan ke pelayan kandungannya. Mereka boleh melihat alamat IP anda dan kadangkala alamat halaman sumber, seperti ketika anda menggunakan pelayar. Mereka mungkin berada di negara lain, dan dasar privasi mereka sendiri terpakai.
 - Laman juga melihat butiran teknikal seperti masa, fail yang diminta, bilangan sambungan dan teks pendek yang menamakan aplikasi atau pelayar. Jika anda telah log masuk, laman boleh mengaitkan muat turun dengan akaun anda.
 - Jika anda memasukkan beberapa alamat untuk satu fail, atau jika pemalam atau senarai menamakan pelayan lain, aplikasi turut menghubungi pelayan itu.
+- Jika anda membenarkan aplikasi menggunakan beberapa rangkaian untuk satu fail, laman melihat alamat IP setiap rangkaian.
 - Jika anda menetapkan proksi, muat turun fail biasa melaluinya. Video, pengambil laman, senarai fail, langganan, pemalam, SFTP dan BitTorrent tidak menggunakannya.
 - Sesetengah alamat bermula dengan http dan bukan https. Data yang dihantar ke sana tidak disulitkan, jadi pengendali rangkaian anda boleh melihatnya.
 
@@ -92,6 +95,9 @@ Sambungan pelayar tidak berjalan dalam tetingkap peribadi melainkan anda membena
 - Apabila memilih fail daripada pautan, senarai fail diminta daripada GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain atau pelayan yang anda masukkan.
 - Apabila membuang segmen tajaan, empat aksara pertama cap jari (SHA-256) ID video YouTube dihantar ke sponsor.ajay.app. Aplikasi mencari video anda di Mac anda.
 - Langganan menghubungi setiap alamat yang anda langgan sekali sejam semasa aplikasi terbuka.
+- Carian lirik menghantar tajuk lagu dan, jika diketahui, artisnya ke lrclib.net. Huraian, komen dan komen terapung datang daripada laman video itu.
+- Semasa menunggu siaran langsung, aplikasi bertanya kepada laman kira-kira sekali seminit sama ada siaran sudah bermula.
+- Jika anda memasukkan alamat untuk mesej, aplikasi menghantar nama fail, saiz, nama laman dan hasil ke sana setiap kali muat turun selesai atau gagal. Perkhidmatan yang anda pilih mungkin menyimpannya.
 - Jika anda menghidupkan senarai tracker awam, senarai itu dimuat turun dari GitHub sekali sehari. Torrent peribadi tidak menggunakannya.
 - Jika anda menghidupkan semakan versi, aplikasi bertanya GitHub nombor versi terkini sekali sehari.
 - Apabila anda mengemas kini aplikasi, ia dimuat turun dari GitHub. Enjin video dimuat turun dari PyPI apabila anda mengklik, atau sekali sehari jika anda menghidupkannya.
@@ -106,6 +112,7 @@ Sambungan pelayar tidak berjalan dalam tetingkap peribadi melainkan anda membena
 - Pelayar telefon menyimpan kuncinya sendiri supaya anda tidak perlu mengimbas kod lagi. Untuk membuangnya, kosongkan data halaman itu dalam pelayar. Gunakan ciri ini hanya di rangkaian yang anda percayai.
 - Semasa tetingkap peranti berdekatan dibuka, atau jika anda membenarkan penerimaan selepas ia ditutup, Mac anda memaklumkan nama dan alamatnya kepada rangkaian setempat. Orang lain pada rangkaian itu boleh melihatnya. Fail dihantar terus dari peranti ke peranti, bukan melalui pelayan di internet.
 - Pemindahan antara dua aplikasi disulitkan, melainkan peranti lain mematikannya. Halaman untuk pelayar tidak disulitkan, jadi gunakan hanya pada rangkaian yang anda percayai.
+- Jika anda menyambungkan NAS, pautan yang anda hantar dan senarai muat turun disimpan di sana, dan NAS sendiri menghubungi laman. Kunci kekal dalam folder FluxLocal sehingga anda memutuskan sambungan NAS. Permintaan ditandatangani tetapi tidak disulitkan. Pelayan tidak menghantar apa-apa kepada pengarang.
 - Pembantu AI yang anda sambungkan boleh melihat senarai muat turun anda. Dasar privasi pembekalnya terpakai pada apa yang dilakukannya dengan senarai itu.
 
 ## 9. Apa yang tidak dilakukan aplikasi

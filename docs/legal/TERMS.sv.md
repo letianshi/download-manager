@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Gäller från: 2027-01-01
+Gäller från: 2027-01-02
 
 ## I korthet
 
@@ -92,6 +92,7 @@ Samma regler gäller när du utbyter filer med enheter i närheten. Skicka bara 
 - Upphovspersonen kontrollerar inte tillägg som andra har gjort. Appen begränsar vad ett tillägg kan nå, men ingen begränsning är perfekt. Lägg bara till tillägg vars ursprung du litar på.
 - Om du slår på åtkomst från telefon, kommandorad, aria2-program eller en AI-assistent kan alla som har nyckeln se dina hämtningar och lägga till nya. Håll nycklar och parkopplingskoder för dig själv och återkalla dem när du inte längre behöver dem.
 - En AI-assistent kan missförstå dig. Kontrollera vad den har lagt till innan du litar på det.
+- Om du installerar servern på en NAS eller en annan dator ansvarar du för att den används säkert. Använd den bara i ett nätverk du litar på och öppna inte dess port mot internet.
 - Appen kan köra en genväg eller stänga av din Mac när hämtningarna är klara, om du ställer in det. Spara ditt övriga arbete först.
 
 ## 9. Resultat av bearbetning

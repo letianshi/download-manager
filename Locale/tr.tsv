@@ -796,3 +796,73 @@ AV1（文件最小）	AV1 (en küçük dosyalar)
 没有这种编码时，会选用网站提供的其他编码	Site bu kodlayıcıyı sunmuyorsa başka biri kullanılır
 用来和同一网络里的设备互传文件，以及从这些设备下载。	Ağınızdaki aygıtlarla dosya alışverişi yapmanızı ve onlardan indirmenizi sağlar.
 更新	Güncellemeler
+这个视频没有弹幕	Bu videoda kayan yorum yok
+这个文件已经比这个大小还小	Dosya zaten bundan daha küçük
+视频太长，压不到这么小	Video bu boyuta sığmayacak kadar uzun
+这种格式不能放封面	Bu biçim kapak içeremez
+没有取到视频说明	Video bilgileri alınamadı
+已经有同名的 NFO 文件	Bu adda bir NFO dosyası zaten var
+没有取到评论	Yorum bulunamadı
+没有找到歌词	Şarkı sözü bulunamadı
+同时下载的文件数	Eşzamanlı indirmeler
+在这个时段限速	Bu saatlerde hızı sınırla
+影音库信息（NFO 和封面）	Medya kitaplığı bilgisi (NFO ve afiş)
+简介	Açıklama
+简介和评论	Açıklama ve yorumlar
+弹幕（B 站）	Kayan yorumlar (Bilibili)
+歌词（向 LRCLIB 查询）	Şarkı sözleri (LRCLIB’de aranır)
+一起保存	Bunu da kaydet
+统一音量	Ses düzeyini eşitle
+编辑歌曲信息…	Şarkı bilgilerini düzenle…
+编辑歌曲信息	Şarkı bilgilerini düzenle
+歌名	Başlık
+歌手	Sanatçı
+专辑	Albüm
+封面	Kapak
+不改动	Değiştirme
+保存	Kaydet
+完成后	Bitince
+下载完成后一起保存	Biten indirmelerle birlikte kaydet
+查歌词时，会把歌名、歌手发给 lrclib.net。	Şarkı sözü aranırken başlık ve sanatçı lrclib.net’e gönderilir.
+让聚焦搜索能找到下载过的文件	İndirilen dosyaları Spotlight’ta göster
+完成后发消息到	Bitince mesaj gönderilecek adres
+试一下	Dene
+这是一条测试消息	Bu bir deneme mesajıdır
+已发出	Gönderildi
+没有发出，请检查网址	Gönderilemedi. Adresi denetleyin.
+支持 Discord、Slack、Telegram、ntfy、Bark 和能接收 JSON 的服务。只发送文件名、大小、网站和结果。	Discord, Slack, Telegram, ntfy, Bark ve JSON kabul eden hizmetlerle çalışır. Yalnızca dosya adı, boyut, site ve sonuç gönderilir.
+等待开播	Yayının başlaması bekleniyor
+网站要求登录或验证，暂时看不到	Site giriş veya doğrulama istiyor, bu yüzden durum bilinmiyor
+预约直播…	Gelecekteki canlı yayını kaydet…
+粘贴直播间或直播预告的网址。还没开播就一直等着，开播后自动录制。Mac 要保持唤醒，也不要退出 Download Manager。	Bir kanalın veya duyurulan bir yayının adresini yapıştırın. Yayın başlayınca kayıt kendiliğinden başlar. Mac’inizi uyanık, Download Manager’ı açık tutun.
+直播	Canlı
+合成一个文件	Tek dosyada birleştir
+一行一段，例如 1:30-2:45。左边留空表示从头，右边留空表示到尾。原视频会保留，起点会对齐到前面最近的关键画面。	Her satıra bir bölüm, örneğin 1:30-2:45. Baştan başlamak için sol tarafı, sona kadar gitmek için sağ tarafı boş bırakın. Özgün dosya korunur ve her bölüm en yakın önceki anahtar kareden başlar.
+压到指定大小	Belirli boyuta sığdır
+填最大多少 MB。画质会随大小降低，原视频会保留。	En büyük boyutu MB olarak girin. Küçük boyut kaliteyi düşürür. Özgün dosya korunur.
+请填 1 以上的数字	1 veya daha büyük bir sayı girin
+其他…	Diğer…
+没开播就等着，开播后自动录制	Henüz yayında değilse bekle ve başlayınca kaydet
+用 NAS 下载…	NAS’ta indir…
+交给 NAS 下载	NAS’a gönder
+已交给 NAS	NAS’a gönderildi
+网址不对，请粘贴服务端显示的完整网址	Adres yanlış. Sunucunun gösterdiği tam adresi yapıştırın.
+密钥不对，或两台设备的时间相差太多	Anahtar yanlış veya iki aygıtın saatleri çok farklı
+连不上 NAS，请检查网址和网络	NAS’a ulaşılamıyor. Adresi ve ağınızı denetleyin.
+有的网址没有添加成功	Bazı adresler eklenmedi
+让 NAS 或一直开着的电脑替你下载，Mac 关机也不影响。先在那台设备上装好服务端，再把它显示的完整网址粘贴到这里。	Mac’iniz kapalıyken bile sizin yerinize bir NAS veya hep açık bir bilgisayar indirsin. Önce orada sunucuyu kurun, sonra gösterdiği tam adresi buraya yapıştırın.
+怎么安装服务端…	Sunucu nasıl kurulur…
+可用空间	Boş alan
+从列表移除	Listeden kaldır
+断开这台 NAS	Bu NAS’ın bağlantısını kes
+同时使用多个网络下载一个文件	Bir dosya için birden çok ağ kullan
+现在连着：	Şu an bağlı:
+比如 Wi-Fi 和网线，或 Wi-Fi 和用数据线连着的手机。会用手机流量。使用 VPN 或代理时不生效。	Örneğin Wi-Fi ve Ethernet ya da Wi-Fi ve kabloyla bağlı bir telefon. Mobil veri kullanır. VPN veya proxy ile etkisi yoktur.
+每个网站同时下载的文件数	Site başına eşzamanlı indirme
+不限	Sınırsız
+按星期自动开始和停止这个队列	Bu kuyruğu haftanın gününe göre başlat ve durdur
+需要登录或无权访问	Giriş gerekiyor veya erişim yok
+文件不存在	Dosya bulunamadı
+磁盘空间不足	Yeterli disk alanı yok
+无法下载这个网址	Bu adres indirilemiyor
+服务器缺少 FFmpeg 或 yt-dlp	Sunucuda FFmpeg veya yt-dlp eksik

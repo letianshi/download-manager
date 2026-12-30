@@ -62,6 +62,7 @@ Mất Wi-Fi hoặc Mac ngủ? Ứng dụng tự tải tiếp. Bạn cũng có th
 - **Chỉ giữ âm thanh hoặc một cảnh.** Lưu M4A hoặc MP3, cắt đoạn và tạo phụ đề từ giọng nói.
 - **Chọn tệp từ GitHub, Hugging Face hoặc Google Drive.** Dán liên kết và đánh dấu những tệp bạn muốn.
 - **Dùng điện thoại hoặc trợ lý AI.** Cả hai đều có thể thêm mục tải xuống.
+- **Giao cho NAS.** Cài máy chủ nhỏ gọn ở đó. Máy Mac hoặc điện thoại gửi liên kết, và việc tải vẫn tiếp tục khi tắt máy Mac.
 
 <a id="look"></a>
 
@@ -132,6 +133,8 @@ Làm theo các bước trong Download Manager để kết nối Chrome:
 - **Sắp xếp và tự động:** danh mục, đặt tên tự động, quy tắc cho trang web, giải nén, tìm tệp trùng, đăng ký theo dõi, giới hạn tốc độ theo giờ, phím tắt và sao lưu cài đặt.
 - **Điều khiển:** điện thoại, dòng lệnh, trợ lý AI (MCP) và tập lệnh aria2. Ban đầu tất cả đều tắt.
 - **Ngoài ra:** trao đổi tệp với thiết bị ở gần (LocalSend), tải bộ sưu tập ảnh, lấy riêng vài tệp trong ZIP trên mạng, dịch phụ đề trên máy Mac (macOS 15 trở lên), tách video theo chương, tạo torrent và chỉ tải qua VPN.
+- Chờ các buổi phát trực tiếp sắp tới, ghép nhiều đoạn, nén video vừa dung lượng, lưu lời bài hát, mô tả và thông tin cho thư viện media.
+- Dùng nhiều mạng cùng lúc, lên lịch hàng đợi theo ngày trong tuần, giới hạn số tệp tải trên mỗi trang và gửi tin nhắn khi hoàn tất.
 - **Riêng tư.** Không tài khoản, không quảng cáo, không phân tích sử dụng. Tiện ích không đọc cookie.
 
 <a id="limits"></a>
@@ -189,6 +192,7 @@ Hướng dẫn chi tiết có bằng tiếng Anh và tiếng Trung:
 
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
+- [Server for a NAS](../server.md)
 - [Plug-ins](../plugins.md)
 - [Development](../development.md)
 - [Contributing](../../CONTRIBUTING.md)

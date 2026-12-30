@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Petsa ng bisa: 2027-01-01
+Petsa ng bisa: 2027-01-02
 
 ## Sa madaling salita
 
@@ -36,7 +36,9 @@ Saklaw ng patakarang ito ang Download Manager (“ang app”) at ang extension n
 - Estadistika: kung gaano karami ang natapos bawat araw mula sa bawat site, hanggang 400 araw. Puwede mo itong i-clear sa pahina nito.
 - Pananalita para sa subtitle. Kinikilala ito sa Mac mo at hindi kailanman ina-upload. Maaaring mag-download ang macOS ng speech model mula sa Apple.
 - Isinasalin ng macOS ang mga subtitle sa Mac mo, at walang ina-upload ang app. Maaaring mag-download ang macOS ng mga wika mula sa Apple.
+- Kung hahayaan mong mahanap ng Spotlight ang mga download mo, ibinibigay ng app sa macOS ang mga pangalan, lokasyon, site at tala ng mga ito para sa paghahanap sa Mac na ito. Kapag in-off mo ito, aalisin ng app ang mga iyon.
 - Mga backup ng setting, na sine-save lang kung saan mo pinili. Nakalista rito ang mga subscription, patakaran sa site, at folder mo, kaya ituring itong pribado.
+- Ang mga komento at paglalarawang sine-save mo ay naglalaman ng isinulat ng ibang tao, madalas kasama ang pangalan nila. Igalang ang privacy nila kung ipapasa mo ang mga file na ito.
 - Nasa file para sa paglipat ng mga download sa ibang Mac ang mga link at ang mga bahaging na-download na. Ibigay lang ito sa mga pinagkakatiwalaan mo.
 - Binabasa lang ang clipboard kung i-on mo ang “Bantayan ang clipboard para sa mga link ng download”.
 - Kung pumili ka ng shortcut na tatakbo pagkatapos ng bawat download, ipapasa rito ang natapos na file.
@@ -77,6 +79,7 @@ Hindi tumatakbo ang extension sa mga pribadong window maliban kung papayagan mo 
 - Direktang kumokonekta ang app sa site na nagho-host ng file o video at sa mga content server nito. Makikita nila ang IP address mo at kung minsan ang address ng pinagmulang pahina, gaya kapag gumagamit ka ng browser. Maaaring nasa ibang bansa sila, at umiiral ang sarili nilang mga patakaran sa privacy.
 - Nakikita rin nila ang mga teknikal na detalye tulad ng oras, hinihinging file, bilang ng koneksiyon, at maikling tekstong may pangalan ng app o ng isang browser. Kung naka-sign in ka, puwede nilang iugnay ang download sa account mo.
 - Kung maglalagay ka ng ilang address para sa isang file, o kung may binabanggit na ibang server ang plug-in o listahan, kumokonekta rin ang app sa mga iyon.
+- Kung papayagan mo ang app na gumamit ng ilang network para sa isang file, makikita ng site ang IP address ng bawat isa.
 - Kung mag-set ka ng proxy, dadaan dito ang mga karaniwang pag-download ng file. Hindi ito ginagamit ng mga video, site grabber, listahan ng file, subscription, plug-in, SFTP, at BitTorrent.
 - Nagsisimula sa http sa halip na https ang ilang address. Hindi naka-encrypt ang data na ipinapadala roon, kaya makikita ito ng nagpapatakbo ng network mo.
 
@@ -92,6 +95,9 @@ Hindi tumatakbo ang extension sa mga pribadong window maliban kung papayagan mo 
 - Kapag pumipili ng mga file mula sa link, hinihingi ang listahan ng file sa GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain, o sa server na inilagay mo.
 - Kapag inaalis ang mga bahaging may sponsor, ipinapadala sa sponsor.ajay.app ang unang apat na character ng fingerprint (SHA-256) ng ID ng video sa YouTube. Hinahanap ng app ang video mo sa mismong Mac mo.
 - Kinokontak ng mga subscription ang bawat address na sinubscribe mo nang isang beses kada oras habang bukas ang app.
+- Kapag naghahanap ng lyrics, ipinapadala sa lrclib.net ang pamagat ng kanta at ang artist kung alam. Galing sa site ng video ang mga paglalarawan, komento at lumulutang na komento.
+- Habang naghihintay ng live stream, tinatanong ng app ang site nang mga isang beses bawat minuto kung nagsimula na ito.
+- Kung maglalagay ka ng address para sa mga mensahe, ipinapadala roon ng app ang pangalan ng file, laki, pangalan ng site at resulta tuwing matatapos o mabibigo ang isang download. Maaaring itago ito ng serbisyong pinili mo.
 - Kung i-on mo ang pampublikong listahan ng tracker, dina-download ito mula sa GitHub nang isang beses kada araw. Hindi ito ginagamit ng mga pribadong torrent.
 - Kung i-on mo ang pagsuri ng bersyon, tinatanong ng app sa GitHub ang numero ng pinakabagong bersyon nang isang beses kada araw.
 - Kapag ina-update mo ang app, dina-download ito mula sa GitHub. Dina-download ang video engine mula sa PyPI kapag nag-click ka, o isang beses sa isang araw kung io-on mo iyon.
@@ -106,6 +112,7 @@ Hindi tumatakbo ang extension sa mga pribadong window maliban kung papayagan mo 
 - Sine-save ng browser ng telepono ang sarili nitong key para hindi mo na kailangang i-scan ulit ang code. Para alisin ito, burahin ang data ng pahinang iyon sa browser. Gamitin lang ang feature na ito sa mga network na pinagkakatiwalaan mo.
 - Habang bukas ang window ng mga kalapit na device, o kung papayagan mong tumanggap kahit isara ito, ipinapaalam ng Mac mo ang pangalan at address nito sa lokal na network. Makikita ito ng iba sa network na iyon. Diretsong pumupunta ang mga file mula sa isang device papunta sa isa pa, hindi dumadaan sa server sa internet.
 - Naka-encrypt ang paglipat sa pagitan ng dalawang app maliban kung in-off ito ng kabilang device. Hindi naka-encrypt ang pahina para sa mga browser, kaya gamitin lang ito sa mga pinagkakatiwalaang network.
+- Kung magkokonekta ka ng NAS, doon nakatago ang mga link na ipinapadala mo at ang listahan ng download, at ang NAS mismo ang kumokonekta sa mga site. Mananatili ang key sa folder na FluxLocal hanggang idiskonekta mo ang NAS. May lagda ang mga kahilingan pero hindi naka-encrypt. Walang ipinapadala ang server sa may-akda.
 - Makikita ng AI assistant na ikinokonekta mo ang listahan ng download mo. Umiiral ang patakaran sa privacy ng nagbibigay nito sa kung ano ang gagawin nito rito.
 
 ## 9. Ang hindi ginagawa ng app

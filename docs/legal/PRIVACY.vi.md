@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Ngày có hiệu lực: 2027-01-01
+Ngày có hiệu lực: 2027-01-02
 
 ## Tóm tắt
 
@@ -36,7 +36,9 @@ Chính sách này áp dụng cho Download Manager (“ứng dụng”) và tiệ
 - Thống kê: mỗi ngày tải xong bao nhiêu từ từng trang web, tối đa 400 ngày. Bạn có thể xóa trên trang thống kê.
 - Giọng nói dùng cho phụ đề. Giọng nói được nhận dạng trên máy Mac của bạn và không bao giờ được tải lên. macOS có thể tải một mô hình giọng nói từ Apple.
 - macOS dịch phụ đề ngay trên máy Mac của bạn và ứng dụng không tải gì lên. macOS có thể tải ngôn ngữ từ Apple.
+- Nếu bạn cho Spotlight tìm các tệp đã tải, ứng dụng sẽ đưa tên, vị trí, trang web và ghi chú của chúng cho macOS để tìm kiếm trên máy Mac này. Khi bạn tắt, ứng dụng sẽ gỡ chúng đi.
 - Bản sao lưu cài đặt, chỉ được lưu ở nơi bạn chọn. Chúng chứa các mục đăng ký theo dõi, quy tắc trang web và thư mục của bạn, vì vậy hãy giữ riêng tư.
+- Bình luận và mô tả bạn lưu có nội dung do người khác viết, thường kèm tên của họ. Hãy tôn trọng quyền riêng tư của họ nếu bạn chuyển các tệp này cho người khác.
 - Tệp dùng để chuyển tải xuống sang máy Mac khác chứa liên kết và các phần đã tải. Chỉ đưa cho người bạn tin tưởng.
 - Bảng nhớ tạm chỉ được đọc nếu bạn bật “Theo dõi liên kết tải trong bộ nhớ tạm”.
 - Nếu bạn chọn một phím tắt để chạy sau mỗi lần tải, tệp đã tải xong sẽ được chuyển cho phím tắt đó.
@@ -77,6 +79,7 @@ Tiện ích không chạy trong cửa sổ riêng tư, trừ khi bạn cho phép
 - Ứng dụng kết nối trực tiếp với trang web lưu trữ tệp hoặc video và với các máy chủ nội dung của trang đó. Họ có thể thấy địa chỉ IP của bạn và đôi khi cả địa chỉ trang nguồn, giống như khi bạn dùng trình duyệt. Họ có thể ở nước khác, và chính sách quyền riêng tư của họ được áp dụng.
 - Họ cũng thấy các chi tiết kỹ thuật như thời gian, tệp được yêu cầu, số kết nối và một đoạn chữ ngắn nêu tên ứng dụng hoặc một trình duyệt. Nếu bạn đã đăng nhập, họ có thể gắn lượt tải với tài khoản của bạn.
 - Nếu bạn nhập nhiều địa chỉ cho một tệp, hoặc phần bổ trợ hay danh sách nêu các máy chủ khác, ứng dụng cũng kết nối tới chúng.
+- Nếu bạn cho ứng dụng dùng nhiều mạng cho một tệp, trang web sẽ thấy địa chỉ IP của từng mạng.
 - Nếu bạn đặt proxy, các tệp tải thông thường sẽ đi qua đó. Video, tính năng thu thập trang web, danh sách tệp, mục đăng ký theo dõi, phần bổ trợ, SFTP và BitTorrent không dùng proxy.
 - Một số địa chỉ bắt đầu bằng http thay vì https. Dữ liệu gửi tới đó không được mã hóa, nên người vận hành mạng của bạn có thể xem được.
 
@@ -92,6 +95,9 @@ Tiện ích không chạy trong cửa sổ riêng tư, trừ khi bạn cho phép
 - Khi bạn chọn tệp từ một liên kết, danh sách tệp được yêu cầu từ GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain hoặc máy chủ bạn đã nhập.
 - Khi bỏ các đoạn tài trợ, bốn ký tự đầu của dấu vân tay (SHA-256) tạo từ ID video YouTube được gửi đến sponsor.ajay.app. Ứng dụng tìm video của bạn ngay trên máy Mac của bạn.
 - Các mục đăng ký theo dõi liên hệ từng địa chỉ bạn đã đăng ký mỗi giờ một lần khi ứng dụng đang mở.
+- Khi tra lời bài hát, tên bài và nghệ sĩ (nếu biết) được gửi tới lrclib.net. Mô tả, bình luận và bình luận chạy lấy từ trang web của video.
+- Khi chờ một buổi phát trực tiếp, ứng dụng hỏi trang web khoảng mỗi phút một lần xem đã bắt đầu chưa.
+- Nếu bạn nhập địa chỉ nhận tin nhắn, mỗi khi một lượt tải hoàn tất hoặc thất bại, ứng dụng sẽ gửi tới đó tên tệp, dung lượng, tên trang web và kết quả. Dịch vụ bạn chọn có thể lưu lại.
 - Nếu bạn bật danh sách tracker công khai, danh sách được tải từ GitHub mỗi ngày một lần. Torrent riêng tư không dùng danh sách này.
 - Nếu bạn bật kiểm tra phiên bản, ứng dụng hỏi GitHub số phiên bản mới nhất mỗi ngày một lần.
 - Khi bạn cập nhật, ứng dụng được tải từ GitHub. Bộ xử lý video được tải từ PyPI khi bạn bấm, hoặc mỗi ngày một lần nếu bạn bật tùy chọn đó.
@@ -106,6 +112,7 @@ Tiện ích không chạy trong cửa sổ riêng tư, trừ khi bạn cho phép
 - Trình duyệt trên điện thoại lưu khóa của mình để bạn không phải quét mã lại. Muốn xóa, hãy xóa dữ liệu của trang đó trong trình duyệt. Chỉ dùng tính năng này trong mạng bạn tin tưởng.
 - Khi cửa sổ thiết bị ở gần đang mở, hoặc nếu bạn cho phép nhận tệp sau khi đóng, máy Mac sẽ thông báo tên và địa chỉ của nó trong mạng nội bộ. Người khác trong mạng đó có thể thấy. Tệp đi thẳng từ thiết bị này sang thiết bị kia, không qua máy chủ trên internet.
 - Việc truyền giữa hai ứng dụng được mã hóa, trừ khi thiết bị kia đã tắt. Trang dành cho trình duyệt không được mã hóa, nên chỉ dùng trên mạng bạn tin tưởng.
+- Nếu bạn kết nối NAS, các liên kết bạn gửi và danh sách tải được lưu ở đó, và NAS tự kết nối tới các trang web. Khóa nằm trong thư mục FluxLocal cho đến khi bạn ngắt kết nối NAS. Yêu cầu có chữ ký nhưng không được mã hóa. Máy chủ không gửi gì cho tác giả.
 - Trợ lý AI bạn kết nối có thể thấy danh sách tải xuống của bạn. Chính sách quyền riêng tư của nhà cung cấp trợ lý áp dụng cho những gì trợ lý làm với danh sách đó.
 
 ## 9. Những gì ứng dụng không làm

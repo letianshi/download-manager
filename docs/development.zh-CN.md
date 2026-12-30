@@ -39,6 +39,9 @@ bash test.sh
 | Source/mac.swift、mactools.swift | 菜单栏、拖放、监视文件夹、网站公布的校验值、开发者签名和访达信息 |
 | Source/plus.swift | 视频转换、设置备份、快捷指令、检查新版本 |
 | Source/captions.swift、media.swift | 自动生成字幕、翻译字幕、制作种子 |
+| Source/links.swift, network.swift | 迅雷链接和复制的命令、多个网络、每个网站的限制、按星期安排 |
+| Source/convert.swift, live.swift, library.swift | 弹幕、指定大小、音量、歌曲信息、歌词和 NFO；等待开播；发消息和聚焦搜索 |
+| Source/nas.swift, Server/ | 控制 NAS 上的服务端，以及服务端本身 |
 | Source/updates.swift | 更新应用和视频引擎 |
 | Source/gate.swift | 热点和 VPN 规则、检查连接 |
 | Source/collect.swift | 图集、把任务搬到另一台 Mac |

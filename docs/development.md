@@ -40,6 +40,9 @@ bash test.sh
 | Source/mac.swift, mactools.swift | Menu bar, drag and drop, watched folder, published checksums, developer signatures and Finder info |
 | Source/plus.swift | Video conversion, settings backup, shortcuts and the version check |
 | Source/captions.swift, media.swift | Subtitles from speech, subtitle translation, making torrents |
+| Source/links.swift, network.swift | Thunder links and copied commands, several networks, limits per site, weekly schedules |
+| Source/convert.swift, live.swift, library.swift | Bullet comments, size limit, loudness, song info, lyrics and NFO; waiting for live streams; messages and Spotlight |
+| Source/nas.swift, Server/ | Controlling the server for a NAS, and the server itself |
 | Source/updates.swift | Updating the app and the video engine |
 | Source/gate.swift | Hotspot and VPN rules, connection check |
 | Source/collect.swift | Image galleries, moving downloads to another Mac |

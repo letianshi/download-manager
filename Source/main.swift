@@ -241,6 +241,7 @@ struct Preferences:Codable{
  var btUpload:Int?
  var textScale:Double?
  var engineAuto:Bool?, saver:Bool?, vpnOnly:Bool?, nearby:Bool?
+ var nets:Bool?, perSite:Int?, beside:[String]?, spotlight:Bool?, hook:String?
  var menuProgress:Bool?, whereFrom:Bool?, finderTags:Bool?, watch:String?
  var appearance:String?
  var keepAwake:Bool?, notify:Bool?, cli:Bool?, phone:Bool?
@@ -287,7 +288,7 @@ extension Worker{
   let p=Process(),pipe=Pipe()
   p.currentDirectoryURL=d;p.executableURL=python;p.arguments=["-I","-B",helper("transfer")];p.environment=Gate.env
   p.standardInput=pipe;p.standardError=FileHandle.nullDevice
-  let cfg:[String:Any]=["ua":x.browser != true ? (prefs.userAgent ?? ""):"","url":x.url.absoluteString,"size":total,"count":connections,"tag":tag,"validator":validator,"timeout":prefs.timeout,"retries":prefs.retries,"rate":x.speedLimit ?? 0,"referer":x.referer ?? "","follow":follow,"mirrors":(x.mirrors ?? []).map(\.absoluteString)]
+  let cfg:[String:Any]=["ua":x.browser != true ? (prefs.userAgent ?? ""):"","url":x.url.absoluteString,"size":total,"count":connections,"tag":tag,"validator":validator,"timeout":prefs.timeout,"retries":prefs.retries,"rate":x.speedLimit ?? 0,"referer":x.referer ?? "","follow":follow,"mirrors":(x.mirrors ?? []).map(\.absoluteString),"nets":Nets.extra(prefs)]
   let input=try JSONSerialization.data(withJSONObject:cfg)
   lock.lock()
   if stopped{lock.unlock();throw CancellationError()}
@@ -443,7 +444,7 @@ struct Advanced:View{
  @ObservedObject var m:Model
  var body:some View{
   HStack(spacing:0){
-   ForEach(["常规","文件类型","连接","保存至","下载","代理","站点登录"],id:\.self){label in
+   ForEach(["常规","文件类型","连接","保存至","下载","完成后","代理","站点登录"],id:\.self){label in
     Button{m.tab=label}label:{
      Text(tr(label)).lineLimit(tr(label).contains(where:{$0==" " || $0=="-"}) ? 2:1).multilineTextAlignment(.center).minimumScaleFactor(0.8).padding(.vertical,7).padding(.horizontal,2).frame(maxWidth:.infinity,maxHeight:.infinity).background(m.tab==label ? Color.paper:Color.strip).overlay(alignment:.top){if m.tab==label{Color.blue.frame(height:2)}}
     }.buttonStyle(.plain)
@@ -485,7 +486,7 @@ struct Advanced:View{
      Text("每");TextField("",value:Binding(get:{m.prefs.quotaHours ?? 1},set:{m.prefs.quotaHours=max(1,$0)}),format:.number).frame(width:40).accessibilityLabel(tr("下载限额"))
      Text("小时最多");TextField("",value:Binding(get:{m.prefs.quotaMB ?? 1000},set:{m.prefs.quotaMB=max(1,$0)}),format:.number).frame(width:70).accessibilityLabel(tr("下载限额"));Text("MB")
     }
-    UploadLimit(m:m);Divider();GateOptions(m:m)
+    UploadLimit(m:m);Divider();NetOptions(m:m);Divider();GateOptions(m:m)
    }.padding().frame(maxWidth:.infinity,alignment:.leading)}
    }else if m.tab=="保存至"{
    VStack(alignment:.leading,spacing:16){
@@ -518,6 +519,8 @@ struct Advanced:View{
     Toggle("续传时忽略文件修改时间变化",isOn:Binding(get:{m.prefs.ignoreMtime ?? false},set:{m.prefs.ignoreMtime=$0}))
     Text("仅在服务器没有 ETag 时生效。文件内容变化但长度不变时可能拼接出错误文件，默认关闭。").font(.caption).foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
    }.padding()
+   }else if m.tab=="完成后"{
+   VStack(alignment:.leading,spacing:10){LibraryOptions(m:m);Spacer(minLength:0)}.padding()
    }else if m.tab=="站点登录"{
    VStack(alignment:.leading,spacing:8){
     Text("以下站点通过浏览器登录会话接入 Download Manager").bold()
@@ -661,6 +664,12 @@ class Worker: @unchecked Sendable {
    return result
   }
   if item.stream==true {
+   if item.options?.wait==true{
+    let plain=["m3u8","mpd"].contains(item.url.pathExtension.lowercased()),u=plain ? Self.live(item.url,item.referer,item.quality):FileTools.liveSource(item.url,item.options?.cap,engineTools)
+    try check()
+    // 直播已经结束而手里有录好的部分，就用录好的
+    if u != nil || !recorded(d).isEmpty{if Gate.strict{throw Failure(tunnelLimit)};var y=item;if !plain{y.referer=item.url.absoluteString};return try record(y,u,report)}
+   }
    if item.tracks==nil,let u=Self.live(item.url,item.referer,item.quality){if Gate.strict{throw Failure(tunnelLimit)};return try record(item,u,report)}
    let tmp=path("assembled")
    let p=Process()
@@ -705,7 +714,7 @@ class Worker: @unchecked Sendable {
    }
    try check()
    if p.terminationStatus != 0{
-    // 日志可能含带签名的地址，只用于归类，读完即删
+    // 日志可能⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠含带签名的地址，只用于归类，读完即删
     let log=(try? String(contentsOf:logFile,encoding:.utf8)) ?? ""
     if log.contains("FLUXVPN"){throw Failure(tunnelLimit)}
     if log.localizedCaseInsensitiveContains("redirection detected"){throw Failure("视频页对 Download Manager 返回跳转，请在网页播放后从浮窗选择画质")}
@@ -720,7 +729,7 @@ class Worker: @unchecked Sendable {
    report(size(tmp),size(tmp),1)
    return try finish(item,tmp,d)
   }
-  // FTP：⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠单连接下载，已有部分用 REST 续传
+  // FTP：单连接下载，已有部分用 REST 续传
   if item.url.scheme?.lowercased()=="ftp"{
    let part=path("ftp.part"),head=path("head")
    try Data().write(to:head)
@@ -762,7 +771,7 @@ class Worker: @unchecked Sendable {
   let n=ranged && !single ? min(item.count,max(1,Int(total/524288))) : 1
   try (ranged && tag != nil ? "是":"否").write(to:path("resume"),atomically:true,encoding:.utf8)
   connections=n
-  // 换过地址、有多个地址或已有动态进度时一律走动态传输
+  // 换过地址⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠、有多个地址或已有动态进度时一律走动态传输
   let held=kept(item),wide=held.ranges || held.moved || item.mirrors?.isEmpty==false
   if held.moved,!ranged || tag==nil{throw Failure("新地址不支持续传，原来的进度已保留")}
   if basic==nil,ranged,total>0,wide || (prefs.adaptive && n>1 && total>=4194304 && !fm.fileExists(atPath:path("stamp").path)),let tag,prefs.route(item.url).isEmpty{
@@ -841,7 +850,7 @@ class Worker: @unchecked Sendable {
  static let outputLock=NSLock()
  func finish(_ item:Item,_ tmp:URL,_ d:URL)throws->URL{
   if staging{try check();return tmp}
-  // 网站公布⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠了校验值的先核对，不一致就不放进下载目录
+  // 网站公布了校验值的先核对，不一致就不放进下载目录
   if let s=item.sum,try FileTools.digest(tmp,s.count) != s{try? fm.removeItem(at:d);throw Failure("文件与校验值不一致，请重新下载")}
   Self.outputLock.lock();defer{Self.outputLock.unlock()}
   try check()
@@ -1049,16 +1058,16 @@ class Model:ObservableObject{
  var openMain:(()->Void)?
  func showMain(){guard agreed else{return};NSApp.activate(ignoringOtherApps:true);openMain?()}
  func storePrefs(){try? JSONEncoder().encode(prefs).write(to:root.appendingPathComponent("settings.json"),options:.atomic)}
- // 复制了带下载扩展名的链接时直接弹出下载文件信息
+ // 复制了带⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠下载扩展名的链接时直接弹出下载文件信息
  var clipCount=NSPasteboard.general.changeCount
  func watchClipboard(){
   let pb=NSPasteboard.general
   guard pb.changeCount != clipCount else{return}
   clipCount=pb.changeCount
-  guard prefs.clip,page.isEmpty,let s=pb.string(forType:.string)?.trimmingCharacters(in:.whitespacesAndNewlines),!s.contains("\n"),let u=URL(string:s),["http","https"].contains(u.scheme?.lowercased() ?? ""),u.host != nil,u.user==nil else{return}
+  guard prefs.clip,page.isEmpty,let raw=pb.string(forType:.string)?.trimmingCharacters(in:.whitespacesAndNewlines),raw.utf8.count<20000,case let s=Links.plain(raw),!s.contains("\n"),let u=URL(string:s),["http","https"].contains(u.scheme?.lowercased() ?? ""),u.host != nil,u.user==nil else{return}
   let ext=u.pathExtension.lowercased()
   guard !ext.isEmpty,prefs.extensions.lowercased().split(separator:" ").contains(Substring(ext)),!items.contains(where:{$0.url==u}) else{return}
-  clearAuth();editing=nil;media=false;link=s;info()
+  clearAuth();editing=nil;media=false;link=raw;info()
   if page=="下载文件信息"{showMain()}
  }
  @Published var rememberDir=false
@@ -1071,7 +1080,7 @@ class Model:ObservableObject{
   let show:(Int64?)->Void={n in DispatchQueue.main.async{if self.probeToken==token{self.probed=n.map(bytes) ?? "未知"}}}
   URLSession.shared.dataTask(with:r){_,response,_ in
    if let h=response as? HTTPURLResponse,(200..<300).contains(h.statusCode),h.expectedContentLength>0{return show(h.expectedContentLength)}
-   // 部分服务⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠器不支持 HEAD：改用只取 1 字节的 Range 请求，收到响应头即取消
+   // 部分服务器不支持 HEAD：改用只取 1 字节的 Range 请求，收到响应头即取消
    var g=URLRequest(url:u,timeoutInterval:10);g.setValue("bytes=0-0",forHTTPHeaderField:"Range");g.setValue("DownloadManager/"+version,forHTTPHeaderField:"User-Agent")
    let probe=SizeProbe(show)
    URLSession(configuration:.ephemeral,delegate:probe,delegateQueue:nil).dataTask(with:g).resume()
@@ -1114,7 +1123,7 @@ class Model:ObservableObject{
  @Published var look:URL?
  var placed:URL?
  @Published var video=VideoOptions()
- var batchFrom:String?
+ var batchFrom:String?, linkFrom:String?
  @Published var folder=downloads
  @Published var note=""
  @Published var kind="常规"
@@ -1152,7 +1161,7 @@ class Model:ObservableObject{
   store.set(queueNames,forKey:"queueNames");store.set(stops,forKey:"queueStops")
   chooseQueue("主下载队列");save()
  }
- // 每 N 小时最多下载 M MB，用完暂停，下个周期自动继续
+ // 每 N ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠小时最多下载 M MB，用完暂停，下个周期自动继续
  var quotaStart=Date(), quotaUsed:Int64=0, quotaPaused=Set<UUID>()
  @Published var quotaUntil:Date?
  var quotaNote:String{
@@ -1171,7 +1180,7 @@ class Model:ObservableObject{
   }
  }
  func playSound(_ name:String){if let s=NSSound(named:NSSound.Name(name)){s.play()}else{NSSound.beep()}}
- // 完成后运⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠行指定程序，[File] 替换为文件路径；不经过 shell
+ // 完成后运行指定程序，[File] 替换为文件路径；不经过 shell
  func scan(_ id:UUID,_ file:URL){
   guard let path=prefs.scanPath,!path.isEmpty,fm.isExecutableFile(atPath:path) else{return}
   let args=(prefs.scanArgs ?? "[File]").split(separator:" ").map{$0=="[File]" ? file.path:String($0)}
@@ -1201,12 +1210,12 @@ class Model:ObservableObject{
   else{prefs.proxy="";proxyNote="系统未设置手动代理（自动配置脚本不支持），已清空"}
  }
  func stopQueue(_ name:String){manualStops.insert(name);pause(items.filter{$0.inQueue && $0.queue==name})}
- // 队列完成后可关机；失败的文件每 30 秒检查一次并移到队尾
+ // 队列完成⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠后可关机；失败的文件每 30 秒检查一次并移到队尾
  @Published var doneActions=(store.dictionary(forKey:"queueDone") as? [String:String]) ?? [:]
  var busyQueues=Set<String>(), manualStops=Set<String>(), lastRetry=Date()
  let queueRetryLimit=5
  func failed(_ x:Item)->Bool{
-  x.file==nil && active[x.id]==nil && !["等待中",waitNote,"已暂停","等待中 · 确认","连接中"].contains(x.state) && !x.state.hasPrefix("下载中")
+  x.file==nil && active[x.id]==nil && !x.waiting && !["等待中",waitNote,"已暂停","等待中 · 确认","连接中"].contains(x.state) && !x.state.hasPrefix("下载中")
  }
  func pending(_ q:String)->Bool{
   items.contains{x in x.inQueue && x.queue==q && (active[x.id] != nil || x.waiting || (failed(x) && (x.queueRetries ?? 0)<queueRetryLimit))}
@@ -1236,7 +1245,7 @@ class Model:ObservableObject{
   let t=Timer(timeInterval:60,repeats:false){_ in NSApp.abortModal()};RunLoop.main.add(t,forMode:.modalPanel)
   NSApp.activate(ignoringOtherApps:true)
   let r=a.runModal();t.invalidate()
-  // 默认按钮⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠是取消；倒计时结束（abort）或点立即执行才执行
+  // 默认按钮是取消；倒计时结束（abort）或点立即执行才执行
   guard r == .alertSecondButtonReturn || r == .abort else{return}
   if action=="退出 Download Manager"{NSApp.terminate(nil);return}
   if action=="让 Mac 睡眠"{sleepNow();return}
@@ -1245,7 +1254,7 @@ class Model:ObservableObject{
    let p=Process();p.executableURL=URL(fileURLWithPath:"/usr/bin/osascript");p.arguments=["-e","tell application \"System Events\" to shut down"];try? p.run()
   }
  }
- // 启动顺序：数组下标越大越先开始（pump 倒序遍历）
+ // 启动顺序⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠：数组下标越大越先开始（pump 倒序遍历）
  func queueOrder(_ q:String)->[Item]{items.filter{$0.inQueue && $0.queue==q}.reversed()}
  func moveInQueue(_ x:Item,_ earlier:Bool){
   let idx=items.indices.filter{items[$0].inQueue && items[$0].queue==x.queue}
@@ -1254,7 +1263,7 @@ class Model:ObservableObject{
   guard idx.indices.contains(n) else{return}
   items.swapAt(idx[k],idx[n]);save()
  }
- // 限速器：⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠开启时新开始的普通任务按全局限速；切换后让正在下载的普通任务按新设置重新连接
+ // 限速器：开启时新开始的普通任务按全局限速；切换后让正在下载的普通任务按新设置重新连接
  func applyLimiter(){
   try? JSONEncoder().encode(prefs).write(to:root.appendingPathComponent("settings.json"),options:.atomic)
   restart(items.filter{active[$0.id] != nil && $0.stream != true && $0.sessionSource != true}.map(\.id))
@@ -1320,7 +1329,7 @@ class Model:ObservableObject{
    }else{queueTick();return}
   }
   if Gate.shared.reason != nil{queueTick();return}
-  for x in items.reversed() where active.count + (incoming != nil && preview != nil ? 1:0)<limit && x.state=="等待中" && (x.scheduled ?? .distantPast)<=Date(){start(x)}
+  for x in items.reversed() where active.count + (incoming != nil && preview != nil ? 1:0)<limit && x.state=="等待中" && (x.scheduled ?? .distantPast)<=Date() && room(x){start(x)}
   queueTick()
  }
  func enqueue(_ x:Item){
@@ -1367,7 +1376,7 @@ if entry.folder==nil{entry.folder=home(entry.kind,entry.url)};entry.added=Date()
   }
   try? fm.createDirectory(at:root,withIntermediateDirectories:true)
   if let data=try? Data(contentsOf:db),let list=try? JSONDecoder().decode([Item].self,from:data){
-   items=list.filter{$0.state != "等待中 · 确认"}.map{var x=$0;if x.state==waitNote{x.state="等待中"};if x.file==nil && x.state != "等待中" && !x.state.hasPrefix("登录已失效"){x.state="已暂停"};x.speed=0;return x}
+   items=list.filter{$0.state != "等待中 · 确认"}.map{var x=$0;if x.state==waitNote || x.state.hasPrefix(liveNote){x.state="等待中"};if x.file==nil && x.state != "等待中" && !x.state.hasPrefix("登录已失效"){x.state="已暂停"};x.speed=0;return x}
   }
  }
  func receive(){
@@ -1389,7 +1398,7 @@ if entry.folder==nil{entry.folder=home(entry.kind,entry.url)};entry.added=Date()
    if items.contains(where:{$0.id==id}) {continue}
    var x=Item(id:id,url:u,name:name,count:conn(u),speedLimit:rate,sessionSource:obj["session"] as? Bool,browser:true,expected:obj["size"] as? Int64)
    if obj["video"] as? Bool == true && obj["stream"] as? Bool == true{x.stream=true;x.sessionSource=false;if let q=obj["quality"] as? Int,(1...16384).contains(q){x.quality=q}
-    // 只接受 https 站点来源，不含路径和参数
+    // 只接受 ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠https 站点来源，不含路径和参数
     if let r=obj["referer"] as? String,r.range(of:#"^https://[a-z0-9.-]+/$"#,options:.regularExpression) != nil{x.referer=r}
     if u.host=="www.bilibili.com" || u.host?.hasSuffix(".bilibili.com")==true{x.tracks=Tracks(obj["tracks"])}
     if obj["tracks"] != nil,x.tracks==nil{replyBrowser(id,"cancel");continue}
@@ -1408,16 +1417,17 @@ if entry.folder==nil{entry.folder=home(entry.kind,entry.url)};entry.added=Date()
   guard let u=URL(string:link.trimmingCharacters(in:.whitespacesAndNewlines)),["http","https","ftp","sftp"].contains(u.scheme?.lowercased()),u.host != nil,u.user==nil || u.scheme?.lowercased()=="sftp",u.password==nil else{return nil};return u
  }
  func add(){
+  let read=Links.read(link);link=read.url
   if let g=Magnet(link){addMagnet(g);link="";return}
   guard let url else{return}
   let s=url.lastPathComponent.replacingOccurrences(of:"/",with:"_").replacingOccurrences(of:":",with:"_")
   let stream=media || ["mpd","m3u8"].contains(url.pathExtension.lowercased())
   var base=s.isEmpty || s.hasPrefix(".") ? "download":String(s.prefix(100))
-  // 图片地址⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠常把格式写在参数里
+  // 图片地址常把格式写在参数里
   if url.pathExtension.isEmpty,let f=URLComponents(url:url,resolvingAgainstBaseURL:false)?.queryItems?.first(where:{$0.name=="format"})?.value?.lowercased(),["jpg","jpeg","png","webp","gif"].contains(f){base+="."+f}
   let name=stream ? (base as NSString).deletingPathExtension+".mp4":base
   let item=Item(url:url,name:name.utf8.count>230 ? (stream ? "video.mp4":"download.bin"):name,count:conn(url),speedLimit:rate,scheduled:schedule ? when:nil,stream:stream)
-  var entry=item;entry.queued=true;entry.queueName=selectedQueue;entry.referer=batchFrom;link="";media=false;arrange(&entry);enqueue(entry)
+  var entry=item;entry.queued=true;entry.queueName=selectedQueue;entry.referer=read.referer ?? batchFrom;if let n=read.name,!stream{entry.name=n};link="";media=false;arrange(&entry);enqueue(entry)
  }
  func start(_ item:Item){
   let id=item.id
@@ -1427,7 +1437,8 @@ if entry.folder==nil{entry.folder=home(entry.kind,entry.url)};entry.added=Date()
    items[i].state="登录已失效，请在 Chrome 重新登录后从 Download Manager 扩展继续";save();return
   }
   if let r=Gate.shared.reason{items[i].state=r;items[i].queued=true;save();return}
-  if active.count>=limit {items[i].state="等待中";items[i].queued=true;save();return}
+  if Lives.shared.hold(items[i]){items[i].state=liveNote;items[i].queued=true;save();return}
+  if active.count>=limit || !room(item) {items[i].state="等待中";items[i].queued=true;save();return}
   items[i].scheduled=nil
   let w=Worker();w.basic=authorization[id]
   // 没有为本任务单独输入授权时，按「站点登录」匹配；HTTP 授权仅用于 HTTPS，FTP 登录经标准输入传给 curl
@@ -1443,7 +1454,7 @@ if entry.folder==nil{entry.folder=home(entry.kind,entry.url)};entry.added=Date()
   let limit=cap(item)
   DispatchQueue.global().async{[self] in
    var job=item
-   // 进度窗口里单独设置过限速的任务按自己的上限，其余任务跟随限速器
+   // 进度窗口⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠里单独设置过限速的任务按自己的上限，其余任务跟随限速器
    if item.stream != true{job.speedLimit=limit}
    let result=Result{try w.run(job){done,total,n in
     DispatchQueue.main.async{[self] in
@@ -1501,7 +1512,7 @@ func chooseDir(_ current:URL)->URL? {
  return panel.runModal() == .OK ? panel.url:nil
 }
 extension Model {
- // auto⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠：开始下载时自动弹出，遵循「下载进度窗口」选项；用户主动打开时总是显示
+ // auto：开始下载时自动弹出，遵循「下载进度窗口」选项；用户主动打开时总是显示
  func progress(_ id:UUID,auto:Bool=false){
   guard let x=items.first(where:{$0.id==id}) else{return}
   if x.file != nil && !prefs.completed{return}
@@ -1518,17 +1529,21 @@ extension Model {
   if auto && x.file==nil && prefs.progressView=="最小化"{w.orderFront(nil);w.miniaturize(nil)}else{w.makeKeyAndOrderFront(nil)}
  }
  func close(_ id:UUID){windows.removeValue(forKey:id)?.close()}
- func acceptLinks(_ text:String){
+ func acceptLinks(_ raw:String){
+  let one=Links.command(raw) != nil,text=one ? raw:Links.lines(raw).map{Links.command($0)==nil ? Links.plain($0):$0}.joined(separator:"\n")
+  if one{guard page.isEmpty else{return};media=false;link=raw;info();return}
   if openTorrent(text){return}
-  let links=text.components(separatedBy:.newlines).map{$0.trimmingCharacters(in:.whitespaces)}.filter{if let u=URL(string:$0){return ["http","https"].contains(u.scheme) && u.host != nil};return false}
+  let links=text.components(separatedBy:.newlines).map{$0.trimmingCharacters(in:.whitespaces)}.filter{if Links.command($0) != nil{return true};if let u=URL(string:$0){return ["http","https"].contains(u.scheme) && u.host != nil};return false}
   guard !links.isEmpty,page.isEmpty else{return}
   if links.count==1{media=false;link=links[0];info()}else{batch=links.joined(separator:"\n");page="批量下载"}
  }
  func newURL(){
   clearAuth();editing=nil;media=false;link=prefs.clip ? (NSPasteboard.general.string(forType:.string) ?? ""):""
-  if url==nil,Magnet(link)==nil{link=""};page="添加 URL"
+  if url==nil,Magnet(link)==nil,Links.read(link).url==link{link=""};page="添加 URL"
  }
  func info(_ item:Item?=nil){
+  linkFrom=nil;var named:String?
+  if item==nil,incoming==nil{let r=Links.read(link);link=r.url;linkFrom=r.referer;named=r.name}
   if item==nil,openTorrent(link) || (incoming==nil && !media && openListing(link)){return}
   video=item?.options ?? freshVideo
   if let x=item,x.torrent==true{progress(x.id);return}
@@ -1540,7 +1555,7 @@ extension Model {
   media=media || ["m3u8","mpd"].contains(u.pathExtension.lowercased())
   let raw=u.lastPathComponent.replacingOccurrences(of:"/",with:"_").replacingOccurrences(of:":",with:"_")
   let base=raw.isEmpty || raw.hasPrefix(".") || raw.utf8.count>220 ? "download":raw
-  filename=item?.name ?? (media ? (base as NSString).deletingPathExtension+".mp4":base)
+  filename=item?.name ?? named.map{media ? ($0 as NSString).deletingPathExtension+".mp4":$0} ?? (media ? (base as NSString).deletingPathExtension+".mp4":base)
   kind=item?.kind ?? group(filename,u);note=item?.note ?? ""
   folder=item?.file?.deletingLastPathComponent() ?? item?.folder ?? home(kind,u)
   page=item==nil ? "下载文件信息":"文件属性"
@@ -1565,7 +1580,7 @@ extension Model {
    switch a.runModal(){
    case .alertFirstButtonReturn:break
    case .alertSecondButtonReturn:
-    // 用刚点击得到的新地址续传旧任务；不是同一文件就从头下载
+    // 用刚点击⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠得到的新地址续传旧任务；不是同一文件就从头下载
     if old.file==nil,active[old.id]==nil,let fresh=incoming?.tracks,let i=items.firstIndex(where:{$0.id==old.id}){
      if items[i].tracks?.names != fresh.names{try? fm.removeItem(at:old.dir);items[i].done=0}
      items[i].tracks=fresh;save()
@@ -1598,7 +1613,7 @@ extension Model {
    if let draft=incoming{
     items.removeAll{$0.id==draft.id};x.id=draft.id;x.browser=true;x.sessionSource=draft.sessionSource;x.expected=draft.expected;x.quality=draft.url==url ? draft.quality:nil;x.referer=draft.url==url ? draft.referer:nil;x.tracks=draft.url==url ? draft.tracks:nil;incoming=nil
    }
-   x.folder=folder;x.note=note;x.category=kind
+   x.folder=folder;x.note=note;x.category=kind;if x.browser != true,x.referer==nil{x.referer=linkFrom}
    if media,x.tracks==nil,!video.empty{x.options=video}
    if x.browser != true,!media,!auth{x.mirrors=parseMirrors(mirrorText,url)}
    if later{
@@ -1758,7 +1773,7 @@ struct Dialog:View{
       HStack{Text("用户名");TextField("",text:$m.login).accessibilityLabel(tr("用户名"));Text("密码");SecureField("",text:$m.password).accessibilityLabel(tr("密码"))}.disabled(!m.auth)
       if m.auth{Text("仅 HTTPS 普通文件，Basic 授权仅用于此任务，退出后清除。").font(.caption)}
      }
-     VStack{Button("确定"){m.info()}.disabled((m.url==nil || !m.authValid) && Magnet(m.link)==nil).keyboardShortcut(.defaultAction);cancel}.frame(width:82)
+     VStack{Button("确定"){m.info()}.disabled((m.url==nil || !m.authValid) && Magnet(m.link)==nil && Links.read(m.link).url==m.link).keyboardShortcut(.defaultAction);cancel}.frame(width:82)
     }
    case "下载文件信息","文件属性":
     Grid(alignment:.leading,horizontalSpacing:12,verticalSpacing:12){
@@ -1803,6 +1818,8 @@ struct Dialog:View{
     }
    case "选项":Advanced(m:m)
    case "更新":UpdatePage(m:m)
+   case "编辑歌曲信息":SongPage(m:m)
+   case "NAS":NasPage(m:m)
    case "检查连接":CheckupPage(m:m)
    case "翻译字幕":TranslatePage(m:m)
    case "制作种子":MakerPage(m:m)
@@ -1819,6 +1836,7 @@ struct Dialog:View{
     DatePicker("开始时间",selection:$m.when).disabled(!m.schedule)
     Toggle("在指定时间停止队列",isOn:$m.endEnabled)
     DatePicker("停止时间",selection:$m.endTime).disabled(!m.endEnabled)
+    WeekOptions(m:m)
     Picker("队列完成后",selection:Binding(get:{m.doneActions[m.selectedQueue] ?? "无"},set:{m.doneActions[m.selectedQueue]=$0;store.set(m.doneActions,forKey:"queueDone")})){ForEach(["无","让 Mac 睡眠","退出 Download Manager","关闭计算机"],id:\.self){Text(tr($0))}}
     Text("下载顺序（上方先开始）").font(.caption)
     List{ForEach(m.queueOrder(m.selectedQueue)){x in HStack{Text(x.name).lineLimit(1);Spacer();Text(tr(x.status)).foregroundStyle(.secondary);Button("↑"){m.moveInQueue(x,true)}.accessibilityLabel(tr("在队列中上移")+", "+x.name);Button("↓"){m.moveInQueue(x,false)}.accessibilityLabel(tr("在队列中下移")+", "+x.name)}}}.frame(height:110)
@@ -1869,7 +1887,7 @@ struct Panel:View{
  @Environment(\.openWindow) var openWindow
  let headings=["文件名","Q","大小","状态","描述","传输速度","最后尝试日期","添加日期","剩余时间","保存到"]
  var columns:[Int]{headings.indices.filter{$0==0 || !m.hiddenColumns.contains($0)}}
- // 开关与每⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠个任务的速度上限
+ // 开关与每个任务的速度上限
  var limiterMenu:some View{
   Menu("限速器"){
    Toggle("开启限速器",isOn:Binding(get:{m.prefs.limiterOn ?? false},set:{m.prefs.limiterOn=$0;m.applyLimiter()}))
@@ -1925,9 +1943,9 @@ struct Panel:View{
  }
  var menubar:some View{
   HStack(spacing:15){
-   Menu("任务"){Button("添加 URL…"){m.newURL()}.keyboardShortcut("n");Button("批量下载…"){batch()};Button("导入播放列表…"){m.importPlaylist()};Button("订阅…"){m.page="订阅"};Button("打开种子文件…"){m.chooseTorrent()};Button("从链接选择文件…"){_=m.openListing()};Button("下载图集…"){m.addGallery()};Button("制作种子…"){MakerDraft.shared.clear();m.page="制作种子"};Button("站点抓取器…"){m.openSpider()};Divider();actions}
+   Menu("任务"){Button("添加 URL…"){m.newURL()}.keyboardShortcut("n");Button("批量下载…"){batch()};Button("导入播放列表…"){m.importPlaylist()};Button("预约直播…"){m.bookLive()};Button("订阅…"){m.page="订阅"};Button("打开种子文件…"){m.chooseTorrent()};Button("从链接选择文件…"){_=m.openListing()};Button("下载图集…"){m.addGallery()};Button("制作种子…"){MakerDraft.shared.clear();m.page="制作种子"};Button("站点抓取器…"){m.openSpider()};Divider();actions}
    Menu("文件"){Button("从文本导入链接…"){m.loadLinks()};Button("导出链接…"){m.exportLinks()};Button("重复文件…"){m.page="重复文件"};Button("压缩包密码…"){m.editPasswords()};Button("备份设置…"){m.saveBackup()};Button("恢复设置…"){m.loadBackup()};Button("把任务搬到另一台 Mac…"){m.exportTasks()};Button("打开搬来的任务…"){m.importTasks()};Button("和附近的设备互传…"){Nearby.shared.open()};Divider();actions}
-   Menu("下载"){limiterMenu;Divider();Button("新建队列…"){m.page="新建队列"};Button("全部停止"){m.pauseAll()};Button("开始队列"){startQueue()};Button("计划任务"){m.page="计划任务"};Button("网站规则…"){m.page="网站规则"};Button("分时段限速…"){m.page="分时段限速"};Button("自动命名…"){m.page="自动命名"};Divider();Button("手机和命令行…"){m.page="手机和命令行"};Button("插件…"){m.page="插件"};Button("选项"){m.page="选项"}}
+   Menu("下载"){limiterMenu;Divider();Button("新建队列…"){m.page="新建队列"};Button("全部停止"){m.pauseAll()};Button("开始队列"){startQueue()};Button("计划任务"){m.page="计划任务"};Button("网站规则…"){m.page="网站规则"};Button("分时段限速…"){m.page="分时段限速"};Button("自动命名…"){m.page="自动命名"};Divider();Button("手机和命令行…"){m.page="手机和命令行"};Button("用 NAS 下载…"){m.page="NAS"};Button("插件…"){m.page="插件"};Button("选项"){m.page="选项"}}
    Menu("查看"){columnMenu;toolMenu;Button("恢复默认布局"){m.resetLayout()};Divider();Toggle("显示分类",isOn:$m.showTree);Button("放大文字"){m.enlarge(1)}.disabled(zoom>1.3);Button("缩小文字"){m.enlarge(-1)}.disabled(zoom==1);Toggle("悬浮小窗",isOn:Binding(get:{DropSpot.on},set:{DropSpot.show($0);m.objectWillChange.send()}));Button("下载统计…"){m.page="下载统计"};Button("刷新"){m.pump()};Divider();Button{_=chooseLanguage(first:false)}label:{Text(verbatim:"🌐 "+tr("选择语言")+"…")}}
    Menu("帮助"){Button("关于 Download Manager"){m.page="关于 Download Manager"};Button("使用说明"){NSWorkspace.shared.open(homepage)};Button("连接浏览器…"){m.page="连接浏览器"};Button("更新…"){m.page="更新"};Button("无障碍使用说明"){NSWorkspace.shared.open(homepage.appendingPathComponent("blob/main/docs/accessibility"+(language.hasPrefix("zh") ? ".zh-CN":"")+".md"))};Divider();ForEach(["用户协议","隐私政策","第三方许可"],id:\.self){x in Button(x){showDocument(x)}}}
   }.menuStyle(.borderlessButton).menuIndicator(.hidden).fixedSize(horizontal:true,vertical:false).padding(.horizontal,8).frame(maxWidth:.infinity,alignment:.leading).overlay(alignment:.trailing){HStack(spacing:12){UpdateHint();LanguageButton()}.padding(.trailing,12)}.font(.system(size:12*zoom)).frame(height:23*zoom).background(LinearGradient(colors:[Color.paper,Color.bar],startPoint:.top,endPoint:.bottom))
@@ -2024,7 +2042,7 @@ struct Panel:View{
     Button("停止"){m.pause([x])}.disabled(x.file != nil)
     if x.file==nil,x.stream != true,x.torrent != true,x.zip==nil,x.gallery != true{Button("更换下载地址…"){m.info(x)}.disabled(m.active[x.id] != nil)}
     if m.active[x.id] != nil,x.state.contains("正在录制直播"){Button("停止录制并保存"){m.active[x.id]?.finishRecording()}}
-    if x.file==nil,["http","https","ftp"].contains(x.url.scheme?.lowercased() ?? ""),x.torrent != true{Button("检查连接…"){Checkup.shared.look(x)}}
+    if x.file==nil,["http","https","ftp"].contains(x.url.scheme?.lowercased() ?? ""),x.torrent != true{Button("检查连接…"){Checkup.shared.look(x)};if Nas.shared.place != nil,x.url.scheme?.lowercased() != "ftp",x.sessionSource != true{Button("交给 NAS 下载"){m.toNas(x)}}}
     if x.file==nil,m.partial(x) != nil{Button("预览已下载的部分"){m.peek(x)}}
     if Seeds.shared.active(x.id){Button("停止做种"){Seeds.shared.stop(x.id)}}
     Button("显示下载进度"){m.progress(x.id)}
@@ -2082,7 +2100,7 @@ struct Panel:View{
    if agreed,u.isFileURL{m.openTorrentFile(u);m.showMain();return}
    if agreed,u.scheme?.lowercased()=="magnet"{m.openTorrent(u.absoluteString);m.showMain();return}
    guard agreed,u.scheme=="fluxlocal",let args=URLComponents(url:u,resolvingAgainstBaseURL:false)?.queryItems else{return}
-   // 扩展的「下载所选链接 / 下载全部链接」：进入批量下载确认
+   // 扩展的「⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠下载所选链接 / 下载全部链接」：进入批量下载确认
    if u.host=="batch",let list=args.first(where:{$0.name=="urls"})?.value{
     guard m.page.isEmpty else{return};m.batch=list;m.batchFrom=args.first{$0.name=="from"}?.value.flatMap{$0.range(of:#"^https?://[A-Za-z0-9.:-]+/$"#,options:.regularExpression) != nil ? $0:nil};m.page="批量下载";m.showMain();return
    }
@@ -2106,7 +2124,7 @@ struct Panel:View{
   }
  }
 }
-// 关闭主窗⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠口不退出，下载、计划任务和浏览器接管继续在后台运行
+// 关闭主窗口不退出，下载、计划任务和浏览器接管继续在后台运行
 final class SizeProbe:NSObject,URLSessionDataDelegate{
  let done:(Int64?)->Void
  var sent=false
@@ -2130,6 +2148,7 @@ final class MenuAction:NSObject{
 final class AppDelegate:NSObject,NSApplicationDelegate{
  var status:NSStatusItem?
  var timer:Timer?
+ func application(_ a:NSApplication,continue activity:NSUserActivity,restorationHandler:@escaping([any NSUserActivityRestoring])->Void)->Bool{agreed && Spot.open(activity)}
  func applicationShouldTerminateAfterLastWindowClosed(_ sender:NSApplication)->Bool{false}
  func applicationShouldHandleReopen(_ sender:NSApplication,hasVisibleWindows flag:Bool)->Bool{
   if !flag{model.showMain()}
@@ -2141,8 +2160,8 @@ final class AppDelegate:NSObject,NSApplicationDelegate{
  }
  func begin(){
   registerBridge();installExtension();model.clearBusy()
-  Seeds.shared.clean();Notices.shared.setup();Control.shared.apply();Link.shared.start();EngineStore.tidy();if model.prefs.nearby==true{Nearby.shared.start()};Keys.shared.start();FileTools.python=python;FileTools.unlocker=URL(fileURLWithPath:helper("unlock"));if DropSpot.on{DropSpot.show(true)}
-  let t=Timer(timeInterval:0.6,repeats:true){_ in model.receive();model.showIncoming();model.dailyTick();Trackers.refresh();offerExtension();model.watchClipboard();Gate.shared.tick();Speeds.shared.tick();Upgrade.shared.tick();model.pump();let part=DockProgress.fraction(model.items.filter{model.active[$0.id] != nil});DockProgress.shared.update(part);Bar.shared.update(part)}
+  Seeds.shared.clean();Notices.shared.setup();Control.shared.apply();Link.shared.start();EngineStore.tidy();FileTools.more={Gate.extra};if model.prefs.nearby==true{Nearby.shared.start()};Keys.shared.start();FileTools.python=python;FileTools.unlocker=URL(fileURLWithPath:helper("unlock"));if DropSpot.on{DropSpot.show(true)}
+  let t=Timer(timeInterval:0.6,repeats:true){_ in model.receive();model.showIncoming();model.dailyTick();Trackers.refresh();offerExtension();model.watchClipboard();Gate.shared.tick();Weeks.shared.tick();Lives.shared.tick();Spot.shared.tick();Nas.shared.tick();Speeds.shared.tick();Upgrade.shared.tick();model.pump();let part=DockProgress.fraction(model.items.filter{model.active[$0.id] != nil});DockProgress.shared.update(part);Bar.shared.update(part)}
   RunLoop.main.add(t,forMode:.common);timer=t
   let s=NSStatusBar.system.statusItem(withLength:NSStatusItem.squareLength)
   s.button?.identifier=NSUserInterfaceItemIdentifier(revision)

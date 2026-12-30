@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Effective⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ date: 2027-01-01
+Effective⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ date: 2027-01-02
 
 ## In short
 
@@ -92,6 +92,7 @@ The same rules apply when you exchange files with nearby devices. Send only what
 - The author doesn't check plug-ins made by others. The app limits what a plug-in can reach, but no limit is perfect. Add only plug-ins whose source you trust.
 - If you turn on access from a phone, the command line, aria2 programs or an AI assistant, whoever has the key can see your downloads and add new ones. Keep keys and pairing codes to yourself, and revoke them when you no longer need them.
 - An AI assistant can misunderstand you. Check what it has added before you rely on it.
+- If you install the server on a NAS or another computer, you are responsible for running it safely. Use it only on a network you trust and don't open its port to the internet.
 - The app can run a shortcut or shut down the Mac when downloads finish, if you set this up. Save your other work first.
 
 ## 9. Results of processing

@@ -66,7 +66,7 @@ extension Model{
    Divider()
    Button("核对文件…"){self.verify(x)}
    if FileTools.archive(f) != nil{Button("解压"){self.unpack(x)}}
-   if ["视频","音乐"].contains(classify(f.lastPathComponent)){Button("自动生成字幕…"){self.caption(x)};Button("翻译字幕…"){self.translate(x)};Button("按章节拆成多个文件"){self.chapters(x)}}
+   if ["视频","音乐"].contains(classify(f.lastPathComponent)){Button("自动生成字幕…"){self.caption(x)};Button("翻译字幕…"){self.translate(x)};Button("按章节拆成多个文件"){self.chapters(x)};self.sideMenu(x)}
    if classify(f.lastPathComponent)=="视频"{
     self.soundMenu(x)
     self.videoMenu(x)

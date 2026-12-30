@@ -19,6 +19,18 @@ def bound(name):
             return connect
         setattr(socket.socket,how,make(getattr(socket.socket,how)))
 if os.environ.get('FLUX_IF'):bound(os.environ['FLUX_IF'])
+# 指定从哪个⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠网络接口连出去，用来同时使用 Wi-Fi、网线和手机热点
+def through(name,address,timeout):
+    import socket
+    last=OSError('没有地址')
+    for family,kind,proto,_,at in socket.getaddrinfo(address[0],address[1],0,socket.SOCK_STREAM):
+        s=socket.socket(family,kind,proto)
+        try:
+            six=family==socket.AF_INET6;s.settimeout(timeout)
+            s.setsockopt(socket.IPPROTO_IPV6 if six else socket.IPPROTO_IP,125 if six else 25,socket.if_nametoindex(name))
+            s.connect(at);s.setsockopt(socket.IPPROTO_TCP,socket.TCP_NODELAY,1);return s
+        except OSError as e:last=e;s.close()
+    raise last
 class DiskFull(Exception):pass
 FULL=(errno.ENOSPC,getattr(errno,'EDQUOT',errno.ENOSPC))
 def flush(fd):
@@ -36,8 +48,8 @@ MOVED=(301,302,303,307,308)
 BUSY=(408,429,500,502,503,504)
 class Source:
     """文件的一个来源。follow 时先跟随跳转，之后直接向最终地址请求。"""
-    def __init__(self,url,cfg,tag='',validator='ETag'):
-        self.url=url;self.cfg=cfg;self.tag=tag;self.validator=validator;self.total=cfg['size']
+    def __init__(self,url,cfg,tag='',validator='ETag',net=''):
+        self.net=net;self.url=url;self.cfg=cfg;self.tag=tag;self.validator=validator;self.total=cfg['size']
         self.load=0;self.bytes=0;self.strikes=0;self.cooldown=0.0;self.state='checking';self.follow=False;self.lock=threading.Lock();self.version=0;self.renewed=0
         self.aim(url)
     def aim(self,url):
@@ -48,7 +60,9 @@ class Source:
     def alive(self):return self.state=='used'
     def connect(self):
         cls=http.client.HTTPSConnection if self.at.scheme=='https' else http.client.HTTPConnection
-        return cls(self.at.hostname,self.at.port,timeout=self.cfg['timeout'])
+        c=cls(self.at.hostname,self.at.port,timeout=self.cfg['timeout'])
+        if self.net:c._create_connection=lambda a,t=None,s=None:through(self.net,a,t)
+        return c
     def ask(self,conn,start,end):
         headers={'Range':f'bytes={start}-{end-1}','Accept-Encoding':'identity','User-Agent':self.cfg.get('ua') or 'DownloadManager/0.12'}
         if self.cfg.get('referer'):headers['Referer']=self.cfg['referer']
@@ -218,7 +232,7 @@ def transfer(cfg):
         nonlocal checkpoint,durable
         with lock:
             snap=[r[:] for r in ranges]
-            meta=dict(active=list(live),speeds=dict(speeds),splits=len(splits),retries=retries,average=int(net_bytes/max(.001,time.monotonic()-started)),sources=[dict(host=x.at.hostname if x.state!='checking' else urllib.parse.urlsplit(x.url).hostname or '',state=x.state,bytes=x.bytes) for x in sources+waiting] if waiting or len(sources)>1 else [])
+            meta=dict(active=list(live),speeds=dict(speeds),splits=len(splits),retries=retries,average=int(net_bytes/max(.001,time.monotonic()-started)),sources=[dict(host=x.at.hostname if x.state!='checking' else urllib.parse.urlsplit(x.url).hostname or '',state=x.state,bytes=x.bytes,net=x.net) for x in sources+waiting] if waiting or len(sources)>1 else [])
         if sync or time.monotonic()-checkpoint>=1:
             flush(fd)
             durable=snap
@@ -337,7 +351,10 @@ def transfer(cfg):
         if u==cfg['url']:continue
         try:m=Source(u,cfg)
         except ValueError:continue
-        waiting.append(m);threading.Thread(target=join,args=(m,),daemon=True).start()
+        waiting.append(m)
+    # 同一地址再⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠从其他网络连一遍，同样要核对内容
+    for n in dict.fromkeys(cfg.get('nets') or []):waiting.append(Source(cfg['url'],cfg,net=n))
+    for m in list(waiting):threading.Thread(target=join,args=(m,),daemon=True).start()
     try:
         save()
         with futures.ThreadPoolExecutor(count) as pool:

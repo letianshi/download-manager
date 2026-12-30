@@ -62,6 +62,7 @@ Wi-Fi terputus, atau Mac tidur? Aplikasi menyambungnya sendiri. Anda juga boleh 
 - **Simpan bunyinya sahaja, atau satu babak.** Menyimpan M4A atau MP3, memotong klip dan membuat sari kata daripada pertuturan.
 - **Pilih fail daripada GitHub, Hugging Face atau Google Drive.** Tampal pautan dan tandai yang dikehendaki.
 - **Gunakan telefon atau pembantu AI.** Kedua-duanya boleh menambah muat turun.
+- **Serahkan kepada NAS.** Pasang pelayan kecil di sana. Mac atau telefon menghantar pautan, dan muat turun diteruskan walaupun Mac dimatikan.
 
 <a id="look"></a>
 
@@ -132,6 +133,8 @@ Ikut langkah dalam Download Manager untuk menyambungkan Chrome:
 - **Susunan dan automasi:** kategori, nama automatik, peraturan laman, pengekstrakan arkib, carian pendua, langganan, had kelajuan mengikut waktu, pintasan dan sandaran tetapan.
 - **Kawalan:** telefon, baris perintah, pembantu AI (MCP) dan skrip aria2. Pada mulanya semuanya dimatikan.
 - **Selain itu:** bertukar fail dengan peranti berdekatan (LocalSend), memuat turun galeri gambar, mengambil beberapa fail sahaja daripada ZIP dalam talian, menterjemah sari kata pada Mac (macOS 15 atau lebih baharu), membahagi video mengikut bab, mencipta torrent dan memuat turun hanya melalui VPN.
+- Menunggu siaran langsung akan datang, menggabungkan beberapa klip, memuatkan video pada saiz tertentu, serta menyimpan lirik, huraian dan maklumat pustaka media.
+- Menggunakan beberapa rangkaian serentak, menjadualkan baris gilir mengikut hari, mengehadkan muat turun setiap laman dan menghantar mesej selepas selesai.
 - **Peribadi.** Tiada akaun, iklan atau analisis penggunaan. Sambungan pelayar tidak membaca kuki.
 
 <a id="limits"></a>
@@ -189,6 +192,7 @@ Panduan terperinci tersedia dalam bahasa Inggeris dan Cina:
 
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
+- [Server for a NAS](../server.md)
 - [Plug-ins](../plugins.md)
 - [Development](../development.md)
 - [Contributing](../../CONTRIBUTING.md)

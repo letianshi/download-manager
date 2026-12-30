@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Tarikh berkuat kuasa: 2027-01-01
+Tarikh berkuat kuasa: 2027-01-02
 
 ## Secara ringkas
 
@@ -92,6 +92,7 @@ Peraturan yang sama terpakai apabila anda bertukar fail dengan peranti berdekata
 - Pembuat tidak memeriksa pemalam yang dibuat orang lain. Aplikasi mengehadkan apa yang boleh dicapai pemalam, tetapi tiada had yang sempurna. Tambah hanya pemalam yang sumbernya anda percayai.
 - Jika anda menghidupkan akses daripada telefon, baris perintah, program aria2 atau pembantu AI, sesiapa yang memegang kunci boleh melihat muat turun anda dan menambah yang baharu. Simpan sendiri kunci dan kod gandingan, dan batalkannya apabila tidak diperlukan lagi.
 - Pembantu AI mungkin salah faham. Semak apa yang ditambahnya sebelum anda bergantung padanya.
+- Jika anda memasang pelayan pada NAS atau komputer lain, anda bertanggungjawab mengendalikannya dengan selamat. Gunakannya hanya pada rangkaian yang anda percayai dan jangan buka portnya kepada internet.
 - Aplikasi boleh menjalankan pintasan atau mematikan Mac apabila muat turun selesai, jika anda menetapkannya. Simpan dahulu kerja anda yang lain.
 
 ## 9. Hasil pemprosesan

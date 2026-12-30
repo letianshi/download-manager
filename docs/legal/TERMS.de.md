@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Gültig ab: 2027-01-01
+Gültig ab: 2027-01-02
 
 ## Kurz gesagt
 
@@ -92,6 +92,7 @@ Dieselben Regeln gelten, wenn Sie Dateien mit Geräten in der Nähe austauschen.
 - Der Autor prüft keine Plug-ins, die andere erstellt haben. Die App begrenzt, worauf ein Plug-in zugreifen kann, aber keine Grenze ist perfekt. Fügen Sie nur Plug-ins hinzu, deren Herkunft Sie vertrauen.
 - Wenn Sie den Zugriff per Telefon, Befehlszeile, aria2-Programm oder KI-Assistent einschalten, kann jeder mit dem Schlüssel Ihre Downloads sehen und neue hinzufügen. Behalten Sie Schlüssel und Kopplungscodes für sich und widerrufen Sie sie, wenn Sie sie nicht mehr brauchen.
 - Ein KI-Assistent kann Sie missverstehen. Prüfen Sie, was er hinzugefügt hat, bevor Sie sich darauf verlassen.
+- Wenn Sie den Server auf einem NAS oder einem anderen Computer installieren, sind Sie für den sicheren Betrieb verantwortlich. Verwenden Sie ihn nur in einem Netzwerk, dem Sie vertrauen, und öffnen Sie seinen Port nicht zum Internet.
 - Die App kann nach dem Ende der Downloads einen Kurzbefehl ausführen oder den Mac ausschalten, wenn Sie das einrichten. Sichern Sie vorher Ihre übrige Arbeit.
 
 ## 9. Ergebnisse der Verarbeitung

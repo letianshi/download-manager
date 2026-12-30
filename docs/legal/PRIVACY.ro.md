@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-În vigoare de la: 2027-01-01
+În vigoare de la: 2027-01-02
 
 ## Pe scurt
 
@@ -36,7 +36,9 @@ Această politică se aplică pentru Download Manager („aplicația”) și pen
 - Statistici: cât s-a terminat în fiecare zi de pe fiecare site, timp de cel mult 400 de zile. Le poți șterge pe pagina lor.
 - Vorbirea pentru subtitrări. Este recunoscută pe Mac-ul tău și nu este încărcată niciodată. macOS poate descărca un model de vorbire de la Apple.
 - Subtitrările sunt traduse de macOS pe Mac-ul dvs., iar aplicația nu încarcă nimic. macOS poate descărca limbi de la Apple.
+- Dacă permiteți ca Spotlight să găsească descărcările, aplicația transmite către macOS numele, locațiile, site-urile și notele lor pentru căutarea pe acest Mac. Când dezactivați opțiunea, aplicația le elimină.
 - Copiile de rezervă ale setărilor, salvate doar unde alegi tu. Ele conțin abonamentele, regulile pentru site-uri și dosarele tale, așa că tratează-le ca private.
+- Comentariile și descrierile pe care le salvați conțin textele altor persoane, adesea cu numele lor. Respectați-le intimitatea dacă dați mai departe aceste fișiere.
 - Fișierul pentru mutarea descărcărilor pe alt Mac conține linkurile și părțile descărcate până acum. Dați-l doar persoanelor de încredere.
 - Clipboardul este citit doar dacă activezi „Urmărește linkurile de descărcare din clipboard”.
 - Dacă alegi o scurtătură care să ruleze după fiecare descărcare, ea primește fișierul terminat.
@@ -77,6 +79,7 @@ Extensia nu funcționează în ferestre private decât dacă permiți asta în s
 - Aplicația se conectează direct la site-ul care găzduiește fișierul sau videoclipul și la serverele lui de conținut. Acestea îți pot vedea adresa IP și uneori adresa paginii sursă, la fel ca atunci când folosești un browser. Se pot afla în alte țări și se aplică propriile lor politici de confidențialitate.
 - Ele văd și detalii tehnice precum ora, fișierul cerut, numărul de conexiuni și un text scurt care numește aplicația sau un browser. Dacă ești autentificat, pot lega descărcarea de contul tău.
 - Dacă introduci mai multe adrese pentru un fișier sau dacă un plugin ori o listă indică alte servere, aplicația se conectează și la ele.
+- Dacă permiteți aplicației să folosească mai multe rețele pentru un fișier, site-ul vede adresa IP a fiecăreia.
 - Dacă setezi un proxy, descărcările obișnuite de fișiere trec prin el. Videoclipurile, captura de site-uri, listele de fișiere, abonamentele, pluginurile, SFTP și BitTorrent nu îl folosesc.
 - Unele adrese încep cu http, nu cu https. Datele trimise acolo nu sunt criptate, deci cel care administrează rețeaua le poate vedea.
 
@@ -92,6 +95,9 @@ Extensia nu funcționează în ferestre private decât dacă permiți asta în s
 - Când alegi fișiere dintr-un link, lista de fișiere este cerută de la GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain sau de la serverul introdus de tine.
 - Când elimini segmentele sponsorizate, primele patru caractere ale unei amprente (SHA-256) a ID-ului videoclipului YouTube sunt trimise la sponsor.ajay.app. Aplicația îți găsește videoclipul pe Mac-ul tău.
 - Abonamentele contactează fiecare adresă la care te-ai abonat o dată pe oră, cât timp aplicația este deschisă.
+- Căutarea versurilor trimite la lrclib.net titlul și, dacă este cunoscut, artistul. Descrierile, comentariile și comentariile plutitoare provin de pe site-ul videoclipului.
+- Când așteaptă o transmisiune în direct, aplicația întreabă site-ul cam o dată pe minut dacă a început.
+- Dacă introduceți o adresă pentru mesaje, aplicația trimite acolo numele fișierului, dimensiunea, numele site-ului și rezultatul de fiecare dată când o descărcare se termină sau eșuează. Serviciul ales le poate păstra.
 - Dacă activezi lista publică de trackere, ea se descarcă de pe GitHub o dată pe zi. Torrentele private nu o folosesc.
 - Dacă activezi verificarea versiunii, aplicația întreabă GitHub o dată pe zi care este cel mai nou număr de versiune.
 - Când actualizați aplicația, aceasta se descarcă de pe GitHub. Motorul video se descarcă de pe PyPI când faceți clic sau o dată pe zi, dacă activați opțiunea.
@@ -106,6 +112,7 @@ Extensia nu funcționează în ferestre private decât dacă permiți asta în s
 - Browserul telefonului își salvează cheia ca să nu mai scanezi codul. Ca să o elimini, șterge datele acelei pagini din browser. Folosește această funcție doar în rețele în care ai încredere.
 - Cât timp fereastra dispozitivelor din apropiere este deschisă sau dacă permiteți primirea după închiderea ei, Mac-ul își comunică numele și adresa în rețeaua locală. Ceilalți din rețea le pot vedea. Fișierele trec direct de la un dispozitiv la altul, nu printr-un server de pe internet.
 - Transferurile între două aplicații sunt criptate, dacă celălalt dispozitiv nu a dezactivat acest lucru. Pagina pentru browsere nu este criptată, deci folosiți-o doar în rețele de încredere.
+- Dacă conectați un NAS, linkurile trimise și lista de descărcări se păstrează acolo, iar NAS-ul contactează singur site-urile. Cheia rămâne în dosarul FluxLocal până când deconectați NAS-ul. Cererile sunt semnate, dar nu criptate. Serverul nu trimite nimic autorului.
 - Un asistent AI pe care îl conectezi poate vedea lista ta de descărcări. Pentru ce face cu ea se aplică politica de confidențialitate a furnizorului său.
 
 ## 9. Ce nu face aplicația

@@ -796,3 +796,73 @@ AV1（文件最小）	AV1 (cele mai mici fișiere)
 没有这种编码时，会选用网站提供的其他编码	Dacă site-ul nu oferă acest codec, se folosește altul
 用来和同一网络里的设备互传文件，以及从这些设备下载。	Îți permite să schimbi fișiere cu dispozitivele din rețea și să descarci de pe ele.
 更新	Actualizări
+这个视频没有弹幕	Acest videoclip nu are comentarii plutitoare
+这个文件已经比这个大小还小	Fișierul este deja mai mic
+视频太长，压不到这么小	Videoclipul este prea lung pentru această dimensiune
+这种格式不能放封面	Acest format nu poate conține o copertă
+没有取到视频说明	Datele videoclipului nu au putut fi obținute
+已经有同名的 NFO 文件	Există deja un fișier NFO cu acest nume
+没有取到评论	Nu s-au găsit comentarii
+没有找到歌词	Nu s-au găsit versuri
+同时下载的文件数	Descărcări simultane
+在这个时段限速	Limitează viteza în acest interval
+影音库信息（NFO 和封面）	Date pentru biblioteca media (NFO și afiș)
+简介	Descriere
+简介和评论	Descriere și comentarii
+弹幕（B 站）	Comentarii plutitoare (Bilibili)
+歌词（向 LRCLIB 查询）	Versuri (căutate pe LRCLIB)
+一起保存	Salvează și
+统一音量	Uniformizează volumul
+编辑歌曲信息…	Editează datele melodiei…
+编辑歌曲信息	Editează datele melodiei
+歌名	Titlu
+歌手	Artist
+专辑	Album
+封面	Copertă
+不改动	Fără modificări
+保存	Salvează
+完成后	La final
+下载完成后一起保存	Salvează și odată cu descărcările finalizate
+查歌词时，会把歌名、歌手发给 lrclib.net。	Căutarea versurilor trimite titlul și artistul la lrclib.net.
+让聚焦搜索能找到下载过的文件	Afișează fișierele descărcate în Spotlight
+完成后发消息到	La final, trimite un mesaj la
+试一下	Testează
+这是一条测试消息	Acesta este un mesaj de test
+已发出	Trimis
+没有发出，请检查网址	Nu s-a trimis. Verificați adresa.
+支持 Discord、Slack、Telegram、ntfy、Bark 和能接收 JSON 的服务。只发送文件名、大小、网站和结果。	Funcționează cu Discord, Slack, Telegram, ntfy, Bark și servicii care acceptă JSON. Se trimit doar numele fișierului, dimensiunea, site-ul și rezultatul.
+等待开播	Se așteaptă începerea transmisiunii
+网站要求登录或验证，暂时看不到	Site-ul cere autentificare sau o verificare, deci starea este necunoscută
+预约直播…	Înregistrează o transmisiune viitoare…
+粘贴直播间或直播预告的网址。还没开播就一直等着，开播后自动录制。Mac 要保持唤醒，也不要退出 Download Manager。	Lipiți adresa unui canal sau a unei transmisiuni anunțate. Înregistrarea începe singură când transmisiunea pornește. Țineți Mac-ul activ și Download Manager deschis.
+直播	În direct
+合成一个文件	Unește într-un singur fișier
+一行一段，例如 1:30-2:45。左边留空表示从头，右边留空表示到尾。原视频会保留，起点会对齐到前面最近的关键画面。	Câte o parte pe rând, de exemplu 1:30-2:45. Lăsați partea stângă goală pentru a începe de la început sau partea dreaptă pentru a merge până la final. Originalul se păstrează, iar fiecare parte începe la cel mai apropiat cadru-cheie anterior.
+压到指定大小	Încadrează într-o dimensiune
+填最大多少 MB。画质会随大小降低，原视频会保留。	Introduceți dimensiunea maximă în MB. O dimensiune mai mică reduce calitatea. Originalul se păstrează.
+请填 1 以上的数字	Introduceți un număr de cel puțin 1
+其他…	Altele…
+没开播就等着，开播后自动录制	Dacă nu a început, așteaptă și înregistrează de la început
+用 NAS 下载…	Descarcă pe un NAS…
+交给 NAS 下载	Trimite la NAS
+已交给 NAS	Trimis la NAS
+网址不对，请粘贴服务端显示的完整网址	Adresă greșită. Lipiți adresa completă afișată de server.
+密钥不对，或两台设备的时间相差太多	Cheie greșită sau ceasurile celor două dispozitive diferă prea mult
+连不上 NAS，请检查网址和网络	NAS-ul nu poate fi contactat. Verificați adresa și rețeaua.
+有的网址没有添加成功	Unele adrese nu au fost adăugate
+让 NAS 或一直开着的电脑替你下载，Mac 关机也不影响。先在那台设备上装好服务端，再把它显示的完整网址粘贴到这里。	Lăsați un NAS sau un computer mereu pornit să descarce pentru dvs., chiar și cu Mac-ul oprit. Instalați mai întâi serverul acolo, apoi lipiți aici adresa completă pe care o afișează.
+怎么安装服务端…	Cum se instalează serverul…
+可用空间	Spațiu liber
+从列表移除	Elimină din listă
+断开这台 NAS	Deconectează acest NAS
+同时使用多个网络下载一个文件	Folosește mai multe rețele pentru un fișier
+现在连着：	Conectate acum:
+比如 Wi-Fi 和网线，或 Wi-Fi 和用数据线连着的手机。会用手机流量。使用 VPN 或代理时不生效。	De exemplu Wi-Fi și Ethernet sau Wi-Fi și un telefon conectat prin cablu. Consumă date mobile. Nu are efect cu un VPN sau proxy.
+每个网站同时下载的文件数	Descărcări simultane per site
+不限	Fără limită
+按星期自动开始和停止这个队列	Pornește și oprește această coadă după ziua săptămânii
+需要登录或无权访问	Necesită autentificare sau nu există acces
+文件不存在	Fișierul nu a fost găsit
+磁盘空间不足	Spațiu insuficient pe disc
+无法下载这个网址	Această adresă nu poate fi descărcată
+服务器缺少 FFmpeg 或 yt-dlp	Pe server lipsește FFmpeg sau yt-dlp

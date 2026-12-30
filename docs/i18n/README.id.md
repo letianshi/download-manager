@@ -62,6 +62,7 @@ Wi-Fi terputus atau Mac tidur? Aplikasi melanjutkannya sendiri. Anda juga bisa m
 - **Simpan suaranya saja, atau satu adegan.** Menyimpan M4A atau MP3, memotong klip, dan membuat takarir dari ucapan.
 - **Pilih file dari GitHub, Hugging Face, atau Google Drive.** Tempelkan tautan dan centang yang Anda inginkan.
 - **Gunakan ponsel atau asisten AI.** Keduanya bisa menambahkan unduhan.
+- **Serahkan kepada NAS.** Pasang server kecil di sana. Mac atau ponsel mengirim tautannya, dan unduhan tetap berjalan saat Mac mati.
 
 <a id="look"></a>
 
@@ -132,6 +133,8 @@ Ikuti langkah di Download Manager untuk menghubungkan Chrome:
 - **Pengaturan dan otomatisasi:** kategori, nama otomatis, aturan situs, ekstraksi arsip, pencarian duplikat, langganan, batas kecepatan per jam, pintasan, dan cadangan pengaturan.
 - **Kontrol:** ponsel, baris perintah, asisten AI (MCP), dan skrip aria2. Awalnya semua nonaktif.
 - **Selain itu:** bertukar file dengan perangkat terdekat (LocalSend), mengunduh galeri gambar, mengambil beberapa file saja dari ZIP daring, menerjemahkan subtitel di Mac (macOS 15 atau lebih baru), memisahkan video per bab, membuat torrent, dan mengunduh hanya melalui VPN.
+- Menunggu siaran langsung yang akan datang, menggabungkan beberapa klip, menyesuaikan video ke ukuran tertentu, serta menyimpan lirik, deskripsi, dan info pustaka media.
+- Memakai beberapa jaringan sekaligus, menjadwalkan antrean menurut hari, membatasi unduhan per situs, dan mengirim pesan setelah selesai.
 - **Privat.** Tanpa akun, iklan, atau analisis penggunaan. Ekstensi tidak membaca cookie.
 
 <a id="limits"></a>
@@ -189,6 +192,7 @@ Panduan lengkap tersedia dalam bahasa Inggris dan Tionghoa:
 
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
+- [Server for a NAS](../server.md)
 - [Plug-ins](../plugins.md)
 - [Development](../development.md)
 - [Contributing](../../CONTRIBUTING.md)

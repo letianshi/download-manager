@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Platí od: 2027-01-01
+Platí od: 2027-01-02
 
 ## Ve zkratce
 
@@ -92,6 +92,7 @@ Stejná pravidla platí při výměně souborů se zařízeními v okolí. Posí
 - Autor nekontroluje doplňky, které vytvořili jiní. Aplikace omezuje, k čemu má doplněk přístup, ale žádné omezení není dokonalé. Přidávejte jen doplňky, jejichž původu důvěřujete.
 - Pokud zapnete přístup z telefonu, příkazového řádku, programů pro aria2 nebo asistenta AI, může každý, kdo má klíč, vidět vaše stahování a přidávat nová. Klíče a párovací kódy si nechte pro sebe, a když je už nepotřebujete, zrušte je.
 - Asistent AI vás může špatně pochopit. Než se na něj spolehnete, zkontrolujte, co přidal.
+- Pokud nainstalujete server na NAS nebo jiný počítač, odpovídáte za jeho bezpečný provoz. Používejte jej jen v síti, které důvěřujete, a neotevírejte jeho port do internetu.
 - Pokud to nastavíte, může aplikace po dokončení stahování spustit zkratku nebo vypnout Mac. Nejdřív si uložte ostatní práci.
 
 ## 9. Výsledky zpracování

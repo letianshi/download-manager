@@ -796,3 +796,73 @@ AV1（文件最小）	AV1 (archivos más pequeños)
 没有这种编码时，会选用网站提供的其他编码	Si el sitio no ofrece este códec, se usa otro
 用来和同一网络里的设备互传文件，以及从这些设备下载。	Permite enviar y recibir archivos con los dispositivos de tu red y descargar desde ellos.
 更新	Actualizaciones
+这个视频没有弹幕	Este vídeo no tiene comentarios flotantes
+这个文件已经比这个大小还小	El archivo ya es más pequeño
+视频太长，压不到这么小	El vídeo es demasiado largo para ese tamaño
+这种格式不能放封面	Este formato no admite portada
+没有取到视频说明	No se pudieron obtener los datos del vídeo
+已经有同名的 NFO 文件	Ya existe un archivo NFO con este nombre
+没有取到评论	No se encontraron comentarios
+没有找到歌词	No se encontró la letra
+同时下载的文件数	Descargas simultáneas
+在这个时段限速	Limitar la velocidad en estas horas
+影音库信息（NFO 和封面）	Datos para la mediateca (NFO y póster)
+简介	Descripción
+简介和评论	Descripción y comentarios
+弹幕（B 站）	Comentarios flotantes (Bilibili)
+歌词（向 LRCLIB 查询）	Letra (búsqueda en LRCLIB)
+一起保存	Guardar también
+统一音量	Igualar el volumen
+编辑歌曲信息…	Editar datos de la canción…
+编辑歌曲信息	Editar datos de la canción
+歌名	Título
+歌手	Artista
+专辑	Álbum
+封面	Portada
+不改动	No cambiar
+保存	Guardar
+完成后	Al terminar
+下载完成后一起保存	Guardar también con las descargas terminadas
+查歌词时，会把歌名、歌手发给 lrclib.net。	Al buscar la letra se envían el título y el artista a lrclib.net.
+让聚焦搜索能找到下载过的文件	Mostrar los archivos descargados en Spotlight
+完成后发消息到	Al terminar, enviar un mensaje a
+试一下	Probar
+这是一条测试消息	Este es un mensaje de prueba
+已发出	Enviado
+没有发出，请检查网址	No se envió. Revisa la dirección.
+支持 Discord、Slack、Telegram、ntfy、Bark 和能接收 JSON 的服务。只发送文件名、大小、网站和结果。	Funciona con Discord, Slack, Telegram, ntfy, Bark y servicios que aceptan JSON. Solo se envían el nombre del archivo, el tamaño, el sitio y el resultado.
+等待开播	Esperando a que empiece el directo
+网站要求登录或验证，暂时看不到	El sitio pide iniciar sesión o una comprobación, así que no se conoce su estado
+预约直播…	Grabar un directo futuro…
+粘贴直播间或直播预告的网址。还没开播就一直等着，开播后自动录制。Mac 要保持唤醒，也不要退出 Download Manager。	Pega la dirección de un canal o de un directo anunciado. La grabación empieza sola cuando comienza la emisión. Mantén el Mac activo y Download Manager abierto.
+直播	En directo
+合成一个文件	Unir en un solo archivo
+一行一段，例如 1:30-2:45。左边留空表示从头，右边留空表示到尾。原视频会保留，起点会对齐到前面最近的关键画面。	Una parte por línea, como 1:30-2:45. Deja vacía la izquierda para empezar desde el principio, o la derecha para llegar hasta el final. El original se conserva y cada parte empieza en el fotograma clave anterior más cercano.
+压到指定大小	Ajustar a un tamaño
+填最大多少 MB。画质会随大小降低，原视频会保留。	Escribe el tamaño máximo en MB. Cuanto menor sea, peor será la calidad. El original se conserva.
+请填 1 以上的数字	Escribe un número igual o mayor que 1
+其他…	Otro…
+没开播就等着，开播后自动录制	Si aún no ha empezado, esperar y grabar cuando empiece
+用 NAS 下载…	Descargar en un NAS…
+交给 NAS 下载	Enviar al NAS
+已交给 NAS	Enviado al NAS
+网址不对，请粘贴服务端显示的完整网址	Dirección incorrecta. Pega la dirección completa que muestra el servidor.
+密钥不对，或两台设备的时间相差太多	Clave incorrecta, o los relojes de los dos dispositivos difieren demasiado
+连不上 NAS，请检查网址和网络	No se puede acceder al NAS. Revisa la dirección y la red.
+有的网址没有添加成功	Algunas direcciones no se añadieron
+让 NAS 或一直开着的电脑替你下载，Mac 关机也不影响。先在那台设备上装好服务端，再把它显示的完整网址粘贴到这里。	Deja que un NAS o un ordenador siempre encendido descargue por ti, incluso con el Mac apagado. Instala primero el servidor en ese equipo y después pega aquí la dirección completa que muestra.
+怎么安装服务端…	Cómo instalar el servidor…
+可用空间	Espacio libre
+从列表移除	Quitar de la lista
+断开这台 NAS	Desconectar este NAS
+同时使用多个网络下载一个文件	Usar varias redes para un mismo archivo
+现在连着：	Conectadas ahora:
+比如 Wi-Fi 和网线，或 Wi-Fi 和用数据线连着的手机。会用手机流量。使用 VPN 或代理时不生效。	Por ejemplo, Wi-Fi y Ethernet, o Wi-Fi y un teléfono conectado por cable. Consume datos móviles. No tiene efecto con una VPN o un proxy.
+每个网站同时下载的文件数	Descargas simultáneas por sitio
+不限	Sin límite
+按星期自动开始和停止这个队列	Iniciar y detener esta cola según el día de la semana
+需要登录或无权访问	Hay que iniciar sesión o no hay acceso
+文件不存在	Archivo no encontrado
+磁盘空间不足	No hay suficiente espacio en disco
+无法下载这个网址	No se puede descargar esta dirección
+服务器缺少 FFmpeg 或 yt-dlp	Al servidor le falta FFmpeg o yt-dlp

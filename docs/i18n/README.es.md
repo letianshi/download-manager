@@ -62,6 +62,7 @@ Reprodúcelo, haz clic en el botón del reproductor y elige la calidad.
 - **Quédate solo con el sonido o con una escena.** Guarda M4A o MP3, recorta clips y crea subtítulos a partir de la voz.
 - **Elige archivos de GitHub, Hugging Face o Google Drive.** Pega el enlace y marca los que quieras.
 - **Usa el teléfono o un asistente de IA.** Los dos pueden añadir descargas.
+- **Dejárselo a un NAS.** Instala allí el pequeño servidor. Tu Mac o tu teléfono envía los enlaces y sigue descargando aunque el Mac esté apagado.
 
 <a id="look"></a>
 
@@ -132,6 +133,8 @@ Sigue los pasos de Download Manager para conectar Chrome:
 - **Organización y automatización:** categorías, nombres automáticos, reglas por sitio, extracción de archivos, búsqueda de duplicados, suscripciones, límites de velocidad por horas, atajos y copia de los ajustes.
 - **Control:** teléfono, línea de comandos, asistentes de IA (MCP) y scripts de aria2. Todo está desactivado al principio.
 - **Y además:** intercambiar archivos con dispositivos cercanos (LocalSend), descargar galerías de imágenes, sacar archivos sueltos de un ZIP en línea, traducir subtítulos en tu Mac (macOS 15 o posterior), dividir vídeos por capítulos, crear torrents y descargar solo a través de una VPN.
+- Espera a que empiecen los directos anunciados, une varios fragmentos, ajusta un vídeo a un tamaño y guarda letras, descripciones y datos para la mediateca.
+- Usa varias redes a la vez, programa colas por día de la semana, limita las descargas por sitio y envía un mensaje al terminar.
 - **Privado.** Sin cuenta, sin anuncios y sin análisis de uso. La extensión no lee las cookies.
 
 <a id="limits"></a>
@@ -189,6 +192,7 @@ Las guías detalladas están en inglés y chino:
 
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
+- [Server for a NAS](../server.md)
 - [Plug-ins](../plugins.md)
 - [Development](../development.md)
 - [Contributing](../../CONTRIBUTING.md)

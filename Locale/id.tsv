@@ -796,3 +796,73 @@ AV1（文件最小）	AV1 (file terkecil)
 没有这种编码时，会选用网站提供的其他编码	Jika situs tidak menyediakan codec ini, codec lain digunakan
 用来和同一网络里的设备互传文件，以及从这些设备下载。	Memungkinkan Anda bertukar file dengan perangkat di jaringan dan mengunduh darinya.
 更新	Pembaruan
+这个视频没有弹幕	Video ini tidak punya komentar melayang
+这个文件已经比这个大小还小	File sudah lebih kecil dari itu
+视频太长，压不到这么小	Video terlalu panjang untuk ukuran itu
+这种格式不能放封面	Format ini tidak bisa memuat sampul
+没有取到视频说明	Detail video tidak dapat diambil
+已经有同名的 NFO 文件	File NFO dengan nama ini sudah ada
+没有取到评论	Tidak ada komentar
+没有找到歌词	Lirik tidak ditemukan
+同时下载的文件数	Unduhan bersamaan
+在这个时段限速	Batasi kecepatan pada jam ini
+影音库信息（NFO 和封面）	Info pustaka media (NFO dan poster)
+简介	Deskripsi
+简介和评论	Deskripsi dan komentar
+弹幕（B 站）	Komentar melayang (Bilibili)
+歌词（向 LRCLIB 查询）	Lirik (dicari di LRCLIB)
+一起保存	Simpan juga
+统一音量	Ratakan volume
+编辑歌曲信息…	Edit info lagu…
+编辑歌曲信息	Edit info lagu
+歌名	Judul
+歌手	Artis
+专辑	Album
+封面	Sampul
+不改动	Jangan ubah
+保存	Simpan
+完成后	Setelah selesai
+下载完成后一起保存	Simpan juga bersama unduhan yang selesai
+查歌词时，会把歌名、歌手发给 lrclib.net。	Pencarian lirik mengirim judul dan artis ke lrclib.net.
+让聚焦搜索能找到下载过的文件	Tampilkan file terunduh di Spotlight
+完成后发消息到	Setelah selesai, kirim pesan ke
+试一下	Uji
+这是一条测试消息	Ini pesan percobaan
+已发出	Terkirim
+没有发出，请检查网址	Tidak terkirim. Periksa alamatnya.
+支持 Discord、Slack、Telegram、ntfy、Bark 和能接收 JSON 的服务。只发送文件名、大小、网站和结果。	Berfungsi dengan Discord, Slack, Telegram, ntfy, Bark, dan layanan yang menerima JSON. Hanya nama file, ukuran, situs, dan hasil yang dikirim.
+等待开播	Menunggu siaran dimulai
+网站要求登录或验证，暂时看不到	Situs meminta masuk atau pemeriksaan, jadi statusnya tidak diketahui
+预约直播…	Rekam siaran langsung mendatang…
+粘贴直播间或直播预告的网址。还没开播就一直等着，开播后自动录制。Mac 要保持唤醒，也不要退出 Download Manager。	Tempel alamat saluran atau siaran yang akan datang. Perekaman dimulai sendiri saat siaran dimulai. Biarkan Mac tetap aktif dan Download Manager terbuka.
+直播	Langsung
+合成一个文件	Gabungkan menjadi satu file
+一行一段，例如 1:30-2:45。左边留空表示从头，右边留空表示到尾。原视频会保留，起点会对齐到前面最近的关键画面。	Satu bagian per baris, misalnya 1:30-2:45. Kosongkan sisi kiri untuk mulai dari awal, atau sisi kanan untuk sampai akhir. File asli tetap ada, dan tiap bagian dimulai dari bingkai kunci terdekat sebelumnya.
+压到指定大小	Sesuaikan ke ukuran
+填最大多少 MB。画质会随大小降低，原视频会保留。	Masukkan ukuran terbesar dalam MB. Ukuran lebih kecil menurunkan kualitas. File asli tetap ada.
+请填 1 以上的数字	Masukkan angka 1 atau lebih
+其他…	Lainnya…
+没开播就等着，开播后自动录制	Jika belum mulai, tunggu dan rekam saat dimulai
+用 NAS 下载…	Unduh di NAS…
+交给 NAS 下载	Kirim ke NAS
+已交给 NAS	Terkirim ke NAS
+网址不对，请粘贴服务端显示的完整网址	Alamat salah. Tempel alamat lengkap yang ditampilkan server.
+密钥不对，或两台设备的时间相差太多	Kunci salah, atau jam kedua perangkat terlalu berbeda
+连不上 NAS，请检查网址和网络	NAS tidak dapat dihubungi. Periksa alamat dan jaringan Anda.
+有的网址没有添加成功	Beberapa alamat tidak ditambahkan
+让 NAS 或一直开着的电脑替你下载，Mac 关机也不影响。先在那台设备上装好服务端，再把它显示的完整网址粘贴到这里。	Biarkan NAS atau komputer yang selalu menyala mengunduh untuk Anda, bahkan saat Mac mati. Pasang server di sana dulu, lalu tempel alamat lengkap yang ditampilkannya di sini.
+怎么安装服务端…	Cara memasang server…
+可用空间	Ruang kosong
+从列表移除	Hapus dari daftar
+断开这台 NAS	Putuskan NAS ini
+同时使用多个网络下载一个文件	Gunakan beberapa jaringan untuk satu file
+现在连着：	Terhubung sekarang:
+比如 Wi-Fi 和网线，或 Wi-Fi 和用数据线连着的手机。会用手机流量。使用 VPN 或代理时不生效。	Misalnya Wi-Fi dan Ethernet, atau Wi-Fi dan ponsel yang tersambung kabel. Ini memakai data seluler. Tidak berpengaruh dengan VPN atau proksi.
+每个网站同时下载的文件数	Unduhan bersamaan per situs
+不限	Tanpa batas
+按星期自动开始和停止这个队列	Mulai dan hentikan antrean ini menurut hari
+需要登录或无权访问	Perlu masuk atau tidak ada akses
+文件不存在	File tidak ditemukan
+磁盘空间不足	Ruang disk tidak cukup
+无法下载这个网址	Alamat ini tidak dapat diunduh
+服务器缺少 FFmpeg 或 yt-dlp	FFmpeg atau yt-dlp tidak ada di server

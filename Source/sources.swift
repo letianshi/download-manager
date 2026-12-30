@@ -4,7 +4,8 @@ import SwiftUI
 import CryptoKit
 
 // 换新地址⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠后接着下载，以及同一文件从多个地址同时下载。内容核对在 transfer.py
-struct Origin:Decodable{var host:String,state:String,bytes:Int64
+struct Origin:Decodable{var host:String,state:String,bytes:Int64,net:String?
+ var title:String{(net ?? "").isEmpty ? host:host+" · "+Nets.title(net!)}
  var label:String{["checking":"正在核对","used":"使用中"][state] ?? "已停用"}
 }
 func parseMirrors(_ text:String,_ main:URL)->[URL]?{
@@ -73,7 +74,7 @@ struct Origins:View{
  let list:[Origin]
  var body:some View{
   if list.count>1{VStack(spacing:3){ForEach(list.indices,id:\.self){i in
-   HStack{Text(verbatim:list[i].host).lineLimit(1).truncationMode(.middle);Spacer();Text(bytes(list[i].bytes));Text(tr(list[i].label)).frame(width:110,alignment:.trailing).foregroundStyle(list[i].state=="used" ? Color.green:.secondary)}
+   HStack{Text(verbatim:list[i].title).lineLimit(1).truncationMode(.middle);Spacer();Text(bytes(list[i].bytes));Text(tr(list[i].label)).frame(width:110,alignment:.trailing).foregroundStyle(list[i].state=="used" ? Color.green:.secondary)}
   }}.font(.caption)}
  }
 }

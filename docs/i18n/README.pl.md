@@ -62,6 +62,7 @@ Zniknęło Wi-Fi albo Mac się uśpił? Aplikacja sama kontynuuje. Możesz też 
 - **Zachowaj sam dźwięk lub jedną scenę.** Zapisuje M4A lub MP3, wycina fragmenty i tworzy napisy z mowy.
 - **Wybieraj pliki z GitHub, Hugging Face lub Google Drive.** Wklej link i zaznacz te, które chcesz.
 - **Używaj telefonu lub asystenta AI.** Oba mogą dodawać pobierania.
+- **Zostaw to serwerowi NAS.** Zainstaluj na nim mały serwer. Mac lub telefon wysyła linki, a pobieranie trwa także przy wyłączonym Macu.
 
 <a id="look"></a>
 
@@ -132,6 +133,8 @@ Wykonaj kroki podane we Download Manager, aby połączyć Chrome:
 - **Porządek i automatyzacja:** kategorie, automatyczne nazwy, reguły witryn, rozpakowywanie, wyszukiwanie duplikatów, subskrypcje, limity prędkości według godzin, skróty i kopia ustawień.
 - **Sterowanie:** telefon, wiersz poleceń, asystenci AI (MCP) i skrypty aria2. Domyślnie wszystko jest wyłączone.
 - **Ponadto:** wymiana plików z urządzeniami w pobliżu (LocalSend), pobieranie galerii obrazów, wyjmowanie pojedynczych plików z archiwum ZIP w internecie, tłumaczenie napisów na Macu (macOS 15 lub nowszy), dzielenie filmów według rozdziałów, tworzenie torrentów i pobieranie wyłącznie przez VPN.
+- Czeka na zapowiedziane transmisje, łączy kilka fragmentów, dopasowuje film do rozmiaru i zapisuje teksty utworów, opisy oraz informacje dla biblioteki multimediów.
+- Używa kilku sieci naraz, planuje kolejki według dni tygodnia, ogranicza pobierania na witrynę i wysyła wiadomość po zakończeniu.
 - **Prywatny.** Bez konta, reklam i analizy użycia. Rozszerzenie nie odczytuje plików cookie.
 
 <a id="limits"></a>
@@ -189,6 +192,7 @@ Szczegółowe poradniki są po angielsku i chińsku:
 
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
+- [Server for a NAS](../server.md)
 - [Plug-ins](../plugins.md)
 - [Development](../development.md)
 - [Contributing](../../CONTRIBUTING.md)

@@ -62,6 +62,7 @@ Wi-Fi 斷了，或 Mac 睡眠了？App 會自己接著下載。你也可以先�
 - **只要聲音，或只要一段。** 存成 M4A 或 MP3，剪出片段，也能把語音轉成字幕。
 - **從 GitHub、Hugging Face 或 Google Drive 挑檔案。** 貼上連結，勾選想要的檔案。
 - **用手機或 AI 助理。** 兩者都能加入下載項目。
+- **交給 NAS 下載。** 在 NAS 上裝好小型伺服器，用 Mac 或手機把連結傳過去，Mac 關機也照樣下載。
 
 <a id="look"></a>
 
@@ -132,6 +133,8 @@ curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | b
 - **整理與自動化：** 分類、自動命名、網站規則、解壓縮、尋找重複檔案、訂閱、分時段限速、捷徑與設定備份。
 - **控制：** 手機、命令列、AI 助理（MCP）與 aria2 指令稿。預設全部關閉。
 - **更多：** 與附近的裝置互傳檔案（LocalSend）、下載圖集、從網路上的 ZIP 裡只取幾個檔案、在本機翻譯字幕（macOS 15 或以上版本）、依章節拆分影片、製作種子，以及只透過 VPN 下載。
+- 預約還沒開播的直播，截取多段並合成一個，把影片壓到指定大小，儲存歌詞、簡介和影音庫資訊。
+- 同時使用多個網路，按星期安排佇列，限制每個網站的同時下載數，完成後傳送訊息。
 - **保護隱私。** 不用註冊，沒有廣告，不收集使用資料。擴充功能不讀取 Cookie。
 
 <a id="limits"></a>
@@ -189,6 +192,7 @@ curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | b
 
 - [常見問題](../faq.zh-CN.md)
 - [命令列、AI 助理與手機](../automation.zh-CN.md)
+- [在 NAS 上安裝伺服器](../server.zh-CN.md)
 - [外掛程式（英文）](../plugins.md)
 - [開發說明](../development.zh-CN.md)
 - [參與貢獻](../contributing.zh-CN.md)

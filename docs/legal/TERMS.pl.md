@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Data wejścia w życie: 2027-01-01
+Data wejścia w życie: 2027-01-02
 
 ## W skrócie
 
@@ -92,6 +92,7 @@ Te same zasady dotyczą wymiany plików z urządzeniami w pobliżu. Wysyłaj tyl
 - Autor nie sprawdza wtyczek stworzonych przez innych. Aplikacja ogranicza to, do czego wtyczka ma dostęp, ale żadne ograniczenie nie jest doskonałe. Dodawaj tylko wtyczki, których pochodzeniu ufasz.
 - Jeśli włączysz dostęp z telefonu, wiersza poleceń, programów aria2 lub asystenta AI, każdy, kto ma klucz, może zobaczyć twoje pobierania i dodać nowe. Zachowaj klucze i kody parowania dla siebie i unieważnij je, gdy nie są już potrzebne.
 - Asystent AI może źle cię zrozumieć. Sprawdź, co dodał, zanim na tym polegasz.
+- Jeśli instalujesz serwer na NAS lub innym komputerze, odpowiadasz za jego bezpieczne działanie. Używaj go tylko w zaufanej sieci i nie otwieraj jego portu na internet.
 - Aplikacja może po zakończeniu pobierania uruchomić skrót lub wyłączyć Maca, jeśli tak ustawisz. Najpierw zapisz resztę swojej pracy.
 
 ## 9. Wyniki przetwarzania

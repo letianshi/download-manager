@@ -62,6 +62,7 @@ Vypadla Wi-Fi nebo se Mac uspal? Aplikace sama pokračuje. Můžete také stahov
 - **Nechte si jen zvuk nebo jednu scénu.** Uloží M4A nebo MP3, vystřihne úseky a vytvoří titulky z řeči.
 - **Vybírejte soubory z GitHubu, Hugging Face nebo Google Drive.** Vložte odkaz a zaškrtněte ty, které chcete.
 - **Použijte telefon nebo asistenta AI.** Oba mohou přidávat stahování.
+- **Nechat to na NAS.** Nainstalujte tam malý server. Odkazy posílá Mac nebo telefon a stahování pokračuje i s vypnutým Macem.
 
 <a id="look"></a>
 
@@ -132,6 +133,8 @@ Podle kroků ve Download Manager připojte Chrome:
 - **Uspořádání a automatizace:** kategorie, automatické názvy, pravidla pro weby, rozbalování, hledání duplicit, odběry, rychlostní limity podle hodin, zkratky a záloha nastavení.
 - **Ovládání:** telefon, příkazový řádek, asistenti AI (MCP) a skripty pro aria2. Ve výchozím stavu je vše vypnuté.
 - **A dále:** výměna souborů se zařízeními v okolí (LocalSend), stahování galerií obrázků, vyjmutí jednotlivých souborů z online archivu ZIP, překlad titulků na Macu (macOS 15 nebo novější), dělení videí podle kapitol, tvorba torrentů a stahování pouze přes VPN.
+- Čeká na začátek ohlášených vysílání, spojuje více úseků, upraví video na zadanou velikost a ukládá texty písní, popisy a údaje pro knihovnu médií.
+- Používá více sítí najednou, plánuje fronty podle dnů v týdnu, omezuje stahování na web a po dokončení pošle zprávu.
 - **Soukromý.** Bez účtu, reklam a sledování používání. Rozšíření nečte cookies.
 
 <a id="limits"></a>
@@ -189,6 +192,7 @@ Podrobné návody jsou v angličtině a čínštině:
 
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
+- [Server for a NAS](../server.md)
 - [Plug-ins](../plugins.md)
 - [Development](../development.md)
 - [Contributing](../../CONTRIBUTING.md)

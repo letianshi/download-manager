@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Platí od: 2027-01-01
+Platí od: 2027-01-02
 
 ## Ve zkratce
 
@@ -36,7 +36,9 @@ Tyto zásady se vztahují na Download Manager („aplikace“) a jeho rozšíře
 - Statistiky: kolik se každý den dokončilo z každého webu, nejvýše za 400 dní. Můžete je vymazat na jejich stránce.
 - Řeč pro titulky. Rozpoznává se na vašem Macu a nikdy se nenahrává. macOS může stáhnout jazykový model od společnosti Apple.
 - Titulky překládá macOS na vašem Macu a aplikace nic neodesílá. macOS může stahovat jazyky od společnosti Apple.
+- Pokud dovolíte Spotlightu vyhledávat stažené soubory, aplikace předá macOS jejich názvy, umístění, weby a poznámky pro hledání na tomto Macu. Když to vypnete, aplikace je zase odebere.
 - Zálohy nastavení, které se ukládají jen tam, kam určíte. Obsahují vaše odběry, pravidla webů a složky, proto s nimi zacházejte jako se soukromými.
+- Uložené komentáře a popisy obsahují texty jiných lidí, často s jejich jmény. Pokud tyto soubory předáváte dál, respektujte jejich soukromí.
 - Soubor pro přesun stahování na jiný Mac obsahuje odkazy a dosud stažené části. Dávejte ho jen lidem, kterým důvěřujete.
 - Schránka se čte, jen když zapnete „Sledovat odkazy ke stažení ve schránce“.
 - Pokud vyberete zkratku, která se má spustit po každém stažení, předá se jí dokončený soubor.
@@ -77,6 +79,7 @@ V anonymních oknech rozšíření nefunguje, pokud to nepovolíte v nastavení 
 - Aplikace se připojuje přímo k webu, kde je soubor nebo video, a k jeho serverům s obsahem. Ty mohou vidět vaši adresu IP a někdy adresu zdrojové stránky, stejně jako při použití prohlížeče. Mohou být v jiných zemích a platí jejich vlastní zásady ochrany soukromí.
 - Vidí také technické údaje, jako je čas, požadovaný soubor, počet připojení a krátký text s názvem aplikace nebo prohlížeče. Pokud jste přihlášeni, mohou stahování spojit s vaším účtem.
 - Pokud pro jeden soubor zadáte víc adres nebo doplněk či seznam uvede další servery, aplikace se připojí i k nim.
+- Pokud aplikaci dovolíte použít pro jeden soubor více sítí, web uvidí IP adresu každé z nich.
 - Pokud nastavíte proxy, běžné stahování souborů jde přes ni. Videa, stahovač webů, seznamy souborů, odběry, doplňky, SFTP a BitTorrent ji nepoužívají.
 - Některé adresy začínají http místo https. Data, která se tam posílají, nejsou šifrovaná, takže je provozovatel vaší sítě může vidět.
 
@@ -92,6 +95,9 @@ V anonymních oknech rozšíření nefunguje, pokud to nepovolíte v nastavení 
 - Při výběru souborů z odkazu se seznam souborů vyžádá od služby GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain nebo ze serveru, který jste zadali.
 - Při odstranění sponzorovaných částí se první čtyři znaky otisku (SHA-256) identifikátoru videa na YouTube odešlou na sponsor.ajay.app. Vaše video aplikace dohledá na vašem Macu.
 - Odběry se připojují ke každé odebírané adrese jednou za hodinu, dokud je aplikace otevřená.
+- Při hledání textu písně se na lrclib.net odešle název a, pokud je znám, interpret. Popisy, komentáře a plovoucí komentáře pocházejí z webu videa.
+- Když aplikace čeká na živé vysílání, ptá se webu přibližně jednou za minutu, zda už začalo.
+- Pokud zadáte adresu pro zprávy, aplikace tam pošle název souboru, velikost, název webu a výsledek pokaždé, když stahování skončí nebo selže. Zvolená služba je může uchovávat.
 - Pokud zapnete veřejný seznam trackerů, stahuje se jednou denně z GitHubu. Soukromé torrenty ho nepoužívají.
 - Pokud zapnete kontrolu verze, aplikace se jednou denně zeptá GitHubu na číslo nejnovější verze.
 - Při aktualizaci se aplikace stahuje z GitHub. Video engine se stahuje z PyPI po kliknutí, nebo jednou denně, pokud to zapnete.
@@ -106,6 +112,7 @@ V anonymních oknech rozšíření nefunguje, pokud to nepovolíte v nastavení 
 - Prohlížeč telefonu si ukládá svůj klíč, abyste kód nemuseli skenovat znovu. Odstraníte ho vymazáním dat této stránky v prohlížeči. Funkci používejte jen v sítích, kterým důvěřujete.
 - Když je otevřené okno zařízení v okolí, nebo když povolíte příjem i po jeho zavření, oznamuje váš Mac v místní síti svůj název a adresu. Ostatní v této síti je mohou vidět. Soubory jdou přímo ze zařízení do zařízení, ne přes server na internetu.
 - Přenosy mezi dvěma aplikacemi jsou šifrované, pokud to druhé zařízení nevypnulo. Stránka pro prohlížeče šifrovaná není, proto ji používejte jen v sítích, kterým důvěřujete.
+- Pokud připojíte NAS, odeslané odkazy a seznam stahování se ukládají na něm a k webům se připojuje sám. Klíč zůstává ve složce FluxLocal, dokud NAS neodpojíte. Požadavky jsou podepsané, ale nešifrované. Server autorovi nic neposílá.
 - Asistent AI, kterého připojíte, vidí váš seznam stahování. Na to, co s ním udělá, se vztahují zásady ochrany soukromí jeho poskytovatele.
 
 ## 9. Co aplikace nedělá

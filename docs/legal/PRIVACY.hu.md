@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Hatályos: 2027-01-01
+Hatályos: 2027-01-02
 
 ## Röviden
 
@@ -36,7 +36,9 @@ Ez a tájékoztató a Download Manager appra („az app”) és annak böngész�
 - Statisztikák: naponta mennyi letöltés fejeződött be az egyes webhelyekről, legfeljebb 400 napig. A saját oldalukon törölheti őket.
 - A feliratokhoz használt beszéd. A felismerés az Ön Macjén történik, a hang soha nem kerül feltöltésre. A macOS letölthet egy beszédmodellt az Apple kiszolgálóiról.
 - A feliratokat a macOS fordítja le az Ön Macjén, az app semmit sem tölt fel. A macOS nyelveket tölthet le az Apple szervereiről.
+- Ha engedi, hogy a Spotlight megtalálja a letöltéseit, az alkalmazás átadja a macOS-nek a nevüket, helyüket, webhelyüket és jegyzeteiket az ezen a Macen végzett kereséshez. Kikapcsoláskor az alkalmazás eltávolítja őket.
 - A beállítások biztonsági másolatai, amelyek csak oda kerülnek, ahová Ön választja. Tartalmazzák a feliratkozásokat, a webhelyszabályokat és a mappákat, ezért kezelje őket bizalmasan.
+- A mentett hozzászólások és leírások mások szövegeit tartalmazzák, gyakran a nevükkel együtt. Tartsa tiszteletben a magánszférájukat, ha továbbadja ezeket a fájlokat.
 - A letöltések másik Macre költöztetéséhez készült fájl tartalmazza a hivatkozásokat és az eddig letöltött részeket. Csak megbízható embereknek adja oda.
 - Az app csak akkor olvassa a vágólapot, ha bekapcsolja ezt: „Letöltési linkek figyelése a vágólapon”.
 - Ha olyan parancsot választ, amely minden letöltés után lefut, az megkapja a kész fájlt.
@@ -77,6 +79,7 @@ A böngészőbővítmény privát ablakban nem működik, hacsak nem engedi a b�
 - Az app közvetlenül csatlakozik a fájlt vagy videót tároló webhelyhez és annak tartalomkiszolgálóihoz. Ezek láthatják az IP-címét és néha a forrásoldal címét, ugyanúgy, mint amikor böngészőt használ. Más országokban is lehetnek, és a saját adatvédelmi szabályzatuk érvényes.
 - Műszaki adatokat is látnak, például az időpontot, a kért fájlt, a kapcsolatok számát és egy rövid szöveget, amely az appot vagy egy böngészőt nevez meg. Ha be van jelentkezve, a letöltést a fiókjához köthetik.
 - Ha egy fájlhoz több címet ad meg, vagy egy bővítmény vagy lista más kiszolgálókat nevez meg, az app azokhoz is csatlakozik.
+- Ha engedi, hogy az alkalmazás több hálózatot használjon egy fájlhoz, a webhely mindegyik IP-címét látja.
 - Ha proxyt állít be, a szokásos fájlletöltések azon keresztül mennek. A videók, a letöltő, a fájllisták, a feliratkozások, a bővítmények, az SFTP és a BitTorrent nem használják.
 - Egyes címek https helyett http előtaggal kezdődnek. Az oda küldött adatok nincsenek titkosítva, ezért a hálózat üzemeltetője láthatja őket.
 
@@ -92,6 +95,9 @@ A böngészőbővítmény privát ablakban nem működik, hacsak nem engedi a b�
 - Amikor egy linkből választ fájlokat, az app a GitHub, a Hugging Face, az Internet Archive, a Google Drive, a pixeldrain vagy a megadott kiszolgáló fájllistáját kéri le.
 - A szponzorált részek eltávolításakor a YouTube-videó azonosítójából képzett ujjlenyomat (SHA-256) első négy karaktere kerül a sponsor.ajay.app címre. Az app az Ön Macjén keresi ki a megfelelő videót.
 - A feliratkozások óránként egyszer ellenőrzik az összes címet, amíg az app nyitva van.
+- Dalszöveg keresésekor a cím és – ha ismert – az előadó elküldésre kerül az lrclib.net oldalra. A leírások, hozzászólások és úszó hozzászólások a videó webhelyéről származnak.
+- Amíg az alkalmazás élő adásra vár, körülbelül percenként megkérdezi a webhelyet, hogy elkezdődött-e.
+- Ha megad egy címet az üzenetekhez, az alkalmazás minden befejezett vagy sikertelen letöltéskor elküldi oda a fájlnevet, a méretet, a webhely nevét és az eredményt. A választott szolgáltatás megőrizheti ezeket.
 - Ha bekapcsolja a nyilvános trackerlistát, az naponta egyszer letöltődik a GitHub webhelyéről. A privát torrentek nem használják.
 - Ha bekapcsolja a verzióellenőrzést, az app naponta egyszer lekérdezi a legújabb verziószámot a GitHub webhelyéről.
 - Az app frissítésekor az új verzió a GitHub oldaláról töltődik le. A videómotor a PyPI oldaláról töltődik le kattintásra, vagy naponta egyszer, ha ezt bekapcsolja.
@@ -106,6 +112,7 @@ A böngészőbővítmény privát ablakban nem működik, hacsak nem engedi a b�
 - A telefon böngészője elmenti a saját kulcsát, hogy ne kelljen újra beolvasni a kódot. Az eltávolításához törölje az oldal adatait a böngészőben. Ezt a funkciót csak megbízható hálózaton használja.
 - Amíg a közeli eszközök ablaka nyitva van, vagy ha bezárás után is engedélyezi a fogadást, a Mac közli a nevét és a címét a helyi hálózattal. A hálózaton lévők ezt láthatják. A fájlok közvetlenül az eszközök között mozognak, nem internetes szerveren keresztül.
 - Két app között az átvitel titkosított, hacsak a másik eszközön ki nem kapcsolták. A böngészőknek szánt oldal nem titkosított, ezért csak megbízható hálózaton használja.
+- Ha NAS-t csatlakoztat, az elküldött hivatkozások és a letöltési lista azon tárolódnak, és a NAS maga kapcsolódik a webhelyekhez. A kulcs a FluxLocal mappában marad, amíg le nem választja a NAS-t. A kérések aláírtak, de nem titkosítottak. A kiszolgáló semmit sem küld a szerzőnek.
 - A csatlakoztatott MI-asszisztens láthatja a letöltési listát. Arra, hogy mit tesz vele, a szolgáltatója adatvédelmi szabályzata vonatkozik.
 
 ## 9. Amit az app nem tesz

@@ -42,6 +42,10 @@ Right-click the download and choose Check connection. It tests your network, the
 
 Paste the address of the ZIP under “Choose files from a link”. The server must be able to send parts of a file. Download Manager checks each file against the checksum stored in the ZIP. ZIP files with a password have to be downloaded whole.
 
+### Several networks at once
+
+Turn it on under Options → Connection. Both networks must be connected at the same time, for example Wi-Fi and a phone on a cable. It helps when one connection is the limit, not when the site itself is slow. Some sites tie a link to one IP address and refuse the second network; Download Manager then carries on with the first.
+
 ### Phone hotspot and VPN
 
 Both options are under Options → Connection and are off at first. “Download only through a VPN” covers Download Manager's own downloads, not the browser and not DNS lookups. Live recording and partial video downloads don't work while it is on.
@@ -77,6 +81,18 @@ For DMG, PKG and app files, **Check developer signature** shows who signed the f
 ### Live streams
 
 Recording starts from the moment you add it. Choose Stop recording and save when you have enough. HLS and DASH live streams work. For DASH, some sites offer only the last few seconds, so recording may start a little later than what you see.
+
+### Streams that haven't started
+
+Choose Tasks → Record a future live stream and paste the address of the channel or stream. Download Manager asks the site about once a minute and starts when it goes live, so keep the Mac awake and Download Manager open. Some sites, YouTube in particular, may ask for a sign-in and not say whether the stream is live.
+
+### Fitting a video into a size
+
+Right-click a finished video and enter the largest size. Long videos need a lower resolution, and very small sizes aren't possible. The original is kept.
+
+### Lyrics, comments and media library info
+
+Right-click a finished file, or choose under Options → When done what to save every time. Lyrics are looked up by title and artist, so give the song the right ones first with Edit song info. The NFO file is meant for Jellyfin, Kodi and similar programs, but hasn't been tested in them.
 
 ### Generated subtitles
 

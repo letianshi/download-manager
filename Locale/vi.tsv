@@ -796,3 +796,73 @@ AV1（文件最小）	AV1 (tệp nhỏ nhất)
 没有这种编码时，会选用网站提供的其他编码	Nếu trang không có bộ mã hóa này, bộ khác sẽ được dùng
 用来和同一网络里的设备互传文件，以及从这些设备下载。	Cho phép gửi và nhận tệp với các thiết bị trong mạng của bạn và tải xuống từ chúng.
 更新	Cập nhật
+这个视频没有弹幕	Video này không có bình luận chạy
+这个文件已经比这个大小还小	Tệp đã nhỏ hơn mức đó
+视频太长，压不到这么小	Video quá dài để vừa với dung lượng đó
+这种格式不能放封面	Định dạng này không chứa được ảnh bìa
+没有取到视频说明	Không lấy được thông tin video
+已经有同名的 NFO 文件	Đã có tệp NFO trùng tên
+没有取到评论	Không tìm thấy bình luận
+没有找到歌词	Không tìm thấy lời bài hát
+同时下载的文件数	Số tệp tải cùng lúc
+在这个时段限速	Giới hạn tốc độ trong khung giờ này
+影音库信息（NFO 和封面）	Thông tin cho thư viện media (NFO và áp phích)
+简介	Mô tả
+简介和评论	Mô tả và bình luận
+弹幕（B 站）	Bình luận chạy (Bilibili)
+歌词（向 LRCLIB 查询）	Lời bài hát (tra trên LRCLIB)
+一起保存	Lưu thêm
+统一音量	Cân bằng âm lượng
+编辑歌曲信息…	Sửa thông tin bài hát…
+编辑歌曲信息	Sửa thông tin bài hát
+歌名	Tên bài
+歌手	Nghệ sĩ
+专辑	Album
+封面	Ảnh bìa
+不改动	Giữ nguyên
+保存	Lưu
+完成后	Khi hoàn tất
+下载完成后一起保存	Lưu thêm cùng các tệp tải xong
+查歌词时，会把歌名、歌手发给 lrclib.net。	Khi tra lời bài hát, tên bài và nghệ sĩ được gửi tới lrclib.net.
+让聚焦搜索能找到下载过的文件	Hiện các tệp đã tải trong Spotlight
+完成后发消息到	Khi hoàn tất, gửi tin nhắn tới
+试一下	Thử
+这是一条测试消息	Đây là tin nhắn thử
+已发出	Đã gửi
+没有发出，请检查网址	Chưa gửi được. Hãy kiểm tra địa chỉ.
+支持 Discord、Slack、Telegram、ntfy、Bark 和能接收 JSON 的服务。只发送文件名、大小、网站和结果。	Dùng được với Discord, Slack, Telegram, ntfy, Bark và các dịch vụ nhận JSON. Chỉ gửi tên tệp, dung lượng, trang web và kết quả.
+等待开播	Đang chờ buổi phát bắt đầu
+网站要求登录或验证，暂时看不到	Trang web yêu cầu đăng nhập hoặc xác minh nên chưa rõ trạng thái
+预约直播…	Ghi buổi phát trực tiếp sắp tới…
+粘贴直播间或直播预告的网址。还没开播就一直等着，开播后自动录制。Mac 要保持唤醒，也不要退出 Download Manager。	Dán địa chỉ kênh hoặc buổi phát sắp tới. Khi phát trực tiếp, việc ghi sẽ tự bắt đầu. Hãy giữ máy Mac không ngủ và để Download Manager mở.
+直播	Trực tiếp
+合成一个文件	Ghép thành một tệp
+一行一段，例如 1:30-2:45。左边留空表示从头，右边留空表示到尾。原视频会保留，起点会对齐到前面最近的关键画面。	Mỗi dòng một đoạn, ví dụ 1:30-2:45. Để trống bên trái để bắt đầu từ đầu, hoặc bên phải để đến hết. Bản gốc được giữ lại, và mỗi đoạn bắt đầu ở khung hình chính gần nhất trước đó.
+压到指定大小	Nén vừa dung lượng
+填最大多少 MB。画质会随大小降低，原视频会保留。	Nhập dung lượng tối đa tính bằng MB. Càng nhỏ thì chất lượng càng giảm. Bản gốc được giữ lại.
+请填 1 以上的数字	Nhập số từ 1 trở lên
+其他…	Khác…
+没开播就等着，开播后自动录制	Nếu chưa phát, hãy chờ và ghi khi bắt đầu
+用 NAS 下载…	Tải trên NAS…
+交给 NAS 下载	Giao cho NAS
+已交给 NAS	Đã giao cho NAS
+网址不对，请粘贴服务端显示的完整网址	Địa chỉ sai. Hãy dán địa chỉ đầy đủ mà máy chủ hiển thị.
+密钥不对，或两台设备的时间相差太多	Sai khóa, hoặc đồng hồ của hai thiết bị lệch nhau quá nhiều
+连不上 NAS，请检查网址和网络	Không kết nối được NAS. Hãy kiểm tra địa chỉ và mạng.
+有的网址没有添加成功	Một số địa chỉ chưa được thêm
+让 NAS 或一直开着的电脑替你下载，Mac 关机也不影响。先在那台设备上装好服务端，再把它显示的完整网址粘贴到这里。	Để NAS hoặc máy tính luôn bật tải giúp bạn, kể cả khi máy Mac đã tắt. Hãy cài máy chủ ở đó trước, rồi dán vào đây địa chỉ đầy đủ mà nó hiển thị.
+怎么安装服务端…	Cách cài máy chủ…
+可用空间	Dung lượng trống
+从列表移除	Xóa khỏi danh sách
+断开这台 NAS	Ngắt kết nối NAS này
+同时使用多个网络下载一个文件	Dùng nhiều mạng cho một tệp
+现在连着：	Đang kết nối:
+比如 Wi-Fi 和网线，或 Wi-Fi 和用数据线连着的手机。会用手机流量。使用 VPN 或代理时不生效。	Ví dụ Wi-Fi và Ethernet, hoặc Wi-Fi và điện thoại nối cáp. Việc này dùng dữ liệu di động. Không có tác dụng khi dùng VPN hoặc proxy.
+每个网站同时下载的文件数	Số tệp tải cùng lúc trên mỗi trang
+不限	Không giới hạn
+按星期自动开始和停止这个队列	Tự chạy và dừng hàng đợi này theo ngày trong tuần
+需要登录或无权访问	Cần đăng nhập hoặc không có quyền truy cập
+文件不存在	Không tìm thấy tệp
+磁盘空间不足	Không đủ dung lượng ổ đĩa
+无法下载这个网址	Không tải được địa chỉ này
+服务器缺少 FFmpeg 或 yt-dlp	Máy chủ thiếu FFmpeg hoặc yt-dlp

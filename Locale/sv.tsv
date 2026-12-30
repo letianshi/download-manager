@@ -796,3 +796,73 @@ AV1（文件最小）	AV1 (minst filer)
 没有这种编码时，会选用网站提供的其他编码	Om webbplatsen saknar denna kodek används en annan
 用来和同一网络里的设备互传文件，以及从这些设备下载。	Låter dig utbyta filer med enheter i ditt nätverk och hämta från dem.
 更新	Uppdateringar
+这个视频没有弹幕	Den här videon har inga svävande kommentarer
+这个文件已经比这个大小还小	Filen är redan mindre än så
+视频太长，压不到这么小	Videon är för lång för den storleken
+这种格式不能放封面	Det här formatet kan inte innehålla omslag
+没有取到视频说明	Det gick inte att hämta uppgifter om videon
+已经有同名的 NFO 文件	Det finns redan en NFO-fil med det namnet
+没有取到评论	Inga kommentarer hittades
+没有找到歌词	Ingen låttext hittades
+同时下载的文件数	Samtidiga hämtningar
+在这个时段限速	Begränsa hastigheten under dessa timmar
+影音库信息（NFO 和封面）	Info för mediebibliotek (NFO och affisch)
+简介	Beskrivning
+简介和评论	Beskrivning och kommentarer
+弹幕（B 站）	Svävande kommentarer (Bilibili)
+歌词（向 LRCLIB 查询）	Låttext (söks hos LRCLIB)
+一起保存	Spara även
+统一音量	Jämna ut volymen
+编辑歌曲信息…	Redigera låtinfo…
+编辑歌曲信息	Redigera låtinfo
+歌名	Titel
+歌手	Artist
+专辑	Album
+封面	Omslag
+不改动	Behåll nuvarande
+保存	Spara
+完成后	När det är klart
+下载完成后一起保存	Spara även med färdiga hämtningar
+查歌词时，会把歌名、歌手发给 lrclib.net。	När låttext söks skickas titel och artist till lrclib.net.
+让聚焦搜索能找到下载过的文件	Visa hämtade filer i Spotlight
+完成后发消息到	Skicka meddelande när det är klart till
+试一下	Testa
+这是一条测试消息	Det här är ett testmeddelande
+已发出	Skickat
+没有发出，请检查网址	Inte skickat. Kontrollera adressen.
+支持 Discord、Slack、Telegram、ntfy、Bark 和能接收 JSON 的服务。只发送文件名、大小、网站和结果。	Fungerar med Discord, Slack, Telegram, ntfy, Bark och tjänster som tar emot JSON. Endast filnamn, storlek, webbplats och resultat skickas.
+等待开播	Väntar på att sändningen ska börja
+网站要求登录或验证，暂时看不到	Webbplatsen kräver inloggning eller kontroll, så status är okänd
+预约直播…	Spela in en kommande livesändning…
+粘贴直播间或直播预告的网址。还没开播就一直等着，开播后自动录制。Mac 要保持唤醒，也不要退出 Download Manager。	Klistra in adressen till en kanal eller en kommande sändning. Inspelningen startar av sig själv när den går live. Håll datorn vaken och Download Manager öppet.
+直播	Live
+合成一个文件	Slå ihop till en fil
+一行一段，例如 1:30-2:45。左边留空表示从头，右边留空表示到尾。原视频会保留，起点会对齐到前面最近的关键画面。	En del per rad, till exempel 1:30-2:45. Lämna vänster sida tom för att börja från början, eller höger sida för att gå till slutet. Originalet behålls och varje del börjar vid närmaste tidigare nyckelbild.
+压到指定大小	Anpassa till en storlek
+填最大多少 MB。画质会随大小降低，原视频会保留。	Ange största storlek i MB. Mindre storlek ger lägre kvalitet. Originalet behålls.
+请填 1 以上的数字	Ange ett tal från 1 och uppåt
+其他…	Annan…
+没开播就等着，开播后自动录制	Om den inte är live än, vänta och spela in när den börjar
+用 NAS 下载…	Hämta på en NAS…
+交给 NAS 下载	Skicka till NAS
+已交给 NAS	Skickat till NAS
+网址不对，请粘贴服务端显示的完整网址	Fel adress. Klistra in hela adressen som servern visar.
+密钥不对，或两台设备的时间相差太多	Fel nyckel, eller så skiljer sig enheternas klockor för mycket
+连不上 NAS，请检查网址和网络	NAS går inte att nå. Kontrollera adressen och nätverket.
+有的网址没有添加成功	Vissa adresser lades inte till
+让 NAS 或一直开着的电脑替你下载，Mac 关机也不影响。先在那台设备上装好服务端，再把它显示的完整网址粘贴到这里。	Låt en NAS eller en dator som alltid är på hämta åt dig, även när din Mac är avstängd. Installera servern där först och klistra sedan in hela adressen som den visar.
+怎么安装服务端…	Så installerar du servern…
+可用空间	Ledigt utrymme
+从列表移除	Ta bort från listan
+断开这台 NAS	Koppla från denna NAS
+同时使用多个网络下载一个文件	Använd flera nätverk för en fil
+现在连着：	Anslutna nu:
+比如 Wi-Fi 和网线，或 Wi-Fi 和用数据线连着的手机。会用手机流量。使用 VPN 或代理时不生效。	Till exempel wifi och Ethernet, eller wifi och en telefon ansluten med kabel. Detta använder mobildata. Har ingen effekt med VPN eller proxy.
+每个网站同时下载的文件数	Samtidiga hämtningar per webbplats
+不限	Ingen gräns
+按星期自动开始和停止这个队列	Starta och stoppa kön efter veckodag
+需要登录或无权访问	Inloggning krävs eller ingen åtkomst
+文件不存在	Filen hittades inte
+磁盘空间不足	Inte tillräckligt med diskutrymme
+无法下载这个网址	Den här adressen kan inte hämtas
+服务器缺少 FFmpeg 或 yt-dlp	Servern saknar FFmpeg eller yt-dlp

@@ -59,7 +59,7 @@ struct DailyOptions:View{
 }
 // 按网站设⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠置：连接数、限速和保存目录，包含子域名，更具体的域名优先
 struct SiteRule:Codable,Hashable{
- var host:String,count:Int?,rate:Int?,folder:String?,proxy:String?
+ var host:String,count:Int?,rate:Int?,folder:String?,proxy:String?,files:Int?
  static func clean(_ s:String)->String?{
   let t=s.trimmingCharacters(in:.whitespacesAndNewlines).lowercased()
   let h=(t.contains("://") ? URL(string:t)?.host:t.split(separator:"/").first.map(String.init)) ?? ""
@@ -73,9 +73,8 @@ struct SiteRule:Codable,Hashable{
 }
 // 每天固定⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠时段内每个任务的速度上限，可以跨过午夜
 struct SpeedPlan:Codable,Hashable{
- var on=false,from=540,to=1080,rate=1
- func active(_ minute:Int)->Bool{on && from != to && (from<to ? (from..<to).contains(minute):minute>=from || minute<to)}
- static var minute:Int{let c=Calendar.current.dateComponents([.hour,.minute],from:Date());return (c.hour ?? 0)*60+(c.minute ?? 0)}
+ var on=false,from=540,to=1080,rate=1,days:[Int]?
+ func active(_ d:Date=Date())->Bool{Weekly(on:on,from:from,to:to,days:days ?? []).window(d) != nil}
 }
 private var planned=false
 extension Model{
@@ -87,18 +86,19 @@ extension Model{
  func cap(_ x:Item)->Int?{
   if let r=x.speedLimit,r>0{return r}
   if let r=rule(x.url)?.rate,r>0{return r}
-  if let p=prefs.plan,p.active(SpeedPlan.minute){return p.rate}
+  if let p=prefs.plan,p.active(){return p.rate}
   return prefs.limiterOn==true ? prefs.limiterRate ?? 2:nil
  }
  func dailyTick(){
   Updates.shared.tick();Link.shared.tick();Feeds.shared.tick();watchTick()
   Awake.shared.update(prefs.keepAwake != false && !active.isEmpty)
-  let now=prefs.plan?.active(SpeedPlan.minute) ?? false
+  let now=prefs.plan?.active() ?? false
   if now != planned{planned=now;applyLimiter()}
  }
  func announce(_ x:Item,_ ok:Bool){
   // 队列会自⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠动重试的失败先不打扰
   if !ok,x.inQueue,(x.queueRetries ?? 0)<queueRetryLimit,busyQueues.contains(x.queue){return}
+  if !ok{Hook.report(x,false,trBrowser(x.state))}
   Notices.shared.post(x,ok ? tr("下载完成"):trBrowser(x.state))
  }
 }
@@ -107,6 +107,7 @@ final class RuleDraft:ObservableObject{
  @Published var site=""
  @Published var count=0
  @Published var rate=0
+ @Published var files=0
  @Published var folder:URL?
  // 0 跟随⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠总设置，1 不用代理，2 用下面填的
  @Published var way=0
@@ -124,15 +125,16 @@ struct RulesPage:View{
    ScrollView{VStack(alignment:.leading,spacing:6){ForEach(m.prefs.rules ?? [],id:\.host){r in
     HStack{
      Text(verbatim:r.host).frame(width:170,alignment:.leading).lineLimit(1)
-     Text(verbatim:[r.count.map{"× \($0)"},r.rate.map{"\($0) MiB/s"},r.proxy.map{$0==Route.direct ? tr("不使用代理"):$0},r.folder].compactMap{$0}.joined(separator:"    ")).lineLimit(1).truncationMode(.middle).foregroundStyle(.secondary)
+     Text(verbatim:[r.count.map{"× \($0)"},r.files.map{tr("同时下载的文件数")+" \($0)"},r.rate.map{"\($0) MiB/s"},r.proxy.map{$0==Route.direct ? tr("不使用代理"):$0},r.folder].compactMap{$0}.joined(separator:"    ")).lineLimit(1).truncationMode(.middle).foregroundStyle(.secondary)
      Spacer();Button("删除"){m.prefs.rules?.removeAll{$0==r};m.storePrefs()}
     }
-   }}.padding(8)}.frame(height:140).background(Color.paper).border(Color.track)
+   }}.padding(8).frame(maxWidth:.infinity,alignment:.leading)}.frame(height:140).background(Color.paper).border(Color.track)
    TextField("域名，例如 example.org",text:$d.site)
    HStack{
     Picker("最大连接数",selection:$d.count){Text("默认").tag(0);ForEach([1,2,4,8,16,32],id:\.self){Text(verbatim:"\($0)").tag($0)}}
     Picker("限速",selection:$d.rate){Text("默认").tag(0);ForEach(speeds,id:\.self){Text(verbatim:"\($0) MiB/s").tag($0)}}
    }
+   Picker("同时下载的文件数",selection:$d.files){Text("默认").tag(0);ForEach([1,2,3,4,8],id:\.self){Text(verbatim:"\($0)").tag($0)}}
    HStack{Text("保存到");Text(verbatim:d.folder?.path ?? tr("默认")).lineLimit(1).truncationMode(.middle).foregroundStyle(.secondary);Spacer();Button("浏览…"){d.folder=chooseDir(d.folder ?? downloads) ?? d.folder}}
    HStack{
     Picker("普通文件代理",selection:$d.way){Text("默认").tag(0);Text("不使用代理").tag(1);Text("自定义").tag(2)}.fixedSize()
@@ -142,9 +144,9 @@ struct RulesPage:View{
    HStack{Spacer()
     Button("添加"){
      guard let h=SiteRule.clean(d.site) else{return}
-     m.prefs.rules=((m.prefs.rules ?? []).filter{$0.host != h}+[SiteRule(host:h,count:d.count>0 ? d.count:nil,rate:d.rate>0 ? d.rate:nil,folder:d.folder?.path,proxy:d.route)]).sorted{$0.host<$1.host}
-     m.storePrefs();d.site="";d.count=0;d.rate=0;d.folder=nil;d.way=0;d.proxy=""
-    }.disabled(SiteRule.clean(d.site)==nil || !d.routeOK || (d.count==0 && d.rate==0 && d.folder==nil && d.way==0))
+     m.prefs.rules=((m.prefs.rules ?? []).filter{$0.host != h}+[SiteRule(host:h,count:d.count>0 ? d.count:nil,rate:d.rate>0 ? d.rate:nil,folder:d.folder?.path,proxy:d.route,files:d.files>0 ? d.files:nil)]).sorted{$0.host<$1.host}
+     m.storePrefs();d.site="";d.count=0;d.rate=0;d.files=0;d.folder=nil;d.way=0;d.proxy=""
+    }.disabled(SiteRule.clean(d.site)==nil || !d.routeOK || (d.count==0 && d.rate==0 && d.files==0 && d.folder==nil && d.way==0))
     Button("关闭"){m.page=""}.keyboardShortcut(.cancelAction)
    }
   }
@@ -152,16 +154,14 @@ struct RulesPage:View{
 }
 struct PlanPage:View{
  @ObservedObject var m:Model
- private func time(_ k:WritableKeyPath<SpeedPlan,Int>)->Binding<Date>{
-  Binding(get:{Calendar.current.date(bySettingHour:plan[keyPath:k]/60,minute:plan[keyPath:k]%60,second:0,of:Date()) ?? Date()},
-   set:{let c=Calendar.current.dateComponents([.hour,.minute],from:$0);edit{$0[keyPath:k]=(c.hour ?? 0)*60+(c.minute ?? 0)}})
- }
+ private func time(_ k:WritableKeyPath<SpeedPlan,Int>)->Binding<Date>{clock(plan[keyPath:k]){v in edit{$0[keyPath:k]=v}}}
  private var plan:SpeedPlan{m.prefs.plan ?? SpeedPlan()}
  private func edit(_ f:(inout SpeedPlan)->Void){var p=plan;f(&p);m.prefs.plan=p}
  var body:some View{
   VStack(alignment:.leading,spacing:12){
-   Toggle("每天在这个时段限速",isOn:Binding(get:{plan.on},set:{v in edit{$0.on=v}}))
+   Toggle("在这个时段限速",isOn:Binding(get:{plan.on},set:{v in edit{$0.on=v}}))
    HStack{DatePicker("开始时间",selection:time(\.from),displayedComponents:.hourAndMinute);DatePicker("停止时间",selection:time(\.to),displayedComponents:.hourAndMinute)}.disabled(!plan.on)
+   DayPicker(days:Binding(get:{plan.days ?? []},set:{v in edit{$0.days=v.isEmpty ? nil:v}})).disabled(!plan.on)
    Picker("每个任务的速度上限",selection:Binding(get:{plan.rate},set:{v in edit{$0.rate=v}})){ForEach(speeds,id:\.self){Text(verbatim:"\($0) MiB/s").tag($0)}}.disabled(!plan.on)
    HStack{Spacer();Button("确定"){m.storePrefs();m.applyLimiter();m.page=""}.keyboardShortcut(.defaultAction)}
   }

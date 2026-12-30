@@ -62,6 +62,7 @@ Försvann Wi-Fi eller gick Mac-datorn i vila? Appen fortsätter av sig själv. D
 - **Behåll bara ljudet eller en scen.** Sparar M4A eller MP3, klipper ut avsnitt och gör undertexter av tal.
 - **Välj filer från GitHub, Hugging Face eller Google Drive.** Klistra in länken och bocka för dem du vill ha.
 - **Använd telefonen eller en AI-assistent.** Båda kan lägga till hämtningar.
+- **Låt en NAS göra jobbet.** Installera den lilla servern där. Din Mac eller telefon skickar länkarna, och den fortsätter även när datorn är avstängd.
 
 <a id="look"></a>
 
@@ -132,6 +133,8 @@ Följ stegen i Download Manager för att ansluta Chrome:
 - **Ordning och automatisering:** kategorier, automatiska namn, webbplatsregler, uppackning, dubblettsökning, prenumerationer, hastighetsgränser efter klockslag, genvägar och säkerhetskopia av inställningar.
 - **Styrning:** telefon, kommandorad, AI-assistenter (MCP) och aria2-skript. Allt är avstängt från början.
 - **Dessutom:** utbyta filer med enheter i närheten (LocalSend), hämta bildgallerier, plocka enstaka filer ur en ZIP på nätet, översätta undertexter på din Mac (macOS 15 eller senare), dela upp videor efter kapitel, skapa torrenter och hämta enbart via VPN.
+- Väntar på kommande livesändningar, slår ihop flera klipp, anpassar en video till en storlek och sparar låttexter, beskrivningar och info för mediebibliotek.
+- Använder flera nätverk samtidigt, schemalägger köer efter veckodag, begränsar hämtningar per webbplats och skickar ett meddelande när det är klart.
 - **Privat.** Inget konto, inga annonser och ingen användningsanalys. Tillägget läser inte kakor.
 
 <a id="limits"></a>
@@ -189,6 +192,7 @@ De utförliga guiderna finns på engelska och kinesiska:
 
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
+- [Server for a NAS](../server.md)
 - [Plug-ins](../plugins.md)
 - [Development](../development.md)
 - [Contributing](../../CONTRIBUTING.md)

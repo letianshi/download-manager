@@ -92,8 +92,11 @@ enum FileTools{
  }
  // 引擎：不⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠带登录信息，不读取用户的配置
  struct Engine{var python:URL,script:URL,modules:URL}
- static func engine(_ e:Engine,_ args:[String],_ dir:URL)->(code:Int32,out:Data){
-  run(e.python,["-P",e.script.path,"--ignore-config","--no-plugin-dirs","--no-cache-dir","--no-warnings"]+args,["PYTHONPATH":e.modules.path,"PYTHONDONTWRITEBYTECODE":"1","PATH":"/usr/bin:/bin","HOME":dir.path,"PYTHONNOUSERSITE":"1"],dir,limit:180)
+ // 只在 V⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠PN 连着时下载的设置也管这些请求
+ static var more:()->[String:String]={[:]}
+ // all：⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠连同出错信息一起返回，只在内存里用来判断原因
+ static func engine(_ e:Engine,_ args:[String],_ dir:URL,all:Bool=false)->(code:Int32,out:Data){
+  run(all ? URL(fileURLWithPath:"/bin/sh"):e.python,(all ? ["-c","exec \"$0\" \"$@\" 2>&1",e.python.path]:[])+["-P",e.script.path,"--ignore-config","--no-plugin-dirs","--no-cache-dir","--no-warnings"]+args,["PYTHONPATH":e.modules.path,"PYTHONDONTWRITEBYTECODE":"1","PATH":"/usr/bin:/bin","HOME":dir.path,"PYTHONNOUSERSITE":"1"].merging(more()){a,_ in a},dir,limit:180)
  }
  static func subtitles(_ page:URL,_ referer:String?,_ video:URL,_ e:Engine)throws->[URL]{
   let fm=FileManager.default,dir=fm.temporaryDirectory.appendingPathComponent(UUID().uuidString)

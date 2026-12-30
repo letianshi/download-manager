@@ -4,7 +4,7 @@ import CryptoKit
 
 // 视频下载⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠时的可选项。时间可写成 90、1:30 或 1:02:03
 struct VideoOptions:Codable,Hashable{
- var from="",to="",lang="",cover=false,cap:Int?,sound:String?,codec:String?
+ var from="",to="",lang="",cover=false,cap:Int?,sound:String?,codec:String?,wait:Bool?
  static func seconds(_ s:String)->Double?{
   let p=s.trimmingCharacters(in:.whitespaces).split(separator:":",omittingEmptySubsequences:false).map(String.init)
   guard (1...3).contains(p.count),p.allSatisfy({!$0.isEmpty && $0.allSatisfy{"0123456789.".contains($0)}}) else{return nil}

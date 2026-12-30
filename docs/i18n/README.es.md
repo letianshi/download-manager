@@ -83,6 +83,7 @@ Reprodúcelo, haz clic en el botón del reproductor y elige la calidad.
 - **Elige archivos de GitHub, Hugging Face o Google Drive.** Pega el enlace y marca los que quieras.
 - **Usa el teléfono o un asistente de IA.** Los dos pueden añadir descargas.
 - **Dejárselo a un NAS.** Instala allí el pequeño servidor. Tu Mac o tu teléfono envía los enlaces y sigue descargando aunque el Mac esté apagado.
+- **Escuchar en el móvil.** Añade el audio y el vídeo ya descargados a un pódcast al que solo llega tu propia red.
 
 <a id="look"></a>
 
@@ -102,6 +103,21 @@ Reprodúcelo, haz clic en el botón del reproductor y elige la calidad.
 <td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Mira qué has descargado</b>, con datos que solo están en tu Mac</td>
 </tr>
 </table>
+
+<a id="speed"></a>
+
+## ¿Qué velocidad alcanza?
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%"><img src="../images/speed-each.svg" width="420" alt="Download Manager 1.8 seconds, web browser 12.7 seconds"><br><b>El sitio permite 4 MB/s por conexión</b></td>
+<td align="center" valign="top" width="50%"><img src="../images/speed-all.svg" width="420" alt="Download Manager 2.6 seconds, web browser 3.1 seconds"><br><b>Sin límite por conexión, 20 MB/s en total</b></td>
+</tr>
+</table>
+
+Segundos para descargar el mismo archivo de 48 MB en un Mac, mediana de tres pruebas. Azul: Download Manager con 8 conexiones. Gris: un navegador web. Medido con un servidor de prueba en el mismo Mac. Los sitios reales dan otros resultados.
+
+Usar más conexiones solo ayuda cuando el sitio limita cada una. Si el límite es tu conexión a internet, ganas poco.
 
 <a id="install"></a>
 
@@ -155,6 +171,10 @@ Sigue los pasos de Download Manager para conectar Chrome:
 - **Y además:** intercambiar archivos con dispositivos cercanos (LocalSend), descargar galerías de imágenes, sacar archivos sueltos de un ZIP en línea, traducir subtítulos en tu Mac (macOS 15 o posterior), dividir vídeos por capítulos, crear torrents y descargar solo a través de una VPN.
 - Espera a que empiecen los directos anunciados, une varios fragmentos, ajusta un vídeo a un tamaño y guarda letras, descripciones y datos para la mediateca.
 - Usa varias redes a la vez, programa colas por día de la semana, limita las descargas por sitio y envía un mensaje al terminar.
+- Etiquetas, acciones rápidas con ⌘K, atajos que funcionan en cualquier aplicación y un modo lento para cuando otros necesitan la red.
+- Se pausa si el disco se llena o se desconecta, continúa solo y guarda copias de la lista de descargas.
+- Edita subtítulos, recorta y gira vídeos, quita silencios, encuentra lo que se dijo y guarda chats en directo.
+- Descarga carpetas FTP y web enteras con su estructura y puede conservar solo los últimos episodios de una suscripción.
 - **Privado.** Sin cuenta, sin anuncios y sin análisis de uso. La extensión no lee las cookies.
 
 <a id="limits"></a>
@@ -210,6 +230,7 @@ Quita la extensión, borra la aplicación y después la carpeta Library/Applicat
 
 Las guías detalladas están en inglés y chino:
 
+- [Mensajes de error y qué hacer](../errors.md)
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
 - [Server for a NAS](../server.md)

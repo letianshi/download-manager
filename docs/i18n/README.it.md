@@ -83,6 +83,7 @@ Avvialo, fai clic sul pulsante nel lettore e scegli la qualità.
 - **Scegli file da GitHub, Hugging Face o Google Drive.** Incolla il link e spunta quelli che vuoi.
 - **Usa il telefono o un assistente IA.** Entrambi possono aggiungere download.
 - **Affidarlo a un NAS.** Installa lì il piccolo server. Il Mac o il telefono invia i link, e lui continua a scaricare anche a Mac spento.
+- **Ascoltare sul telefono.** Aggiungi audio e video completati a un feed podcast raggiungibile solo dalla tua rete.
 
 <a id="look"></a>
 
@@ -102,6 +103,21 @@ Avvialo, fai clic sul pulsante nel lettore e scegli la qualità.
 <td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Guarda che cosa hai scaricato</b>, con dati che restano solo sul tuo Mac</td>
 </tr>
 </table>
+
+<a id="speed"></a>
+
+## Quanto è veloce?
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%"><img src="../images/speed-each.svg" width="420" alt="Download Manager 1.8 seconds, web browser 12.7 seconds"><br><b>Il sito consente 4 MB/s per connessione</b></td>
+<td align="center" valign="top" width="50%"><img src="../images/speed-all.svg" width="420" alt="Download Manager 2.6 seconds, web browser 3.1 seconds"><br><b>Nessun limite per connessione, 20 MB/s in totale</b></td>
+</tr>
+</table>
+
+Secondi per scaricare lo stesso file da 48 MB su un Mac, mediana di tre prove. Blu: Download Manager con 8 connessioni. Grigio: un browser web. Misurato con un server di prova sullo stesso Mac. I siti reali danno risultati diversi.
+
+Più connessioni aiutano solo quando un sito limita ciascuna di esse. Se il limite è la tua connessione a internet, il vantaggio è piccolo.
 
 <a id="install"></a>
 
@@ -155,6 +171,10 @@ Segui i passaggi in Download Manager per collegare Chrome:
 - **E inoltre:** scambiare file con dispositivi vicini (LocalSend), scaricare gallerie di immagini, prendere singoli file da uno ZIP online, tradurre sottotitoli sul Mac (macOS 15 o successivo), dividere video per capitoli, creare torrent e scaricare solo tramite una VPN.
 - Aspetta l’inizio delle dirette annunciate, unisce più clip, adatta un video a una dimensione e salva testi, descrizioni e dati per la libreria multimediale.
 - Usa più reti insieme, pianifica le code per giorno della settimana, limita i download per sito e invia un messaggio al termine.
+- Tag, azioni rapide con ⌘K, scorciatoie valide in ogni app e una modalità lenta per quando la rete serve ad altri.
+- Si mette in pausa se il disco è pieno o scollegato, riprende da sola e salva copie dell’elenco dei download.
+- Modifica i sottotitoli, ritaglia e ruota i video, toglie i silenzi, trova ciò che è stato detto e salva le chat dal vivo.
+- Scarica intere cartelle FTP e web con la loro struttura e può tenere solo gli ultimi episodi di un abbonamento.
 - **Riservato.** Nessun account, nessuna pubblicità, nessuna analisi d’uso. L’estensione non legge i cookie.
 
 <a id="limits"></a>
@@ -210,6 +230,7 @@ Rimuovi l'estensione, elimina l'app e poi la cartella Library/Application Suppor
 
 Le guide dettagliate sono in inglese e cinese:
 
+- [Messaggi di errore e cosa fare](../errors.md)
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
 - [Server for a NAS](../server.md)

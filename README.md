@@ -54,7 +54,7 @@ or [install it with one line in Terminal](#install)
 </tr>
 </table>
 
-[What you can do](#what-you-can-do-with-it) · [Screenshots](#see-how-it-looks) · [Install](#install) · [All features](#all-features) · [Privacy](#privacy-and-security) · [Questions](#questions-and-answers) · [Documentation](#documentation)
+[What you can do](#what-you-can-do-with-it) · [Screenshots](#see-how-it-looks) · [Speed](#how-fast-is-it) · [Install](#install) · [All features](#all-features) · [Privacy](#privacy-and-security) · [Questions](#questions-and-answers) · [Documentation](#documentation)
 
 </div>
 
@@ -90,6 +90,9 @@ Wi-Fi dropped, or the Mac went to sleep? Download Manager continues by itself. Y
 | **Take one file out of a huge ZIP** | Reads the list inside the online ZIP and downloads only what you tick |
 | **Send files between your devices** | Exchanges files with phones and computers on the same Wi‑Fi, also with the LocalSend app |
 | **Watch with subtitles in your language** | Translates subtitles on your Mac and can keep both languages |
+| **Listen on your phone** | Add finished audio and video to a podcast feed that only your own network can reach |
+| **Find something said in a video** | Search the subtitles of your downloads, then click a line to play from there |
+| **Copy a whole online folder** | Downloads web and FTP folders with their structure |
 | **Let an AI assistant do it** | Connect one through MCP, or use the `dm` command |
 
 > [!IMPORTANT]
@@ -113,6 +116,19 @@ Wi-Fi dropped, or the Mac went to sleep? Download Manager continues by itself. Y
 </table>
 
 <sub>Names, sites and numbers in the pictures are examples.</sub>
+
+## How fast is it?
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%"><img src="docs/images/speed-each.svg" width="420" alt="Download Manager 1.8 seconds, web browser 12.7 seconds"><br><b>The site allows 4 MB/s per connection</b></td>
+<td align="center" valign="top" width="50%"><img src="docs/images/speed-all.svg" width="420" alt="Download Manager 2.6 seconds, web browser 3.1 seconds"><br><b>No limit per connection, 20 MB/s in total</b></td>
+</tr>
+</table>
+
+Seconds t⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠o download the same 48 MB file on one Mac, median of three runs. Blue: Download Manager with 8 connections. Gray: a web browser. Measured with a test server on the same Mac, so real sites will differ.
+
+More connections help only when a site limits each one. If your internet connection is the limit, you gain little.
 
 ## Install
 
@@ -157,12 +173,12 @@ Microsoft Edge, Brave, Vivaldi, Opera, Arc and Chromium can use the same extensi
 
 | Area | What you get |
 | --- | --- |
-| **Downloading** | Splits a file into segments, with up to 32 connections · checks that the file hasn't changed before continuing · several addresses for one file · speed limits you can change while downloading · queues and scheduler · batch and numbered links such as `photo[001-100].jpg` · Metalink · BitTorrent and magnet links · making torrents · MD5 and SHA checksums, including those a site publishes · speed graph · Wi‑Fi, Ethernet and a phone together for one file · a limit for each site · links copied as Thunder, FlashGet, `curl` or `wget` · pausing on a phone hotspot · downloading only through a VPN · a check that explains why a site can't be reached |
-| **Sources** | Choose files from GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV and SFTP · single files from an online ZIP · image galleries · site grabber · all images and videos on a page · [plug-ins](docs/plugins.md) |
-| **Video and audio** | HLS and DASH live recording, also of streams that start later · H.264 or AV1 · one or several clips, joined if you like · fitting a video into a size limit · splitting by chapter · subtitles and playlists · M4A, MP3, FLAC and Opus · HEVC compression · GIF · MKV and TS to MP4 without re-encoding · embedded subtitles, covers and chapters · speech to subtitles on your Mac (macOS 26 or later) · subtitle translation on your Mac (macOS 15 or later) · Bilibili bullet comments as subtitles · lyrics · even volume |
-| **Organizing** | Categories · naming patterns · site rules for speed, connections, proxy and folder · move and rename from the list · ZIP extraction with saved passwords · duplicate finder · reminder when you already have a file · statistics · song title, artist, album and cover · descriptions, comments and media library info (NFO) · Spotlight search |
-| **Automation** | Subscriptions to podcasts, RSS, channels and playlists · speed limits by hour and weekday · queues that start and stop by weekday · messages to Discord, Slack, Telegram, ntfy and others when a download ends · shortcuts after each download · watched folder for torrents · settings backup · moving unfinished downloads to another Mac |
-| **Control** | [Phone, command line, AI assistants (MCP) and aria2 scripts](docs/automation.md) · [a NAS or always-on computer](docs/server.md) · exchanging files with nearby devices (LocalSend) · Share menu · Services · Shortcuts |
+| **Downloading** | Splits a file into segments, with up to 32 connections · checks that the file hasn't changed before continuing · several addresses for one file · speed limits you can change while downloading · queues and scheduler · batch and numbered links such as `photo[001-100].jpg` · Metalink · BitTorrent and magnet links · making torrents · MD5 and SHA checksums, including those a site publishes · speed graph · Wi‑Fi, Ethernet and a phone together for one file · a limit for each site · links copied as Thunder, FlashGet, `curl` or `wget` · pausing on a phone hotspot · downloading only through a VPN · a check that explains why a site can't be reached · pausing when the disk is full or a drive is unplugged, and continuing by itself |
+| **Sources** | Choose files from GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP and FTP · whole web and FTP folders · single files from an online ZIP · image galleries · site grabber · all images and videos on a page · [plug-ins](docs/plugins.md) |
+| **Video and audio** | HLS and DASH live recording, also of streams that start later · H.264 or AV1 · one or several clips, joined if you like · fitting a video into a size limit · splitting by chapter · subtitles and playlists · M4A, MP3, FLAC and Opus · HEVC compression · GIF · MKV and TS to MP4 without re-encoding · embedded subtitles, covers and chapters · speech to subtitles on your Mac (macOS 26 or later) · subtitle translation on your Mac (macOS 15 or later) · Bilibili bullet comments as subtitles · lyrics · even volume · subtitle timing, conversion and burning in · cropping, rotating, removing silent pauses and reducing noise · live chat · saving what was recorded when a stream breaks off |
+| **Organizing** | Categories · tags with their own folders · quick actions with ⌘K · subtitle search · naming patterns · site rules for speed, connections, proxy and folder · move and rename from the list · ZIP extraction with saved passwords · duplicate finder · reminder when you already have a file · statistics · song title, artist, album and cover · descriptions, comments and media library info (NFO) · Spotlight search |
+| **Automation** | Subscriptions to podcasts, RSS, channels and playlists, keeping only the latest episodes if you like · a start time for a single download · one download first, the others wait · slow mode · backups of the download list · speed limits by hour and weekday · queues that start and stop by weekday · messages to Discord, Slack, Telegram, ntfy and others when a download ends · shortcuts after each download · watched folder for torrents · settings backup · moving unfinished downloads to another Mac |
+| **Control** | [Phone, command line, AI assistants (MCP) and aria2 scripts](docs/automation.md) · [a NAS or always-on computer](docs/server.md) · exchanging files with nearby devices (LocalSend) · a podcast feed for your phone · shortcuts that work in any app · Share menu · Services · Shortcuts |
 | **Mac** | Light and dark appearance · Dock and menu bar progress · notifications · Quick Look · drag files out of the list · developer signature check · Finder tags · [VoiceOver, full keyboard control, larger text and higher contrast](docs/accessibility.md) · keeps the Mac awake while downloading · 32 languages |
 
 ## Limits
@@ -176,6 +192,7 @@ Microsoft Edge, Brave, Vivaldi, Opera, Arc and Chromium can use the same extensi
 - No account, no ads and no analytics. The author doesn't collect any of your data, and the browser extension doesn't read cookies.
 - The app connects to the sites you download from and the services you choose to use. See the [privacy policy](PRIVACY.md).
 - Phone, command line and aria2 access are off until you turn them on. They can't delete tasks, read your files or change settings.
+- The podcast feed for your phone is off as well. It offers only the files you add, without encryption, to your own network.
 - The daily version check is off by default. It only tells you about a new version. The app is updated when you click the button, after the download has been checked.
 - Every release includes `SHA256SUMS.txt`, and you can [build the app yourself](docs/development.md).
 
@@ -216,13 +233,14 @@ Remove th⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​�
 
 </details>
 
-More answers are in [Common questions](docs/faq.md).
+More answers are in [Common questions](docs/faq.md). For a message you see in the app, look at [Error messages and what to do](docs/errors.md).
 
 ## Documentation
 
 | Guide | Contents |
 | --- | --- |
 | [Common questions](docs/faq.md) | Fixes, limits, updating and uninstalling |
+| [Error messages and what to do](docs/errors.md) | 403, 404, expired links, full disks and more |
 | [Command line, AI assistants and phone](docs/automation.md) | `dm` commands, MCP, aria2 and phone control |
 | [Server for a NAS](docs/server.md) | Installing it with or without Docker, and connecting your Mac |
 | [Writing a plug-in](docs/plugins.md) | Add support for a site |
@@ -256,7 +274,7 @@ Copyright⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​�
 
 You may study, use, change and share it for noncommercial purposes. **Commercial use is not allowed**, including selling it, charging for access or putting it in a paid product. Keep the Required Notice from LICENSE when you share it. This makes it source-available software, not open source as the OSI defines it.
 
-Download ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠Manager is built with [yt-dlp](https://github.com/yt-dlp/yt-dlp), [FFmpeg](https://ffmpeg.org), [LAME](https://lame.sourceforge.io) [aria2](https://aria2.github.io) and [gallery-dl](https://github.com/mikf/gallery-dl). See [THIRD_PARTY.md](THIRD_PARTY.md) for their licenses.
+Download ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠Manager is built with [yt-dlp](https://github.com/yt-dlp/yt-dlp), [FFmpeg](https://ffmpeg.org), [LAME](https://lame.sourceforge.io), [aria2](https://aria2.github.io) and [gallery-dl](https://github.com/mikf/gallery-dl). See [THIRD_PARTY.md](THIRD_PARTY.md) for their licenses.
 
 ## Legal
 

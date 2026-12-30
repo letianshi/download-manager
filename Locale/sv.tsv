@@ -866,3 +866,89 @@ AV1（文件最小）	AV1 (minst filer)
 磁盘空间不足	Inte tillräckligt med diskutrymme
 无法下载这个网址	Den här adressen kan inte hämtas
 服务器缺少 FFmpeg 或 yt-dlp	Servern saknar FFmpeg eller yt-dlp
+磁盘空间不够，还差 {}	Inte tillräckligt med diskutrymme, {} saknas
+没有找到硬盘“{}”，插上后自动继续	Enheten ”{}” är inte ansluten. Hämtningen fortsätter när den är tillbaka.
+先让急着用的文件下载	Väntar på filen du behöver först
+有 {} 条下载记录损坏，其余已保留	{} skadade hämtningsposter togs inte med. Resten är okej.
+下载列表损坏或丢失，已用 {} 的备份恢复	Hämtningslistan var skadad eller saknades. Den återställdes från säkerhetskopian från {}.
+下载列表损坏，没有可用的备份。原文件已另存。	Hämtningslistan är skadad och det finns ingen säkerhetskopia. Originalfilen lades åt sidan.
+还没有备份	Inga säkerhetskopior än
+恢复下载列表…	Återställ hämtningslistan…
+补回备份里有、现在没有的记录。现有的记录不变。	Lägger tillbaka poster som finns i säkerhetskopian men saknas nu. Nuvarande poster ändras inte.
+恢复	Återställ
+删除全部备份	Radera alla säkerhetskopior
+定时下载…	Schemalägg…
+到时间自动开始。应用需保持打开，Mac 不能睡眠。	Startar av sig själv vid den här tiden. Håll appen öppen och datorn vaken.
+马上下载，其他的先停	Hämta nu, pausa de andra
+慢速模式	Långsamt läge
+恢复全速	Tillbaka till full fart
+30 分钟	30 minuter
+1 小时	1 timme
+直到手动恢复	Tills jag stänger av det
+下载复制的链接	Hämta den kopierade länken
+复制的链接只存声音	Spara bara ljudet från den kopierade länken
+打开快速操作	Öppna snabbåtgärder
+快速操作…	Snabbåtgärder…
+快速操作	Snabbåtgärder
+剪贴板里没有链接	Ingen länk i urklipp
+已添加	Tillagd
+在任何应用里都能用。先复制链接，再按快捷键。	Fungerar i alla appar. Kopiera en länk och tryck sedan på kortkommandot.
+请按快捷键…	Tryck ett kortkommando…
+点这里设置	Klicka för att ställa in
+清除	Rensa
+已被别的应用占用	Används av en annan app
+快捷键…	Kortkommandon…
+快捷键	Kortkommandon
+标签…	Taggar…
+标签	Taggar
+新建标签…	Ny tagg…
+给下载加上自己的标签。标签可以有自己的保存位置，加上后未开始的任务会存到那里。	Märk hämtningar med egna taggar. En tagg kan ha en egen mapp där hämtningar som inte har börjat sparas.
+标签名称	Taggens namn
+输入任务名或功能名	Skriv namnet på en hämtning eller åtgärd
+↑↓ 选择，回车执行	↑↓ för att välja, Retur för att köra
+计算校验值…	Kontrollsummor…
+校验值	Kontrollsummor
+无法写入，请检查文件夹权限	Det går inte att skriva här. Kontrollera mappens behörigheter.
+HDR 视频不能这样处理，颜色会变	HDR-videor kan inte bearbetas så här eftersom färgerna skulle ändras
+没有找到可以去掉的停顿	Hittade inga pauser att ta bort
+没有聊天记录。直播结束后网站可能要过一会儿才提供。	Ingen chatt hittades. Det kan dröja innan webbplatsen har den efter sändningen.
+字幕工具…	Undertextverktyg…
+字幕工具	Undertextverktyg
+推后几秒	Fördröjning i sekunder
+负数表示提前，例如 -1.5	Använd ett negativt tal för att visa dem tidigare, till exempel -1.5
+格式	Format
+印进画面后不能关掉，任何播放器都能看到。要重新编码视频，时间较长。原文件都会保留。	Inbrända undertexter syns i alla spelare och kan inte stängas av. Videon kodas om, vilket tar en stund. Originalen behålls.
+印进画面	Bränn in i videon
+保存字幕	Spara undertexter
+剪辑…	Redigera…
+剪辑	Redigera
+旋转	Rotera
+裁剪画面	Beskär
+左右翻转	Vänd från vänster till höger
+去掉没人说话的停顿	Ta bort tysta pauser
+减少背景噪音	Minska bakgrundsbrus
+裁剪时保留画面中间。另存为新文件，原文件会保留。	Beskärningen behåller mitten av bilden. Resultatet blir en ny fil och originalet behålls.
+开始	Starta
+搜索字幕…	Sök i undertexter…
+搜索字幕	Sök i undertexter
+输入视频里说过的话	Skriv något som sägs i videon
+这种格式不能在这里播放，已用别的应用打开	Formatet kan inte spelas här, så det öppnades i en annan app
+还没有带字幕的视频。请先下载或自动生成字幕。	Inga videor med undertexter än. Hämta eller skapa undertexter först.
+点一句，从那里开始播放	Klicka på en rad för att spela därifrån
+手机播客…	Podcast för mobilen…
+手机播客	Podcast för mobilen
+放进手机播客	Lägg till i podcast för mobilen
+播客订阅地址	Adress till podcastflödet
+还没有放进来的文件	Inga filer tillagda än
+让手机收听选中的音频和视频	Spela valt ljud och valda videor på mobilen
+手机和 Mac 连同一个 Wi-Fi，扫码就能播放，也可以把订阅地址加进播客应用。内容没有加密传送，请只在信任的网络使用。	När mobilen och datorn är på samma wifi skannar du koden för att spela, eller lägger till flödets adress i en podcastapp. Filerna skickas okrypterade, så använd detta bara på nätverk du litar på.
+要用在手机上直接读取地址的播客应用。靠自家服务器读取的应用连不到你的 Mac。	Använd en podcastapp som läser flödet i själva mobilen. Appar som hämtar flöden via egna servrar når inte din Mac.
+订阅里下载好的自动放进来	Lägg till klara hämtningar från prenumerationer automatiskt
+移除	Ta bort från listan
+在下载列表里右键点音频或视频，选“放进手机播客”。	Högerklicka på en ljud- eller videofil i hämtningslistan och välj ”Lägg till i podcast för mobilen”.
+直播聊天记录（YouTube、Twitch）	Livechatt (YouTube, Twitch)
+只保留最近	Behåll bara de senaste
+全部	Alla
+超出的已下载内容会移到废纸篓。	Äldre klara hämtningar läggs i papperskorgen.
+支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV、SFTP、FTP 文件夹，网页形式的文件目录（Index of）和网上的 ZIP 文件。	Fungerar med publika länkar från GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive och pixeldrain, med WebDAV-, SFTP- och FTP-mappar, med mapplistor på webben (”Index of”) och med ZIP-filer på webben.
+定于 {}	Schemalagd till {}

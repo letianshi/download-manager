@@ -42,7 +42,7 @@ struct Feed:Codable,Identifiable,Hashable{
  var url:URL
  var title:String
  var words="",video=false,on=true,seen=[String]()
- var checked:Date?,problem:String?
+ var checked:Date?,problem:String?,keep:Int?
  struct Entry:Codable{var id:String,url:String,title:String,video:Bool}
  // word⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠s：空格分隔，都要出现；前面加减号表示不能出现
  func wants(_ title:String)->Bool{

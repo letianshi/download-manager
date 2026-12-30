@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Geldig vanaf: 2027-01-02
+Geldig vanaf: 2027-01-03
 
 ## In het kort
 
@@ -38,7 +38,9 @@ Dit beleid geldt voor Download Manager (‘de app’) en de bijbehorende browser
 - Ondertitels worden door macOS op je Mac vertaald en de app uploadt niets. macOS kan talen van Apple downloaden.
 - Als je Spotlight je downloads laat vinden, geeft de app namen, locaties, sites en notities aan macOS door voor zoeken op deze Mac. Zet je dit uit, dan verwijdert de app ze weer.
 - Reservekopieën van de instellingen, alleen op de plek die je kiest. Er staan je abonnementen, siteregels en mappen in, dus behandel ze als privé.
+- De app bewaart enkele recente kopieën van de downloadlijst in de map FluxLocal om een beschadigde lijst te kunnen herstellen. Daarin kunnen nog downloads staan die je uit de lijst hebt verwijderd. Je kunt alle kopieën wissen via Bestand → Downloadlijst herstellen….
 - Reacties en beschrijvingen die je bewaart, bevatten teksten van anderen, vaak met hun naam. Respecteer hun privacy als je deze bestanden doorgeeft.
+- Een bewaarde livechat komt van de site van de stream en bevat wat kijkers schreven, met hun namen. Respecteer hun privacy als je hem doorgeeft.
 - Het bestand om downloads naar een andere Mac te verplaatsen bevat de links en de al gedownloade delen. Geef het alleen aan mensen die je vertrouwt.
 - Het klembord wordt alleen gelezen als je ‘Klembord controleren op downloadlinks’ aanzet.
 - Als je een opdracht kiest die na elke download wordt uitgevoerd, krijgt die het voltooide bestand.
@@ -113,6 +115,7 @@ De extensie werkt niet in privévensters, tenzij je dat in de browserinstellinge
 - Zolang het venster voor apparaten in de buurt open is, of als je ontvangen na het sluiten toestaat, maakt je Mac zijn naam en adres bekend in het lokale netwerk. Anderen in dat netwerk kunnen die zien. Bestanden gaan rechtstreeks van apparaat naar apparaat, niet via een server op internet.
 - Overdrachten tussen twee apps zijn versleuteld, tenzij het andere apparaat dat heeft uitgezet. De pagina voor browsers is niet versleuteld, dus gebruik die alleen op netwerken die je vertrouwt.
 - Als je een NAS verbindt, worden de links die je stuurt en de downloadlijst daar bewaard, en maakt de NAS zelf verbinding met de sites. De sleutel blijft in de map FluxLocal tot je de NAS loskoppelt. Verzoeken zijn ondertekend maar niet versleuteld. De server stuurt niets naar de auteur.
+- Als je de podcast voor je telefoon inschakelt, biedt je Mac de toegevoegde bestanden aan op je lokale netwerk. Iedereen daar met het adres kan ze afspelen en kopiëren, en de verbinding is niet versleuteld. Dat stopt als je de functie uitzet, de bestanden weghaalt, de toegang intrekt of de app afsluit.
 - Een AI-assistent die je koppelt, kan je downloadlijst zien. Voor wat die ermee doet, geldt het privacybeleid van de aanbieder.
 
 ## 9. Wat de app niet doet
@@ -126,7 +129,7 @@ De extensie werkt niet in privévensters, tenzij je dat in de browserinstellinge
 ## 10. Hoe je gegevens worden beschermd
 
 - De app verstuurt zo weinig mogelijk, en de meeste verbindingen staan uit tot je de functie gebruikt. De app controleert certificaten bij versleutelde verbindingen en weigert een SFTP-server waarvan de identiteit is veranderd.
-- Plug-ins draaien apart, zonder toegang tot je bestanden, instellingen of aanmeldingen. Telefoons en andere programma's hebben een sleutel nodig en kunnen geen taken verwijderen, je bestanden niet lezen en geen instellingen wijzigen.
+- Plug-ins draaien apart, zonder toegang tot je bestanden, instellingen of aanmeldingen. Telefoons en andere programma's hebben een sleutel nodig en kunnen geen taken verwijderen en geen instellingen wijzigen. Van je bestanden kunnen ze alleen lezen wat je aan de podcast voor je telefoon hebt toegevoegd.
 - Geen enkele software is volledig veilig. Houd macOS, je browser en de app bijgewerkt. SECURITY.md in het project legt uit hoe je een beveiligingsprobleem vertrouwelijk meldt.
 - Omdat de auteur geen gegevens over je heeft, kan een inbraak bij de auteur je downloads niet blootleggen. Is er een datalek bij een site die je hebt gebruikt, dan moet die site je informeren.
 

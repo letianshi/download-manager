@@ -83,6 +83,7 @@ O Wi-Fi caiu ou o Mac entrou em repouso? O app continua sozinho. Você também p
 - **Escolha arquivos do GitHub, Hugging Face ou Google Drive.** Cole o link e marque os que quiser.
 - **Use o celular ou um assistente de IA.** Os dois podem adicionar downloads.
 - **Deixar com um NAS.** Instale nele o pequeno servidor. Seu Mac ou telefone envia os links, e ele continua baixando com o Mac desligado.
+- **Ouvir no telefone.** Adicione áudios e vídeos concluídos a um feed de podcast que só a sua rede alcança.
 
 <a id="look"></a>
 
@@ -102,6 +103,21 @@ O Wi-Fi caiu ou o Mac entrou em repouso? O app continua sozinho. Você também p
 <td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Veja o que você baixou</b>, com dados que ficam só no seu Mac</td>
 </tr>
 </table>
+
+<a id="speed"></a>
+
+## Qual é a velocidade?
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%"><img src="../images/speed-each.svg" width="420" alt="Download Manager 1.8 seconds, web browser 12.7 seconds"><br><b>O site permite 4 MB/s por conexão</b></td>
+<td align="center" valign="top" width="50%"><img src="../images/speed-all.svg" width="420" alt="Download Manager 2.6 seconds, web browser 3.1 seconds"><br><b>Sem limite por conexão, 20 MB/s no total</b></td>
+</tr>
+</table>
+
+Segundos para baixar o mesmo arquivo de 48 MB em um Mac, mediana de três testes. Azul: Download Manager com 8 conexões. Cinza: um navegador. Medido com um servidor de teste no mesmo Mac. Sites reais dão outros resultados.
+
+Mais conexões só ajudam quando o site limita cada uma. Se o limite é a sua internet, o ganho é pequeno.
 
 <a id="install"></a>
 
@@ -155,6 +171,10 @@ Siga as etapas no Download Manager para conectar o Chrome:
 - **E mais:** trocar arquivos com dispositivos próximos (LocalSend), baixar galerias de imagens, tirar só alguns arquivos de um ZIP online, traduzir legendas no Mac (macOS 15 ou posterior), dividir vídeos por capítulos, criar torrents e baixar somente por uma VPN.
 - Espera o início de transmissões anunciadas, junta vários trechos, ajusta um vídeo a um tamanho e salva letras, descrições e dados para a biblioteca de mídia.
 - Usa várias redes ao mesmo tempo, agenda filas por dia da semana, limita downloads por site e envia uma mensagem ao concluir.
+- Etiquetas, ações rápidas com ⌘K, atalhos que funcionam em qualquer app e um modo lento para quando outras pessoas precisam da rede.
+- Pausa quando o disco enche ou é desconectado, continua sozinho e guarda cópias da lista de downloads.
+- Edita legendas, recorta e gira vídeos, remove silêncios, encontra o que foi dito e salva chats ao vivo.
+- Baixa pastas inteiras de FTP e da web com a estrutura e pode manter só os episódios mais recentes de uma assinatura.
 - **Privado.** Sem conta, sem anúncios e sem análise de uso. A extensão não lê cookies.
 
 <a id="limits"></a>
@@ -210,6 +230,7 @@ Remova a extensão, apague o app e depois a pasta Library/Application Support/Fl
 
 Os guias detalhados estão em inglês e chinês:
 
+- [Mensagens de erro e o que fazer](../errors.md)
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
 - [Server for a NAS](../server.md)

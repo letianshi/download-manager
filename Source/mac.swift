@@ -54,6 +54,7 @@ final class Bar:NSObject,NSMenuDelegate{
   _=item(m,tr("添加 URL…")){model.showMain();model.newURL()}
   if model.items.contains(where:model.idle){_=item(m,tr("全部继续")){model.continueAll()}}
   _=item(m,tr("全部停止")){model.pauseAll()}
+  _=item(m,tr(Holds.slow ? "恢复全速":"慢速模式")){Holds.shared.setSlow(Holds.slow ? nil:0)}
   m.addItem(.separator())
   _=item(m,tr("打开 Download Manager")){model.showMain()}
   _=item(m,tr("退出 Download Manager")){NSApp.terminate(nil)}

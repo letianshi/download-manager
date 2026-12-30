@@ -2,6 +2,8 @@
 
 English | [简体中文](faq.zh-CN.md) | [Back to README](../README.md)
 
+For a message shown next to a download, see [Error messages and what to do](errors.md).
+
 ## Browser and sites
 
 ### No download button on a page
@@ -25,6 +27,30 @@ The download can only continue when the server supports resuming. It also starts
 ### Several addresses
 
 They are compared by size and by samples of the contents, not byte by byte. For full certainty, compare the finished file with a published checksum.
+
+### The download list and its backups
+
+Download Manager keeps copies of the list in `Library/Application Support/FluxLocal/Backups`: the six latest and the last one of each of the past seven days. If the list is damaged, it uses the newest good copy and tells you. File → Restore download list adds back downloads that are missing. The copies can still name downloads that you have deleted; you can delete all copies in the same window.
+
+### Full disks and unplugged drives
+
+The download waits and continues by itself when there is space again or the drive is back. A drive is recognised by its name.
+
+### Tags
+
+A tag can have its own folder. It applies to downloads that haven't started; what is already saved stays where it is.
+
+### Shortcuts for every app
+
+Set them under View → Shortcuts. They are empty at first. Download Manager must be open. It reads the clipboard only when you press one.
+
+### Slow mode
+
+One download runs at a time, at 1 MB/s at most. BitTorrent, video and live recording may not keep to that speed exactly.
+
+### Whole web and FTP folders
+
+Paste the address under “Choose files from a link”. Web folders work only if the server shows a plain list of files (“Index of”). FTP isn't encrypted, and neither are the user name and password you enter for it.
 
 ### Archive passwords
 
@@ -66,6 +92,12 @@ Both devices must be on the same network. If nothing appears, check that macOS a
 
 Download Manager checks every hour while it is open, and only finds content that can be reached without signing in.
 
+If you keep only the latest episodes, older finished ones move to the Trash. This affects only files that came from that subscription and are still in the list.
+
+### Podcast for your phone
+
+Turn it on under Downloads → Podcast for phone and scan the code. Nothing is shared until you add files. The Mac must be awake and Download Manager open. Podcast apps that fetch feeds through their own servers can't reach your Mac, and we haven't tested which apps work; the page opened by the code plays files in any browser. Anyone on your network who has the address can play the files.
+
 ### Verify a download
 
 Run `shasum -a 256` followed by the path to the dmg, and compare the result with SHA256SUMS.txt in Releases.
@@ -81,6 +113,18 @@ For DMG, PKG and app files, **Check developer signature** shows who signed the f
 ### Live streams
 
 Recording starts from the moment you add it. Choose Stop recording and save when you have enough. HLS and DASH live streams work. For DASH, some sites offer only the last few seconds, so recording may start a little later than what you see.
+
+### When a stream breaks off
+
+If nothing new arrives for five minutes, Download Manager saves what it has recorded and marks the download as finished.
+
+### Live chat
+
+Right-click a finished recording, or choose under Options → When done to save the chat every time. It works for YouTube and Twitch, and is saved as text and as subtitles. It can take a while after the stream until the site offers the chat.
+
+### Subtitle tools and editing
+
+Right-click a finished video. Changing the timing or format of subtitles is quick. Burning them in, cropping, rotating and removing pauses encode the video again. The original is always kept. HDR videos can't be processed this way, because their colors would change.
 
 ### Streams that haven't started
 

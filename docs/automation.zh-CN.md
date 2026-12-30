@@ -8,7 +8,7 @@
 "/Applications/Download Manager.app/Contents/Resources/dm" add https://example.org/file.zip
 ```
 
-把 `add` 换成 `help` 可以看到 `list`、`pause`、`resume` 和 `wait` 的用法。接入 Claude Code 或其他支持 MCP（stdio）的助手：
+把 `add` 换成 `help` 可以看到 `list`、`pause`、`resume` 和 `wait` 的用法。`first ID` 先下载这一个，其他的等着；`slow 60` 打开慢速模式 60 分钟，`slow off` 恢复。接入 Claude Code 或其他支持 MCP（stdio）的助手：
 
 ```bash
 claude mcp add dm -- "/Applications/Download Manager.app/Contents/Resources/dm" mcp

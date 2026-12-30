@@ -866,3 +866,89 @@ AV1（文件最小）	AV1 (smallest files)
 磁盘空间不足	Not enough disk space
 无法下载这个网址	This address can’t be downloaded
 服务器缺少 FFmpeg 或 yt-dlp	The server is missing FFmpeg or yt-dlp
+磁盘空间不够，还差 {}	Not enough disk space, {} short
+没有找到硬盘“{}”，插上后自动继续	Drive “{}” isn’t connected. The download continues when it’s back.
+先让急着用的文件下载	Waiting for the file you need first
+有 {} 条下载记录损坏，其余已保留	{} damaged download records were left out. The rest are fine.
+下载列表损坏或丢失，已用 {} 的备份恢复	The download list was damaged or missing. It was restored from the backup of {}.
+下载列表损坏，没有可用的备份。原文件已另存。	The download list is damaged and there is no backup. The original file was set aside.
+还没有备份	No backups yet
+恢复下载列表…	Restore download list…
+补回备份里有、现在没有的记录。现有的记录不变。	Adds back records that are in the backup but missing now. Current records stay as they are.
+恢复	Restore
+删除全部备份	Delete all backups
+定时下载…	Schedule…
+到时间自动开始。应用需保持打开，Mac 不能睡眠。	Starts by itself at this time. Keep the app open and your Mac awake.
+马上下载，其他的先停	Download now, pause the others
+慢速模式	Slow mode
+恢复全速	Back to full speed
+30 分钟	30 minutes
+1 小时	1 hour
+直到手动恢复	Until I turn it off
+下载复制的链接	Download the copied link
+复制的链接只存声音	Save only the sound of the copied link
+打开快速操作	Open quick actions
+快速操作…	Quick actions…
+快速操作	Quick actions
+剪贴板里没有链接	No link on the clipboard
+已添加	Added
+在任何应用里都能用。先复制链接，再按快捷键。	These work in any app. Copy a link, then press the shortcut.
+请按快捷键…	Press a shortcut…
+点这里设置	Click to set
+清除	Clear
+已被别的应用占用	Used by another app
+快捷键…	Shortcuts…
+快捷键	Shortcuts
+标签…	Tags…
+标签	Tags
+新建标签…	New tag…
+给下载加上自己的标签。标签可以有自己的保存位置，加上后未开始的任务会存到那里。	Mark downloads with your own tags. A tag can have its own folder, and downloads that haven’t started are saved there.
+标签名称	Tag name
+输入任务名或功能名	Type the name of a download or action
+↑↓ 选择，回车执行	↑↓ to choose, Return to run
+计算校验值…	Checksums…
+校验值	Checksums
+无法写入，请检查文件夹权限	Can’t write here. Check the folder’s permissions.
+HDR 视频不能这样处理，颜色会变	HDR videos can’t be processed this way because the colors would change
+没有找到可以去掉的停顿	No pauses found to remove
+没有聊天记录。直播结束后网站可能要过一会儿才提供。	No chat found. The site may take a while to provide it after the stream ends.
+字幕工具…	Subtitle tools…
+字幕工具	Subtitle tools
+推后几秒	Delay in seconds
+负数表示提前，例如 -1.5	Use a negative number to show them earlier, such as -1.5
+格式	Format
+印进画面后不能关掉，任何播放器都能看到。要重新编码视频，时间较长。原文件都会保留。	Burned-in subtitles show in every player and can’t be turned off. The video is encoded again, which takes a while. The originals are kept.
+印进画面	Burn into video
+保存字幕	Save subtitles
+剪辑…	Edit…
+剪辑	Edit
+旋转	Rotate
+裁剪画面	Crop
+左右翻转	Flip left to right
+去掉没人说话的停顿	Remove silent pauses
+减少背景噪音	Reduce background noise
+裁剪时保留画面中间。另存为新文件，原文件会保留。	Cropping keeps the middle of the picture. The result is a new file and the original is kept.
+开始	Start
+搜索字幕…	Search subtitles…
+搜索字幕	Search subtitles
+输入视频里说过的话	Type something said in the video
+这种格式不能在这里播放，已用别的应用打开	This format can’t play here, so it was opened in another app
+还没有带字幕的视频。请先下载或自动生成字幕。	No videos with subtitles yet. Download or generate subtitles first.
+点一句，从那里开始播放	Click a line to play from there
+手机播客…	Podcast for phone…
+手机播客	Podcast for phone
+放进手机播客	Add to podcast for phone
+播客订阅地址	Podcast feed address
+还没有放进来的文件	No files added yet
+让手机收听选中的音频和视频	Let your phone play the audio and video you choose
+手机和 Mac 连同一个 Wi-Fi，扫码就能播放，也可以把订阅地址加进播客应用。内容没有加密传送，请只在信任的网络使用。	With your phone and Mac on the same Wi-Fi, scan the code to play, or add the feed address to a podcast app. Files are sent without encryption, so use this only on networks you trust.
+要用在手机上直接读取地址的播客应用。靠自家服务器读取的应用连不到你的 Mac。	Use a podcast app that reads the feed on the phone itself. Apps that fetch feeds through their own servers can’t reach your Mac.
+订阅里下载好的自动放进来	Add finished subscription downloads automatically
+移除	Remove
+在下载列表里右键点音频或视频，选“放进手机播客”。	In the download list, right-click an audio or video file and choose “Add to podcast for phone”.
+直播聊天记录（YouTube、Twitch）	Live chat (YouTube, Twitch)
+只保留最近	Keep only the latest
+全部	All
+超出的已下载内容会移到废纸篓。	Older finished downloads go to the Trash.
+支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV、SFTP、FTP 文件夹，网页形式的文件目录（Index of）和网上的 ZIP 文件。	Works with public links from GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive and pixeldrain, with WebDAV, SFTP and FTP folders, with web folder listings (“Index of”), and with ZIP files on the web.
+定于 {}	Scheduled for {}

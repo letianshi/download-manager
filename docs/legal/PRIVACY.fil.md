@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Petsa ng bisa: 2027-01-02
+Petsa ng bisa: 2027-01-03
 
 ## Sa madaling salita
 
@@ -38,7 +38,9 @@ Saklaw ng patakarang ito ang Download Manager (“ang app”) at ang extension n
 - Isinasalin ng macOS ang mga subtitle sa Mac mo, at walang ina-upload ang app. Maaaring mag-download ang macOS ng mga wika mula sa Apple.
 - Kung hahayaan mong mahanap ng Spotlight ang mga download mo, ibinibigay ng app sa macOS ang mga pangalan, lokasyon, site at tala ng mga ito para sa paghahanap sa Mac na ito. Kapag in-off mo ito, aalisin ng app ang mga iyon.
 - Mga backup ng setting, na sine-save lang kung saan mo pinili. Nakalista rito ang mga subscription, patakaran sa site, at folder mo, kaya ituring itong pribado.
+- Nagtatago ang app ng ilang bagong kopya ng listahan ng download sa folder na FluxLocal para maayos ang nasirang listahan. Maaaring naroon pa ang mga download na binura mo na sa listahan. Mabubura mo ang lahat ng kopya sa File → Ibalik ang listahan ng download….
 - Ang mga komento at paglalarawang sine-save mo ay naglalaman ng isinulat ng ibang tao, madalas kasama ang pangalan nila. Igalang ang privacy nila kung ipapasa mo ang mga file na ito.
+- Galing sa site ng stream ang naka-save na live chat at laman nito ang isinulat ng mga nanonood, kasama ang pangalan nila. Igalang ang privacy nila kung ibibigay mo ito sa iba.
 - Nasa file para sa paglipat ng mga download sa ibang Mac ang mga link at ang mga bahaging na-download na. Ibigay lang ito sa mga pinagkakatiwalaan mo.
 - Binabasa lang ang clipboard kung i-on mo ang “Bantayan ang clipboard para sa mga link ng download”.
 - Kung pumili ka ng shortcut na tatakbo pagkatapos ng bawat download, ipapasa rito ang natapos na file.
@@ -113,6 +115,7 @@ Hindi tumatakbo ang extension sa mga pribadong window maliban kung papayagan mo 
 - Habang bukas ang window ng mga kalapit na device, o kung papayagan mong tumanggap kahit isara ito, ipinapaalam ng Mac mo ang pangalan at address nito sa lokal na network. Makikita ito ng iba sa network na iyon. Diretsong pumupunta ang mga file mula sa isang device papunta sa isa pa, hindi dumadaan sa server sa internet.
 - Naka-encrypt ang paglipat sa pagitan ng dalawang app maliban kung in-off ito ng kabilang device. Hindi naka-encrypt ang pahina para sa mga browser, kaya gamitin lang ito sa mga pinagkakatiwalaang network.
 - Kung magkokonekta ka ng NAS, doon nakatago ang mga link na ipinapadala mo at ang listahan ng download, at ang NAS mismo ang kumokonekta sa mga site. Mananatili ang key sa folder na FluxLocal hanggang idiskonekta mo ang NAS. May lagda ang mga kahilingan pero hindi naka-encrypt. Walang ipinapadala ang server sa may-akda.
+- Kapag binuksan mo ang podcast para sa telepono, iniaalok ng Mac sa lokal na network ang mga file na idinagdag mo. Kayang i-play at kopyahin ng sinumang naroon na may address ang mga ito, at hindi naka-encrypt ang koneksyon. Tumitigil ito kapag pinatay mo ang feature, inalis ang mga file, binawi ang access, o isinara ang app.
 - Makikita ng AI assistant na ikinokonekta mo ang listahan ng download mo. Umiiral ang patakaran sa privacy ng nagbibigay nito sa kung ano ang gagawin nito rito.
 
 ## 9. Ang hindi ginagawa ng app
@@ -126,7 +129,7 @@ Hindi tumatakbo ang extension sa mga pribadong window maliban kung papayagan mo 
 ## 10. Paano pinoprotektahan ang data mo
 
 - Kaunti lang hangga't maaari ang ipinapadala ng app, at nakasara ang karamihan ng koneksiyon hanggang gamitin mo ang feature. Sinusuri nito ang mga certificate ng naka-encrypt na koneksiyon at tinatanggihan ang SFTP server na nagbago ang pagkakakilanlan.
-- Hiwalay na tumatakbo ang mga plug-in at walang access sa mga file, setting, o sign-in mo. Kailangan ng key ng mga telepono at ibang programa, at hindi sila makakabura ng gawain, makakabasa ng mga file mo, o makakapagbago ng setting.
+- Hiwalay na tumatakbo ang mga plug-in at walang access sa mga file, setting, o sign-in mo. Kailangan ng key ng mga telepono at ibang programa, at hindi sila makakabura ng gawain o makakapagbago ng setting. Sa mga file mo, ang mga idinagdag mo lang sa podcast para sa telepono ang mababasa nila.
 - Walang software na ganap na ligtas. Panatilihing updated ang macOS, ang browser mo, at ang app. Ipinaliliwanag ng SECURITY.md sa proyekto kung paano pribadong mag-ulat ng problema sa seguridad.
 - Dahil walang data ang may-akda tungkol sa iyo, hindi mailalantad ng pagpasok sa sistema ng may-akda ang mga download mo. Kung tumagas ang data mula sa isang site na ginamit mo, ang site na iyon ang dapat magsabi sa iyo.
 

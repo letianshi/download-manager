@@ -1,7 +1,7 @@
 # Copyright ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠(c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
 """把一个链接展开成文件列表。标准输入读 JSON {url,user,password,hosts}，标准输出写 {title,files:[{path,url,size,sum}]} 或 {error}。
 支持 GitHub 项目和发布页、Hugging Face、Internet Archive、WebDAV 和 SFTP 文件夹，以及 Dropbox、Google Drive、pixeldrain 的公开链接。"""
-import base64,json,os,re,signal,struct,subprocess,sys,time,zlib,urllib.error,urllib.parse as U,urllib.request as R
+import base64,ftplib,html.parser,json,os,re,signal,struct,subprocess,sys,time,zlib,urllib.error,urllib.parse as U,urllib.request as R
 import xml.etree.ElementTree as X
 from pathlib import Path
 LIMIT=5000
@@ -107,6 +107,92 @@ def dav(url,user,pw):
                 if q.path.rstrip('/')!=at.rstrip('/'):todo.append(q.path if q.path.endswith('/') else q.path+'/')
             else:out.append(row(U.unquote(q.path)[len(U.unquote(root.path)):],U.urlunsplit(root._replace(path=q.path)),r.findtext('.//{DAV:}getcontentlength') or 0))
     return U.unquote(root.path.rstrip('/').split('/')[-1]) or root.hostname,out
+class Links(html.parser.HTMLParser):
+    "目录网页里的链接，以及每个链接后面的文字（大小写在那里）"
+    def __init__(s):super().__init__();s.rows=[];s.said='';s.on=False
+    def handle_starttag(s,t,a):
+        if t=='a' and (h:=dict(a).get('href')):s.rows.append([h.strip(),'']);s.on=True
+        elif t=='tr':s.on=False
+    def handle_endtag(s,t):
+        if t=='a':s.on=False
+    def handle_data(s,d):
+        s.said+=d if len(s.said)<20000 else ''
+        if s.rows and not s.on:s.rows[-1][1]+=' '+d
+def amount(t):
+    "Apache 写 1.2M，nginx 写字节数。只用来显示"
+    t=re.sub(r'\d{4}-\d\d-\d\d|\d\d-\w{3}-\d{4}|\d\d:\d\d(:\d\d)?',' ',t);m=re.search(r'(?<![\w.])(\d+(?:\.\d+)?)\s*([KMGT]?)i?B?(?![\w.])',t,re.I)
+    return int(float(m[1])*1024**' KMGT'.index(m[2].upper() or ' ')) if m else 0
+def index(url,user,pw):
+    "网页形式的文件目录（Index of）：只看这个文件夹以内、同一台服务器上的链接"
+    root=U.urlsplit(url if url.endswith('/') else url+'/')._replace(query='',fragment='');h={}
+    if user:
+        if root.scheme!='https' and root.hostname not in('127.0.0.1','localhost'):raise Stop('https')
+        h['Authorization']='Basic '+base64.b64encode(f'{user}:{pw}'.encode()).decode()
+    top=U.unquote(root.path);todo,seen,out=[root.path],set(),{}
+    while todo and len(out)<LIMIT and len(seen)<400:
+        at=todo.pop(0)
+        if U.unquote(at) in seen:continue
+        seen.add(U.unquote(at));here=U.urlunsplit(root._replace(path=at))
+        try:b,head=get(here,headers=h,cap=8<<20)
+        except Stop:
+            # 有个别子文⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠件夹打不开时，其余的照样列出
+            if len(seen)==1:raise
+            continue
+        if 'html' not in (head.get('Content-Type') or ''):
+            if len(seen)==1:raise Stop('missing')
+            continue
+        p=Links();p.feed(b.decode('utf8','replace'))
+        if not re.search(r'index of|directory listing|listing of|parent directory|\[to parent directory\]',p.said,re.I) and not any(l in('../','..') for l,_ in p.rows):
+            if len(seen)==1:raise Stop('missing')
+            continue
+        for l,t in p.rows:
+            try:q=U.urlsplit(U.urljoin(here,l))
+            except ValueError:continue
+            path=U.unquote(q.path)
+            if q.query or q.scheme!=root.scheme or q.netloc!=root.netloc or not path.startswith(top) or path==U.unquote(at) or '/../' in path+'/' or not path.startswith(U.unquote(at)):continue
+            if path.endswith('/'):todo.append(q.path)
+            else:out.setdefault(path,row(path[len(top):],U.urlunsplit(q._replace(fragment='')),amount(t)))
+    return top.rstrip('/').split('/')[-1] or root.hostname,list(out.values())
+def ftp(url,user,pw):
+    "FTP 文件夹。路径和下载时一样，从登录后的文件夹算起"
+    u=U.urlsplit(url);who=U.unquote(u.username or '') or user;top=U.unquote(u.path).strip('/');base=f'ftp://{u.netloc.rsplit("@",1)[-1]}/'
+    if re.search(r'[\x00-\x1f]',top+who+pw):raise Stop('missing')
+    def rows(c,at):
+        try:
+            for n,f in c.mlsd(at,['type','size']):
+                k=f.get('type','').lower()
+                if k in('dir','file'):yield k=='dir',int(f.get('size') or 0),n
+            return
+        except (ftplib.error_perm,ftplib.error_proto):pass
+        l=[];home=c.pwd()
+        if at:c.cwd(at)
+        c.retrlines('LIST',l.append);c.cwd(home)
+        for x in l:
+            if m:=re.match(r'([-d])\S{9}\S*\s+\S+\s+\S+\s+\S+\s+(\d+)\s+\S+\s+\S+\s+\S+\s(.+)$',x):yield m[1]=='d',int(m[2]),m[3]
+            elif m:=re.match(r'\d\d-\d\d-\d\d(?:\d\d)?\s+\S+\s+(<DIR>|\d+)\s+(.+)$',x):yield m[1]=='<DIR>',0 if m[1]=='<DIR>' else int(m[1]),m[2]
+    try:
+        with ftplib.FTP(timeout=25,encoding='utf8') as c:
+            c.connect(u.hostname,u.port or 21);c.login(who or 'anonymous',pw or ('' if who else 'guest@'))
+            todo,out,n=[top],[],0;home=c.pwd()
+            if top:
+                try:c.cwd(top);c.cwd(home)
+                except ftplib.error_perm:
+                    name=top.rsplit('/',1)[-1];c.voidcmd('TYPE I')
+                    return name,[row(name,base+Q(top),c.size(top) or 0)]
+            while todo and len(out)<LIMIT and n<400:
+                at=todo.pop(0);n+=1
+                try:l=list(rows(c,at))
+                except ftplib.error_perm:
+                    if n==1:raise
+                    continue
+                for d,size,name in l:
+                    if name in('.','..') or '/' in name or re.search(r'[\x00-\x1f]',name):continue
+                    p=(at+'/' if at else '')+name
+                    if d:todo.append(p)
+                    else:out.append(row(p[len(top):].lstrip('/'),base+Q(p),size))
+            return top.rsplit('/',1)[-1] or u.hostname,out
+    except ftplib.error_perm as e:raise Stop('login' if str(e)[:3] in('530','532') else 'missing') from None
+    except (ftplib.Error,OSError,EOFError,UnicodeError):raise Stop('network') from None
 def quote(p):
     "sftp 命令里的文件名：引号和反斜杠要转义，引号里的通配符 sftp 会自己处理"
     if re.search(r'[\x00-\x1f]',p):raise Stop('missing')
@@ -250,6 +336,7 @@ def unzip(job):
 def main(job):
     url,user,pw=job['url'],job.get('user') or '',job.get('password') or '';u=U.urlsplit(url);h=(u.hostname or '').lower().removeprefix('www.');p=[U.unquote(x) for x in u.path.split('/') if x]
     if u.scheme=='sftp':return remote(url,user,pw,job['root'])
+    if u.scheme=='ftp':return ftp(url,user,pw)
     if u.scheme not in('http','https'):raise Stop('missing')
     if h=='github.com' and len(p)>1:return github(u,p)
     if h in('huggingface.co','hf.co') and p:return hugging(u,p)
@@ -258,7 +345,16 @@ def main(job):
     if h=='drive.google.com':return drive(u,p)
     if h=='pixeldrain.com' and len(p)==2:return pixel(u,p)
     if u.path.lower().endswith('.zip'):return zipped(url)
-    return dav(url,user,pw)
+    try:
+        if (r:=index(url,user,pw))[1]:return r
+    except Stop as e:
+        if str(e)=='https':raise
+        why=str(e)
+    else:why=''
+    try:return dav(url,user,pw)
+    except Stop:
+        if why=='login':raise Stop(why) from None
+        raise
 if __name__=='__main__':
     job=json.loads(sys.stdin.readline())
     try:

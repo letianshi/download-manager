@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Platí od: 2027-01-02
+Platí od: 2027-01-03
 
 ## Ve zkratce
 
@@ -38,7 +38,9 @@ Tyto zásady se vztahují na Download Manager („aplikace“) a jeho rozšíře
 - Titulky překládá macOS na vašem Macu a aplikace nic neodesílá. macOS může stahovat jazyky od společnosti Apple.
 - Pokud dovolíte Spotlightu vyhledávat stažené soubory, aplikace předá macOS jejich názvy, umístění, weby a poznámky pro hledání na tomto Macu. Když to vypnete, aplikace je zase odebere.
 - Zálohy nastavení, které se ukládají jen tam, kam určíte. Obsahují vaše odběry, pravidla webů a složky, proto s nimi zacházejte jako se soukromými.
+- Aplikace uchovává ve složce FluxLocal několik posledních kopií seznamu stahování, aby mohla opravit poškozený seznam. Mohou stále obsahovat stahování, která jste ze seznamu smazali. Všechny kopie můžete smazat v nabídce Soubor → Obnovit seznam stahování….
 - Uložené komentáře a popisy obsahují texty jiných lidí, často s jejich jmény. Pokud tyto soubory předáváte dál, respektujte jejich soukromí.
+- Uložený živý chat pochází z webu vysílání a obsahuje, co napsali diváci, i s jejich jmény. Pokud ho předáváte dál, respektujte jejich soukromí.
 - Soubor pro přesun stahování na jiný Mac obsahuje odkazy a dosud stažené části. Dávejte ho jen lidem, kterým důvěřujete.
 - Schránka se čte, jen když zapnete „Sledovat odkazy ke stažení ve schránce“.
 - Pokud vyberete zkratku, která se má spustit po každém stažení, předá se jí dokončený soubor.
@@ -113,6 +115,7 @@ V anonymních oknech rozšíření nefunguje, pokud to nepovolíte v nastavení 
 - Když je otevřené okno zařízení v okolí, nebo když povolíte příjem i po jeho zavření, oznamuje váš Mac v místní síti svůj název a adresu. Ostatní v této síti je mohou vidět. Soubory jdou přímo ze zařízení do zařízení, ne přes server na internetu.
 - Přenosy mezi dvěma aplikacemi jsou šifrované, pokud to druhé zařízení nevypnulo. Stránka pro prohlížeče šifrovaná není, proto ji používejte jen v sítích, kterým důvěřujete.
 - Pokud připojíte NAS, odeslané odkazy a seznam stahování se ukládají na něm a k webům se připojuje sám. Klíč zůstává ve složce FluxLocal, dokud NAS neodpojíte. Požadavky jsou podepsané, ale nešifrované. Server autorovi nic neposílá.
+- Pokud zapnete podcast do telefonu, váš Mac nabízí přidané soubory v místní síti. Kdokoli v ní, kdo zná adresu, je může přehrávat a kopírovat, a spojení není šifrované. Skončí to, když funkci vypnete, soubory odeberete, zrušíte přístup nebo ukončíte aplikaci.
 - Asistent AI, kterého připojíte, vidí váš seznam stahování. Na to, co s ním udělá, se vztahují zásady ochrany soukromí jeho poskytovatele.
 
 ## 9. Co aplikace nedělá
@@ -126,7 +129,7 @@ V anonymních oknech rozšíření nefunguje, pokud to nepovolíte v nastavení 
 ## 10. Jak jsou vaše data chráněna
 
 - Aplikace posílá co nejméně a většina připojení je vypnutá, dokud danou funkci nepoužijete. Kontroluje certifikáty šifrovaných připojení a odmítne server SFTP, jehož totožnost se změnila.
-- Doplňky běží odděleně, bez přístupu k vašim souborům, nastavení a přihlášením. Telefony a jiné programy potřebují klíč a nemohou mazat úlohy, číst vaše soubory ani měnit nastavení.
+- Doplňky běží odděleně, bez přístupu k vašim souborům, nastavení a přihlášením. Telefony a jiné programy potřebují klíč a nemohou mazat úlohy ani měnit nastavení. Z vašich souborů mohou číst jen ty, které jste přidali do podcastu do telefonu.
 - Žádný software není úplně bezpečný. Udržujte macOS, prohlížeč i aplikaci aktuální. SECURITY.md v projektu vysvětluje, jak bezpečnostní problém nahlásit soukromě.
 - Protože autor o vás nemá žádná data, průnik k němu by nemohl odhalit vaše stahování. Pokud dojde k úniku dat na webu, který jste použili, měl by vás informovat tento web.
 

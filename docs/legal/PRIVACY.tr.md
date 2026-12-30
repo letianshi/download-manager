@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Yürürlük tarihi: 2027-01-02
+Yürürlük tarihi: 2027-01-03
 
 ## Kısaca
 
@@ -38,7 +38,9 @@ Bu politika Download Manager (“uygulama”) ve tarayıcı uzantısını kapsar
 - Altyazıları macOS, Mac’inizde çevirir ve uygulama hiçbir şey yüklemez. macOS, dilleri Apple üzerinden indirebilir.
 - Spotlight’ın indirmelerinizi bulmasına izin verirseniz uygulama, bu Mac’te arama için adlarını, konumlarını, sitelerini ve notlarını macOS’e verir. Bunu kapattığınızda uygulama onları kaldırır.
 - Ayar yedekleri; yalnızca sizin seçtiğiniz yere kaydedilir. Aboneliklerinizi, site kurallarınızı ve klasörlerinizi içerdikleri için gizli tutun.
+- Uygulama, bozulan bir listeyi onarabilmek için FluxLocal klasöründe indirme listesinin birkaç güncel kopyasını tutar. Bunlarda listeden sildiğiniz indirmeler hâlâ bulunabilir. Tüm kopyaları Dosya → İndirme listesini geri yükle… altından silebilirsiniz.
 - Kaydettiğiniz yorumlar ve açıklamalar başkalarının yazdıklarını, çoğu zaman adlarıyla birlikte içerir. Bu dosyaları başkalarına verirseniz gizliliklerine saygı gösterin.
+- Kaydedilen canlı sohbet, yayının sitesinden gelir ve izleyicilerin yazdıklarını adlarıyla birlikte içerir. Başkasına verirseniz gizliliklerine saygı gösterin.
 - İndirmeleri başka bir Mac’e taşıma dosyası bağlantıları ve şimdiye kadar inen bölümleri içerir. Onu yalnızca güvendiğiniz kişilere verin.
 - Pano yalnızca “Panodaki indirme bağlantılarını izle” seçeneğini açarsanız okunur.
 - Her indirmeden sonra çalışacak bir kestirme seçerseniz tamamlanan dosya ona aktarılır.
@@ -113,6 +115,7 @@ Uzantı, tarayıcı ayarlarında izin vermedikçe gizli pencerelerde çalışmaz
 - Yakındaki aygıtlar penceresi açıkken veya kapattıktan sonra da almaya izin verirseniz Mac’iniz adını ve adresini yerel ağa bildirir. Bu ağdaki başkaları bunları görebilir. Dosyalar internetteki bir sunucudan geçmeden doğrudan aygıttan aygıta gider.
 - İki uygulama arasındaki aktarımlar, diğer aygıt bunu kapatmadıysa şifrelidir. Tarayıcılar için olan sayfa şifreli değildir, bu yüzden onu yalnızca güvendiğiniz ağlarda kullanın.
 - Bir NAS bağlarsanız gönderdiğiniz bağlantılar ve indirme listesi orada saklanır, sitelere NAS kendisi bağlanır. Anahtar, NAS’ın bağlantısını kesene kadar FluxLocal klasöründe kalır. İstekler imzalıdır ama şifrelenmez. Sunucu yazara hiçbir şey göndermez.
+- Telefon için podcast’i açarsanız Mac’iniz, eklediğiniz dosyaları yerel ağınızda sunar. Bu ağda adresi bilen herkes onları oynatabilir ve kopyalayabilir; bağlantı şifrelenmez. İşlevi kapattığınızda, dosyaları çıkardığınızda, erişimi iptal ettiğinizde veya uygulamadan çıktığınızda bu sona erer.
 - Bağladığınız bir yapay zekâ asistanı indirme listenizi görebilir. Bununla ne yaptığı konusunda sağlayıcısının gizlilik politikası geçerlidir.
 
 ## 9. Uygulamanın yapmadıkları
@@ -126,7 +129,7 @@ Uzantı, tarayıcı ayarlarında izin vermedikçe gizli pencerelerde çalışmaz
 ## 10. Verileriniz nasıl korunur
 
 - Uygulama mümkün olduğunca az veri gönderir ve bağlantıların çoğu, siz özelliği kullanana kadar kapalıdır. Şifreli bağlantıların sertifikalarını denetler ve kimliği değişmiş bir SFTP sunucusunu reddeder.
-- Eklentiler ayrı çalışır; dosyalarınıza, ayarlarınıza veya oturumlarınıza erişemez. Telefonlar ve diğer programlar bir anahtara ihtiyaç duyar; görev silemez, dosyalarınızı okuyamaz ve ayarları değiştiremezler.
+- Eklentiler ayrı çalışır; dosyalarınıza, ayarlarınıza veya oturumlarınıza erişemez. Telefonlar ve diğer programlar bir anahtara ihtiyaç duyar; görev silemez ve ayarları değiştiremezler. Dosyalarınızdan yalnızca telefon için podcast’e eklediklerinizi okuyabilirler.
 - Hiçbir yazılım tümüyle güvenli değildir. macOS'i, tarayıcınızı ve uygulamayı güncel tutun. Projedeki SECURITY.md, bir güvenlik sorununun gizli olarak nasıl bildirileceğini açıklar.
 - Yazarda sizinle ilgili veri olmadığından, ona yönelik bir saldırı indirmelerinizi açığa çıkaramaz. Kullandığınız bir sitede veri sızıntısı olursa sizi bilgilendirmesi gereken o sitedir.
 

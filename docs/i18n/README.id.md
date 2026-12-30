@@ -83,6 +83,7 @@ Wi-Fi terputus atau Mac tidur? Aplikasi melanjutkannya sendiri. Anda juga bisa m
 - **Pilih file dari GitHub, Hugging Face, atau Google Drive.** Tempelkan tautan dan centang yang Anda inginkan.
 - **Gunakan ponsel atau asisten AI.** Keduanya bisa menambahkan unduhan.
 - **Serahkan kepada NAS.** Pasang server kecil di sana. Mac atau ponsel mengirim tautannya, dan unduhan tetap berjalan saat Mac mati.
+- **Dengarkan di ponsel.** Tambahkan audio dan video yang selesai ke feed podcast yang hanya bisa dijangkau jaringan Anda sendiri.
 
 <a id="look"></a>
 
@@ -102,6 +103,21 @@ Wi-Fi terputus atau Mac tidur? Aplikasi melanjutkannya sendiri. Anda juga bisa m
 <td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Lihat apa saja yang Anda unduh</b>, datanya hanya ada di Mac Anda</td>
 </tr>
 </table>
+
+<a id="speed"></a>
+
+## Seberapa cepat?
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%"><img src="../images/speed-each.svg" width="420" alt="Download Manager 1.8 seconds, web browser 12.7 seconds"><br><b>Situs mengizinkan 4 MB/s per koneksi</b></td>
+<td align="center" valign="top" width="50%"><img src="../images/speed-all.svg" width="420" alt="Download Manager 2.6 seconds, web browser 3.1 seconds"><br><b>Tanpa batas per koneksi, total 20 MB/s</b></td>
+</tr>
+</table>
+
+Detik untuk mengunduh file 48 MB yang sama di satu Mac, median dari tiga percobaan. Biru: Download Manager dengan 8 koneksi. Abu-abu: peramban web. Diukur dengan server uji di Mac yang sama. Hasil di situs sebenarnya akan berbeda.
+
+Koneksi tambahan hanya membantu bila situs membatasi setiap koneksi. Jika batasnya adalah koneksi internet Anda, manfaatnya kecil.
 
 <a id="install"></a>
 
@@ -155,6 +171,10 @@ Ikuti langkah di Download Manager untuk menghubungkan Chrome:
 - **Selain itu:** bertukar file dengan perangkat terdekat (LocalSend), mengunduh galeri gambar, mengambil beberapa file saja dari ZIP daring, menerjemahkan subtitel di Mac (macOS 15 atau lebih baru), memisahkan video per bab, membuat torrent, dan mengunduh hanya melalui VPN.
 - Menunggu siaran langsung yang akan datang, menggabungkan beberapa klip, menyesuaikan video ke ukuran tertentu, serta menyimpan lirik, deskripsi, dan info pustaka media.
 - Memakai beberapa jaringan sekaligus, menjadwalkan antrean menurut hari, membatasi unduhan per situs, dan mengirim pesan setelah selesai.
+- Tag, tindakan cepat dengan ⌘K, pintasan yang berfungsi di aplikasi apa pun, dan mode lambat saat orang lain memerlukan jaringan.
+- Berhenti sementara saat disk penuh atau dicabut, melanjutkan sendiri, dan mencadangkan daftar unduhan.
+- Mengedit subtitle, memotong dan memutar video, menghapus jeda hening, menemukan ucapan dalam video, dan menyimpan obrolan langsung.
+- Mengunduh seluruh folder FTP dan web beserta strukturnya, dan dapat menyimpan hanya episode terbaru dari sebuah langganan.
 - **Privat.** Tanpa akun, iklan, atau analisis penggunaan. Ekstensi tidak membaca cookie.
 
 <a id="limits"></a>
@@ -210,6 +230,7 @@ Hapus ekstensinya, hapus aplikasinya, lalu hapus folder Library/Application Supp
 
 Panduan lengkap tersedia dalam bahasa Inggris dan Tionghoa:
 
+- [Pesan kesalahan dan solusinya](../errors.md)
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
 - [Server for a NAS](../server.md)

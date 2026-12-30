@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Fecha de entrada en vigor: 2027-01-02
+Fecha de entrada en vigor: 2027-01-03
 
 ## En pocas palabras
 
@@ -93,6 +93,7 @@ Las mismas reglas valen cuando intercambias archivos con dispositivos cercanos. 
 - Si activas el acceso desde un teléfono, la línea de comandos, programas de aria2 o un asistente de IA, quien tenga la clave puede ver tus descargas y añadir otras. No compartas las claves ni los códigos de emparejamiento y revócalos cuando ya no los necesites.
 - Un asistente de IA puede entenderte mal. Comprueba lo que ha añadido antes de fiarte de ello.
 - Si instalas el servidor en un NAS o en otro ordenador, eres responsable de usarlo de forma segura. Úsalo solo en una red de confianza y no abras su puerto a Internet.
+- El pódcast para el móvil está pensado para tus propios dispositivos. Quien tenga la dirección puede reproducir y copiar los archivos que añadiste, así que compártela solo si puedes compartir esos archivos.
 - La aplicación puede ejecutar un atajo o apagar el Mac cuando terminen las descargas, si lo configuras. Guarda antes el resto de tu trabajo.
 
 ## 9. Resultados del procesamiento

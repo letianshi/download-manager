@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-În vigoare de la: 2027-01-02
+În vigoare de la: 2027-01-03
 
 ## Pe scurt
 
@@ -93,6 +93,7 @@ Aceleași reguli se aplică atunci când schimbați fișiere cu dispozitive din 
 - Dacă activezi accesul de pe telefon, din linia de comandă, din programe aria2 sau printr-un asistent AI, oricine are cheia îți poate vedea descărcările și poate adăuga altele. Păstrează pentru tine cheile și codurile de asociere și revocă-le când nu mai ai nevoie de ele.
 - Un asistent AI te poate înțelege greșit. Verifică ce a adăugat înainte să te bazezi pe el.
 - Dacă instalați serverul pe un NAS sau pe alt computer, sunteți responsabil pentru funcționarea lui în siguranță. Folosiți-l doar într-o rețea de încredere și nu deschideți portul lui către internet.
+- Podcastul pentru telefon este destinat propriilor dumneavoastră dispozitive. Oricine are adresa poate reda și copia fișierele adăugate, așa că transmiteți-o doar dacă aveți dreptul să partajați acele fișiere.
 - Aplicația poate rula o scurtătură sau poate opri Mac-ul la terminarea descărcărilor, dacă setezi asta. Salvează mai întâi restul lucrărilor.
 
 ## 9. Rezultatele prelucrării

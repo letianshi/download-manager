@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Gültig ab: 2027-01-02
+Gültig ab: 2027-01-03
 
 ## Kurz gesagt
 
@@ -38,7 +38,9 @@ Diese Erklärung gilt für Download Manager („die App“) und die zugehörige 
 - Untertitel werden von macOS auf Ihrem Mac übersetzt, und die App lädt nichts hoch. macOS kann Sprachen von Apple laden.
 - Wenn Spotlight Ihre Downloads finden darf, übergibt die App macOS deren Namen, Speicherorte, Websites und Notizen für die Suche auf diesem Mac. Schalten Sie dies aus, entfernt die App sie wieder.
 - Sicherungen der Einstellungen, die nur dort gespeichert werden, wo Sie es wollen. Sie enthalten Ihre Abos, Website-Regeln und Ordner. Behandeln Sie sie also vertraulich.
+- Die App behält im Ordner FluxLocal einige aktuelle Kopien der Download-Liste, um eine beschädigte Liste reparieren zu können. Darin können noch Downloads stehen, die Sie aus der Liste gelöscht haben. Unter Datei → Download-Liste wiederherstellen… können Sie alle Kopien löschen.
 - Gesicherte Kommentare und Beschreibungen enthalten Texte anderer Personen, oft mit deren Namen. Achten Sie deren Privatsphäre, wenn Sie diese Dateien weitergeben.
+- Ein gesicherter Livechat stammt von der Website des Streams und enthält, was Zuschauer geschrieben haben, samt ihren Namen. Achten Sie deren Privatsphäre, wenn Sie ihn weitergeben.
 - Die Datei zum Umziehen von Downloads auf einen anderen Mac enthält die Links und die schon geladenen Teile. Geben Sie sie nur Personen, denen Sie vertrauen.
 - Die Zwischenablage wird nur gelesen, wenn Sie „Zwischenablage auf Download-Links überwachen“ einschalten.
 - Wenn Sie einen Kurzbefehl wählen, der nach jedem Download läuft, erhält er die fertige Datei.
@@ -113,6 +115,7 @@ In privaten Fenstern arbeitet die Erweiterung nicht, es sei denn, Sie erlauben e
 - Solange das Fenster für Geräte in der Nähe geöffnet ist oder wenn Sie den Empfang nach dem Schließen erlauben, teilt Ihr Mac dem lokalen Netzwerk seinen Namen und seine Adresse mit. Andere in diesem Netzwerk können beides sehen. Dateien gehen direkt von Gerät zu Gerät, nicht über einen Server im Internet.
 - Übertragungen zwischen zwei Apps sind verschlüsselt, sofern das andere Gerät dies nicht ausgeschaltet hat. Die Seite für Browser ist nicht verschlüsselt. Verwenden Sie sie nur in Netzwerken, denen Sie vertrauen.
 - Wenn Sie ein NAS verbinden, werden die gesendeten Links und die Downloadliste dort gespeichert, und das NAS verbindet sich selbst mit den Websites. Der Schlüssel bleibt im Ordner FluxLocal, bis Sie das NAS trennen. Anfragen sind signiert, aber nicht verschlüsselt. Der Server sendet nichts an den Autor.
+- Wenn Sie den Podcast fürs Handy einschalten, bietet Ihr Mac die hinzugefügten Dateien in Ihrem lokalen Netzwerk an. Wer dort die Adresse kennt, kann sie abspielen und kopieren, und die Verbindung ist nicht verschlüsselt. Das endet, wenn Sie die Funktion ausschalten, die Dateien entfernen, den Zugriff aufheben oder die App beenden.
 - Ein KI-Assistent, den Sie verbinden, kann Ihre Download-Liste sehen. Für das, was er damit macht, gilt die Datenschutzerklärung seines Anbieters.
 
 ## 9. Was die App nicht tut
@@ -126,7 +129,7 @@ In privaten Fenstern arbeitet die Erweiterung nicht, es sei denn, Sie erlauben e
 ## 10. Wie Ihre Daten geschützt sind
 
 - Die App sendet so wenig wie möglich, und die meisten Verbindungen sind aus, bis Sie die Funktion nutzen. Sie prüft die Zertifikate verschlüsselter Verbindungen und lehnt einen SFTP-Server ab, dessen Identität sich geändert hat.
-- Plug-ins laufen getrennt, ohne Zugriff auf Ihre Dateien, Einstellungen oder Anmeldungen. Telefone und andere Programme brauchen einen Schlüssel und können keine Aufgaben löschen, Ihre Dateien nicht lesen und keine Einstellungen ändern.
+- Plug-ins laufen getrennt, ohne Zugriff auf Ihre Dateien, Einstellungen oder Anmeldungen. Telefone und andere Programme brauchen einen Schlüssel und können weder Aufgaben löschen noch Einstellungen ändern. Von Ihren Dateien können sie nur die lesen, die Sie zum Podcast fürs Handy hinzugefügt haben.
 - Keine Software ist völlig sicher. Halten Sie macOS, Ihren Browser und die App aktuell. SECURITY.md im Projekt erklärt, wie Sie ein Sicherheitsproblem vertraulich melden.
 - Da der Autor keine Daten über Sie hat, könnte ein Einbruch bei ihm Ihre Downloads nicht offenlegen. Kommt es bei einer von Ihnen genutzten Website zu einem Datenleck, muss diese Website Sie informieren.
 

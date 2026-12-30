@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Tanggal berlaku: 2027-01-02
+Tanggal berlaku: 2027-01-03
 
 ## Ringkasnya
 
@@ -38,7 +38,9 @@ Kebijakan ini mencakup Download Manager (“aplikasi”) dan ekstensi perambanny
 - Subtitel diterjemahkan oleh macOS di Mac Anda, dan aplikasi tidak mengunggah apa pun. macOS mungkin mengunduh bahasa dari Apple.
 - Jika Anda mengizinkan Spotlight menemukan unduhan, aplikasi memberikan nama, lokasi, situs, dan catatannya kepada macOS untuk pencarian di Mac ini. Jika dimatikan, aplikasi menghapusnya lagi.
 - Cadangan pengaturan, yang hanya disimpan di tempat pilihan Anda. Isinya langganan, aturan situs, dan folder Anda, jadi perlakukan sebagai pribadi.
+- Aplikasi menyimpan beberapa salinan terbaru daftar unduhan di folder FluxLocal agar dapat memperbaiki daftar yang rusak. Salinan itu mungkin masih memuat unduhan yang sudah Anda hapus dari daftar. Anda dapat menghapus semua salinan di File → Pulihkan daftar unduhan….
 - Komentar dan deskripsi yang Anda simpan berisi tulisan orang lain, sering kali beserta nama mereka. Hormati privasi mereka jika Anda membagikan file ini.
+- Obrolan langsung yang disimpan berasal dari situs siaran dan berisi tulisan penonton beserta nama mereka. Hormati privasi mereka jika Anda memberikannya kepada orang lain.
 - File untuk memindahkan unduhan ke Mac lain berisi tautan dan bagian yang sudah diunduh. Berikan hanya kepada orang yang Anda percaya.
 - Papan klip hanya dibaca jika Anda mengaktifkan “Pantau papan klip untuk tautan unduhan”.
 - Jika Anda memilih pintasan yang berjalan setelah setiap unduhan, file yang selesai diteruskan ke pintasan itu.
@@ -113,6 +115,7 @@ Ekstensi tidak berjalan di jendela pribadi kecuali Anda mengizinkannya di pengat
 - Selama jendela perangkat terdekat terbuka, atau jika Anda mengizinkan penerimaan setelah jendela ditutup, Mac Anda memberitahukan nama dan alamatnya ke jaringan lokal. Orang lain di jaringan itu dapat melihatnya. File berpindah langsung dari perangkat ke perangkat, tidak melalui server di internet.
 - Transfer antara dua aplikasi dienkripsi, kecuali perangkat lain menonaktifkannya. Halaman untuk browser tidak dienkripsi, jadi gunakan hanya di jaringan tepercaya.
 - Jika Anda menghubungkan NAS, tautan yang Anda kirim dan daftar unduhan disimpan di sana, dan NAS sendiri yang menghubungi situs. Kunci tetap ada di folder FluxLocal sampai Anda memutuskan NAS. Permintaan ditandatangani tetapi tidak dienkripsi. Server tidak mengirim apa pun kepada pembuatnya.
+- Jika Anda mengaktifkan podcast untuk ponsel, Mac menyediakan file yang Anda tambahkan di jaringan lokal. Siapa pun di jaringan itu yang memiliki alamatnya dapat memutar dan menyalinnya, dan koneksinya tidak dienkripsi. Ini berakhir saat Anda mematikannya, mengeluarkan file, mencabut akses, atau menutup aplikasi.
 - Asisten AI yang Anda hubungkan dapat melihat daftar unduhan Anda. Kebijakan privasi penyedianya berlaku untuk apa yang dilakukannya dengan daftar itu.
 
 ## 9. Yang tidak dilakukan aplikasi
@@ -126,7 +129,7 @@ Ekstensi tidak berjalan di jendela pribadi kecuali Anda mengizinkannya di pengat
 ## 10. Bagaimana data Anda dilindungi
 
 - Aplikasi mengirim sesedikit mungkin, dan sebagian besar koneksi mati sampai Anda memakai fiturnya. Aplikasi memeriksa sertifikat koneksi terenkripsi dan menolak server SFTP yang identitasnya berubah.
-- Plugin berjalan terpisah, tanpa akses ke file, pengaturan, atau data masuk Anda. Ponsel dan program lain memerlukan kunci dan tidak dapat menghapus tugas, membaca file Anda, atau mengubah pengaturan.
+- Plugin berjalan terpisah, tanpa akses ke file, pengaturan, atau data masuk Anda. Ponsel dan program lain memerlukan kunci dan tidak dapat menghapus tugas atau mengubah pengaturan. Dari file Anda, mereka hanya dapat membaca yang Anda tambahkan ke podcast untuk ponsel.
 - Tidak ada perangkat lunak yang sepenuhnya aman. Perbarui selalu macOS, peramban, dan aplikasi. SECURITY.md di proyek menjelaskan cara melaporkan masalah keamanan secara tertutup.
 - Karena pembuat tidak punya data tentang Anda, pembobolan di pihak pembuat tidak dapat mengungkap unduhan Anda. Jika situs yang pernah Anda pakai mengalami kebocoran data, situs itulah yang harus memberi tahu Anda.
 

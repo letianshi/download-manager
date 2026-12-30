@@ -866,3 +866,89 @@ AV1（文件最小）	AV1 (cele mai mici fișiere)
 磁盘空间不足	Spațiu insuficient pe disc
 无法下载这个网址	Această adresă nu poate fi descărcată
 服务器缺少 FFmpeg 或 yt-dlp	Pe server lipsește FFmpeg sau yt-dlp
+磁盘空间不够，还差 {}	Spațiu insuficient pe disc, lipsesc {}
+没有找到硬盘“{}”，插上后自动继续	Unitatea „{}” nu este conectată. Descărcarea continuă când revine.
+先让急着用的文件下载	Așteaptă fișierul de care ai nevoie mai întâi
+有 {} 条下载记录损坏，其余已保留	{} înregistrări de descărcare deteriorate au fost omise. Restul sunt în regulă.
+下载列表损坏或丢失，已用 {} 的备份恢复	Lista de descărcări era deteriorată sau lipsea. A fost restaurată din copia din {}.
+下载列表损坏，没有可用的备份。原文件已另存。	Lista de descărcări este deteriorată și nu există copie de rezervă. Fișierul original a fost pus deoparte.
+还没有备份	Încă nu există copii de rezervă
+恢复下载列表…	Restaurează lista de descărcări…
+补回备份里有、现在没有的记录。现有的记录不变。	Adaugă înapoi înregistrările care sunt în copie, dar lipsesc acum. Cele actuale rămân neschimbate.
+恢复	Restaurează
+删除全部备份	Șterge toate copiile de rezervă
+定时下载…	Programează…
+到时间自动开始。应用需保持打开，Mac 不能睡眠。	Pornește singură la această oră. Ține aplicația deschisă și Mac-ul activ.
+马上下载，其他的先停	Descarcă acum, pune restul în pauză
+慢速模式	Mod lent
+恢复全速	Înapoi la viteza maximă
+30 分钟	30 de minute
+1 小时	1 oră
+直到手动恢复	Până îl opresc eu
+下载复制的链接	Descarcă linkul copiat
+复制的链接只存声音	Salvează doar sunetul linkului copiat
+打开快速操作	Deschide acțiunile rapide
+快速操作…	Acțiuni rapide…
+快速操作	Acțiuni rapide
+剪贴板里没有链接	Niciun link în clipboard
+已添加	Adăugat
+在任何应用里都能用。先复制链接，再按快捷键。	Funcționează în orice aplicație. Copiază un link, apoi apasă scurtătura.
+请按快捷键…	Apasă o scurtătură…
+点这里设置	Clic pentru a seta
+清除	Golește
+已被别的应用占用	Folosită de altă aplicație
+快捷键…	Scurtături…
+快捷键	Scurtături
+标签…	Etichete…
+标签	Etichete
+新建标签…	Etichetă nouă…
+给下载加上自己的标签。标签可以有自己的保存位置，加上后未开始的任务会存到那里。	Marchează descărcările cu propriile etichete. O etichetă poate avea dosarul ei, unde se salvează descărcările neîncepute.
+标签名称	Numele etichetei
+输入任务名或功能名	Scrie numele unei descărcări sau acțiuni
+↑↓ 选择，回车执行	↑↓ pentru a alege, Return pentru a rula
+计算校验值…	Sume de control…
+校验值	Sume de control
+无法写入，请检查文件夹权限	Nu se poate scrie aici. Verifică permisiunile dosarului.
+HDR 视频不能这样处理，颜色会变	Videoclipurile HDR nu pot fi procesate astfel, deoarece s-ar schimba culorile
+没有找到可以去掉的停顿	Nu s-au găsit pauze de eliminat
+没有聊天记录。直播结束后网站可能要过一会儿才提供。	Nu s-a găsit niciun chat. După încheierea transmisiei, site-ul poate întârzia până îl oferă.
+字幕工具…	Instrumente pentru subtitrări…
+字幕工具	Instrumente pentru subtitrări
+推后几秒	Întârziere în secunde
+负数表示提前，例如 -1.5	Folosește un număr negativ pentru a le afișa mai devreme, de exemplu -1.5
+格式	Format
+印进画面后不能关掉，任何播放器都能看到。要重新编码视频，时间较长。原文件都会保留。	Subtitrările imprimate apar în orice player și nu pot fi dezactivate. Videoclipul este codificat din nou, ceea ce durează. Originalele se păstrează.
+印进画面	Imprimă în video
+保存字幕	Salvează subtitrările
+剪辑…	Editează…
+剪辑	Editează
+旋转	Rotește
+裁剪画面	Decupează
+左右翻转	Răstoarnă de la stânga la dreapta
+去掉没人说话的停顿	Elimină pauzele tăcute
+减少背景噪音	Redu zgomotul de fundal
+裁剪时保留画面中间。另存为新文件，原文件会保留。	Decuparea păstrează mijlocul imaginii. Rezultatul este un fișier nou, iar originalul se păstrează.
+开始	Pornește
+搜索字幕…	Caută în subtitrări…
+搜索字幕	Caută în subtitrări
+输入视频里说过的话	Scrie ceva spus în videoclip
+这种格式不能在这里播放，已用别的应用打开	Acest format nu poate fi redat aici, așa că a fost deschis în altă aplicație
+还没有带字幕的视频。请先下载或自动生成字幕。	Încă nu există videoclipuri cu subtitrări. Descarcă sau generează mai întâi subtitrări.
+点一句，从那里开始播放	Fă clic pe un rând pentru a reda de acolo
+手机播客…	Podcast pentru telefon…
+手机播客	Podcast pentru telefon
+放进手机播客	Adaugă la podcastul pentru telefon
+播客订阅地址	Adresa fluxului podcastului
+还没有放进来的文件	Încă nu s-au adăugat fișiere
+让手机收听选中的音频和视频	Redă pe telefon fișierele audio și video alese
+手机和 Mac 连同一个 Wi-Fi，扫码就能播放，也可以把订阅地址加进播客应用。内容没有加密传送，请只在信任的网络使用。	Cu telefonul și Mac-ul în aceeași rețea Wi-Fi, scanează codul pentru redare sau adaugă adresa fluxului într-o aplicație de podcasturi. Fișierele sunt trimise necriptat, așa că folosește funcția doar în rețele de încredere.
+要用在手机上直接读取地址的播客应用。靠自家服务器读取的应用连不到你的 Mac。	Folosește o aplicație de podcasturi care citește fluxul chiar pe telefon. Cele care preiau fluxurile prin serverele lor nu pot ajunge la Mac-ul tău.
+订阅里下载好的自动放进来	Adaugă automat descărcările finalizate din abonamente
+移除	Elimină
+在下载列表里右键点音频或视频，选“放进手机播客”。	În lista de descărcări, fă clic dreapta pe un fișier audio sau video și alege „Adaugă la podcastul pentru telefon”.
+直播聊天记录（YouTube、Twitch）	Chat live (YouTube, Twitch)
+只保留最近	Păstrează doar cele mai recente
+全部	Toate
+超出的已下载内容会移到废纸篓。	Descărcările finalizate mai vechi ajung în Coșul de gunoi.
+支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV、SFTP、FTP 文件夹，网页形式的文件目录（Index of）和网上的 ZIP 文件。	Funcționează cu linkuri publice de pe GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive și pixeldrain, cu dosare WebDAV, SFTP și FTP, cu liste de dosare web („Index of”) și cu fișiere ZIP de pe web.
+定于 {}	Programat pentru {}

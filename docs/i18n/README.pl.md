@@ -83,6 +83,7 @@ Zniknęło Wi-Fi albo Mac się uśpił? Aplikacja sama kontynuuje. Możesz też 
 - **Wybieraj pliki z GitHub, Hugging Face lub Google Drive.** Wklej link i zaznacz te, które chcesz.
 - **Używaj telefonu lub asystenta AI.** Oba mogą dodawać pobierania.
 - **Zostaw to serwerowi NAS.** Zainstaluj na nim mały serwer. Mac lub telefon wysyła linki, a pobieranie trwa także przy wyłączonym Macu.
+- **Słuchaj na telefonie.** Dodaj pobrane audio i wideo do kanału podcastu dostępnego tylko w twojej sieci.
 
 <a id="look"></a>
 
@@ -102,6 +103,21 @@ Zniknęło Wi-Fi albo Mac się uśpił? Aplikacja sama kontynuuje. Możesz też 
 <td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Zobacz, co zostało pobrane</b>, dane są tylko na twoim Macu</td>
 </tr>
 </table>
+
+<a id="speed"></a>
+
+## Jak szybko działa?
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%"><img src="../images/speed-each.svg" width="420" alt="Download Manager 1.8 seconds, web browser 12.7 seconds"><br><b>Witryna pozwala na 4 MB/s na połączenie</b></td>
+<td align="center" valign="top" width="50%"><img src="../images/speed-all.svg" width="420" alt="Download Manager 2.6 seconds, web browser 3.1 seconds"><br><b>Bez limitu na połączenie, łącznie 20 MB/s</b></td>
+</tr>
+</table>
+
+Czas pobierania tego samego pliku 48 MB na jednym Macu w sekundach, mediana z trzech prób. Niebieski: Download Manager z 8 połączeniami. Szary: przeglądarka. Zmierzono z serwerem testowym na tym samym Macu. Prawdziwe witryny dadzą inne wyniki.
+
+Więcej połączeń pomaga tylko wtedy, gdy witryna ogranicza każde z nich. Jeśli ogranicza cię własne łącze, zysk jest niewielki.
 
 <a id="install"></a>
 
@@ -155,6 +171,10 @@ Wykonaj kroki podane we Download Manager, aby połączyć Chrome:
 - **Ponadto:** wymiana plików z urządzeniami w pobliżu (LocalSend), pobieranie galerii obrazów, wyjmowanie pojedynczych plików z archiwum ZIP w internecie, tłumaczenie napisów na Macu (macOS 15 lub nowszy), dzielenie filmów według rozdziałów, tworzenie torrentów i pobieranie wyłącznie przez VPN.
 - Czeka na zapowiedziane transmisje, łączy kilka fragmentów, dopasowuje film do rozmiaru i zapisuje teksty utworów, opisy oraz informacje dla biblioteki multimediów.
 - Używa kilku sieci naraz, planuje kolejki według dni tygodnia, ogranicza pobierania na witrynę i wysyła wiadomość po zakończeniu.
+- Tagi, szybkie działania z ⌘K, skróty działające w każdej aplikacji i tryb wolny, gdy inni potrzebują sieci.
+- Wstrzymuje się, gdy dysk jest pełny lub odłączony, wznawia samodzielnie i tworzy kopie listy pobrań.
+- Edytuje napisy, kadruje i obraca wideo, usuwa ciszę, znajduje wypowiedziane słowa i zapisuje czaty na żywo.
+- Pobiera całe foldery FTP i WWW z zachowaniem struktury i może zostawiać tylko najnowsze odcinki subskrypcji.
 - **Prywatny.** Bez konta, reklam i analizy użycia. Rozszerzenie nie odczytuje plików cookie.
 
 <a id="limits"></a>
@@ -210,6 +230,7 @@ Usuń rozszerzenie, potem aplikację, a na końcu folder Library/Application Sup
 
 Szczegółowe poradniki są po angielsku i chińsku:
 
+- [Komunikaty o błędach i co zrobić](../errors.md)
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
 - [Server for a NAS](../server.md)

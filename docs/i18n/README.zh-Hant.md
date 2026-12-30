@@ -83,6 +83,7 @@ Wi-Fi 斷了，或 Mac 睡眠了？App 會自己接著下載。你也可以先�
 - **從 GitHub、Hugging Face 或 Google Drive 挑檔案。** 貼上連結，勾選想要的檔案。
 - **用手機或 AI 助理。** 兩者都能加入下載項目。
 - **交給 NAS 下載。** 在 NAS 上裝好小型伺服器，用 Mac 或手機把連結傳過去，Mac 關機也照樣下載。
+- **在手機上聽。** 把下載好的聲音和影片放進 Podcast 訂閱，只有自己的網路能打開。
 
 <a id="look"></a>
 
@@ -102,6 +103,21 @@ Wi-Fi 斷了，或 Mac 睡眠了？App 會自己接著下載。你也可以先�
 <td width="50%" valign="top"><img src="../images/stats-zh.webp" alt=""><br><b>看看下載了什麼</b>，記錄只留在你的 Mac 上</td>
 </tr>
 </table>
+
+<a id="speed"></a>
+
+## 速度如何
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%"><img src="../images/speed-each.svg" width="420" alt="Download Manager 1.8 seconds, web browser 12.7 seconds"><br><b>網站限制每條連線 4 MB/秒</b></td>
+<td align="center" valign="top" width="50%"><img src="../images/speed-all.svg" width="420" alt="Download Manager 2.6 seconds, web browser 3.1 seconds"><br><b>不限制單條連線，總共 20 MB/秒</b></td>
+</tr>
+</table>
+
+在同一台 Mac 上下載同一個 48 MB 檔案的秒數，取三次的中間值。藍色是 Download Manager，使用 8 條連線；灰色是瀏覽器。用同一台 Mac 上的測試伺服器測得，真實網站會有出入。
+
+只有網站限制單條連線的速度時，多開連線才明顯更快。如果慢在你自己的網路，差別很小。
 
 <a id="install"></a>
 
@@ -155,6 +171,10 @@ curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | b
 - **更多：** 與附近的裝置互傳檔案（LocalSend）、下載圖集、從網路上的 ZIP 裡只取幾個檔案、在本機翻譯字幕（macOS 15 或以上版本）、依章節拆分影片、製作種子，以及只透過 VPN 下載。
 - 預約還沒開播的直播，截取多段並合成一個，把影片壓到指定大小，儲存歌詞、簡介和影音庫資訊。
 - 同時使用多個網路，按星期安排佇列，限制每個網站的同時下載數，完成後傳送訊息。
+- 標籤、用 ⌘K 快速操作、在任何 App 裡都能用的快速鍵，還有把網路讓給別人的慢速模式。
+- 磁碟滿了或硬碟拔掉時會暫停，恢復後自動繼續，並自動備份下載列表。
+- 調整字幕、裁切和旋轉影片、去掉靜音段、找出影片裡說過的話，還能儲存直播聊天記錄。
+- 下載整個 FTP 或網頁檔案夾並保留目錄結構，訂閱可以只留最近幾集。
 - **保護隱私。** 不用註冊，沒有廣告，不收集使用資料。擴充功能不讀取 Cookie。
 
 <a id="limits"></a>
@@ -210,6 +230,7 @@ curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | b
 
 詳細說明只有英文與簡體中文：
 
+- [出現錯誤訊息怎麼辦](../errors.zh-CN.md)
 - [常見問題](../faq.zh-CN.md)
 - [命令列、AI 助理與手機](../automation.zh-CN.md)
 - [在 NAS 上安裝伺服器](../server.zh-CN.md)

@@ -83,6 +83,7 @@ Wi-Fi koptu veya Mac uykuya mı geçti? Uygulama kendiliğinden devam eder. Dura
 - **GitHub, Hugging Face veya Google Drive’dan dosya seçin.** Bağlantıyı yapıştırıp istediklerinizi işaretleyin.
 - **Telefonunuzu veya bir yapay zekâ asistanını kullanın.** İkisi de indirme ekleyebilir.
 - **İşi bir NAS’a bırakın.** Küçük sunucuyu oraya kurun. Bağlantıları Mac’iniz veya telefonunuz gönderir, Mac kapalıyken de indirme sürer.
+- **Telefonunuzda dinleyin.** İnen ses ve videoları yalnızca kendi ağınızın erişebildiği bir podcast akışına ekleyin.
 
 <a id="look"></a>
 
@@ -102,6 +103,21 @@ Wi-Fi koptu veya Mac uykuya mı geçti? Uygulama kendiliğinden devam eder. Dura
 <td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Ne indirdiğinizi görün</b>, veriler yalnızca Mac'inizde kalır</td>
 </tr>
 </table>
+
+<a id="speed"></a>
+
+## Ne kadar hızlı?
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%"><img src="../images/speed-each.svg" width="420" alt="Download Manager 1.8 seconds, web browser 12.7 seconds"><br><b>Site, bağlantı başına 4 MB/sn’ye izin veriyor</b></td>
+<td align="center" valign="top" width="50%"><img src="../images/speed-all.svg" width="420" alt="Download Manager 2.6 seconds, web browser 3.1 seconds"><br><b>Bağlantı başına sınır yok, toplam 20 MB/sn</b></td>
+</tr>
+</table>
+
+Aynı 48 MB’lık dosyanın tek bir Mac’te indirilme süresi (saniye), üç denemenin ortancası. Mavi: 8 bağlantıyla Download Manager. Gri: bir web tarayıcısı. Aynı Mac’teki bir test sunucusuyla ölçüldü. Gerçek sitelerde sonuçlar farklı olur.
+
+Daha çok bağlantı yalnızca site her birini sınırladığında işe yarar. Sınır internet bağlantınızsa kazanç küçüktür.
 
 <a id="install"></a>
 
@@ -155,6 +171,10 @@ Chrome’u bağlamak için Download Manager’daki adımları izleyin:
 - **Ayrıca:** yakındaki aygıtlarla dosya alışverişi (LocalSend), resim galerilerini indirme, çevrimiçi bir ZIP’ten tek tek dosya alma, altyazıları Mac’te çevirme (macOS 15 veya sonrası), videoları bölümlere ayırma, torrent oluşturma ve yalnızca VPN üzerinden indirme.
 - Duyurulan canlı yayınların başlamasını bekler, birkaç parçayı birleştirir, videoyu belirli boyuta sığdırır, şarkı sözlerini, açıklamaları ve medya kitaplığı bilgilerini kaydeder.
 - Birden çok ağı birlikte kullanır, kuyrukları haftanın gününe göre çalıştırır, site başına indirmeyi sınırlar ve bitince mesaj gönderir.
+- Etiketler, ⌘K ile hızlı işlemler, her uygulamada çalışan kısayollar ve ağa başkalarının ihtiyacı olduğunda yavaş mod.
+- Disk dolduğunda veya çıkarıldığında duraklar, kendiliğinden sürdürür ve indirme listesini yedekler.
+- Altyazıları düzenler, videoları kırpar ve döndürür, sessiz araları çıkarır, videoda söyleneni bulur ve canlı sohbetleri kaydeder.
+- FTP ve web klasörlerini yapılarıyla birlikte bütün olarak indirir ve bir aboneliğin yalnızca en yeni bölümlerini tutabilir.
 - **Gizliliğe saygılı.** Hesap, reklam ve kullanım analizi yoktur. Uzantı çerezleri okumaz.
 
 <a id="limits"></a>
@@ -210,6 +230,7 @@ Uzantıyı kaldırın, uygulamayı silin, ardından Library/Application Support/
 
 Ayrıntılı kılavuzlar İngilizce ve Çincedir:
 
+- [Hata mesajları ve yapılacaklar](../errors.md)
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
 - [Server for a NAS](../server.md)

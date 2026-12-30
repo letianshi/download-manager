@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Date d’entrée en vigueur : 2027-01-02
+Date d’entrée en vigueur : 2027-01-03
 
 ## En bref
 
@@ -93,6 +93,7 @@ Les mêmes règles valent lorsque vous échangez des fichiers avec des appareils
 - Si vous activez l'accès depuis un téléphone, la ligne de commande, des programmes aria2 ou un assistant IA, toute personne qui possède la clé peut voir vos téléchargements et en ajouter. Gardez pour vous les clés et les codes d'association, et révoquez-les quand vous n'en avez plus besoin.
 - Un assistant IA peut mal vous comprendre. Vérifiez ce qu'il a ajouté avant de vous y fier.
 - Si vous installez le serveur sur un NAS ou un autre ordinateur, vous êtes responsable de son utilisation en toute sécurité. Utilisez-le uniquement sur un réseau de confiance et n’ouvrez pas son port à Internet.
+- Le podcast pour téléphone est destiné à vos propres appareils. Toute personne qui a l’adresse peut lire et copier les fichiers ajoutés ; ne la transmettez que si vous avez le droit de partager ces fichiers.
 - L'app peut lancer un raccourci ou éteindre le Mac à la fin des téléchargements, si vous l'avez réglé ainsi. Enregistrez d'abord vos autres travaux.
 
 ## 9. Résultats des traitements

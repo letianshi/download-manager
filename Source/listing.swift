@@ -68,7 +68,7 @@ final class Picking:ObservableObject{
  private var turn=0
  func clear(){turn+=1;link="";user="";password="";busy=false;note="";title="";more=false;files=[];chosen=[]}
  var url:URL?{
-  guard let u=URL(string:link.trimmingCharacters(in:.whitespacesAndNewlines)),["http","https","sftp"].contains(u.scheme?.lowercased() ?? ""),u.host != nil,u.password==nil,u.scheme?.lowercased()=="sftp" || u.user==nil else{return nil};return u
+  guard let u=URL(string:link.trimmingCharacters(in:.whitespacesAndNewlines)),["http","https","sftp","ftp"].contains(u.scheme?.lowercased() ?? ""),u.host != nil,u.password==nil,u.scheme?.lowercased()=="sftp" || u.user==nil else{return nil};return u
  }
  // 相对路径⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠只留正常的文件夹名
  static func safe(_ s:String)->[String]{s.split(separator:"/").map{String($0).replacingOccurrences(of:":",with:"_").trimmingCharacters(in:.controlCharacters)}.filter{!$0.isEmpty && $0 != "." && $0 != ".." && $0.utf8.count<240}}
@@ -85,7 +85,7 @@ final class Picking:ObservableObject{
    let o=try? JSONDecoder().decode(Listed.self,from:r)
    DispatchQueue.main.async{[self] in
     guard turn==mine else{return};busy=false
-    let list=(o?.files ?? []).filter{f in !Self.safe(f.path).isEmpty && ["http","https","sftp"].contains(URL(string:f.url)?.scheme?.lowercased() ?? "") && (plugin==nil || !f.url.lowercased().hasPrefix("sftp"))}
+    let list=(o?.files ?? []).filter{f in !Self.safe(f.path).isEmpty && ["http","https","sftp","ftp"].contains(URL(string:f.url)?.scheme?.lowercased() ?? "") && (plugin==nil || f.url.lowercased().hasPrefix("http"))}
     var seen=Set<String>();files=list.filter{seen.insert($0.path).inserted};more=o?.more==true
     title=Self.safe(o?.title ?? "").joined(separator:"_");chosen=Set(files.map(\.path))
     if files.isEmpty{note=o?.error==nil && o != nil ? Listed.reasons["missing"]!:o?.reason ?? (plugin==nil ? "连接失败，请稍后再试":Listed.reasons["plugin"]!)}
@@ -104,7 +104,7 @@ extension Model{
  static func listable(_ u:URL)->Bool{
   if Plugin.find(u) != nil{return true}
   let h=(u.host ?? "").lowercased().replacingOccurrences(of:"www.",with:""),p=u.path.split(separator:"/").map(String.init)
-  if u.scheme?.lowercased()=="sftp"{return u.path.isEmpty || u.path.hasSuffix("/")}
+  if ["sftp","ftp"].contains(u.scheme?.lowercased() ?? ""){return u.path.isEmpty || u.path.hasSuffix("/")}
   switch h{
   case "github.com":return p.count==2 || (p.count>2 && (p[2]=="tree" || (p[2]=="releases" && !p.contains("download"))))
   case "huggingface.co":let n=["datasets","spaces"].contains(p.first ?? "") ? Array(p.dropFirst()):p;return n.count==2 || (n.count>3 && n[2]=="tree")
@@ -125,7 +125,7 @@ extension Model{
   // 需要登录⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠的文件夹：账号存进站点登录，密码存进钥匙串
   if !d.user.isEmpty,!d.password.isEmpty,let h=from.host{
    let port=from.port.map{":\($0)"} ?? ""
-   newLoginSite=(from.scheme?.lowercased()=="sftp" ? "sftp://":"")+h+port;newLoginUser=d.user;newLoginPassword=d.password;addSiteLogin()
+   newLoginSite=(["sftp","ftp"].contains(from.scheme?.lowercased() ?? "") ? from.scheme!.lowercased()+"://":"")+h+port;newLoginUser=d.user;newLoginPassword=d.password;addSiteLogin()
   }
   let list=d.files.filter{d.chosen.contains($0.path)},base=list.count>1 && !d.title.isEmpty ? d.folder.appendingPathComponent(d.title):d.folder
   for f in list.reversed(){
@@ -154,7 +154,7 @@ struct ListingPage:View{
  var body:some View{
   VStack(alignment:.leading,spacing:10){
    HStack{TextField("地址",text:$d.link).onSubmit{d.load()};Button("显示文件"){d.load()}.disabled(d.url==nil || d.busy)}
-   Text("支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV 和 SFTP 文件夹、网上的 ZIP 文件。").font(.caption).foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
+   Text("支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV、SFTP、FTP 文件夹，网页形式的文件目录（Index of）和网上的 ZIP 文件。").font(.caption).foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
    HStack{TextField("用户名",text:$d.user);SecureField("密码",text:$d.password)}
    if d.files.isEmpty{
     HStack{if d.busy{ProgressView().controlSize(.small)}else{Text(tr(d.note)).foregroundStyle(.red)}}.frame(minHeight:20)

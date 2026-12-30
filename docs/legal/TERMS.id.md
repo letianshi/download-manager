@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Tanggal berlaku: 2027-01-02
+Tanggal berlaku: 2027-01-03
 
 ## Ringkasnya
 
@@ -93,6 +93,7 @@ Aturan yang sama berlaku saat Anda bertukar file dengan perangkat terdekat. Kiri
 - Jika Anda menyalakan akses dari ponsel, baris perintah, program aria2, atau asisten AI, siapa pun yang memegang kunci dapat melihat unduhan Anda dan menambah yang baru. Simpan sendiri kunci dan kode pemasangan, dan cabut jika tidak diperlukan lagi.
 - Asisten AI bisa salah memahami Anda. Periksa apa yang ditambahkannya sebelum mengandalkannya.
 - Jika Anda memasang server di NAS atau komputer lain, Anda bertanggung jawab menjalankannya dengan aman. Gunakan hanya di jaringan yang Anda percaya dan jangan buka portanya ke internet.
+- Podcast untuk ponsel ditujukan bagi perangkat Anda sendiri. Siapa pun yang memiliki alamatnya dapat memutar dan menyalin file yang Anda tambahkan, jadi berikan alamat itu hanya jika Anda boleh membagikan file tersebut.
 - Aplikasi dapat menjalankan pintasan atau mematikan Mac saat unduhan selesai, jika Anda mengaturnya. Simpan dahulu pekerjaan Anda yang lain.
 
 ## 9. Hasil pemrosesan

@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Effective⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ date: 2027-01-02
+Effective⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ date: 2027-01-03
 
 ## In short
 
@@ -38,7 +38,9 @@ This policy covers Download Manager (“the app”) and its browser extension.
 - Subtitles are translated by macOS on your Mac, and the app uploads nothing. macOS may download languages from Apple.
 - If you let Spotlight find your downloads, the app gives macOS their names, locations, sites and notes for search on this Mac. When you turn this off, the app removes them again.
 - Settings backups, saved only where you choose. They list your subscriptions, site rules and folders, so treat them as private.
+- The app keeps several recent copies of the download list in the FluxLocal folder, so that it can repair a damaged list. They may still name downloads that you have deleted from the list. You can delete all copies under File → Restore download list….
 - Comments and descriptions you save contain what other people wrote, often with their names. Respect their privacy if you pass these files on.
+- A saved live chat comes from the site of the stream and contains what viewers wrote, with their names. Respect their privacy if you pass it on.
 - The file for moving downloads to another Mac contains the links and the parts downloaded so far. Give it only to people you trust.
 - The clipboard is read only if you turn on “Watch the clipboard for download links”.
 - If you choose a shortcut to run after each download, the finished file is passed to it.
@@ -113,6 +115,7 @@ The extension doesn't work in private windows unless you allow it in the browser
 - While the window for nearby devices is open, or if you let the app receive files after you close it, your Mac tells your local network its name and address. Others on that network can see them. Files go straight from device to device, not through a server on the internet.
 - Transfers between two apps are encrypted unless the other device has turned that off. The page for browsers isn't encrypted, so use it only on networks you trust.
 - If you connect a NAS, the links you send it and the download list are stored there, and the NAS contacts the sites itself. The key stays in the FluxLocal folder until you disconnect the NAS. Requests are signed but not encrypted. The server sends nothing to the author.
+- If you turn on the podcast for your phone, your Mac offers the files you added to your local network. Anyone there who has the address can play and copy them, and the connection isn't encrypted. This ends when you turn it off, remove the files, revoke access or quit the app.
 - An AI assistant you connect can see your download list. Its provider's privacy policy applies to what it does with it.
 
 ## 9. What the app doesn't do
@@ -126,7 +129,7 @@ The extension doesn't work in private windows unless you allow it in the browser
 ## 10. How your data is protected
 
 - The app sends as little as possible, and most connections are off until you use the feature. It checks certificates on encrypted connections and refuses an SFTP server whose identity has changed.
-- Plug-ins run separately, without access to your files, settings or sign-ins. Phones and other programs need a key, and they can't delete tasks, read your files or change settings.
+- Plug-ins run separately, without access to your files, settings or sign-ins. Phones and other programs need a key, and they can't delete tasks or change settings. Of your files, they can read only those you added to the podcast for your phone.
 - No software is completely secure. Keep macOS, your browser and the app up to date. SECURITY.md in the project explains how to report a security problem privately.
 - Because the author holds no data about you, a break-in at the author's could not expose your downloads. If a site you used has a data breach, that site has to inform you.
 

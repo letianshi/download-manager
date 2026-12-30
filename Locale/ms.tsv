@@ -866,3 +866,89 @@ AV1（文件最小）	AV1 (fail paling kecil)
 磁盘空间不足	Ruang cakera tidak mencukupi
 无法下载这个网址	Alamat ini tidak boleh dimuat turun
 服务器缺少 FFmpeg 或 yt-dlp	FFmpeg atau yt-dlp tiada pada pelayan
+磁盘空间不够，还差 {}	Ruang cakera tidak cukup, kurang {}
+没有找到硬盘“{}”，插上后自动继续	Pemacu “{}” tidak disambungkan. Muat turun bersambung apabila ia kembali.
+先让急着用的文件下载	Menunggu fail yang anda perlukan dahulu
+有 {} 条下载记录损坏，其余已保留	{} rekod muat turun yang rosak ditinggalkan. Yang lain masih baik.
+下载列表损坏或丢失，已用 {} 的备份恢复	Senarai muat turun rosak atau hilang. Ia dipulihkan daripada sandaran {}.
+下载列表损坏，没有可用的备份。原文件已另存。	Senarai muat turun rosak dan tiada sandaran. Fail asal disimpan berasingan.
+还没有备份	Belum ada sandaran
+恢复下载列表…	Pulihkan senarai muat turun…
+补回备份里有、现在没有的记录。现有的记录不变。	Menambah semula rekod yang ada dalam sandaran tetapi tiada sekarang. Rekod semasa tidak berubah.
+恢复	Pulihkan
+删除全部备份	Padam semua sandaran
+定时下载…	Jadualkan…
+到时间自动开始。应用需保持打开，Mac 不能睡眠。	Bermula sendiri pada masa ini. Biarkan apl terbuka dan Mac berjaga.
+马上下载，其他的先停	Muat turun sekarang, jeda yang lain
+慢速模式	Mod perlahan
+恢复全速	Kembali ke kelajuan penuh
+30 分钟	30 minit
+1 小时	1 jam
+直到手动恢复	Sehingga saya matikan
+下载复制的链接	Muat turun pautan yang disalin
+复制的链接只存声音	Simpan bunyi sahaja daripada pautan yang disalin
+打开快速操作	Buka tindakan pantas
+快速操作…	Tindakan pantas…
+快速操作	Tindakan pantas
+剪贴板里没有链接	Tiada pautan pada papan klip
+已添加	Ditambah
+在任何应用里都能用。先复制链接，再按快捷键。	Berfungsi dalam mana-mana apl. Salin pautan, kemudian tekan pintasan.
+请按快捷键…	Tekan pintasan…
+点这里设置	Klik untuk menetapkan
+清除	Kosongkan
+已被别的应用占用	Digunakan oleh apl lain
+快捷键…	Pintasan…
+快捷键	Pintasan
+标签…	Tag…
+标签	Tag
+新建标签…	Tag baharu…
+给下载加上自己的标签。标签可以有自己的保存位置，加上后未开始的任务会存到那里。	Tandakan muat turun dengan tag anda sendiri. Tag boleh mempunyai folder sendiri, tempat menyimpan muat turun yang belum bermula.
+标签名称	Nama tag
+输入任务名或功能名	Taip nama muat turun atau tindakan
+↑↓ 选择，回车执行	↑↓ untuk memilih, Return untuk menjalankan
+计算校验值…	Hasil semak…
+校验值	Hasil semak
+无法写入，请检查文件夹权限	Tidak dapat menulis di sini. Semak kebenaran folder.
+HDR 视频不能这样处理，颜色会变	Video HDR tidak boleh diproses begini kerana warnanya akan berubah
+没有找到可以去掉的停顿	Tiada jeda untuk dibuang
+没有聊天记录。直播结束后网站可能要过一会儿才提供。	Tiada sembang ditemui. Laman mungkin mengambil masa untuk menyediakannya selepas siaran tamat.
+字幕工具…	Alat sari kata…
+字幕工具	Alat sari kata
+推后几秒	Lengah dalam saat
+负数表示提前，例如 -1.5	Gunakan nombor negatif untuk memaparkannya lebih awal, contohnya -1.5
+格式	Format
+印进画面后不能关掉，任何播放器都能看到。要重新编码视频，时间较长。原文件都会保留。	Sari kata yang dicetak pada gambar kelihatan dalam semua pemain dan tidak boleh dimatikan. Video dikod semula dan mengambil masa. Fail asal dikekalkan.
+印进画面	Cetak pada video
+保存字幕	Simpan sari kata
+剪辑…	Edit…
+剪辑	Edit
+旋转	Putar
+裁剪画面	Pangkas
+左右翻转	Balikkan kiri ke kanan
+去掉没人说话的停顿	Buang jeda senyap
+减少背景噪音	Kurangkan bunyi latar
+裁剪时保留画面中间。另存为新文件，原文件会保留。	Pangkasan mengekalkan bahagian tengah gambar. Hasilnya fail baharu dan yang asal dikekalkan.
+开始	Mula
+搜索字幕…	Cari dalam sari kata…
+搜索字幕	Cari dalam sari kata
+输入视频里说过的话	Taip sesuatu yang disebut dalam video
+这种格式不能在这里播放，已用别的应用打开	Format ini tidak boleh dimainkan di sini, jadi ia dibuka dalam apl lain
+还没有带字幕的视频。请先下载或自动生成字幕。	Belum ada video dengan sari kata. Muat turun atau jana sari kata dahulu.
+点一句，从那里开始播放	Klik satu baris untuk main dari situ
+手机播客…	Podcast untuk telefon…
+手机播客	Podcast untuk telefon
+放进手机播客	Tambah ke podcast untuk telefon
+播客订阅地址	Alamat suapan podcast
+还没有放进来的文件	Belum ada fail ditambah
+让手机收听选中的音频和视频	Mainkan audio dan video pilihan anda pada telefon
+手机和 Mac 连同一个 Wi-Fi，扫码就能播放，也可以把订阅地址加进播客应用。内容没有加密传送，请只在信任的网络使用。	Apabila telefon dan Mac berada pada Wi-Fi yang sama, imbas kod untuk main, atau tambah alamat suapan ke apl podcast. Fail dihantar tanpa penyulitan, jadi gunakannya hanya pada rangkaian yang anda percayai.
+要用在手机上直接读取地址的播客应用。靠自家服务器读取的应用连不到你的 Mac。	Gunakan apl podcast yang membaca suapan pada telefon itu sendiri. Apl yang mengambil suapan melalui pelayan sendiri tidak dapat mencapai Mac anda.
+订阅里下载好的自动放进来	Tambah muat turun langganan yang selesai secara automatik
+移除	Alih keluar
+在下载列表里右键点音频或视频，选“放进手机播客”。	Dalam senarai muat turun, klik kanan fail audio atau video dan pilih “Tambah ke podcast untuk telefon”.
+直播聊天记录（YouTube、Twitch）	Sembang langsung (YouTube, Twitch)
+只保留最近	Simpan yang terbaharu sahaja
+全部	Semua
+超出的已下载内容会移到废纸篓。	Muat turun lama yang selesai dipindahkan ke Sampah.
+支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV、SFTP、FTP 文件夹，网页形式的文件目录（Index of）和网上的 ZIP 文件。	Berfungsi dengan pautan awam GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive dan pixeldrain, dengan folder WebDAV, SFTP dan FTP, dengan senarai folder web (“Index of”) dan dengan fail ZIP di web.
+定于 {}	Dijadualkan pada {}

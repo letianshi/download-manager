@@ -83,6 +83,7 @@ Megszakadt a Wi-Fi, vagy elaludt a Mac? Az app magától folytatja. Szüneteltet
 - **Válasszon fájlokat a GitHub, a Hugging Face vagy a Google Drive tárhelyéről.** Illessze be a linket, és jelölje be, amelyiket kéri.
 - **Használja a telefonját vagy egy MI-asszisztenst.** Mindkettővel felvehet letöltéseket.
 - **Bízza egy NAS-ra.** Telepítse rá a kis kiszolgálót. A hivatkozásokat a Mac vagy a telefon küldi, a letöltés pedig kikapcsolt Mac mellett is folytatódik.
+- **Hallgatás telefonon.** A kész hang- és videofájlokat olyan podcastcsatornához adhatja, amelyet csak a saját hálózata ér el.
 
 <a id="look"></a>
 
@@ -102,6 +103,21 @@ Megszakadt a Wi-Fi, vagy elaludt a Mac? Az app magától folytatja. Szüneteltet
 <td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Nézze meg, mit töltött le</b>, az adatok csak a Macjén vannak</td>
 </tr>
 </table>
+
+<a id="speed"></a>
+
+## Milyen gyors?
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%"><img src="../images/speed-each.svg" width="420" alt="Download Manager 1.8 seconds, web browser 12.7 seconds"><br><b>A webhely kapcsolatonként 4 MB/s sebességet enged</b></td>
+<td align="center" valign="top" width="50%"><img src="../images/speed-all.svg" width="420" alt="Download Manager 2.6 seconds, web browser 3.1 seconds"><br><b>Nincs kapcsolatonkénti korlát, összesen 20 MB/s</b></td>
+</tr>
+</table>
+
+Ugyanannak a 48 MB-os fájlnak a letöltési ideje másodpercben egy Macen, három mérés mediánja. Kék: Download Manager 8 kapcsolattal. Szürke: webböngésző. Ugyanazon a Macen futó tesztkiszolgálóval mérve. A valódi webhelyek más eredményt adnak.
+
+A több kapcsolat csak akkor segít, ha a webhely mindegyiket külön korlátozza. Ha az internetkapcsolata a szűk keresztmetszet, kicsi a nyereség.
 
 <a id="install"></a>
 
@@ -155,6 +171,10 @@ Kövesse a Download Manager lépéseit a Chrome csatlakoztatásához:
 - **Továbbá:** fájlcsere közeli eszközökkel (LocalSend), képgalériák letöltése, egyes fájlok kivétele egy online ZIP-ből, feliratok fordítása a Macen (macOS 15 vagy újabb), videók felosztása fejezetenként, torrentek készítése és letöltés kizárólag VPN-en át.
 - Megvárja a meghirdetett élő adásokat, több részletet egyesít, adott méretre alakítja a videót, és menti a dalszövegeket, leírásokat és a médiatár adatait.
 - Több hálózatot használ egyszerre, a hét napjai szerint ütemezi a várólistákat, webhelyenként korlátozza a letöltéseket, és befejezéskor üzenetet küld.
+- Címkék, gyorsműveletek a ⌘K billentyűkkel, minden alkalmazásban működő billentyűparancsok és lassú mód, ha másoknak kell a hálózat.
+- Megtelt vagy leválasztott lemeznél szünetel, magától folytatja, és biztonsági másolatot készít a letöltési listáról.
+- Feliratokat szerkeszt, videót vág körbe és forgat, eltávolítja a csendes részeket, megtalálja az elhangzottakat, és menti az élő csevegést.
+- Teljes FTP- és webmappákat tölt le a szerkezetükkel együtt, és egy feliratkozásnál megtarthatja csak a legújabb epizódokat.
 - **Magánszféra.** Nincs fiók, reklám és használatelemzés. A bővítmény nem olvassa a sütiket.
 
 <a id="limits"></a>
@@ -210,6 +230,7 @@ Távolítsa el a böngészőbővítményt, törölje az appot, majd a Library/Ap
 
 A részletes útmutatók angolul és kínaiul érhetők el:
 
+- [Hibaüzenetek és teendők](../errors.md)
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
 - [Server for a NAS](../server.md)

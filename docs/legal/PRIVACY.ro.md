@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-În vigoare de la: 2027-01-02
+În vigoare de la: 2027-01-03
 
 ## Pe scurt
 
@@ -38,7 +38,9 @@ Această politică se aplică pentru Download Manager („aplicația”) și pen
 - Subtitrările sunt traduse de macOS pe Mac-ul dvs., iar aplicația nu încarcă nimic. macOS poate descărca limbi de la Apple.
 - Dacă permiteți ca Spotlight să găsească descărcările, aplicația transmite către macOS numele, locațiile, site-urile și notele lor pentru căutarea pe acest Mac. Când dezactivați opțiunea, aplicația le elimină.
 - Copiile de rezervă ale setărilor, salvate doar unde alegi tu. Ele conțin abonamentele, regulile pentru site-uri și dosarele tale, așa că tratează-le ca private.
+- Aplicația păstrează în dosarul FluxLocal câteva copii recente ale listei de descărcări, pentru a putea repara o listă deteriorată. Ele pot conține încă descărcări pe care le-ați șters din listă. Puteți șterge toate copiile din Fișier → Restaurează lista de descărcări….
 - Comentariile și descrierile pe care le salvați conțin textele altor persoane, adesea cu numele lor. Respectați-le intimitatea dacă dați mai departe aceste fișiere.
+- Un chat live salvat provine de pe site-ul transmisiunii și conține ce au scris spectatorii, cu numele lor. Respectați-le viața privată dacă îl transmiteți altcuiva.
 - Fișierul pentru mutarea descărcărilor pe alt Mac conține linkurile și părțile descărcate până acum. Dați-l doar persoanelor de încredere.
 - Clipboardul este citit doar dacă activezi „Urmărește linkurile de descărcare din clipboard”.
 - Dacă alegi o scurtătură care să ruleze după fiecare descărcare, ea primește fișierul terminat.
@@ -113,6 +115,7 @@ Extensia nu funcționează în ferestre private decât dacă permiți asta în s
 - Cât timp fereastra dispozitivelor din apropiere este deschisă sau dacă permiteți primirea după închiderea ei, Mac-ul își comunică numele și adresa în rețeaua locală. Ceilalți din rețea le pot vedea. Fișierele trec direct de la un dispozitiv la altul, nu printr-un server de pe internet.
 - Transferurile între două aplicații sunt criptate, dacă celălalt dispozitiv nu a dezactivat acest lucru. Pagina pentru browsere nu este criptată, deci folosiți-o doar în rețele de încredere.
 - Dacă conectați un NAS, linkurile trimise și lista de descărcări se păstrează acolo, iar NAS-ul contactează singur site-urile. Cheia rămâne în dosarul FluxLocal până când deconectați NAS-ul. Cererile sunt semnate, dar nu criptate. Serverul nu trimite nimic autorului.
+- Dacă activați podcastul pentru telefon, Mac-ul oferă în rețeaua locală fișierele adăugate. Oricine din acea rețea are adresa le poate reda și copia, iar conexiunea nu este criptată. Acest lucru încetează când dezactivați funcția, eliminați fișierele, revocați accesul sau închideți aplicația.
 - Un asistent AI pe care îl conectezi poate vedea lista ta de descărcări. Pentru ce face cu ea se aplică politica de confidențialitate a furnizorului său.
 
 ## 9. Ce nu face aplicația
@@ -126,7 +129,7 @@ Extensia nu funcționează în ferestre private decât dacă permiți asta în s
 ## 10. Cum sunt protejate datele tale
 
 - Aplicația trimite cât mai puțin posibil, iar majoritatea conexiunilor sunt oprite până când folosești funcția. Verifică certificatele conexiunilor criptate și refuză un server SFTP a cărui identitate s-a schimbat.
-- Pluginurile rulează separat, fără acces la fișierele, setările sau autentificările tale. Telefoanele și alte programe au nevoie de o cheie și nu pot șterge sarcini, citi fișierele tale sau schimba setări.
+- Pluginurile rulează separat, fără acces la fișierele, setările sau autentificările dumneavoastră. Telefoanele și alte programe au nevoie de o cheie și nu pot șterge sarcini sau schimba setări. Dintre fișierele dumneavoastră, le pot citi doar pe cele adăugate la podcastul pentru telefon.
 - Niciun program nu este complet sigur. Ține la zi macOS, browserul și aplicația. SECURITY.md din proiect explică cum poți raporta în privat o problemă de securitate.
 - Autorul nu are date despre tine, deci o spargere la autor nu ți-ar putea dezvălui descărcările. Dacă un site pe care l-ai folosit suferă o scurgere de date, acel site trebuie să te informeze.
 

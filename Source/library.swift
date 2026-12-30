@@ -5,7 +5,7 @@ import CoreSpotlight
 import UniformTypeIdentifiers
 
 // 视频下载⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠完以后可以一起保存的东西
-let sideKinds=[("nfo","影音库信息（NFO 和封面）"),("about","简介"),("comments","简介和评论"),("danmaku","弹幕（B 站）"),("lyrics","歌词（向 LRCLIB 查询）")]
+let sideKinds=[("nfo","影音库信息（NFO 和封面）"),("about","简介"),("comments","简介和评论"),("danmaku","弹幕（B 站）"),("lyrics","歌词（向 LRCLIB 查询）"),("chat","直播聊天记录（YouTube、Twitch）")]
 extension Model{
  // 视频所在⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠的网页。直接的视频地址没有说明可取，改用来源页
  private func home(_ x:Item)->URL{
@@ -18,12 +18,13 @@ extension Model{
   case "nfo":return try FileTools.nfo(try FileTools.page(page,nil,false,engineTools),f)
   case "about","comments":return [try FileTools.words(try FileTools.page(page,nil,k=="comments",engineTools),k=="comments",f)]
   case "danmaku":return [try FileTools.danmaku(page,x.referer,f,engineTools,ffmpegTool)]
+  case "chat":return try FileTools.chat(page,f,engineTools)
   default:return [try FileTools.lyrics(f,(x.name as NSString).deletingPathExtension,ffmpegTool)]
   }
  }
  private func fits(_ k:String,_ x:Item,_ f:URL)->Bool{
   let kind=classify(f.lastPathComponent)
-  switch k{case "lyrics":return kind=="音乐";case "danmaku":return Self.bilibili(home(x)) && kind=="视频";default:return x.stream==true && x.options?.wait != true}
+  switch k{case "lyrics":return kind=="音乐";case "chat":let h=home(x).host?.lowercased() ?? "";return kind=="视频" && ["youtube.com","youtu.be","twitch.tv"].contains{h==$0 || h.hasSuffix("."+$0)};case "danmaku":return Self.bilibili(home(x)) && kind=="视频";default:return x.stream==true && x.options?.wait != true}
  }
  // 自动保存⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠时，没有找到不算出错
  func gather(_ x:Item){

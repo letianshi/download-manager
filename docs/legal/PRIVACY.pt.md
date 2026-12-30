@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Data de entrada em vigor: 2027-01-02
+Data de entrada em vigor: 2027-01-03
 
 ## Em resumo
 
@@ -38,7 +38,9 @@ Esta política se aplica ao Download Manager (“o app”) e à sua extensão pa
 - As legendas são traduzidas pelo macOS no seu Mac, e o app não envia nada. O macOS pode baixar idiomas da Apple.
 - Se você permitir que o Spotlight encontre seus downloads, o app entrega ao macOS os nomes, locais, sites e notas para a busca neste Mac. Ao desativar, o app os remove.
 - Cópias dos ajustes, salvas apenas onde você escolher. Elas listam suas assinaturas, regras de sites e pastas, então trate-as como privadas.
+- O app guarda algumas cópias recentes da lista de downloads na pasta FluxLocal para poder reparar uma lista danificada. Elas ainda podem conter downloads que você apagou da lista. Você pode apagar todas as cópias em Arquivo → Restaurar lista de downloads….
 - Comentários e descrições que você salva contêm o que outras pessoas escreveram, muitas vezes com seus nomes. Respeite a privacidade delas ao repassar esses arquivos.
+- Um chat ao vivo salvo vem do site da transmissão e contém o que os espectadores escreveram, com os nomes deles. Respeite a privacidade deles se passar o arquivo adiante.
 - O arquivo para mover downloads para outro Mac contém os links e as partes já baixadas. Entregue-o apenas a pessoas de confiança.
 - A área de transferência só é lida se você ativar “Observar a área de transferência em busca de links”.
 - Se você escolher um atalho para rodar após cada download, ele recebe o arquivo concluído.
@@ -113,6 +115,7 @@ A extensão não funciona em janelas anônimas, a menos que você permita isso n
 - Enquanto a janela de dispositivos próximos está aberta, ou se você permitir receber arquivos depois de fechá-la, seu Mac informa o próprio nome e endereço à rede local. Outras pessoas nessa rede podem vê-los. Os arquivos vão direto de um dispositivo para o outro, sem passar por um servidor na internet.
 - As transferências entre dois apps são criptografadas, a menos que o outro dispositivo tenha desativado isso. A página para navegadores não é criptografada, por isso use-a apenas em redes de confiança.
 - Se você conectar um NAS, os links que enviar e a lista de downloads ficam guardados nele, e o próprio NAS se conecta aos sites. A chave fica na pasta FluxLocal até você desconectar o NAS. As solicitações são assinadas, mas não criptografadas. O servidor não envia nada ao autor.
+- Se você ativar o podcast para o telefone, o seu Mac oferece os arquivos adicionados na sua rede local. Qualquer pessoa nessa rede que tenha o endereço pode reproduzi-los e copiá-los, e a conexão não é criptografada. Isso termina quando você desativa a função, remove os arquivos, revoga o acesso ou fecha o app.
 - Um assistente de IA que você conectar pode ver sua lista de downloads. A política de privacidade do provedor dele vale para o que ele fizer com ela.
 
 ## 9. O que o app não faz
@@ -126,7 +129,7 @@ A extensão não funciona em janelas anônimas, a menos que você permita isso n
 ## 10. Como os seus dados são protegidos
 
 - O app envia o mínimo possível, e a maioria das conexões fica desativada até você usar o recurso. Ele verifica os certificados das conexões criptografadas e recusa um servidor SFTP cuja identidade tenha mudado.
-- Os plug-ins funcionam separadamente, sem acesso aos seus arquivos, ajustes ou logins. Celulares e outros programas precisam de uma chave e não podem apagar tarefas, ler os seus arquivos nem mudar ajustes.
+- Os plug-ins funcionam separadamente, sem acesso aos seus arquivos, ajustes ou logins. Celulares e outros programas precisam de uma chave e não podem apagar tarefas nem mudar ajustes. Dos seus arquivos, só podem ler os que você adicionou ao podcast para o telefone.
 - Nenhum software é totalmente seguro. Mantenha o macOS, o navegador e o app atualizados. O SECURITY.md do projeto explica como relatar um problema de segurança em particular.
 - Como o autor não tem dados sobre você, uma invasão contra ele não poderia expor os seus downloads. Se um site que você usou sofrer um vazamento, é esse site que deve informar você.
 

@@ -8,7 +8,7 @@ Turn these on under Downloads → Phone and command line. They can view, add, pa
 "/Applications/Download Manager.app/Contents/Resources/dm" add https://example.org/file.zip
 ```
 
-Run it with `help` to see `list`, `pause`, `resume` and `wait`. To connect Claude Code, or another assistant that supports MCP over stdio, use:
+Run it with `help` to see `list`, `pause`, `resume` and `wait`. `first ID` downloads one file now while the others wait, and `slow 60` turns on slow mode for 60 minutes (`slow off` ends it). To connect Claude Code, or another assistant that supports MCP over stdio, use:
 
 ```bash
 claude mcp add dm -- "/Applications/Download Manager.app/Contents/Resources/dm" mcp

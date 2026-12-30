@@ -51,8 +51,9 @@ struct Item: Codable, Identifiable {
  var finished:Date?
  var attempted:Date?
  var queueRetries:Int?
+ var tags:[String]?, cast:Bool?, feed:UUID?
  var kind:String {category ?? classify(name)}
- var status:String {file != nil ? (state.hasPrefix("已完成 · ") ? state:"已完成"):state.hasPrefix("下载中") && total>0 ? String(format:"%.2f%%",100*Double(done)/Double(total)):state}
+ var status:String {file != nil ? (state.hasPrefix("已完成 · ") ? state:"已完成"):state=="等待中" && (scheduled ?? .distantPast)>Date() ? "定于 "+Moment.text(scheduled!):state.hasPrefix("下载中") && total>0 ? String(format:"%.2f%%",100*Double(done)/Double(total)):state}
  // 分段视频完成前只有估算值
  var sizeText:String {total>0 ? (stream==true && file==nil ? "约 ":"")+bytes(total):"未知"}
  var eta:Int64 {speed>0 && total>done ? (total-done)/speed : -1}
@@ -241,7 +242,7 @@ struct Preferences:Codable{
  var btUpload:Int?
  var textScale:Double?
  var engineAuto:Bool?, saver:Bool?, vpnOnly:Bool?, nearby:Bool?
- var nets:Bool?, perSite:Int?, beside:[String]?, spotlight:Bool?, hook:String?
+ var nets:Bool?, perSite:Int?, beside:[String]?, spotlight:Bool?, hook:String?, cast:Bool?, castFeeds:Bool?
  var menuProgress:Bool?, whereFrom:Bool?, finderTags:Bool?, watch:String?
  var appearance:String?
  var keepAwake:Bool?, notify:Bool?, cli:Bool?, phone:Bool?
@@ -671,6 +672,7 @@ class Worker: @unchecked Sendable {
     if u != nil || !recorded(d).isEmpty{if Gate.strict{throw Failure(tunnelLimit)};var y=item;if !plain{y.referer=item.url.absoluteString};return try record(y,u,report)}
    }
    if item.tracks==nil,let u=Self.live(item.url,item.referer,item.quality){if Gate.strict{throw Failure(tunnelLimit)};return try record(item,u,report)}
+   if let f=try rescue(item,report){return f}
    let tmp=path("assembled")
    let p=Process()
    let bin=Bundle.main.executableURL!.deletingLastPathComponent()
@@ -688,7 +690,7 @@ class Worker: @unchecked Sendable {
     source=["--flux-tracks",job.path]
    }
    defer{for x in ["tracks.json","tracks.json.info"]{try? fm.removeItem(at:path(x))}}
-   p.arguments=["-P",bin.appendingPathComponent("../Resources/engine.py").standardizedFileURL.path,"--ignore-config","--no-plugin-dirs","--no-cache-dir","--no-playlist","--progress","--newline","--progress-delta","0.3","--progress-template","download:FLUX %(progress.downloaded_bytes)s %(progress.total_bytes)s %(progress.total_bytes_estimate)s %(progress.fragment_index)s %(progress.fragment_count)s","--no-warnings","--abort-on-unavailable-fragments","--concurrent-fragments",String(prefs.fragments),"--ffmpeg-location",bin.appendingPathComponent("ffmpeg").path,"--merge-output-format","mp4","--remux-video","mp4","-o","media.%(ext)s"]+(item.tracks==nil ? selection+(item.options?.args(item.quality) ?? []):[])+(item.referer.map{["--add-headers","Referer:"+$0]} ?? [])+["--retry-sleep","fragment:exp=1:8"]+source
+   p.arguments=["-P",bin.appendingPathComponent("../Resources/engine.py").standardizedFileURL.path,"--ignore-config","--no-plugin-dirs","--no-cache-dir","--no-playlist","--progress","--newline","--progress-delta","0.3","--progress-template","download:FLUX %(progress.downloaded_bytes)s %(progress.total_bytes)s %(progress.total_bytes_estimate)s %(progress.fragment_index)s %(progress.fragment_count)s","--no-warnings","--abort-on-unavailable-fragments","--concurrent-fragments",String(Holds.slow ? 1:prefs.fragments),"--ffmpeg-location",bin.appendingPathComponent("ffmpeg").path,"--merge-output-format","mp4","--remux-video","mp4","-o","media.%(ext)s"]+(item.tracks==nil ? selection+(item.options?.args(item.quality) ?? []):[])+(item.referer.map{["--add-headers","Referer:"+$0]} ?? [])+(Holds.slow ? ["--limit-rate","1M"]:[])+["--retry-sleep","fragment:exp=1:8"]+source
    let meter=EngineProgress(),pipe=Pipe()
    pipe.fileHandleForReading.readabilityHandler={h in let b=h.availableData;if b.isEmpty{h.readabilityHandler=nil}else{meter.feed(b)}}
    defer{pipe.fileHandleForReading.readabilityHandler=nil}
@@ -1111,8 +1113,8 @@ class Model:ObservableObject{
   link=x.url.absoluteString;media=x.stream==true;editing=nil
   filename=x.name;kind=group(x.name,x.url);folder=defaultDir(kind);note="";video=freshVideo;arrangeDraft()
   page="下载文件信息";probed="";rememberDir=false
-  staged="";ready=nil
-  if !media,preview==nil,(x.sessionSource==true || (prefs.prefetchBrowser ?? true)),active.count<limit,!items.contains(where:{$0.id != x.id && $0.url==x.url}){
+  staged="";ready=nil;newTag=""
+  if !media,preview==nil,(x.sessionSource==true || (prefs.prefetchBrowser ?? true)),active.count<most,!items.contains(where:{$0.id != x.id && $0.url==x.url}){
    beginPreview(x)
   }else if !media && x.sessionSource != true && (x.expected ?? 0)<=0{probeSize(x.url)}
   showMain()
@@ -1124,6 +1126,8 @@ class Model:ObservableObject{
  var placed:URL?
  @Published var video=VideoOptions()
  var batchFrom:String?, linkFrom:String?
+ @Published var newTag=""
+ @Published var tagOnly=""
  @Published var folder=downloads
  @Published var note=""
  @Published var kind="常规"
@@ -1294,6 +1298,7 @@ class Model:ObservableObject{
  var chosen:[Item] {items.filter{selected.contains($0.id)}}
  var current:Item? {chosen.first}
  var visible:[Item]{items.filter{x in
+  (tagOnly.isEmpty || (tagOnly=="\0" ? x.tags != nil:x.tags?.contains(tagOnly)==true)) &&
   (!queueOnly || x.inQueue) && (!projectOnly || x.projectName != nil) && (category.isEmpty || category==(queueOnly ? x.queue:(projectOnly ? x.projectName:x.kind))) && (query.isEmpty || x.name.localizedCaseInsensitiveContains(query)) &&
   (filter==0 || (filter==1 && x.file==nil) || (filter==2 && x.file != nil))
  }.sorted{a,b in
@@ -1329,7 +1334,7 @@ class Model:ObservableObject{
    }else{queueTick();return}
   }
   if Gate.shared.reason != nil{queueTick();return}
-  for x in items.reversed() where active.count + (incoming != nil && preview != nil ? 1:0)<limit && x.state=="等待中" && (x.scheduled ?? .distantPast)<=Date() && room(x){start(x)}
+  for x in items.reversed() where active.count + (incoming != nil && preview != nil ? 1:0)<most && x.state=="等待中" && (x.scheduled ?? .distantPast)<=Date() && room(x){start(x)}
   queueTick()
  }
  func enqueue(_ x:Item){
@@ -1375,8 +1380,8 @@ if entry.folder==nil{entry.folder=home(entry.kind,entry.url)};entry.added=Date()
    if let v=store.object(forKey:key) as? Int {self[keyPath:kp]=v}
   }
   try? fm.createDirectory(at:root,withIntermediateDirectories:true)
-  if let data=try? Data(contentsOf:db),let list=try? JSONDecoder().decode([Item].self,from:data){
-   items=list.filter{$0.state != "等待中 · 确认"}.map{var x=$0;if x.state==waitNote || x.state.hasPrefix(liveNote){x.state="等待中"};if x.file==nil && x.state != "等待中" && !x.state.hasPrefix("登录已失效"){x.state="已暂停"};x.speed=0;return x}
+  if let list=loadList(){
+   items=list.filter{$0.state != "等待中 · 确认"}.map{var x=$0;if x.state==waitNote || x.state.hasPrefix(liveNote) || Holds.mine(x.state){x.state="等待中"};if x.file==nil && x.state != "等待中" && !x.state.hasPrefix("登录已失效"){x.state="已暂停"};x.speed=0;return x}
   }
  }
  func receive(){
@@ -1438,7 +1443,8 @@ if entry.folder==nil{entry.folder=home(entry.kind,entry.url)};entry.added=Date()
   }
   if let r=Gate.shared.reason{items[i].state=r;items[i].queued=true;save();return}
   if Lives.shared.hold(items[i]){items[i].state=liveNote;items[i].queued=true;save();return}
-  if active.count>=limit || !room(item) {items[i].state="等待中";items[i].queued=true;save();return}
+  if let r=Holds.shared.reason(items[i]){items[i].state=r;items[i].queued=true;save();return}
+  if active.count>=most || !room(item) {items[i].state="等待中";items[i].queued=true;save();return}
   items[i].scheduled=nil
   let w=Worker();w.basic=authorization[id]
   // 没有为本任务单独输入授权时，按「站点登录」匹配；HTTP 授权仅用于 HTTPS，FTP 登录经标准输入传给 curl
@@ -1483,8 +1489,8 @@ if entry.folder==nil{entry.folder=home(entry.kind,entry.url)};entry.added=Date()
      if !prefs.completed{close(id)}else if windows[id]==nil{progress(id)}
      scan(id,file);unpackFinished(id);Seeds.shared.start(id);announce(items[j],true);wrapUp(id,file)
     case .failure(let e):
-     items[j].state=e is CancellationError ? (quotaPaused.contains(id) ? quotaNote:Gate.shared.note(id) ?? "已暂停"):e.localizedDescription
-     let held = !(e is CancellationError) && Link.shared.hold(items[j],e.localizedDescription);if held{items[j].state=waitNote}
+     items[j].state=e is CancellationError ? (quotaPaused.contains(id) ? quotaNote:Holds.shared.note(id) ?? Gate.shared.note(id) ?? "已暂停"):e.localizedDescription
+     let held = !(e is CancellationError) && (Holds.shared.failed(&items[j]) || Link.shared.hold(items[j],e.localizedDescription));if held,!Holds.mine(items[j].state){items[j].state=waitNote}
      if !(e is CancellationError),!held{announce(items[j],false)}
      if !(e is CancellationError),!held,prefs.sound{playSound(prefs.failSound ?? "Basso")}
      if e is CancellationError && item.browser==true{
@@ -1542,7 +1548,7 @@ extension Model {
   if url==nil,Magnet(link)==nil,Links.read(link).url==link{link=""};page="添加 URL"
  }
  func info(_ item:Item?=nil){
-  linkFrom=nil;var named:String?
+  linkFrom=nil;newTag="";var named:String?
   if item==nil,incoming==nil{let r=Links.read(link);link=r.url;linkFrom=r.referer;named=r.name}
   if item==nil,openTorrent(link) || (incoming==nil && !media && openListing(link)){return}
   video=item?.options ?? freshVideo
@@ -1613,7 +1619,7 @@ extension Model {
    if let draft=incoming{
     items.removeAll{$0.id==draft.id};x.id=draft.id;x.browser=true;x.sessionSource=draft.sessionSource;x.expected=draft.expected;x.quality=draft.url==url ? draft.quality:nil;x.referer=draft.url==url ? draft.referer:nil;x.tracks=draft.url==url ? draft.tracks:nil;incoming=nil
    }
-   x.folder=folder;x.note=note;x.category=kind;if x.browser != true,x.referer==nil{x.referer=linkFrom}
+   x.folder=folder;x.note=note;x.category=kind;if !newTag.isEmpty,editing==nil{x.tags=[newTag]};if x.browser != true,x.referer==nil{x.referer=linkFrom}
    if media,x.tracks==nil,!video.empty{x.options=video}
    if x.browser != true,!media,!auth{x.mirrors=parseMirrors(mirrorText,url)}
    if later{
@@ -1650,8 +1656,9 @@ extension Model {
   page="";link="";editing=nil;media=false
  }
  func resume(_ list:[Item]){
+  if let r=Holds.shared.rush,!list.contains(where:{$0.id==r}){Holds.shared.calm()}
   for x in list where x.file==nil && active[x.id]==nil {
-   if let i=items.firstIndex(where:{$0.id==x.id}){items[i].queueRetries=nil}
+   if let i=items.firstIndex(where:{$0.id==x.id}){items[i].queueRetries=nil;items[i].scheduled=nil}
    start(x)
   }
   if list.count==1,let x=list.first{progress(x.id,auto:true)}
@@ -1787,6 +1794,7 @@ struct Dialog:View{
       GridRow{Text("状态");Text(trBrowser(x.status))}
       if x.file==nil && x.browser != true{GridRow{Text("登录");HStack{Toggle("使用授权",isOn:$m.auth);TextField("用户名",text:$m.login).frame(width:120);SecureField("密码",text:$m.password).frame(width:120)}.disabled(m.active[id] != nil)}}
      }
+     if m.editing==nil{TagField(m:m)}
      GridRow{Text("描述");TextField("",text:$m.note).accessibilityLabel(tr("描述"))}
     }
     SeenHint(m:m)
@@ -1818,6 +1826,14 @@ struct Dialog:View{
     }
    case "选项":Advanced(m:m)
    case "更新":UpdatePage(m:m)
+   case "快速操作":PalettePage(m:m)
+   case "快捷键":HotKeyPage(m:m)
+   case "标签":TagPage(m:m)
+   case "校验值":SumPage(m:m)
+   case "字幕工具":SubtitlePage(m:m)
+   case "剪辑":EditPage(m:m)
+   case "搜索字幕":TalkPage(m:m)
+   case "手机播客":CastPage(m:m)
    case "编辑歌曲信息":SongPage(m:m)
    case "NAS":NasPage(m:m)
    case "检查连接":CheckupPage(m:m)
@@ -1944,9 +1960,9 @@ struct Panel:View{
  var menubar:some View{
   HStack(spacing:15){
    Menu("任务"){Button("添加 URL…"){m.newURL()}.keyboardShortcut("n");Button("批量下载…"){batch()};Button("导入播放列表…"){m.importPlaylist()};Button("预约直播…"){m.bookLive()};Button("订阅…"){m.page="订阅"};Button("打开种子文件…"){m.chooseTorrent()};Button("从链接选择文件…"){_=m.openListing()};Button("下载图集…"){m.addGallery()};Button("制作种子…"){MakerDraft.shared.clear();m.page="制作种子"};Button("站点抓取器…"){m.openSpider()};Divider();actions}
-   Menu("文件"){Button("从文本导入链接…"){m.loadLinks()};Button("导出链接…"){m.exportLinks()};Button("重复文件…"){m.page="重复文件"};Button("压缩包密码…"){m.editPasswords()};Button("备份设置…"){m.saveBackup()};Button("恢复设置…"){m.loadBackup()};Button("把任务搬到另一台 Mac…"){m.exportTasks()};Button("打开搬来的任务…"){m.importTasks()};Button("和附近的设备互传…"){Nearby.shared.open()};Divider();actions}
-   Menu("下载"){limiterMenu;Divider();Button("新建队列…"){m.page="新建队列"};Button("全部停止"){m.pauseAll()};Button("开始队列"){startQueue()};Button("计划任务"){m.page="计划任务"};Button("网站规则…"){m.page="网站规则"};Button("分时段限速…"){m.page="分时段限速"};Button("自动命名…"){m.page="自动命名"};Divider();Button("手机和命令行…"){m.page="手机和命令行"};Button("用 NAS 下载…"){m.page="NAS"};Button("插件…"){m.page="插件"};Button("选项"){m.page="选项"}}
-   Menu("查看"){columnMenu;toolMenu;Button("恢复默认布局"){m.resetLayout()};Divider();Toggle("显示分类",isOn:$m.showTree);Button("放大文字"){m.enlarge(1)}.disabled(zoom>1.3);Button("缩小文字"){m.enlarge(-1)}.disabled(zoom==1);Toggle("悬浮小窗",isOn:Binding(get:{DropSpot.on},set:{DropSpot.show($0);m.objectWillChange.send()}));Button("下载统计…"){m.page="下载统计"};Button("刷新"){m.pump()};Divider();Button{_=chooseLanguage(first:false)}label:{Text(verbatim:"🌐 "+tr("选择语言")+"…")}}
+   Menu("文件"){Button("从文本导入链接…"){m.loadLinks()};Button("导出链接…"){m.exportLinks()};Button("重复文件…"){m.page="重复文件"};Button("压缩包密码…"){m.editPasswords()};Button("备份设置…"){m.saveBackup()};Button("恢复设置…"){m.loadBackup()};Button("恢复下载列表…"){m.restoreList()};Button("搜索字幕…"){Talk.shared.open(nil)};Button("把任务搬到另一台 Mac…"){m.exportTasks()};Button("打开搬来的任务…"){m.importTasks()};Button("和附近的设备互传…"){Nearby.shared.open()};Divider();actions}
+   Menu("下载"){limiterMenu;SlowMenu();Divider();Button("新建队列…"){m.page="新建队列"};Button("全部停止"){m.pauseAll()};Button("开始队列"){startQueue()};Button("计划任务"){m.page="计划任务"};Button("网站规则…"){m.page="网站规则"};Button("分时段限速…"){m.page="分时段限速"};Button("自动命名…"){m.page="自动命名"};Divider();Button("手机和命令行…"){m.page="手机和命令行"};Button("用 NAS 下载…"){m.page="NAS"};Button("手机播客…"){m.page="手机播客"};Button("插件…"){m.page="插件"};Button("选项"){m.page="选项"}}
+   Menu("查看"){columnMenu;toolMenu;Button("恢复默认布局"){m.resetLayout()};Divider();Button("快速操作…"){m.page="快速操作"};Button("快捷键…"){m.page="快捷键"};Button("标签…"){m.page="标签"};Divider();Toggle("显示分类",isOn:$m.showTree);Button("放大文字"){m.enlarge(1)}.disabled(zoom>1.3);Button("缩小文字"){m.enlarge(-1)}.disabled(zoom==1);Toggle("悬浮小窗",isOn:Binding(get:{DropSpot.on},set:{DropSpot.show($0);m.objectWillChange.send()}));Button("下载统计…"){m.page="下载统计"};Button("刷新"){m.pump()};Divider();Button{_=chooseLanguage(first:false)}label:{Text(verbatim:"🌐 "+tr("选择语言")+"…")}}
    Menu("帮助"){Button("关于 Download Manager"){m.page="关于 Download Manager"};Button("使用说明"){NSWorkspace.shared.open(homepage)};Button("连接浏览器…"){m.page="连接浏览器"};Button("更新…"){m.page="更新"};Button("无障碍使用说明"){NSWorkspace.shared.open(homepage.appendingPathComponent("blob/main/docs/accessibility"+(language.hasPrefix("zh") ? ".zh-CN":"")+".md"))};Divider();ForEach(["用户协议","隐私政策","第三方许可"],id:\.self){x in Button(x){showDocument(x)}}}
   }.menuStyle(.borderlessButton).menuIndicator(.hidden).fixedSize(horizontal:true,vertical:false).padding(.horizontal,8).frame(maxWidth:.infinity,alignment:.leading).overlay(alignment:.trailing){HStack(spacing:12){UpdateHint();LanguageButton()}.padding(.trailing,12)}.font(.system(size:12*zoom)).frame(height:23*zoom).background(LinearGradient(colors:[Color.paper,Color.bar],startPoint:.top,endPoint:.bottom))
  }
@@ -1974,10 +1990,10 @@ struct Panel:View{
  }
  func select(_ i:Int,_ k:String){
   if i==3 && !k.isEmpty{m.chooseQueue(k)}
-  m.filter=i>=3 ? 0:i;m.queueOnly=i==3;m.projectOnly=i==4;m.category=k;m.selected=[]
+  m.filter=i>=3 ? 0:i;m.queueOnly=i==3;m.projectOnly=i==4;m.tagOnly=i==5 ? (k.isEmpty ? "\0":k):"";m.category=i==5 ? "":k;m.selected=[]
  }
  func branch(_ i:Int,_ k:String,_ title:String,_ icon:String,_ color:Color)->some View{
-  let active=m.filter==(i>=3 ? 0:i) && m.projectOnly==(i==4) && m.queueOnly==(i==3) && m.category==k
+  let active=m.filter==(i>=3 ? 0:i) && m.projectOnly==(i==4) && m.queueOnly==(i==3) && (i==5 ? m.tagOnly==(k.isEmpty ? "\0":k):m.tagOnly.isEmpty && m.category==k)
   return HStack(spacing:4){
    if k.isEmpty && title != "主下载队列" {Button{if m.expanded.contains(i){m.expanded.remove(i)}else{m.expanded.insert(i)}}label:{Image(systemName:m.expanded.contains(i) ? "minus.square":"plus.square").font(.system(size:11*zoom))}.buttonStyle(.plain).accessibilityLabel(tr(m.expanded.contains(i) ? "收起":"展开")+", "+tr(title))}
    else{Text("└").foregroundStyle(.gray).padding(.leading,17).accessibilityHidden(true)}
@@ -1988,10 +2004,11 @@ struct Panel:View{
   VStack(spacing:0){
    HStack{Text("分类");Spacer();Button{m.editGroup()}label:{Image(systemName:"plus")}.buttonStyle(.plain).help("添加分类").accessibilityLabel(tr("添加分类"));Button{m.showTree=false}label:{Image(systemName:"xmark")}.buttonStyle(.plain).help(tr("隐藏分类")).accessibilityLabel(tr("隐藏分类"))}.padding(.horizontal,6).frame(height:25*zoom)
    ScrollView{VStack(spacing:0){
-    ForEach([0,1,2,4,3],id:\.self){i in
-     branch(i,"",["全部下载","未完成","已完成","队列","抓取项目"][i],["folder.fill","arrow.down.circle.fill","checkmark.circle.fill","tray.full.fill","network"][i],[Color.orange,.blue,.green,.orange,.blue][i])
+    ForEach([0,1,2,4,3]+(Tags.shared.list.isEmpty ? []:[5]),id:\.self){i in
+     branch(i,"",["全部下载","未完成","已完成","队列","抓取项目","标签"][i],["folder.fill","arrow.down.circle.fill","checkmark.circle.fill","tray.full.fill","network","tag.fill"][i],[Color.orange,.blue,.green,.orange,.blue,.purple][i])
      if m.expanded.contains(i){
-      if i==4 {
+      if i==5 {ForEach(Tags.shared.list,id:\.name){t in branch(5,t.name,t.name,"tag",Tags.tint(t.name)).contextMenu{Button("标签…"){m.page="标签"}}}}
+      else if i==4 {
        ForEach(Array(Set(m.items.compactMap(\.projectName))).sorted(),id:\.self){h in branch(4,h,h,"globe",.blue)}
        Button("新建抓取项目…"){m.openSpider()}.buttonStyle(.plain).foregroundStyle(.blue)
       }else if i==3 {
@@ -2025,7 +2042,7 @@ struct Panel:View{
   return HStack(spacing:0){
    ForEach(columns,id:\.self){i in
     HStack(spacing:4){
-     if i==0{Image(nsImage:NSWorkspace.shared.icon(for:UTType(filenameExtension:(x.name as NSString).pathExtension) ?? .data)).resizable().frame(width:16,height:16)}
+     if i==0{Image(nsImage:NSWorkspace.shared.icon(for:UTType(filenameExtension:(x.name as NSString).pathExtension) ?? .data)).resizable().frame(width:16,height:16);TagChips(tags:x.tags)}
      Text(values[i]).help(i==1 && x.inQueue ? tr(x.queue):values[i]).lineLimit(1).truncationMode(i==0 ? .middle:.tail)
     }.padding(.leading,5).frame(width:m.widths[i]*zoom,height:19*zoom,alignment:.leading)
    }
@@ -2040,6 +2057,7 @@ struct Panel:View{
    }.contextMenu{
     Button("继续下载"){m.resume([x])}.disabled(x.file != nil || m.active[x.id] != nil)
     Button("停止"){m.pause([x])}.disabled(x.file != nil)
+    m.holdMenu(x)
     if x.file==nil,x.stream != true,x.torrent != true,x.zip==nil,x.gallery != true{Button("更换下载地址…"){m.info(x)}.disabled(m.active[x.id] != nil)}
     if m.active[x.id] != nil,x.state.contains("正在录制直播"){Button("停止录制并保存"){m.active[x.id]?.finishRecording()}}
     if x.file==nil,["http","https","ftp"].contains(x.url.scheme?.lowercased() ?? ""),x.torrent != true{Button("检查连接…"){Checkup.shared.look(x)};if Nas.shared.place != nil,x.url.scheme?.lowercased() != "ftp",x.sessionSource != true{Button("交给 NAS 下载"){m.toNas(x)}}}
@@ -2057,7 +2075,7 @@ struct Panel:View{
       Button("在队列中下移"){m.moveInQueue(x,false)}
      }
     }
-    m.fileMenu(x)
+    m.fileMenu(x);m.tagMenu(x)
     Button("复制链接"){NSPasteboard.general.clearContents();NSPasteboard.general.setString(x.url.absoluteString,forType:.string)}
     Button("删除"){m.remove([x])}.disabled(m.active[x.id] != nil)
     Button("属性"){m.info(x)}
@@ -2087,7 +2105,7 @@ struct Panel:View{
    Divider()
    HStack{
     Text("共 \(m.visible.count) 个文件");Divider();Text("已选择 \(m.selected.count) 个")
-    Spacer();GateHint()
+    Spacer();HoldHint();GateHint()
     TextField("搜索文件名",text:$m.query).frame(width:160*zoom).focused($searching).accessibilityLabel(tr("搜索文件名"))
     Divider();Text(tr(bytes(m.items.reduce(0){$0+$1.speed})+"/秒")).frame(minWidth:90)
    }.padding(.horizontal,8).frame(height:28*zoom)
@@ -2115,7 +2133,7 @@ struct Panel:View{
   .onChange(of:m.rate){_,v in store.set(v,forKey:"rate")}
   .background{
    HStack{
-    Button(""){m.newURL()}.keyboardShortcut("n")
+    Button(""){m.newURL()}.keyboardShortcut("n");Button(""){m.page="快速操作"}.keyboardShortcut("k")
     Button(""){searching=true}.keyboardShortcut("f")
     Button(""){m.enlarge(1)}.keyboardShortcut("+");Button(""){m.enlarge(1)}.keyboardShortcut("=");Button(""){m.enlarge(-1)}.keyboardShortcut("-")
     Button(""){m.remove(m.chosen)}.keyboardShortcut(.delete,modifiers:[])
@@ -2160,8 +2178,8 @@ final class AppDelegate:NSObject,NSApplicationDelegate{
  }
  func begin(){
   registerBridge();installExtension();model.clearBusy()
-  Seeds.shared.clean();Notices.shared.setup();Control.shared.apply();Link.shared.start();EngineStore.tidy();FileTools.more={Gate.extra};if model.prefs.nearby==true{Nearby.shared.start()};Keys.shared.start();FileTools.python=python;FileTools.unlocker=URL(fileURLWithPath:helper("unlock"));if DropSpot.on{DropSpot.show(true)}
-  let t=Timer(timeInterval:0.6,repeats:true){_ in model.receive();model.showIncoming();model.dailyTick();Trackers.refresh();offerExtension();model.watchClipboard();Gate.shared.tick();Weeks.shared.tick();Lives.shared.tick();Spot.shared.tick();Nas.shared.tick();Speeds.shared.tick();Upgrade.shared.tick();model.pump();let part=DockProgress.fraction(model.items.filter{model.active[$0.id] != nil});DockProgress.shared.update(part);Bar.shared.update(part)}
+  Seeds.shared.clean();Notices.shared.setup();Control.shared.apply();Link.shared.start();EngineStore.tidy();FileTools.more={Gate.extra};if model.prefs.nearby==true{Nearby.shared.start()};Keys.shared.start();HotKeys.shared.start();Holds.shared.start();Cast.shared.apply();FileTools.python=python;FileTools.unlocker=URL(fileURLWithPath:helper("unlock"));if DropSpot.on{DropSpot.show(true)}
+  let t=Timer(timeInterval:0.6,repeats:true){_ in model.receive();model.showIncoming();model.dailyTick();Trackers.refresh();offerExtension();model.watchClipboard();Gate.shared.tick();Weeks.shared.tick();Lives.shared.tick();Spot.shared.tick();Nas.shared.tick();Holds.shared.tick();Speeds.shared.tick();Upgrade.shared.tick();model.pump();let part=DockProgress.fraction(model.items.filter{model.active[$0.id] != nil});DockProgress.shared.update(part);Bar.shared.update(part)}
   RunLoop.main.add(t,forMode:.common);timer=t
   let s=NSStatusBar.system.statusItem(withLength:NSStatusItem.squareLength)
   s.button?.identifier=NSUserInterfaceItemIdentifier(revision)

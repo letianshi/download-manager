@@ -68,6 +68,14 @@ extension Worker{
   }
   return page.text.contains("#EXTINF") && !page.text.contains("#EXT-X-ENDLIST") && !page.text.contains("#EXT-X-PLAYLIST-TYPE:VOD") && !page.text.contains("SAMPLE-AES") && !page.text.contains("KEYFORMAT=\"com.") ? record:nil
  }
+ static let lull=isolated ? ProcessInfo.processInfo.environment["FLUX_TEST_LULL"].flatMap(Double.init) ?? 300:300
+ // 直播地址⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠已经打不开，而手里有录好的部分：等一会儿再确认，然后保存
+ func rescue(_ item:Item,_ report:@escaping(Int64,Int64,Int)->Void)throws->URL?{
+  guard item.tracks==nil,let last=recorded(item.dir).last,StreamSize.fetch(item.url,item.referer)==nil else{return nil}
+  let at=(try? fm.attributesOfItem(atPath:last.path)[.modificationDate] as? Date) ?? .distantPast
+  guard Date().timeIntervalSince(at)>Self.lull else{throw Failure("传输中断，已保留分段，请重试")}
+  return try record(item,nil,report)
+ }
  func finishRecording(){
   lock.lock();wrapping=true;let p=processes.last;lock.unlock()
   if let p,p.isRunning{p.interrupt()}
@@ -92,10 +100,16 @@ extension Worker{
    var job:[String:Any]=["url":url.absoluteString,"dir":d.path,"ffmpeg":ffmpegTool.path];job["referer"]=item.referer;job["height"]=item.quality ?? item.options?.cap
    try? feed.fileHandleForWriting.write(contentsOf:JSONSerialization.data(withJSONObject:job)+Data("\n".utf8));try? feed.fileHandleForWriting.close()
   }
-  while p.isRunning{report(dash ? (parts()+["rec.video","rec.audio"].map(d.appendingPathComponent)).map(size).reduce(0,+):base+size(out),0,2);Thread.sleep(forTimeInterval:0.4)}
+  // 断流：文⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠件几分钟都不再变大，就把已经录到的保存下来
+  var seen:Int64 = -1,still=Date(),quiet=false
+  while p.isRunning{
+   let n=dash ? (parts()+["rec.video","rec.audio"].map(d.appendingPathComponent)).map(size).reduce(0,+):base+size(out);report(n,0,2)
+   if n != seen{seen=n;still=Date()}else if !quiet,Date().timeIntervalSince(still)>Self.lull{quiet=true;p.interrupt()}
+   Thread.sleep(forTimeInterval:0.4)
+  }
   try check()
-  lock.lock();let ended=wrapping || p.terminationStatus==0;lock.unlock()
-  guard ended else{throw Failure("传输中断，已保留分段，请重试")}
+  lock.lock();let ended=wrapping || quiet || p.terminationStatus==0;lock.unlock()
+  guard ended,!quiet || !recorded(d).isEmpty else{throw Failure("传输中断，已保留分段，请重试")}
   return try assemble(item,dash,report)
  }
  private func assemble(_ item:Item,_ dash:Bool,_ report:@escaping(Int64,Int64,Int)->Void)throws->URL{

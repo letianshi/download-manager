@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Petsa ng bisa: 2027-01-02
+Petsa ng bisa: 2027-01-03
 
 ## Sa madaling salita
 
@@ -93,6 +93,7 @@ Ganoon din ang mga tuntunin kapag nakikipagpalitan ka ng file sa mga kalapit na 
 - Kung bubuksan mo ang access mula sa telepono, command line, mga programang aria2, o AI assistant, makikita ng sinumang may key ang mga download mo at makapagdaragdag siya ng bago. Itago ang mga key at pairing code, at bawiin ang mga ito kapag hindi na kailangan.
 - Puwedeng magkamali ng intindi sa iyo ang AI assistant. Tingnan kung ano ang idinagdag nito bago ka umasa rito.
 - Kung ii-install mo ang server sa NAS o ibang computer, ikaw ang may pananagutan sa ligtas na pagpapatakbo nito. Gamitin lang ito sa network na pinagkakatiwalaan mo at huwag buksan ang port nito sa internet.
+- Para sa sarili mong mga device ang podcast para sa telepono. Kayang i-play at kopyahin ng sinumang may address ang mga file na idinagdag mo, kaya ibigay lang ito kung may karapatan kang ibahagi ang mga file na iyon.
 - Kung itatakda mo, puwedeng magpatakbo ang app ng shortcut o patayin ang Mac kapag tapos na ang mga download. I-save muna ang iba mong gawain.
 
 ## 9. Resulta ng pagpoproseso

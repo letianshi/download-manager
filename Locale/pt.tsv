@@ -866,3 +866,89 @@ AV1（文件最小）	AV1 (arquivos menores)
 磁盘空间不足	Espaço em disco insuficiente
 无法下载这个网址	Não é possível baixar este endereço
 服务器缺少 FFmpeg 或 yt-dlp	Falta o FFmpeg ou o yt-dlp no servidor
+磁盘空间不够，还差 {}	Espaço em disco insuficiente, faltam {}
+没有找到硬盘“{}”，插上后自动继续	O disco “{}” não está conectado. O download continua quando ele voltar.
+先让急着用的文件下载	Aguardando o arquivo de que você precisa primeiro
+有 {} 条下载记录损坏，其余已保留	{} registros de download danificados foram ignorados. Os demais estão bem.
+下载列表损坏或丢失，已用 {} 的备份恢复	A lista de downloads estava danificada ou ausente. Ela foi restaurada do backup de {}.
+下载列表损坏，没有可用的备份。原文件已另存。	A lista de downloads está danificada e não há backup. O arquivo original foi guardado à parte.
+还没有备份	Ainda não há backups
+恢复下载列表…	Restaurar lista de downloads…
+补回备份里有、现在没有的记录。现有的记录不变。	Adiciona de volta os registros que estão no backup e faltam agora. Os registros atuais não mudam.
+恢复	Restaurar
+删除全部备份	Excluir todos os backups
+定时下载…	Agendar…
+到时间自动开始。应用需保持打开，Mac 不能睡眠。	Começa sozinho neste horário. Mantenha o app aberto e o Mac ativo.
+马上下载，其他的先停	Baixar agora e pausar os outros
+慢速模式	Modo lento
+恢复全速	Voltar à velocidade máxima
+30 分钟	30 minutos
+1 小时	1 hora
+直到手动恢复	Até eu desativar
+下载复制的链接	Baixar o link copiado
+复制的链接只存声音	Salvar só o som do link copiado
+打开快速操作	Abrir ações rápidas
+快速操作…	Ações rápidas…
+快速操作	Ações rápidas
+剪贴板里没有链接	Nenhum link na área de transferência
+已添加	Adicionado
+在任何应用里都能用。先复制链接，再按快捷键。	Funcionam em qualquer app. Copie um link e pressione o atalho.
+请按快捷键…	Pressione um atalho…
+点这里设置	Clique para definir
+清除	Limpar
+已被别的应用占用	Usado por outro app
+快捷键…	Atalhos…
+快捷键	Atalhos
+标签…	Etiquetas…
+标签	Etiquetas
+新建标签…	Nova etiqueta…
+给下载加上自己的标签。标签可以有自己的保存位置，加上后未开始的任务会存到那里。	Marque os downloads com suas próprias etiquetas. Uma etiqueta pode ter uma pasta própria, onde são salvos os downloads ainda não iniciados.
+标签名称	Nome da etiqueta
+输入任务名或功能名	Digite o nome de um download ou ação
+↑↓ 选择，回车执行	↑↓ para escolher, Return para executar
+计算校验值…	Somas de verificação…
+校验值	Somas de verificação
+无法写入，请检查文件夹权限	Não é possível gravar aqui. Verifique as permissões da pasta.
+HDR 视频不能这样处理，颜色会变	Vídeos HDR não podem ser processados assim porque as cores mudariam
+没有找到可以去掉的停顿	Nenhuma pausa para remover foi encontrada
+没有聊天记录。直播结束后网站可能要过一会儿才提供。	Nenhum chat encontrado. O site pode demorar a disponibilizá-lo depois que a live termina.
+字幕工具…	Ferramentas de legenda…
+字幕工具	Ferramentas de legenda
+推后几秒	Atraso em segundos
+负数表示提前，例如 -1.5	Use um número negativo para mostrar antes, por exemplo -1.5
+格式	Formato
+印进画面后不能关掉，任何播放器都能看到。要重新编码视频，时间较长。原文件都会保留。	Legendas gravadas na imagem aparecem em qualquer player e não podem ser desativadas. O vídeo é codificado de novo, o que demora um pouco. Os originais são mantidos.
+印进画面	Gravar no vídeo
+保存字幕	Salvar legendas
+剪辑…	Editar…
+剪辑	Editar
+旋转	Girar
+裁剪画面	Cortar
+左右翻转	Virar da esquerda para a direita
+去掉没人说话的停顿	Remover pausas em silêncio
+减少背景噪音	Reduzir o ruído de fundo
+裁剪时保留画面中间。另存为新文件，原文件会保留。	O corte mantém o centro da imagem. O resultado é um novo arquivo e o original é mantido.
+开始	Iniciar
+搜索字幕…	Pesquisar legendas…
+搜索字幕	Pesquisar legendas
+输入视频里说过的话	Digite algo dito no vídeo
+这种格式不能在这里播放，已用别的应用打开	Este formato não pode ser reproduzido aqui, então foi aberto em outro app
+还没有带字幕的视频。请先下载或自动生成字幕。	Ainda não há vídeos com legendas. Baixe ou gere legendas primeiro.
+点一句，从那里开始播放	Clique em uma linha para reproduzir a partir dela
+手机播客…	Podcast para o telefone…
+手机播客	Podcast para o telefone
+放进手机播客	Adicionar ao podcast para o telefone
+播客订阅地址	Endereço do feed do podcast
+还没有放进来的文件	Nenhum arquivo adicionado ainda
+让手机收听选中的音频和视频	Reproduzir no telefone o áudio e os vídeos que você escolher
+手机和 Mac 连同一个 Wi-Fi，扫码就能播放，也可以把订阅地址加进播客应用。内容没有加密传送，请只在信任的网络使用。	Com o telefone e o Mac no mesmo Wi-Fi, escaneie o código para reproduzir ou adicione o endereço do feed a um app de podcasts. Os arquivos são enviados sem criptografia, então use isto só em redes confiáveis.
+要用在手机上直接读取地址的播客应用。靠自家服务器读取的应用连不到你的 Mac。	Use um app de podcasts que leia o feed no próprio telefone. Os que buscam feeds por servidores próprios não alcançam o seu Mac.
+订阅里下载好的自动放进来	Adicionar automaticamente os downloads concluídos das assinaturas
+移除	Remover
+在下载列表里右键点音频或视频，选“放进手机播客”。	Na lista de downloads, clique com o botão direito em um arquivo de áudio ou vídeo e escolha “Adicionar ao podcast para o telefone”.
+直播聊天记录（YouTube、Twitch）	Chat ao vivo (YouTube, Twitch)
+只保留最近	Manter só os mais recentes
+全部	Todos
+超出的已下载内容会移到废纸篓。	Os downloads concluídos mais antigos vão para o Lixo.
+支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV、SFTP、FTP 文件夹，网页形式的文件目录（Index of）和网上的 ZIP 文件。	Funciona com links públicos do GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive e pixeldrain, com pastas WebDAV, SFTP e FTP, com listas de pastas na web (“Index of”) e com arquivos ZIP na web.
+定于 {}	Agendado para {}

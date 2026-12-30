@@ -866,3 +866,89 @@ AV1（文件最小）	AV1 (file terkecil)
 磁盘空间不足	Ruang disk tidak cukup
 无法下载这个网址	Alamat ini tidak dapat diunduh
 服务器缺少 FFmpeg 或 yt-dlp	FFmpeg atau yt-dlp tidak ada di server
+磁盘空间不够，还差 {}	Ruang disk tidak cukup, kurang {}
+没有找到硬盘“{}”，插上后自动继续	Drive “{}” tidak terhubung. Unduhan berlanjut saat drive kembali.
+先让急着用的文件下载	Menunggu file yang Anda perlukan lebih dulu
+有 {} 条下载记录损坏，其余已保留	{} catatan unduhan yang rusak dilewati. Sisanya baik-baik saja.
+下载列表损坏或丢失，已用 {} 的备份恢复	Daftar unduhan rusak atau hilang. Daftar dipulihkan dari cadangan {}.
+下载列表损坏，没有可用的备份。原文件已另存。	Daftar unduhan rusak dan tidak ada cadangan. File aslinya disimpan terpisah.
+还没有备份	Belum ada cadangan
+恢复下载列表…	Pulihkan daftar unduhan…
+补回备份里有、现在没有的记录。现有的记录不变。	Menambahkan kembali catatan yang ada di cadangan tetapi kini hilang. Catatan saat ini tidak berubah.
+恢复	Pulihkan
+删除全部备份	Hapus semua cadangan
+定时下载…	Jadwalkan…
+到时间自动开始。应用需保持打开，Mac 不能睡眠。	Mulai sendiri pada waktu ini. Biarkan aplikasi terbuka dan Mac tetap aktif.
+马上下载，其他的先停	Unduh sekarang, jeda yang lain
+慢速模式	Mode lambat
+恢复全速	Kembali ke kecepatan penuh
+30 分钟	30 menit
+1 小时	1 jam
+直到手动恢复	Sampai saya matikan
+下载复制的链接	Unduh tautan yang disalin
+复制的链接只存声音	Simpan hanya suara dari tautan yang disalin
+打开快速操作	Buka tindakan cepat
+快速操作…	Tindakan cepat…
+快速操作	Tindakan cepat
+剪贴板里没有链接	Tidak ada tautan di papan klip
+已添加	Ditambahkan
+在任何应用里都能用。先复制链接，再按快捷键。	Berfungsi di aplikasi apa pun. Salin tautan, lalu tekan pintasan.
+请按快捷键…	Tekan pintasan…
+点这里设置	Klik untuk mengatur
+清除	Bersihkan
+已被别的应用占用	Dipakai aplikasi lain
+快捷键…	Pintasan…
+快捷键	Pintasan
+标签…	Tag…
+标签	Tag
+新建标签…	Tag baru…
+给下载加上自己的标签。标签可以有自己的保存位置，加上后未开始的任务会存到那里。	Tandai unduhan dengan tag Anda sendiri. Tag dapat memiliki folder sendiri, tempat menyimpan unduhan yang belum dimulai.
+标签名称	Nama tag
+输入任务名或功能名	Ketik nama unduhan atau tindakan
+↑↓ 选择，回车执行	↑↓ untuk memilih, Return untuk menjalankan
+计算校验值…	Checksum…
+校验值	Checksum
+无法写入，请检查文件夹权限	Tidak dapat menulis di sini. Periksa izin folder.
+HDR 视频不能这样处理，颜色会变	Video HDR tidak dapat diproses seperti ini karena warnanya akan berubah
+没有找到可以去掉的停顿	Tidak ada jeda untuk dihapus
+没有聊天记录。直播结束后网站可能要过一会儿才提供。	Obrolan tidak ditemukan. Situs mungkin perlu waktu untuk menyediakannya setelah siaran berakhir.
+字幕工具…	Alat subtitle…
+字幕工具	Alat subtitle
+推后几秒	Tunda dalam detik
+负数表示提前，例如 -1.5	Gunakan angka negatif agar tampil lebih awal, misalnya -1.5
+格式	Format
+印进画面后不能关掉，任何播放器都能看到。要重新编码视频，时间较长。原文件都会保留。	Subtitle yang dicetak ke gambar tampil di semua pemutar dan tidak bisa dimatikan. Video dikodekan ulang sehingga perlu waktu. File asli tetap disimpan.
+印进画面	Cetak ke video
+保存字幕	Simpan subtitle
+剪辑…	Edit…
+剪辑	Edit
+旋转	Putar
+裁剪画面	Potong
+左右翻转	Balik kiri ke kanan
+去掉没人说话的停顿	Hapus jeda hening
+减少背景噪音	Kurangi suara latar
+裁剪时保留画面中间。另存为新文件，原文件会保留。	Pemotongan mempertahankan bagian tengah gambar. Hasilnya file baru dan aslinya tetap disimpan.
+开始	Mulai
+搜索字幕…	Cari di subtitle…
+搜索字幕	Cari di subtitle
+输入视频里说过的话	Ketik sesuatu yang diucapkan di video
+这种格式不能在这里播放，已用别的应用打开	Format ini tidak bisa diputar di sini, jadi dibuka di aplikasi lain
+还没有带字幕的视频。请先下载或自动生成字幕。	Belum ada video dengan subtitle. Unduh atau buat subtitle dulu.
+点一句，从那里开始播放	Klik satu baris untuk memutar dari sana
+手机播客…	Podcast untuk ponsel…
+手机播客	Podcast untuk ponsel
+放进手机播客	Tambahkan ke podcast untuk ponsel
+播客订阅地址	Alamat feed podcast
+还没有放进来的文件	Belum ada file yang ditambahkan
+让手机收听选中的音频和视频	Putar audio dan video pilihan Anda di ponsel
+手机和 Mac 连同一个 Wi-Fi，扫码就能播放，也可以把订阅地址加进播客应用。内容没有加密传送，请只在信任的网络使用。	Saat ponsel dan Mac berada di Wi-Fi yang sama, pindai kode untuk memutar, atau tambahkan alamat feed ke aplikasi podcast. File dikirim tanpa enkripsi, jadi gunakan hanya di jaringan yang Anda percayai.
+要用在手机上直接读取地址的播客应用。靠自家服务器读取的应用连不到你的 Mac。	Gunakan aplikasi podcast yang membaca feed langsung di ponsel. Aplikasi yang mengambil feed lewat server sendiri tidak dapat menjangkau Mac Anda.
+订阅里下载好的自动放进来	Tambahkan unduhan langganan yang selesai secara otomatis
+移除	Keluarkan
+在下载列表里右键点音频或视频，选“放进手机播客”。	Di daftar unduhan, klik kanan file audio atau video lalu pilih “Tambahkan ke podcast untuk ponsel”.
+直播聊天记录（YouTube、Twitch）	Obrolan langsung (YouTube, Twitch)
+只保留最近	Simpan hanya yang terbaru
+全部	Semua
+超出的已下载内容会移到废纸篓。	Unduhan lama yang selesai masuk ke Sampah.
+支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV、SFTP、FTP 文件夹，网页形式的文件目录（Index of）和网上的 ZIP 文件。	Berfungsi dengan tautan publik dari GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, dan pixeldrain, dengan folder WebDAV, SFTP, dan FTP, dengan daftar folder web (“Index of”), dan dengan file ZIP di web.
+定于 {}	Dijadwalkan untuk {}

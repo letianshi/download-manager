@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Hatályos: 2027-01-02
+Hatályos: 2027-01-03
 
 ## Röviden
 
@@ -38,7 +38,9 @@ Ez a tájékoztató a Download Manager appra („az app”) és annak böngész�
 - A feliratokat a macOS fordítja le az Ön Macjén, az app semmit sem tölt fel. A macOS nyelveket tölthet le az Apple szervereiről.
 - Ha engedi, hogy a Spotlight megtalálja a letöltéseit, az alkalmazás átadja a macOS-nek a nevüket, helyüket, webhelyüket és jegyzeteiket az ezen a Macen végzett kereséshez. Kikapcsoláskor az alkalmazás eltávolítja őket.
 - A beállítások biztonsági másolatai, amelyek csak oda kerülnek, ahová Ön választja. Tartalmazzák a feliratkozásokat, a webhelyszabályokat és a mappákat, ezért kezelje őket bizalmasan.
+- Az alkalmazás a FluxLocal mappában megőrzi a letöltési lista néhány friss másolatát, hogy meg tudja javítani a sérült listát. Ezekben még szerepelhetnek a listából törölt letöltések. Az összes másolatot a Fájl → Letöltési lista visszaállítása… menüpontban törölheti.
 - A mentett hozzászólások és leírások mások szövegeit tartalmazzák, gyakran a nevükkel együtt. Tartsa tiszteletben a magánszférájukat, ha továbbadja ezeket a fájlokat.
+- A mentett élő csevegés a közvetítés webhelyéről származik, és a nézők üzeneteit tartalmazza a nevükkel együtt. Ha továbbadja, tartsa tiszteletben a magánszférájukat.
 - A letöltések másik Macre költöztetéséhez készült fájl tartalmazza a hivatkozásokat és az eddig letöltött részeket. Csak megbízható embereknek adja oda.
 - Az app csak akkor olvassa a vágólapot, ha bekapcsolja ezt: „Letöltési linkek figyelése a vágólapon”.
 - Ha olyan parancsot választ, amely minden letöltés után lefut, az megkapja a kész fájlt.
@@ -113,6 +115,7 @@ A böngészőbővítmény privát ablakban nem működik, hacsak nem engedi a b�
 - Amíg a közeli eszközök ablaka nyitva van, vagy ha bezárás után is engedélyezi a fogadást, a Mac közli a nevét és a címét a helyi hálózattal. A hálózaton lévők ezt láthatják. A fájlok közvetlenül az eszközök között mozognak, nem internetes szerveren keresztül.
 - Két app között az átvitel titkosított, hacsak a másik eszközön ki nem kapcsolták. A böngészőknek szánt oldal nem titkosított, ezért csak megbízható hálózaton használja.
 - Ha NAS-t csatlakoztat, az elküldött hivatkozások és a letöltési lista azon tárolódnak, és a NAS maga kapcsolódik a webhelyekhez. A kulcs a FluxLocal mappában marad, amíg le nem választja a NAS-t. A kérések aláírtak, de nem titkosítottak. A kiszolgáló semmit sem küld a szerzőnek.
+- Ha bekapcsolja a telefonra szánt podcastot, a Mac a helyi hálózaton elérhetővé teszi a hozzáadott fájlokat. Ott bárki, aki ismeri a címet, lejátszhatja és lemásolhatja őket, és a kapcsolat nem titkosított. Ez megszűnik, ha kikapcsolja a funkciót, eltávolítja a fájlokat, visszavonja a hozzáférést vagy kilép az alkalmazásból.
 - A csatlakoztatott MI-asszisztens láthatja a letöltési listát. Arra, hogy mit tesz vele, a szolgáltatója adatvédelmi szabályzata vonatkozik.
 
 ## 9. Amit az app nem tesz
@@ -126,7 +129,7 @@ A böngészőbővítmény privát ablakban nem működik, hacsak nem engedi a b�
 ## 10. Hogyan védjük az adatait
 
 - Az app a lehető legkevesebbet küldi, és a legtöbb kapcsolat ki van kapcsolva, amíg nem használja a funkciót. Ellenőrzi a titkosított kapcsolatok tanúsítványát, és elutasítja azt az SFTP-kiszolgálót, amelynek megváltozott az azonossága.
-- A bővítmények elkülönítve futnak, nem férnek hozzá a fájljaihoz, beállításaihoz és bejelentkezéseihez. A telefonoknak és más programoknak kulcs kell, és nem törölhetnek feladatot, nem olvashatják a fájljait, és nem módosíthatnak beállítást.
+- A bővítmények elkülönítve futnak, nem férnek hozzá a fájljaihoz, beállításaihoz és bejelentkezéseihez. A telefonoknak és más programoknak kulcs kell, és nem törölhetnek feladatot, és nem módosíthatnak beállítást. A fájljai közül csak azokat olvashatják, amelyeket hozzáadott a telefonra szánt podcasthoz.
 - Egyetlen szoftver sem teljesen biztonságos. Tartsa naprakészen a macOS rendszert, a böngészőt és az appot. A projektben lévő SECURITY.md elmagyarázza, hogyan jelenthet bizalmasan biztonsági hibát.
 - Mivel a szerzőnek nincsenek adatai Önről, egy nála történt betörés nem fedhetné fel a letöltéseit. Ha egy Ön által használt webhelyen adatszivárgás történik, annak a webhelynek kell értesítenie Önt.
 

@@ -565,5 +565,20 @@
 },
 "s178": {
 "message": "Bewaar"
+},
+"s179": {
+"message": "Herstel"
+},
+"s180": {
+"message": "Tags"
+},
+"s181": {
+"message": "Formaat"
+},
+"s182": {
+"message": "Start"
+},
+"s183": {
+"message": "Alle"
 }
 }

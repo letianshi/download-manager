@@ -83,6 +83,7 @@ Vypadla Wi-Fi nebo se Mac uspal? Aplikace sama pokračuje. Můžete také stahov
 - **Vybírejte soubory z GitHubu, Hugging Face nebo Google Drive.** Vložte odkaz a zaškrtněte ty, které chcete.
 - **Použijte telefon nebo asistenta AI.** Oba mohou přidávat stahování.
 - **Nechat to na NAS.** Nainstalujte tam malý server. Odkazy posílá Mac nebo telefon a stahování pokračuje i s vypnutým Macem.
+- **Poslouchejte v telefonu.** Stažený zvuk a video přidejte do podcastu, na který se dostane jen vaše síť.
 
 <a id="look"></a>
 
@@ -102,6 +103,21 @@ Vypadla Wi-Fi nebo se Mac uspal? Aplikace sama pokračuje. Můžete také stahov
 <td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Podívejte se, co jste stáhli</b>, údaje jsou jen na vašem Macu</td>
 </tr>
 </table>
+
+<a id="speed"></a>
+
+## Jak je rychlý?
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%"><img src="../images/speed-each.svg" width="420" alt="Download Manager 1.8 seconds, web browser 12.7 seconds"><br><b>Web povoluje 4 MB/s na připojení</b></td>
+<td align="center" valign="top" width="50%"><img src="../images/speed-all.svg" width="420" alt="Download Manager 2.6 seconds, web browser 3.1 seconds"><br><b>Bez omezení na připojení, celkem 20 MB/s</b></td>
+</tr>
+</table>
+
+Sekundy potřebné ke stažení stejného souboru o velikosti 48 MB na jednom Macu, medián ze tří pokusů. Modrá: Download Manager s 8 připojeními. Šedá: webový prohlížeč. Měřeno s testovacím serverem na stejném Macu. Skutečné weby dají jiné výsledky.
+
+Více připojení pomáhá jen tehdy, když web omezuje každé z nich. Pokud je limitem vaše připojení k internetu, rozdíl je malý.
 
 <a id="install"></a>
 
@@ -155,6 +171,10 @@ Podle kroků ve Download Manager připojte Chrome:
 - **A dále:** výměna souborů se zařízeními v okolí (LocalSend), stahování galerií obrázků, vyjmutí jednotlivých souborů z online archivu ZIP, překlad titulků na Macu (macOS 15 nebo novější), dělení videí podle kapitol, tvorba torrentů a stahování pouze přes VPN.
 - Čeká na začátek ohlášených vysílání, spojuje více úseků, upraví video na zadanou velikost a ukládá texty písní, popisy a údaje pro knihovnu médií.
 - Používá více sítí najednou, plánuje fronty podle dnů v týdnu, omezuje stahování na web a po dokončení pošle zprávu.
+- Štítky, rychlé akce pomocí ⌘K, zkratky fungující v každé aplikaci a pomalý režim, když síť potřebují ostatní.
+- Při plném nebo odpojeném disku se pozastaví, sám pokračuje a zálohuje seznam stahování.
+- Upravuje titulky, ořezává a otáčí video, odstraňuje tiché pauzy, najde, co ve videu zaznělo, a ukládá živé chaty.
+- Stahuje celé složky FTP a webu i se strukturou a u odběru může ponechat jen nejnovější díly.
 - **Soukromý.** Bez účtu, reklam a sledování používání. Rozšíření nečte cookies.
 
 <a id="limits"></a>
@@ -210,6 +230,7 @@ Odeberte rozšíření, smažte aplikaci a potom složku Library/Application Sup
 
 Podrobné návody jsou v angličtině a čínštině:
 
+- [Chybové zprávy a co s nimi](../errors.md)
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
 - [Server for a NAS](../server.md)

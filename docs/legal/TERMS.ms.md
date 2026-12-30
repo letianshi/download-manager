@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Tarikh berkuat kuasa: 2027-01-02
+Tarikh berkuat kuasa: 2027-01-03
 
 ## Secara ringkas
 
@@ -93,6 +93,7 @@ Peraturan yang sama terpakai apabila anda bertukar fail dengan peranti berdekata
 - Jika anda menghidupkan akses daripada telefon, baris perintah, program aria2 atau pembantu AI, sesiapa yang memegang kunci boleh melihat muat turun anda dan menambah yang baharu. Simpan sendiri kunci dan kod gandingan, dan batalkannya apabila tidak diperlukan lagi.
 - Pembantu AI mungkin salah faham. Semak apa yang ditambahnya sebelum anda bergantung padanya.
 - Jika anda memasang pelayan pada NAS atau komputer lain, anda bertanggungjawab mengendalikannya dengan selamat. Gunakannya hanya pada rangkaian yang anda percayai dan jangan buka portnya kepada internet.
+- Podcast untuk telefon ditujukan bagi peranti anda sendiri. Sesiapa yang mempunyai alamatnya boleh memainkan dan menyalin fail yang anda tambah, jadi berikan alamat itu hanya jika anda dibenarkan berkongsi fail tersebut.
 - Aplikasi boleh menjalankan pintasan atau mematikan Mac apabila muat turun selesai, jika anda menetapkannya. Simpan dahulu kerja anda yang lain.
 
 ## 9. Hasil pemprosesan

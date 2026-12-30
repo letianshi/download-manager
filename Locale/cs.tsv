@@ -866,3 +866,89 @@ AV1（文件最小）	AV1 (nejmenší soubory)
 磁盘空间不足	Nedostatek místa na disku
 无法下载这个网址	Tuto adresu nelze stáhnout
 服务器缺少 FFmpeg 或 yt-dlp	Na serveru chybí FFmpeg nebo yt-dlp
+磁盘空间不够，还差 {}	Málo místa na disku, chybí {}
+没有找到硬盘“{}”，插上后自动继续	Disk „{}“ není připojený. Stahování bude pokračovat, až se vrátí.
+先让急着用的文件下载	Čeká na soubor, který potřebujete nejdřív
+有 {} 条下载记录损坏，其余已保留	Vynecháno {} poškozených záznamů o stahování. Ostatní jsou v pořádku.
+下载列表损坏或丢失，已用 {} 的备份恢复	Seznam stahování byl poškozený nebo chyběl. Obnovil se ze zálohy z {}.
+下载列表损坏，没有可用的备份。原文件已另存。	Seznam stahování je poškozený a záloha není. Původní soubor byl odložen stranou.
+还没有备份	Zatím žádné zálohy
+恢复下载列表…	Obnovit seznam stahování…
+补回备份里有、现在没有的记录。现有的记录不变。	Vrátí záznamy, které jsou v záloze, ale teď chybí. Současné záznamy se nezmění.
+恢复	Obnovit
+删除全部备份	Smazat všechny zálohy
+定时下载…	Naplánovat…
+到时间自动开始。应用需保持打开，Mac 不能睡眠。	Spustí se samo v tento čas. Nechte aplikaci otevřenou a Mac vzhůru.
+马上下载，其他的先停	Stáhnout hned, ostatní pozastavit
+慢速模式	Pomalý režim
+恢复全速	Zpět na plnou rychlost
+30 分钟	30 minut
+1 小时	1 hodina
+直到手动恢复	Dokud ho nevypnu
+下载复制的链接	Stáhnout zkopírovaný odkaz
+复制的链接只存声音	Uložit jen zvuk ze zkopírovaného odkazu
+打开快速操作	Otevřít rychlé akce
+快速操作…	Rychlé akce…
+快速操作	Rychlé akce
+剪贴板里没有链接	Ve schránce není odkaz
+已添加	Přidáno
+在任何应用里都能用。先复制链接，再按快捷键。	Fungují v každé aplikaci. Zkopírujte odkaz a stiskněte zkratku.
+请按快捷键…	Stiskněte zkratku…
+点这里设置	Nastavíte kliknutím
+清除	Vymazat
+已被别的应用占用	Používá ji jiná aplikace
+快捷键…	Zkratky…
+快捷键	Zkratky
+标签…	Štítky…
+标签	Štítky
+新建标签…	Nový štítek…
+给下载加上自己的标签。标签可以有自己的保存位置，加上后未开始的任务会存到那里。	Označujte stahování vlastními štítky. Štítek může mít vlastní složku, kam se ukládají stahování, která ještě nezačala.
+标签名称	Název štítku
+输入任务名或功能名	Napište název stahování nebo akce
+↑↓ 选择，回车执行	↑↓ výběr, Return spustí
+计算校验值…	Kontrolní součty…
+校验值	Kontrolní součty
+无法写入，请检查文件夹权限	Sem nelze zapisovat. Zkontrolujte oprávnění složky.
+HDR 视频不能这样处理，颜色会变	HDR videa takto zpracovat nejde, změnily by se barvy
+没有找到可以去掉的停顿	Nenašly se žádné pauzy k odstranění
+没有聊天记录。直播结束后网站可能要过一会儿才提供。	Chat se nenašel. Po skončení vysílání může chvíli trvat, než ho web zpřístupní.
+字幕工具…	Nástroje pro titulky…
+字幕工具	Nástroje pro titulky
+推后几秒	Zpoždění v sekundách
+负数表示提前，例如 -1.5	Záporné číslo je zobrazí dřív, například -1.5
+格式	Formát
+印进画面后不能关掉，任何播放器都能看到。要重新编码视频，时间较长。原文件都会保留。	Vypálené titulky jsou vidět v každém přehrávači a nejdou vypnout. Video se znovu kóduje, což chvíli trvá. Originály zůstanou.
+印进画面	Vypálit do videa
+保存字幕	Uložit titulky
+剪辑…	Upravit…
+剪辑	Upravit
+旋转	Otočit
+裁剪画面	Oříznout
+左右翻转	Překlopit zleva doprava
+去掉没人说话的停顿	Odstranit tiché pauzy
+减少背景噪音	Snížit hluk v pozadí
+裁剪时保留画面中间。另存为新文件，原文件会保留。	Oříznutí zachová střed obrazu. Vznikne nový soubor a originál zůstane.
+开始	Spustit
+搜索字幕…	Hledat v titulcích…
+搜索字幕	Hledat v titulcích
+输入视频里说过的话	Napište něco, co ve videu zazní
+这种格式不能在这里播放，已用别的应用打开	Tento formát tu nejde přehrát, proto se otevřel v jiné aplikaci
+还没有带字幕的视频。请先下载或自动生成字幕。	Zatím žádná videa s titulky. Nejdřív titulky stáhněte nebo vytvořte.
+点一句，从那里开始播放	Kliknutím na řádek přehrajete od daného místa
+手机播客…	Podcast do telefonu…
+手机播客	Podcast do telefonu
+放进手机播客	Přidat do podcastu do telefonu
+播客订阅地址	Adresa kanálu podcastu
+还没有放进来的文件	Zatím nebyly přidány žádné soubory
+让手机收听选中的音频和视频	Přehrávat v telefonu vybraný zvuk a video
+手机和 Mac 连同一个 Wi-Fi，扫码就能播放，也可以把订阅地址加进播客应用。内容没有加密传送，请只在信任的网络使用。	Když jsou telefon a Mac na stejné Wi-Fi, naskenujte kód a přehrávejte, nebo přidejte adresu kanálu do aplikace na podcasty. Soubory se posílají bez šifrování, používejte to proto jen v sítích, kterým věříte.
+要用在手机上直接读取地址的播客应用。靠自家服务器读取的应用连不到你的 Mac。	Použijte aplikaci na podcasty, která čte kanál přímo v telefonu. Aplikace, které kanály načítají přes vlastní servery, se k vašemu Macu nedostanou.
+订阅里下载好的自动放进来	Automaticky přidávat dokončená stahování z odběrů
+移除	Odebrat
+在下载列表里右键点音频或视频，选“放进手机播客”。	V seznamu stahování klikněte pravým tlačítkem na zvukový nebo video soubor a zvolte „Přidat do podcastu do telefonu“.
+直播聊天记录（YouTube、Twitch）	Živý chat (YouTube, Twitch)
+只保留最近	Ponechat jen nejnovější
+全部	Vše
+超出的已下载内容会移到废纸篓。	Starší dokončená stahování se přesunou do koše.
+支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV、SFTP、FTP 文件夹，网页形式的文件目录（Index of）和网上的 ZIP 文件。	Funguje s veřejnými odkazy z GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive a pixeldrain, se složkami WebDAV, SFTP a FTP, s výpisy složek na webu („Index of“) a se soubory ZIP na webu.
+定于 {}	Naplánováno na {}

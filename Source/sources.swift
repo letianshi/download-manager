@@ -66,7 +66,7 @@ extension Model{
   if incoming != nil{dismiss()}
   guard let i=items.firstIndex(where:{$0.id==id}),active[id]==nil else{return}
   items[i].url=url;items[i].expected=nil;authorization[id]=nil;save()
-  filter=0;category="";query="";projectOnly=false;queueOnly=false;selected=[id];page="";link="";editing=nil;media=false
+  filter=0;category="";query="";projectOnly=false;tagOnly="";queueOnly=false;selected=[id];page="";link="";editing=nil;media=false
   resume([items[i]])
  }
 }

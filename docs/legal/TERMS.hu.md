@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Hatályos: 2027-01-02
+Hatályos: 2027-01-03
 
 ## Röviden
 
@@ -93,6 +93,7 @@ Ugyanezek a szabályok érvényesek, ha közeli eszközökkel cserél fájlokat.
 - Ha bekapcsolja a telefonos, parancssori, aria2-programokon vagy MI-asszisztensen keresztüli hozzáférést, bárki, akinél ott van a kulcs, láthatja a letöltéseit, és újakat adhat hozzá. A kulcsokat és párosítókódokat ne adja ki, és vonja vissza őket, ha már nincs rájuk szükség.
 - Az MI-asszisztens félreértheti Önt. Ellenőrizze, mit adott hozzá, mielőtt megbízna benne.
 - Ha a kiszolgálót NAS-ra vagy másik számítógépre telepíti, Ön felel a biztonságos működtetéséért. Csak megbízható hálózaton használja, és ne nyissa meg a portját az internet felé.
+- A telefonra szánt podcast a saját eszközeihez készült. Aki ismeri a címet, lejátszhatja és lemásolhatja a hozzáadott fájlokat, ezért csak akkor adja tovább, ha megoszthatja ezeket a fájlokat.
 - Ha beállítja, az app a letöltések végén parancsot futtathat vagy kikapcsolhatja a Macet. Előbb mentse el a többi munkáját.
 
 ## 9. A feldolgozás eredményei

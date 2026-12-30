@@ -83,6 +83,7 @@ Wi-Fi terputus, atau Mac tidur? Aplikasi menyambungnya sendiri. Anda juga boleh 
 - **Pilih fail daripada GitHub, Hugging Face atau Google Drive.** Tampal pautan dan tandai yang dikehendaki.
 - **Gunakan telefon atau pembantu AI.** Kedua-duanya boleh menambah muat turun.
 - **Serahkan kepada NAS.** Pasang pelayan kecil di sana. Mac atau telefon menghantar pautan, dan muat turun diteruskan walaupun Mac dimatikan.
+- **Dengar pada telefon.** Tambah audio dan video yang selesai ke suapan podcast yang hanya boleh dicapai oleh rangkaian anda sendiri.
 
 <a id="look"></a>
 
@@ -102,6 +103,21 @@ Wi-Fi terputus, atau Mac tidur? Aplikasi menyambungnya sendiri. Anda juga boleh 
 <td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Lihat apa yang anda muat turun</b>, datanya hanya ada pada Mac anda</td>
 </tr>
 </table>
+
+<a id="speed"></a>
+
+## Sepantas mana?
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%"><img src="../images/speed-each.svg" width="420" alt="Download Manager 1.8 seconds, web browser 12.7 seconds"><br><b>Laman membenarkan 4 MB/s bagi setiap sambungan</b></td>
+<td align="center" valign="top" width="50%"><img src="../images/speed-all.svg" width="420" alt="Download Manager 2.6 seconds, web browser 3.1 seconds"><br><b>Tiada had bagi setiap sambungan, jumlah 20 MB/s</b></td>
+</tr>
+</table>
+
+Saat untuk memuat turun fail 48 MB yang sama pada satu Mac, median tiga percubaan. Biru: Download Manager dengan 8 sambungan. Kelabu: pelayar web. Diukur dengan pelayan ujian pada Mac yang sama. Hasil di laman sebenar akan berbeza.
+
+Lebih banyak sambungan hanya membantu apabila laman mengehadkan setiap satu. Jika hadnya ialah sambungan internet anda, manfaatnya kecil.
 
 <a id="install"></a>
 
@@ -155,6 +171,10 @@ Ikut langkah dalam Download Manager untuk menyambungkan Chrome:
 - **Selain itu:** bertukar fail dengan peranti berdekatan (LocalSend), memuat turun galeri gambar, mengambil beberapa fail sahaja daripada ZIP dalam talian, menterjemah sari kata pada Mac (macOS 15 atau lebih baharu), membahagi video mengikut bab, mencipta torrent dan memuat turun hanya melalui VPN.
 - Menunggu siaran langsung akan datang, menggabungkan beberapa klip, memuatkan video pada saiz tertentu, serta menyimpan lirik, huraian dan maklumat pustaka media.
 - Menggunakan beberapa rangkaian serentak, menjadualkan baris gilir mengikut hari, mengehadkan muat turun setiap laman dan menghantar mesej selepas selesai.
+- Tag, tindakan pantas dengan ⌘K, pintasan yang berfungsi dalam mana-mana apl, dan mod perlahan apabila orang lain memerlukan rangkaian.
+- Berhenti seketika apabila cakera penuh atau ditanggalkan, bersambung sendiri dan membuat sandaran senarai muat turun.
+- Mengedit sari kata, memangkas dan memutar video, membuang jeda senyap, mencari perkara yang disebut dan menyimpan sembang langsung.
+- Memuat turun seluruh folder FTP dan web beserta strukturnya, dan boleh menyimpan episod terbaharu langganan sahaja.
 - **Peribadi.** Tiada akaun, iklan atau analisis penggunaan. Sambungan pelayar tidak membaca kuki.
 
 <a id="limits"></a>
@@ -210,6 +230,7 @@ Buang sambungan pelayar, padamkan aplikasi, kemudian padamkan folder Library/App
 
 Panduan terperinci tersedia dalam bahasa Inggeris dan Cina:
 
+- [Mesej ralat dan cara mengatasinya](../errors.md)
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
 - [Server for a NAS](../server.md)

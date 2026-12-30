@@ -565,5 +565,20 @@
 },
 "s178": {
 "message": "Spara"
+},
+"s179": {
+"message": "Återställ"
+},
+"s180": {
+"message": "Taggar"
+},
+"s181": {
+"message": "Format"
+},
+"s182": {
+"message": "Starta"
+},
+"s183": {
+"message": "Alla"
 }
 }

@@ -83,6 +83,7 @@ WLAN weg oder Mac im Ruhezustand? Die App macht von selbst weiter. Sie können a
 - **Dateien von GitHub, Hugging Face oder Google Drive auswählen.** Link einfügen und ankreuzen, was Sie möchten.
 - **Telefon oder KI-Assistenten nutzen.** Beide können Downloads hinzufügen.
 - **Ein NAS laden lassen.** Installieren Sie dort den kleinen Server. Ihr Mac oder Telefon schickt die Links, und er lädt auch bei ausgeschaltetem Mac weiter.
+- **Auf dem Handy hören.** Fertige Audio- und Videodateien kommen in einen Podcast-Feed, den nur Ihr eigenes Netzwerk erreicht.
 
 <a id="look"></a>
 
@@ -102,6 +103,21 @@ WLAN weg oder Mac im Ruhezustand? Die App macht von selbst weiter. Sie können a
 <td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Sehen, was Sie geladen haben</b>, gespeichert nur auf Ihrem Mac</td>
 </tr>
 </table>
+
+<a id="speed"></a>
+
+## Wie schnell ist die App?
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%"><img src="../images/speed-each.svg" width="420" alt="Download Manager 1.8 seconds, web browser 12.7 seconds"><br><b>Die Website erlaubt 4 MB/s pro Verbindung</b></td>
+<td align="center" valign="top" width="50%"><img src="../images/speed-all.svg" width="420" alt="Download Manager 2.6 seconds, web browser 3.1 seconds"><br><b>Kein Limit pro Verbindung, insgesamt 20 MB/s</b></td>
+</tr>
+</table>
+
+Sekunden für dieselbe 48-MB-Datei auf einem Mac, Median aus drei Durchläufen. Blau: Download Manager mit 8 Verbindungen. Grau: ein Webbrowser. Gemessen mit einem Testserver auf demselben Mac. Echte Websites weichen davon ab.
+
+Mehr Verbindungen helfen nur, wenn eine Website jede einzelne begrenzt. Ist Ihr Internetanschluss die Grenze, ist der Gewinn klein.
 
 <a id="install"></a>
 
@@ -155,6 +171,10 @@ Folgen Sie den Schritten in Download Manager, um Chrome zu verbinden:
 - **Außerdem:** Dateien mit Geräten in der Nähe austauschen (LocalSend), Bildergalerien laden, einzelne Dateien aus einem ZIP im Internet holen, Untertitel auf dem Mac übersetzen (macOS 15 oder neuer), Videos nach Kapiteln teilen, Torrents erstellen und nur über ein VPN laden.
 - Wartet auf angekündigte Livestreams, verbindet mehrere Ausschnitte, bringt Videos auf eine Größe und sichert Liedtexte, Beschreibungen und Infos für die Mediathek.
 - Nutzt mehrere Netzwerke zugleich, plant Warteschlangen nach Wochentag, begrenzt Downloads pro Website und meldet, wenn etwas fertig ist.
+- Tags, Schnellaktionen mit ⌘K, Tastenkürzel in jeder App und ein langsamer Modus, wenn andere das Netz brauchen.
+- Pausiert bei vollem Speicher oder getrenntem Laufwerk, macht danach von selbst weiter und sichert die Download-Liste.
+- Bearbeitet Untertitel, schneidet Videos zu, dreht sie, entfernt stille Pausen, findet Gesagtes im Video und sichert Livechats.
+- Lädt ganze FTP- und Web-Ordner mit ihrer Struktur und behält auf Wunsch nur die neuesten Folgen eines Abos.
 - **Privat.** Kein Konto, keine Werbung, keine Nutzungsanalyse. Die Erweiterung liest keine Cookies.
 
 <a id="limits"></a>
@@ -210,6 +230,7 @@ Entfernen Sie die Erweiterung, löschen Sie die App und dann den Ordner Library/
 
 Die ausführlichen Anleitungen gibt es auf Englisch und Chinesisch:
 
+- [Fehlermeldungen und was hilft](../errors.md)
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
 - [Server for a NAS](../server.md)

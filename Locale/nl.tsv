@@ -866,3 +866,89 @@ AV1（文件最小）	AV1 (kleinste bestanden)
 磁盘空间不足	Onvoldoende schijfruimte
 无法下载这个网址	Dit adres kan niet worden gedownload
 服务器缺少 FFmpeg 或 yt-dlp	Op de server ontbreekt FFmpeg of yt-dlp
+磁盘空间不够，还差 {}	Niet genoeg schijfruimte, {} tekort
+没有找到硬盘“{}”，插上后自动继续	Schijf ‘{}’ is niet aangesloten. De download gaat verder zodra die terug is.
+先让急着用的文件下载	Wacht op het bestand dat je eerst nodig hebt
+有 {} 条下载记录损坏，其余已保留	{} beschadigde downloadgegevens zijn weggelaten. De rest is in orde.
+下载列表损坏或丢失，已用 {} 的备份恢复	De downloadlijst was beschadigd of ontbrak. Die is hersteld uit de reservekopie van {}.
+下载列表损坏，没有可用的备份。原文件已另存。	De downloadlijst is beschadigd en er is geen reservekopie. Het oorspronkelijke bestand is apart gezet.
+还没有备份	Nog geen reservekopieën
+恢复下载列表…	Downloadlijst herstellen…
+补回备份里有、现在没有的记录。现有的记录不变。	Voegt gegevens toe die in de reservekopie staan maar nu ontbreken. Huidige gegevens blijven zoals ze zijn.
+恢复	Herstel
+删除全部备份	Alle reservekopieën verwijderen
+定时下载…	Inplannen…
+到时间自动开始。应用需保持打开，Mac 不能睡眠。	Start vanzelf op dit tijdstip. Houd de app open en je Mac wakker.
+马上下载，其他的先停	Nu downloaden, andere pauzeren
+慢速模式	Langzame modus
+恢复全速	Terug naar volle snelheid
+30 分钟	30 minuten
+1 小时	1 uur
+直到手动恢复	Tot ik het uitzet
+下载复制的链接	Gekopieerde link downloaden
+复制的链接只存声音	Alleen het geluid van de gekopieerde link bewaren
+打开快速操作	Snelle acties openen
+快速操作…	Snelle acties…
+快速操作	Snelle acties
+剪贴板里没有链接	Geen link op het klembord
+已添加	Toegevoegd
+在任何应用里都能用。先复制链接，再按快捷键。	Deze werken in elke app. Kopieer een link en druk op de toetscombinatie.
+请按快捷键…	Druk op een toetscombinatie…
+点这里设置	Klik om in te stellen
+清除	Wissen
+已被别的应用占用	In gebruik door een andere app
+快捷键…	Toetscombinaties…
+快捷键	Toetscombinaties
+标签…	Tags…
+标签	Tags
+新建标签…	Nieuwe tag…
+给下载加上自己的标签。标签可以有自己的保存位置，加上后未开始的任务会存到那里。	Geef downloads je eigen tags. Een tag kan een eigen map hebben, waar nog niet gestarte downloads worden bewaard.
+标签名称	Naam van tag
+输入任务名或功能名	Typ de naam van een download of actie
+↑↓ 选择，回车执行	↑↓ om te kiezen, Return om uit te voeren
+计算校验值…	Controlesommen…
+校验值	Controlesommen
+无法写入，请检查文件夹权限	Kan hier niet schrijven. Controleer de rechten van de map.
+HDR 视频不能这样处理，颜色会变	HDR-video’s kunnen niet zo worden bewerkt, omdat de kleuren zouden veranderen
+没有找到可以去掉的停顿	Geen pauzes gevonden om te verwijderen
+没有聊天记录。直播结束后网站可能要过一会儿才提供。	Geen chat gevonden. Het kan even duren voordat de site die na de stream aanbiedt.
+字幕工具…	Hulpmiddelen voor ondertitels…
+字幕工具	Hulpmiddelen voor ondertitels
+推后几秒	Vertraging in seconden
+负数表示提前，例如 -1.5	Gebruik een negatief getal om ze eerder te tonen, bijvoorbeeld -1.5
+格式	Formaat
+印进画面后不能关掉，任何播放器都能看到。要重新编码视频，时间较长。原文件都会保留。	Ingebrande ondertitels zijn in elke speler te zien en kunnen niet uit. De video wordt opnieuw gecodeerd, wat even duurt. De originelen blijven bewaard.
+印进画面	In video branden
+保存字幕	Ondertitels bewaren
+剪辑…	Bewerken…
+剪辑	Bewerken
+旋转	Draaien
+裁剪画面	Bijsnijden
+左右翻转	Links en rechts spiegelen
+去掉没人说话的停顿	Stille pauzes verwijderen
+减少背景噪音	Achtergrondgeluid verminderen
+裁剪时保留画面中间。另存为新文件，原文件会保留。	Bij bijsnijden blijft het midden van het beeld over. Het resultaat is een nieuw bestand en het origineel blijft bewaard.
+开始	Start
+搜索字幕…	Zoeken in ondertitels…
+搜索字幕	Zoeken in ondertitels
+输入视频里说过的话	Typ iets wat in de video wordt gezegd
+这种格式不能在这里播放，已用别的应用打开	Dit formaat kan hier niet worden afgespeeld en is in een andere app geopend
+还没有带字幕的视频。请先下载或自动生成字幕。	Nog geen video’s met ondertitels. Download of maak eerst ondertitels.
+点一句，从那里开始播放	Klik op een regel om vanaf daar af te spelen
+手机播客…	Podcast voor telefoon…
+手机播客	Podcast voor telefoon
+放进手机播客	Toevoegen aan podcast voor telefoon
+播客订阅地址	Adres van de podcastfeed
+还没有放进来的文件	Nog geen bestanden toegevoegd
+让手机收听选中的音频和视频	Gekozen audio en video op je telefoon afspelen
+手机和 Mac 连同一个 Wi-Fi，扫码就能播放，也可以把订阅地址加进播客应用。内容没有加密传送，请只在信任的网络使用。	Met je telefoon en Mac op dezelfde wifi scan je de code om af te spelen, of voeg je het feedadres toe aan een podcastapp. Bestanden worden onversleuteld verstuurd, dus gebruik dit alleen op netwerken die je vertrouwt.
+要用在手机上直接读取地址的播客应用。靠自家服务器读取的应用连不到你的 Mac。	Gebruik een podcastapp die de feed op de telefoon zelf leest. Apps die feeds via eigen servers ophalen, kunnen je Mac niet bereiken.
+订阅里下载好的自动放进来	Voltooide downloads uit abonnementen automatisch toevoegen
+移除	Weghalen
+在下载列表里右键点音频或视频，选“放进手机播客”。	Klik in de downloadlijst met de rechtermuisknop op een audio- of videobestand en kies ‘Toevoegen aan podcast voor telefoon’.
+直播聊天记录（YouTube、Twitch）	Livechat (YouTube, Twitch)
+只保留最近	Alleen de nieuwste bewaren
+全部	Alle
+超出的已下载内容会移到废纸篓。	Oudere voltooide downloads gaan naar de prullenmand.
+支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV、SFTP、FTP 文件夹，网页形式的文件目录（Index of）和网上的 ZIP 文件。	Werkt met openbare links van GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive en pixeldrain, met WebDAV-, SFTP- en FTP-mappen, met maplijsten op het web (‘Index of’) en met ZIP-bestanden op het web.
+定于 {}	Gepland voor {}

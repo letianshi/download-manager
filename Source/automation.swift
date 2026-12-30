@@ -5,7 +5,7 @@ import Network
 import CryptoKit
 
 let waitNote="网络中断，恢复后自动继续"
-extension Item{var waiting:Bool{state=="等待中" || state==waitNote || state==meterNote || state==tunnelNote || state.hasPrefix(liveNote)}}
+extension Item{var waiting:Bool{state=="等待中" || state==waitNote || state==meterNote || state==tunnelNote || state.hasPrefix(liveNote) || Holds.mine(state)}}
 // 网络断开⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠、换 Wi-Fi 或睡眠后，把因此中断的任务接着下
 final class Link{
  static let shared=Link()
@@ -90,12 +90,12 @@ final class Feeds:ObservableObject{
   let l=FileTools.playlist(u,engineTools,30).map{Feed.Entry(id:$0.url.absoluteString,url:$0.url.absoluteString,title:$0.title,video:true)}
   return("",l,l.isEmpty ? "没有找到可下载的内容":nil)
  }
- func add(_ u:URL,_ words:String,_ first:Int){
+ func add(_ u:URL,_ words:String,_ first:Int,_ keep:Int=0){
   guard !list.contains(where:{$0.url==u}) else{note="此链接已在下载列表中";return}
-  note="正在处理…";let f=Feed(url:u,title:u.host ?? "",words:words)
+  note="正在处理…";let f=Feed(url:u,title:u.host ?? "",words:words,keep:keep>0 ? keep:nil)
   queue.async{let r=Self.read(u);DispatchQueue.main.async{
    if let p=r.problem{self.note=p;return}
-   self.note="";var f=f;if !r.title.isEmpty{f.title=r.title};f.checked=Date();let new=f.take(r.list,first:first);self.list.append(f);self.save();self.send(new)
+   self.note="";var f=f;if !r.title.isEmpty{f.title=r.title};f.checked=Date();let new=f.take(r.list,first:first);self.list.append(f);self.save();self.send(new,f.id)
   }}
  }
  func check(_ f:Feed){
@@ -103,29 +103,30 @@ final class Feeds:ObservableObject{
   queue.async{let r=Self.read(f.url);DispatchQueue.main.async{
    self.busy.remove(f.id);guard let i=self.list.firstIndex(where:{$0.id==f.id}) else{return}
    self.list[i].checked=Date();self.list[i].problem=r.problem
-   let new=r.problem==nil ? self.list[i].take(r.list,first:nil):[];self.save();self.send(new)
+   let new=r.problem==nil ? self.list[i].take(r.list,first:nil):[];self.save();self.send(new,f.id)
   }}
  }
  func tick(){guard Link.shared.online,Gate.shared.reason==nil else{return};for f in list where f.on && Date().timeIntervalSince(f.checked ?? .distantPast)>3600{check(f)}}
  func change(_ id:UUID,_ f:(inout Feed)->Void){if let i=list.firstIndex(where:{$0.id==id}){f(&list[i]);save()}}
  func replace(_ l:[Feed]){list=l;save()}
  func remove(_ id:UUID){list.removeAll{$0.id==id};save()}
- private func send(_ l:[Feed.Entry]){for e in l.reversed(){model.addEntry(e)}}
+ private func send(_ l:[Feed.Entry],_ id:UUID){for e in l.reversed(){model.addEntry(e,id)}}
 }
 extension Model{
- func addEntry(_ e:Feed.Entry){
+ func addEntry(_ e:Feed.Entry,_ feed:UUID){
   if let g=Magnet(e.url){addMagnet(g);return}
   guard let u=URL(string:e.url),["http","https"].contains(u.scheme?.lowercased() ?? ""),u.host != nil,u.user==nil,!items.contains(where:{$0.url==u}) else{return}
   let ext=e.video ? "mp4":u.pathExtension,title=Torrent.fileName(e.title),stem=e.title.isEmpty || title.utf8.count>200 ? (u.lastPathComponent as NSString).deletingPathExtension:title
   var x=Item(url:u,name:Torrent.fileName(ext.isEmpty ? stem:stem+"."+ext),count:conn(u),speedLimit:rate,stream:e.video)
   if e.video,prefs.cap != nil || prefs.saveAs != nil{var v=VideoOptions();v.cap=prefs.cap;v.sound=prefs.saveAs;x.options=v}
-  x.queued=true;x.queueName=selectedQueue;arrange(&x);enqueue(x)
+  x.feed=feed;x.queued=true;x.queueName=selectedQueue;arrange(&x);enqueue(x)
  }
 }
 final class FeedDraft:ObservableObject{
  @Published var url=""
  @Published var words=""
  @Published var first=0
+ @Published var keep=0
 }
 private let feedDraft=FeedDraft()
 struct FeedsPage:View{
@@ -142,15 +143,18 @@ struct FeedsPage:View{
     HStack{
      Toggle(isOn:Binding(get:{x.on},set:{v in f.change(x.id){$0.on=v}})){Text(verbatim:x.title).lineLimit(1)}.help(x.url.absoluteString)
      if let p=x.problem{Text(tr(p)).font(.caption).foregroundStyle(.red).lineLimit(1)}else if !x.words.isEmpty{Text(verbatim:x.words).font(.caption).foregroundStyle(.secondary).lineLimit(1)}
-     Spacer();if f.busy.contains(x.id){ProgressView().controlSize(.small)}else{Button("刷新"){f.check(x)}}
+     Spacer();Picker("只保留最近",selection:Binding(get:{x.keep ?? 0},set:{v in f.change(x.id){$0.keep=v>0 ? v:nil};m.pruneFeed(x.id)})){Text("全部").tag(0);ForEach([1,3,5,10,20,50],id:\.self){Text(verbatim:"\($0)").tag($0)}}.labelsHidden().fixedSize().help("只保留最近")
+     if f.busy.contains(x.id){ProgressView().controlSize(.small)}else{Button("刷新"){f.check(x)}}
      Button("删除"){f.remove(x.id)}
     }
    }}.padding(8).frame(maxWidth:.infinity,alignment:.leading)}.frame(height:150).background(Color.paper).border(Color.track)
    TextField("地址",text:$d.url)
    TextField("标题要包含的词，用空格分隔；前面加 - 表示不要",text:$d.words)
    Picker("先下载已有的",selection:$d.first){Text("不下载").tag(0);ForEach([1,3,5,10],id:\.self){Text(verbatim:"\($0)").tag($0)}}.fixedSize()
+   Picker("只保留最近",selection:$d.keep){Text("全部").tag(0);ForEach([1,3,5,10,20,50],id:\.self){Text(verbatim:"\($0)").tag($0)}}.fixedSize()
+   Text("超出的已下载内容会移到废纸篓。").font(.caption).foregroundStyle(.secondary)
    HStack{Text(tr(f.note)).foregroundStyle(.secondary);Spacer()
-    Button("添加"){if let u=url{f.add(u,d.words,d.first);d.url="";d.words="";d.first=0}}.disabled(url==nil)
+    Button("添加"){if let u=url{f.add(u,d.words,d.first,d.keep);d.url="";d.words="";d.first=0;d.keep=0}}.disabled(url==nil)
     Button("关闭"){m.page=""}.keyboardShortcut(.cancelAction)
    }
   }
@@ -248,7 +252,7 @@ extension Model{
   Link.shared.forget(id)
   guard let i=items.firstIndex(where:{$0.id==id}) else{return}
   if items[i].options?.sound != nil{items[i].name=f.lastPathComponent}
-  Tally.shared.add(items[i]);finderInfo(items[i],f);Shortcuts.shared.run(f);Hook.report(items[i],true,tr("下载完成"));gather(items[i])
+  Tally.shared.add(items[i]);finderInfo(items[i],f);Shortcuts.shared.run(f);Hook.report(items[i],true,tr("下载完成"));if items[i].feed != nil,prefs.castFeeds==true,Cast.fits(items[i]){items[i].cast=true};pruneFeed(items[i].feed);gather(items[i])
   let n=items[i].total,others=items.filter{$0.id != id && $0.total==n}.compactMap(\.file)
   guard n>0,n<8<<30,!others.isEmpty else{return}
   DispatchQueue.global(qos:.utility).async{

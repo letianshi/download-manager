@@ -83,6 +83,7 @@ Mất Wi-Fi hoặc Mac ngủ? Ứng dụng tự tải tiếp. Bạn cũng có th
 - **Chọn tệp từ GitHub, Hugging Face hoặc Google Drive.** Dán liên kết và đánh dấu những tệp bạn muốn.
 - **Dùng điện thoại hoặc trợ lý AI.** Cả hai đều có thể thêm mục tải xuống.
 - **Giao cho NAS.** Cài máy chủ nhỏ gọn ở đó. Máy Mac hoặc điện thoại gửi liên kết, và việc tải vẫn tiếp tục khi tắt máy Mac.
+- **Nghe trên điện thoại.** Thêm âm thanh và video đã tải vào nguồn cấp podcast mà chỉ mạng của bạn truy cập được.
 
 <a id="look"></a>
 
@@ -102,6 +103,21 @@ Mất Wi-Fi hoặc Mac ngủ? Ứng dụng tự tải tiếp. Bạn cũng có th
 <td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Xem bạn đã tải những gì</b>, dữ liệu chỉ nằm trên máy Mac của bạn</td>
 </tr>
 </table>
+
+<a id="speed"></a>
+
+## Nhanh đến mức nào?
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%"><img src="../images/speed-each.svg" width="420" alt="Download Manager 1.8 seconds, web browser 12.7 seconds"><br><b>Trang web cho phép 4 MB/s mỗi kết nối</b></td>
+<td align="center" valign="top" width="50%"><img src="../images/speed-all.svg" width="420" alt="Download Manager 2.6 seconds, web browser 3.1 seconds"><br><b>Không giới hạn mỗi kết nối, tổng cộng 20 MB/s</b></td>
+</tr>
+</table>
+
+Số giây để tải cùng một tệp 48 MB trên một máy Mac, trung vị của ba lần đo. Xanh dương: Download Manager với 8 kết nối. Xám: trình duyệt web. Đo bằng máy chủ thử nghiệm trên cùng máy Mac. Trang web thật sẽ cho kết quả khác.
+
+Nhiều kết nối chỉ có ích khi trang web giới hạn từng kết nối. Nếu giới hạn nằm ở đường truyền của bạn thì lợi ích rất nhỏ.
 
 <a id="install"></a>
 
@@ -155,6 +171,10 @@ Làm theo các bước trong Download Manager để kết nối Chrome:
 - **Ngoài ra:** trao đổi tệp với thiết bị ở gần (LocalSend), tải bộ sưu tập ảnh, lấy riêng vài tệp trong ZIP trên mạng, dịch phụ đề trên máy Mac (macOS 15 trở lên), tách video theo chương, tạo torrent và chỉ tải qua VPN.
 - Chờ các buổi phát trực tiếp sắp tới, ghép nhiều đoạn, nén video vừa dung lượng, lưu lời bài hát, mô tả và thông tin cho thư viện media.
 - Dùng nhiều mạng cùng lúc, lên lịch hàng đợi theo ngày trong tuần, giới hạn số tệp tải trên mỗi trang và gửi tin nhắn khi hoàn tất.
+- Thẻ, thao tác nhanh với ⌘K, phím tắt dùng được trong mọi ứng dụng và chế độ chậm khi người khác cần mạng.
+- Tạm dừng khi đĩa đầy hoặc bị rút, tự tiếp tục và sao lưu danh sách tải xuống.
+- Chỉnh phụ đề, cắt và xoay video, bỏ khoảng lặng, tìm điều được nói trong video và lưu trò chuyện trực tiếp.
+- Tải cả thư mục FTP và thư mục web kèm cấu trúc, và có thể chỉ giữ các tập mới nhất của mục theo dõi.
 - **Riêng tư.** Không tài khoản, không quảng cáo, không phân tích sử dụng. Tiện ích không đọc cookie.
 
 <a id="limits"></a>
@@ -210,6 +230,7 @@ Gỡ tiện ích, xóa ứng dụng, rồi xóa thư mục Library/Application S
 
 Hướng dẫn chi tiết có bằng tiếng Anh và tiếng Trung:
 
+- [Thông báo lỗi và cách xử lý](../errors.md)
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
 - [Server for a NAS](../server.md)

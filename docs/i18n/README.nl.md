@@ -83,6 +83,7 @@ Wifi weggevallen of de Mac in sluimerstand? De app gaat vanzelf verder. Je kunt 
 - **Kies bestanden van GitHub, Hugging Face of Google Drive.** Plak de link en vink aan wat je wilt.
 - **Gebruik je telefoon of een AI-assistent.** Beide kunnen downloads toevoegen.
 - **Overlaten aan een NAS.** Installeer daar de kleine server. Je Mac of telefoon stuurt de links en hij gaat door, ook als de Mac uit is.
+- **Luisteren op je telefoon.** Zet voltooide audio en video in een podcastfeed die alleen je eigen netwerk kan bereiken.
 
 <a id="look"></a>
 
@@ -102,6 +103,21 @@ Wifi weggevallen of de Mac in sluimerstand? De app gaat vanzelf verder. Je kunt 
 <td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Zie wat je hebt gedownload</b>, met gegevens die alleen op je Mac staan</td>
 </tr>
 </table>
+
+<a id="speed"></a>
+
+## Hoe snel is het?
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%"><img src="../images/speed-each.svg" width="420" alt="Download Manager 1.8 seconds, web browser 12.7 seconds"><br><b>De site staat 4 MB/s per verbinding toe</b></td>
+<td align="center" valign="top" width="50%"><img src="../images/speed-all.svg" width="420" alt="Download Manager 2.6 seconds, web browser 3.1 seconds"><br><b>Geen limiet per verbinding, 20 MB/s in totaal</b></td>
+</tr>
+</table>
+
+Seconden om hetzelfde bestand van 48 MB te downloaden op één Mac, mediaan van drie metingen. Blauw: Download Manager met 8 verbindingen. Grijs: een webbrowser. Gemeten met een testserver op dezelfde Mac. Echte sites geven andere resultaten.
+
+Meer verbindingen helpen alleen als een site elke verbinding beperkt. Is je internetverbinding de grens, dan win je weinig.
 
 <a id="install"></a>
 
@@ -155,6 +171,10 @@ Volg de stappen in Download Manager om Chrome te verbinden:
 - **En verder:** bestanden uitwisselen met apparaten in de buurt (LocalSend), afbeeldingsgalerijen downloaden, losse bestanden uit een online ZIP halen, ondertitels op je Mac vertalen (macOS 15 of nieuwer), video’s per hoofdstuk splitsen, torrents maken en alleen via een VPN downloaden.
 - Wacht op aangekondigde livestreams, voegt meerdere fragmenten samen, past een video aan een grootte aan en bewaart songteksten, beschrijvingen en info voor je mediabibliotheek.
 - Gebruikt meerdere netwerken tegelijk, plant wachtrijen per weekdag, beperkt downloads per site en stuurt een bericht als het klaar is.
+- Tags, snelle acties met ⌘K, sneltoetsen die in elke app werken en een langzame modus als anderen het netwerk nodig hebben.
+- Pauzeert als de schijf vol of losgekoppeld is, gaat vanzelf verder en bewaart kopieën van de downloadlijst.
+- Bewerkt ondertitels, snijdt video's bij, draait ze, verwijdert stiltes, vindt wat er is gezegd en bewaart livechats.
+- Downloadt hele FTP- en webmappen met hun structuur en bewaart desgewenst alleen de nieuwste afleveringen van een abonnement.
 - **Privé.** Geen account, geen advertenties en geen gebruiksanalyse. De extensie leest geen cookies.
 
 <a id="limits"></a>
@@ -210,6 +230,7 @@ Verwijder de extensie, gooi de app weg en daarna de map Library/Application Supp
 
 De uitgebreide handleidingen zijn in het Engels en Chinees:
 
+- [Foutmeldingen en wat je kunt doen](../errors.md)
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
 - [Server for a NAS](../server.md)

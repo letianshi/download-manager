@@ -83,6 +83,7 @@ Försvann Wi-Fi eller gick Mac-datorn i vila? Appen fortsätter av sig själv. D
 - **Välj filer från GitHub, Hugging Face eller Google Drive.** Klistra in länken och bocka för dem du vill ha.
 - **Använd telefonen eller en AI-assistent.** Båda kan lägga till hämtningar.
 - **Låt en NAS göra jobbet.** Installera den lilla servern där. Din Mac eller telefon skickar länkarna, och den fortsätter även när datorn är avstängd.
+- **Lyssna på mobilen.** Lägg färdiga ljud- och videofiler i ett poddflöde som bara ditt eget nätverk når.
 
 <a id="look"></a>
 
@@ -102,6 +103,21 @@ Försvann Wi-Fi eller gick Mac-datorn i vila? Appen fortsätter av sig själv. D
 <td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Se vad du har hämtat</b>, med uppgifter som bara finns på din Mac</td>
 </tr>
 </table>
+
+<a id="speed"></a>
+
+## Hur snabbt är det?
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%"><img src="../images/speed-each.svg" width="420" alt="Download Manager 1.8 seconds, web browser 12.7 seconds"><br><b>Webbplatsen tillåter 4 MB/s per anslutning</b></td>
+<td align="center" valign="top" width="50%"><img src="../images/speed-all.svg" width="420" alt="Download Manager 2.6 seconds, web browser 3.1 seconds"><br><b>Ingen gräns per anslutning, 20 MB/s totalt</b></td>
+</tr>
+</table>
+
+Sekunder för att hämta samma fil på 48 MB på en Mac, median av tre körningar. Blått: Download Manager med 8 anslutningar. Grått: en webbläsare. Uppmätt med en testserver på samma Mac. Verkliga webbplatser ger andra resultat.
+
+Fler anslutningar hjälper bara när en webbplats begränsar varje anslutning. Är det din internetanslutning som är gränsen blir vinsten liten.
 
 <a id="install"></a>
 
@@ -155,6 +171,10 @@ Följ stegen i Download Manager för att ansluta Chrome:
 - **Dessutom:** utbyta filer med enheter i närheten (LocalSend), hämta bildgallerier, plocka enstaka filer ur en ZIP på nätet, översätta undertexter på din Mac (macOS 15 eller senare), dela upp videor efter kapitel, skapa torrenter och hämta enbart via VPN.
 - Väntar på kommande livesändningar, slår ihop flera klipp, anpassar en video till en storlek och sparar låttexter, beskrivningar och info för mediebibliotek.
 - Använder flera nätverk samtidigt, schemalägger köer efter veckodag, begränsar hämtningar per webbplats och skickar ett meddelande när det är klart.
+- Taggar, snabbåtgärder med ⌘K, kortkommandon som fungerar i alla appar och ett långsamt läge när andra behöver nätet.
+- Pausar när disken är full eller urkopplad, fortsätter av sig själv och sparar kopior av hämtningslistan.
+- Redigerar undertexter, beskär och roterar video, tar bort tysta pauser, hittar det som sagts och sparar livechattar.
+- Hämtar hela FTP- och webbmappar med deras struktur och kan behålla bara de senaste avsnitten av en prenumeration.
 - **Privat.** Inget konto, inga annonser och ingen användningsanalys. Tillägget läser inte kakor.
 
 <a id="limits"></a>
@@ -210,6 +230,7 @@ Ta bort webbläsartillägget, radera appen och därefter mappen Library/Applicat
 
 De utförliga guiderna finns på engelska och kinesiska:
 
+- [Felmeddelanden och vad du kan göra](../errors.md)
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
 - [Server for a NAS](../server.md)

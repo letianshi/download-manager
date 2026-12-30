@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Date d’entrée en vigueur : 2027-01-02
+Date d’entrée en vigueur : 2027-01-03
 
 ## En bref
 
@@ -38,7 +38,9 @@ Cette politique s’applique à Download Manager (« l’app ») et à son exten
 - Les sous-titres sont traduits par macOS sur votre Mac, et l’app n’envoie rien. macOS peut télécharger des langues auprès d’Apple.
 - Si vous autorisez Spotlight à trouver vos téléchargements, l’app transmet à macOS leurs noms, emplacements, sites et notes pour la recherche sur ce Mac. Si vous désactivez cette option, l’app les retire.
 - Les sauvegardes des réglages, enregistrées uniquement où vous le choisissez. Elles contiennent vos abonnements, règles de sites et dossiers : traitez-les comme privées.
+- L’app garde quelques copies récentes de la liste des téléchargements dans le dossier FluxLocal, afin de pouvoir réparer une liste endommagée. Elles peuvent encore mentionner des téléchargements que vous avez supprimés de la liste. Vous pouvez effacer toutes les copies dans Fichier → Restaurer la liste des téléchargements….
 - Les commentaires et descriptions que vous enregistrez contiennent des textes écrits par d’autres personnes, souvent avec leur nom. Respectez leur vie privée si vous transmettez ces fichiers.
+- Un chat en direct enregistré provient du site de la diffusion et contient ce que les spectateurs ont écrit, avec leurs noms. Respectez leur vie privée si vous le transmettez.
 - Le fichier servant à déplacer des téléchargements vers un autre Mac contient les liens et les parties déjà téléchargées. Ne le donnez qu’à des personnes de confiance.
 - Le presse-papiers n’est lu que si vous activez « Surveiller les liens de téléchargement dans le presse-papiers ».
 - Si vous choisissez un raccourci à exécuter après chaque téléchargement, le fichier terminé lui est transmis.
@@ -113,6 +115,7 @@ L'extension ne fonctionne pas dans les fenêtres privées, sauf si vous l'autori
 - Tant que la fenêtre des appareils à proximité est ouverte, ou si vous autorisez la réception après sa fermeture, votre Mac communique son nom et son adresse au réseau local. Les autres personnes de ce réseau peuvent les voir. Les fichiers passent directement d’un appareil à l’autre, sans serveur sur internet.
 - Les transferts entre deux apps sont chiffrés, sauf si l’autre appareil a désactivé le chiffrement. La page pour navigateurs n’est pas chiffrée, utilisez-la donc uniquement sur des réseaux de confiance.
 - Si vous connectez un NAS, les liens que vous lui envoyez et la liste des téléchargements y sont conservés, et le NAS contacte lui-même les sites. La clé reste dans le dossier FluxLocal jusqu’à ce que vous déconnectiez le NAS. Les requêtes sont signées, mais pas chiffrées. Le serveur n’envoie rien à l’auteur.
+- Si vous activez le podcast pour téléphone, votre Mac propose les fichiers ajoutés sur votre réseau local. Toute personne de ce réseau qui a l’adresse peut les lire et les copier, et la connexion n’est pas chiffrée. Cela cesse lorsque vous désactivez la fonction, retirez les fichiers, révoquez l’accès ou quittez l’app.
 - Un assistant IA que vous connectez peut voir votre liste de téléchargements. La politique de confidentialité de son fournisseur s’applique à ce qu’il en fait.
 
 ## 9. Ce que l'app ne fait pas
@@ -126,7 +129,7 @@ L'extension ne fonctionne pas dans les fenêtres privées, sauf si vous l'autori
 ## 10. Comment vos données sont protégées
 
 - L'app envoie le moins de données possible, et la plupart des connexions restent désactivées jusqu'à ce que vous utilisiez la fonction. Elle vérifie les certificats des connexions chiffrées et refuse un serveur SFTP dont l'identité a changé.
-- Les modules fonctionnent à part, sans accès à vos fichiers, à vos réglages ni à vos connexions. Les téléphones et les autres programmes ont besoin d'une clé et ne peuvent ni supprimer de tâches, ni lire vos fichiers, ni changer les réglages.
+- Les modules fonctionnent séparément, sans accès à vos fichiers, réglages ou connexions. Les téléphones et les autres programmes ont besoin d’une clé et ne peuvent ni supprimer des tâches ni modifier des réglages. Parmi vos fichiers, ils ne peuvent lire que ceux que vous avez ajoutés au podcast pour téléphone.
 - Aucun logiciel n'est totalement sûr. Tenez à jour macOS, votre navigateur et l'app. SECURITY.md, dans le projet, explique comment signaler un problème de sécurité en privé.
 - Comme l'auteur ne détient aucune donnée sur vous, une intrusion chez lui ne pourrait pas révéler vos téléchargements. Si un site que vous avez utilisé subit une fuite de données, c'est à ce site de vous en informer.
 

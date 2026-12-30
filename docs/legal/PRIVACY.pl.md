@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Data wejścia w życie: 2027-01-02
+Data wejścia w życie: 2027-01-03
 
 ## W skrócie
 
@@ -38,7 +38,9 @@ Ta polityka dotyczy programu Download Manager („aplikacja”) i jego rozszerze
 - Napisy tłumaczy macOS na twoim Macu, a aplikacja niczego nie wysyła. macOS może pobierać języki od Apple.
 - Jeśli pozwolisz Spotlight znajdować pobrane pliki, aplikacja przekaże macOS ich nazwy, położenie, witryny i notatki do wyszukiwania na tym Macu. Po wyłączeniu tej opcji aplikacja je usunie.
 - Kopie zapasowe ustawień, zapisywane tylko tam, gdzie wybierzesz. Zawierają subskrypcje, reguły witryn i foldery, więc traktuj je jako prywatne.
+- Aplikacja przechowuje w folderze FluxLocal kilka ostatnich kopii listy pobrań, aby móc naprawić uszkodzoną listę. Mogą one nadal zawierać pobrania usunięte z listy. Wszystkie kopie możesz usunąć w Plik → Przywróć listę pobierania….
 - Zapisywane komentarze i opisy zawierają teksty innych osób, często z ich nazwami. Szanuj ich prywatność, gdy przekazujesz te pliki dalej.
+- Zapisany czat na żywo pochodzi z witryny transmisji i zawiera wypowiedzi widzów wraz z ich nazwami. Szanuj ich prywatność, jeśli go komuś przekazujesz.
 - Plik do przenoszenia pobrań na innego Maca zawiera linki i pobrane już części. Przekazuj go tylko zaufanym osobom.
 - Schowek jest odczytywany tylko po włączeniu „Obserwuj schowek w poszukiwaniu odnośników”.
 - Jeśli wybierzesz skrót uruchamiany po każdym pobraniu, otrzyma on ukończony plik.
@@ -113,6 +115,7 @@ Rozszerzenie nie działa w oknach prywatnych, chyba że pozwolisz na to w ustawi
 - Gdy okno urządzeń w pobliżu jest otwarte albo gdy zezwolisz na odbieranie po jego zamknięciu, Mac podaje w sieci lokalnej swoją nazwę i adres. Inne osoby w tej sieci mogą je zobaczyć. Pliki trafiają bezpośrednio z urządzenia na urządzenie, bez serwera w internecie.
 - Transfery między dwiema aplikacjami są szyfrowane, chyba że drugie urządzenie to wyłączyło. Strona dla przeglądarek nie jest szyfrowana, więc używaj jej tylko w zaufanych sieciach.
 - Jeśli połączysz NAS, wysłane do niego linki i lista pobrań są przechowywane na nim, a NAS sam łączy się z witrynami. Klucz pozostaje w folderze FluxLocal, dopóki nie odłączysz NAS. Żądania są podpisane, ale nie szyfrowane. Serwer nic nie wysyła autorowi.
+- Jeśli włączysz podcast na telefon, Mac udostępnia dodane pliki w sieci lokalnej. Każdy w tej sieci, kto ma adres, może je odtwarzać i kopiować, a połączenie nie jest szyfrowane. Udostępnianie kończy się, gdy wyłączysz tę funkcję, usuniesz pliki, cofniesz dostęp lub zamkniesz aplikację.
 - Podłączony asystent AI widzi twoją listę pobierania. Do tego, co z nią zrobi, stosuje się polityka prywatności jego dostawcy.
 
 ## 9. Czego aplikacja nie robi
@@ -126,7 +129,7 @@ Rozszerzenie nie działa w oknach prywatnych, chyba że pozwolisz na to w ustawi
 ## 10. Jak chronione są twoje dane
 
 - Aplikacja wysyła jak najmniej, a większość połączeń jest wyłączona, dopóki nie użyjesz danej funkcji. Sprawdza certyfikaty połączeń szyfrowanych i odrzuca serwer SFTP, którego tożsamość się zmieniła.
-- Wtyczki działają oddzielnie, bez dostępu do twoich plików, ustawień i logowania. Telefony i inne programy potrzebują klucza i nie mogą usuwać zadań, czytać twoich plików ani zmieniać ustawień.
+- Wtyczki działają oddzielnie, bez dostępu do twoich plików, ustawień i logowania. Telefony i inne programy potrzebują klucza i nie mogą usuwać zadań ani zmieniać ustawień. Z twoich plików mogą czytać tylko te, które dodasz do podcastu na telefon.
 - Żadne oprogramowanie nie jest całkowicie bezpieczne. Aktualizuj macOS, przeglądarkę i aplikację. SECURITY.md w projekcie wyjaśnia, jak prywatnie zgłosić problem z bezpieczeństwem.
 - Autor nie ma danych o tobie, więc włamanie do niego nie mogłoby ujawnić twoich pobrań. Jeśli dojdzie do wycieku danych ze strony, z której korzystasz, to ta strona powinna cię o tym poinformować.
 

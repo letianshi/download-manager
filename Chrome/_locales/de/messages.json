@@ -565,5 +565,20 @@
 },
 "s178": {
 "message": "Sichern"
+},
+"s179": {
+"message": "Wiederherstellen"
+},
+"s180": {
+"message": "Tags"
+},
+"s181": {
+"message": "Format"
+},
+"s182": {
+"message": "Starten"
+},
+"s183": {
+"message": "Alle"
 }
 }

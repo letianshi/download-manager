@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Fecha de entrada en vigor: 2027-01-02
+Fecha de entrada en vigor: 2027-01-03
 
 ## En pocas palabras
 
@@ -38,7 +38,9 @@ Esta política se aplica a Download Manager («la app») y a su extensión para 
 - macOS traduce los subtítulos en tu Mac y la app no sube nada. macOS puede descargar idiomas de Apple.
 - Si permites que Spotlight encuentre tus descargas, la app entrega a macOS sus nombres, ubicaciones, sitios y notas para buscarlas en este Mac. Si lo desactivas, la app los retira.
 - Copias de los ajustes, que se guardan solo donde tú elijas. Incluyen tus suscripciones, reglas de sitios y carpetas, así que trátalas como privadas.
+- La aplicación guarda varias copias recientes de la lista de descargas en la carpeta FluxLocal para poder reparar una lista dañada. Pueden seguir incluyendo descargas que borraste de la lista. Puedes borrar todas las copias en Archivo → Restaurar la lista de descargas….
 - Los comentarios y descripciones que guardas contienen lo que escribieron otras personas, a menudo con su nombre. Respeta su privacidad si compartes estos archivos.
+- Un chat en directo guardado procede del sitio de la emisión y contiene lo que escribieron los espectadores, con sus nombres. Respeta su privacidad si se lo pasas a alguien.
 - El archivo para trasladar descargas a otro Mac contiene los enlaces y las partes ya descargadas. Dáselo solo a personas de confianza.
 - El portapapeles solo se lee si activas «Vigilar el portapapeles en busca de enlaces de descarga».
 - Si eliges un atajo que se ejecute después de cada descarga, recibe el archivo terminado.
@@ -113,6 +115,7 @@ La extensión no funciona en ventanas privadas salvo que lo permitas en los ajus
 - Mientras la ventana de dispositivos cercanos está abierta, o si permites recibir archivos después de cerrarla, tu Mac comunica su nombre y su dirección a la red local. Los demás usuarios de esa red pueden verlos. Los archivos van directamente de un dispositivo a otro, sin pasar por un servidor de internet.
 - Las transferencias entre dos apps están cifradas, salvo que el otro dispositivo lo haya desactivado. La página para navegadores no está cifrada, así que úsala solo en redes de confianza.
 - Si conectas un NAS, los enlaces que le envías y la lista de descargas se guardan allí, y el NAS se conecta a los sitios por sí mismo. La clave permanece en la carpeta FluxLocal hasta que desconectes el NAS. Las solicitudes van firmadas, pero no cifradas. El servidor no envía nada al autor.
+- Si activas el pódcast para el móvil, tu Mac ofrece en la red local los archivos que añadiste. Cualquiera de esa red que tenga la dirección puede reproducirlos y copiarlos, y la conexión no está cifrada. Esto termina cuando lo desactivas, quitas los archivos, revocas el acceso o cierras la aplicación.
 - Un asistente de IA que conectes puede ver tu lista de descargas. Lo que haga con ella se rige por la política de privacidad de su proveedor.
 
 ## 9. Lo que la aplicación no hace
@@ -126,7 +129,7 @@ La extensión no funciona en ventanas privadas salvo que lo permitas en los ajus
 ## 10. Cómo se protegen tus datos
 
 - La aplicación envía lo mínimo posible y la mayoría de las conexiones están desactivadas hasta que usas la función. Comprueba los certificados de las conexiones cifradas y rechaza un servidor SFTP cuya identidad haya cambiado.
-- Los complementos se ejecutan por separado, sin acceso a tus archivos, ajustes ni inicios de sesión. Los teléfonos y otros programas necesitan una clave, y no pueden borrar tareas, leer tus archivos ni cambiar ajustes.
+- Los complementos se ejecutan por separado, sin acceso a tus archivos, ajustes ni inicios de sesión. Los teléfonos y otros programas necesitan una clave, y no pueden borrar tareas ni cambiar ajustes. De tus archivos, solo pueden leer los que añadiste al pódcast para el móvil.
 - Ningún software es completamente seguro. Mantén al día macOS, tu navegador y la aplicación. SECURITY.md, en el proyecto, explica cómo comunicar un problema de seguridad en privado.
 - Como el autor no tiene datos sobre ti, un ataque contra el autor no podría revelar tus descargas. Si un sitio que usaste sufre una filtración, es ese sitio quien debe informarte.
 

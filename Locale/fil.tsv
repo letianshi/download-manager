@@ -866,3 +866,89 @@ AV1（文件最小）	AV1 (pinakamaliit na file)
 磁盘空间不足	Kulang ang espasyo sa disk
 无法下载这个网址	Hindi ma-download ang address na ito
 服务器缺少 FFmpeg 或 yt-dlp	Walang FFmpeg o yt-dlp sa server
+磁盘空间不够，还差 {}	Kulang ang espasyo sa disk, kailangan pa ng {}
+没有找到硬盘“{}”，插上后自动继续	Hindi nakakonekta ang drive na “{}”. Magpapatuloy ang download kapag bumalik ito.
+先让急着用的文件下载	Hinihintay ang file na kailangan mo muna
+有 {} 条下载记录损坏，其余已保留	Iniwan ang {} sirang tala ng download. Maayos ang iba.
+下载列表损坏或丢失，已用 {} 的备份恢复	Sira o nawawala ang listahan ng download. Ibinalik ito mula sa backup noong {}.
+下载列表损坏，没有可用的备份。原文件已另存。	Sira ang listahan ng download at walang backup. Itinabi ang orihinal na file.
+还没有备份	Wala pang backup
+恢复下载列表…	Ibalik ang listahan ng download…
+补回备份里有、现在没有的记录。现有的记录不变。	Ibinabalik ang mga talang nasa backup pero wala ngayon. Hindi magbabago ang mga kasalukuyang tala.
+恢复	Ibalik
+删除全部备份	Burahin ang lahat ng backup
+定时下载…	Itakda ang oras…
+到时间自动开始。应用需保持打开，Mac 不能睡眠。	Kusang magsisimula sa oras na ito. Panatilihing bukas ang app at gising ang Mac.
+马上下载，其他的先停	I-download na ngayon, i-pause ang iba
+慢速模式	Mabagal na mode
+恢复全速	Bumalik sa buong bilis
+30 分钟	30 minuto
+1 小时	1 oras
+直到手动恢复	Hanggang i-off ko
+下载复制的链接	I-download ang kinopyang link
+复制的链接只存声音	I-save lang ang tunog ng kinopyang link
+打开快速操作	Buksan ang mabilisang aksyon
+快速操作…	Mabilisang aksyon…
+快速操作	Mabilisang aksyon
+剪贴板里没有链接	Walang link sa clipboard
+已添加	Naidagdag
+在任何应用里都能用。先复制链接，再按快捷键。	Gumagana ang mga ito sa anumang app. Kumopya ng link, saka pindutin ang shortcut.
+请按快捷键…	Pumindot ng shortcut…
+点这里设置	I-click para itakda
+清除	I-clear
+已被别的应用占用	Ginagamit ng ibang app
+快捷键…	Mga shortcut…
+快捷键	Mga shortcut
+标签…	Mga tag…
+标签	Mga tag
+新建标签…	Bagong tag…
+给下载加上自己的标签。标签可以有自己的保存位置，加上后未开始的任务会存到那里。	Markahan ang mga download gamit ang sarili mong tag. Puwedeng may sariling folder ang tag, at doon mase-save ang mga download na hindi pa nagsisimula.
+标签名称	Pangalan ng tag
+输入任务名或功能名	I-type ang pangalan ng download o aksyon
+↑↓ 选择，回车执行	↑↓ para pumili, Return para patakbuhin
+计算校验值…	Mga checksum…
+校验值	Mga checksum
+无法写入，请检查文件夹权限	Hindi makapagsulat dito. Tingnan ang mga pahintulot ng folder.
+HDR 视频不能这样处理，颜色会变	Hindi puwedeng iproseso nang ganito ang mga HDR video dahil magbabago ang mga kulay
+没有找到可以去掉的停顿	Walang nakitang tahimik na bahagi na aalisin
+没有聊天记录。直播结束后网站可能要过一会儿才提供。	Walang nakitang chat. Maaaring matagalan bago ito ibigay ng site matapos ang stream.
+字幕工具…	Mga gamit sa subtitle…
+字幕工具	Mga gamit sa subtitle
+推后几秒	Antala sa segundo
+负数表示提前，例如 -1.5	Gumamit ng negatibong numero para mas maaga itong lumabas, gaya ng -1.5
+格式	Format
+印进画面后不能关掉，任何播放器都能看到。要重新编码视频，时间较长。原文件都会保留。	Lumalabas sa lahat ng player ang subtitle na nakatatak sa larawan at hindi ito maio-off. Muling ie-encode ang video kaya matatagalan. Mananatili ang mga orihinal.
+印进画面	Itatak sa video
+保存字幕	I-save ang subtitle
+剪辑…	I-edit…
+剪辑	I-edit
+旋转	I-rotate
+裁剪画面	I-crop
+左右翻转	Baligtarin mula kaliwa pakanan
+去掉没人说话的停顿	Alisin ang mga tahimik na bahagi
+减少背景噪音	Bawasan ang ingay sa background
+裁剪时保留画面中间。另存为新文件，原文件会保留。	Pinapanatili ng pag-crop ang gitna ng larawan. Bagong file ang resulta at mananatili ang orihinal.
+开始	Simulan
+搜索字幕…	Maghanap sa subtitle…
+搜索字幕	Maghanap sa subtitle
+输入视频里说过的话	I-type ang isang bagay na sinabi sa video
+这种格式不能在这里播放，已用别的应用打开	Hindi mapi-play dito ang format na ito, kaya binuksan ito sa ibang app
+还没有带字幕的视频。请先下载或自动生成字幕。	Wala pang video na may subtitle. Mag-download o gumawa muna ng subtitle.
+点一句，从那里开始播放	I-click ang isang linya para mag-play mula roon
+手机播客…	Podcast para sa telepono…
+手机播客	Podcast para sa telepono
+放进手机播客	Idagdag sa podcast para sa telepono
+播客订阅地址	Address ng podcast feed
+还没有放进来的文件	Wala pang naidagdag na file
+让手机收听选中的音频和视频	I-play sa telepono ang mga audio at video na pinili mo
+手机和 Mac 连同一个 Wi-Fi，扫码就能播放，也可以把订阅地址加进播客应用。内容没有加密传送，请只在信任的网络使用。	Kapag nasa parehong Wi-Fi ang telepono at Mac, i-scan ang code para mag-play, o idagdag ang address ng feed sa isang podcast app. Ipinapadala ang mga file nang walang encryption, kaya gamitin lang ito sa mga network na pinagkakatiwalaan mo.
+要用在手机上直接读取地址的播客应用。靠自家服务器读取的应用连不到你的 Mac。	Gumamit ng podcast app na nagbabasa ng feed sa mismong telepono. Hindi maaabot ang Mac mo ng mga app na kumukuha ng feed sa sarili nilang server.
+订阅里下载好的自动放进来	Awtomatikong idagdag ang mga natapos na download mula sa mga subscription
+移除	Alisin
+在下载列表里右键点音频或视频，选“放进手机播客”。	Sa listahan ng download, i-right-click ang audio o video file at piliin ang “Idagdag sa podcast para sa telepono”.
+直播聊天记录（YouTube、Twitch）	Live chat (YouTube, Twitch)
+只保留最近	Panatilihin lang ang pinakabago
+全部	Lahat
+超出的已下载内容会移到废纸篓。	Napupunta sa Basurahan ang mga lumang natapos na download.
+支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV、SFTP、FTP 文件夹，网页形式的文件目录（Index of）和网上的 ZIP 文件。	Gumagana sa mga pampublikong link ng GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive at pixeldrain, sa mga folder ng WebDAV, SFTP at FTP, sa mga listahan ng folder sa web (“Index of”), at sa mga ZIP file sa web.
+定于 {}	Nakatakda sa {}

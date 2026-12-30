@@ -866,3 +866,89 @@ AV1（文件最小）	AV1 (tệp nhỏ nhất)
 磁盘空间不足	Không đủ dung lượng ổ đĩa
 无法下载这个网址	Không tải được địa chỉ này
 服务器缺少 FFmpeg 或 yt-dlp	Máy chủ thiếu FFmpeg hoặc yt-dlp
+磁盘空间不够，还差 {}	Không đủ dung lượng đĩa, còn thiếu {}
+没有找到硬盘“{}”，插上后自动继续	Ổ đĩa “{}” chưa được kết nối. Khi có lại, việc tải sẽ tiếp tục.
+先让急着用的文件下载	Đang chờ tệp bạn cần trước
+有 {} 条下载记录损坏，其余已保留	Đã bỏ qua {} mục tải bị hỏng. Các mục còn lại vẫn ổn.
+下载列表损坏或丢失，已用 {} 的备份恢复	Danh sách tải xuống bị hỏng hoặc bị mất. Đã khôi phục từ bản sao lưu {}.
+下载列表损坏，没有可用的备份。原文件已另存。	Danh sách tải xuống bị hỏng và không có bản sao lưu. Tệp gốc đã được cất riêng.
+还没有备份	Chưa có bản sao lưu
+恢复下载列表…	Khôi phục danh sách tải xuống…
+补回备份里有、现在没有的记录。现有的记录不变。	Thêm lại các mục có trong bản sao lưu nhưng hiện không có. Các mục hiện tại không thay đổi.
+恢复	Khôi phục
+删除全部备份	Xóa mọi bản sao lưu
+定时下载…	Hẹn giờ…
+到时间自动开始。应用需保持打开，Mac 不能睡眠。	Tự bắt đầu vào giờ này. Hãy để ứng dụng mở và giữ Mac không ngủ.
+马上下载，其他的先停	Tải ngay, tạm dừng mục khác
+慢速模式	Chế độ chậm
+恢复全速	Trở lại tốc độ tối đa
+30 分钟	30 phút
+1 小时	1 giờ
+直到手动恢复	Đến khi tôi tắt
+下载复制的链接	Tải liên kết đã sao chép
+复制的链接只存声音	Chỉ lưu âm thanh của liên kết đã sao chép
+打开快速操作	Mở thao tác nhanh
+快速操作…	Thao tác nhanh…
+快速操作	Thao tác nhanh
+剪贴板里没有链接	Không có liên kết trong bảng nhớ tạm
+已添加	Đã thêm
+在任何应用里都能用。先复制链接，再按快捷键。	Dùng được trong mọi ứng dụng. Sao chép liên kết rồi nhấn phím tắt.
+请按快捷键…	Nhấn phím tắt…
+点这里设置	Bấm để đặt
+清除	Xóa hết
+已被别的应用占用	Ứng dụng khác đang dùng
+快捷键…	Phím tắt…
+快捷键	Phím tắt
+标签…	Thẻ…
+标签	Thẻ
+新建标签…	Thẻ mới…
+给下载加上自己的标签。标签可以有自己的保存位置，加上后未开始的任务会存到那里。	Đánh dấu các mục tải bằng thẻ của riêng bạn. Thẻ có thể có thư mục riêng, nơi lưu các mục chưa bắt đầu tải.
+标签名称	Tên thẻ
+输入任务名或功能名	Nhập tên mục tải hoặc thao tác
+↑↓ 选择，回车执行	↑↓ để chọn, Return để chạy
+计算校验值…	Mã kiểm tra…
+校验值	Mã kiểm tra
+无法写入，请检查文件夹权限	Không thể ghi vào đây. Hãy kiểm tra quyền của thư mục.
+HDR 视频不能这样处理，颜色会变	Không thể xử lý video HDR theo cách này vì màu sẽ thay đổi
+没有找到可以去掉的停顿	Không tìm thấy khoảng lặng để bỏ
+没有聊天记录。直播结束后网站可能要过一会儿才提供。	Không tìm thấy trò chuyện. Sau khi phát trực tiếp kết thúc, trang có thể mất một lúc mới cung cấp.
+字幕工具…	Công cụ phụ đề…
+字幕工具	Công cụ phụ đề
+推后几秒	Trễ bao nhiêu giây
+负数表示提前，例如 -1.5	Dùng số âm để hiện sớm hơn, ví dụ -1.5
+格式	Định dạng
+印进画面后不能关掉，任何播放器都能看到。要重新编码视频，时间较长。原文件都会保留。	Phụ đề in vào hình hiện trong mọi trình phát và không tắt được. Video được mã hóa lại nên mất một lúc. Các tệp gốc được giữ lại.
+印进画面	In vào video
+保存字幕	Lưu phụ đề
+剪辑…	Chỉnh sửa…
+剪辑	Chỉnh sửa
+旋转	Xoay
+裁剪画面	Cắt khung hình
+左右翻转	Lật trái sang phải
+去掉没人说话的停顿	Bỏ khoảng lặng
+减少背景噪音	Giảm tiếng ồn nền
+裁剪时保留画面中间。另存为新文件，原文件会保留。	Khi cắt, phần giữa của hình được giữ lại. Kết quả là tệp mới và tệp gốc vẫn còn.
+开始	Bắt đầu
+搜索字幕…	Tìm trong phụ đề…
+搜索字幕	Tìm trong phụ đề
+输入视频里说过的话	Nhập điều được nói trong video
+这种格式不能在这里播放，已用别的应用打开	Không phát được định dạng này ở đây nên đã mở bằng ứng dụng khác
+还没有带字幕的视频。请先下载或自动生成字幕。	Chưa có video nào có phụ đề. Hãy tải hoặc tạo phụ đề trước.
+点一句，从那里开始播放	Bấm vào một dòng để phát từ đó
+手机播客…	Podcast cho điện thoại…
+手机播客	Podcast cho điện thoại
+放进手机播客	Thêm vào podcast cho điện thoại
+播客订阅地址	Địa chỉ nguồn cấp podcast
+还没有放进来的文件	Chưa thêm tệp nào
+让手机收听选中的音频和视频	Phát trên điện thoại âm thanh và video bạn chọn
+手机和 Mac 连同一个 Wi-Fi，扫码就能播放，也可以把订阅地址加进播客应用。内容没有加密传送，请只在信任的网络使用。	Khi điện thoại và Mac dùng chung Wi-Fi, hãy quét mã để phát hoặc thêm địa chỉ nguồn cấp vào ứng dụng podcast. Tệp được gửi không mã hóa, vì vậy chỉ dùng trên mạng bạn tin cậy.
+要用在手机上直接读取地址的播客应用。靠自家服务器读取的应用连不到你的 Mac。	Hãy dùng ứng dụng podcast đọc nguồn cấp ngay trên điện thoại. Ứng dụng lấy nguồn cấp qua máy chủ riêng không thể kết nối tới Mac của bạn.
+订阅里下载好的自动放进来	Tự động thêm các mục đã tải xong từ mục theo dõi
+移除	Gỡ
+在下载列表里右键点音频或视频，选“放进手机播客”。	Trong danh sách tải xuống, bấm chuột phải vào tệp âm thanh hoặc video rồi chọn “Thêm vào podcast cho điện thoại”.
+直播聊天记录（YouTube、Twitch）	Trò chuyện trực tiếp (YouTube, Twitch)
+只保留最近	Chỉ giữ các mục mới nhất
+全部	Tất cả
+超出的已下载内容会移到废纸篓。	Các mục cũ đã tải xong sẽ vào Thùng rác.
+支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV、SFTP、FTP 文件夹，网页形式的文件目录（Index of）和网上的 ZIP 文件。	Dùng được với liên kết công khai của GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive và pixeldrain, với thư mục WebDAV, SFTP và FTP, với danh sách thư mục trên web (“Index of”) và với tệp ZIP trên web.
+定于 {}	Hẹn lúc {}

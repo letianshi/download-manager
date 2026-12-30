@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Gäller från: 2027-01-02
+Gäller från: 2027-01-03
 
 ## I korthet
 
@@ -38,7 +38,9 @@ Den här policyn gäller Download Manager (”appen”) och dess webbläsartill�
 - Undertexter översätts av macOS på din Mac, och appen laddar inte upp något. macOS kan hämta språk från Apple.
 - Om du låter Spotlight hitta dina hämtningar ger appen macOS deras namn, platser, webbplatser och anteckningar för sökning på den här datorn. Stänger du av det tar appen bort dem igen.
 - Säkerhetskopior av inställningarna, som bara sparas där du väljer. De innehåller dina prenumerationer, webbplatsregler och mappar, så behandla dem som privata.
+- Appen sparar några nya kopior av hämtningslistan i mappen FluxLocal för att kunna reparera en skadad lista. De kan fortfarande innehålla hämtningar som du har raderat ur listan. Du kan radera alla kopior under Fil → Återställ hämtningslistan….
 - Kommentarer och beskrivningar som du sparar innehåller det andra har skrivit, ofta med deras namn. Respektera deras integritet om du delar filerna vidare.
+- En sparad livechatt kommer från sändningens webbplats och innehåller det tittarna skrev, med deras namn. Respektera deras integritet om du lämnar den vidare.
 - Filen för att flytta hämtningar till en annan Mac innehåller länkarna och de delar som redan hämtats. Ge den bara till personer du litar på.
 - Urklipp läses bara om du slår på ”Bevaka urklipp efter hämtningslänkar”.
 - Om du väljer en genväg som ska köras efter varje hämtning får den den färdiga filen.
@@ -113,6 +115,7 @@ Webbläsartillägget fungerar inte i privata fönster om du inte tillåter det i
 - Så länge fönstret för enheter i närheten är öppet, eller om du tillåter mottagning efter att det stängts, meddelar din Mac sitt namn och sin adress i det lokala nätverket. Andra i nätverket kan se dem. Filer går direkt från enhet till enhet, inte via en server på internet.
 - Överföringar mellan två appar är krypterade om inte den andra enheten har stängt av det. Sidan för webbläsare är inte krypterad, så använd den bara i nätverk du litar på.
 - Om du ansluter en NAS sparas länkarna du skickar och hämtningslistan där, och den kontaktar själv webbplatserna. Nyckeln ligger kvar i mappen FluxLocal tills du kopplar från din NAS. Förfrågningar är signerade men inte krypterade. Servern skickar inget till upphovspersonen.
+- Om du slår på podden för mobilen erbjuder din Mac filerna du lagt till i ditt lokala nätverk. Alla där som har adressen kan spela upp och kopiera dem, och anslutningen är inte krypterad. Det upphör när du stänger av funktionen, tar bort filerna, återkallar åtkomsten eller avslutar appen.
 - En AI-assistent som du ansluter kan se din hämtningslista. Leverantörens integritetspolicy gäller för vad den gör med listan.
 
 ## 9. Vad appen inte gör
@@ -126,7 +129,7 @@ Webbläsartillägget fungerar inte i privata fönster om du inte tillåter det i
 ## 10. Hur dina data skyddas
 
 - Appen skickar så lite som möjligt, och de flesta anslutningar är avstängda tills du använder funktionen. Den kontrollerar certifikaten för krypterade anslutningar och avvisar en SFTP-server vars identitet har ändrats.
-- Tillägg körs separat, utan åtkomst till dina filer, inställningar eller inloggningar. Telefoner och andra program behöver en nyckel och kan inte radera uppgifter, läsa dina filer eller ändra inställningar.
+- Tillägg körs separat, utan åtkomst till dina filer, inställningar eller inloggningar. Telefoner och andra program behöver en nyckel och kan inte radera uppgifter eller ändra inställningar. Av dina filer kan de bara läsa dem du har lagt till i podden för mobilen.
 - Ingen programvara är helt säker. Håll macOS, webbläsaren och appen uppdaterade. SECURITY.md i projektet förklarar hur du rapporterar ett säkerhetsproblem privat.
 - Eftersom upphovspersonen inte har några data om dig kan ett intrång där inte avslöja dina hämtningar. Om en webbplats du har använt drabbas av en dataläcka är det den webbplatsen som ska informera dig.
 

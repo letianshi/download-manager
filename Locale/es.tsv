@@ -866,3 +866,89 @@ AV1（文件最小）	AV1 (archivos más pequeños)
 磁盘空间不足	No hay suficiente espacio en disco
 无法下载这个网址	No se puede descargar esta dirección
 服务器缺少 FFmpeg 或 yt-dlp	Al servidor le falta FFmpeg o yt-dlp
+磁盘空间不够，还差 {}	No hay espacio suficiente en el disco, faltan {}
+没有找到硬盘“{}”，插上后自动继续	La unidad «{}» no está conectada. La descarga seguirá cuando vuelva.
+先让急着用的文件下载	Esperando al archivo que necesitas primero
+有 {} 条下载记录损坏，其余已保留	Se han omitido {} registros de descarga dañados. El resto está bien.
+下载列表损坏或丢失，已用 {} 的备份恢复	La lista de descargas estaba dañada o no existía. Se ha restaurado con la copia del {}.
+下载列表损坏，没有可用的备份。原文件已另存。	La lista de descargas está dañada y no hay copia de seguridad. El archivo original se ha guardado aparte.
+还没有备份	Aún no hay copias de seguridad
+恢复下载列表…	Restaurar la lista de descargas…
+补回备份里有、现在没有的记录。现有的记录不变。	Vuelve a añadir los registros que están en la copia y ahora faltan. Los registros actuales no cambian.
+恢复	Restaurar
+删除全部备份	Eliminar todas las copias de seguridad
+定时下载…	Programar…
+到时间自动开始。应用需保持打开，Mac 不能睡眠。	Empieza sola a esta hora. Mantén la app abierta y el Mac activo.
+马上下载，其他的先停	Descargar ahora y pausar las demás
+慢速模式	Modo lento
+恢复全速	Volver a la velocidad máxima
+30 分钟	30 minutos
+1 小时	1 hora
+直到手动恢复	Hasta que lo desactive
+下载复制的链接	Descargar el enlace copiado
+复制的链接只存声音	Guardar solo el sonido del enlace copiado
+打开快速操作	Abrir acciones rápidas
+快速操作…	Acciones rápidas…
+快速操作	Acciones rápidas
+剪贴板里没有链接	No hay ningún enlace en el portapapeles
+已添加	Añadido
+在任何应用里都能用。先复制链接，再按快捷键。	Funcionan en cualquier app. Copia un enlace y pulsa el atajo.
+请按快捷键…	Pulsa un atajo…
+点这里设置	Haz clic para definirlo
+清除	Vaciar
+已被别的应用占用	Lo usa otra app
+快捷键…	Atajos…
+快捷键	Atajos
+标签…	Etiquetas…
+标签	Etiquetas
+新建标签…	Nueva etiqueta…
+给下载加上自己的标签。标签可以有自己的保存位置，加上后未开始的任务会存到那里。	Marca las descargas con tus propias etiquetas. Una etiqueta puede tener su propia carpeta, donde se guardan las descargas que aún no han empezado.
+标签名称	Nombre de la etiqueta
+输入任务名或功能名	Escribe el nombre de una descarga o acción
+↑↓ 选择，回车执行	↑↓ para elegir, Retorno para ejecutar
+计算校验值…	Sumas de comprobación…
+校验值	Sumas de comprobación
+无法写入，请检查文件夹权限	No se puede escribir aquí. Comprueba los permisos de la carpeta.
+HDR 视频不能这样处理，颜色会变	Los vídeos HDR no se pueden procesar así porque cambiarían los colores
+没有找到可以去掉的停顿	No se han encontrado pausas que quitar
+没有聊天记录。直播结束后网站可能要过一会儿才提供。	No se ha encontrado el chat. El sitio puede tardar en ofrecerlo tras terminar el directo.
+字幕工具…	Herramientas de subtítulos…
+字幕工具	Herramientas de subtítulos
+推后几秒	Retraso en segundos
+负数表示提前，例如 -1.5	Usa un número negativo para mostrarlos antes, por ejemplo -1.5
+格式	Formato
+印进画面后不能关掉，任何播放器都能看到。要重新编码视频，时间较长。原文件都会保留。	Los subtítulos incrustados se ven en cualquier reproductor y no se pueden desactivar. El vídeo se vuelve a codificar, lo que tarda un rato. Los originales se conservan.
+印进画面	Incrustar en el vídeo
+保存字幕	Guardar subtítulos
+剪辑…	Editar…
+剪辑	Editar
+旋转	Girar
+裁剪画面	Recortar
+左右翻转	Voltear de izquierda a derecha
+去掉没人说话的停顿	Quitar pausas en silencio
+减少背景噪音	Reducir el ruido de fondo
+裁剪时保留画面中间。另存为新文件，原文件会保留。	Al recortar se conserva el centro de la imagen. El resultado es un archivo nuevo y el original se conserva.
+开始	Empezar
+搜索字幕…	Buscar en subtítulos…
+搜索字幕	Buscar en subtítulos
+输入视频里说过的话	Escribe algo que se dice en el vídeo
+这种格式不能在这里播放，已用别的应用打开	Este formato no se puede reproducir aquí, así que se ha abierto en otra app
+还没有带字幕的视频。请先下载或自动生成字幕。	Aún no hay vídeos con subtítulos. Descarga o genera subtítulos primero.
+点一句，从那里开始播放	Haz clic en una línea para reproducir desde ahí
+手机播客…	Pódcast para el móvil…
+手机播客	Pódcast para el móvil
+放进手机播客	Añadir al pódcast para el móvil
+播客订阅地址	Dirección del feed del pódcast
+还没有放进来的文件	Aún no hay archivos añadidos
+让手机收听选中的音频和视频	Reproducir en el móvil el audio y vídeo que elijas
+手机和 Mac 连同一个 Wi-Fi，扫码就能播放，也可以把订阅地址加进播客应用。内容没有加密传送，请只在信任的网络使用。	Con el móvil y el Mac en la misma red Wi-Fi, escanea el código para reproducir o añade la dirección del feed a una app de pódcast. Los archivos se envían sin cifrar, así que úsalo solo en redes de confianza.
+要用在手机上直接读取地址的播客应用。靠自家服务器读取的应用连不到你的 Mac。	Usa una app de pódcast que lea el feed en el propio móvil. Las que lo leen desde sus servidores no pueden llegar a tu Mac.
+订阅里下载好的自动放进来	Añadir automáticamente las descargas terminadas de las suscripciones
+移除	Quitar
+在下载列表里右键点音频或视频，选“放进手机播客”。	En la lista de descargas, haz clic derecho en un archivo de audio o vídeo y elige «Añadir al pódcast para el móvil».
+直播聊天记录（YouTube、Twitch）	Chat en directo (YouTube, Twitch)
+只保留最近	Conservar solo los últimos
+全部	Todos
+超出的已下载内容会移到废纸篓。	Las descargas terminadas más antiguas van a la papelera.
+支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV、SFTP、FTP 文件夹，网页形式的文件目录（Index of）和网上的 ZIP 文件。	Funciona con enlaces públicos de GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive y pixeldrain, con carpetas WebDAV, SFTP y FTP, con listados de carpetas web («Index of») y con archivos ZIP en la web.
+定于 {}	Programada para {}

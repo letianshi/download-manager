@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Ngày có hiệu lực: 2027-01-02
+Ngày có hiệu lực: 2027-01-03
 
 ## Tóm tắt
 
@@ -93,6 +93,7 @@ Các quy tắc này cũng áp dụng khi bạn trao đổi tệp với thiết b
 - Nếu bật quyền truy cập từ điện thoại, dòng lệnh, chương trình aria2 hoặc trợ lý AI, bất kỳ ai có khóa đều xem được lượt tải của bạn và thêm lượt mới. Hãy giữ kín khóa và mã ghép nối, và thu hồi khi không cần nữa.
 - Trợ lý AI có thể hiểu sai ý bạn. Hãy xem nó đã thêm gì trước khi tin vào đó.
 - Nếu bạn cài máy chủ trên NAS hoặc máy tính khác, bạn chịu trách nhiệm vận hành an toàn. Chỉ dùng trong mạng bạn tin tưởng và đừng mở cổng của nó ra internet.
+- Podcast cho điện thoại dành cho các thiết bị của chính bạn. Bất kỳ ai có địa chỉ đều có thể phát và sao chép các tệp bạn đã thêm, vì vậy chỉ đưa địa chỉ cho người khác nếu bạn được phép chia sẻ các tệp đó.
 - Nếu bạn thiết lập, ứng dụng có thể chạy một phím tắt hoặc tắt máy Mac khi tải xong. Hãy lưu công việc khác trước.
 
 ## 9. Kết quả xử lý

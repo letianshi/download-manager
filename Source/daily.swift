@@ -84,6 +84,7 @@ extension Model{
  func home(_ kind:String,_ u:URL?)->URL{rule(u)?.folder.map{URL(fileURLWithPath:$0)} ?? defaultDir(kind)}
  // 任务自己⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠的限速 > 网站规则 > 分时段 > 限速器，单位 MiB/s
  func cap(_ x:Item)->Int?{
+  if Holds.slow{return 1}
   if let r=x.speedLimit,r>0{return r}
   if let r=rule(x.url)?.rate,r>0{return r}
   if let p=prefs.plan,p.active(){return p.rate}

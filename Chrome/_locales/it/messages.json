@@ -565,5 +565,20 @@
 },
 "s178": {
 "message": "Salva"
+},
+"s179": {
+"message": "Ripristina"
+},
+"s180": {
+"message": "Tag"
+},
+"s181": {
+"message": "Formato"
+},
+"s182": {
+"message": "Avvia"
+},
+"s183": {
+"message": "Tutti"
 }
 }

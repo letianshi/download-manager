@@ -83,6 +83,7 @@ A căzut Wi-Fi-ul sau Mac-ul a intrat în repaus? Aplicația continuă singură.
 - **Alege fișiere de pe GitHub, Hugging Face sau Google Drive.** Lipește linkul și bifează ce vrei.
 - **Folosește telefonul sau un asistent AI.** Amândoi pot adăuga descărcări.
 - **Lăsați treaba unui NAS.** Instalați acolo micul server. Mac-ul sau telefonul trimite linkurile, iar el descarcă și cu Mac-ul oprit.
+- **Ascultați pe telefon.** Adăugați audio și video descărcate într-un flux de podcast accesibil doar din rețeaua dumneavoastră.
 
 <a id="look"></a>
 
@@ -102,6 +103,21 @@ A căzut Wi-Fi-ul sau Mac-ul a intrat în repaus? Aplicația continuă singură.
 <td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Vezi ce ai descărcat</b>, cu date păstrate doar pe Mac-ul tău</td>
 </tr>
 </table>
+
+<a id="speed"></a>
+
+## Cât de rapid este?
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%"><img src="../images/speed-each.svg" width="420" alt="Download Manager 1.8 seconds, web browser 12.7 seconds"><br><b>Site-ul permite 4 MB/s pe conexiune</b></td>
+<td align="center" valign="top" width="50%"><img src="../images/speed-all.svg" width="420" alt="Download Manager 2.6 seconds, web browser 3.1 seconds"><br><b>Fără limită pe conexiune, 20 MB/s în total</b></td>
+</tr>
+</table>
+
+Secunde pentru descărcarea aceluiași fișier de 48 MB pe un Mac, mediana a trei încercări. Albastru: Download Manager cu 8 conexiuni. Gri: un browser web. Măsurat cu un server de test pe același Mac. Site-urile reale dau alte rezultate.
+
+Mai multe conexiuni ajută doar când site-ul limitează fiecare conexiune. Dacă limita este conexiunea dumneavoastră la internet, câștigul este mic.
 
 <a id="install"></a>
 
@@ -155,6 +171,10 @@ Urmați pașii din Download Manager pentru a conecta Chrome:
 - **În plus:** schimb de fișiere cu dispozitive din apropiere (LocalSend), descărcarea galeriilor de imagini, extragerea câtorva fișiere dintr-un ZIP online, traducerea subtitrărilor pe Mac (macOS 15 sau mai nou), împărțirea videoclipurilor pe capitole, crearea de torrente și descărcarea numai prin VPN.
 - Așteaptă începerea transmisiunilor anunțate, unește mai multe fragmente, încadrează un videoclip într-o dimensiune și salvează versuri, descrieri și date pentru biblioteca media.
 - Folosește mai multe rețele deodată, programează cozile pe zile ale săptămânii, limitează descărcările per site și trimite un mesaj la final.
+- Etichete, acțiuni rapide cu ⌘K, scurtături care funcționează în orice aplicație și un mod lent când alții au nevoie de rețea.
+- Se oprește temporar când discul este plin sau deconectat, continuă singură și păstrează copii ale listei de descărcări.
+- Editează subtitrări, decupează și rotește videoclipuri, elimină pauzele, găsește ce s-a spus și salvează chatul live.
+- Descarcă dosare FTP și web întregi, cu structura lor, și poate păstra doar cele mai noi episoade ale unui abonament.
 - **Privat.** Fără cont, fără reclame și fără analiza utilizării. Extensia nu citește cookie-urile.
 
 <a id="limits"></a>
@@ -210,6 +230,7 @@ Elimină extensia, șterge aplicația, apoi dosarul Library/Application Support/
 
 Ghidurile detaliate sunt în engleză și chineză:
 
+- [Mesaje de eroare și ce puteți face](../errors.md)
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
 - [Server for a NAS](../server.md)

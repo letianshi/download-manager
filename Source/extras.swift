@@ -64,9 +64,11 @@ extension Model{
  @ViewBuilder func fileMenu(_ x:Item)->some View{
   if let f=x.file,!f.hasDirectoryPath{
    Divider()
+   self.castMenu(x)
    Button("核对文件…"){self.verify(x)}
+   Button("计算校验值…"){Sums.shared.open(x)}
    if FileTools.archive(f) != nil{Button("解压"){self.unpack(x)}}
-   if ["视频","音乐"].contains(classify(f.lastPathComponent)){Button("自动生成字幕…"){self.caption(x)};Button("翻译字幕…"){self.translate(x)};Button("按章节拆成多个文件"){self.chapters(x)};self.sideMenu(x)}
+   if ["视频","音乐"].contains(classify(f.lastPathComponent)){Button("自动生成字幕…"){self.caption(x)};Button("翻译字幕…"){self.translate(x)};Button("按章节拆成多个文件"){self.chapters(x)};self.sideMenu(x);self.studioMenu(x)}
    if classify(f.lastPathComponent)=="视频"{
     self.soundMenu(x)
     self.videoMenu(x)

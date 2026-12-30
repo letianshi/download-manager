@@ -83,6 +83,7 @@ Wi-Fi가 끊기거나 Mac이 잠자기에 들어갔나요? 앱이 알아서 이�
 - **GitHub, Hugging Face, Google Drive에서 파일 고르기.** 링크를 붙여 넣고 원하는 파일을 선택하세요.
 - **휴대폰이나 AI 도우미 사용하기.** 둘 다 다운로드를 추가할 수 있습니다.
 - **NAS에 맡기기.** NAS에 작은 서버를 설치하세요. Mac이나 휴대폰에서 링크를 보내면 Mac이 꺼져 있어도 계속 다운로드합니다.
+- **휴대폰으로 듣기.** 받은 오디오와 비디오를 내 네트워크에서만 열리는 팟캐스트 피드에 추가하세요.
 
 <a id="look"></a>
 
@@ -102,6 +103,21 @@ Wi-Fi가 끊기거나 Mac이 잠자기에 들어갔나요? 앱이 알아서 이�
 <td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>무엇을 받았는지 확인하세요.</b> 데이터는 Mac에만 남습니다</td>
 </tr>
 </table>
+
+<a id="speed"></a>
+
+## 얼마나 빠른가요?
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%"><img src="../images/speed-each.svg" width="420" alt="Download Manager 1.8 seconds, web browser 12.7 seconds"><br><b>사이트가 연결당 4 MB/초로 제한</b></td>
+<td align="center" valign="top" width="50%"><img src="../images/speed-all.svg" width="420" alt="Download Manager 2.6 seconds, web browser 3.1 seconds"><br><b>연결당 제한 없음, 합계 20 MB/초</b></td>
+</tr>
+</table>
+
+같은 Mac에서 같은 48 MB 파일을 받는 데 걸린 시간(초)이며, 세 번 측정한 값의 중앙값입니다. 파란색은 연결 8개를 쓴 Download Manager, 회색은 웹 브라우저입니다. 같은 Mac에서 실행한 테스트 서버로 측정했습니다. 실제 사이트에서는 결과가 다릅니다.
+
+연결을 늘리는 것은 사이트가 연결마다 속도를 제한할 때만 도움이 됩니다. 내 인터넷이 한계라면 차이가 작습니다.
 
 <a id="install"></a>
 
@@ -155,6 +171,10 @@ Download Manager의 안내에 따라 Chrome을 연결하세요:
 - **그 밖에:** 근처 기기와 파일 주고받기(LocalSend), 이미지 갤러리 다운로드, 온라인 ZIP에서 일부 파일만 꺼내기, Mac에서 자막 번역(macOS 15 이상), 챕터별 비디오 나누기, 토렌트 만들기, VPN으로만 다운로드.
 - 예정된 라이브 방송을 기다렸다 녹화하고, 여러 구간을 합치고, 동영상을 원하는 크기에 맞추고, 가사와 설명, 미디어 라이브러리 정보를 저장합니다.
 - 여러 네트워크를 동시에 사용하고, 요일별로 대기열을 예약하고, 사이트별 다운로드 수를 제한하고, 완료되면 메시지를 보냅니다.
+- 태그, ⌘K 빠른 동작, 어느 앱에서나 쓰는 단축키, 다른 사람이 네트워크를 쓸 때의 느린 모드.
+- 디스크가 가득 차거나 분리되면 멈췄다가 저절로 이어 받고, 다운로드 목록을 백업합니다.
+- 자막 편집, 비디오 자르기와 회전, 조용한 구간 제거, 비디오 속 말 찾기, 실시간 채팅 저장을 할 수 있습니다.
+- FTP와 웹 폴더를 구조 그대로 통째로 받고, 구독은 최신 회차만 남길 수 있습니다.
 - **개인 정보를 지킵니다.** 계정, 광고, 사용 분석이 없습니다. 확장 프로그램은 쿠키를 읽지 않습니다.
 
 <a id="limits"></a>
@@ -210,6 +230,7 @@ Apple의 공증을 받지 않았기 때문입니다. 공증에는 유료 개발�
 
 자세한 안내서는 영어와 중국어로 있습니다:
 
+- [오류 메시지와 해결 방법](../errors.md)
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
 - [Server for a NAS](../server.md)

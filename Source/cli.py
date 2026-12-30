@@ -4,6 +4,8 @@
   dm list [--json]           show downloads
   dm pause ID|all            pause
   dm resume ID|all           continue
+  flux first ID                download this one now, the others wait
+  flux slow [MINUTES|off]      slow mode: one download at a time, 1 MiB/s
   dm wait ID...              wait until these downloads finish
   dm mcp                     MCP server for AI assistants (stdio)"""
 import hashlib,hmac,http.client,json,os,secrets,sys,time
@@ -72,6 +74,8 @@ def main(a):
             for x in r:print(x['id'][:8],x['state'],size(x['total']) if x['total'] else '-',''.join(ch for ch in x['name'] if ch.isprintable()),sep='  ')
         return
     if c in('pause','resume') and len(a)==1:return print(call('POST','/api/'+c,{'id':find(a[0])})['count'])
+    if c=='first' and len(a)==1 and a[0]!='all':return print(call('POST','/api/first',{'id':find(a[0])})['count'])
+    if c=='slow' and len(a)<2 and (not a or a[0]=='off' or a[0].isdigit()):return print('on' if call('POST','/api/slow',{} if a==['off'] else {'minutes':int(a[0]) if a else 0})['slow'] else 'off')
     if c=='wait' and a:
         ids=[find(x) for x in a];idle=0
         while True:

@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Tarikh berkuat kuasa: 2027-01-02
+Tarikh berkuat kuasa: 2027-01-03
 
 ## Secara ringkas
 
@@ -38,7 +38,9 @@ Dasar ini meliputi Download Manager (“aplikasi”) dan sambungan pelayarnya.
 - Sari kata diterjemah oleh macOS pada Mac anda, dan aplikasi tidak memuat naik apa-apa. macOS mungkin memuat turun bahasa daripada Apple.
 - Jika anda membenarkan Spotlight mencari muat turun anda, aplikasi memberikan nama, lokasi, laman dan notanya kepada macOS untuk carian pada Mac ini. Apabila dimatikan, aplikasi mengalih keluarnya semula.
 - Sandaran tetapan, yang disimpan hanya di tempat pilihan anda. Sandaran ini mengandungi langganan, peraturan laman dan folder anda, jadi anggaplah ia peribadi.
+- Apl menyimpan beberapa salinan terkini senarai muat turun dalam folder FluxLocal supaya senarai yang rosak dapat dibaiki. Salinan itu mungkin masih mengandungi muat turun yang telah anda padam daripada senarai. Anda boleh memadam semua salinan di Fail → Pulihkan senarai muat turun….
 - Komen dan huraian yang anda simpan mengandungi tulisan orang lain, selalunya dengan nama mereka. Hormati privasi mereka jika anda memberikan fail ini kepada orang lain.
+- Sembang langsung yang disimpan datang daripada laman siaran dan mengandungi tulisan penonton beserta nama mereka. Hormati privasi mereka jika anda memberikannya kepada orang lain.
 - Fail untuk memindahkan muat turun ke Mac lain mengandungi pautan dan bahagian yang sudah dimuat turun. Berikan hanya kepada orang yang anda percayai.
 - Papan klip hanya dibaca jika anda menghidupkan “Pantau papan klip untuk pautan muat turun”.
 - Jika anda memilih pintasan untuk berjalan selepas setiap muat turun, fail yang siap dihantar kepadanya.
@@ -113,6 +115,7 @@ Sambungan pelayar tidak berjalan dalam tetingkap peribadi melainkan anda membena
 - Semasa tetingkap peranti berdekatan dibuka, atau jika anda membenarkan penerimaan selepas ia ditutup, Mac anda memaklumkan nama dan alamatnya kepada rangkaian setempat. Orang lain pada rangkaian itu boleh melihatnya. Fail dihantar terus dari peranti ke peranti, bukan melalui pelayan di internet.
 - Pemindahan antara dua aplikasi disulitkan, melainkan peranti lain mematikannya. Halaman untuk pelayar tidak disulitkan, jadi gunakan hanya pada rangkaian yang anda percayai.
 - Jika anda menyambungkan NAS, pautan yang anda hantar dan senarai muat turun disimpan di sana, dan NAS sendiri menghubungi laman. Kunci kekal dalam folder FluxLocal sehingga anda memutuskan sambungan NAS. Permintaan ditandatangani tetapi tidak disulitkan. Pelayan tidak menghantar apa-apa kepada pengarang.
+- Jika anda menghidupkan podcast untuk telefon, Mac menyediakan fail yang anda tambah pada rangkaian setempat. Sesiapa di situ yang mempunyai alamatnya boleh memainkan dan menyalinnya, dan sambungan tidak disulitkan. Ini berakhir apabila anda mematikannya, mengalih keluar fail, membatalkan akses atau menutup apl.
 - Pembantu AI yang anda sambungkan boleh melihat senarai muat turun anda. Dasar privasi pembekalnya terpakai pada apa yang dilakukannya dengan senarai itu.
 
 ## 9. Apa yang tidak dilakukan aplikasi
@@ -126,7 +129,7 @@ Sambungan pelayar tidak berjalan dalam tetingkap peribadi melainkan anda membena
 ## 10. Cara data anda dilindungi
 
 - Aplikasi menghantar sesedikit mungkin, dan kebanyakan sambungan dimatikan sehingga anda menggunakan cirinya. Ia memeriksa sijil sambungan yang disulitkan dan menolak pelayan SFTP yang identitinya telah berubah.
-- Pemalam berjalan berasingan, tanpa akses kepada fail, tetapan atau log masuk anda. Telefon dan program lain memerlukan kunci, dan tidak boleh memadamkan tugas, membaca fail anda atau mengubah tetapan.
+- Pemalam berjalan berasingan, tanpa akses kepada fail, tetapan atau log masuk anda. Telefon dan program lain memerlukan kunci, dan tidak boleh memadamkan tugas atau mengubah tetapan. Daripada fail anda, semuanya hanya boleh membaca fail yang anda tambah pada podcast untuk telefon.
 - Tiada perisian yang selamat sepenuhnya. Pastikan macOS, pelayar dan aplikasi sentiasa dikemas kini. SECURITY.md dalam projek menerangkan cara melaporkan masalah keselamatan secara tertutup.
 - Oleh sebab pembuat tiada data tentang anda, pencerobohan terhadap pembuat tidak dapat mendedahkan muat turun anda. Jika laman yang pernah anda gunakan mengalami kebocoran data, laman itulah yang perlu memaklumkan anda.
 

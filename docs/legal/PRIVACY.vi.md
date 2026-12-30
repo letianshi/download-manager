@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Ngày có hiệu lực: 2027-01-02
+Ngày có hiệu lực: 2027-01-03
 
 ## Tóm tắt
 
@@ -38,7 +38,9 @@ Chính sách này áp dụng cho Download Manager (“ứng dụng”) và tiệ
 - macOS dịch phụ đề ngay trên máy Mac của bạn và ứng dụng không tải gì lên. macOS có thể tải ngôn ngữ từ Apple.
 - Nếu bạn cho Spotlight tìm các tệp đã tải, ứng dụng sẽ đưa tên, vị trí, trang web và ghi chú của chúng cho macOS để tìm kiếm trên máy Mac này. Khi bạn tắt, ứng dụng sẽ gỡ chúng đi.
 - Bản sao lưu cài đặt, chỉ được lưu ở nơi bạn chọn. Chúng chứa các mục đăng ký theo dõi, quy tắc trang web và thư mục của bạn, vì vậy hãy giữ riêng tư.
+- Ứng dụng giữ một số bản sao gần đây của danh sách tải xuống trong thư mục FluxLocal để có thể sửa danh sách bị hỏng. Trong đó có thể vẫn còn các mục bạn đã xóa khỏi danh sách. Bạn có thể xóa mọi bản sao trong Tệp → Khôi phục danh sách tải xuống….
 - Bình luận và mô tả bạn lưu có nội dung do người khác viết, thường kèm tên của họ. Hãy tôn trọng quyền riêng tư của họ nếu bạn chuyển các tệp này cho người khác.
+- Trò chuyện trực tiếp đã lưu đến từ trang phát trực tiếp và chứa những gì người xem đã viết, kèm theo tên của họ. Hãy tôn trọng sự riêng tư của họ nếu bạn đưa nó cho người khác.
 - Tệp dùng để chuyển tải xuống sang máy Mac khác chứa liên kết và các phần đã tải. Chỉ đưa cho người bạn tin tưởng.
 - Bảng nhớ tạm chỉ được đọc nếu bạn bật “Theo dõi liên kết tải trong bộ nhớ tạm”.
 - Nếu bạn chọn một phím tắt để chạy sau mỗi lần tải, tệp đã tải xong sẽ được chuyển cho phím tắt đó.
@@ -113,6 +115,7 @@ Tiện ích không chạy trong cửa sổ riêng tư, trừ khi bạn cho phép
 - Khi cửa sổ thiết bị ở gần đang mở, hoặc nếu bạn cho phép nhận tệp sau khi đóng, máy Mac sẽ thông báo tên và địa chỉ của nó trong mạng nội bộ. Người khác trong mạng đó có thể thấy. Tệp đi thẳng từ thiết bị này sang thiết bị kia, không qua máy chủ trên internet.
 - Việc truyền giữa hai ứng dụng được mã hóa, trừ khi thiết bị kia đã tắt. Trang dành cho trình duyệt không được mã hóa, nên chỉ dùng trên mạng bạn tin tưởng.
 - Nếu bạn kết nối NAS, các liên kết bạn gửi và danh sách tải được lưu ở đó, và NAS tự kết nối tới các trang web. Khóa nằm trong thư mục FluxLocal cho đến khi bạn ngắt kết nối NAS. Yêu cầu có chữ ký nhưng không được mã hóa. Máy chủ không gửi gì cho tác giả.
+- Nếu bạn bật podcast cho điện thoại, máy Mac cung cấp các tệp bạn đã thêm trong mạng nội bộ. Bất kỳ ai ở đó có địa chỉ đều có thể phát và sao chép, và kết nối không được mã hóa. Việc này dừng lại khi bạn tắt tính năng, gỡ tệp, thu hồi quyền truy cập hoặc thoát ứng dụng.
 - Trợ lý AI bạn kết nối có thể thấy danh sách tải xuống của bạn. Chính sách quyền riêng tư của nhà cung cấp trợ lý áp dụng cho những gì trợ lý làm với danh sách đó.
 
 ## 9. Những gì ứng dụng không làm
@@ -126,7 +129,7 @@ Tiện ích không chạy trong cửa sổ riêng tư, trừ khi bạn cho phép
 ## 10. Dữ liệu của bạn được bảo vệ thế nào
 
 - Ứng dụng gửi đi ít nhất có thể, và phần lớn kết nối đều tắt cho đến khi bạn dùng tính năng đó. Nó kiểm tra chứng chỉ của kết nối mã hóa và từ chối máy chủ SFTP có danh tính đã thay đổi.
-- Phần bổ trợ chạy riêng biệt, không truy cập được tệp, thiết lập hay thông tin đăng nhập của bạn. Điện thoại và chương trình khác cần có khóa, và không thể xóa tác vụ, đọc tệp của bạn hay thay đổi thiết lập.
+- Phần bổ trợ chạy riêng biệt, không truy cập được tệp, thiết lập hay thông tin đăng nhập của bạn. Điện thoại và chương trình khác cần có khóa, và không thể xóa tác vụ hay thay đổi thiết lập. Trong số tệp của bạn, chúng chỉ đọc được những tệp bạn đã thêm vào podcast cho điện thoại.
 - Không phần mềm nào an toàn tuyệt đối. Hãy cập nhật macOS, trình duyệt và ứng dụng. SECURITY.md trong dự án giải thích cách báo riêng một vấn đề bảo mật.
 - Vì tác giả không có dữ liệu về bạn, việc tác giả bị xâm nhập không thể làm lộ lượt tải của bạn. Nếu một trang web bạn từng dùng bị rò rỉ dữ liệu, chính trang đó phải thông báo cho bạn.
 

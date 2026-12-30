@@ -83,6 +83,7 @@ Le Wi-Fi a coupé ou le Mac s’est mis en veille ? L’app continue toute seule
 - **Choisissez des fichiers sur GitHub, Hugging Face ou Google Drive.** Collez le lien et cochez ceux que vous voulez.
 - **Utilisez votre téléphone ou un assistant IA.** Les deux peuvent ajouter des téléchargements.
 - **Laisser un NAS télécharger.** Installez-y le petit serveur. Votre Mac ou votre téléphone envoie les liens, et il continue même quand le Mac est éteint.
+- **Écouter sur votre téléphone.** Ajoutez l’audio et les vidéos terminés à un flux de podcast accessible uniquement depuis votre réseau.
 
 <a id="look"></a>
 
@@ -102,6 +103,21 @@ Le Wi-Fi a coupé ou le Mac s’est mis en veille ? L’app continue toute seule
 <td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Voyez ce que vous avez téléchargé</b>, avec des données qui restent sur votre Mac</td>
 </tr>
 </table>
+
+<a id="speed"></a>
+
+## Quelle vitesse ?
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%"><img src="../images/speed-each.svg" width="420" alt="Download Manager 1.8 seconds, web browser 12.7 seconds"><br><b>Le site autorise 4 Mo/s par connexion</b></td>
+<td align="center" valign="top" width="50%"><img src="../images/speed-all.svg" width="420" alt="Download Manager 2.6 seconds, web browser 3.1 seconds"><br><b>Aucune limite par connexion, 20 Mo/s au total</b></td>
+</tr>
+</table>
+
+Secondes pour télécharger le même fichier de 48 Mo sur un Mac, médiane de trois essais. Bleu : Download Manager avec 8 connexions. Gris : un navigateur web. Mesuré avec un serveur de test sur le même Mac. Les vrais sites donnent d’autres résultats.
+
+Plusieurs connexions n’aident que si le site limite chacune d’elles. Si c’est votre accès à Internet qui limite, le gain est faible.
 
 <a id="install"></a>
 
@@ -155,6 +171,10 @@ Suivez les étapes dans Download Manager pour connecter Chrome :
 - **Et aussi :** échanger des fichiers avec des appareils à proximité (LocalSend), télécharger des galeries d’images, extraire quelques fichiers d’un ZIP en ligne, traduire des sous-titres sur votre Mac (macOS 15 ou ultérieur), découper des vidéos par chapitre, créer des torrents et télécharger uniquement via un VPN.
 - Attend le début des directs annoncés, réunit plusieurs extraits, ajuste une vidéo à une taille et enregistre paroles, descriptions et infos pour médiathèque.
 - Utilise plusieurs réseaux à la fois, planifie les files selon le jour, limite les téléchargements par site et envoie un message une fois terminé.
+- Des étiquettes, des actions rapides avec ⌘K, des raccourcis utilisables dans toutes les apps et un mode lent quand d’autres ont besoin du réseau.
+- Se met en pause quand le disque est plein ou débranché, reprend tout seul et sauvegarde la liste des téléchargements.
+- Modifie les sous-titres, recadre et pivote les vidéos, retire les silences, retrouve ce qui a été dit et enregistre les chats en direct.
+- Télécharge des dossiers FTP et web entiers avec leur structure et peut ne garder que les derniers épisodes d’un abonnement.
 - **Privé.** Ni compte, ni publicité, ni mesure d’audience. L’extension ne lit pas les cookies.
 
 <a id="limits"></a>
@@ -210,6 +230,7 @@ Retirez l'extension, supprimez l'app, puis le dossier Library/Application Suppor
 
 Les guides détaillés sont en anglais et en chinois :
 
+- [Messages d’erreur et solutions](../errors.md)
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
 - [Server for a NAS](../server.md)

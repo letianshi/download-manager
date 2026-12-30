@@ -102,11 +102,14 @@ final class Control:ObservableObject{
   case "GET /api/list":
    return (200,["items":model.items.prefix(200).map{x in
     var r:[String:Any]=["id":x.id.uuidString,"name":x.name,"state":trBrowser(x.status),"done":x.done,"total":x.total,"speed":x.speed,"active":model.active[x.id] != nil,"waiting":x.waiting,"finished":x.file != nil]
-    if !phone{r["path"]=x.file?.path;r["url"]=x.url.absoluteString};return r
+    if !phone{r["path"]=x.file?.path;r["url"]=x.url.absoluteString;r["tags"]=x.tags ?? []};return r
    }])
   case "POST /api/add":
    let list=(o["urls"] as? [String] ?? []).prefix(100),video=o["video"] as? Bool==true
    return (200,["added":list.compactMap{model.addRemote($0,video)}])
+  case "POST /api/first" where !phone:let l=chosen();if l.count==1{Holds.shared.urgent(l[0])};return (200,["count":l.count==1 ? 1:0])
+  case "POST /api/slow" where !phone:
+   let n=o["minutes"] as? Int;guard n==nil || (0...10080).contains(n!) else{return (400,[:])};Holds.shared.setSlow(n);return (200,["slow":Holds.slow])
   case "POST /api/pause":let l=chosen();model.pause(l);return (200,["count":l.count])
   case "POST /api/resume":
    let l=chosen().filter{model.active[$0.id]==nil && $0.state != "等待中 · 确认"}
@@ -128,7 +131,7 @@ extension Model{
   for x in l where x.file==nil && active[x.id]==nil{if let i=items.firstIndex(where:{$0.id==x.id}){items[i].state="等待中";items[i].scheduled=nil;items[i].queued=true}}
   save();pump()
  }
- func addRemote(_ s:String,_ video:Bool,name:String?=nil,referer:String?=nil,mirrors:[String]=[])->String?{
+ func addRemote(_ s:String,_ video:Bool,name:String?=nil,referer:String?=nil,mirrors:[String]=[],sound:String?=nil)->String?{
   guard s.count<16000 else{return nil};let read=Links.read(s),t=read.url,name=name ?? read.name,referer=referer ?? read.referer
   if let g=Magnet(t){addMagnet(g);return items.first{$0.btHash==g.hash}?.id.uuidString}
   guard let u=URL(string:t),["http","https","ftp"].contains(u.scheme?.lowercased() ?? ""),u.host != nil,u.user==nil,u.password==nil else{return nil}
@@ -137,7 +140,7 @@ extension Model{
   let given=name.map{Torrent.fileName(($0 as NSString).lastPathComponent)}
   let base=given ?? (raw.isEmpty || raw.hasPrefix(".") || raw.utf8.count>200 ? "download":raw)
   var x=Item(url:u,name:stream ? (base as NSString).deletingPathExtension+".mp4":base,count:conn(u),speedLimit:rate,stream:stream)
-  if stream,prefs.cap != nil || prefs.saveAs != nil{var v=VideoOptions();v.cap=prefs.cap;v.sound=prefs.saveAs;x.options=v}
+  if stream,prefs.cap != nil || prefs.saveAs != nil || sound != nil{var v=VideoOptions();v.cap=prefs.cap;v.sound=sound ?? prefs.saveAs;x.options=v}
   if let r=referer,r.count<2000,let f=URL(string:r),["http","https"].contains(f.scheme?.lowercased() ?? ""),f.host != nil,f.user==nil{x.referer=r}
   let more=mirrors.compactMap(URL.init(string:)).filter{["http","https"].contains($0.scheme?.lowercased() ?? "") && $0.host != nil && $0.user==nil && $0 != u};if !stream,!more.isEmpty{x.mirrors=more}
   x.queued=true;x.queueName=selectedQueue;if given==nil{arrange(&x)};enqueue(x);return x.id.uuidString

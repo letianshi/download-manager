@@ -866,3 +866,89 @@ AV1（文件最小）	AV1 (legkisebb fájlok)
 磁盘空间不足	Nincs elég hely a lemezen
 无法下载这个网址	Ez a cím nem tölthető le
 服务器缺少 FFmpeg 或 yt-dlp	A kiszolgálóról hiányzik az FFmpeg vagy a yt-dlp
+磁盘空间不够，还差 {}	Nincs elég lemezterület, {} hiányzik
+没有找到硬盘“{}”，插上后自动继续	A(z) „{}” meghajtó nincs csatlakoztatva. A letöltés folytatódik, ha visszakerül.
+先让急着用的文件下载	Várakozás az elsőként kért fájlra
+有 {} 条下载记录损坏，其余已保留	{} sérült letöltési bejegyzés kimaradt. A többi rendben van.
+下载列表损坏或丢失，已用 {} 的备份恢复	A letöltési lista sérült volt vagy hiányzott. Visszaállítva a következő mentésből: {}.
+下载列表损坏，没有可用的备份。原文件已另存。	A letöltési lista sérült, és nincs biztonsági mentés. Az eredeti fájlt félretettük.
+还没有备份	Még nincs biztonsági mentés
+恢复下载列表…	Letöltési lista visszaállítása…
+补回备份里有、现在没有的记录。现有的记录不变。	Visszateszi azokat a bejegyzéseket, amelyek a mentésben megvannak, de most hiányoznak. A jelenlegiek nem változnak.
+恢复	Visszaállítás
+删除全部备份	Összes biztonsági mentés törlése
+定时下载…	Időzítés…
+到时间自动开始。应用需保持打开，Mac 不能睡眠。	Ekkor magától elindul. Hagyd nyitva az appot, és tartsd ébren a Macet.
+马上下载，其他的先停	Letöltés most, a többi szüneteltetése
+慢速模式	Lassú mód
+恢复全速	Vissza a teljes sebességre
+30 分钟	30 perc
+1 小时	1 óra
+直到手动恢复	Amíg ki nem kapcsolom
+下载复制的链接	A másolt link letöltése
+复制的链接只存声音	Csak a hang mentése a másolt linkről
+打开快速操作	Gyorsműveletek megnyitása
+快速操作…	Gyorsműveletek…
+快速操作	Gyorsműveletek
+剪贴板里没有链接	Nincs link a vágólapon
+已添加	Hozzáadva
+在任何应用里都能用。先复制链接，再按快捷键。	Bármely appban működnek. Másolj ki egy linket, majd nyomd meg a billentyűparancsot.
+请按快捷键…	Nyomj meg egy billentyűparancsot…
+点这里设置	Kattints a beállításhoz
+清除	Ürítés
+已被别的应用占用	Egy másik app használja
+快捷键…	Billentyűparancsok…
+快捷键	Billentyűparancsok
+标签…	Címkék…
+标签	Címkék
+新建标签…	Új címke…
+给下载加上自己的标签。标签可以有自己的保存位置，加上后未开始的任务会存到那里。	Lásd el a letöltéseket saját címkékkel. Egy címkének lehet saját mappája, ide kerülnek a még el nem indult letöltések.
+标签名称	Címke neve
+输入任务名或功能名	Írd be egy letöltés vagy művelet nevét
+↑↓ 选择，回车执行	↑↓ választás, Return futtatás
+计算校验值…	Ellenőrzőösszegek…
+校验值	Ellenőrzőösszegek
+无法写入，请检查文件夹权限	Ide nem lehet írni. Ellenőrizd a mappa jogosultságait.
+HDR 视频不能这样处理，颜色会变	A HDR-videók így nem dolgozhatók fel, mert megváltoznának a színek
+没有找到可以去掉的停顿	Nincs eltávolítható szünet
+没有聊天记录。直播结束后网站可能要过一会儿才提供。	Nem található csevegés. Az adás vége után időbe telhet, mire az oldal elérhetővé teszi.
+字幕工具…	Felirateszközök…
+字幕工具	Felirateszközök
+推后几秒	Késleltetés másodpercben
+负数表示提前，例如 -1.5	Negatív számmal korábban jelennek meg, például -1.5
+格式	Formátum
+印进画面后不能关掉，任何播放器都能看到。要重新编码视频，时间较长。原文件都会保留。	A beégetett felirat minden lejátszóban látszik, és nem kapcsolható ki. A videót újra kell kódolni, ami eltart egy ideig. Az eredetik megmaradnak.
+印进画面	Beégetés a videóba
+保存字幕	Feliratok mentése
+剪辑…	Szerkesztés…
+剪辑	Szerkesztés
+旋转	Forgatás
+裁剪画面	Vágás
+左右翻转	Vízszintes tükrözés
+去掉没人说话的停顿	Néma szünetek eltávolítása
+减少背景噪音	Háttérzaj csökkentése
+裁剪时保留画面中间。另存为新文件，原文件会保留。	A vágás a kép közepét tartja meg. Új fájl készül, az eredeti megmarad.
+开始	Indítás
+搜索字幕…	Keresés a feliratokban…
+搜索字幕	Keresés a feliratokban
+输入视频里说过的话	Írj be valamit, ami elhangzik a videóban
+这种格式不能在这里播放，已用别的应用打开	Ez a formátum itt nem játszható le, ezért egy másik appban nyílt meg
+还没有带字幕的视频。请先下载或自动生成字幕。	Még nincs feliratos videó. Előbb tölts le vagy készíts feliratot.
+点一句，从那里开始播放	Kattints egy sorra a lejátszáshoz onnantól
+手机播客…	Podcast telefonra…
+手机播客	Podcast telefonra
+放进手机播客	Hozzáadás a telefonos podcasthoz
+播客订阅地址	Podcastcsatorna címe
+还没有放进来的文件	Még nincs hozzáadott fájl
+让手机收听选中的音频和视频	A kiválasztott hang és videó lejátszása telefonon
+手机和 Mac 连同一个 Wi-Fi，扫码就能播放，也可以把订阅地址加进播客应用。内容没有加密传送，请只在信任的网络使用。	Ha a telefon és a Mac ugyanazon a Wi-Fi-n van, olvasd be a kódot a lejátszáshoz, vagy add hozzá a csatorna címét egy podcastapphoz. A fájlok titkosítás nélkül mennek át, ezért csak megbízható hálózaton használd.
+要用在手机上直接读取地址的播客应用。靠自家服务器读取的应用连不到你的 Mac。	Olyan podcastappot használj, amely magán a telefonon olvassa a csatornát. A saját szervert használó appok nem érik el a Macedet.
+订阅里下载好的自动放进来	Az előfizetések kész letöltéseinek automatikus hozzáadása
+移除	Eltávolítás
+在下载列表里右键点音频或视频，选“放进手机播客”。	A letöltési listában kattints jobb gombbal egy hang- vagy videófájlra, és válaszd a „Hozzáadás a telefonos podcasthoz” lehetőséget.
+直播聊天记录（YouTube、Twitch）	Élő csevegés (YouTube, Twitch)
+只保留最近	Csak a legújabbak megtartása
+全部	Összes
+超出的已下载内容会移到废纸篓。	A régebbi kész letöltések a kukába kerülnek.
+支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV、SFTP、FTP 文件夹，网页形式的文件目录（Index of）和网上的 ZIP 文件。	Nyilvános GitHub-, Hugging Face-, Internet Archive-, Dropbox-, Google Drive- és pixeldrain-linkekkel, WebDAV-, SFTP- és FTP-mappákkal, webes mappalistákkal („Index of”) és webes ZIP-fájlokkal működik.
+定于 {}	Időzítve: {}

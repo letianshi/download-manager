@@ -565,5 +565,20 @@
 },
 "s178": {
 "message": "Salvar"
+},
+"s179": {
+"message": "Restaurar"
+},
+"s180": {
+"message": "Etiquetas"
+},
+"s181": {
+"message": "Formato"
+},
+"s182": {
+"message": "Iniciar"
+},
+"s183": {
+"message": "Todos"
 }
 }

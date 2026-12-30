@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-In vigore dal: 2027-01-02
+In vigore dal: 2027-01-03
 
 ## In breve
 
@@ -38,7 +38,9 @@ Questa informativa riguarda Download Manager (“l’app”) e la sua estensione
 - I sottotitoli sono tradotti da macOS sul tuo Mac e l’app non carica nulla. macOS può scaricare le lingue da Apple.
 - Se permetti a Spotlight di trovare i tuoi download, l’app passa a macOS nomi, posizioni, siti e note per la ricerca su questo Mac. Se disattivi l’opzione, l’app li rimuove.
 - Le copie delle impostazioni, salvate solo dove scegli tu. Contengono abbonamenti, regole dei siti e cartelle, quindi trattale come private.
+- L’app conserva nella cartella FluxLocal alcune copie recenti dell’elenco dei download, per poter riparare un elenco danneggiato. Possono ancora contenere download che hai eliminato dall’elenco. Puoi eliminare tutte le copie in File → Ripristina elenco download….
 - I commenti e le descrizioni che salvi contengono testi scritti da altre persone, spesso con il loro nome. Rispetta la loro privacy se passi questi file ad altri.
+- Una chat dal vivo salvata proviene dal sito della diretta e contiene ciò che hanno scritto gli spettatori, con i loro nomi. Rispetta la loro privacy se la condividi.
 - Il file per spostare i download su un altro Mac contiene i link e le parti già scaricate. Dallo solo a persone di cui ti fidi.
 - Gli appunti vengono letti solo se attivi “Controlla gli appunti per trovare link di download”.
 - Se scegli un comando rapido da eseguire dopo ogni download, riceve il file completato.
@@ -113,6 +115,7 @@ L'estensione non funziona nelle finestre private, a meno che tu non lo permetta 
 - Mentre la finestra dei dispositivi vicini è aperta, o se consenti di ricevere file dopo averla chiusa, il tuo Mac comunica il suo nome e indirizzo alla rete locale. Gli altri in quella rete possono vederli. I file passano direttamente da un dispositivo all’altro, senza un server su internet.
 - I trasferimenti tra due app sono cifrati, a meno che l’altro dispositivo non lo abbia disattivato. La pagina per i browser non è cifrata, quindi usala solo su reti di cui ti fidi.
 - Se colleghi un NAS, i link che gli invii e l’elenco dei download restano salvati lì, ed è il NAS a contattare i siti. La chiave resta nella cartella FluxLocal finché non scolleghi il NAS. Le richieste sono firmate ma non cifrate. Il server non invia nulla all’autore.
+- Se attivi il podcast per telefono, il Mac offre i file aggiunti nella tua rete locale. Chiunque in quella rete abbia l’indirizzo può riprodurli e copiarli, e la connessione non è cifrata. Tutto termina quando disattivi la funzione, rimuovi i file, revochi l’accesso o chiudi l’app.
 - Un assistente IA che colleghi può vedere il tuo elenco di download. A ciò che ne fa si applica l’informativa sulla privacy del suo fornitore.
 
 ## 9. Che cosa l'app non fa
@@ -126,7 +129,7 @@ L'estensione non funziona nelle finestre private, a meno che tu non lo permetta 
 ## 10. Come sono protetti i tuoi dati
 
 - L'app invia il meno possibile e la maggior parte delle connessioni è disattivata finché non usi la funzione. Controlla i certificati delle connessioni cifrate e rifiuta un server SFTP la cui identità è cambiata.
-- I plug-in funzionano separatamente, senza accesso a file, impostazioni o accessi ai siti. I telefoni e gli altri programmi hanno bisogno di una chiave e non possono eliminare attività, leggere i tuoi file o cambiare le impostazioni.
+- I plug-in funzionano separatamente, senza accesso a file, impostazioni o accessi ai siti. I telefoni e gli altri programmi hanno bisogno di una chiave e non possono eliminare attività o cambiare le impostazioni. Dei tuoi file possono leggere solo quelli che hai aggiunto al podcast per telefono.
 - Nessun software è del tutto sicuro. Tieni aggiornati macOS, il browser e l'app. SECURITY.md nel progetto spiega come segnalare in privato un problema di sicurezza.
 - Poiché l'autore non ha dati su di te, un'intrusione presso di lui non potrebbe rivelare i tuoi download. Se un sito che hai usato subisce una violazione dei dati, è quel sito a doverti informare.
 

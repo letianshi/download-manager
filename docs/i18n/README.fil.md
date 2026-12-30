@@ -83,6 +83,7 @@ Nawala ang Wi-Fi, o natulog ang Mac? Kusang nagpapatuloy ang app. Puwede mo ring
 - **Pumili ng file mula sa GitHub, Hugging Face, o Google Drive.** I-paste ang link at i-tsek ang gusto mo.
 - **Gamitin ang telepono o isang AI assistant.** Parehong puwedeng magdagdag ng download.
 - **Ipaubaya sa NAS.** I-install doon ang maliit na server. Ang Mac o telepono mo ang nagpapadala ng mga link, at tuloy ang download kahit nakapatay ang Mac.
+- **Makinig sa telepono.** Idagdag ang natapos na audio at video sa podcast feed na sarili mong network lang ang nakakaabot.
 
 <a id="look"></a>
 
@@ -102,6 +103,21 @@ Nawala ang Wi-Fi, o natulog ang Mac? Kusang nagpapatuloy ang app. Puwede mo ring
 <td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Tingnan kung ano ang na-download mo</b>, nasa Mac mo lang ang data</td>
 </tr>
 </table>
+
+<a id="speed"></a>
+
+## Gaano ito kabilis?
+
+<table>
+<tr>
+<td align="center" valign="top" width="50%"><img src="../images/speed-each.svg" width="420" alt="Download Manager 1.8 seconds, web browser 12.7 seconds"><br><b>4 MB/s bawat koneksyon ang pinapayagan ng site</b></td>
+<td align="center" valign="top" width="50%"><img src="../images/speed-all.svg" width="420" alt="Download Manager 2.6 seconds, web browser 3.1 seconds"><br><b>Walang limit bawat koneksyon, 20 MB/s sa kabuuan</b></td>
+</tr>
+</table>
+
+Bilang ng segundo para i-download ang parehong 48 MB na file sa isang Mac, median ng tatlong subok. Asul: Download Manager na may 8 koneksyon. Abo: web browser. Sinukat gamit ang test server sa parehong Mac. Iba ang magiging resulta sa mga totoong site.
+
+Nakakatulong lang ang mas maraming koneksyon kapag nililimitahan ng site ang bawat isa. Kung internet mo ang hangganan, maliit ang bentahe.
 
 <a id="install"></a>
 
@@ -155,6 +171,10 @@ Sundin ang mga hakbang sa Download Manager para ikonekta ang Chrome:
 - **Bukod dito:** makipagpalitan ng file sa mga kalapit na device (LocalSend), mag-download ng mga gallery ng larawan, kumuha ng ilang file lang mula sa online na ZIP, magsalin ng subtitle sa Mac (macOS 15 o mas bago), hatiin ang video ayon sa kabanata, gumawa ng torrent at mag-download lang sa VPN.
 - Naghihintay sa mga paparating na live stream, pinagsasama ang ilang clip, pinagkakasya ang video sa laki, at sine-save ang lyrics, paglalarawan at impormasyon para sa media library.
 - Gumagamit ng ilang network nang sabay, nag-iiskedyul ng pila ayon sa araw, nililimitahan ang download bawat site, at nagpapadala ng mensahe kapag tapos na.
+- Mga tag, mabilisang aksyon gamit ang ⌘K, mga shortcut na gumagana sa anumang app, at mabagal na mode kapag kailangan ng iba ang network.
+- Humihinto muna kapag puno o natanggal ang disk, kusang nagpapatuloy, at nagba-backup ng listahan ng download.
+- Nag-e-edit ng subtitle, nagka-crop at nagro-rotate ng video, nag-aalis ng tahimik na bahagi, naghahanap ng sinabi sa video, at nagse-save ng live chat.
+- Nagda-download ng buong folder ng FTP at web kasama ang ayos nito, at kayang itira lang ang pinakabagong episode ng subscription.
 - **Pribado.** Walang account, ad, o pagsusuri ng paggamit. Hindi nagbabasa ng cookies ang extension.
 
 <a id="limits"></a>
@@ -210,6 +230,7 @@ Alisin ang extension, burahin ang app, saka burahin ang folder na Library/Applic
 
 Nasa Ingles at Tsino ang mga detalyadong gabay:
 
+- [Mga mensahe ng error at ang gagawin](../errors.md)
 - [Common questions](../faq.md)
 - [Command line, AI assistants and phone](../automation.md)
 - [Server for a NAS](../server.md)

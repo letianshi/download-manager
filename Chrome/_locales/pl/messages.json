@@ -29,6 +29,12 @@
 "menuMedia": {
 "message": "Pobierz obrazy i filmy z tej strony za pomocą Download Manager"
 },
+"menuPage": {
+"message": "Zapisz tę stronę za pomocą Download Manager"
+},
+"menuPdf": {
+"message": "Zapisz tę stronę jako PDF za pomocą Download Manager"
+},
 "s0": {
 "message": "Pobieranie"
 },
@@ -592,5 +598,17 @@
 },
 "s187": {
 "message": "Nie zamykaj ani nie odświeżaj tej strony, dopóki pobieranie się nie zakończy."
+},
+"s188": {
+"message": "Zapisz jako PDF"
+},
+"s189": {
+"message": "Zapisz tę stronę"
+},
+"s190": {
+"message": "Zapisywanie strony…"
+},
+"s191": {
+"message": "Nie można zapisać tej strony. Odśwież ją i spróbuj ponownie."
 }
 }

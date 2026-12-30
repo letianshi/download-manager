@@ -175,6 +175,8 @@ Kövesse a Download Manager lépéseit a Chrome csatlakoztatásához:
 - Megtelt vagy leválasztott lemeznél szünetel, magától folytatja, és biztonsági másolatot készít a letöltési listáról.
 - Feliratokat szerkeszt, videót vág körbe és forgat, eltávolítja a csendes részeket, megtalálja az elhangzottakat, és menti az élő csevegést.
 - Teljes FTP- és webmappákat tölt le a szerkezetükkel együtt, és egy feliratkozásnál megtarthatja csak a legújabb epizódokat.
+- Weboldalakat ment egyetlen fájlba vagy PDF-be, és egy webhely újbóli mentésekor csak a változásokat tölti le.
+- Lassít, amikor más appok használják a hálózatot, csoportosítja a letöltéseket, átnevez több fájlt, és ellenőrzi a tömörített fájlokat.
 - **Magánszféra.** Nincs fiók, reklám és használatelemzés. A bővítmény nem olvassa a sütiket.
 
 <a id="limits"></a>

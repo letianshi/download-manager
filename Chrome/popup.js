@@ -26,6 +26,12 @@ overlay.onchange=()=>chrome.storage.local.set({overlay:overlay.checked})
 const selectPanel=document.querySelector('#selectPanel')
 chrome.storage.local.get('selectPanel').then(x=>selectPanel.checked=x.selectPanel!==false)
 selectPanel.onchange=()=>chrome.storage.local.set({selectPanel:selectPanel.checked})
+// 把当前网⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠页存成一个文件
+for(const [id,pdf] of [['#savePage',false],['#savePdf',true]])document.querySelector(id).onclick=async()=>{
+ const note=document.querySelector('#pageNote'),[tab]=await chrome.tabs.query({active:true,currentWindow:true});note.textContent='正在保存网页…'
+ const ok=tab.incognito?false:await chrome.tabs.sendMessage(tab.id,{savePage:true,pdf},{frameId:0}).catch(()=>false)
+ note.textContent=ok?'已发送至 Download Manager':'不能保存这个网页，请刷新后再试'
+}
 const auto=document.querySelector('#auto')
 chrome.storage.local.get('auto').then(x=>auto.checked=x.auto!==false)
 auto.onchange=()=>chrome.storage.local.set({auto:auto.checked})

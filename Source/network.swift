@@ -38,6 +38,7 @@ struct NetOptions:View{
    Text(verbatim:tr("现在连着：")+" "+list.map(\.title).joined(separator:", ")).font(.caption).foregroundStyle(.secondary)
    Text("比如 Wi-Fi 和网线，或 Wi-Fi 和用数据线连着的手机。会用手机流量。使用 VPN 或代理时不生效。").font(.caption).foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
   }
+  Toggle("其他应用用网时自动放慢下载",isOn:Binding(get:{m.prefs.yield==true},set:{m.prefs.yield=$0}))
   Picker("每个网站同时下载的文件数",selection:Binding(get:{m.prefs.perSite ?? 0},set:{m.prefs.perSite=$0>0 ? $0:nil})){Text("不限").tag(0);ForEach(1...4,id:\.self){Text(verbatim:"\($0)").tag($0)}}.fixedSize()
  }
 }

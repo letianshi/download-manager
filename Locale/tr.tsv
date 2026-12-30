@@ -955,3 +955,61 @@ HDR 视频不能这样处理，颜色会变	Renkler değişeceği için HDR vide
 发布者不允许保存这个视频，Download Manager 不会下载。	Yayıncı bu videonun kaydedilmesine izin vermiyor, bu yüzden Download Manager videoyu indirmeyecek.
 下载完成前，请不要关闭或刷新这个网页。	İndirme bitene kadar bu sayfayı açık tutun ve yenilemeyin.
 网页已关闭或刷新，请回到网页重新下载	Sayfa kapatıldı veya yenilendi. Sayfaya geri dönüp yeniden indirin.
+其他应用用网时自动放慢下载	Diğer uygulamalar ağı kullanırken yavaşla
+其他应用正在用网，已放慢下载	Diğer uygulamalar ağı kullandığı için indirmeler yavaşlatıldı
+全屏时先不提示，退出全屏后再说	Tam ekrandayken bildirimleri çıkana kadar beklet
+全屏期间有 {} 个下载结束	Tam ekrandayken {} indirme sona erdi
+下载完成后检查压缩包有没有损坏	İndirdikten sonra arşivlerin bozuk olup olmadığını denetle
+压缩包已损坏，请重新下载	Arşiv bozuk. Yeniden indirin.
+文件已不在原来的位置	Dosya taşınmış veya silinmiş
+文件移到了别处…	Taşınan dosyayı bul…
+重新下载	Yeniden indir
+有新版本时提醒我	Dosya değişince haber ver
+网站上有新版本	Web sitesinde daha yeni bir sürüm var
+分组	Gruplar
+新建分组…	Yeni grup…
+移出分组	Gruptan çıkar
+按分类处理…	Kategoriye göre işlemler…
+按分类处理	Kategoriye göre işlemler
+每个分类下载完后，自动做一件事。	Bir kategorideki indirme bitince otomatik olarak bir işlem yapar.
+加入“音乐”应用	Müzik uygulamasına ekle
+请先打开一次“音乐”应用，再试	Müzik uygulamasını bir kez açın, sonra yeniden deneyin
+批量改名…	Birden çok dosyayı yeniden adlandır…
+批量改名	Birden çok dosyayı yeniden adlandır
+从几开始	Başlangıç
+{n} 是编号，{name} 是原来的名字。留空就不改名。	{n} numaradır, {name} özgün addır. Adları korumak için boş bırakın.
+存成 PDF	PDF olarak kaydet
+自动代理配置（PAC）的网址	Otomatik proxy yapılandırması (PAC) URL’si
+无法读取自动代理配置，请检查网址	Otomatik proxy yapılandırması okunamıyor. URL’yi kontrol edin.
+已读取系统的自动代理配置	Sistemin otomatik proxy yapılandırması yüklendi
+系统没有设置代理，已清空	Sistemde proxy ayarlı değil, bu yüzden alan temizlendi
+拼接编号分段…	Numaralı parçaları birleştir…
+拼接编号分段	Numaralı parçaları birleştir
+有的视频分成很多带编号的小段。把编号换成 [1-120] 这样的写法，会全部下载并合成一个视频。	Bazı videolar numaralı birçok parçaya bölünür. Tüm parçaları indirip tek videoda birleştirmek için numarayı [1-120] biçiminde yazın.
+分段网址	Parça URL’si
+开头文件	Başlangıç dosyası (init)
+可以不填	İsteğe bağlı
+编号的最后一个可以写大一些，末尾不存在的会自动忽略。	Son numara gerekenden büyük olabilir. Sonda bulunmayan parçalar yok sayılır.
+中间有一段下载不到，不能合成完整的视频	Ortadaki bir parça indirilemediği için video tamamlanamıyor
+没有下载到任何一段，请检查网址和编号	Hiçbir parça indirilmedi. URL’yi ve numaraları kontrol edin.
+这种分段还需要开头文件（init）的网址	Bu parçalar için başlangıç dosyasının (init) URL’si de gerekir
+下载到的内容不是能拼接的视频分段	İndirilen içerik birleştirilebilecek video parçaları değil
+下载图集	Galeri indir
+发布时间	Yayımlanma
+最近 7 天	Son 7 gün
+最近一年	Son bir yıl
+这段时间里没有发布图片	Bu dönemde resim yayımlanmamış
+专辑歌手	Albüm sanatçısı
+年份	Yıl
+曲号	Parça numarası
+流派	Tür
+更新上次保存的网站，只下载有变化的内容	Son kaydedilen siteyi güncelle ve yalnızca değişenleri indir
+没有变化的 {} 份没有重新下载。	Değişmeyen {} öğe yeniden indirilmedi.
+接收网页上的 Click'n'Load 按钮	Web sayfalarındaki Click’n’Load düğmelerini kabul et
+有的网站用这个按钮一次发来很多链接。收到后先列出来，由你确认再下载。	Bazı web siteleri bu düğmeyle bir kerede çok sayıda bağlantı gönderir. Önce listelenirler ve siz onaylamadan hiçbir şey indirilmez.
+9666 端口被占用，请先退出 JDownloader 再重新打开这个开关	9666 numaralı bağlantı noktası kullanımda. JDownloader’dan çıkın, sonra bunu yeniden açın.
+保存这个网页	Bu sayfayı kaydet
+正在保存网页…	Sayfa kaydediliyor…
+不能保存这个网页，请刷新后再试	Bu sayfa kaydedilemiyor. Yenileyip tekrar deneyin.
+@menuPage	Bu sayfayı Download Manager ile kaydet
+@menuPdf	Bu sayfayı Download Manager ile PDF olarak kaydet

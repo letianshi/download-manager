@@ -175,6 +175,8 @@ Segui i passaggi in Download Manager per collegare Chrome:
 - Si mette in pausa se il disco è pieno o scollegato, riprende da sola e salva copie dell’elenco dei download.
 - Modifica i sottotitoli, ritaglia e ruota i video, toglie i silenzi, trova ciò che è stato detto e salva le chat dal vivo.
 - Scarica intere cartelle FTP e web con la loro struttura e può tenere solo gli ultimi episodi di un abbonamento.
+- Salva le pagine web in un unico file o in PDF e, quando salvi di nuovo un sito, scarica solo ciò che è cambiato.
+- Rallenta quando altre app usano la rete, raggruppa i download, rinomina più file e controlla gli archivi.
 - **Riservato.** Nessun account, nessuna pubblicità, nessuna analisi d’uso. L’estensione non legge i cookie.
 
 <a id="limits"></a>

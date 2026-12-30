@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Petsa ng bisa: 2027-01-03
+Petsa ng bisa: 2027-01-07
 
 ## Sa madaling salita
 
@@ -63,6 +63,7 @@ Para makahanap ng mga video at hawakan ang mga download, kailangan ng extension 
 - Iniimbak nito ang mga setting gaya ng posisyon ng button, at isang random na numerong ginagamit para ipagpatuloy ang mga download.
 - Kasama sa mga setting na ito ang mga pangalan ng site kung saan mo inilipat o itinago ang button. Nananatili ang mga ito sa browser at nawawala kapag inalis mo ang extension. Nabubura ang itinatala nito tungkol sa mga bukas na video kapag isinara mo ang browser.
 - Kapag nagse-save ka ng video habang tumutugtog ito, binabasa ng extension ang hindi naka-encrypt na data ng video at tunog na natatanggap ng pahina at ipinapasa ito sa app. Ginagawa lang nito iyon para sa pinili mong video, at humihinto kapag pinahinto mo o isinara mo ang pahina.
+- Kung pipiliin mong mag-save ng web page, binabasa ng extension ang ipinapakita ng page sa sandaling iyon, pati ang content na nakikita lang pagkatapos mag-sign in, at ipinapasa ito sa app. Kinukuha ang mga kulang na larawan at font nang hindi ginagamit ang iyong pag-sign in. Suriin ang file bago ito ipasa sa iba.
 
 Para saan ang bawat pahintulot:
 
@@ -83,6 +84,7 @@ Hindi tumatakbo ang extension sa mga pribadong window maliban kung papayagan mo 
 - Kung maglalagay ka ng ilang address para sa isang file, o kung may binabanggit na ibang server ang plug-in o listahan, kumokonekta rin ang app sa mga iyon.
 - Kung papayagan mo ang app na gumamit ng ilang network para sa isang file, makikita ng site ang IP address ng bawat isa.
 - Kung mag-set ka ng proxy, dadaan dito ang mga karaniwang pag-download ng file. Hindi ito ginagamit ng mga video, site grabber, listahan ng file, subscription, plug-in, SFTP, at BitTorrent.
+- Kung ilalagay mo ang address ng awtomatikong proxy configuration (PAC), dina-download ng app ang script na ito at pinapatakbo sa iyong Mac para pumili ng proxy sa bawat address.
 - Nagsisimula sa http sa halip na https ang ilang address. Hindi naka-encrypt ang data na ipinapadala roon, kaya makikita ito ng nagpapatakbo ng network mo.
 
 ## 6. BitTorrent
@@ -97,6 +99,7 @@ Hindi tumatakbo ang extension sa mga pribadong window maliban kung papayagan mo 
 - Kapag pumipili ng mga file mula sa link, hinihingi ang listahan ng file sa GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain, o sa server na inilagay mo.
 - Kapag inaalis ang mga bahaging may sponsor, ipinapadala sa sponsor.ajay.app ang unang apat na character ng fingerprint (SHA-256) ng ID ng video sa YouTube. Hinahanap ng app ang video mo sa mismong Mac mo.
 - Kinokontak ng mga subscription ang bawat address na sinubscribe mo nang isang beses kada oras habang bukas ang app.
+- Kung hihilingin mong sabihan ka kapag nagbago ang isang file, tinitingnan ng app ang site nito isang beses sa isang araw habang nakabukas ang app.
 - Kapag naghahanap ng lyrics, ipinapadala sa lrclib.net ang pamagat ng kanta at ang artist kung alam. Galing sa site ng video ang mga paglalarawan, komento at lumulutang na komento.
 - Habang naghihintay ng live stream, tinatanong ng app ang site nang mga isang beses bawat minuto kung nagsimula na ito.
 - Kung maglalagay ka ng address para sa mga mensahe, ipinapadala roon ng app ang pangalan ng file, laki, pangalan ng site at resulta tuwing matatapos o mabibigo ang isang download. Maaaring itago ito ng serbisyong pinili mo.
@@ -111,6 +114,7 @@ Hindi tumatakbo ang extension sa mga pribadong window maliban kung papayagan mo 
 
 - Naka-off ang lahat ng ito sa simula. Sa Mac na ito lang gumagana ang command line at ang aria2 interface. Ang Mac mo mismo ang nagbibigay ng pahina para sa telepono sa lokal mong network, hindi sa pamamagitan ng ibang server.
 - May lagda pero hindi naka-encrypt ang mga request ng telepono, kaya maaaring makita ng iba sa parehong network ang mga pangalan ng file at link. Nasa folder na FluxLocal ang mga key, at puwede mong bawiin ang access ng lahat ng telepono anumang oras.
+- Kung tatanggapin mo ang mga Click’n’Load button, ang anumang web page na bubuksan mo ay puwedeng magpadala ng mga link sa app sa port 9666 ng Mac na ito. Inililista lang ng app ang mga ito, at walang ida-download hangga’t hindi ka nagkukumpirma.
 - Sine-save ng browser ng telepono ang sarili nitong key para hindi mo na kailangang i-scan ulit ang code. Para alisin ito, burahin ang data ng pahinang iyon sa browser. Gamitin lang ang feature na ito sa mga network na pinagkakatiwalaan mo.
 - Habang bukas ang window ng mga kalapit na device, o kung papayagan mong tumanggap kahit isara ito, ipinapaalam ng Mac mo ang pangalan at address nito sa lokal na network. Makikita ito ng iba sa network na iyon. Diretsong pumupunta ang mga file mula sa isang device papunta sa isa pa, hindi dumadaan sa server sa internet.
 - Naka-encrypt ang paglipat sa pagitan ng dalawang app maliban kung in-off ito ng kabilang device. Hindi naka-encrypt ang pahina para sa mga browser, kaya gamitin lang ito sa mga pinagkakatiwalaang network.

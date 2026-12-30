@@ -33,11 +33,12 @@ extension Worker{
   }
   return try finish(item,part,d)
  }
+ private static func day(_ n:Int,_ from:Date)->String{let f=DateFormatter();f.locale=Locale(identifier:"en_US_POSIX");f.timeZone=TimeZone(identifier:"UTC");f.dateFormat="yyyy-MM-dd";return f.string(from:from.addingTimeInterval(-Double(n)*86400))}
  // 图集：由⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ gallery-dl 单独运行，不带登录信息，也不读取浏览器的 Cookie
  func gallery(_ item:Item,_ report:@escaping(Int64,Int64,Int)->Void)throws->URL{
   let d=item.dir,out=d.appendingPathComponent("gallery");try fm.createDirectory(at:out,withIntermediateDirectories:true)
   let p=Process();p.executableURL=python;p.currentDirectoryURL=d
-  p.arguments=["-P","-m","gallery_dl","--config-ignore","--no-input","--no-colors","-q","--no-mtime","-R",String(max(1,prefs.retries)),"--http-timeout",String(prefs.timeout),"--range","1-3000","-D",out.path]
+  p.arguments=["-P","-m","gallery_dl","--config-ignore","--no-input","--no-colors","-q","--no-mtime","-R",String(max(1,prefs.retries)),"--http-timeout",String(prefs.timeout),"--range","1-3000","-D",out.path]+(item.since.map{["--date-after",Self.day($0,item.added ?? Date())]} ?? [])
   let route=prefs.route(item.url);if !route.isEmpty{p.arguments! += ["--proxy",route]}
   if let r=item.speedLimit,r>0{p.arguments! += ["-r","\(r)M"]}
   if let a=Gate.address{p.arguments! += ["--source-address",a]}
@@ -53,7 +54,7 @@ extension Worker{
   while p.isRunning{let l=(try? fm.contentsOfDirectory(at:out,includingPropertiesForKeys:nil)) ?? [];report(l.map(size).reduce(0,+),0,max(1,l.count));Thread.sleep(forTimeInterval:0.6)}
   try check()
   let code=p.terminationStatus,files=made(),all=files.map(size).reduce(0,+)
-  if files.isEmpty || code & 128 != 0{throw Failure(code & 64 != 0 ? "图集功能不支持这个网站":code & 16 != 0 ? "这个图集要登录才能看，所以不能下载":code==0 || code & 8 != 0 ? "这个网址里没有找到图片":code & 128 != 0 ? "无法写入文件，请检查磁盘空间":"连接失败，请稍后再试")}
+  if files.isEmpty || code & 128 != 0{throw Failure(code & 64 != 0 ? "图集功能不支持这个网站":code & 16 != 0 ? "这个图集要登录才能看，所以不能下载":code==0 || code & 8 != 0 ? (item.since==nil ? "这个网址里没有找到图片":"这段时间里没有发布图片"):code & 128 != 0 ? "无法写入文件，请检查磁盘空间":"连接失败，请稍后再试")}
   for f in (try? fm.contentsOfDirectory(at:out,includingPropertiesForKeys:nil)) ?? [] where f.pathExtension=="part"{try? fm.removeItem(at:f)}
   FileTools.mark(out,Array(("0083;"+String(Int(Date().timeIntervalSince1970),radix:16)+";Download Manager;").utf8))
   report(all,all,1);let done=try finish(item,out,d)
@@ -67,12 +68,8 @@ enum Gallery{
 }
 extension Model{
  func addGallery(){
-  let c=NSPasteboard.general.string(forType:.string) ?? ""
-  guard let s=ask("下载图集…","粘贴图集、相册或作者页面的网址。只能下载不用登录就能看到的图片。",c.hasPrefix("http") && c.count<2000 && !c.contains("\n") ? c:""),
-   let u=URL(string:s.trimmingCharacters(in:.whitespacesAndNewlines)),["http","https"].contains(u.scheme?.lowercased() ?? ""),let h=u.host,u.user==nil else{return}
-  let last=FileTools.plain(u.pathComponents.last{$0 != "/"} ?? "")
-  var x=Item(url:u,name:Torrent.fileName(h.replacingOccurrences(of:"www.",with:"")+(last.isEmpty ? "":" "+last)),count:1,speedLimit:rate);x.gallery=true;x.queueName=selectedQueue;x.queued=true
-  filter=0;category="";query="";selected=[x.id];enqueue(x)
+  let c=NSPasteboard.general.string(forType:.string) ?? "",d=AlbumDraft.shared
+  d.url=c.hasPrefix("http") && c.count<2000 && !c.contains("\n") ? c:"";d.days=0;page="下载图集"
  }
 }
 final class MakerDraft:ObservableObject{

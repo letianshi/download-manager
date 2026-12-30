@@ -51,6 +51,8 @@ struct DailyOptions:View{
   Toggle("网络中断或睡眠后自动继续下载",isOn:Binding(get:{m.prefs.autoResume != false},set:{m.prefs.autoResume=$0}))
   Toggle("下载时不让 Mac 自动睡眠",isOn:Binding(get:{m.prefs.keepAwake != false},set:{m.prefs.keepAwake=$0}))
   Toggle("下载完成或失败时发系统通知",isOn:Binding(get:{m.prefs.notify != false},set:{m.prefs.notify=$0}))
+  Toggle("全屏时先不提示，退出全屏后再说",isOn:Binding(get:{m.prefs.quiet != false},set:{m.prefs.quiet=$0}))
+  Toggle("下载完成后检查压缩包有没有损坏",isOn:Binding(get:{m.prefs.testZip != false},set:{m.prefs.testZip=$0}))
   Toggle("登录 Mac 时自动打开 Download Manager",isOn:Binding(get:{LoginItem.on},set:{LoginItem.set($0);m.objectWillChange.send()}))
   TextSizePicker(m:m)
   Toggle("在菜单栏显示下载进度",isOn:Binding(get:{m.prefs.menuProgress != false},set:{m.prefs.menuProgress=$0}))
@@ -97,6 +99,8 @@ extension Model{
   if now != planned{planned=now;applyLimiter()}
  }
  func announce(_ x:Item,_ ok:Bool){
+  if !ok,Quiet.shared.on,!(x.inQueue && (x.queueRetries ?? 0)<queueRetryLimit && busyQueues.contains(x.queue)){_=Quiet.shared.keep(x,false);Hook.report(x,false,trBrowser(x.state));return}
+  if ok,Quiet.shared.on{return}
   // 队列会自⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠动重试的失败先不打扰
   if !ok,x.inQueue,(x.queueRetries ?? 0)<queueRetryLimit,busyQueues.contains(x.queue){return}
   if !ok{Hook.report(x,false,trBrowser(x.state))}

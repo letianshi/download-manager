@@ -32,6 +32,8 @@ bash test.sh
 | Source/sources.swift | New addresses and several addresses for one file |
 | Source/theme.swift | Light and dark colours, Dock progress |
 | Source/torrent.swift, bittorrent.swift | Torrent files, magnet links and the aria2 process |
+| Source/calc.swift, calm.swift, after.swift, catch.swift | Logic without a window (tested on its own); slowing down, full screen, missing files and groups; actions after a download, renaming and new versions; Click’n’Load, PAC, numbered parts, galleries and PDF |
+| Chrome/savepage.js | Saves the open page as one file |
 | Source/daily.swift | Sleep, notifications, login item, site rules, hourly speed limit, floating window |
 | Source/clips.swift, video.swift | Clips, covers, sponsor segments and live recording |
 | Source/control.swift, cli.py, Remote/ | Phone, command line and MCP |

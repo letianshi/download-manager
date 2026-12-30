@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Data de entrada em vigor: 2027-01-03
+Data de entrada em vigor: 2027-01-07
 
 ## Em resumo
 
@@ -63,6 +63,7 @@ Para encontrar vídeos e assumir downloads, a extensão precisa de acesso às p�
 - Ela guarda ajustes, como a posição do botão, e um número aleatório usado para retomar downloads.
 - Esses ajustes incluem os nomes dos sites em que você moveu ou ocultou o botão. Eles ficam no navegador e somem quando você remove a extensão. O que ela anota sobre vídeos abertos é apagado quando você fecha o navegador.
 - Quando você salva um vídeo durante a reprodução, a extensão lê os dados de vídeo e som não criptografados que a página recebe e os passa para o app. Ela faz isso somente com o vídeo que você escolheu e para quando você interrompe ou fecha a página.
+- Se você decidir salvar uma página da web, a extensão lê o que a página mostra naquele momento, inclusive conteúdo visível só depois de entrar na conta, e passa para o app. Imagens e fontes que faltarem são obtidas sem a sua sessão. Verifique o arquivo antes de repassá-lo.
 
 Para que serve cada permissão:
 
@@ -83,6 +84,7 @@ A extensão não funciona em janelas anônimas, a menos que você permita isso n
 - Se você informar vários endereços para um arquivo, ou se um plug-in ou uma lista indicar outros servidores, o app também se conecta a eles.
 - Se você deixar o app usar várias redes para um arquivo, o site vê o endereço IP de cada uma delas.
 - Se você configurar um proxy, os downloads de arquivos comuns passam por ele. Vídeos, o capturador de sites, listas de arquivos, assinaturas, plug-ins, SFTP e BitTorrent não o usam.
+- Se você inserir o endereço de uma configuração automática de proxy (PAC), o app baixa esse script e o executa no seu Mac para escolher um proxy para cada endereço.
 - Alguns endereços começam com http e não com https. Os dados enviados a eles não são criptografados, e quem opera a sua rede pode vê-los.
 
 ## 6. BitTorrent
@@ -97,6 +99,7 @@ A extensão não funciona em janelas anônimas, a menos que você permita isso n
 - Ao escolher arquivos de um link, a lista de arquivos é pedida ao GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain ou ao servidor que você informou.
 - Ao remover trechos de patrocínio, os quatro primeiros caracteres de uma impressão digital (SHA-256) do ID do vídeo do YouTube são enviados a sponsor.ajay.app. O app identifica o seu vídeo no seu Mac.
 - As assinaturas consultam cada endereço que você assinou uma vez por hora enquanto o app está aberto.
+- Se você pedir para ser avisado quando um arquivo mudar, o app consulta o site dele uma vez por dia enquanto estiver aberto.
 - A busca de letras envia para lrclib.net o título e, se conhecido, o artista. Descrições, comentários e comentários flutuantes vêm do site do vídeo.
 - Enquanto espera uma transmissão ao vivo, o app pergunta ao site cerca de uma vez por minuto se ela começou.
 - Se você informar um endereço para mensagens, o app envia para lá o nome do arquivo, o tamanho, o nome do site e o resultado sempre que um download termina ou falha. O serviço escolhido pode guardar esses dados.
@@ -111,6 +114,7 @@ A extensão não funciona em janelas anônimas, a menos que você permita isso n
 
 - Tudo isso vem desativado. A linha de comando e a interface aria2 só funcionam neste Mac. O seu Mac oferece a página do telefone à sua rede local, sem passar por nenhum outro servidor.
 - Os pedidos do telefone são assinados, mas não criptografados, então outras pessoas na mesma rede podem ver nomes de arquivos e links. As chaves ficam na pasta FluxLocal, e você pode revogar todos os telefones a qualquer momento.
+- Se você aceitar botões Click’n’Load, qualquer página da web que abrir pode enviar links ao app pela porta 9666 deste Mac. O app apenas os lista, e nada é baixado até você confirmar.
 - O navegador do celular guarda a própria chave para que você não precise ler o código de novo. Para removê-la, apague os dados dessa página no navegador. Use este recurso somente em redes confiáveis.
 - Enquanto a janela de dispositivos próximos está aberta, ou se você permitir receber arquivos depois de fechá-la, seu Mac informa o próprio nome e endereço à rede local. Outras pessoas nessa rede podem vê-los. Os arquivos vão direto de um dispositivo para o outro, sem passar por um servidor na internet.
 - As transferências entre dois apps são criptografadas, a menos que o outro dispositivo tenha desativado isso. A página para navegadores não é criptografada, por isso use-a apenas em redes de confiança.

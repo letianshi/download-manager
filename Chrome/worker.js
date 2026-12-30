@@ -8,6 +8,8 @@ chrome.runtime.onInstalled.addListener(()=>{
   chrome.contextMenus.create({id:'single',title:chrome.i18n?.getMessage('menuSingle')||'Download Manager 单次请求下载（一次性链接）',contexts:['link'],targetUrlPatterns:['https://*/*','http://*/*']})
   chrome.contextMenus.create({id:'selected',title:chrome.i18n?.getMessage('menuSelected')||'用 Download Manager 下载所选链接',contexts:['selection']})
   chrome.contextMenus.create({id:'all',title:chrome.i18n?.getMessage('menuAll')||'用 Download Manager 下载全部链接',contexts:['page']})
+  chrome.contextMenus.create({id:'page',title:chrome.i18n?.getMessage('menuPage')||'用 Download Manager 保存这个网页',contexts:['page']})
+  chrome.contextMenus.create({id:'pdf',title:chrome.i18n?.getMessage('menuPdf')||'用 Download Manager 把这个网页存成 PDF',contexts:['page']})
   chrome.contextMenus.create({id:'media',title:chrome.i18n?.getMessage('menuMedia')||'用 Download Manager 下载本页的图片和视频',contexts:['page','image']})
  })
 })
@@ -23,6 +25,7 @@ chrome.contextMenus.onClicked.addListener((info,tab)=>{
   if(tab.incognito)return
   return chrome.tabs.sendMessage(tab.id,{collectLinks:info.menuItemId},{frameId:0}).then(list=>sendBatch(tab.id,list,info.menuItemId==='media'?originOf(tab.url):'')).catch(()=>{})
  }
+ if(info.menuItemId==='page'||info.menuItemId==='pdf'){if(!tab.incognito)chrome.tabs.sendMessage(tab.id,{savePage:true,pdf:info.menuItemId==='pdf'},{frameId:0}).catch(()=>{});return}
  if(info.menuItemId!=='single'){
   if(info.mediaType==='video'&&!info.linkUrl&&!tab.incognito)return chrome.tabs.sendMessage(tab.id,{pageMedia:info.srcUrl},{frameId:info.frameId||0}).catch(()=>false).then(ok=>ok||handoff(tab.id,info.srcUrl))
   return handoff(tab.id,info.linkUrl||info.srcUrl)
@@ -654,12 +657,13 @@ const pageKinds={'video/mp4':'mp4','video/webm':'webm','video/quicktime':'mov','
 function pageFileName(m,now=new Date()){
  const clean=s=>String(s||'').replace(/[\\/:*?"<>|\x00-\x1f]/g,'_').replace(/^[.\s]+/,'').trim()
  const own=clean(m.name).slice(0,120)
+ if(m.page===true)return(clean(m.title)||'page').slice(0,90).trim()+'.html'
  if(eligible(own)&&/\.(mp4|webm|mov|mkv|m4v|avi|ogv)$/i.test(own))return own
  const two=n=>String(n).padStart(2,'0')
  return ([...clean(m.title)].slice(0,50).join('').trim()||'Telegram '+now.getFullYear()+'-'+two(now.getMonth()+1)+'-'+two(now.getDate())+' '+two(now.getHours())+'.'+two(now.getMinutes())+'.'+two(now.getSeconds()))+'.'+(pageKinds[m.type]||'mp4')
 }
 chrome.runtime.onMessage.addListener((m,sender,reply)=>{
- if(!m.pageFile&&typeof m.reachable!=='string'||!sender.tab||sender.tab.incognito)return
+ if(!m.pageFile&&typeof m.reachable!=='string'&&typeof m.asset!=='string'||!sender.tab||sender.tab.incognito)return
  ;(async()=>{
   const origin=new URL(sender.url).origin
   if(m.reachable){
@@ -669,12 +673,21 @@ chrome.runtime.onMessage.addListener((m,sender,reply)=>{
    r.body?.cancel().catch(()=>{})
    return r.ok&&/^(?:video|audio)\/|octet-stream/i.test(r.headers.get('content-type')||'')
   }
+  if(typeof m.asset==='string'){
+   // 保存网页时，网页自己读不到的图片、字体和样式由这里取，不带登录信息
+   const u=new URL(m.asset);if(!/^https?:$/.test(u.protocol))return null
+   const r=await fetch(u.href,{credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(20000)}),type=(r.headers.get('content-type')||'').split(';')[0].trim().toLowerCase()
+   if(!r.ok||!/^(?:image|font)\/|^text\/css$|^application\/(?:x-)?font|^application\/octet-stream$/.test(type)||Number(r.headers.get('content-length'))>8388608)return null
+   const b=new Uint8Array(await r.arrayBuffer());if(b.length>8388608)return null
+   let s='';for(let i=0;i<b.length;i+=32768)s+=String.fromCharCode(...b.subarray(i,i+32768))
+   return{type,data:btoa(s)}
+  }
   if(!/^[a-f0-9-]{36}$/.test(m.key)||!Number.isSafeInteger(m.size)||m.size<=0)return false
-  return await bridge({url:origin+'/#flux-file-'+m.key,name:pageFileName(m),video:true,session:true,direct:true,force:true,size:m.size},{tab:sender.tab.id,frame:sender.frameId,key:m.key,size:m.size,close:true})==='accepted'
+  return ['accepted','handled'].includes(await bridge({url:origin+'/#flux-file-'+m.key,name:pageFileName(m),video:m.page!==true,...(m.page===true&&m.pdf===true?{pdf:true}:{}),session:true,direct:true,force:true,size:m.size},{tab:sender.tab.id,frame:sender.frameId,key:m.key,size:m.size,close:true}))
  })().then(reply,()=>reply(false))
  return true
 })
-// Stop the original only after the renderer has pinned the generated file.
+// Stop⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ the original only after the renderer has pinned the generated file.
 chrome.downloads.onDeterminingFilename?.addListener((d,suggest)=>{
  if(d.incognito||d.byExtensionId||d.danger!=='safe'||!d.url.startsWith('blob:'))return
  const name=d.filename.split('/').pop()
@@ -758,7 +771,7 @@ chrome.runtime.onMessage.addListener((m,sender,reply)=>{
  return true
 })
 
-// B 站：⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠画面和声音地址由网页里的播放器取得，Download Manager 不需要登录信息。只接受 B 站页面和它的媒体服务器
+// B 站：画面和声音地址由网页里的播放器取得，Download Manager 不需要登录信息。只接受 B 站页面和它的媒体服务器
 function trackPayload(m,page){
  const base=new URL(page),good=raw=>{
   const u=new URL(raw)

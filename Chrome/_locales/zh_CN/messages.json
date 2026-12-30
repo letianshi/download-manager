@@ -28,5 +28,11 @@
 },
 "menuMedia": {
 "message": "用 Download Manager 下载本页的图片和视频"
+},
+"menuPage": {
+"message": "用 Download Manager 保存这个网页"
+},
+"menuPdf": {
+"message": "用 Download Manager 把这个网页存成 PDF"
 }
 }

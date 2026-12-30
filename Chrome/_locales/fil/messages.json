@@ -29,6 +29,12 @@
 "menuMedia": {
 "message": "I-download ang mga larawan at video sa page na ito gamit ang Download Manager"
 },
+"menuPage": {
+"message": "I-save ang page na ito gamit ang Download Manager"
+},
+"menuPdf": {
+"message": "I-save ang page na ito bilang PDF gamit ang Download Manager"
+},
 "s0": {
 "message": "Mga Download"
 },
@@ -592,5 +598,17 @@
 },
 "s187": {
 "message": "Panatilihing bukas ang page na ito at huwag i-reload hanggang matapos ang download."
+},
+"s188": {
+"message": "I-save bilang PDF"
+},
+"s189": {
+"message": "I-save ang page na ito"
+},
+"s190": {
+"message": "Sine-save ang page…"
+},
+"s191": {
+"message": "Hindi ma-save ang page na ito. I-reload ito at subukan ulit."
 }
 }

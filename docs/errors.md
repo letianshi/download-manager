@@ -46,6 +46,14 @@ What has already arrived is kept in almost every case, so try **Resume** before 
 | “Can’t write here. Check the folder’s permissions.” | macOS doesn't let Download Manager save there | Choose another folder, or allow access in System Settings → Privacy & Security → Files and Folders |
 | “The file doesn't match. Download it again.” | The checksum is different, so the file is damaged or a different version | Download it again. If it still differs, don't open it and ask the publisher |
 
+## Files
+
+| Message | What it means | What to do |
+| --- | --- | --- |
+| “The archive is damaged. Download it again.” | The ZIP is incomplete or was changed on the way | Right-click it and download it again. If it happens again, the file on the site is damaged |
+| “The file has been moved or deleted” | The finished file isn't where Download Manager saved it | Put it back, or right-click it and show Download Manager where it is |
+| “A newer version is available on the website” | You asked to be told, and the file on the site has changed | Right-click it to download the new version. The old file stays |
+
 ## Video and sound
 
 | Message | What it means | What to do |

@@ -48,5 +48,7 @@ let finished=false
  // 离开网页时停掉的文件不再提醒；文件名取自 K 版地址
  p=page('web.telegram.org');p.w.file={size:9,type:'video/mp4',read(){}};p.w.src=T+'/k/stream/'+encodeURIComponent('{"fileName":"假期.mp4"}')
  assert.equal(await p.run('sendPageFile(file,src,"t")'),true);assert.equal(p.sent[0].name,'假期.mp4');assert.equal(p.sent[0].title,'');assert.equal(p.run('pageFiles.size'),1)
+ // 保存的网页超过一段时，交出第一段后还要继续传，不能当成没有接手
+ assert(read('worker.js').includes("['accepted','handled'].includes(await bridge({url:origin+'/#flux-file-'"))
  finished=true;console.log('PASS 网页里的视频');process.exit()
 })().catch(e=>{console.error(e);process.exit(1)})

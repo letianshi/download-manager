@@ -29,6 +29,12 @@
 "menuMedia": {
 "message": "Descarcă imaginile și videoclipurile de pe această pagină cu Download Manager"
 },
+"menuPage": {
+"message": "Salvează această pagină cu Download Manager"
+},
+"menuPdf": {
+"message": "Salvează această pagină ca PDF cu Download Manager"
+},
 "s0": {
 "message": "Descărcări"
 },
@@ -592,5 +598,17 @@
 },
 "s187": {
 "message": "Țineți această pagină deschisă și nu o reîncărcați până la finalul descărcării."
+},
+"s188": {
+"message": "Salvează ca PDF"
+},
+"s189": {
+"message": "Salvează această pagină"
+},
+"s190": {
+"message": "Se salvează pagina…"
+},
+"s191": {
+"message": "Această pagină nu poate fi salvată. Reîncărcați-o și încercați din nou."
 }
 }

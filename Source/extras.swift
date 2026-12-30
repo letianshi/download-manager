@@ -20,9 +20,6 @@ extension Model{
    }
   }
  }
- func unpackFinished(_ id:UUID){
-  if prefs.unpack==true,let x=items.first(where:{$0.id==id}),let f=x.file,FileTools.archive(f) != nil{process(x){_=try FileTools.unpack($0,Passwords.list);return[]}}
- }
  func ask(_ title:String,_ detail:String,_ text:String="")->String?{
   let a=NSAlert(),field=NSTextField(frame:NSRect(x:0,y:0,width:380,height:24))
   a.messageText=tr(title);a.informativeText=tr(detail);field.stringValue=text;a.accessoryView=field

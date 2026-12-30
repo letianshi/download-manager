@@ -29,6 +29,12 @@
 "menuMedia": {
 "message": "Bilder und Videos dieser Seite mit Download Manager laden"
 },
+"menuPage": {
+"message": "Diese Seite mit Download Manager sichern"
+},
+"menuPdf": {
+"message": "Diese Seite mit Download Manager als PDF sichern"
+},
 "s0": {
 "message": "Downloads"
 },
@@ -592,5 +598,17 @@
 },
 "s187": {
 "message": "Lassen Sie diese Seite geöffnet und laden Sie sie nicht neu, bis der Download fertig ist."
+},
+"s188": {
+"message": "Als PDF sichern"
+},
+"s189": {
+"message": "Diese Seite sichern"
+},
+"s190": {
+"message": "Seite wird gesichert…"
+},
+"s191": {
+"message": "Diese Seite kann nicht gesichert werden. Laden Sie sie neu und versuchen Sie es erneut."
 }
 }

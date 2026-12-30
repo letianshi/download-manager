@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Date d’entrée en vigueur : 2027-01-03
+Date d’entrée en vigueur : 2027-01-07
 
 ## En bref
 
@@ -63,6 +63,7 @@ Pour trouver les vidéos et prendre en charge les téléchargements, l’extensi
 - Elle enregistre des réglages comme la position du bouton, ainsi qu’un nombre aléatoire servant à reprendre les téléchargements.
 - Ces réglages comprennent les noms des sites sur lesquels vous avez déplacé ou masqué le bouton. Ils restent dans le navigateur et disparaissent quand vous retirez l'extension. Ce qu'elle note sur les vidéos ouvertes est supprimé à la fermeture du navigateur.
 - Lorsque vous enregistrez une vidéo pendant sa lecture, l'extension lit les données vidéo et audio non chiffrées que la page reçoit et les transmet à l'app. Elle ne le fait que pour la vidéo choisie et s'arrête quand vous l'arrêtez ou fermez la page.
+- Si vous choisissez d’enregistrer une page web, l’extension lit ce que la page affiche à ce moment, y compris le contenu visible seulement après connexion, et le transmet à l’app. Les images et polices manquantes sont récupérées sans votre session. Vérifiez le fichier avant de le transmettre.
 
 À quoi sert chaque autorisation :
 
@@ -83,6 +84,7 @@ L'extension ne fonctionne pas dans les fenêtres privées, sauf si vous l'autori
 - Si vous indiquez plusieurs adresses pour un même fichier, ou si un module ou une liste nomme d'autres serveurs, l'app contacte aussi ces serveurs.
 - Si vous autorisez l’app à utiliser plusieurs réseaux pour un même fichier, le site voit l’adresse IP de chacun d’eux.
 - Si vous définissez un proxy, les téléchargements de fichiers ordinaires passent par lui. Les vidéos, l’aspirateur de sites, les listes de fichiers, les abonnements, les modules, SFTP et BitTorrent ne l’utilisent pas.
+- Si vous saisissez l’adresse d’une configuration automatique du proxy (PAC), l’app télécharge ce script et l’exécute sur votre Mac afin de choisir un proxy pour chaque adresse.
 - Certaines adresses commencent par http et non par https. Les données qui leur sont envoyées ne sont pas chiffrées, l'exploitant de votre réseau peut donc les voir.
 
 ## 6. BitTorrent
@@ -97,6 +99,7 @@ L'extension ne fonctionne pas dans les fenêtres privées, sauf si vous l'autori
 - Quand vous choisissez des fichiers à partir d’un lien, la liste est demandée à GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain ou au serveur que vous avez saisi.
 - Quand vous retirez les passages sponsorisés, les quatre premiers caractères d’une empreinte (SHA-256) de l’identifiant de la vidéo YouTube sont envoyés à sponsor.ajay.app. L’app retrouve votre vidéo sur votre Mac.
 - Les abonnements consultent chaque adresse à laquelle vous êtes abonné une fois par heure tant que l’app est ouverte.
+- Si vous demandez à être averti quand un fichier change, l’app interroge son site une fois par jour tant qu’elle est ouverte.
 - La recherche de paroles envoie le titre et, s’il est connu, l’artiste à lrclib.net. Les descriptions, les commentaires et les commentaires défilants proviennent du site de la vidéo.
 - Lorsque l’app attend un direct, elle demande au site environ une fois par minute s’il a commencé.
 - Si vous saisissez une adresse pour les messages, l’app y envoie le nom du fichier, la taille, le nom du site et le résultat chaque fois qu’un téléchargement se termine ou échoue. Le service choisi peut les conserver.
@@ -111,6 +114,7 @@ L'extension ne fonctionne pas dans les fenêtres privées, sauf si vous l'autori
 
 - Tout cela est désactivé par défaut. La ligne de commande et l’interface aria2 ne fonctionnent que sur ce Mac. Votre Mac fournit la page pour téléphone à votre réseau local, sans passer par un autre serveur.
 - Les requêtes du téléphone sont signées mais pas chiffrées : d’autres personnes sur le même réseau peuvent voir les noms de fichiers et les liens. Les clés sont dans le dossier FluxLocal, et vous pouvez révoquer tous les téléphones à tout moment.
+- Si vous acceptez les boutons Click’n’Load, toute page web que vous ouvrez peut envoyer des liens à l’app par le port 9666 de ce Mac. L’app se contente de les lister et rien n’est téléchargé avant votre confirmation.
 - Le navigateur du téléphone enregistre sa clé pour vous éviter de scanner de nouveau le code. Pour la retirer, effacez les données de cette page dans le navigateur. N'utilisez cette fonction que sur des réseaux de confiance.
 - Tant que la fenêtre des appareils à proximité est ouverte, ou si vous autorisez la réception après sa fermeture, votre Mac communique son nom et son adresse au réseau local. Les autres personnes de ce réseau peuvent les voir. Les fichiers passent directement d’un appareil à l’autre, sans serveur sur internet.
 - Les transferts entre deux apps sont chiffrés, sauf si l’autre appareil a désactivé le chiffrement. La page pour navigateurs n’est pas chiffrée, utilisez-la donc uniquement sur des réseaux de confiance.

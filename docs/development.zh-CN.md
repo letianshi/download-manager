@@ -31,6 +31,8 @@ bash test.sh
 | Source/sources.swift | 换新地址、同一文件多个地址 |
 | Source/theme.swift | 浅色和深色配色、程序坞进度 |
 | Source/torrent.swift、bittorrent.swift | 种子、磁力链接和 aria2 进程 |
+| Source/calc.swift、calm.swift、after.swift、catch.swift | 不带界面的计算（单独测试）；让速、全屏、丢失的文件和分组；下载后的处理、改名和新版本；Click'n'Load、PAC、编号分段、图集和 PDF |
+| Chrome/savepage.js | 把打开的网页存成一个文件 |
 | Source/daily.swift | 防睡眠、通知、登录时打开、网站规则、分时段限速、悬浮小窗 |
 | Source/clips.swift、video.swift | 片段、封面、广告片段、直播录制 |
 | Source/control.swift、cli.py、Remote/ | 手机、命令行和 MCP |

@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Hatályos: 2027-01-03
+Hatályos: 2027-01-07
 
 ## Röviden
 

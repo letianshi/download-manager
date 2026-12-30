@@ -5,18 +5,18 @@ import Network
 // 小型 H⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠TTP 服务：每个连接只处理一个请求，头部最多 16 KB，内容最多 64 KB，10 秒内收完
 enum Web{
  struct Request{var method="",path="",head=[String:String](),body=Data()}
- static func serve(_ c:NWConnection,_ q:DispatchQueue,_ run:@escaping(Request)->Void){c.start(queue:q);q.asyncAfter(deadline:.now()+10){c.cancel()};read(c,Data(),run)}
- private static func read(_ c:NWConnection,_ got:Data,_ run:@escaping(Request)->Void){
+ static func serve(_ c:NWConnection,_ q:DispatchQueue,most:Int=65536,_ run:@escaping(Request)->Void){c.start(queue:q);q.asyncAfter(deadline:.now()+10){c.cancel()};read(c,Data(),most,run)}
+ private static func read(_ c:NWConnection,_ got:Data,_ most:Int,_ run:@escaping(Request)->Void){
   c.receive(minimumIncompleteLength:1,maximumLength:65536){d,_,end,e in
    var all=got;if let d{all.append(d)}
    guard let split=all.range(of:Data("\r\n\r\n".utf8)) else{
-    if all.count>16384 || end || e != nil{c.cancel()}else{read(c,all,run)};return
+    if all.count>16384 || end || e != nil{c.cancel()}else{read(c,all,most,run)};return
    }
    let lines=String(decoding:all[all.startIndex..<split.lowerBound],as:UTF8.self).components(separatedBy:"\r\n"),first=lines[0].split(separator:" ").map(String.init)
    var head=[String:String]();for l in lines.dropFirst(){let p=l.split(separator:":",maxSplits:1);if p.count==2{head[p[0].lowercased()]=p[1].trimmingCharacters(in:.whitespaces)}}
    let n=Int(head["content-length"] ?? "0") ?? -1,body=Data(all[split.upperBound...])
-   guard first.count==3,(0...65536).contains(n) else{return reply(c,400,Data())}
-   if body.count<n{if end || e != nil{c.cancel()}else{read(c,all,run)};return}
+   guard first.count==3,(0...most).contains(n) else{return reply(c,400,Data())}
+   if body.count<n{if end || e != nil{c.cancel()}else{read(c,all,most,run)};return}
    run(Request(method:first[0],path:first[1],head:head,body:Data(body.prefix(n))))
   }
  }

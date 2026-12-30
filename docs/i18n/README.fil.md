@@ -175,6 +175,8 @@ Sundin ang mga hakbang sa Download Manager para ikonekta ang Chrome:
 - Humihinto muna kapag puno o natanggal ang disk, kusang nagpapatuloy, at nagba-backup ng listahan ng download.
 - Nag-e-edit ng subtitle, nagka-crop at nagro-rotate ng video, nag-aalis ng tahimik na bahagi, naghahanap ng sinabi sa video, at nagse-save ng live chat.
 - Nagda-download ng buong folder ng FTP at web kasama ang ayos nito, at kayang itira lang ang pinakabagong episode ng subscription.
+- Sine-save ang mga web page bilang isang file o PDF, at kapag sine-save ulit ang isang site, ang nagbago lang ang dina-download.
+- Bumabagal kapag gumagamit ng network ang ibang app, naggugrupo ng mga download, nagpapalit ng pangalan ng maraming file at sinusuri ang mga archive.
 - **Pribado.** Walang account, ad, o pagsusuri ng paggamit. Hindi nagbabasa ng cookies ang extension.
 
 <a id="limits"></a>

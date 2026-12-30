@@ -26,6 +26,7 @@ final class Control:ObservableObject{
  private(set) var keys=ControlKeys()
  @Published var problem=false
  @Published var ariaProblem=false
+ @Published var catchProblem=false
  private init(){
   keys=(try? JSONDecoder().decode(ControlKeys.self,from:Data(contentsOf:file))) ?? ControlKeys()
   if keys.key.isEmpty{keys.key=Signing.random()};if keys.phone.isEmpty{keys.phone=Signing.random()}
@@ -57,6 +58,8 @@ final class Control:ObservableObject{
   AriaServer.shared.failed={on in if self.ariaProblem != on{self.ariaProblem=on}}
   if p.aria==true,keys.aria==nil{keys.aria=Signing.random();save()}else if p.aria != true,keys.aria != nil{keys.aria=nil;save()}
   AriaServer.shared.apply(p.aria==true,keys.aria ?? "")
+  Catcher.shared.failed={on in if self.catchProblem != on{self.catchProblem=on}}
+  Catcher.shared.apply(p.click==true)
  }
  // 换新密钥⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠后，之前扫过码的手机都不能再用
  func forget(){keys.phone=Signing.random();save();objectWillChange.send()}
@@ -180,6 +183,10 @@ struct ControlPage:View{
     if c.ariaProblem{Text("6800 端口被占用，请先退出 aria2 再重新打开这个开关").foregroundStyle(.red)}
     else{copy("http://127.0.0.1:\(AriaServer.port)/jsonrpc");copy(c.keys.aria ?? "")}
    }
+   Divider()
+   Toggle("接收网页上的 Click'n'Load 按钮",isOn:toggle(\.click))
+   if m.prefs.click==true,c.catchProblem{Text("9666 端口被占用，请先退出 JDownloader 再重新打开这个开关").foregroundStyle(.red)}
+   else{Text("有的网站用这个按钮一次发来很多链接。收到后先列出来，由你确认再下载。").font(.caption).foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)}
    HStack{Spacer();Button("关闭"){m.page=""}.keyboardShortcut(.cancelAction)}
   }
  }

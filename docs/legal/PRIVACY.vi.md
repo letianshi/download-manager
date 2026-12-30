@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Ngày có hiệu lực: 2027-01-03
+Ngày có hiệu lực: 2027-01-07
 
 ## Tóm tắt
 
@@ -63,6 +63,7 @@ Chính sách này áp dụng cho Download Manager (“ứng dụng”) và tiệ
 - Tiện ích lưu các cài đặt như vị trí của nút, và một số ngẫu nhiên dùng để tiếp tục tải xuống.
 - Các thiết lập này gồm tên những trang web nơi bạn đã di chuyển hoặc ẩn nút. Chúng nằm trong trình duyệt và biến mất khi bạn gỡ tiện ích. Những gì tiện ích ghi nhận về video đang mở bị xóa khi bạn đóng trình duyệt.
 - Khi bạn lưu video trong lúc phát, tiện ích đọc dữ liệu hình và tiếng không mã hóa mà trang nhận được rồi chuyển cho ứng dụng. Nó chỉ làm vậy với video bạn đã chọn, và dừng khi bạn dừng hoặc đóng trang.
+- Nếu bạn chọn lưu một trang web, tiện ích đọc những gì trang đang hiển thị lúc đó, kể cả nội dung chỉ thấy được sau khi đăng nhập, rồi chuyển cho ứng dụng. Hình ảnh và phông chữ còn thiếu được lấy mà không dùng phiên đăng nhập của bạn. Hãy kiểm tra tệp trước khi đưa cho người khác.
 
 Mỗi quyền dùng để làm gì:
 
@@ -83,6 +84,7 @@ Tiện ích không chạy trong cửa sổ riêng tư, trừ khi bạn cho phép
 - Nếu bạn nhập nhiều địa chỉ cho một tệp, hoặc phần bổ trợ hay danh sách nêu các máy chủ khác, ứng dụng cũng kết nối tới chúng.
 - Nếu bạn cho ứng dụng dùng nhiều mạng cho một tệp, trang web sẽ thấy địa chỉ IP của từng mạng.
 - Nếu bạn đặt proxy, các tệp tải thông thường sẽ đi qua đó. Video, tính năng thu thập trang web, danh sách tệp, mục đăng ký theo dõi, phần bổ trợ, SFTP và BitTorrent không dùng proxy.
+- Nếu bạn nhập địa chỉ cấu hình proxy tự động (PAC), ứng dụng tải tập lệnh này về và chạy trên máy Mac của bạn để chọn proxy cho từng địa chỉ.
 - Một số địa chỉ bắt đầu bằng http thay vì https. Dữ liệu gửi tới đó không được mã hóa, nên người vận hành mạng của bạn có thể xem được.
 
 ## 6. BitTorrent
@@ -97,6 +99,7 @@ Tiện ích không chạy trong cửa sổ riêng tư, trừ khi bạn cho phép
 - Khi bạn chọn tệp từ một liên kết, danh sách tệp được yêu cầu từ GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain hoặc máy chủ bạn đã nhập.
 - Khi bỏ các đoạn tài trợ, bốn ký tự đầu của dấu vân tay (SHA-256) tạo từ ID video YouTube được gửi đến sponsor.ajay.app. Ứng dụng tìm video của bạn ngay trên máy Mac của bạn.
 - Các mục đăng ký theo dõi liên hệ từng địa chỉ bạn đã đăng ký mỗi giờ một lần khi ứng dụng đang mở.
+- Nếu bạn yêu cầu báo khi một tệp thay đổi, ứng dụng hỏi trang web của tệp đó mỗi ngày một lần trong khi đang mở.
 - Khi tra lời bài hát, tên bài và nghệ sĩ (nếu biết) được gửi tới lrclib.net. Mô tả, bình luận và bình luận chạy lấy từ trang web của video.
 - Khi chờ một buổi phát trực tiếp, ứng dụng hỏi trang web khoảng mỗi phút một lần xem đã bắt đầu chưa.
 - Nếu bạn nhập địa chỉ nhận tin nhắn, mỗi khi một lượt tải hoàn tất hoặc thất bại, ứng dụng sẽ gửi tới đó tên tệp, dung lượng, tên trang web và kết quả. Dịch vụ bạn chọn có thể lưu lại.
@@ -111,6 +114,7 @@ Tiện ích không chạy trong cửa sổ riêng tư, trừ khi bạn cho phép
 
 - Tất cả đều tắt lúc đầu. Dòng lệnh và giao diện aria2 chỉ hoạt động trên máy Mac này. Máy Mac của bạn tự cung cấp trang dành cho điện thoại trong mạng cục bộ, không qua máy chủ nào khác.
 - Yêu cầu từ điện thoại được ký nhưng không được mã hóa, nên người khác trong cùng mạng có thể thấy tên tệp và liên kết. Các khóa nằm trong thư mục FluxLocal, và bạn có thể thu hồi quyền của tất cả điện thoại bất cứ lúc nào.
+- Nếu bạn nhận nút Click’n’Load, mọi trang web bạn mở đều có thể gửi liên kết đến ứng dụng qua cổng 9666 trên máy Mac này. Ứng dụng chỉ liệt kê chúng và không tải gì cho đến khi bạn xác nhận.
 - Trình duyệt trên điện thoại lưu khóa của mình để bạn không phải quét mã lại. Muốn xóa, hãy xóa dữ liệu của trang đó trong trình duyệt. Chỉ dùng tính năng này trong mạng bạn tin tưởng.
 - Khi cửa sổ thiết bị ở gần đang mở, hoặc nếu bạn cho phép nhận tệp sau khi đóng, máy Mac sẽ thông báo tên và địa chỉ của nó trong mạng nội bộ. Người khác trong mạng đó có thể thấy. Tệp đi thẳng từ thiết bị này sang thiết bị kia, không qua máy chủ trên internet.
 - Việc truyền giữa hai ứng dụng được mã hóa, trừ khi thiết bị kia đã tắt. Trang dành cho trình duyệt không được mã hóa, nên chỉ dùng trên mạng bạn tin tưởng.

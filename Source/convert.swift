@@ -122,14 +122,15 @@ extension FileTools{
 }
 // 歌词：从⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ LRCLIB 按歌名和歌手查找。只在用户点了或打开了自动查找时才发送歌名、歌手和时长
 struct Song:Equatable{
- var title="",artist="",album=""
+ var title="",artist="",album="",band="",year="",track="",genre=""
+ var rows:[(String,String)]{[("title",title),("artist",artist),("album",album),("album_artist",band),("date",year),("track",track),("genre",genre)]}
  // 网页标题⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠里常见的说明文字不参与查找
  static func clean(_ s:String)->String{
   s.replacingOccurrences(of:"\\s*[\\(\\[（【][^\\)\\]）】]*(official|video|audio|lyric|visuali[sz]er|\\bmv\\b|\\bhd\\b|\\b4k\\b|remaster|\\u5b8c\\u6574\\u7248|\\u9ad8\\u6e05|\\u5b98\\u65b9|\\u6b4c\\u8bcd|\\u52d5\\u614b\\u6b4c\\u8a5e)[^\\)\\]）】]*[\\)\\]）】]",with:"",options:[.regularExpression,.caseInsensitive]).trimmingCharacters(in:.whitespaces)
  }
  // 没有歌曲⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠信息时按“歌手 - 歌名”拆开文件名
  static func guess(_ tags:[String:String],_ name:String)->Song{
-  var s=Song(title:tags["title"] ?? "",artist:tags["artist"] ?? "",album:tags["album"] ?? "")
+  var s=Song(tags)
   let from=s.title.isEmpty ? name:s.title,p=from.components(separatedBy:" - ")
   if s.artist.isEmpty || s.title.isEmpty,p.count>1{if s.artist.isEmpty{s.artist=p[0]};s.title=p.dropFirst().joined(separator:" - ")}else if s.title.isEmpty{s.title=name}
   s.title=clean(s.title);s.artist=s.artist.replacingOccurrences(of:"( - Topic|VEVO)$",with:"",options:.regularExpression);return s
@@ -141,6 +142,9 @@ struct Song:Equatable{
   for (k,t) in [("syncedLyrics",true),("plainLyrics",false)]{for x in ok{if let s=x[k] as? String,s.utf8.count<200_000,!s.trimmingCharacters(in:.whitespacesAndNewlines).isEmpty{return Found(text:s,timed:t)}}}
   return nil
  }
+}
+extension Song{
+ init(_ t:[String:String]){self.init();title=t["title"] ?? "";artist=t["artist"] ?? "";album=t["album"] ?? "";band=t["album_artist"] ?? t["albumartist"] ?? "";year=t["date"] ?? t["year"] ?? "";track=t["track"] ?? t["tracknumber"] ?? "";genre=t["genre"] ?? ""}
 }
 struct Page{
  var title="",by="",about="",day="",kind="",id="",link="",image="",long=0.0,tags=[String](),notes=[Note]()
@@ -177,7 +181,7 @@ extension FileTools{
   let t=String(decoding:run(URL(fileURLWithPath:"/bin/sh"),["-c","exec \"$0\" -nostdin -hide_banner -i \"$1\" 2>&1",ffmpeg.path,f.path]).out,as:UTF8.self);var out=[String:String]()
   for l in t.components(separatedBy:"\n"){
    if l.contains("Stream #"),l.contains("Video:"){break}
-   if let r=l.range(of:"^\\s+(title|artist|album|TITLE|ARTIST|ALBUM)\\s*: ",options:.regularExpression){let k=l[r].lowercased().trimmingCharacters(in:CharacterSet(charactersIn:": "));if out[k]==nil{out[k]=String(l[r.upperBound...])}}
+   if let r=l.range(of:"^\\s+(title|artist|album|album_artist|albumartist|date|year|track|tracknumber|genre)\\s*: ",options:[.regularExpression,.caseInsensitive]){let k=l[r].lowercased().trimmingCharacters(in:CharacterSet(charactersIn:": "));if out[k]==nil{out[k]=String(l[r.upperBound...])}}
   }
   return out
  }
@@ -192,7 +196,7 @@ extension FileTools{
    args+=["-i",art.path,"-map","0:V?","-map","0:a","-map","0:s?","-map","1:v"]
   }else{args+=["-map","0"]}
   args+=["-c","copy","-map_metadata","0"]
-  for (k,v) in [("title",s.title),("artist",s.artist),("album",s.album)]{args+=["-metadata",k+"="+v];if ["opus","ogg","oga"].contains(ext){args+=["-metadata:s:a:0",k+"="+v]}}
+  for (k,v) in s.rows{args+=["-metadata",k+"="+v];if ["opus","ogg","oga"].contains(ext){args+=["-metadata:s:a:0",k+"="+v]}}
   if image != nil{let n=MediaInfo(f,ffmpeg).video.isEmpty ? 0:1;args+=["-disposition:v:\(n)","attached_pic"]}
   if ext=="mp3"{args+=["-id3v2_version","3"]};if ["mp4","m4v","mov","m4a"].contains(ext){args+=["-movflags","+faststart"]}
   guard run(ffmpeg,args+[out.path]).code==0,bulk(out)>bulk(f)/2 else{throw bad}

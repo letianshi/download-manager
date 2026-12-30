@@ -175,6 +175,8 @@ Urmați pașii din Download Manager pentru a conecta Chrome:
 - Se oprește temporar când discul este plin sau deconectat, continuă singură și păstrează copii ale listei de descărcări.
 - Editează subtitrări, decupează și rotește videoclipuri, elimină pauzele, găsește ce s-a spus și salvează chatul live.
 - Descarcă dosare FTP și web întregi, cu structura lor, și poate păstra doar cele mai noi episoade ale unui abonament.
+- Salvează pagini web într-un singur fișier sau ca PDF, iar la o nouă salvare a unui site descarcă doar ce s-a schimbat.
+- Încetinește când alte aplicații folosesc rețeaua, grupează descărcările, redenumește mai multe fișiere și verifică arhivele.
 - **Privat.** Fără cont, fără reclame și fără analiza utilizării. Extensia nu citește cookie-urile.
 
 <a id="limits"></a>

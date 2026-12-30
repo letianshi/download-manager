@@ -175,6 +175,8 @@ Ikut langkah dalam Download Manager untuk menyambungkan Chrome:
 - Berhenti seketika apabila cakera penuh atau ditanggalkan, bersambung sendiri dan membuat sandaran senarai muat turun.
 - Mengedit sari kata, memangkas dan memutar video, membuang jeda senyap, mencari perkara yang disebut dan menyimpan sembang langsung.
 - Memuat turun seluruh folder FTP dan web beserta strukturnya, dan boleh menyimpan episod terbaharu langganan sahaja.
+- Menyimpan halaman web sebagai satu fail atau PDF, dan apabila menyimpan semula laman hanya memuat turun yang berubah.
+- Menjadi perlahan apabila aplikasi lain menggunakan rangkaian, mengumpulkan muat turun, menamakan semula beberapa fail dan memeriksa arkib.
 - **Peribadi.** Tiada akaun, iklan atau analisis penggunaan. Sambungan pelayar tidak membaca kuki.
 
 <a id="limits"></a>

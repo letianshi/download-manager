@@ -29,6 +29,12 @@
 "menuMedia": {
 "message": "Unduh gambar dan video di halaman ini dengan Download Manager"
 },
+"menuPage": {
+"message": "Simpan halaman ini dengan Download Manager"
+},
+"menuPdf": {
+"message": "Simpan halaman ini sebagai PDF dengan Download Manager"
+},
 "s0": {
 "message": "Unduhan"
 },
@@ -592,5 +598,17 @@
 },
 "s187": {
 "message": "Biarkan halaman ini tetap terbuka dan jangan muat ulang sampai unduhan selesai."
+},
+"s188": {
+"message": "Simpan sebagai PDF"
+},
+"s189": {
+"message": "Simpan halaman ini"
+},
+"s190": {
+"message": "Menyimpan halaman…"
+},
+"s191": {
+"message": "Halaman ini tidak dapat disimpan. Muat ulang lalu coba lagi."
 }
 }

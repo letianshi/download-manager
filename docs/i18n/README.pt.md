@@ -175,6 +175,8 @@ Siga as etapas no Download Manager para conectar o Chrome:
 - Pausa quando o disco enche ou é desconectado, continua sozinho e guarda cópias da lista de downloads.
 - Edita legendas, recorta e gira vídeos, remove silêncios, encontra o que foi dito e salva chats ao vivo.
 - Baixa pastas inteiras de FTP e da web com a estrutura e pode manter só os episódios mais recentes de uma assinatura.
+- Salva páginas da web em um único arquivo ou em PDF e, ao salvar um site de novo, baixa só o que mudou.
+- Fica mais lento quando outros apps usam a rede, e também agrupa downloads, renomeia vários arquivos e verifica arquivos compactados.
 - **Privado.** Sem conta, sem anúncios e sem análise de uso. A extensão não lê cookies.
 
 <a id="limits"></a>

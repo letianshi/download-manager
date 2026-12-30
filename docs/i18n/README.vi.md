@@ -175,6 +175,8 @@ Làm theo các bước trong Download Manager để kết nối Chrome:
 - Tạm dừng khi đĩa đầy hoặc bị rút, tự tiếp tục và sao lưu danh sách tải xuống.
 - Chỉnh phụ đề, cắt và xoay video, bỏ khoảng lặng, tìm điều được nói trong video và lưu trò chuyện trực tiếp.
 - Tải cả thư mục FTP và thư mục web kèm cấu trúc, và có thể chỉ giữ các tập mới nhất của mục theo dõi.
+- Lưu trang web thành một tệp hoặc PDF, và khi lưu lại một trang thì chỉ tải phần đã thay đổi.
+- Giảm tốc độ khi ứng dụng khác dùng mạng, nhóm các lượt tải, đổi tên nhiều tệp và kiểm tra tệp nén.
 - **Riêng tư.** Không tài khoản, không quảng cáo, không phân tích sử dụng. Tiện ích không đọc cookie.
 
 <a id="limits"></a>

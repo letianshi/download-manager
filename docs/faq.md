@@ -18,6 +18,12 @@ Sites change often, so not every site will work. DRM-protected media, such as Ne
 
 Firefox keeps an extension only if Mozilla has signed it, and this one isn't signed. Each time you reopen Firefox, choose Download Manager → Connect a Browser → Firefox and repeat the steps. Downloads that Download Manager already has aren't affected.
 
+### Saving a web page
+
+Right-click an empty part of the page, or click the Download Manager icon, and choose “Save this page” or “Save as PDF”. Download Manager saves the page as you see it: styles, pictures and fonts are put into one HTML file that opens without a connection.
+
+Scripts, videos and embedded pages from other sites aren't included, so menus and buttons may not work. Pages that load more content while you scroll need to be scrolled to the end first. The file can be up to 80 MB. The page may contain things only you can see, so check it before you share it.
+
 ## Downloads
 
 ### A new address starts from zero
@@ -47,6 +53,40 @@ Set them under View → Shortcuts. They are empty at first. Download Manager mus
 ### Slow mode
 
 One download runs at a time, at 1 MB/s at most. BitTorrent, video and live recording may not keep to that speed exactly.
+
+### Slowing down for other apps
+
+Turn this on under Options → Connection. Download Manager measures what arrives on Wi‑Fi and Ethernet and subtracts its own downloads. If other apps on this Mac use a noticeable share for a few seconds, Download Manager drops to about 15% of its speed, but not below 256 KB/s. It speeds up again when they stop. It can't see other devices in your home. Live recordings aren't slowed down.
+
+### Groups
+
+Right-click one or more downloads and choose Groups. A group appears in the sidebar, where you can pause or resume all of it at once.
+
+### Moved or deleted files
+
+When Download Manager is in front, it checks whether finished files are still in place. A missing file is marked in the list. If you put it back, the mark goes away. You can also point Download Manager to its new place or download it again. Files on a drive that isn't connected aren't marked.
+
+### A newer version of a file
+
+Right-click a finished download and choose “Tell me when the file changes”. Download Manager asks the site once a day while it is open and compares the size, date and version tag. Some servers send none of these, and then a change can't be noticed. Nothing is downloaded until you ask for it, and the file you have stays as it is.
+
+### Actions by category
+
+Under Downloads → Actions by category, choose what happens to finished files of each category: unpack, add to the Music app, open, show in Finder, or run a shortcut.
+
+The Music app adds a copy to its library. Download Manager needs you to have opened Music once. It takes MP3, M4A, AIFF and WAV.
+
+### Damaged archives
+
+Finished ZIP files are checked. If one is damaged, Download Manager tells you to download it again. You can turn this off in Options.
+
+### Automatic proxy configuration (PAC)
+
+Enter its address under Options → Proxy. It is used only when no fixed proxy is set, and only for ordinary downloads. The settings from macOS can be loaded with one click. If the file can't be read, downloads connect directly.
+
+### Click’n’Load
+
+Some sites have a button that sends many links at once to a download manager. Turn it on under Downloads → Phone and command line. Download Manager then listens on port 9666, only on this Mac. The links are shown first and nothing downloads until you confirm. JDownloader uses the same port, so only one of them can run. Chrome may ask whether the site may reach apps on your device.
 
 ### Whole web and FTP folders
 
@@ -115,6 +155,10 @@ For DMG, PKG and app files, **Check developer signature** shows who signed the f
 Open [web.telegram.org](https://web.telegram.org), play the video, and click the button on the player. The video goes through that page, so keep it open until the download finishes. If you close it, the download has to start again.
 
 If a channel, group or person has turned off saving, Download Manager doesn't download the video. Download Manager can't see videos in the Telegram app; open the same chat in your browser instead.
+
+### Joining numbered parts
+
+Some videos are split into files such as `part001.ts`, `part002.ts`. Under Tasks → Join numbered parts, write the number as `[001-120]`. Download Manager downloads the parts and joins them into one MP4 without re-encoding. If you don't know how many there are, use a higher number; Download Manager stops at the end. Parts with the ending `.m4s` also need the address of their opening file. Protected parts can't be joined.
 
 ### Live streams
 

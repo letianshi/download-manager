@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Tarikh berkuat kuasa: 2027-01-03
+Tarikh berkuat kuasa: 2027-01-07
 
 ## Secara ringkas
 
@@ -63,6 +63,7 @@ Untuk mencari video dan mengambil alih muat turun, sambungan memerlukan akses ke
 - Sambungan menyimpan tetapan seperti kedudukan butang, dan nombor rawak yang digunakan untuk menyambung semula muat turun.
 - Tetapan ini termasuk nama laman tempat anda mengalihkan atau menyembunyikan butang. Semuanya kekal dalam pelayar dan hilang apabila anda membuang sambungan pelayar. Catatannya tentang video yang terbuka dipadamkan apabila anda menutup pelayar.
 - Apabila anda menyimpan video semasa dimainkan, sambungan pelayar membaca data video dan bunyi tidak disulitkan yang diterima halaman dan menyerahkannya kepada aplikasi. Ia berbuat demikian hanya untuk video yang anda pilih, dan berhenti apabila anda menghentikannya atau menutup halaman.
+- Jika anda memilih untuk menyimpan halaman web, sambungan membaca apa yang dipaparkan halaman pada masa itu, termasuk kandungan yang hanya kelihatan selepas log masuk, dan menyerahkannya kepada aplikasi. Gambar dan fon yang tiada diambil tanpa log masuk anda. Periksa fail sebelum memberikannya kepada orang lain.
 
 Kegunaan setiap kebenaran:
 
@@ -83,6 +84,7 @@ Sambungan pelayar tidak berjalan dalam tetingkap peribadi melainkan anda membena
 - Jika anda memasukkan beberapa alamat untuk satu fail, atau jika pemalam atau senarai menamakan pelayan lain, aplikasi turut menghubungi pelayan itu.
 - Jika anda membenarkan aplikasi menggunakan beberapa rangkaian untuk satu fail, laman melihat alamat IP setiap rangkaian.
 - Jika anda menetapkan proksi, muat turun fail biasa melaluinya. Video, pengambil laman, senarai fail, langganan, pemalam, SFTP dan BitTorrent tidak menggunakannya.
+- Jika anda memasukkan alamat konfigurasi proksi automatik (PAC), aplikasi memuat turun skrip ini dan menjalankannya pada Mac anda untuk memilih proksi bagi setiap alamat.
 - Sesetengah alamat bermula dengan http dan bukan https. Data yang dihantar ke sana tidak disulitkan, jadi pengendali rangkaian anda boleh melihatnya.
 
 ## 6. BitTorrent
@@ -97,6 +99,7 @@ Sambungan pelayar tidak berjalan dalam tetingkap peribadi melainkan anda membena
 - Apabila memilih fail daripada pautan, senarai fail diminta daripada GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain atau pelayan yang anda masukkan.
 - Apabila membuang segmen tajaan, empat aksara pertama cap jari (SHA-256) ID video YouTube dihantar ke sponsor.ajay.app. Aplikasi mencari video anda di Mac anda.
 - Langganan menghubungi setiap alamat yang anda langgan sekali sejam semasa aplikasi terbuka.
+- Jika anda meminta dimaklumkan apabila fail berubah, aplikasi bertanya kepada lamannya sekali sehari semasa aplikasi terbuka.
 - Carian lirik menghantar tajuk lagu dan, jika diketahui, artisnya ke lrclib.net. Huraian, komen dan komen terapung datang daripada laman video itu.
 - Semasa menunggu siaran langsung, aplikasi bertanya kepada laman kira-kira sekali seminit sama ada siaran sudah bermula.
 - Jika anda memasukkan alamat untuk mesej, aplikasi menghantar nama fail, saiz, nama laman dan hasil ke sana setiap kali muat turun selesai atau gagal. Perkhidmatan yang anda pilih mungkin menyimpannya.
@@ -111,6 +114,7 @@ Sambungan pelayar tidak berjalan dalam tetingkap peribadi melainkan anda membena
 
 - Semua ini dimatikan pada mulanya. Baris arahan dan antara muka aria2 hanya berfungsi di Mac ini. Mac anda sendiri menyediakan halaman telefon kepada rangkaian setempat anda, bukan melalui pelayan lain.
 - Permintaan telefon ditandatangani tetapi tidak disulitkan, jadi orang lain dalam rangkaian yang sama mungkin melihat nama fail dan pautan. Kuncinya ada dalam folder FluxLocal, dan anda boleh membatalkan akses semua telefon pada bila-bila masa.
+- Jika anda menerima butang Click’n’Load, mana-mana halaman web yang anda buka boleh menghantar pautan kepada aplikasi melalui port 9666 pada Mac ini. Aplikasi hanya menyenaraikannya, dan tiada apa-apa dimuat turun sehingga anda mengesahkan.
 - Pelayar telefon menyimpan kuncinya sendiri supaya anda tidak perlu mengimbas kod lagi. Untuk membuangnya, kosongkan data halaman itu dalam pelayar. Gunakan ciri ini hanya di rangkaian yang anda percayai.
 - Semasa tetingkap peranti berdekatan dibuka, atau jika anda membenarkan penerimaan selepas ia ditutup, Mac anda memaklumkan nama dan alamatnya kepada rangkaian setempat. Orang lain pada rangkaian itu boleh melihatnya. Fail dihantar terus dari peranti ke peranti, bukan melalui pelayan di internet.
 - Pemindahan antara dua aplikasi disulitkan, melainkan peranti lain mematikannya. Halaman untuk pelayar tidak disulitkan, jadi gunakan hanya pada rangkaian yang anda percayai.

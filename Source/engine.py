@@ -79,6 +79,29 @@ def urlopen(self,req):
     return Response(io.BytesIO(body),r.url,headers,status=status)
 yt_dlp.YoutubeDL.urlopen=urlopen
 
+# 应用要求让⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠出网速时，在任务目录里写下 pace 文件；所有分段连接合计不超过这个速度
+import threading,time
+from yt_dlp.downloader.common import FileDownloader
+gate=threading.Lock();turn=[0.0,0.0,0];own=threading.local()
+def slow_down(self,start,now,count,plain=FileDownloader.slow_down):
+    now=time.time();last=getattr(own,'at',None);own.at=(start,count)
+    size=count-(last[1] if last and last[0]==start else 0)
+    with gate:
+        if now-turn[1]>.4:
+            turn[1]=now
+            try:
+                with open('pace') as f:turn[2]=max(16384,int(f.read()))
+            except (OSError,ValueError):turn[2]=0
+        wait=0
+        if turn[2] and size>0:turn[0]=max(turn[0],now)+size/turn[2];wait=turn[0]-now
+    # 分几次等，⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠恢复全速后不用等完
+    while wait>0:
+        time.sleep(min(wait,1));wait-=1
+        if not os.path.exists('pace'):
+            with gate:turn[0]=0.0
+            break
+    return plain(self,start,None,count)
+FileDownloader.slow_down=slow_down
 BLOCK=8*1024*1024
 def track(urls,referer):
     """返回第一个可用地址和它的大小。必须支持按范围读取，否则不能分块。"""

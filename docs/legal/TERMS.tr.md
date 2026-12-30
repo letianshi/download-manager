@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Yürürlük tarihi: 2027-01-03
+Yürürlük tarihi: 2027-01-07
 
 ## Kısaca
 

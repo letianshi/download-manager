@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Tanggal berlaku: 2027-01-03
+Tanggal berlaku: 2027-01-07
 
 ## Ringkasnya
 
@@ -63,6 +63,7 @@ Untuk menemukan video dan mengambil alih unduhan, ekstensi memerlukan akses ke h
 - Ekstensi menyimpan pengaturan seperti posisi tombol, dan angka acak yang dipakai untuk melanjutkan unduhan.
 - Pengaturan ini mencakup nama situs tempat Anda memindahkan atau menyembunyikan tombol. Semuanya tetap di peramban dan hilang saat Anda menghapus ekstensi. Catatannya tentang video yang terbuka dihapus saat Anda menutup peramban.
 - Saat Anda menyimpan video selagi diputar, ekstensi membaca data video dan suara tak terenkripsi yang diterima halaman dan meneruskannya ke aplikasi. Ini hanya dilakukan untuk video yang Anda pilih, dan berhenti saat Anda menghentikannya atau menutup halaman.
+- Jika Anda memilih menyimpan halaman web, ekstensi membaca apa yang ditampilkan halaman saat itu, termasuk konten yang hanya terlihat setelah masuk, dan meneruskannya ke aplikasi. Gambar dan font yang kurang diambil tanpa sesi masuk Anda. Periksa file sebelum memberikannya kepada orang lain.
 
 Kegunaan setiap izin:
 
@@ -83,6 +84,7 @@ Ekstensi tidak berjalan di jendela pribadi kecuali Anda mengizinkannya di pengat
 - Jika Anda memasukkan beberapa alamat untuk satu file, atau jika plugin atau daftar menyebut server lain, aplikasi juga terhubung ke server itu.
 - Jika Anda mengizinkan aplikasi memakai beberapa jaringan untuk satu file, situs melihat alamat IP setiap jaringan.
 - Jika Anda mengatur proxy, unduhan file biasa melewatinya. Video, pengambil situs, daftar file, langganan, plugin, SFTP, dan BitTorrent tidak menggunakannya.
+- Jika Anda memasukkan alamat konfigurasi proksi otomatis (PAC), aplikasi mengunduh skrip ini dan menjalankannya di Mac Anda untuk memilih proksi bagi setiap alamat.
 - Beberapa alamat diawali http, bukan https. Data yang dikirim ke sana tidak dienkripsi, sehingga pengelola jaringan Anda dapat melihatnya.
 
 ## 6. BitTorrent
@@ -97,6 +99,7 @@ Ekstensi tidak berjalan di jendela pribadi kecuali Anda mengizinkannya di pengat
 - Saat memilih file dari tautan, daftar file diminta dari GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain, atau server yang Anda masukkan.
 - Saat membuang segmen sponsor, empat karakter pertama dari sidik jari (SHA-256) ID video YouTube dikirim ke sponsor.ajay.app. Aplikasi mencari video Anda di Mac Anda.
 - Langganan menghubungi setiap alamat yang Anda ikuti sekali per jam selama aplikasi terbuka.
+- Jika Anda meminta diberi tahu saat file berubah, aplikasi menanyakan situsnya sekali sehari selama aplikasi terbuka.
 - Pencarian lirik mengirim judul lagu dan, jika diketahui, artisnya ke lrclib.net. Deskripsi, komentar, dan komentar melayang berasal dari situs videonya.
 - Saat menunggu siaran langsung, aplikasi bertanya kepada situs kira-kira sekali per menit apakah siaran sudah dimulai.
 - Jika Anda memasukkan alamat untuk pesan, aplikasi mengirim nama file, ukuran, nama situs, dan hasil ke sana setiap kali unduhan selesai atau gagal. Layanan yang Anda pilih dapat menyimpannya.
@@ -111,6 +114,7 @@ Ekstensi tidak berjalan di jendela pribadi kecuali Anda mengizinkannya di pengat
 
 - Semua ini nonaktif pada awalnya. Baris perintah dan antarmuka aria2 hanya berfungsi di Mac ini. Mac Anda sendiri yang menyediakan halaman ponsel ke jaringan lokal Anda, bukan melalui server lain.
 - Permintaan dari ponsel ditandatangani tetapi tidak dienkripsi, jadi orang lain di jaringan yang sama mungkin melihat nama file dan tautan. Kuncinya ada di folder FluxLocal, dan Anda dapat mencabut akses semua ponsel kapan saja.
+- Jika Anda menerima tombol Click’n’Load, halaman web mana pun yang Anda buka dapat mengirim tautan ke aplikasi melalui port 9666 di Mac ini. Aplikasi hanya menampilkannya dalam daftar, dan tidak ada yang diunduh sebelum Anda mengonfirmasi.
 - Peramban di ponsel menyimpan kuncinya sendiri agar Anda tidak perlu memindai kode lagi. Untuk menghapusnya, bersihkan data halaman itu di peramban. Gunakan fitur ini hanya di jaringan yang Anda percayai.
 - Selama jendela perangkat terdekat terbuka, atau jika Anda mengizinkan penerimaan setelah jendela ditutup, Mac Anda memberitahukan nama dan alamatnya ke jaringan lokal. Orang lain di jaringan itu dapat melihatnya. File berpindah langsung dari perangkat ke perangkat, tidak melalui server di internet.
 - Transfer antara dua aplikasi dienkripsi, kecuali perangkat lain menonaktifkannya. Halaman untuk browser tidak dienkripsi, jadi gunakan hanya di jaringan tepercaya.

@@ -111,7 +111,7 @@ struct Cue:Equatable{
 // 编号链接⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠：a[001-120].jpg、part[a-f].rar 展开成一串，保留前导零。一次最多 1000 个
 enum Series{
  static let most=1000
- static func expand(_ s:String)->[String]{
+ static func expand(_ s:String,_ most:Int=most)->[String]{
   guard let r=s.range(of:#"\[(\d{1,9}-\d{1,9}|[a-z]-[a-z]|[A-Z]-[A-Z])\]"#,options:.regularExpression) else{return [s]}
   let p=s[r].dropFirst().dropLast().split(separator:"-").map(String.init),parts:[String]
   if let a=Int(p[0]),let b=Int(p[1]){
@@ -120,10 +120,10 @@ enum Series{
   }else{
    let a=p[0].utf8.first!,b=p[1].utf8.first!;guard a<=b else{return [s]};parts=(a...b).map{String(UnicodeScalar($0))}
   }
-  let rest=expand(String(s[r.upperBound...]));guard parts.count*rest.count<=most else{return [s]}
+  let rest=expand(String(s[r.upperBound...]),most);guard parts.count*rest.count<=most else{return [s]}
   return parts.flatMap{x in rest.map{s[..<r.lowerBound]+x+$0}}
  }
- static func lines(_ s:String)->[String]{Array(s.components(separatedBy:.newlines).map{$0.trimmingCharacters(in:.whitespaces)}.filter{!$0.isEmpty}.flatMap(expand).prefix(most))}
+ static func lines(_ s:String)->[String]{Array(s.components(separatedBy:.newlines).map{$0.trimmingCharacters(in:.whitespaces)}.filter{!$0.isEmpty}.flatMap{expand($0)}.prefix(most))}
 }
 // Meta⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠link（.meta4、.metalink）：一个文件的多个地址和校验值
 final class Metalink:NSObject,XMLParserDelegate{

@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Hatályos: 2027-01-03
+Hatályos: 2027-01-07
 
 ## Röviden
 
@@ -63,6 +63,7 @@ A videók megtalálásához és a letöltések átvételéhez a bővítménynek 
 - Olyan beállításokat tárol, mint a gomb helye, valamint egy véletlen számot, amely a letöltések folytatásához kell.
 - E beállítások között vannak azoknak a webhelyeknek a nevei, ahol áthelyezte vagy elrejtette a gombot. A böngészőben maradnak, és a böngészőbővítmény eltávolításakor eltűnnek. Amit a megnyitott videókról feljegyez, a böngésző bezárásakor törlődik.
 - Amikor lejátszás közben ment videót, a böngészőbővítmény beolvassa az oldal által fogadott titkosítatlan kép- és hangadatokat, és átadja az appnak. Ezt csak a kiválasztott videónál teszi, és leáll, ha megállítja vagy bezárja az oldalt.
+- Ha weboldalt ment, a bővítmény beolvassa, amit az oldal abban a pillanatban mutat, a csak bejelentkezés után látható tartalmat is, és átadja az appnak. A hiányzó képeket és betűtípusokat az Ön bejelentkezése nélkül kéri le. Ellenőrizze a fájlt, mielőtt továbbadja.
 
 Mire szolgálnak az engedélyek:
 
@@ -83,6 +84,7 @@ A böngészőbővítmény privát ablakban nem működik, hacsak nem engedi a b�
 - Ha egy fájlhoz több címet ad meg, vagy egy bővítmény vagy lista más kiszolgálókat nevez meg, az app azokhoz is csatlakozik.
 - Ha engedi, hogy az alkalmazás több hálózatot használjon egy fájlhoz, a webhely mindegyik IP-címét látja.
 - Ha proxyt állít be, a szokásos fájlletöltések azon keresztül mennek. A videók, a letöltő, a fájllisták, a feliratkozások, a bővítmények, az SFTP és a BitTorrent nem használják.
+- Ha megadja egy automatikus proxybeállítás (PAC) címét, az app letölti ezt a szkriptet, és az Ön Mac gépén futtatja, hogy minden címhez proxyt válasszon.
 - Egyes címek https helyett http előtaggal kezdődnek. Az oda küldött adatok nincsenek titkosítva, ezért a hálózat üzemeltetője láthatja őket.
 
 ## 6. BitTorrent
@@ -97,6 +99,7 @@ A böngészőbővítmény privát ablakban nem működik, hacsak nem engedi a b�
 - Amikor egy linkből választ fájlokat, az app a GitHub, a Hugging Face, az Internet Archive, a Google Drive, a pixeldrain vagy a megadott kiszolgáló fájllistáját kéri le.
 - A szponzorált részek eltávolításakor a YouTube-videó azonosítójából képzett ujjlenyomat (SHA-256) első négy karaktere kerül a sponsor.ajay.app címre. Az app az Ön Macjén keresi ki a megfelelő videót.
 - A feliratkozások óránként egyszer ellenőrzik az összes címet, amíg az app nyitva van.
+- Ha értesítést kér egy fájl változásáról, az app naponta egyszer lekérdezi a fájl webhelyét, amíg nyitva van.
 - Dalszöveg keresésekor a cím és – ha ismert – az előadó elküldésre kerül az lrclib.net oldalra. A leírások, hozzászólások és úszó hozzászólások a videó webhelyéről származnak.
 - Amíg az alkalmazás élő adásra vár, körülbelül percenként megkérdezi a webhelyet, hogy elkezdődött-e.
 - Ha megad egy címet az üzenetekhez, az alkalmazás minden befejezett vagy sikertelen letöltéskor elküldi oda a fájlnevet, a méretet, a webhely nevét és az eredményt. A választott szolgáltatás megőrizheti ezeket.
@@ -111,6 +114,7 @@ A böngészőbővítmény privát ablakban nem működik, hacsak nem engedi a b�
 
 - Ezek alapértelmezés szerint ki vannak kapcsolva. A parancssor és az aria2 felület csak ezen a Macen működik. A telefonos oldalt az Ön Macje szolgáltatja a helyi hálózaton, más kiszolgáló nélkül.
 - A telefon kérései alá vannak írva, de nincsenek titkosítva, ezért az azonos hálózaton lévők láthatják a fájlneveket és a linkeket. A kulcsok a FluxLocal mappában vannak, és bármikor visszavonhatja az összes telefon hozzáférését.
+- Ha fogadja a Click’n’Load gombokat, bármely megnyitott weboldal linkeket küldhet az appnak ezen a Mac gépen a 9666-os porton át. Az app csak felsorolja őket, és semmi sem töltődik le, amíg Ön meg nem erősíti.
 - A telefon böngészője elmenti a saját kulcsát, hogy ne kelljen újra beolvasni a kódot. Az eltávolításához törölje az oldal adatait a böngészőben. Ezt a funkciót csak megbízható hálózaton használja.
 - Amíg a közeli eszközök ablaka nyitva van, vagy ha bezárás után is engedélyezi a fogadást, a Mac közli a nevét és a címét a helyi hálózattal. A hálózaton lévők ezt láthatják. A fájlok közvetlenül az eszközök között mozognak, nem internetes szerveren keresztül.
 - Két app között az átvitel titkosított, hacsak a másik eszközön ki nem kapcsolták. A böngészőknek szánt oldal nem titkosított, ezért csak megbízható hálózaton használja.

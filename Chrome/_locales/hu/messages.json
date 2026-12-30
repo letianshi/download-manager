@@ -29,6 +29,12 @@
 "menuMedia": {
 "message": "Az oldal képeinek és videóinak letöltése a Download Managerrel"
 },
+"menuPage": {
+"message": "Oldal mentése a Download Manager segítségével"
+},
+"menuPdf": {
+"message": "Oldal mentése PDF-ként a Download Manager segítségével"
+},
 "s0": {
 "message": "Letöltések"
 },
@@ -592,5 +598,17 @@
 },
 "s187": {
 "message": "Hagyja nyitva ezt az oldalt, és ne töltse be újra, amíg a letöltés be nem fejeződik."
+},
+"s188": {
+"message": "Mentés PDF-ként"
+},
+"s189": {
+"message": "Oldal mentése"
+},
+"s190": {
+"message": "Az oldal mentése folyamatban…"
+},
+"s191": {
+"message": "Ez az oldal nem menthető. Töltse be újra, és próbálkozzon ismét."
 }
 }

@@ -54,7 +54,7 @@ final class SongDraft:ObservableObject{
  func open(_ x:Item){
   guard let f=x.file,model.page.isEmpty else{return}
   item=x.id;name=x.name;image=nil;song=Song();model.page="编辑歌曲信息"
-  DispatchQueue.global().async{let t=FileTools.tags(f,ffmpegTool);DispatchQueue.main.async{if self.item==x.id{self.song=t.isEmpty ? Song.guess([:],(x.name as NSString).deletingPathExtension):Song(title:t["title"] ?? "",artist:t["artist"] ?? "",album:t["album"] ?? "")}}}
+  DispatchQueue.global().async{let t=FileTools.tags(f,ffmpegTool);DispatchQueue.main.async{if self.item==x.id{self.song=t.isEmpty ? Song.guess([:],(x.name as NSString).deletingPathExtension):Song(t)}}}
  }
  func choose(){let p=NSOpenPanel();p.allowedContentTypes=[.image];if p.runModal() == .OK{image=p.url}}
  func save(){
@@ -72,6 +72,8 @@ struct SongPage:View{
     GridRow{Text("歌名");TextField("",text:$d.song.title).accessibilityLabel(tr("歌名"))}
     GridRow{Text("歌手");TextField("",text:$d.song.artist).accessibilityLabel(tr("歌手"))}
     GridRow{Text("专辑");TextField("",text:$d.song.album).accessibilityLabel(tr("专辑"))}
+    GridRow{Text("专辑歌手");TextField("",text:$d.song.band).accessibilityLabel(tr("专辑歌手"))}
+    GridRow{Text("年份");HStack{TextField("2024",text:$d.song.year).frame(width:90).accessibilityLabel(tr("年份"));Text("曲号");TextField("3/12",text:$d.song.track).frame(width:70).accessibilityLabel(tr("曲号"));Text("流派");TextField("",text:$d.song.genre).accessibilityLabel(tr("流派"))}}
     GridRow{Text("封面");HStack{Text(verbatim:d.image?.lastPathComponent ?? tr("不改动")).lineLimit(1).truncationMode(.middle).foregroundStyle(.secondary);Spacer();Button("浏览…"){d.choose()}}}
    }
    HStack{Spacer();Button("取消"){m.page=""}.keyboardShortcut(.cancelAction);Button("保存"){d.save()}.keyboardShortcut(.defaultAction)}

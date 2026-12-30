@@ -29,6 +29,12 @@
 "menuMedia": {
 "message": "Télécharger les images et vidéos de cette page avec Download Manager"
 },
+"menuPage": {
+"message": "Enregistrer cette page avec Download Manager"
+},
+"menuPdf": {
+"message": "Enregistrer cette page en PDF avec Download Manager"
+},
 "s0": {
 "message": "Téléchargements"
 },
@@ -592,5 +598,17 @@
 },
 "s187": {
 "message": "Gardez cette page ouverte et ne la rechargez pas avant la fin du téléchargement."
+},
+"s188": {
+"message": "Enregistrer en PDF"
+},
+"s189": {
+"message": "Enregistrer cette page"
+},
+"s190": {
+"message": "Enregistrement de la page…"
+},
+"s191": {
+"message": "Impossible d’enregistrer cette page. Actualisez-la et réessayez."
 }
 }

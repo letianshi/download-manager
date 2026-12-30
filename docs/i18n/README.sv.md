@@ -175,6 +175,8 @@ Följ stegen i Download Manager för att ansluta Chrome:
 - Pausar när disken är full eller urkopplad, fortsätter av sig själv och sparar kopior av hämtningslistan.
 - Redigerar undertexter, beskär och roterar video, tar bort tysta pauser, hittar det som sagts och sparar livechattar.
 - Hämtar hela FTP- och webbmappar med deras struktur och kan behålla bara de senaste avsnitten av en prenumeration.
+- Sparar webbsidor som en enda fil eller PDF och hämtar bara det som ändrats när du sparar en webbplats igen.
+- Saktar ner när andra appar använder nätverket, grupperar hämtningar, byter namn på flera filer och kontrollerar arkiv.
 - **Privat.** Inget konto, inga annonser och ingen användningsanalys. Tillägget läser inte kakor.
 
 <a id="limits"></a>

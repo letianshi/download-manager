@@ -955,3 +955,61 @@ HDR 视频不能这样处理，颜色会变	HDR-Videos können so nicht bearbeit
 发布者不允许保存这个视频，Download Manager 不会下载。	Das Speichern dieses Videos wurde bei der Veröffentlichung untersagt, daher lädt Download Manager es nicht.
 下载完成前，请不要关闭或刷新这个网页。	Lassen Sie diese Seite geöffnet und laden Sie sie nicht neu, bis der Download fertig ist.
 网页已关闭或刷新，请回到网页重新下载	Die Seite wurde geschlossen oder neu geladen. Kehren Sie zu ihr zurück und starten Sie den Download erneut.
+其他应用用网时自动放慢下载	Langsamer laden, wenn andere Apps das Netzwerk nutzen
+其他应用正在用网，已放慢下载	Andere Apps nutzen gerade das Netzwerk, daher sind die Downloads verlangsamt
+全屏时先不提示，退出全屏后再说	Hinweise im Vollbild zurückhalten, bis Sie ihn verlassen
+全屏期间有 {} 个下载结束	{} Downloads wurden während des Vollbilds beendet
+下载完成后检查压缩包有没有损坏	Archive nach dem Download auf Schäden prüfen
+压缩包已损坏，请重新下载	Das Archiv ist beschädigt. Laden Sie es erneut herunter.
+文件已不在原来的位置	Die Datei wurde verschoben oder gelöscht
+文件移到了别处…	Verschobene Datei suchen…
+重新下载	Erneut laden
+有新版本时提醒我	Benachrichtigen, wenn sich die Datei ändert
+网站上有新版本	Auf der Website gibt es eine neuere Version
+分组	Gruppen
+新建分组…	Neue Gruppe…
+移出分组	Aus der Gruppe entfernen
+按分类处理…	Aktionen nach Kategorie…
+按分类处理	Aktionen nach Kategorie
+每个分类下载完后，自动做一件事。	Führt automatisch etwas aus, wenn ein Download einer Kategorie fertig ist.
+加入“音乐”应用	Zur App „Musik“ hinzufügen
+请先打开一次“音乐”应用，再试	Öffnen Sie die App „Musik“ einmal und versuchen Sie es dann erneut
+批量改名…	Mehrere Dateien umbenennen…
+批量改名	Mehrere Dateien umbenennen
+从几开始	Beginnen bei
+{n} 是编号，{name} 是原来的名字。留空就不改名。	{n} ist die Nummer, {name} der ursprüngliche Name. Leer lassen, um die Namen zu behalten.
+存成 PDF	Als PDF sichern
+自动代理配置（PAC）的网址	URL der automatischen Proxy-Konfiguration (PAC)
+无法读取自动代理配置，请检查网址	Die automatische Proxy-Konfiguration kann nicht gelesen werden. Prüfen Sie die URL.
+已读取系统的自动代理配置	Automatische Proxy-Konfiguration des Systems geladen
+系统没有设置代理，已清空	Im System ist kein Proxy eingestellt, das Feld wurde geleert
+拼接编号分段…	Nummerierte Teile zusammenfügen…
+拼接编号分段	Nummerierte Teile zusammenfügen
+有的视频分成很多带编号的小段。把编号换成 [1-120] 这样的写法，会全部下载并合成一个视频。	Manche Videos bestehen aus vielen nummerierten Teilen. Schreiben Sie die Nummer als [1-120], um alle Teile zu laden und zu einem Video zusammenzufügen.
+分段网址	URL der Teile
+开头文件	Anfangsdatei (init)
+可以不填	Optional
+编号的最后一个可以写大一些，末尾不存在的会自动忽略。	Die letzte Nummer darf zu hoch sein. Fehlende Teile am Ende werden ignoriert.
+中间有一段下载不到，不能合成完整的视频	Ein Teil in der Mitte kann nicht geladen werden, daher bleibt das Video unvollständig
+没有下载到任何一段，请检查网址和编号	Es wurden keine Teile geladen. Prüfen Sie die URL und die Nummern.
+这种分段还需要开头文件（init）的网址	Für diese Teile wird auch die URL der Anfangsdatei (init) benötigt
+下载到的内容不是能拼接的视频分段	Der geladene Inhalt besteht nicht aus Videoteilen, die sich zusammenfügen lassen
+下载图集	Galerie laden
+发布时间	Veröffentlicht
+最近 7 天	Letzte 7 Tage
+最近一年	Letztes Jahr (365 Tage)
+这段时间里没有发布图片	In diesem Zeitraum wurden keine Bilder veröffentlicht
+专辑歌手	Albuminterpret
+年份	Jahr
+曲号	Titelnummer
+流派	Genre
+更新上次保存的网站，只下载有变化的内容	Zuletzt gesicherte Website aktualisieren und nur Geändertes laden
+没有变化的 {} 份没有重新下载。	{} unveränderte Elemente wurden nicht erneut geladen.
+接收网页上的 Click'n'Load 按钮	Click’n’Load-Schaltflächen auf Webseiten annehmen
+有的网站用这个按钮一次发来很多链接。收到后先列出来，由你确认再下载。	Manche Websites senden mit dieser Schaltfläche viele Links auf einmal. Sie werden zuerst aufgelistet; geladen wird erst, wenn Sie bestätigen.
+9666 端口被占用，请先退出 JDownloader 再重新打开这个开关	Port 9666 ist belegt. Beenden Sie JDownloader und schalten Sie dies erneut ein.
+保存这个网页	Diese Seite sichern
+正在保存网页…	Seite wird gesichert…
+不能保存这个网页，请刷新后再试	Diese Seite kann nicht gesichert werden. Laden Sie sie neu und versuchen Sie es erneut.
+@menuPage	Diese Seite mit Download Manager sichern
+@menuPdf	Diese Seite mit Download Manager als PDF sichern

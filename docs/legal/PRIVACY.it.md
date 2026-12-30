@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-In vigore dal: 2027-01-03
+In vigore dal: 2027-01-07
 
 ## In breve
 
@@ -63,6 +63,7 @@ Per trovare i video e gestire i download, l’estensione deve accedere alle pagi
 - Salva impostazioni come la posizione del pulsante e un numero casuale usato per riprendere i download.
 - Queste impostazioni comprendono i nomi dei siti in cui hai spostato o nascosto il pulsante. Restano nel browser e spariscono quando rimuovi l'estensione. Ciò che annota sui video aperti viene eliminato quando chiudi il browser.
 - Quando salvi un video durante la riproduzione, l'estensione legge i dati video e audio non cifrati che la pagina riceve e li passa all'app. Lo fa solo per il video che hai scelto e si ferma quando la interrompi o chiudi la pagina.
+- Se scegli di salvare una pagina web, l’estensione legge ciò che la pagina mostra in quel momento, compresi i contenuti visibili solo dopo l’accesso, e lo passa all’app. Le immagini e i font mancanti vengono recuperati senza la tua sessione. Controlla il file prima di condividerlo.
 
 A che cosa serve ogni autorizzazione:
 
@@ -83,6 +84,7 @@ L'estensione non funziona nelle finestre private, a meno che tu non lo permetta 
 - Se inserisci più indirizzi per un file, o se un plug-in o un elenco indica altri server, l'app contatta anche quelli.
 - Se lasci che l’app usi più reti per un file, il sito vede l’indirizzo IP di ciascuna.
 - Se imposti un proxy, i normali download di file passano da lì. Video, cattura di siti, elenchi di file, abbonamenti, plug-in, SFTP e BitTorrent non lo usano.
+- Se inserisci l’indirizzo di una configurazione automatica del proxy (PAC), l’app scarica questo script e lo esegue sul tuo Mac per scegliere un proxy per ogni indirizzo.
 - Alcuni indirizzi iniziano con http e non con https. I dati inviati lì non sono cifrati, quindi chi gestisce la tua rete può vederli.
 
 ## 6. BitTorrent
@@ -97,6 +99,7 @@ L'estensione non funziona nelle finestre private, a meno che tu non lo permetta 
 - Quando scegli file da un link, l’elenco viene chiesto a GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain o al server che hai inserito.
 - Quando togli i segmenti sponsorizzati, i primi quattro caratteri di un’impronta (SHA-256) dell’ID del video di YouTube vengono inviati a sponsor.ajay.app. L’app individua il tuo video sul tuo Mac.
 - Gli abbonamenti contattano ogni indirizzo a cui ti sei abbonato una volta all’ora mentre l’app è aperta.
+- Se chiedi di essere avvisato quando un file cambia, l’app consulta il suo sito una volta al giorno finché è aperta.
 - La ricerca dei testi invia a lrclib.net il titolo e, se noto, l’artista. Descrizioni, commenti e commenti scorrevoli provengono dal sito del video.
 - Quando l’app aspetta una diretta, chiede al sito circa una volta al minuto se è iniziata.
 - Se inserisci un indirizzo per i messaggi, l’app vi invia nome del file, dimensione, nome del sito ed esito ogni volta che un download finisce o non riesce. Il servizio scelto può conservarli.
@@ -111,6 +114,7 @@ L'estensione non funziona nelle finestre private, a meno che tu non lo permetta 
 
 - Tutto questo è disattivato all’inizio. La riga di comando e l’interfaccia aria2 funzionano solo su questo Mac. È il tuo Mac a fornire la pagina per il telefono alla rete locale, senza passare da altri server.
 - Le richieste del telefono sono firmate ma non cifrate, quindi altre persone sulla stessa rete possono vedere nomi di file e link. Le chiavi sono nella cartella FluxLocal e puoi revocare tutti i telefoni in qualsiasi momento.
+- Se accetti i pulsanti Click’n’Load, qualsiasi pagina web che apri può inviare link all’app tramite la porta 9666 di questo Mac. L’app si limita a elencarli e nulla viene scaricato finché non confermi.
 - Il browser del telefono salva la propria chiave, così non devi scansionare di nuovo il codice. Per rimuoverla, cancella i dati di quella pagina nel browser. Usa questa funzione solo su reti di cui ti fidi.
 - Mentre la finestra dei dispositivi vicini è aperta, o se consenti di ricevere file dopo averla chiusa, il tuo Mac comunica il suo nome e indirizzo alla rete locale. Gli altri in quella rete possono vederli. I file passano direttamente da un dispositivo all’altro, senza un server su internet.
 - I trasferimenti tra due app sono cifrati, a meno che l’altro dispositivo non lo abbia disattivato. La pagina per i browser non è cifrata, quindi usala solo su reti di cui ti fidi.

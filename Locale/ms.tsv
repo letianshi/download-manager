@@ -955,3 +955,61 @@ HDR 视频不能这样处理，颜色会变	Video HDR tidak boleh diproses begin
 发布者不允许保存这个视频，Download Manager 不会下载。	Penerbit tidak membenarkan video ini disimpan, jadi Download Manager tidak akan memuat turunnya.
 下载完成前，请不要关闭或刷新这个网页。	Biarkan halaman ini terbuka dan jangan muat semula sehingga muat turun selesai.
 网页已关闭或刷新，请回到网页重新下载	Halaman telah ditutup atau dimuat semula. Kembali ke halaman itu dan muat turun semula.
+其他应用用网时自动放慢下载	Perlahankan apabila aplikasi lain menggunakan rangkaian
+其他应用正在用网，已放慢下载	Aplikasi lain sedang menggunakan rangkaian, jadi muat turun diperlahankan
+全屏时先不提示，退出全屏后再说	Tahan makluman dalam skrin penuh sehingga anda keluar
+全屏期间有 {} 个下载结束	{} muat turun tamat semasa anda dalam skrin penuh
+下载完成后检查压缩包有没有损坏	Periksa kerosakan arkib selepas muat turun
+压缩包已损坏，请重新下载	Arkib rosak. Muat turun semula.
+文件已不在原来的位置	Fail telah dialihkan atau dipadamkan
+文件移到了别处…	Cari fail yang dialihkan…
+重新下载	Muat turun semula
+有新版本时提醒我	Beritahu saya apabila fail berubah
+网站上有新版本	Versi lebih baharu tersedia di laman web
+分组	Kumpulan
+新建分组…	Kumpulan baharu…
+移出分组	Keluarkan daripada kumpulan
+按分类处理…	Tindakan mengikut kategori…
+按分类处理	Tindakan mengikut kategori
+每个分类下载完后，自动做一件事。	Melakukan sesuatu secara automatik apabila muat turun dalam kategori selesai.
+加入“音乐”应用	Tambah ke aplikasi Muzik
+请先打开一次“音乐”应用，再试	Buka aplikasi Muzik sekali, kemudian cuba lagi
+批量改名…	Namakan semula beberapa fail…
+批量改名	Namakan semula beberapa fail
+从几开始	Mula pada
+{n} 是编号，{name} 是原来的名字。留空就不改名。	{n} ialah nombor dan {name} ialah nama asal. Biarkan kosong untuk mengekalkan nama.
+存成 PDF	Simpan sebagai PDF
+自动代理配置（PAC）的网址	URL konfigurasi proksi automatik (PAC)
+无法读取自动代理配置，请检查网址	Tidak dapat membaca konfigurasi proksi automatik. Semak URL.
+已读取系统的自动代理配置	Konfigurasi proksi automatik sistem dimuatkan
+系统没有设置代理，已清空	Tiada proksi ditetapkan dalam sistem, jadi medan dikosongkan
+拼接编号分段…	Gabungkan bahagian bernombor…
+拼接编号分段	Gabungkan bahagian bernombor
+有的视频分成很多带编号的小段。把编号换成 [1-120] 这样的写法，会全部下载并合成一个视频。	Sesetengah video dibahagikan kepada banyak bahagian bernombor. Tulis nombor sebagai [1-120] untuk memuat turun semua bahagian dan menggabungkannya menjadi satu video.
+分段网址	URL bahagian
+开头文件	Fail permulaan (init)
+可以不填	Pilihan
+编号的最后一个可以写大一些，末尾不存在的会自动忽略。	Nombor terakhir boleh lebih besar daripada yang diperlukan. Bahagian yang tiada di hujung diabaikan.
+中间有一段下载不到，不能合成完整的视频	Satu bahagian di tengah tidak dapat dimuat turun, jadi video tidak dapat dilengkapkan
+没有下载到任何一段，请检查网址和编号	Tiada bahagian dimuat turun. Semak URL dan nombor.
+这种分段还需要开头文件（init）的网址	Bahagian ini juga memerlukan URL fail permulaan (init)
+下载到的内容不是能拼接的视频分段	Kandungan yang dimuat turun bukan bahagian video yang boleh digabungkan
+下载图集	Muat turun galeri
+发布时间	Diterbitkan
+最近 7 天	7 hari lepas
+最近一年	Setahun lepas
+这段时间里没有发布图片	Tiada gambar diterbitkan dalam tempoh ini
+专辑歌手	Artis album
+年份	Tahun
+曲号	Nombor runut
+流派	Genre
+更新上次保存的网站，只下载有变化的内容	Kemas kini laman yang disimpan kali terakhir dan muat turun hanya yang berubah
+没有变化的 {} 份没有重新下载。	{} item yang tidak berubah tidak dimuat turun semula.
+接收网页上的 Click'n'Load 按钮	Terima butang Click’n’Load pada halaman web
+有的网站用这个按钮一次发来很多链接。收到后先列出来，由你确认再下载。	Sesetengah laman web menggunakan butang ini untuk menghantar banyak pautan sekali gus. Pautan disenaraikan dahulu, dan tiada apa-apa dimuat turun sehingga anda mengesahkan.
+9666 端口被占用，请先退出 JDownloader 再重新打开这个开关	Port 9666 sedang digunakan. Keluar dari JDownloader, kemudian hidupkan semula.
+保存这个网页	Simpan halaman ini
+正在保存网页…	Menyimpan halaman…
+不能保存这个网页，请刷新后再试	Halaman ini tidak dapat disimpan. Muat semula dan cuba lagi.
+@menuPage	Simpan halaman ini dengan Download Manager
+@menuPdf	Simpan halaman ini sebagai PDF dengan Download Manager

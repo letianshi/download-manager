@@ -29,6 +29,12 @@
 "menuMedia": {
 "message": "Baixar as imagens e os vídeos desta página com o Download Manager"
 },
+"menuPage": {
+"message": "Salvar esta página com o Download Manager"
+},
+"menuPdf": {
+"message": "Salvar esta página como PDF com o Download Manager"
+},
 "s0": {
 "message": "Downloads"
 },
@@ -592,5 +598,17 @@
 },
 "s187": {
 "message": "Mantenha esta página aberta e não a recarregue até o download terminar."
+},
+"s188": {
+"message": "Salvar como PDF"
+},
+"s189": {
+"message": "Salvar esta página"
+},
+"s190": {
+"message": "Salvando a página…"
+},
+"s191": {
+"message": "Não foi possível salvar esta página. Recarregue-a e tente novamente."
 }
 }

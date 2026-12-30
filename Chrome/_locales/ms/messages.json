@@ -29,6 +29,12 @@
 "menuMedia": {
 "message": "Muat turun imej dan video pada halaman ini dengan Download Manager"
 },
+"menuPage": {
+"message": "Simpan halaman ini dengan Download Manager"
+},
+"menuPdf": {
+"message": "Simpan halaman ini sebagai PDF dengan Download Manager"
+},
 "s0": {
 "message": "Muat turun"
 },
@@ -592,5 +598,17 @@
 },
 "s187": {
 "message": "Biarkan halaman ini terbuka dan jangan muat semula sehingga muat turun selesai."
+},
+"s188": {
+"message": "Simpan sebagai PDF"
+},
+"s189": {
+"message": "Simpan halaman ini"
+},
+"s190": {
+"message": "Menyimpan halaman…"
+},
+"s191": {
+"message": "Halaman ini tidak dapat disimpan. Muat semula dan cuba lagi."
 }
 }

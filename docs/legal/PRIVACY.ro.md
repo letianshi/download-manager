@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-În vigoare de la: 2027-01-03
+În vigoare de la: 2027-01-07
 
 ## Pe scurt
 
@@ -63,6 +63,7 @@ Pentru a găsi videoclipuri și a prelua descărcări, extensia are nevoie de ac
 - Stochează setări precum poziția butonului și un număr aleatoriu folosit pentru reluarea descărcărilor.
 - Aceste setări includ numele site-urilor pe care ai mutat sau ascuns butonul. Rămân în browser și dispar când elimini extensia. Ce notează despre videoclipurile deschise se șterge când închizi browserul.
 - Când salvezi un videoclip în timpul redării, extensia citește datele video și audio necriptate pe care le primește pagina și le transmite aplicației. Face asta doar pentru videoclipul ales și se oprește când o oprești sau închizi pagina.
+- Dacă alegeți să salvați o pagină web, extensia citește ce arată pagina în acel moment, inclusiv conținutul vizibil doar după autentificare, și îl transmite aplicației. Imaginile și fonturile care lipsesc sunt preluate fără autentificarea dvs. Verificați fișierul înainte de a-l da mai departe.
 
 La ce folosește fiecare permisiune:
 
@@ -83,6 +84,7 @@ Extensia nu funcționează în ferestre private decât dacă permiți asta în s
 - Dacă introduci mai multe adrese pentru un fișier sau dacă un plugin ori o listă indică alte servere, aplicația se conectează și la ele.
 - Dacă permiteți aplicației să folosească mai multe rețele pentru un fișier, site-ul vede adresa IP a fiecăreia.
 - Dacă setezi un proxy, descărcările obișnuite de fișiere trec prin el. Videoclipurile, captura de site-uri, listele de fișiere, abonamentele, pluginurile, SFTP și BitTorrent nu îl folosesc.
+- Dacă introduceți adresa unei configurări automate a proxy-ului (PAC), aplicația descarcă acest script și îl rulează pe Mac-ul dvs. pentru a alege un proxy pentru fiecare adresă.
 - Unele adrese încep cu http, nu cu https. Datele trimise acolo nu sunt criptate, deci cel care administrează rețeaua le poate vedea.
 
 ## 6. BitTorrent
@@ -97,6 +99,7 @@ Extensia nu funcționează în ferestre private decât dacă permiți asta în s
 - Când alegi fișiere dintr-un link, lista de fișiere este cerută de la GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain sau de la serverul introdus de tine.
 - Când elimini segmentele sponsorizate, primele patru caractere ale unei amprente (SHA-256) a ID-ului videoclipului YouTube sunt trimise la sponsor.ajay.app. Aplicația îți găsește videoclipul pe Mac-ul tău.
 - Abonamentele contactează fiecare adresă la care te-ai abonat o dată pe oră, cât timp aplicația este deschisă.
+- Dacă cereți să fiți anunțat când se schimbă un fișier, aplicația verifică site-ul acestuia o dată pe zi cât timp este deschisă.
 - Căutarea versurilor trimite la lrclib.net titlul și, dacă este cunoscut, artistul. Descrierile, comentariile și comentariile plutitoare provin de pe site-ul videoclipului.
 - Când așteaptă o transmisiune în direct, aplicația întreabă site-ul cam o dată pe minut dacă a început.
 - Dacă introduceți o adresă pentru mesaje, aplicația trimite acolo numele fișierului, dimensiunea, numele site-ului și rezultatul de fiecare dată când o descărcare se termină sau eșuează. Serviciul ales le poate păstra.
@@ -111,6 +114,7 @@ Extensia nu funcționează în ferestre private decât dacă permiți asta în s
 
 - Toate acestea sunt dezactivate inițial. Linia de comandă și interfața aria2 funcționează doar pe acest Mac. Pagina pentru telefon este oferită rețelei tale locale chiar de Mac-ul tău, nu prin alt server.
 - Cererile telefonului sunt semnate, dar nu criptate, așa că alte persoane din aceeași rețea pot vedea numele fișierelor și linkurile. Cheile sunt în dosarul FluxLocal și poți revoca oricând toate telefoanele.
+- Dacă acceptați butoanele Click’n’Load, orice pagină web pe care o deschideți poate trimite linkuri aplicației prin portul 9666 de pe acest Mac. Aplicația doar le afișează și nimic nu se descarcă până nu confirmați.
 - Browserul telefonului își salvează cheia ca să nu mai scanezi codul. Ca să o elimini, șterge datele acelei pagini din browser. Folosește această funcție doar în rețele în care ai încredere.
 - Cât timp fereastra dispozitivelor din apropiere este deschisă sau dacă permiteți primirea după închiderea ei, Mac-ul își comunică numele și adresa în rețeaua locală. Ceilalți din rețea le pot vedea. Fișierele trec direct de la un dispozitiv la altul, nu printr-un server de pe internet.
 - Transferurile între două aplicații sunt criptate, dacă celălalt dispozitiv nu a dezactivat acest lucru. Pagina pentru browsere nu este criptată, deci folosiți-o doar în rețele de încredere.

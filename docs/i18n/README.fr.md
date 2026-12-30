@@ -175,6 +175,8 @@ Suivez les étapes dans Download Manager pour connecter Chrome :
 - Se met en pause quand le disque est plein ou débranché, reprend tout seul et sauvegarde la liste des téléchargements.
 - Modifie les sous-titres, recadre et pivote les vidéos, retire les silences, retrouve ce qui a été dit et enregistre les chats en direct.
 - Télécharge des dossiers FTP et web entiers avec leur structure et peut ne garder que les derniers épisodes d’un abonnement.
+- Enregistre des pages web en un seul fichier ou en PDF et, pour un site déjà enregistré, ne télécharge que ce qui a changé.
+- Ralentit quand d’autres apps utilisent le réseau, regroupe les téléchargements, renomme plusieurs fichiers et vérifie les archives.
 - **Privé.** Ni compte, ni publicité, ni mesure d’audience. L’extension ne lit pas les cookies.
 
 <a id="limits"></a>

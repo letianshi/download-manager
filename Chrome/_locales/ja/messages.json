@@ -29,6 +29,12 @@
 "menuMedia": {
 "message": "このページの画像と動画をDownload Managerでダウンロード"
 },
+"menuPage": {
+"message": "Download Manager でこのページを保存"
+},
+"menuPdf": {
+"message": "Download Manager でこのページを PDF として保存"
+},
 "s0": {
 "message": "ダウンロード"
 },
@@ -592,5 +598,17 @@
 },
 "s187": {
 "message": "ダウンロードが終わるまで、このページを閉じたり再読み込みしたりしないでください。"
+},
+"s188": {
+"message": "PDF として保存"
+},
+"s189": {
+"message": "このページを保存"
+},
+"s190": {
+"message": "ページを保存しています…"
+},
+"s191": {
+"message": "このページは保存できません。再読み込みしてもう一度お試しください。"
 }
 }

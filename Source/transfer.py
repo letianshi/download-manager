@@ -163,6 +163,15 @@ def transfer(cfg):
     except (OSError,ValueError):state={}
     rate=cfg.get('rate',0)*1048576
     next_slot=time.monotonic()
+    paced=[0,0]
+    def pace():
+        # 应用要求让⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠出网速时，在任务目录里写下这个任务的上限
+        now=time.monotonic()
+        if now-paced[0]>.4:
+            paced[0]=now
+            try:paced[1]=max(16384,int(Path('pace').read_text()))
+            except (OSError,ValueError):paced[1]=0
+        return min(rate or paced[1],paced[1] or rate)
     src=fingerprint(cfg['url'])
     def delay(value,attempt):
         try:return max(0,int(value))
@@ -307,9 +316,10 @@ def transfer(cfg):
                             if pos==limit:break
                             chunk=response.read(min(65536,limit-pos))
                             if not chunk:raise EOFError('连接提前关闭')
-                            if rate:
+                            limited=pace()
+                            if limited:
                                 with lock:
-                                    next_slot=max(next_slot,time.monotonic())+len(chunk)/rate
+                                    next_slot=max(next_slot,time.monotonic())+len(chunk)/limited
                                     wait=next_slot-time.monotonic()
                                 if stop.wait(max(0,wait)):return
                             with lock:

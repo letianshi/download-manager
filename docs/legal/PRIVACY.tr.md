@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Yürürlük tarihi: 2027-01-03
+Yürürlük tarihi: 2027-01-07
 
 ## Kısaca
 
@@ -63,6 +63,7 @@ Uzantının videoları bulmak ve indirmeleri devralmak için Chrome’da veya Ch
 - Düğmenin konumu gibi ayarları ve indirmeleri sürdürmek için kullanılan rastgele bir sayıyı saklar.
 - Bu ayarlar, düğmeyi taşıdığınız veya gizlediğiniz sitelerin adlarını içerir. Tarayıcıda kalırlar ve uzantıyı kaldırdığınızda yok olurlar. Açık videolarla ilgili tuttuğu notlar, tarayıcıyı kapattığınızda silinir.
 - Bir videoyu oynarken kaydettiğinizde uzantı, sayfanın aldığı şifrelenmemiş görüntü ve ses verilerini okur ve uygulamaya aktarır. Bunu yalnızca seçtiğiniz video için yapar ve siz durdurduğunuzda veya sayfayı kapattığınızda durur.
+- Bir web sayfasını kaydetmeyi seçerseniz uzantı, yalnızca oturum açınca görünen içerik de dahil, sayfanın o anda gösterdiklerini okur ve uygulamaya aktarır. Eksik resimler ve yazı tipleri oturumunuz olmadan alınır. Dosyayı başkasına vermeden önce kontrol edin.
 
 Her iznin ne işe yaradığı:
 
@@ -83,6 +84,7 @@ Uzantı, tarayıcı ayarlarında izin vermedikçe gizli pencerelerde çalışmaz
 - Bir dosya için birden çok adres girerseniz ya da bir eklenti veya liste başka sunucular gösterirse uygulama onlara da bağlanır.
 - Uygulamanın bir dosya için birden çok ağ kullanmasına izin verirseniz site her birinin IP adresini görür.
 - Bir proxy ayarlarsanız olağan dosya indirmeleri onun üzerinden geçer. Videolar, site yakalayıcı, dosya listeleri, abonelikler, eklentiler, SFTP ve BitTorrent bunu kullanmaz.
+- Otomatik proxy yapılandırmasının (PAC) adresini girerseniz uygulama bu betiği indirir ve her adres için bir proxy seçmek üzere Mac’inizde çalıştırır.
 - Bazı adresler https yerine http ile başlar. Oraya gönderilen veriler şifrelenmez, bu yüzden ağınızı işleten kişi onları görebilir.
 
 ## 6. BitTorrent
@@ -97,6 +99,7 @@ Uzantı, tarayıcı ayarlarında izin vermedikçe gizli pencerelerde çalışmaz
 - Bir bağlantıdan dosya seçerken dosya listesi GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain veya girdiğiniz sunucudan istenir.
 - Sponsorlu bölümler çıkarılırken YouTube video kimliğinden üretilen parmak izinin (SHA-256) ilk dört karakteri sponsor.ajay.app adresine gönderilir. Uygulama sizin videonuzu Mac’inizde bulur.
 - Abonelikler, uygulama açıkken abone olduğunuz her adrese saatte bir bağlanır.
+- Bir dosya değiştiğinde haber verilmesini isterseniz uygulama açık olduğu sürece dosyanın sitesine günde bir kez sorar.
 - Şarkı sözü aranırken lrclib.net’e şarkının adı ve biliniyorsa sanatçısı gönderilir. Açıklamalar, yorumlar ve kayan yorumlar videonun sitesinden gelir.
 - Uygulama bir canlı yayını beklerken siteye yaklaşık dakikada bir başlayıp başlamadığını sorar.
 - Mesajlar için bir adres girerseniz uygulama, bir indirme bittiğinde veya başarısız olduğunda oraya dosya adını, boyutu, site adını ve sonucu gönderir. Seçtiğiniz hizmet bunları saklayabilir.
@@ -111,6 +114,7 @@ Uzantı, tarayıcı ayarlarında izin vermedikçe gizli pencerelerde çalışmaz
 
 - Bunların tümü başlangıçta kapalıdır. Komut satırı ve aria2 arabirimi yalnızca bu Mac’te çalışır. Telefon sayfasını yerel ağınıza başka bir sunucu değil, Mac’iniz sunar.
 - Telefon istekleri imzalıdır ama şifrelenmemiştir, bu yüzden aynı ağdaki başkaları dosya adlarını ve bağlantıları görebilir. Anahtarlar FluxLocal klasöründedir ve tüm telefonların erişimini istediğiniz zaman iptal edebilirsiniz.
+- Click’n’Load düğmelerini kabul ederseniz açtığınız herhangi bir web sayfası bu Mac’teki 9666 numaralı bağlantı noktası üzerinden uygulamaya bağlantı gönderebilir. Uygulama bunları yalnızca listeler ve siz onaylamadan hiçbir şey indirilmez.
 - Telefonun tarayıcısı, kodu yeniden taramamanız için kendi anahtarını saklar. Kaldırmak için tarayıcıda o sayfanın verilerini silin. Bu özelliği yalnızca güvendiğiniz ağlarda kullanın.
 - Yakındaki aygıtlar penceresi açıkken veya kapattıktan sonra da almaya izin verirseniz Mac’iniz adını ve adresini yerel ağa bildirir. Bu ağdaki başkaları bunları görebilir. Dosyalar internetteki bir sunucudan geçmeden doğrudan aygıttan aygıta gider.
 - İki uygulama arasındaki aktarımlar, diğer aygıt bunu kapatmadıysa şifrelidir. Tarayıcılar için olan sayfa şifreli değildir, bu yüzden onu yalnızca güvendiğiniz ağlarda kullanın.

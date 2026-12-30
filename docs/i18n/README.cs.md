@@ -175,6 +175,8 @@ Podle kroků ve Download Manager připojte Chrome:
 - Při plném nebo odpojeném disku se pozastaví, sám pokračuje a zálohuje seznam stahování.
 - Upravuje titulky, ořezává a otáčí video, odstraňuje tiché pauzy, najde, co ve videu zaznělo, a ukládá živé chaty.
 - Stahuje celé složky FTP a webu i se strukturou a u odběru může ponechat jen nejnovější díly.
+- Ukládá webové stránky do jednoho souboru nebo PDF a při dalším uložení webu stáhne jen změny.
+- Zpomalí, když síť používají jiné aplikace, seskupuje stahování, přejmenovává více souborů a kontroluje archivy.
 - **Soukromý.** Bez účtu, reklam a sledování používání. Rozšíření nečte cookies.
 
 <a id="limits"></a>

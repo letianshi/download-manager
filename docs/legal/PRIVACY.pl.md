@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Data wejścia w życie: 2027-01-03
+Data wejścia w życie: 2027-01-07
 
 ## W skrócie
 
@@ -63,6 +63,7 @@ Aby znajdować filmy i przejmować pobieranie, rozszerzenie potrzebuje dostępu 
 - Zapisuje ustawienia, takie jak położenie przycisku, oraz losową liczbę służącą do wznawiania pobierania.
 - Te ustawienia obejmują nazwy stron, na których przycisk został przesunięty lub ukryty. Pozostają w przeglądarce i znikają po usunięciu rozszerzenia. To, co rozszerzenie notuje o otwartych filmach, jest usuwane po zamknięciu przeglądarki.
 - Gdy zapisujesz film podczas odtwarzania, rozszerzenie odczytuje niezaszyfrowane dane obrazu i dźwięku, które odbiera strona, i przekazuje je aplikacji. Robi to tylko dla wybranego filmu i kończy, gdy to zatrzymasz lub zamkniesz stronę.
+- Jeśli zdecydujesz się zapisać stronę internetową, rozszerzenie odczyta to, co strona w tej chwili pokazuje, także treści widoczne tylko po zalogowaniu, i przekaże je aplikacji. Brakujące obrazy i czcionki są pobierane bez Twojego logowania. Sprawdź plik, zanim przekażesz go dalej.
 
 Do czego służy każde uprawnienie:
 
@@ -83,6 +84,7 @@ Rozszerzenie nie działa w oknach prywatnych, chyba że pozwolisz na to w ustawi
 - Jeśli podasz kilka adresów jednego pliku albo wtyczka lub lista wskaże inne serwery, aplikacja połączy się także z nimi.
 - Jeśli pozwolisz aplikacji używać kilku sieci do jednego pliku, witryna zobaczy adres IP każdej z nich.
 - Jeśli ustawisz proxy, zwykłe pobieranie plików będzie przez nie przechodzić. Filmy, pobieranie witryn, listy plików, subskrypcje, wtyczki, SFTP i BitTorrent go nie używają.
+- Jeśli podasz adres automatycznej konfiguracji proxy (PAC), aplikacja pobierze ten skrypt i uruchomi go na Twoim Macu, aby wybrać proxy dla każdego adresu.
 - Niektóre adresy zaczynają się od http zamiast https. Wysyłane tam dane nie są szyfrowane, więc operator twojej sieci może je zobaczyć.
 
 ## 6. BitTorrent
@@ -97,6 +99,7 @@ Rozszerzenie nie działa w oknach prywatnych, chyba że pozwolisz na to w ustawi
 - Przy wybieraniu plików z linku lista plików jest pobierana z GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain lub z podanego przez ciebie serwera.
 - Przy usuwaniu fragmentów sponsorowanych pierwsze cztery znaki odcisku (SHA-256) identyfikatora filmu z YouTube są wysyłane do sponsor.ajay.app. Aplikacja odnajduje twój film na twoim Macu.
 - Subskrypcje sprawdzają każdy subskrybowany adres raz na godzinę, gdy aplikacja jest otwarta.
+- Jeśli poprosisz o powiadomienie, gdy plik się zmieni, aplikacja sprawdza jego witrynę raz dziennie, dopóki jest otwarta.
 - Wyszukiwanie tekstu utworu wysyła do lrclib.net tytuł i wykonawcę, jeśli jest znany. Opisy, komentarze i pływające komentarze pochodzą z witryny filmu.
 - Gdy aplikacja czeka na transmisję, mniej więcej raz na minutę pyta witrynę, czy już się zaczęła.
 - Jeśli podasz adres do wiadomości, aplikacja wyśle tam nazwę pliku, rozmiar, nazwę witryny i wynik za każdym razem, gdy pobieranie się zakończy lub nie powiedzie. Wybrana usługa może to przechowywać.
@@ -111,6 +114,7 @@ Rozszerzenie nie działa w oknach prywatnych, chyba że pozwolisz na to w ustawi
 
 - Wszystko to jest domyślnie wyłączone. Wiersz poleceń i interfejs aria2 działają tylko na tym Macu. Stronę dla telefonu udostępnia w sieci lokalnej twój Mac, bez żadnego innego serwera.
 - Żądania z telefonu są podpisane, ale nie zaszyfrowane, więc inne osoby w tej samej sieci mogą zobaczyć nazwy plików i linki. Klucze są w folderze FluxLocal i w każdej chwili możesz unieważnić wszystkie telefony.
+- Jeśli przyjmujesz przyciski Click’n’Load, każda otwarta strona internetowa może wysłać linki do aplikacji przez port 9666 na tym Macu. Aplikacja tylko je wyświetla i nic nie jest pobierane bez Twojego potwierdzenia.
 - Przeglądarka telefonu zapisuje swój klucz, aby nie trzeba było ponownie skanować kodu. Aby go usunąć, wyczyść w przeglądarce dane tej strony. Używaj tej funkcji tylko w sieciach, którym ufasz.
 - Gdy okno urządzeń w pobliżu jest otwarte albo gdy zezwolisz na odbieranie po jego zamknięciu, Mac podaje w sieci lokalnej swoją nazwę i adres. Inne osoby w tej sieci mogą je zobaczyć. Pliki trafiają bezpośrednio z urządzenia na urządzenie, bez serwera w internecie.
 - Transfery między dwiema aplikacjami są szyfrowane, chyba że drugie urządzenie to wyłączyło. Strona dla przeglądarek nie jest szyfrowana, więc używaj jej tylko w zaufanych sieciach.

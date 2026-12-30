@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Gültig ab: 2027-01-03
+Gültig ab: 2027-01-07
 
 ## Kurz gesagt
 
@@ -63,6 +63,7 @@ Um Videos zu finden und Downloads zu übernehmen, braucht die Erweiterung Zugrif
 - Sie speichert Einstellungen wie die Position der Taste und eine Zufallszahl, mit der Downloads fortgesetzt werden.
 - Zu diesen Einstellungen gehören die Namen von Websites, auf denen Sie die Schaltfläche verschoben oder ausgeblendet haben. Sie bleiben im Browser und verschwinden, wenn Sie die Erweiterung entfernen. Was sie sich zu geöffneten Videos merkt, wird beim Schließen des Browsers gelöscht.
 - Wenn Sie ein Video während der Wiedergabe speichern, liest die Erweiterung die unverschlüsselten Bild- und Tondaten, die die Seite empfängt, und gibt sie an die App weiter. Das geschieht nur für das gewählte Video und endet, wenn Sie es stoppen oder die Seite schließen.
+- Wenn Sie eine Webseite sichern, liest die Erweiterung, was die Seite in diesem Moment zeigt, auch Inhalte, die nur nach der Anmeldung sichtbar sind, und gibt es an die App weiter. Fehlende Bilder und Schriften holt sie ohne Ihre Anmeldung. Prüfen Sie die Datei, bevor Sie sie weitergeben.
 
 Wofür jede Berechtigung da ist:
 
@@ -83,6 +84,7 @@ In privaten Fenstern arbeitet die Erweiterung nicht, es sei denn, Sie erlauben e
 - Wenn Sie für eine Datei mehrere Adressen eingeben oder ein Plug-in oder eine Liste andere Server nennt, verbindet sich die App auch mit diesen.
 - Wenn die App mehrere Netzwerke für eine Datei verwenden darf, sieht die Website die IP-Adresse jedes dieser Netzwerke.
 - Wenn Sie einen Proxy einstellen, laufen normale Datei-Downloads darüber. Videos, der Grabber, Dateilisten, Abos, Plug-ins, SFTP und BitTorrent nutzen ihn nicht.
+- Wenn Sie die Adresse einer automatischen Proxy-Konfiguration (PAC) eingeben, lädt die App dieses Skript und führt es auf Ihrem Mac aus, um für jede Adresse einen Proxy zu wählen.
 - Manche Adressen beginnen mit http statt mit https. Daten dorthin sind nicht verschlüsselt, der Betreiber Ihres Netzwerks kann sie also sehen.
 
 ## 6. BitTorrent
@@ -97,6 +99,7 @@ In privaten Fenstern arbeitet die Erweiterung nicht, es sei denn, Sie erlauben e
 - Wenn Sie Dateien aus einem Link auswählen, wird die Dateiliste bei GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain oder dem von Ihnen angegebenen Server abgefragt.
 - Beim Entfernen von Sponsorenabschnitten werden die ersten vier Zeichen eines Fingerabdrucks (SHA-256) der YouTube-Video-ID an sponsor.ajay.app gesendet. Die App sucht Ihr Video auf Ihrem Mac heraus.
 - Abos fragen jede abonnierte Adresse einmal pro Stunde ab, solange die App geöffnet ist.
+- Wenn Sie über Änderungen an einer Datei benachrichtigt werden möchten, fragt die App bei deren Website einmal am Tag nach, solange sie geöffnet ist.
 - Bei der Suche nach Liedtexten werden der Titel und, falls bekannt, der Interpret an lrclib.net gesendet. Beschreibungen, Kommentare und Bullet-Kommentare stammen von der Website des Videos.
 - Wartet die App auf einen Livestream, fragt sie die Website etwa einmal pro Minute, ob er begonnen hat.
 - Wenn Sie eine Adresse für Nachrichten eingeben, sendet die App dorthin Dateiname, Größe, Name der Website und Ergebnis, sobald ein Download endet oder fehlschlägt. Der gewählte Dienst kann diese Angaben speichern.
@@ -111,6 +114,7 @@ In privaten Fenstern arbeitet die Erweiterung nicht, es sei denn, Sie erlauben e
 
 - All das ist anfangs ausgeschaltet. Die Befehlszeile und die aria2-Schnittstelle funktionieren nur auf diesem Mac. Ihr Mac stellt die Telefonseite in Ihrem lokalen Netz bereit, ohne einen anderen Server.
 - Anfragen vom Telefon sind signiert, aber nicht verschlüsselt. Andere im selben Netz können daher Dateinamen und Links sehen. Die Schlüssel liegen im Ordner FluxLocal, und Sie können jederzeit alle Telefone sperren.
+- Wenn Sie Click’n’Load-Schaltflächen annehmen, kann jede Webseite, die Sie öffnen, über Port 9666 auf diesem Mac Links an die App senden. Die App listet sie nur auf; geladen wird erst, wenn Sie bestätigen.
 - Der Browser des Telefons speichert seinen Schlüssel, damit Sie den Code nicht erneut scannen müssen. Um ihn zu entfernen, löschen Sie im Browser die Daten dieser Seite. Nutzen Sie diese Funktion nur in Netzwerken, denen Sie vertrauen.
 - Solange das Fenster für Geräte in der Nähe geöffnet ist oder wenn Sie den Empfang nach dem Schließen erlauben, teilt Ihr Mac dem lokalen Netzwerk seinen Namen und seine Adresse mit. Andere in diesem Netzwerk können beides sehen. Dateien gehen direkt von Gerät zu Gerät, nicht über einen Server im Internet.
 - Übertragungen zwischen zwei Apps sind verschlüsselt, sofern das andere Gerät dies nicht ausgeschaltet hat. Die Seite für Browser ist nicht verschlüsselt. Verwenden Sie sie nur in Netzwerken, denen Sie vertrauen.

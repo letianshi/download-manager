@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Tarikh berkuat kuasa: 2027-01-03
+Tarikh berkuat kuasa: 2027-01-07
 
 ## Secara ringkas
 

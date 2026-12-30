@@ -175,6 +175,8 @@ Chrome’u bağlamak için Download Manager’daki adımları izleyin:
 - Disk dolduğunda veya çıkarıldığında duraklar, kendiliğinden sürdürür ve indirme listesini yedekler.
 - Altyazıları düzenler, videoları kırpar ve döndürür, sessiz araları çıkarır, videoda söyleneni bulur ve canlı sohbetleri kaydeder.
 - FTP ve web klasörlerini yapılarıyla birlikte bütün olarak indirir ve bir aboneliğin yalnızca en yeni bölümlerini tutabilir.
+- Web sayfalarını tek dosya veya PDF olarak kaydeder; bir siteyi yeniden kaydederken yalnızca değişenleri indirir.
+- Diğer uygulamalar ağı kullanırken yavaşlar, indirmeleri gruplar, birden çok dosyayı yeniden adlandırır ve arşivleri denetler.
 - **Gizliliğe saygılı.** Hesap, reklam ve kullanım analizi yoktur. Uzantı çerezleri okumaz.
 
 <a id="limits"></a>

@@ -29,6 +29,12 @@
 "menuMedia": {
 "message": "用 Download Manager 下載本頁的圖片和影片"
 },
+"menuPage": {
+"message": "用 Download Manager 儲存這個網頁"
+},
+"menuPdf": {
+"message": "用 Download Manager 把這個網頁存成 PDF"
+},
 "s0": {
 "message": "下載"
 },
@@ -592,5 +598,17 @@
 },
 "s187": {
 "message": "下載完成前，請不要關閉或重新載入這個網頁。"
+},
+"s188": {
+"message": "存成 PDF"
+},
+"s189": {
+"message": "儲存這個網頁"
+},
+"s190": {
+"message": "正在儲存網頁…"
+},
+"s191": {
+"message": "不能儲存這個網頁，請重新載入後再試"
 }
 }

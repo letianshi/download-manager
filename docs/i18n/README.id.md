@@ -175,6 +175,8 @@ Ikuti langkah di Download Manager untuk menghubungkan Chrome:
 - Berhenti sementara saat disk penuh atau dicabut, melanjutkan sendiri, dan mencadangkan daftar unduhan.
 - Mengedit subtitle, memotong dan memutar video, menghapus jeda hening, menemukan ucapan dalam video, dan menyimpan obrolan langsung.
 - Mengunduh seluruh folder FTP dan web beserta strukturnya, dan dapat menyimpan hanya episode terbaru dari sebuah langganan.
+- Menyimpan halaman web sebagai satu file atau PDF, dan saat menyimpan ulang sebuah situs hanya mengunduh yang berubah.
+- Melambat saat aplikasi lain memakai jaringan, mengelompokkan unduhan, mengganti nama beberapa file, dan memeriksa arsip.
 - **Privat.** Tanpa akun, iklan, atau analisis penggunaan. Ekstensi tidak membaca cookie.
 
 <a id="limits"></a>

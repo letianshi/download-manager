@@ -955,3 +955,61 @@ HDR 视频不能这样处理，颜色会变	Les vidéos HDR ne peuvent pas être
 发布者不允许保存这个视频，Download Manager 不会下载。	La personne qui a publié cette vidéo n’autorise pas son enregistrement, Download Manager ne la téléchargera donc pas.
 下载完成前，请不要关闭或刷新这个网页。	Gardez cette page ouverte et ne la rechargez pas avant la fin du téléchargement.
 网页已关闭或刷新，请回到网页重新下载	La page a été fermée ou rechargée. Retournez-y et relancez le téléchargement.
+其他应用用网时自动放慢下载	Ralentir quand d’autres apps utilisent le réseau
+其他应用正在用网，已放慢下载	D’autres apps utilisent le réseau, les téléchargements sont ralentis
+全屏时先不提示，退出全屏后再说	Retenir les alertes en plein écran jusqu’à ce que vous le quittiez
+全屏期间有 {} 个下载结束	{} téléchargements se sont terminés pendant le plein écran
+下载完成后检查压缩包有没有损坏	Vérifier que les archives ne sont pas endommagées après le téléchargement
+压缩包已损坏，请重新下载	L’archive est endommagée. Téléchargez-la à nouveau.
+文件已不在原来的位置	Le fichier a été déplacé ou supprimé
+文件移到了别处…	Localiser le fichier déplacé…
+重新下载	Télécharger à nouveau
+有新版本时提醒我	M’avertir quand le fichier change
+网站上有新版本	Une version plus récente est disponible sur le site
+分组	Groupes
+新建分组…	Nouveau groupe…
+移出分组	Retirer du groupe
+按分类处理…	Actions par catégorie…
+按分类处理	Actions par catégorie
+每个分类下载完后，自动做一件事。	Effectue une action automatiquement à la fin d’un téléchargement d’une catégorie.
+加入“音乐”应用	Ajouter à l’app Musique
+请先打开一次“音乐”应用，再试	Ouvrez l’app Musique une fois, puis réessayez
+批量改名…	Renommer plusieurs fichiers…
+批量改名	Renommer plusieurs fichiers
+从几开始	Commencer à
+{n} 是编号，{name} 是原来的名字。留空就不改名。	{n} est le numéro et {name} le nom d’origine. Laissez vide pour garder les noms.
+存成 PDF	Enregistrer en PDF
+自动代理配置（PAC）的网址	URL de configuration automatique du proxy (PAC)
+无法读取自动代理配置，请检查网址	Impossible de lire la configuration automatique du proxy. Vérifiez l’URL.
+已读取系统的自动代理配置	Configuration automatique du proxy du système chargée
+系统没有设置代理，已清空	Aucun proxy n’est défini dans le système, le champ a été vidé
+拼接编号分段…	Assembler des segments numérotés…
+拼接编号分段	Assembler des segments numérotés
+有的视频分成很多带编号的小段。把编号换成 [1-120] 这样的写法，会全部下载并合成一个视频。	Certaines vidéos sont découpées en nombreux segments numérotés. Écrivez le numéro sous la forme [1-120] pour tous les télécharger et les assembler en une vidéo.
+分段网址	URL des segments
+开头文件	Fichier de début (init)
+可以不填	Facultatif
+编号的最后一个可以写大一些，末尾不存在的会自动忽略。	Le dernier numéro peut être trop grand. Les segments absents à la fin sont ignorés.
+中间有一段下载不到，不能合成完整的视频	Un segment au milieu ne peut pas être téléchargé, la vidéo ne peut donc pas être complète
+没有下载到任何一段，请检查网址和编号	Aucun segment n’a été téléchargé. Vérifiez l’URL et les numéros.
+这种分段还需要开头文件（init）的网址	Ces segments nécessitent aussi l’URL du fichier de début (init)
+下载到的内容不是能拼接的视频分段	Le contenu téléchargé n’est pas constitué de segments vidéo assemblables
+下载图集	Télécharger une galerie
+发布时间	Publication
+最近 7 天	7 derniers jours
+最近一年	12 derniers mois
+这段时间里没有发布图片	Aucune image n’a été publiée pendant cette période
+专辑歌手	Artiste de l’album
+年份	Année
+曲号	Numéro de piste
+流派	Genre
+更新上次保存的网站，只下载有变化的内容	Mettre à jour le site enregistré la dernière fois en ne téléchargeant que ce qui a changé
+没有变化的 {} 份没有重新下载。	{} éléments inchangés n’ont pas été téléchargés à nouveau.
+接收网页上的 Click'n'Load 按钮	Accepter les boutons Click’n’Load des pages web
+有的网站用这个按钮一次发来很多链接。收到后先列出来，由你确认再下载。	Certains sites utilisent ce bouton pour envoyer beaucoup de liens à la fois. Ils sont d’abord listés et rien n’est téléchargé avant votre confirmation.
+9666 端口被占用，请先退出 JDownloader 再重新打开这个开关	Le port 9666 est occupé. Quittez JDownloader, puis réactivez cette option.
+保存这个网页	Enregistrer cette page
+正在保存网页…	Enregistrement de la page…
+不能保存这个网页，请刷新后再试	Impossible d’enregistrer cette page. Actualisez-la et réessayez.
+@menuPage	Enregistrer cette page avec Download Manager
+@menuPdf	Enregistrer cette page en PDF avec Download Manager

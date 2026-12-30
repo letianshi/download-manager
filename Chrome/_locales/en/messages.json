@@ -29,6 +29,12 @@
 "menuMedia": {
 "message": "Download images and videos on this page with Download Manager"
 },
+"menuPage": {
+"message": "Save this page with Download Manager"
+},
+"menuPdf": {
+"message": "Save this page as a PDF with Download Manager"
+},
 "s0": {
 "message": "Downloads"
 },
@@ -592,5 +598,17 @@
 },
 "s187": {
 "message": "Keep this page open and don’t reload it until the download finishes."
+},
+"s188": {
+"message": "Save as PDF"
+},
+"s189": {
+"message": "Save this page"
+},
+"s190": {
+"message": "Saving the page…"
+},
+"s191": {
+"message": "This page can’t be saved. Reload it and try again."
 }
 }

@@ -29,6 +29,12 @@
 "menuMedia": {
 "message": "Download Manager로 이 페이지의 이미지와 동영상 다운로드"
 },
+"menuPage": {
+"message": "Download Manager로 이 페이지 저장"
+},
+"menuPdf": {
+"message": "Download Manager로 이 페이지를 PDF로 저장"
+},
 "s0": {
 "message": "다운로드"
 },
@@ -592,5 +598,17 @@
 },
 "s187": {
 "message": "다운로드가 끝날 때까지 이 페이지를 닫거나 새로 고치지 마세요."
+},
+"s188": {
+"message": "PDF로 저장"
+},
+"s189": {
+"message": "이 페이지 저장"
+},
+"s190": {
+"message": "페이지 저장 중…"
+},
+"s191": {
+"message": "이 페이지를 저장할 수 없습니다. 새로 고침한 후 다시 시도하세요."
 }
 }

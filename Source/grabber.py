@@ -67,8 +67,25 @@ def mirror(opts,docs,assets,read,rules,agent,site):
     if not docs:raise ValueError('没有可保存的 HTML 页面')
     folder=Path(opts['folder'])
     folder.mkdir(parents=True,exist_ok=True)
-    dest=Path(tempfile.mkdtemp(prefix='DownloadManager-Offline-',dir=folder))
-    names={u:('index.html' if i==0 else f'page-{i}.html') for i,u in enumerate(docs)}
+    old=opts.get('old') or {};last=old.get('files') or {}
+    dest=Path(opts['again']) if old else Path(tempfile.mkdtemp(prefix='DownloadManager-Offline-',dir=folder))
+    keep=dest/'.site';keep.mkdir(exist_ok=True)
+    # 以前用过的⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠文件名继续用，新页面接着往后编号
+    names={};used={x['name'] for x in last.values()};n=1
+    for i,u in enumerate(docs):
+        name='index.html' if i==0 else last.get(u,{}).get('name','')
+        if i and not PAGE.fullmatch(name):
+            while f'page-{n}.html' in used:n+=1
+            name=f'page-{n}.html';used.add(name)
+        names[u]=name
+    index={u:dict(name=names[u],**opts['tags'].get(u,{})) for u in docs}
+    def put(path,data):
+        # 先写好再换⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠上，中途断开时原来的内容还在
+        tmp=path.with_name('.new-'+path.name);tmp.write_bytes(data);tmp.replace(path)
+    def more(css,base):
+        for ref in re.findall(r'''url\(\s*['"]?([^'")]+)['"]?\s*\)''',css,flags=re.I):
+            if len(assets)<2000:assets.append(parse.urljoin(base,ref.strip()))
+    kept=opts['kept']
     saved=failed=volume=0
     styles={}
     extensions={'image/jpeg':'jpg','image/png':'png','image/gif':'gif','image/webp':'webp','image/avif':'avif','text/css':'css','font/woff2':'woff2','font/woff':'woff','image/x-icon':'ico'}
@@ -78,7 +95,15 @@ def mirror(opts,docs,assets,read,rules,agent,site):
             if url in names or origin(url)!=site or not rules.can_fetch(agent,url):continue
             if opts['exclude'] and opts['exclude'].lower() in url.lower():continue
             time.sleep(max(.2,rules.crawl_delay(agent) or 0))
-            with read(url) as r:
+            was=last.get(url);raw=None
+            if was and ASSET.fullmatch(was['name']):raw=(keep if was['name'].endswith('.css') else dest)/was['name']
+            if raw is None or not raw.is_file() or not (dest/was['name']).is_file():was=None
+            r=read(url,was)
+            if r is None:
+                names[url]=was['name'];index[url]=was;saved+=1;kept+=1;volume+=raw.stat().st_size
+                if was['name'].endswith('.css'):styles[url]=raw.read_text();more(styles[url],was.get('base') or url)
+                continue
+            with r:
                 ext=extensions.get(r.headers.get_content_type())
                 if not ext:failed+=1;continue
                 data=r.read(10000001)
@@ -86,20 +111,32 @@ def mirror(opts,docs,assets,read,rules,agent,site):
                 name='asset-'+hashlib.sha256(url.encode()).hexdigest()[:24]+'.'+ext
                 if ext=='css':
                     css=data.decode(r.headers.get_content_charset() or 'utf-8','replace')
-                    styles[url]=css
-                    for ref in re.findall(r'''url\(\s*['"]?([^'")]+)['"]?\s*\)''',css,flags=re.I):
-                        if len(assets)<2000:assets.append(parse.urljoin(r.url,ref.strip()))
-                else:(dest/name).write_bytes(data)
-                names[url]=name;volume+=len(data);saved+=1
+                    styles[url]=css;put(keep/name,css.encode());more(css,r.url)
+                else:put(dest/name,data)
+                index[url]=dict(name=name,base=r.url,**stamp(r));names[url]=name;volume+=len(data);saved+=1
         except Exception:failed+=1
-    for url,css in styles.items():(dest/names[url]).write_text(StaticPage(url,names).css(css))
+    # 这次没取到⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠的，接着用上次保存的
+    for url,x in last.items():
+        if url not in names and ASSET.fullmatch(x['name']) and (dest/x['name']).is_file():names[url]=x['name'];index[url]=x
+    for url,css in styles.items():put(dest/names[url],StaticPage(url,names).css(css).encode())
     for url,(base,text) in docs.items():
         page=StaticPage(base,names);page.feed(text);page.close()
-        file=dest/names[url];file.write_text(''.join(page.result))
+        file=dest/names[url];put(file,''.join(page.result).encode());put(keep/names[url],text.encode());index[url]['base']=base
         if sys.platform=='darwin':subprocess.run(['/usr/bin/xattr','-w','com.apple.quarantine',f'0083;{int(time.time()):x};Download Manager;',str(file)],check=True)
-    return dict(index=str(dest/'index.html'),resources=saved,skipped=failed+len(assets))
+    put(keep/'index.json',json.dumps(dict(start=opts['start'],files=index)).encode())
+    return dict(kept=kept,index=str(dest/'index.html'),resources=saved,skipped=failed+len(assets))
 
+PAGE=re.compile(r'(index|page-\d+)\.html');ASSET=re.compile(r'asset-[0-9a-f]{24}\.[a-z0-9]{2,5}')
+def stamp(r):return {k:r.headers[h] for k,h in(('etag','ETag'),('date','Last-Modified')) if r.headers.get(h)}
+def earlier(opts):
+    # 上次保存时⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠记下的内容。开头网址不同或记录不完整就当作没有
+    try:
+        d=json.loads((Path(opts['again'])/'.site/index.json').read_text())
+        return d if d['start']==opts['start'] and all(isinstance(x,dict) and (PAGE.fullmatch(x['name']) or ASSET.fullmatch(x['name'])) for x in d['files'].values()) else {}
+    except (OSError,ValueError,KeyError,TypeError,AttributeError):return {}
 def scan(opts):
+    opts['old']=earlier(opts) if opts.get('offline') and opts.get('again') else {}
+    opts['tags']={};opts['kept']=0;last=opts['old'].get('files') or {}
     root=opts['start']
     site=origin(root)
     if not site:raise ValueError('请输入有效的 HTTP 或 HTTPS 起始页')
@@ -111,7 +148,15 @@ def scan(opts):
             if origin(url)!=site or not rules.can_fetch(agent,url):raise ValueError('已跳过跨站或受限跳转')
             return super().redirect_request(req,fp,code,msg,hdrs,url)
     op=request.build_opener(Redirect)
-    def read(u):return op.open(request.Request(u,headers={'User-Agent':agent}),timeout=12)
+    def read(u,was=None):
+        # 内容没变时返回空
+        head={'User-Agent':agent}
+        if was and was.get('etag'):head['If-None-Match']=was['etag']
+        if was and was.get('date'):head['If-Modified-Since']=was['date']
+        try:return op.open(request.Request(u,headers=head),timeout=12)
+        except HTTPError as e:
+            if was and e.code==304:return None
+            raise
     try:
         with read(parse.urljoin(root,'/robots.txt')) as r:
             rules=robots.RobotFileParser()
@@ -130,15 +175,22 @@ def scan(opts):
         if count:time.sleep(max(.3,rules.crawl_delay(agent) or 0))
         count+=1
         try:
-            with read(u) as r:
-                if r.headers.get_content_type() not in ('text/html','application/xhtml+xml'):continue
-                page=Page(r.url)
-                source=r.read(4000000).decode(r.headers.get_content_charset() or 'utf-8','replace')
-                page.feed(source)
-                if opts.get('offline'):
-                    volume+=len(source)
-                    if volume>40000000:raise ValueError('页面内容达到上限')
-                    docs[u]=(page.base,source)
+            was=last.get(u);raw=was and Path(opts['again'])/'.site'/was['name']
+            if was and not (PAGE.fullmatch(was['name']) and raw.is_file() and origin(was.get('base') or '')==site):was=None
+            r=read(u,was)
+            if r is None:
+                page=Page(was['base']);source=raw.read_text();opts['kept']+=1
+                opts['tags'][u]={k:was[k] for k in('etag','date') if k in was}
+            else:
+                with r:
+                    if r.headers.get_content_type() not in ('text/html','application/xhtml+xml'):continue
+                    page=Page(r.url)
+                    source=r.read(4000000).decode(r.headers.get_content_charset() or 'utf-8','replace');opts['tags'][u]=stamp(r)
+            page.feed(source)
+            if opts.get('offline'):
+                volume+=len(source)
+                if volume>40000000:raise ValueError('页面内容达到上限')
+                docs[u]=(page.base,source)
             for href,tag in page.links:
                 if len(found)>=2000:break
                 try:

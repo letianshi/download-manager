@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Gäller från: 2027-01-03
+Gäller från: 2027-01-07
 
 ## I korthet
 
@@ -63,6 +63,7 @@ För att hitta videor och ta över hämtningar behöver tillägget åtkomst till
 - Det sparar inställningar som knappens placering och ett slumptal som används för att återuppta hämtningar.
 - Inställningarna omfattar namnen på webbplatser där du har flyttat eller dolt knappen. De finns kvar i webbläsaren och försvinner när du tar bort webbläsartillägget. Det som antecknas om öppna videor raderas när du stänger webbläsaren.
 - När du sparar en video medan den spelas läser webbläsartillägget de okrypterade video- och ljuddata som sidan tar emot och skickar dem till appen. Det sker bara för videon du har valt och slutar när du stoppar det eller stänger sidan.
+- Om du väljer att spara en webbsida läser tillägget det som sidan visar just då, även innehåll som bara syns efter inloggning, och skickar det till appen. Bilder och typsnitt som saknas hämtas utan din inloggning. Kontrollera filen innan du delar den.
 
 Vad varje behörighet används till:
 
@@ -83,6 +84,7 @@ Webbläsartillägget fungerar inte i privata fönster om du inte tillåter det i
 - Om du anger flera adresser för en fil, eller om ett tillägg eller en lista anger andra servrar, ansluter appen även till dem.
 - Om du låter appen använda flera nätverk för en fil ser webbplatsen IP-adressen för vart och ett av dem.
 - Om du anger en proxy går vanliga filhämtningar genom den. Videor, webbhämtaren, fillistor, prenumerationer, tillägg, SFTP och BitTorrent använder den inte.
+- Om du anger adressen till en automatisk proxykonfiguration (PAC) hämtar appen skriptet och kör det på din Mac för att välja proxy för varje adress.
 - Vissa adresser börjar med http i stället för https. Data som skickas dit är inte krypterade, så den som driver ditt nätverk kan se dem.
 
 ## 6. BitTorrent
@@ -97,6 +99,7 @@ Webbläsartillägget fungerar inte i privata fönster om du inte tillåter det i
 - När du väljer filer från en länk hämtas fillistan från GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain eller servern du angav.
 - När sponsrade avsnitt tas bort skickas de fyra första tecknen i ett fingeravtryck (SHA-256) av YouTube-videons ID till sponsor.ajay.app. Appen letar fram din video på din Mac.
 - Prenumerationer kontaktar varje adress du prenumererar på en gång i timmen medan appen är öppen.
+- Om du vill få veta när en fil ändras frågar appen filens webbplats en gång om dagen så länge den är öppen.
 - När låttext söks skickas titeln och, om den är känd, artisten till lrclib.net. Beskrivningar, kommentarer och svävande kommentarer kommer från videons webbplats.
 - När appen väntar på en livesändning frågar den webbplatsen ungefär en gång i minuten om den har börjat.
 - Om du anger en adress för meddelanden skickar appen filnamn, storlek, webbplatsens namn och resultat dit varje gång en hämtning blir klar eller misslyckas. Tjänsten du valt kan spara uppgifterna.
@@ -111,6 +114,7 @@ Webbläsartillägget fungerar inte i privata fönster om du inte tillåter det i
 
 - Allt detta är avstängt från början. Kommandoraden och aria2-gränssnittet fungerar bara på den här Macen. Din Mac visar telefonsidan i ditt lokala nätverk, inte via någon annan server.
 - Förfrågningar från telefonen är signerade men inte krypterade, så andra på samma nätverk kan se filnamn och länkar. Nycklarna finns i mappen FluxLocal, och du kan återkalla alla telefoner när som helst.
+- Om du tar emot Click’n’Load-knappar kan varje webbsida du öppnar skicka länkar till appen via port 9666 på den här Macen. Appen visar dem bara i en lista och inget hämtas förrän du bekräftar.
 - Telefonens webbläsare sparar sin nyckel så att du slipper skanna koden igen. Ta bort den genom att rensa webbläsarens data för sidan. Använd funktionen bara på nätverk du litar på.
 - Så länge fönstret för enheter i närheten är öppet, eller om du tillåter mottagning efter att det stängts, meddelar din Mac sitt namn och sin adress i det lokala nätverket. Andra i nätverket kan se dem. Filer går direkt från enhet till enhet, inte via en server på internet.
 - Överföringar mellan två appar är krypterade om inte den andra enheten har stängt av det. Sidan för webbläsare är inte krypterad, så använd den bara i nätverk du litar på.

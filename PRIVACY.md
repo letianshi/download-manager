@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Effective⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ date: 2027-01-03
+Effective⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ date: 2027-01-07
 
 ## In short
 
@@ -63,6 +63,7 @@ To find v⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​�
 - It stores settings such as the position of the button, and a random number used to resume downloads.
 - These settings include the names of sites on which you moved or hid the button. They stay in the browser and disappear when you remove the extension. What it notes about open videos is deleted when you close the browser.
 - When you save a video while it plays, the extension reads the unencrypted video and sound data that the page receives and passes it to the app. It does so only for the video you chose, and it stops when you stop it or close the page.
+- If you choose to save a web page, the extension reads what the page shows at that moment, including content visible only after you sign in, and passes it to the app. It fetches missing pictures and fonts without your sign-in. Check the file before you pass it on.
 
 What each permission is for:
 
@@ -83,6 +84,7 @@ The extension doesn't work in private windows unless you allow it in the browser
 - If you enter several addresses for one file, or a plug-in or list names other servers, the app contacts those servers too.
 - If you let the app use several networks for one file, the site sees the IP address of each of them.
 - If you set a proxy, ordinary file downloads go through it. Videos, the site grabber, file lists, subscriptions, plug-ins, SFTP and BitTorrent don't use it.
+- If you enter the address of an automatic proxy configuration (PAC), the app downloads this script and runs it on your Mac to choose a proxy for each address.
 - Some addresses start with http and not https. Data sent to them isn't encrypted, so your network operator can see it.
 
 ## 6. BitTorrent
@@ -97,6 +99,7 @@ The extension doesn't work in private windows unless you allow it in the browser
 - Choosing files from a link asks GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain or the server you entered for the file list.
 - Removing sponsor segments sends the first four characters of a fingerprint (SHA-256) of the YouTube video ID to sponsor.ajay.app. The app picks out your video on your Mac.
 - Subscriptions contact each address you subscribed to once an hour while the app is open.
+- If you ask to be told when a file changes, the app checks its site once a day while it is open.
 - Looking up lyrics sends the song title and, if known, the artist to lrclib.net. Descriptions, comments and bullet comments come from the site of the video.
 - If the app waits for a live stream, it asks the site about once a minute whether the stream has started.
 - If you enter an address for messages, the app sends the file name, size, site name and result there whenever a download finishes or fails. The service you chose may keep them.
@@ -111,6 +114,7 @@ The extension doesn't work in private windows unless you allow it in the browser
 
 - All of these are off by default. The command line and the aria2 interface work only on this Mac. Your Mac serves the phone page to your local network, not through any other server.
 - Phone requests are signed but not encrypted, so others on the same network may see file names and links. The keys are in the FluxLocal folder, and you can revoke all phones at any time.
+- If you accept Click’n’Load buttons, any web page you open can send links to the app through port 9666 on this Mac. The app only lists them, and nothing downloads until you confirm.
 - The phone's browser saves its key so that you don't have to scan the code again. Clear the browser's data for that page to remove it. Use this feature only on networks you trust.
 - While the window for nearby devices is open, or if you let the app receive files after you close it, your Mac tells your local network its name and address. Others on that network can see them. Files go straight from device to device, not through a server on the internet.
 - Transfers between two apps are encrypted unless the other device has turned that off. The page for browsers isn't encrypted, so use it only on networks you trust.

@@ -29,6 +29,12 @@
 "menuMedia": {
 "message": "Bu sayfadaki görselleri ve videoları Download Manager ile indir"
 },
+"menuPage": {
+"message": "Bu sayfayı Download Manager ile kaydet"
+},
+"menuPdf": {
+"message": "Bu sayfayı Download Manager ile PDF olarak kaydet"
+},
 "s0": {
 "message": "İndirilenler"
 },
@@ -592,5 +598,17 @@
 },
 "s187": {
 "message": "İndirme bitene kadar bu sayfayı açık tutun ve yenilemeyin."
+},
+"s188": {
+"message": "PDF olarak kaydet"
+},
+"s189": {
+"message": "Bu sayfayı kaydet"
+},
+"s190": {
+"message": "Sayfa kaydediliyor…"
+},
+"s191": {
+"message": "Bu sayfa kaydedilemiyor. Yenileyip tekrar deneyin."
 }
 }

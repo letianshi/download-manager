@@ -55,9 +55,11 @@ func size(_ u:URL)->Int64{((try? fm.attributesOfItem(atPath:u.path))?[.size] as?
 func classify(_ s:String)->String{"常规"}
 func bytes(_ n:Int64)->String{String(n)}
 struct Tracks:Codable,Hashable{var video:[URL]=[]}
+struct Cut:Codable,Hashable{var pattern:String,first:String?}
+enum Lost{static var gone=Set<UUID>(),note=""}
 '''+part('main.swift','struct Item: Codable','\n}\n')+'\n}\n'
     (D/'main.swift').write_text(stub+part('collect.swift','enum Moving{','extension Model{')+MAIN);X=D/'tool'
-    subprocess.run(['swiftc','-module-cache-path',G/'build/cache',*[G/'Source'/n for n in('tools.swift','clips.swift','rules.swift','torrent.swift','keep.swift')],D/'main.swift','-o',X],check=True)
+    subprocess.run(['swiftc','-module-cache-path',G/'build/cache',*[G/'Source'/n for n in('tools.swift','clips.swift','rules.swift','torrent.swift','keep.swift','calc.swift')],D/'main.swift','-o',X],check=True)
     go=lambda *a:subprocess.run([X,*map(str,a)],capture_output=True,text=True,timeout=60,env=dict(os.environ,R=str(D/'root'))).stdout.strip();(D/'root').mkdir()
     # 种子：aria2 能读取，并确认内容完整
     w=D/'分享';(w/'子').mkdir(parents=True);(w/'子/b.bin').write_bytes(big);(w/'a.txt').write_text('hi');(w/'.DS_Store').write_text('x');(w/'l').symlink_to('/etc/hosts')

@@ -127,7 +127,7 @@ final class Shortcuts:ObservableObject{
  @Published var names=[String]()
  private let queue=DispatchQueue(label:"flux.shortcuts")
  func load(){queue.async{let l=String(decoding:FileTools.run(Self.tool,["list"],limit:20).out,as:UTF8.self).split(separator:"\n").map(String.init).sorted();DispatchQueue.main.async{self.names=l}}}
- func run(_ f:URL){guard let n=model.prefs.shortcut,!n.isEmpty else{return};queue.async{_=FileTools.run(Self.tool,["run",n,"--input-path",f.path],limit:600)}}
+ func run(_ f:URL,_ name:String?=nil){guard let n=name ?? model.prefs.shortcut,!n.isEmpty else{return};queue.async{_=FileTools.run(Self.tool,["run",n,"--input-path",f.path],limit:600)}}
 }
 // 每天问一⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠次 GitHub 有没有新版本。默认关闭，只提示，不自动下载
 final class Updates:ObservableObject{
@@ -158,5 +158,6 @@ struct FinishOptions:View{
   Picker("下载完成后运行快捷指令",selection:Binding(get:{m.prefs.shortcut ?? ""},set:{m.prefs.shortcut=$0.isEmpty ? nil:$0})){
    Text("无").tag("");ForEach(Array(Set(s.names+[m.prefs.shortcut ?? ""])).filter{!$0.isEmpty}.sorted(),id:\.self){Text(verbatim:$0).tag($0)}
   }.fixedSize().onAppear{s.load()}
+  Button("按分类处理…"){m.page="按分类处理"}
  }
 }

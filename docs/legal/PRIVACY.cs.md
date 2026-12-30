@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Platí od: 2027-01-03
+Platí od: 2027-01-07
 
 ## Ve zkratce
 
@@ -63,6 +63,7 @@ Aby rozšíření našlo videa a převzalo stahování, potřebuje přístup ke 
 - Ukládá nastavení, například polohu tlačítka, a náhodné číslo, které slouží k obnovení stahování.
 - Tato nastavení zahrnují názvy webů, na kterých jste tlačítko přesunuli nebo skryli. Zůstávají v prohlížeči a zmizí, když rozšíření odstraníte. Co si poznamená o otevřených videích, se smaže po zavření prohlížeče.
 - Když ukládáte video během přehrávání, čte rozšíření nešifrovaná obrazová a zvuková data, která stránka přijímá, a předává je aplikaci. Dělá to jen u videa, které jste vybrali, a skončí, když ukládání zastavíte nebo stránku zavřete.
+- Pokud se rozhodnete uložit webovou stránku, rozšíření přečte, co stránka v tu chvíli zobrazuje, včetně obsahu viditelného jen po přihlášení, a předá to aplikaci. Chybějící obrázky a písma načte bez vašeho přihlášení. Než soubor předáte dál, zkontrolujte jej.
 
 K čemu slouží jednotlivá oprávnění:
 
@@ -83,6 +84,7 @@ V anonymních oknech rozšíření nefunguje, pokud to nepovolíte v nastavení 
 - Pokud pro jeden soubor zadáte víc adres nebo doplněk či seznam uvede další servery, aplikace se připojí i k nim.
 - Pokud aplikaci dovolíte použít pro jeden soubor více sítí, web uvidí IP adresu každé z nich.
 - Pokud nastavíte proxy, běžné stahování souborů jde přes ni. Videa, stahovač webů, seznamy souborů, odběry, doplňky, SFTP a BitTorrent ji nepoužívají.
+- Pokud zadáte adresu automatické konfigurace proxy (PAC), aplikace tento skript stáhne a spustí jej na vašem Macu, aby pro každou adresu vybrala proxy.
 - Některé adresy začínají http místo https. Data, která se tam posílají, nejsou šifrovaná, takže je provozovatel vaší sítě může vidět.
 
 ## 6. BitTorrent
@@ -97,6 +99,7 @@ V anonymních oknech rozšíření nefunguje, pokud to nepovolíte v nastavení 
 - Při výběru souborů z odkazu se seznam souborů vyžádá od služby GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain nebo ze serveru, který jste zadali.
 - Při odstranění sponzorovaných částí se první čtyři znaky otisku (SHA-256) identifikátoru videa na YouTube odešlou na sponsor.ajay.app. Vaše video aplikace dohledá na vašem Macu.
 - Odběry se připojují ke každé odebírané adrese jednou za hodinu, dokud je aplikace otevřená.
+- Pokud chcete být upozorněni na změnu souboru, aplikace se jednou denně zeptá jeho webu, dokud je otevřená.
 - Při hledání textu písně se na lrclib.net odešle název a, pokud je znám, interpret. Popisy, komentáře a plovoucí komentáře pocházejí z webu videa.
 - Když aplikace čeká na živé vysílání, ptá se webu přibližně jednou za minutu, zda už začalo.
 - Pokud zadáte adresu pro zprávy, aplikace tam pošle název souboru, velikost, název webu a výsledek pokaždé, když stahování skončí nebo selže. Zvolená služba je může uchovávat.
@@ -111,6 +114,7 @@ V anonymních oknech rozšíření nefunguje, pokud to nepovolíte v nastavení 
 
 - Vše je ve výchozím stavu vypnuté. Příkazový řádek a rozhraní aria2 fungují jen na tomto Macu. Stránku pro telefon poskytuje do místní sítě váš Mac, ne jiný server.
 - Požadavky z telefonu jsou podepsané, ale nešifrované, takže ostatní ve stejné síti mohou vidět názvy souborů a odkazy. Klíče jsou ve složce FluxLocal a přístup všech telefonů můžete kdykoli zrušit.
+- Pokud přijímáte tlačítka Click’n’Load, může každá webová stránka, kterou otevřete, posílat aplikaci odkazy přes port 9666 na tomto Macu. Aplikace je jen vypíše a nic se nestáhne, dokud to nepotvrdíte.
 - Prohlížeč telefonu si ukládá svůj klíč, abyste kód nemuseli skenovat znovu. Odstraníte ho vymazáním dat této stránky v prohlížeči. Funkci používejte jen v sítích, kterým důvěřujete.
 - Když je otevřené okno zařízení v okolí, nebo když povolíte příjem i po jeho zavření, oznamuje váš Mac v místní síti svůj název a adresu. Ostatní v této síti je mohou vidět. Soubory jdou přímo ze zařízení do zařízení, ne přes server na internetu.
 - Přenosy mezi dvěma aplikacemi jsou šifrované, pokud to druhé zařízení nevypnulo. Stránka pro prohlížeče šifrovaná není, proto ji používejte jen v sítích, kterým důvěřujete.

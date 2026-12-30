@@ -175,6 +175,8 @@ Volg de stappen in Download Manager om Chrome te verbinden:
 - Pauzeert als de schijf vol of losgekoppeld is, gaat vanzelf verder en bewaart kopieën van de downloadlijst.
 - Bewerkt ondertitels, snijdt video's bij, draait ze, verwijdert stiltes, vindt wat er is gezegd en bewaart livechats.
 - Downloadt hele FTP- en webmappen met hun structuur en bewaart desgewenst alleen de nieuwste afleveringen van een abonnement.
+- Bewaart webpagina’s als één bestand of pdf en downloadt bij het opnieuw bewaren van een site alleen wat veranderd is.
+- Vertraagt als andere apps het netwerk gebruiken, groepeert downloads, hernoemt meerdere bestanden en controleert archieven.
 - **Privé.** Geen account, geen advertenties en geen gebruiksanalyse. De extensie leest geen cookies.
 
 <a id="limits"></a>

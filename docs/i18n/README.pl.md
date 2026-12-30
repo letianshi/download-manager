@@ -175,6 +175,8 @@ Wykonaj kroki podane we Download Manager, aby połączyć Chrome:
 - Wstrzymuje się, gdy dysk jest pełny lub odłączony, wznawia samodzielnie i tworzy kopie listy pobrań.
 - Edytuje napisy, kadruje i obraca wideo, usuwa ciszę, znajduje wypowiedziane słowa i zapisuje czaty na żywo.
 - Pobiera całe foldery FTP i WWW z zachowaniem struktury i może zostawiać tylko najnowsze odcinki subskrypcji.
+- Zapisuje strony internetowe jako jeden plik lub PDF, a przy ponownym zapisie witryny pobiera tylko zmiany.
+- Zwalnia, gdy inne aplikacje korzystają z sieci, grupuje pobierania, zmienia nazwy wielu plików i sprawdza archiwa.
 - **Prywatny.** Bez konta, reklam i analizy użycia. Rozszerzenie nie odczytuje plików cookie.
 
 <a id="limits"></a>

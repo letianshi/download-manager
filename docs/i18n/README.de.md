@@ -175,6 +175,8 @@ Folgen Sie den Schritten in Download Manager, um Chrome zu verbinden:
 - Pausiert bei vollem Speicher oder getrenntem Laufwerk, macht danach von selbst weiter und sichert die Download-Liste.
 - Bearbeitet Untertitel, schneidet Videos zu, dreht sie, entfernt stille Pausen, findet Gesagtes im Video und sichert Livechats.
 - Lädt ganze FTP- und Web-Ordner mit ihrer Struktur und behält auf Wunsch nur die neuesten Folgen eines Abos.
+- Sichert Webseiten als einzelne Datei oder PDF und lädt beim erneuten Sichern einer Website nur, was sich geändert hat.
+- Wird langsamer, wenn andere Apps das Netzwerk nutzen, gruppiert Downloads, benennt mehrere Dateien um und prüft Archive.
 - **Privat.** Kein Konto, keine Werbung, keine Nutzungsanalyse. Die Erweiterung liest keine Cookies.
 
 <a id="limits"></a>

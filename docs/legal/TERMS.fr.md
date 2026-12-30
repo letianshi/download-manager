@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Date d’entrée en vigueur : 2027-01-03
+Date d’entrée en vigueur : 2027-01-07
 
 ## En bref
 

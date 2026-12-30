@@ -29,6 +29,12 @@
 "menuMedia": {
 "message": "Tải hình ảnh và video trên trang này bằng Download Manager"
 },
+"menuPage": {
+"message": "Lưu trang này bằng Download Manager"
+},
+"menuPdf": {
+"message": "Lưu trang này thành PDF bằng Download Manager"
+},
 "s0": {
 "message": "Tải xuống"
 },
@@ -592,5 +598,17 @@
 },
 "s187": {
 "message": "Hãy giữ trang này mở và đừng tải lại cho đến khi tải xuống xong."
+},
+"s188": {
+"message": "Lưu thành PDF"
+},
+"s189": {
+"message": "Lưu trang này"
+},
+"s190": {
+"message": "Đang lưu trang…"
+},
+"s191": {
+"message": "Không thể lưu trang này. Hãy tải lại trang rồi thử lại."
 }
 }

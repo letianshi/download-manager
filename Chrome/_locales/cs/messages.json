@@ -29,6 +29,12 @@
 "menuMedia": {
 "message": "Stáhnout obrázky a videa z této stránky pomocí Download Manager"
 },
+"menuPage": {
+"message": "Uložit tuto stránku pomocí Download Manager"
+},
+"menuPdf": {
+"message": "Uložit tuto stránku jako PDF pomocí Download Manager"
+},
 "s0": {
 "message": "Stahování"
 },
@@ -592,5 +598,17 @@
 },
 "s187": {
 "message": "Nechte tuto stránku otevřenou a nenačítejte ji znovu, dokud se stahování nedokončí."
+},
+"s188": {
+"message": "Uložit jako PDF"
+},
+"s189": {
+"message": "Uložit tuto stránku"
+},
+"s190": {
+"message": "Ukládání stránky…"
+},
+"s191": {
+"message": "Tuto stránku nelze uložit. Načtěte ji znovu a zkuste to ještě jednou."
 }
 }

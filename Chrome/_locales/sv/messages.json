@@ -29,6 +29,12 @@
 "menuMedia": {
 "message": "Hämta bilder och videor på sidan med Download Manager"
 },
+"menuPage": {
+"message": "Spara den här sidan med Download Manager"
+},
+"menuPdf": {
+"message": "Spara den här sidan som PDF med Download Manager"
+},
 "s0": {
 "message": "Hämtningar"
 },
@@ -592,5 +598,17 @@
 },
 "s187": {
 "message": "Håll den här sidan öppen och ladda inte om den förrän hämtningen är klar."
+},
+"s188": {
+"message": "Spara som PDF"
+},
+"s189": {
+"message": "Spara den här sidan"
+},
+"s190": {
+"message": "Sparar sidan…"
+},
+"s191": {
+"message": "Det går inte att spara den här sidan. Läs in den igen och försök på nytt."
 }
 }

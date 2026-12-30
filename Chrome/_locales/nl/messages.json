@@ -29,6 +29,12 @@
 "menuMedia": {
 "message": "Afbeeldingen en video’s op deze pagina downloaden met Download Manager"
 },
+"menuPage": {
+"message": "Deze pagina bewaren met Download Manager"
+},
+"menuPdf": {
+"message": "Deze pagina als pdf bewaren met Download Manager"
+},
 "s0": {
 "message": "Downloads"
 },
@@ -592,5 +598,17 @@
 },
 "s187": {
 "message": "Houd deze pagina open en laad hem niet opnieuw totdat de download klaar is."
+},
+"s188": {
+"message": "Bewaren als pdf"
+},
+"s189": {
+"message": "Deze pagina bewaren"
+},
+"s190": {
+"message": "Pagina wordt bewaard…"
+},
+"s191": {
+"message": "Deze pagina kan niet worden bewaard. Laad haar opnieuw en probeer het nog eens."
 }
 }

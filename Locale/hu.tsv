@@ -955,3 +955,61 @@ HDR 视频不能这样处理，颜色会变	A HDR-videók így nem dolgozhatók 
 发布者不允许保存这个视频，Download Manager 不会下载。	A közzétevő nem engedélyezi a videó mentését, ezért a Download Manager nem tölti le.
 下载完成前，请不要关闭或刷新这个网页。	Hagyja nyitva ezt az oldalt, és ne töltse be újra, amíg a letöltés be nem fejeződik.
 网页已关闭或刷新，请回到网页重新下载	Az oldalt bezárták vagy újratöltötték. Térjen vissza rá, és töltse le újra.
+其他应用用网时自动放慢下载	Lassítás, amikor más appok használják a hálózatot
+其他应用正在用网，已放慢下载	Más appok használják a hálózatot, ezért a letöltések lelassultak
+全屏时先不提示，退出全屏后再说	Teljes képernyőn az értesítések visszatartása a kilépésig
+全屏期间有 {} 个下载结束	{} letöltés fejeződött be a teljes képernyős mód alatt
+下载完成后检查压缩包有没有损坏	A tömörített fájlok épségének ellenőrzése letöltés után
+压缩包已损坏，请重新下载	A tömörített fájl sérült. Töltse le újra.
+文件已不在原来的位置	A fájlt áthelyezték vagy törölték
+文件移到了别处…	Az áthelyezett fájl megkeresése…
+重新下载	Letöltés újra
+有新版本时提醒我	Értesítés, ha a fájl megváltozik
+网站上有新版本	A webhelyen újabb verzió érhető el
+分组	Csoportok
+新建分组…	Új csoport…
+移出分组	Eltávolítás a csoportból
+按分类处理…	Műveletek kategória szerint…
+按分类处理	Műveletek kategória szerint
+每个分类下载完后，自动做一件事。	Automatikusan végrehajt valamit, amikor egy kategória letöltése elkészül.
+加入“音乐”应用	Hozzáadás a Zene apphoz
+请先打开一次“音乐”应用，再试	Nyissa meg egyszer a Zene appot, majd próbálja újra
+批量改名…	Több fájl átnevezése…
+批量改名	Több fájl átnevezése
+从几开始	Kezdőszám
+{n} 是编号，{name} 是原来的名字。留空就不改名。	{n} a sorszám, {name} az eredeti név. Hagyja üresen a nevek megtartásához.
+存成 PDF	Mentés PDF-ként
+自动代理配置（PAC）的网址	Automatikus proxybeállítás (PAC) URL-je
+无法读取自动代理配置，请检查网址	Az automatikus proxybeállítás nem olvasható. Ellenőrizze az URL-t.
+已读取系统的自动代理配置	A rendszer automatikus proxybeállítása betöltve
+系统没有设置代理，已清空	A rendszerben nincs proxy beállítva, ezért a mező kiürült
+拼接编号分段…	Számozott részek összefűzése…
+拼接编号分段	Számozott részek összefűzése
+有的视频分成很多带编号的小段。把编号换成 [1-120] 这样的写法，会全部下载并合成一个视频。	Egyes videók sok számozott részre vannak osztva. Írja a számot [1-120] alakban, hogy minden részt letöltsön, és egyetlen videóvá fűzze össze.
+分段网址	A részek URL-je
+开头文件	Kezdőfájl (init)
+可以不填	Nem kötelező
+编号的最后一个可以写大一些，末尾不存在的会自动忽略。	Az utolsó szám lehet nagyobb a szükségesnél. A végéről hiányzó részek kimaradnak.
+中间有一段下载不到，不能合成完整的视频	Egy középső rész nem tölthető le, ezért a videó nem állítható össze
+没有下载到任何一段，请检查网址和编号	Egyetlen rész sem töltődött le. Ellenőrizze az URL-t és a számokat.
+这种分段还需要开头文件（init）的网址	Ezekhez a részekhez a kezdőfájl (init) URL-je is szükséges
+下载到的内容不是能拼接的视频分段	A letöltött tartalom nem összefűzhető videórészekből áll
+下载图集	Galéria letöltése
+发布时间	Közzététel
+最近 7 天	Elmúlt 7 nap
+最近一年	Elmúlt év
+这段时间里没有发布图片	Ebben az időszakban nem tettek közzé képet
+专辑歌手	Album előadója
+年份	Év
+曲号	Szám sorszáma
+流派	Műfaj
+更新上次保存的网站，只下载有变化的内容	A legutóbb mentett webhely frissítése, csak a változások letöltésével
+没有变化的 {} 份没有重新下载。	{} változatlan elem nem töltődött le újra.
+接收网页上的 Click'n'Load 按钮	Weboldalak Click’n’Load gombjainak fogadása
+有的网站用这个按钮一次发来很多链接。收到后先列出来，由你确认再下载。	Egyes webhelyek ezzel a gombbal egyszerre sok linket küldenek. Ezek előbb listában jelennek meg, és semmi sem töltődik le a megerősítésig.
+9666 端口被占用，请先退出 JDownloader 再重新打开这个开关	A 9666-os port foglalt. Lépjen ki a JDownloaderből, majd kapcsolja be újra.
+保存这个网页	Oldal mentése
+正在保存网页…	Az oldal mentése folyamatban…
+不能保存这个网页，请刷新后再试	Ez az oldal nem menthető. Töltse be újra, és próbálkozzon ismét.
+@menuPage	Oldal mentése a Download Manager segítségével
+@menuPdf	Oldal mentése PDF-ként a Download Manager segítségével

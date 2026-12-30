@@ -955,3 +955,61 @@ HDR 视频不能这样处理，颜色会变	Hindi puwedeng iproseso nang ganito 
 发布者不允许保存这个视频，Download Manager 不会下载。	Hindi pinapayagan ng naglathala na i-save ang video na ito, kaya hindi ito ida-download ng Download Manager.
 下载完成前，请不要关闭或刷新这个网页。	Panatilihing bukas ang page na ito at huwag i-reload hanggang matapos ang download.
 网页已关闭或刷新，请回到网页重新下载	Isinara o ni-reload ang page. Bumalik dito at mag-download ulit.
+其他应用用网时自动放慢下载	Bagalan kapag gumagamit ng network ang ibang app
+其他应用正在用网，已放慢下载	Gumagamit ng network ang ibang app, kaya binagalan ang mga download
+全屏时先不提示，退出全屏后再说	Ipagpaliban ang mga abiso sa full screen hanggang lumabas ka
+全屏期间有 {} 个下载结束	{} download ang natapos habang naka-full screen ka
+下载完成后检查压缩包有没有损坏	Suriin kung sira ang mga archive pagkatapos ma-download
+压缩包已损坏，请重新下载	Sira ang archive. I-download ulit ito.
+文件已不在原来的位置	Inilipat o binura ang file
+文件移到了别处…	Hanapin ang inilipat na file…
+重新下载	I-download ulit
+有新版本时提醒我	Sabihan ako kapag nagbago ang file
+网站上有新版本	May mas bagong bersyon sa website
+分组	Mga grupo
+新建分组…	Bagong grupo…
+移出分组	Alisin sa grupo
+按分类处理…	Mga aksyon ayon sa kategorya…
+按分类处理	Mga aksyon ayon sa kategorya
+每个分类下载完后，自动做一件事。	Awtomatikong may gagawin kapag natapos ang download sa isang kategorya.
+加入“音乐”应用	Idagdag sa Music app
+请先打开一次“音乐”应用，再试	Buksan muna nang isang beses ang Music app, saka subukan ulit
+批量改名…	Palitan ang pangalan ng ilang file…
+批量改名	Palitan ang pangalan ng ilang file
+从几开始	Magsimula sa
+{n} 是编号，{name} 是原来的名字。留空就不改名。	Ang {n} ay ang numero at ang {name} ay ang orihinal na pangalan. Iwanang blangko para panatilihin ang mga pangalan.
+存成 PDF	I-save bilang PDF
+自动代理配置（PAC）的网址	URL ng awtomatikong proxy configuration (PAC)
+无法读取自动代理配置，请检查网址	Hindi mabasa ang awtomatikong proxy configuration. Suriin ang URL.
+已读取系统的自动代理配置	Na-load ang awtomatikong proxy configuration ng system
+系统没有设置代理，已清空	Walang nakatakdang proxy sa system, kaya nilinis ang field
+拼接编号分段…	Pagsamahin ang mga bahaging may numero…
+拼接编号分段	Pagsamahin ang mga bahaging may numero
+有的视频分成很多带编号的小段。把编号换成 [1-120] 这样的写法，会全部下载并合成一个视频。	Hinahati ang ilang video sa maraming bahaging may numero. Isulat ang numero bilang [1-120] para i-download lahat at pagsamahin sa isang video.
+分段网址	URL ng mga bahagi
+开头文件	Panimulang file (init)
+可以不填	Opsyonal
+编号的最后一个可以写大一些，末尾不存在的会自动忽略。	Puwedeng mas mataas kaysa kailangan ang huling numero. Binabalewala ang mga wala sa dulo.
+中间有一段下载不到，不能合成完整的视频	Hindi ma-download ang isang bahagi sa gitna, kaya hindi makukumpleto ang video
+没有下载到任何一段，请检查网址和编号	Walang na-download na bahagi. Suriin ang URL at mga numero.
+这种分段还需要开头文件（init）的网址	Kailangan din ng mga bahaging ito ang URL ng panimulang file (init)
+下载到的内容不是能拼接的视频分段	Hindi mga bahagi ng video na puwedeng pagsamahin ang na-download
+下载图集	Mag-download ng gallery
+发布时间	Na-publish
+最近 7 天	Nakaraang 7 araw
+最近一年	Nakaraang taon
+这段时间里没有发布图片	Walang larawang na-publish sa panahong ito
+专辑歌手	Artist ng album
+年份	Taon
+曲号	Numero ng track
+流派	Genre
+更新上次保存的网站，只下载有变化的内容	I-update ang site na huling na-save at i-download lang ang nagbago
+没有变化的 {} 份没有重新下载。	{} item na walang pagbabago ang hindi na dinownload ulit.
+接收网页上的 Click'n'Load 按钮	Tanggapin ang mga Click’n’Load button sa mga web page
+有的网站用这个按钮一次发来很多链接。收到后先列出来，由你确认再下载。	Ginagamit ito ng ilang website para magpadala ng maraming link nang sabay. Ililista muna ang mga ito, at walang ida-download hangga’t hindi ka nagkukumpirma.
+9666 端口被占用，请先退出 JDownloader 再重新打开这个开关	Ginagamit na ang port 9666. Isara ang JDownloader, saka i-on ulit ito.
+保存这个网页	I-save ang page na ito
+正在保存网页…	Sine-save ang page…
+不能保存这个网页，请刷新后再试	Hindi ma-save ang page na ito. I-reload ito at subukan ulit.
+@menuPage	I-save ang page na ito gamit ang Download Manager
+@menuPdf	I-save ang page na ito bilang PDF gamit ang Download Manager

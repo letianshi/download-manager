@@ -955,3 +955,61 @@ HDR 视频不能这样处理，颜色会变	I video HDR non possono essere elabo
 发布者不允许保存这个视频，Download Manager 不会下载。	Chi ha pubblicato questo video non ne consente il salvataggio, quindi Download Manager non lo scaricherà.
 下载完成前，请不要关闭或刷新这个网页。	Tieni aperta questa pagina e non ricaricarla finché il download non è terminato.
 网页已关闭或刷新，请回到网页重新下载	La pagina è stata chiusa o ricaricata. Torna alla pagina e scarica di nuovo.
+其他应用用网时自动放慢下载	Rallenta quando altre app usano la rete
+其他应用正在用网，已放慢下载	Altre app stanno usando la rete, quindi i download sono rallentati
+全屏时先不提示，退出全屏后再说	Trattieni gli avvisi a schermo intero finché non esci
+全屏期间有 {} 个下载结束	{} download sono terminati mentre eri a schermo intero
+下载完成后检查压缩包有没有损坏	Controlla se gli archivi sono danneggiati dopo il download
+压缩包已损坏，请重新下载	L’archivio è danneggiato. Scaricalo di nuovo.
+文件已不在原来的位置	Il file è stato spostato o eliminato
+文件移到了别处…	Trova il file spostato…
+重新下载	Scarica di nuovo
+有新版本时提醒我	Avvisami quando il file cambia
+网站上有新版本	Sul sito è disponibile una versione più recente
+分组	Gruppi
+新建分组…	Nuovo gruppo…
+移出分组	Rimuovi dal gruppo
+按分类处理…	Azioni per categoria…
+按分类处理	Azioni per categoria
+每个分类下载完后，自动做一件事。	Esegue qualcosa automaticamente quando finisce un download di una categoria.
+加入“音乐”应用	Aggiungi all’app Musica
+请先打开一次“音乐”应用，再试	Apri una volta l’app Musica, poi riprova
+批量改名…	Rinomina più file…
+批量改名	Rinomina più file
+从几开始	Inizia da
+{n} 是编号，{name} 是原来的名字。留空就不改名。	{n} è il numero e {name} è il nome originale. Lascia vuoto per mantenere i nomi.
+存成 PDF	Salva come PDF
+自动代理配置（PAC）的网址	URL di configurazione automatica del proxy (PAC)
+无法读取自动代理配置，请检查网址	Impossibile leggere la configurazione automatica del proxy. Controlla l’URL.
+已读取系统的自动代理配置	Configurazione automatica del proxy di sistema caricata
+系统没有设置代理，已清空	Nel sistema non è impostato alcun proxy, quindi il campo è stato svuotato
+拼接编号分段…	Unisci parti numerate…
+拼接编号分段	Unisci parti numerate
+有的视频分成很多带编号的小段。把编号换成 [1-120] 这样的写法，会全部下载并合成一个视频。	Alcuni video sono divisi in molte parti numerate. Scrivi il numero come [1-120] per scaricarle tutte e unirle in un unico video.
+分段网址	URL delle parti
+开头文件	File iniziale (init)
+可以不填	Facoltativo
+编号的最后一个可以写大一些，末尾不存在的会自动忽略。	L’ultimo numero può essere più alto del necessario. Le parti mancanti alla fine vengono ignorate.
+中间有一段下载不到，不能合成完整的视频	Una parte nel mezzo non può essere scaricata, quindi il video non può essere completato
+没有下载到任何一段，请检查网址和编号	Nessuna parte è stata scaricata. Controlla l’URL e i numeri.
+这种分段还需要开头文件（init）的网址	Queste parti richiedono anche l’URL del file iniziale (init)
+下载到的内容不是能拼接的视频分段	Il contenuto scaricato non è composto da parti video unibili
+下载图集	Scarica galleria
+发布时间	Pubblicazione
+最近 7 天	Ultimi 7 giorni
+最近一年	Ultimo anno
+这段时间里没有发布图片	In questo periodo non sono state pubblicate immagini
+专辑歌手	Artista dell’album
+年份	Anno
+曲号	Numero della traccia
+流派	Genere
+更新上次保存的网站，只下载有变化的内容	Aggiorna il sito salvato l’ultima volta e scarica solo ciò che è cambiato
+没有变化的 {} 份没有重新下载。	{} elementi invariati non sono stati scaricati di nuovo.
+接收网页上的 Click'n'Load 按钮	Accetta i pulsanti Click’n’Load delle pagine web
+有的网站用这个按钮一次发来很多链接。收到后先列出来，由你确认再下载。	Alcuni siti usano questo pulsante per inviare molti link insieme. Prima vengono elencati e nulla viene scaricato finché non confermi.
+9666 端口被占用，请先退出 JDownloader 再重新打开这个开关	La porta 9666 è in uso. Esci da JDownloader, poi riattiva questa opzione.
+保存这个网页	Salva questa pagina
+正在保存网页…	Salvataggio della pagina…
+不能保存这个网页，请刷新后再试	Impossibile salvare questa pagina. Ricaricala e riprova.
+@menuPage	Salva questa pagina con Download Manager
+@menuPdf	Salva questa pagina come PDF con Download Manager

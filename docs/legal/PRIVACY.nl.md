@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Geldig vanaf: 2027-01-03
+Geldig vanaf: 2027-01-07
 
 ## In het kort
 
@@ -63,6 +63,7 @@ Om video’s te vinden en downloads over te nemen, heeft de extensie toegang nod
 - De extensie bewaart instellingen zoals de plaats van de knop, en een willekeurig getal om downloads te hervatten.
 - Bij deze instellingen horen de namen van sites waar je de knop hebt verplaatst of verborgen. Ze blijven in de browser en verdwijnen als je de extensie verwijdert. Wat ze over geopende video's noteert, wordt gewist als je de browser sluit.
 - Als je een video tijdens het afspelen bewaart, leest de extensie de onversleutelde video- en geluidsgegevens die de pagina ontvangt en geeft ze door aan de app. Dat gebeurt alleen voor de video die je hebt gekozen en stopt als je het stopt of de pagina sluit.
+- Als je een webpagina bewaart, leest de extensie wat de pagina op dat moment toont, ook inhoud die alleen na het inloggen zichtbaar is, en geeft die door aan de app. Ontbrekende afbeeldingen en lettertypen worden zonder jouw aanmelding opgehaald. Controleer het bestand voordat je het doorgeeft.
 
 Waar elke toestemming voor dient:
 
@@ -83,6 +84,7 @@ De extensie werkt niet in privévensters, tenzij je dat in de browserinstellinge
 - Als je meer adressen voor één bestand invoert, of als een plug-in of lijst andere servers noemt, maakt de app ook met die servers verbinding.
 - Als je de app meerdere netwerken voor één bestand laat gebruiken, ziet de site het IP-adres van elk netwerk.
 - Als je een proxy instelt, lopen gewone bestandsdownloads daarlangs. Video’s, de grabber, bestandslijsten, abonnementen, plug-ins, SFTP en BitTorrent gebruiken die niet.
+- Als je het adres van een automatische proxyconfiguratie (PAC) invoert, downloadt de app dit script en voert het uit op je Mac om voor elk adres een proxy te kiezen.
 - Sommige adressen beginnen met http en niet met https. Gegevens die daarheen gaan zijn niet versleuteld, dus je netwerkbeheerder kan ze zien.
 
 ## 6. BitTorrent
@@ -97,6 +99,7 @@ De extensie werkt niet in privévensters, tenzij je dat in de browserinstellinge
 - Als je bestanden uit een link kiest, wordt de bestandslijst opgevraagd bij GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain of de server die je hebt ingevoerd.
 - Als je gesponsorde stukken verwijdert, worden de eerste vier tekens van een vingerafdruk (SHA-256) van de YouTube-video-ID naar sponsor.ajay.app gestuurd. De app zoekt jouw video op je Mac op.
 - Abonnementen controleren elk adres waarop je bent geabonneerd één keer per uur zolang de app open is.
+- Als je bericht wilt krijgen wanneer een bestand verandert, vraagt de app dit één keer per dag na bij de website, zolang de app open is.
 - Bij het opzoeken van songteksten worden de titel en, indien bekend, de artiest naar lrclib.net gestuurd. Beschrijvingen, reacties en zwevende reacties komen van de site van de video.
 - Als de app op een livestream wacht, vraagt ze de site ongeveer één keer per minuut of die is begonnen.
 - Als je een adres voor berichten invoert, stuurt de app daar de bestandsnaam, grootte, sitenaam en het resultaat naartoe zodra een download klaar is of mislukt. De gekozen dienst kan dit bewaren.
@@ -111,6 +114,7 @@ De extensie werkt niet in privévensters, tenzij je dat in de browserinstellinge
 
 - Dit staat allemaal standaard uit. De opdrachtregel en de aria2-koppeling werken alleen op deze Mac. Je Mac levert de telefoonpagina zelf aan je lokale netwerk, niet via een andere server.
 - Verzoeken van de telefoon zijn ondertekend maar niet versleuteld, dus anderen op hetzelfde netwerk kunnen bestandsnamen en links zien. De sleutels staan in de map FluxLocal en je kunt alle telefoons op elk moment intrekken.
+- Als je Click’n’Load-knoppen accepteert, kan elke webpagina die je opent via poort 9666 op deze Mac links naar de app sturen. De app toont ze alleen en er wordt niets gedownload tot je bevestigt.
 - De browser van de telefoon bewaart zijn sleutel, zodat je de code niet opnieuw hoeft te scannen. Wis de browsergegevens van die pagina om de sleutel te verwijderen. Gebruik deze functie alleen op netwerken die je vertrouwt.
 - Zolang het venster voor apparaten in de buurt open is, of als je ontvangen na het sluiten toestaat, maakt je Mac zijn naam en adres bekend in het lokale netwerk. Anderen in dat netwerk kunnen die zien. Bestanden gaan rechtstreeks van apparaat naar apparaat, niet via een server op internet.
 - Overdrachten tussen twee apps zijn versleuteld, tenzij het andere apparaat dat heeft uitgezet. De pagina voor browsers is niet versleuteld, dus gebruik die alleen op netwerken die je vertrouwt.

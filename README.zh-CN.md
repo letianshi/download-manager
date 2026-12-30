@@ -12,12 +12,34 @@
 
 [![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=版本&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple 芯片和 Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/语言-32-2e7d32) [![License](https://img.shields.io/badge/许可-PolyForm%20Noncommercial-8a6d3b)](LICENSE)
 
+<p align="center" dir="ltr"><a href="README.md">English</a> ·
+<b>简&NoBreak;体&NoBreak;中&NoBreak;文</b> ·
+<a href="docs/i18n/README.es.md">Español</a> ·
+<a href="docs/i18n/README.fr.md">Français</a> ·
+<a href="docs/i18n/README.de.md">Deutsch</a> ·
+<a href="docs/i18n/README.ja.md">日&NoBreak;本&NoBreak;語</a> ·
+<a href="docs/i18n/README.pt.md">Português</a> ·
+<a href="docs/i18n/README.ru.md">Русский</a> ·
+<a href="docs/i18n/README.ar.md">العربية</a></p>
+
 <details>
-<summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
+<summary>🌐 全部 32 种语言</summary>
 
 <br>
 
-<sub>[English](README.md) · **简体中文** · [繁體中文](docs/i18n/README.zh-Hant.md) · [Español](docs/i18n/README.es.md) · [Français](docs/i18n/README.fr.md) · [Deutsch](docs/i18n/README.de.md) · [Italiano](docs/i18n/README.it.md) · [Português](docs/i18n/README.pt.md) · [Nederlands](docs/i18n/README.nl.md) · [Svenska](docs/i18n/README.sv.md) · [Polski](docs/i18n/README.pl.md) · [Čeština](docs/i18n/README.cs.md) · [Magyar](docs/i18n/README.hu.md) · [Română](docs/i18n/README.ro.md) · [Ελληνικά](docs/i18n/README.el.md) · [Русский](docs/i18n/README.ru.md) · [Українська](docs/i18n/README.uk.md) · [Türkçe](docs/i18n/README.tr.md) · [العربية](docs/i18n/README.ar.md) · [فارسی](docs/i18n/README.fa.md) · [עברית](docs/i18n/README.he.md) · [اردو](docs/i18n/README.ur.md) · [हिन्दी](docs/i18n/README.hi.md) · [বাংলা](docs/i18n/README.bn.md) · [தமிழ்](docs/i18n/README.ta.md) · [ไทย](docs/i18n/README.th.md) · [Tiếng Việt](docs/i18n/README.vi.md) · [Bahasa Indonesia](docs/i18n/README.id.md) · [Bahasa Melayu](docs/i18n/README.ms.md) · [Filipino](docs/i18n/README.fil.md) · [日本語](docs/i18n/README.ja.md) · [한국어](docs/i18n/README.ko.md)</sub>
+<table dir="ltr">
+<tr><td align="center" width="33%"><a href="README.md">English</a></td><td align="center" width="33%"><b>简&NoBreak;体&NoBreak;中&NoBreak;文</b></td><td align="center" width="33%"><a href="docs/i18n/README.zh-Hant.md">繁&NoBreak;體&NoBreak;中&NoBreak;文</a></td></tr>
+<tr><td align="center" width="33%"><a href="docs/i18n/README.es.md">Español</a></td><td align="center" width="33%"><a href="docs/i18n/README.fr.md">Français</a></td><td align="center" width="33%"><a href="docs/i18n/README.de.md">Deutsch</a></td></tr>
+<tr><td align="center" width="33%"><a href="docs/i18n/README.it.md">Italiano</a></td><td align="center" width="33%"><a href="docs/i18n/README.pt.md">Português</a></td><td align="center" width="33%"><a href="docs/i18n/README.nl.md">Nederlands</a></td></tr>
+<tr><td align="center" width="33%"><a href="docs/i18n/README.sv.md">Svenska</a></td><td align="center" width="33%"><a href="docs/i18n/README.pl.md">Polski</a></td><td align="center" width="33%"><a href="docs/i18n/README.cs.md">Čeština</a></td></tr>
+<tr><td align="center" width="33%"><a href="docs/i18n/README.hu.md">Magyar</a></td><td align="center" width="33%"><a href="docs/i18n/README.ro.md">Română</a></td><td align="center" width="33%"><a href="docs/i18n/README.el.md">Ελληνικά</a></td></tr>
+<tr><td align="center" width="33%"><a href="docs/i18n/README.ru.md">Русский</a></td><td align="center" width="33%"><a href="docs/i18n/README.uk.md">Українська</a></td><td align="center" width="33%"><a href="docs/i18n/README.tr.md">Türkçe</a></td></tr>
+<tr><td align="center" width="33%"><a href="docs/i18n/README.ar.md">العربية</a></td><td align="center" width="33%"><a href="docs/i18n/README.fa.md">فارسی</a></td><td align="center" width="33%"><a href="docs/i18n/README.he.md">עברית</a></td></tr>
+<tr><td align="center" width="33%"><a href="docs/i18n/README.ur.md">اردو</a></td><td align="center" width="33%"><a href="docs/i18n/README.hi.md">हिन्दी</a></td><td align="center" width="33%"><a href="docs/i18n/README.bn.md">বাংলা</a></td></tr>
+<tr><td align="center" width="33%"><a href="docs/i18n/README.ta.md">தமிழ்</a></td><td align="center" width="33%"><a href="docs/i18n/README.th.md">ไทย</a></td><td align="center" width="33%"><a href="docs/i18n/README.vi.md">Tiếng Việt</a></td></tr>
+<tr><td align="center" width="33%"><a href="docs/i18n/README.id.md">Bahasa Indonesia</a></td><td align="center" width="33%"><a href="docs/i18n/README.ms.md">Bahasa Melayu</a></td><td align="center" width="33%"><a href="docs/i18n/README.fil.md">Filipino</a></td></tr>
+<tr><td align="center" width="33%"><a href="docs/i18n/README.ja.md">日&NoBreak;本&NoBreak;語</a></td><td align="center" width="33%"><a href="docs/i18n/README.ko.md">한&NoBreak;국&NoBreak;어</a></td><td align="center" width="33%"></td></tr>
+</table>
 
 </details>
 

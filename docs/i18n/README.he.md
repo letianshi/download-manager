@@ -8,7 +8,7 @@
 
 <a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-he.webp" height="60" alt="הורדה ל-Mac"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -88,7 +88,7 @@
 
 ## התקנת Download Manager
 
-נדרש Mac עם שבב Apple (‏M1 ואילך) ו-macOS 14 ואילך.
+נדרש macOS 14 ואילך. יש גרסה לשבבי Apple (‏M1 ואילך) וגרסה ל־Intel.
 
 ### מסוף
 
@@ -134,9 +134,10 @@ curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | b
 - **מהיר.** מפצל קבצים גדולים למקטעים, עד 32 חיבורים לקובץ.
 - **הורדה:** כמה כתובות לקובץ אחד, תורים ותזמון, קישורים מרובים וממוספרים, Metalink, BitTorrent וקישורי magnet, בדיקת MD5 ו-SHA.
 - **מקורות:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, לכידת אתרים ותוספים.
-- **וידאו ושמע:** הקלטת שידורי HLS חיים, קטעים, כתוביות, פלייליסטים, M4A ו-MP3, דחיסת HEVC, GIF וכתוביות מדיבור ב-Mac שלכם (macOS 26 ואילך).
+- **וידאו ושמע:** הקלטת שידורי HLS/DASH חיים, קטעים, כתוביות, פלייליסטים, M4A ו-MP3, דחיסת HEVC, GIF וכתוביות מדיבור ב-Mac שלכם (macOS 26 ואילך).
 - **ארגון ואוטומציה:** קטגוריות, שמות אוטומטיים, כללי אתרים, חילוץ ארכיונים, איתור כפילויות, מינויים, הגבלת מהירות לפי שעה, קיצורים וגיבוי הגדרות.
 - **שליטה:** טלפון, שורת פקודה, עוזרי AI (MCP) וסקריפטים של aria2. בתחילה הכול כבוי.
+- **ועוד:** החלפת קבצים עם מכשירים קרובים (LocalSend), הורדת גלריות תמונות, הוצאת קבצים בודדים מ־ZIP ברשת, תרגום כתוביות ב־Mac (‏macOS 15 ואילך), פיצול סרטונים לפי פרקים, יצירת טורנטים והורדה רק דרך VPN.
 - **פרטי.** בלי חשבון, בלי פרסומות ובלי ניתוח שימוש. התוסף אינו קורא קובצי Cookie.
 
 <a id="limits"></a>
@@ -145,6 +146,7 @@ curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | b
 
 - תוכן המוגן ב-DRM, כמו Netflix ו-Spotify, אינו נתמך. היישום אינו עוקף תשלום, כניסה לחשבון או אימות אנושי.
 - אתרים משתנים לעיתים קרובות ולא כולם יעבדו. עד כה היישום נבדק ב-Mac אחד בלבד, והתרגומים לא נבדקו בידי דוברי שפת אם.
+- גרסת ה־Intel עדיין לא נוסתה ב־Mac עם Intel.
 
 <a id="faq"></a>
 

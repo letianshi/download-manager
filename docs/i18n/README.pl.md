@@ -8,7 +8,7 @@
 
 <a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-pl.webp" height="60" alt="Pobierz na Maca"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -86,7 +86,7 @@ Zniknęło Wi-Fi albo Mac się uśpił? Aplikacja sama kontynuuje. Możesz też 
 
 ## Zainstaluj Download Manager
 
-Wymaga Maca z układem Apple (M1 lub nowszym) i systemu macOS 14 lub nowszego.
+Wymaga systemu macOS 14 lub nowszego. Dostępna jest wersja dla układów Apple (M1 lub nowszych) i wersja dla Intela.
 
 ### Terminal
 
@@ -128,9 +128,10 @@ Wykonaj kroki podane we Download Manager, aby połączyć Chrome:
 - **Szybki.** Dzieli duże pliki na segmenty i używa do 32 połączeń na plik.
 - **Pobieranie:** kilka adresów jednego pliku, kolejki i harmonogram, linki zbiorcze i numerowane, Metalink, BitTorrent i linki magnet, sumy MD5 i SHA.
 - **Źródła:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, pobieranie witryn i wtyczki.
-- **Wideo i dźwięk:** nagrywanie transmisji HLS, fragmenty, napisy, playlisty, M4A i MP3, kompresja HEVC, GIF oraz napisy z mowy tworzone na Macu (macOS 26 lub nowszy).
+- **Wideo i dźwięk:** nagrywanie transmisji HLS/DASH, fragmenty, napisy, playlisty, M4A i MP3, kompresja HEVC, GIF oraz napisy z mowy tworzone na Macu (macOS 26 lub nowszy).
 - **Porządek i automatyzacja:** kategorie, automatyczne nazwy, reguły witryn, rozpakowywanie, wyszukiwanie duplikatów, subskrypcje, limity prędkości według godzin, skróty i kopia ustawień.
 - **Sterowanie:** telefon, wiersz poleceń, asystenci AI (MCP) i skrypty aria2. Domyślnie wszystko jest wyłączone.
+- **Ponadto:** wymiana plików z urządzeniami w pobliżu (LocalSend), pobieranie galerii obrazów, wyjmowanie pojedynczych plików z archiwum ZIP w internecie, tłumaczenie napisów na Macu (macOS 15 lub nowszy), dzielenie filmów według rozdziałów, tworzenie torrentów i pobieranie wyłącznie przez VPN.
 - **Prywatny.** Bez konta, reklam i analizy użycia. Rozszerzenie nie odczytuje plików cookie.
 
 <a id="limits"></a>
@@ -139,6 +140,7 @@ Wykonaj kroki podane we Download Manager, aby połączyć Chrome:
 
 - Treści chronione DRM, takie jak Netflix i Spotify, nie są obsługiwane. Aplikacja nie omija płatności, logowania ani weryfikacji człowieka.
 - Witryny często się zmieniają, więc nie każda zadziała. Aplikację sprawdzono dotąd na jednym Macu, a tłumaczeń nie przejrzeli rodzimi użytkownicy języka.
+- Wersja dla Intela nie została jeszcze wypróbowana na Macu z procesorem Intel.
 
 <a id="faq"></a>
 

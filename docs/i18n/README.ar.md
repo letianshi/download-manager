@@ -8,7 +8,7 @@
 
 <a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-ar.webp" height="60" alt="تنزيل لنظام Mac"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -88,7 +88,7 @@
 
 ## تثبيت Download Manager
 
-يتطلب جهاز Mac بشريحة Apple (‏M1 أو أحدث) و macOS 14 أو أحدث.
+يتطلب macOS 14 أو أحدث. يوجد إصدار لشرائح Apple (‏M1 أو أحدث) وإصدار لمعالجات Intel.
 
 ### الوحدة الطرفية
 
@@ -134,9 +134,10 @@ curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | b
 - **سريع.** يقسم الملفات الكبيرة إلى أجزاء ويستخدم حتى 32 اتصالًا لكل ملف.
 - **التنزيل:** عدة عناوين لملف واحد، وقوائم انتظار وجدولة، وروابط مجمّعة ومرقّمة، وMetalink، وBitTorrent وروابط magnet، والتحقق من MD5 وSHA.
 - **المصادر:** GitHub وHugging Face وInternet Archive وDropbox وGoogle Drive وpixeldrain وWebDAV وSFTP، والتقاط المواقع والمكوّنات الإضافية.
-- **الفيديو والصوت:** تسجيل بث HLS المباشر، والمقاطع، والترجمة، وقوائم التشغيل، وM4A وMP3، وضغط HEVC، وGIF، وإنشاء الترجمة من الكلام على جهاز Mac (macOS 26 أو أحدث).
+- **الفيديو والصوت:** تسجيل بث HLS/DASH المباشر، والمقاطع، والترجمة، وقوائم التشغيل، وM4A وMP3، وضغط HEVC، وGIF، وإنشاء الترجمة من الكلام على جهاز Mac (macOS 26 أو أحدث).
 - **التنظيم والأتمتة:** الفئات، والتسمية التلقائية، وقواعد المواقع، وفك الضغط، والبحث عن الملفات المكررة، والاشتراكات، وحدود السرعة حسب الوقت، والاختصارات، والنسخ الاحتياطي للإعدادات.
 - **التحكم:** الهاتف، وسطر الأوامر، ومساعدو الذكاء الاصطناعي (MCP)، وبرامج aria2 النصية. كلها متوقفة في البداية.
+- **وأيضًا:** تبادل الملفات مع الأجهزة القريبة (LocalSend)، وتنزيل معارض الصور، وأخذ ملفات منفردة من ZIP على الإنترنت، وترجمة النصوص على الـ Mac (‏macOS 15 أو أحدث)، وتقسيم الفيديو حسب الفصول، وإنشاء ملفات تورنت، والتنزيل عبر VPN فقط.
 - **يحترم الخصوصية.** بلا حساب ولا إعلانات ولا تحليل للاستخدام. لا تقرأ الإضافة ملفات تعريف الارتباط.
 
 <a id="limits"></a>
@@ -145,6 +146,7 @@ curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | b
 
 - المحتوى المحمي بتقنية DRM مثل Netflix وSpotify غير مدعوم. لا يتجاوز التطبيق الدفع أو تسجيل الدخول أو التحقق البشري.
 - تتغير المواقع كثيرًا، لذلك لن تعمل كلها. اختُبر التطبيق حتى الآن على جهاز Mac واحد، ولم يراجع الترجمات متحدثون أصليون.
+- لم يُجرَّب إصدار Intel بعد على جهاز Mac بمعالج Intel.
 
 <a id="faq"></a>
 

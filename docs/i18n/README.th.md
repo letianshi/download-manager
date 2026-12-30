@@ -8,7 +8,7 @@
 
 <a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-th.webp" height="60" alt="ดาวน์โหลดสำหรับ Mac"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -86,7 +86,7 @@ Wi-Fi หลุดหรือ Mac หลับไป แอปจะทำต�
 
 ## ติดตั้ง Download Manager
 
-ต้องใช้ Mac ที่มีชิป Apple (M1 ขึ้นไป) และ macOS 14 ขึ้นไป
+ต้องใช้ macOS 14 ขึ้นไป มีเวอร์ชันสำหรับชิป Apple (M1 ขึ้นไป) และเวอร์ชันสำหรับ Intel แยกกัน
 
 ### เทอร์มินัล
 
@@ -128,9 +128,10 @@ curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | b
 - **เร็ว** แบ่งไฟล์ใหญ่เป็นหลายส่วน ใช้ได้สูงสุด 32 การเชื่อมต่อต่อไฟล์
 - **ดาวน์โหลด:** หลายที่อยู่ต่อหนึ่งไฟล์ คิวและตัวตั้งเวลา ลิงก์เป็นชุดและลิงก์มีหมายเลข Metalink, BitTorrent และลิงก์ magnet ตรวจ MD5 และ SHA
 - **แหล่งไฟล์:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, ตัวเก็บเว็บไซต์ และปลั๊กอิน
-- **วิดีโอและเสียง:** อัดไลฟ์ HLS ตัดคลิป คำบรรยาย เพลย์ลิสต์ M4A และ MP3 บีบอัด HEVC, GIF และสร้างคำบรรยายจากเสียงพูดบน Mac (macOS 26 ขึ้นไป)
+- **วิดีโอและเสียง:** อัดไลฟ์ HLS/DASH ตัดคลิป คำบรรยาย เพลย์ลิสต์ M4A และ MP3 บีบอัด HEVC, GIF และสร้างคำบรรยายจากเสียงพูดบน Mac (macOS 26 ขึ้นไป)
 - **จัดระเบียบและอัตโนมัติ:** หมวดหมู่ ตั้งชื่ออัตโนมัติ กฎของเว็บไซต์ แตกไฟล์ หาไฟล์ซ้ำ การติดตาม จำกัดความเร็วตามเวลา คำสั่งลัด และสำรองการตั้งค่า
 - **ควบคุม:** โทรศัพท์ บรรทัดคำสั่ง ผู้ช่วย AI (MCP) และสคริปต์ aria2 ทั้งหมดปิดไว้ตั้งแต่แรก
+- **และยังมี:** รับส่งไฟล์กับอุปกรณ์ใกล้เคียง (LocalSend) ดาวน์โหลดแกลเลอรีรูปภาพ หยิบเฉพาะบางไฟล์จาก ZIP ออนไลน์ แปลคำบรรยายบน Mac (macOS 15 ขึ้นไป) แยกวิดีโอตามบท สร้างทอร์เรนต์ และดาวน์โหลดผ่าน VPN เท่านั้น
 - **เป็นส่วนตัว** ไม่ต้องมีบัญชี ไม่มีโฆษณา ไม่เก็บข้อมูลการใช้งาน ส่วนขยายไม่อ่านคุกกี้
 
 <a id="limits"></a>
@@ -139,6 +140,7 @@ curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | b
 
 - ไม่รองรับเนื้อหาที่มี DRM เช่น Netflix และ Spotify แอปไม่หลีกเลี่ยงการจ่ายเงิน การลงชื่อเข้า หรือการยืนยันว่าเป็นมนุษย์
 - เว็บไซต์เปลี่ยนบ่อย จึงใช้ไม่ได้ทุกเว็บ ตอนนี้ทดสอบแอปบน Mac เพียงเครื่องเดียว และคำแปลยังไม่ได้ให้เจ้าของภาษาตรวจ
+- เวอร์ชัน Intel ยังไม่เคยลองบน Mac ที่ใช้ Intel
 
 <a id="faq"></a>
 

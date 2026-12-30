@@ -677,3 +677,122 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 Firefox 关闭后会移除这样装的扩展，重新打开 Firefox 后需要再装一次。	Firefox elimină la închidere extensiile instalate astfel. Repetă pașii după ce redeschizi Firefox.
 以前连接过，现在没有收到扩展的消息。如果 Firefox 重新打开过，请再装一次扩展。	A fost conectată, dar extensia nu răspunde acum. Dacă Firefox a fost redeschis, instaleaz-o din nou.
 装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。	Cu extensia, descărcările pe care apăsați în Chrome ajung în Download Manager, iar videoclipurile web primesc un buton de descărcare.
+这个文件没有章节	Acest fișier nu are capitole
+选取 ZIP 里的文件不支持 SOCKS 代理	Alegerea fișierelor dintr-un ZIP nu funcționează printr-un proxy SOCKS
+网站上的 ZIP 已经换了，请重新选择文件	Fișierul ZIP de pe site s-a schimbat. Alegeți din nou fișierele.
+图集功能不支持这个网站	Galeriile de pe acest site nu sunt acceptate
+这个图集要登录才能看，所以不能下载	Această galerie cere autentificare, deci nu poate fi descărcată
+这个网址里没有找到图片	Nu s-au găsit imagini la această adresă
+无法写入文件，请检查磁盘空间	Fișierul nu a putut fi scris. Verificați spațiul pe disc.
+下载图集…	Descarcă galerie…
+粘贴图集、相册或作者页面的网址。只能下载不用登录就能看到的图片。	Lipiți adresa unei galerii, a unui album sau a paginii unui artist. Pot fi descărcate doar imaginile vizibile fără autentificare.
+无法读取这个文件	Acest fișier nu a putut fi citit
+种子已保存	Torrent salvat
+选择文件或文件夹…	Alege fișier sau dosar…
+追踪服务器（每行一个，可不填）	Trackere (câte unul pe rând, opțional)
+私有种子，只通过上面的追踪服务器找人	Torrent privat: caută parteneri doar prin aceste trackere
+做好后马上做种，直到退出 Download Manager 或满 24 小时	Distribuie imediat, până la închiderea Download Manager sau timp de 24 de ore
+只分享你有权分享的内容。做种时，其他人能看到你的 IP 地址。	Distribuiți doar ce aveți dreptul să distribuiți. În acest timp, alții vă pot vedea adresa IP.
+拷贝磁力链接	Copiază linkul magnet
+制作种子	Creează torrent
+制作种子…	Creează torrent…
+这不是 Download Manager 的任务文件，或者文件不完整	Nu este un fișier de sarcini Download Manager sau este deteriorat
+没有可以搬走的任务。从浏览器接过来的下载不能搬。	Nicio descărcare de mutat. Cele preluate din browser nu pot fi mutate.
+请先暂停要搬走的任务	Întrerupeți mai întâi descărcările pe care vreți să le mutați
+把任务搬到另一台 Mac…	Mută descărcările pe alt Mac…
+会把没下完的任务和已下载的部分存成一个文件。文件里有下载网址，请只交给你信任的人。	Salvează într-un singur fișier descărcările neterminate și ce s-a descărcat deja. Conține adresele de descărcare, așa că dă-l doar persoanelor de încredere.
+打开搬来的任务…	Deschide descărcări mutate…
+翻译字幕	Tradu subtitrările
+翻译字幕…	Tradu subtitrările…
+按章节拆成多个文件	Împarte în fișiere pe capitole
+正在使用手机热点或低数据模式，换网络后自动继续	Hotspot de telefon sau mod date reduse. Se reia la schimbarea rețelei.
+没有连接 VPN，连上后自动继续	Fără conexiune VPN. Se reia când VPN-ul este activ.
+打开“只在连接 VPN 时下载”后，不能录制直播或只下载片段	Înregistrarea live și descărcările parțiale nu funcționează cât timp „Descarcă doar prin VPN” este activ
+仍然下载	Descarcă oricum
+用手机热点或低数据模式时暂停下载	Întrerupe descărcările pe hotspot de telefon sau în modul date reduse
+只在连接 VPN 时下载，断开就停止	Descarcă doar prin VPN și oprește dacă se deconectează
+只管 Download Manager 自己的下载。浏览器的流量，以及把网址换成 IP 地址的查询，仍按系统设置走。	Se aplică doar descărcărilor Download Manager. Traficul browserului și cererile DNS urmează în continuare setările sistemului.
+已经下载过这个文件	Ai descărcat deja acest fișier
+最近 3 分钟	Ultimele 3 minute
+检查连接	Verifică conexiunea
+检查连接…	Verifică conexiunea…
+网络	Rețea
+这台 Mac 没有连上网络。请检查 Wi-Fi 或网线。	Acest Mac nu este conectat la o rețea. Verificați Wi-Fi sau cablul.
+这个网络要先登录或同意条款。请在浏览器里打开任意网页完成登录。	Această rețea cere mai întâi autentificare sau acceptarea condițiilor. Deschideți orice pagină în browser pentru asta.
+其他网站也连不上，是网络、VPN 或防火墙的问题。	Nici alte site-uri nu pot fi accesate. Problema este la rețea, VPN sau firewall.
+查找网站地址（DNS）	Căutarea site-ului (DNS)
+找不到这个网站。网址可能写错，或者网站已关闭；也可以换一个 DNS 再试。	Site-ul nu a fost găsit. Adresa poate fi greșită sau site-ul închis. Poți încerca și alt server DNS.
+连接网站	Conectarea la site
+连不上代理服务器。请检查代理地址，或关闭代理。	Serverul proxy nu poate fi accesat. Verificați adresa sau dezactivați proxy-ul.
+只有这个网站连不上，它可能暂时关闭，或在你的网络里被屏蔽。请稍后再试，或换一个网络。	Doar acest site nu poate fi accesat. Poate fi oprit sau blocat în rețeaua dvs. Încercați mai târziu sau din altă rețea.
+安全连接	Conexiune securizată
+网站的安全证书无效。请先核对 Mac 的日期和时间；公司或学校的网络、杀毒软件也会造成这种情况。	Certificatul de securitate al site-ului nu este valid. Verificați mai întâi data și ora Mac-ului. Rețelele de la serviciu sau școală și antivirusul pot fi și ele cauza.
+网站的回答	Răspunsul site-ului
+网站正忙、出了故障，或限制了访问次数。请稍后再试。	Site-ul este aglomerat, are o defecțiune sau limitează cererile. Încercați mai târziu.
+连接正常，可以继续下载。	Conexiunea funcționează. Poți relua descărcarea.
+网站要求登录，或不允许访问这个文件。	Site-ul cere autentificare sau nu permite accesul la acest fișier.
+网址已失效。请回到原网页重新取得下载地址。	Acest link nu mai funcționează. Obțineți unul nou din pagina originală.
+有问题	Problemă
+正常	OK
+这个网站不支持只取一部分，只能下载整个 ZIP	Acest site nu poate trimite o parte dintr-un fișier, deci se poate descărca doar întregul ZIP
+支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV 和 SFTP 文件夹、网上的 ZIP 文件。	Funcționează cu linkuri publice GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive și pixeldrain, cu dosare WebDAV și SFTP și cu fișiere ZIP de pe web.
+发送到附近的设备…	Trimite către un dispozitiv din apropiere…
+有的图片没有下载成功	Unele imagini nu au fost descărcate
+只下载其中几个文件…	Descarcă doar unele fișiere…
+附近的设备	Dispozitive din apropiere
+和附近的设备互传…	Partajează cu dispozitive din apropiere…
+更新…	Actualizări…
+翻译字幕需要 macOS 15 或更高版本	Traducerea subtitrărilor necesită macOS 15 sau mai nou
+视频旁边没有字幕。请先下载或自动生成字幕。	Nu există subtitrări lângă video. Descărcați-le sau generați-le mai întâi.
+另存为音频	Salvează ca audio
+字幕已经是这种语言	Subtitrările sunt deja în această limbă
+字幕已保存到视频旁边	Subtitrări salvate lângă video
+没有翻译。这种语言可能还没有下载，或者不支持。	Netradus. Limba poate să nu fie descărcată sau acceptată.
+字幕	Subtitrări
+翻译成	Tradu în
+保留原文，做成双语字幕	Păstrează textul original (subtitrări bilingve)
+在这台 Mac 上翻译，字幕不会上传。第一次使用一种语言时，macOS 会询问是否从 Apple 下载。	Traducerea se face pe acest Mac și nimic nu este încărcat. La prima folosire a unei limbi, macOS întreabă dacă să o descarce de la Apple.
+翻译	Tradu
+正在接收…	Se primește…
+正在发送…	Se trimite…
+传输已取消	Transfer anulat
+找不到附近的设备，可以改用浏览器收发	Nu se pot căuta dispozitive din apropiere. Folosiți un browser.
+“{}”想给你发送文件	„{}” vrea să vă trimită fișiere
+只接收你认识的人发来的文件。	Acceptați fișiere doar de la persoane pe care le cunoașteți.
+接收	Acceptă
+拒绝	Refuză
+已接收，放在下载文件夹	Primit. Fișierele sunt în dosarul de descărcări.
+只收到一部分文件	A ajuns doar o parte din fișiere
+对方设置了 PIN	Celălalt dispozitiv cere un PIN
+请输入对方屏幕上的 PIN	Introduceți PIN-ul afișat pe celălalt dispozitiv
+对方没有接收	Celălalt dispozitiv a refuzat
+对方正忙，请稍后再试	Celălalt dispozitiv este ocupat. Încercați mai târziu.
+等待对方确认…	Se așteaptă celălalt dispozitiv…
+可以下载的文件	Fișiere pe care le puteți descărca
+发送到这台 Mac	Trimite la acest Mac
+选择文件…	Alege fișiere…
+发送	Trimite
+正在寻找附近的设备…	Se caută dispozitive din apropiere…
+对方需要在同一个网络，并打开 LocalSend 或 Download Manager 的这个窗口。LocalSend 免费，手机和电脑都有。	Celălalt dispozitiv trebuie să fie în aceeași rețea cu LocalSend deschis sau cu această fereastră din Download Manager. LocalSend este gratuit pentru telefoane și computere.
+二维码	Cod QR
+用手机相机扫码，在浏览器里收发文件。	Scanați cu camera telefonului pentru a trimite și primi fișiere în browserul lui.
+内容不加密，请只在信任的网络里使用。关掉窗口后网址失效。	Necriptat, deci folosește-l doar în rețele de încredere. Adresa nu mai funcționează după închiderea ferestrei.
+对方没有安装应用，用浏览器收发	Celălalt dispozitiv nu are aplicația: folosește browserul lui
+关掉窗口后也能接收	Primește și după închiderea acestei ferestre
+已是最新版本	Ai cea mai recentă versiune
+已更新到新版本	Actualizat la noua versiune
+更新并重新打开	Actualizează și redeschide
+新版本没有适合这台 Mac 的安装包	Noua versiune nu are o descărcare pentru acest Mac
+更新没有完成，现在的版本没有改动	Actualizarea nu s-a încheiat. Versiunea actuală a rămas neschimbată.
+更新视频引擎	Actualizează motorul video
+网站改版后视频下不了时，先更新它。新版从 PyPI 下载，核对并试运行后才启用。	Actualizați întâi asta dacă videoclipurile nu mai merg după schimbarea unui site. Versiunile noi vin de la PyPI și sunt verificate și testate înainte de folosire.
+每天自动更新视频引擎	Actualizează automat zilnic motorul video
+只要声音（FLAC）	Doar audio (FLAC)
+只要声音（Opus）	Doar audio (Opus)
+视频编码	Codec video
+自动	Automat
+H.264（兼容性最好）	H.264 (cel mai compatibil)
+AV1（文件最小）	AV1 (cele mai mici fișiere)
+没有这种编码时，会选用网站提供的其他编码	Dacă site-ul nu oferă acest codec, se folosește altul
+用来和同一网络里的设备互传文件，以及从这些设备下载。	Îți permite să schimbi fișiere cu dispozitivele din rețea și să descarci de pe ele.
+更新	Actualizări

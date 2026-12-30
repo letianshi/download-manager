@@ -10,7 +10,9 @@ main(){
  local zh=0;case "${DM_LANG:-$(defaults read -g AppleLanguages 2>/dev/null | sed -n 2p)}" in *zh*)zh=1;;esac
  say(){ if [ $zh = 1 ];then echo "$1";else echo "$2";fi;}
  fail(){ say "没有安装：$1" "Not installed: $2" >&2;exit 1;}
- [ "$(uname -s)" = Darwin ] && [ "$(sysctl -n hw.optional.arm64 2>/dev/null)" = 1 ] || fail "Download Manager 只支持 Apple 芯片的 Mac" "Download Manager needs a Mac with Apple silicon"
+ [ "$(uname -s)" = Darwin ] || fail "Download Manager 只能在 Mac 上使用" "Download Manager only runs on a Mac"
+ # 按处理器选安装包；在 Rosetta 里运行的终端也算 Apple 芯片
+ local cpu="" kind=${FLUX_CPU:-$(sysctl -n hw.optional.arm64 2>/dev/null || true)};if [ "$kind" != 1 ];then cpu=-Intel;fi
  [ "$(sw_vers -productVersion | cut -d. -f1)" -ge 14 ] || fail "需要 macOS 14 或更高版本" "macOS 14 or later is required"
  local dir=${DM_DIR:-/Applications}
  if [ -z "${DM_DIR:-}" ] && [ ! -w "$dir" ];then dir=$HOME/Applications;fi
@@ -31,7 +33,7 @@ main(){
  # 不用 --retry：macOS 自带的 curl 加上它，下载失败也会返回成功
  get(){ local o=$1 n;shift;for n in 1 2 3;do if curl -fL --connect-timeout 20 -o "$o" "$@" && [ -s "$o" ];then return 0;fi;[ $n = 3 ] || sleep 2;done;return 1;}
  get "$T/sums" -sS "$base/SHA256SUMS.txt" || fail "下载失败，请检查网络" "download failed, check your connection"
- local line;line=$(grep -E '^[0-9a-f]{64}  DownloadManager-[0-9.]+\.dmg$' "$T/sums" | head -1) || fail "校验文件不正确" "the checksum file is not valid"
+ local line;line=$(grep -E "^[0-9a-f]{64}  DownloadManager-[0-9.]+$cpu\.dmg\$" "$T/sums" | head -1) || fail "校验文件不正确" "the checksum file is not valid"
  local file=${line#*  }
  get "$T/$file" --progress-bar "$base/$file" || fail "下载失败，请检查网络" "download failed, check your connection"
  (cd "$T" && echo "$line" | shasum -a 256 -c - >/dev/null 2>&1) || fail "安装包校验不一致，已放弃" "the download does not match its checksum"

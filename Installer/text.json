@@ -6,7 +6,7 @@
   "allow": "Open “{s}” → “{p}”, scroll down to Download Manager and click “{o}”. You only do this once.",
   "setup": "Choose your language, then read and accept the terms.",
   "chrome": "Follow the steps in Download Manager to connect Chrome:",
-  "needs": "Requires a Mac with Apple silicon (M1 or later) and macOS 14 or later.",
+  "needs": "Requires macOS 14 or later. There are separate versions for Apple silicon (M1 or later) and for Intel.",
   "names": {
    "a": "Applications",
    "s": "System Settings",
@@ -22,7 +22,7 @@
   "allow": "打开“{s}”→“{p}”，向下滚动找到 Download Manager，点“{o}”。只需要做一次。",
   "setup": "选择语言，阅读并同意协议。",
   "chrome": "按 Download Manager 里的提示连接 Chrome：",
-  "needs": "需要 Apple 芯片的 Mac（M1 或更新）和 macOS 14 或更高版本。",
+  "needs": "需要 macOS 14 或更高版本。Apple 芯片（M1 或更新）和 Intel 各有一个版本。",
   "names": {
    "a": "应用程序",
    "s": "系统设置",
@@ -38,7 +38,7 @@
   "allow": "打開「{s}」→「{p}」，向下捲動找到 Download Manager，按「{o}」。只需要做一次。",
   "setup": "選擇語言，閱讀並同意協議。",
   "chrome": "依照 Download Manager 裡的提示連接 Chrome：",
-  "needs": "需要 Apple 晶片的 Mac（M1 或更新）和 macOS 14 或以上版本。",
+  "needs": "需要 macOS 14 或以上版本。Apple 晶片（M1 或更新）和 Intel 各有一個版本。",
   "names": {
    "a": "應用程式",
    "s": "系統設定",
@@ -54,7 +54,7 @@
   "allow": "Abre «{s}» → «{p}», baja hasta Download Manager y haz clic en «{o}». Solo hay que hacerlo una vez.",
   "setup": "Elige el idioma, lee los términos y acéptalos.",
   "chrome": "Sigue los pasos de Download Manager para conectar Chrome:",
-  "needs": "Requiere un Mac con chip de Apple (M1 o posterior) y macOS 14 o posterior.",
+  "needs": "Requiere macOS 14 o posterior. Hay una versión para chip de Apple (M1 o posterior) y otra para Intel.",
   "names": {
    "a": "Aplicaciones",
    "s": "Ajustes del Sistema",
@@ -70,7 +70,7 @@
   "allow": "Ouvrez « {s} » → « {p} », descendez jusqu’à Download Manager et cliquez sur « {o} ». À faire une seule fois.",
   "setup": "Choisissez votre langue, puis lisez et acceptez les conditions.",
   "chrome": "Suivez les étapes dans Download Manager pour connecter Chrome :",
-  "needs": "Nécessite un Mac avec puce Apple (M1 ou ultérieure) et macOS 14 ou ultérieur.",
+  "needs": "Nécessite macOS 14 ou ultérieur. Il existe une version pour puce Apple (M1 ou ultérieure) et une autre pour Intel.",
   "names": {
    "a": "Applications",
    "s": "Réglages Système",
@@ -86,7 +86,7 @@
   "allow": "Öffnen Sie „{s}“ → „{p}“, scrollen Sie nach unten zu Download Manager und klicken Sie auf „{o}“. Das ist nur einmal nötig.",
   "setup": "Wählen Sie Ihre Sprache, lesen und akzeptieren Sie die Bedingungen.",
   "chrome": "Folgen Sie den Schritten in Download Manager, um Chrome zu verbinden:",
-  "needs": "Erfordert einen Mac mit Apple-Chip (M1 oder neuer) und macOS 14 oder neuer.",
+  "needs": "Erfordert macOS 14 oder neuer. Es gibt eine Version für Apple-Chips (M1 oder neuer) und eine für Intel.",
   "names": {
    "a": "Programme",
    "s": "Systemeinstellungen",
@@ -102,7 +102,7 @@
   "allow": "Apri “{s}” → “{p}”, scorri fino a Download Manager e fai clic su “{o}”. Va fatto una sola volta.",
   "setup": "Scegli la lingua, poi leggi e accetta i termini.",
   "chrome": "Segui i passaggi in Download Manager per collegare Chrome:",
-  "needs": "Richiede un Mac con chip Apple (M1 o successivo) e macOS 14 o successivo.",
+  "needs": "Richiede macOS 14 o successivo. C’è una versione per chip Apple (M1 o successivo) e una per Intel.",
   "names": {
    "a": "Applicazioni",
    "s": "Impostazioni di Sistema",
@@ -118,7 +118,7 @@
   "allow": "Abra “{s}” → “{p}”, role até o Download Manager e clique em “{o}”. Isso só precisa ser feito uma vez.",
   "setup": "Escolha o idioma, leia e aceite os termos.",
   "chrome": "Siga as etapas no Download Manager para conectar o Chrome:",
-  "needs": "Requer um Mac com chip da Apple (M1 ou posterior) e macOS 14 ou posterior.",
+  "needs": "Requer macOS 14 ou posterior. Há uma versão para chip da Apple (M1 ou posterior) e outra para Intel.",
   "names": {
    "a": "Aplicativos",
    "s": "Ajustes",
@@ -134,7 +134,7 @@
   "allow": "Open ‘{s}’ → ‘{p}’, scrol omlaag naar Download Manager en klik op ‘{o}’. Dit hoeft maar één keer.",
   "setup": "Kies uw taal en lees en accepteer de voorwaarden.",
   "chrome": "Volg de stappen in Download Manager om Chrome te verbinden:",
-  "needs": "Vereist een Mac met Apple-chip (M1 of nieuwer) en macOS 14 of nieuwer.",
+  "needs": "Vereist macOS 14 of nieuwer. Er is een versie voor Apple-chips (M1 of nieuwer) en een voor Intel.",
   "names": {
    "a": "Apps",
    "s": "Systeeminstellingen",
@@ -150,7 +150,7 @@
   "allow": "Öppna ”{s}” → ”{p}”, rulla ned till Download Manager och klicka på ”{o}”. Det behövs bara en gång.",
   "setup": "Välj språk och läs och godkänn villkoren.",
   "chrome": "Följ stegen i Download Manager för att ansluta Chrome:",
-  "needs": "Kräver en Mac med Apple-chip (M1 eller senare) och macOS 14 eller senare.",
+  "needs": "Kräver macOS 14 eller senare. Det finns en version för Apple-chip (M1 eller senare) och en för Intel.",
   "names": {
    "a": "Appar",
    "s": "Systeminställningar",
@@ -166,7 +166,7 @@
   "allow": "Otwórz „{s}” → „{p}”, przewiń w dół do Download Manager i kliknij „{o}”. Wystarczy zrobić to raz.",
   "setup": "Wybierz język, a potem przeczytaj i zaakceptuj warunki.",
   "chrome": "Wykonaj kroki podane we Download Manager, aby połączyć Chrome:",
-  "needs": "Wymaga Maca z układem Apple (M1 lub nowszym) i systemu macOS 14 lub nowszego.",
+  "needs": "Wymaga systemu macOS 14 lub nowszego. Dostępna jest wersja dla układów Apple (M1 lub nowszych) i wersja dla Intela.",
   "names": {
    "a": "Aplikacje",
    "s": "Ustawienia systemowe",
@@ -182,7 +182,7 @@
   "allow": "Otevřete „{s}“ → „{p}“, sjeďte dolů k Download Manager a klikněte na „{o}“. Stačí to udělat jednou.",
   "setup": "Vyberte jazyk, přečtěte si podmínky a přijměte je.",
   "chrome": "Podle kroků ve Download Manager připojte Chrome:",
-  "needs": "Vyžaduje Mac s čipem Apple (M1 nebo novějším) a macOS 14 nebo novější.",
+  "needs": "Vyžaduje macOS 14 nebo novější. K dispozici je verze pro čipy Apple (M1 nebo novější) a verze pro Intel.",
   "names": {
    "a": "Aplikace",
    "s": "Nastavení systému",
@@ -198,7 +198,7 @@
   "allow": "Nyissa meg: „{s}” → „{p}”, görgessen le a Download Managerig, és kattintson a „{o}” gombra. Ezt csak egyszer kell megtenni.",
   "setup": "Válasszon nyelvet, majd olvassa el és fogadja el a feltételeket.",
   "chrome": "Kövesse a Download Manager lépéseit a Chrome csatlakoztatásához:",
-  "needs": "Apple chipes Mac (M1 vagy újabb) és macOS 14 vagy újabb szükséges.",
+  "needs": "macOS 14 vagy újabb szükséges. Külön verzió van Apple chiphez (M1 vagy újabb) és Intelhez.",
   "names": {
    "a": "Alkalmazások",
    "s": "Rendszerbeállítások",
@@ -214,7 +214,7 @@
   "allow": "Deschideți „{s}” → „{p}”, derulați până la Download Manager și faceți clic pe „{o}”. Se face o singură dată.",
   "setup": "Alegeți limba, apoi citiți și acceptați termenii.",
   "chrome": "Urmați pașii din Download Manager pentru a conecta Chrome:",
-  "needs": "Necesită un Mac cu cip Apple (M1 sau mai nou) și macOS 14 sau mai nou.",
+  "needs": "Necesită macOS 14 sau mai nou. Există o versiune pentru cip Apple (M1 sau mai nou) și una pentru Intel.",
   "names": {
    "a": "Aplicații",
    "s": "Configurări sistem",
@@ -230,7 +230,7 @@
   "allow": "Ανοίξτε «{s}» → «{p}», κάντε κύλιση μέχρι το Download Manager και κλικ στο «{o}». Χρειάζεται μόνο μία φορά.",
   "setup": "Επιλέξτε γλώσσα, διαβάστε και αποδεχτείτε τους όρους.",
   "chrome": "Ακολουθήστε τα βήματα στο Download Manager για να συνδέσετε το Chrome:",
-  "needs": "Απαιτείται Mac με chip Apple (M1 ή νεότερο) και macOS 14 ή νεότερο.",
+  "needs": "Απαιτείται macOS 14 ή νεότερο. Υπάρχει έκδοση για chip Apple (M1 ή νεότερο) και έκδοση για Intel.",
   "names": {
    "a": "Εφαρμογές",
    "s": "Ρυθμίσεις συστήματος",
@@ -246,7 +246,7 @@
   "allow": "Откройте «{s}» → «{p}», прокрутите вниз до Download Manager и нажмите «{o}». Это нужно сделать только один раз.",
   "setup": "Выберите язык, прочитайте и примите условия.",
   "chrome": "Подключите Chrome, следуя подсказкам в Download Manager:",
-  "needs": "Нужен Mac с чипом Apple (M1 или новее) и macOS 14 или новее.",
+  "needs": "Нужна macOS 14 или новее. Есть версия для чипов Apple (M1 или новее) и версия для Intel.",
   "names": {
    "a": "Программы",
    "s": "Системные настройки",
@@ -262,7 +262,7 @@
   "allow": "Відкрийте «{s}» → «{p}», прокрутіть униз до Download Manager і натисніть «{o}». Це потрібно зробити лише один раз.",
   "setup": "Виберіть мову, прочитайте та прийміть умови.",
   "chrome": "Підключіть Chrome за підказками у Download Manager:",
-  "needs": "Потрібен Mac із чипом Apple (M1 або новішим) і macOS 14 або новіша.",
+  "needs": "Потрібна macOS 14 або новіша. Є версія для чипів Apple (M1 або новіших) і версія для Intel.",
   "names": {
    "a": "Програми",
    "s": "Системні параметри",
@@ -278,7 +278,7 @@
   "allow": "“{s}” → “{p}” bölümünü açın, aşağı kaydırıp Download Manager’ı bulun ve “{o}” düğmesine tıklayın. Bunu yalnızca bir kez yaparsınız.",
   "setup": "Dilinizi seçin, koşulları okuyup kabul edin.",
   "chrome": "Chrome’u bağlamak için Download Manager’daki adımları izleyin:",
-  "needs": "Apple çipli bir Mac (M1 veya sonrası) ve macOS 14 veya sonrası gerekir.",
+  "needs": "macOS 14 veya sonrası gerekir. Apple çipleri (M1 veya sonrası) ve Intel için ayrı sürümler vardır.",
   "names": {
    "a": "Uygulamalar",
    "s": "Sistem Ayarları",
@@ -294,7 +294,7 @@
   "allow": "افتح «{s}» ثم «{p}»، ومرّر لأسفل إلى Download Manager وانقر على «{o}». تفعل ذلك مرة واحدة فقط.",
   "setup": "اختر لغتك، ثم اقرأ الشروط ووافق عليها.",
   "chrome": "اتبع الخطوات في Download Manager لتوصيل Chrome:",
-  "needs": "يتطلب جهاز Mac بشريحة Apple (‏M1 أو أحدث) و macOS 14 أو أحدث.",
+  "needs": "يتطلب macOS 14 أو أحدث. يوجد إصدار لشرائح Apple (‏M1 أو أحدث) وإصدار لمعالجات Intel.",
   "names": {
    "a": "التطبيقات",
    "s": "إعدادات النظام",
@@ -310,7 +310,7 @@
   "allow": "«{s}» و سپس «{p}» را باز کنید، پایین بروید تا Download Manager را ببینید و روی «{o}» کلیک کنید. فقط یک بار لازم است.",
   "setup": "زبان خود را انتخاب کنید، شرایط را بخوانید و بپذیرید.",
   "chrome": "برای اتصال Chrome مراحل داخل Download Manager را دنبال کنید:",
-  "needs": "به مک با تراشهٔ Apple (‏M1 یا جدیدتر) و macOS 14 یا جدیدتر نیاز دارد.",
+  "needs": "به macOS 14 یا جدیدتر نیاز دارد. برای تراشه‌های Apple (‏M1 یا جدیدتر) و برای Intel نسخه‌های جداگانه هست.",
   "names": {
    "a": "Applications",
    "s": "System Settings",
@@ -326,7 +326,7 @@
   "allow": "יש לפתוח את \"{s}\" ואז \"{p}\", לגלול מטה אל Download Manager וללחוץ על \"{o}\". צריך לעשות זאת פעם אחת בלבד.",
   "setup": "יש לבחור שפה, לקרוא את התנאים ולאשר אותם.",
   "chrome": "כדי לחבר את Chrome, יש לבצע את השלבים שמוצגים ב-Download Manager:",
-  "needs": "נדרש Mac עם שבב Apple (‏M1 ואילך) ו-macOS 14 ואילך.",
+  "needs": "נדרש macOS 14 ואילך. יש גרסה לשבבי Apple (‏M1 ואילך) וגרסה ל־Intel.",
   "names": {
    "a": "יישומים",
    "s": "הגדרות המערכת",
@@ -342,7 +342,7 @@
   "allow": "“{s}” اور پھر “{p}” کھولیں، نیچے Download Manager تک جائیں اور “{o}” پر کلک کریں۔ یہ صرف ایک بار کرنا ہے۔",
   "setup": "اپنی زبان منتخب کریں، پھر شرائط پڑھ کر قبول کریں۔",
   "chrome": "Chrome کو جوڑنے کے لیے Download Manager میں دیے گئے مراحل پر عمل کریں:",
-  "needs": "Apple چپ والا Mac (‏M1 یا نیا) اور macOS 14 یا نیا درکار ہے۔",
+  "needs": "درکار نظام macOS 14 یا نیا ہے۔ Apple چپ (‏M1 یا نیا) اور Intel کے لیے الگ الگ ورژن ہیں۔",
   "names": {
    "a": "Applications",
    "s": "System Settings",
@@ -358,7 +358,7 @@
   "allow": "“{s}” → “{p}” खोलें, नीचे Download Manager तक जाएँ और “{o}” पर क्लिक करें। यह सिर्फ़ एक बार करना है।",
   "setup": "अपनी भाषा चुनें, फिर शर्तें पढ़कर स्वीकार करें।",
   "chrome": "Chrome को जोड़ने के लिए Download Manager में दिए गए चरणों का पालन करें:",
-  "needs": "Apple चिप वाला Mac (M1 या नया) और macOS 14 या नया ज़रूरी है।",
+  "needs": "macOS 14 या नया ज़रूरी है। Apple चिप (M1 या नया) और Intel के लिए अलग-अलग संस्करण हैं।",
   "names": {
    "a": "ऐप्लिकेशन",
    "s": "सिस्टम सेटिंग",
@@ -374,7 +374,7 @@
   "allow": "“{s}” → “{p}” খুলুন, নিচে Download Manager পর্যন্ত যান এবং “{o}” এ ক্লিক করুন। এটি শুধু একবার করতে হয়।",
   "setup": "আপনার ভাষা বেছে নিন, তারপর শর্তাবলি পড়ে সম্মতি দিন।",
   "chrome": "Chrome সংযুক্ত করতে Download Manager এর ধাপগুলো অনুসরণ করুন:",
-  "needs": "Apple চিপযুক্ত Mac (M1 বা নতুন) এবং macOS 14 বা নতুন প্রয়োজন।",
+  "needs": "macOS 14 বা নতুন প্রয়োজন। Apple চিপ (M1 বা নতুন) ও Intel-এর জন্য আলাদা সংস্করণ আছে।",
   "names": {
    "a": "Applications",
    "s": "System Settings",
@@ -390,7 +390,7 @@
   "allow": "“{s}” → “{p}” ஐத் திறந்து, கீழே Download Manager வரை சென்று “{o}” ஐக் கிளிக் செய்யவும். இதை ஒரு முறை மட்டும் செய்தால் போதும்.",
   "setup": "உங்கள் மொழியைத் தேர்ந்தெடுத்து, விதிமுறைகளைப் படித்து ஏற்கவும்.",
   "chrome": "Chrome ஐ இணைக்க Download Manager இல் உள்ள படிகளைப் பின்பற்றவும்:",
-  "needs": "Apple சிப் கொண்ட Mac (M1 அல்லது புதியது), macOS 14 அல்லது புதியது தேவை.",
+  "needs": "macOS 14 அல்லது புதியது தேவை. Apple சிப் (M1 அல்லது புதியது), Intel ஆகியவற்றுக்குத் தனித்தனிப் பதிப்புகள் உள்ளன.",
   "names": {
    "a": "Applications",
    "s": "System Settings",
@@ -406,7 +406,7 @@
   "allow": "เปิด “{s}” → “{p}” เลื่อนลงไปที่ Download Manager แล้วคลิก “{o}” ทำเพียงครั้งเดียว",
   "setup": "เลือกภาษา แล้วอ่านและยอมรับข้อกำหนด",
   "chrome": "ทำตามขั้นตอนใน Download Manager เพื่อเชื่อมต่อ Chrome:",
-  "needs": "ต้องใช้ Mac ที่มีชิป Apple (M1 ขึ้นไป) และ macOS 14 ขึ้นไป",
+  "needs": "ต้องใช้ macOS 14 ขึ้นไป มีเวอร์ชันสำหรับชิป Apple (M1 ขึ้นไป) และเวอร์ชันสำหรับ Intel แยกกัน",
   "names": {
    "a": "แอปพลิเคชัน",
    "s": "การตั้งค่าระบบ",
@@ -422,7 +422,7 @@
   "allow": "Mở “{s}” → “{p}”, cuộn xuống Download Manager rồi bấm “{o}”. Chỉ cần làm một lần.",
   "setup": "Chọn ngôn ngữ, sau đó đọc và chấp nhận điều khoản.",
   "chrome": "Làm theo các bước trong Download Manager để kết nối Chrome:",
-  "needs": "Cần máy Mac dùng chip Apple (M1 trở lên) và macOS 14 trở lên.",
+  "needs": "Cần macOS 14 trở lên. Có phiên bản riêng cho chip Apple (M1 trở lên) và cho Intel.",
   "names": {
    "a": "Ứng dụng",
    "s": "Cài đặt hệ thống",
@@ -438,7 +438,7 @@
   "allow": "Buka “{s}” → “{p}”, gulir ke bawah ke Download Manager, lalu klik “{o}”. Ini hanya perlu dilakukan sekali.",
   "setup": "Pilih bahasa, lalu baca dan setujui ketentuannya.",
   "chrome": "Ikuti langkah di Download Manager untuk menghubungkan Chrome:",
-  "needs": "Memerlukan Mac dengan chip Apple (M1 atau lebih baru) dan macOS 14 atau lebih baru.",
+  "needs": "Memerlukan macOS 14 atau lebih baru. Tersedia versi untuk chip Apple (M1 atau lebih baru) dan versi untuk Intel.",
   "names": {
    "a": "Aplikasi",
    "s": "Pengaturan Sistem",
@@ -454,7 +454,7 @@
   "allow": "Buka “{s}” → “{p}”, tatal ke bawah hingga Download Manager dan klik “{o}”. Ini hanya perlu dibuat sekali.",
   "setup": "Pilih bahasa anda, kemudian baca dan terima terma.",
   "chrome": "Ikut langkah dalam Download Manager untuk menyambungkan Chrome:",
-  "needs": "Memerlukan Mac dengan cip Apple (M1 atau lebih baharu) dan macOS 14 atau lebih baharu.",
+  "needs": "Memerlukan macOS 14 atau lebih baharu. Terdapat versi untuk cip Apple (M1 atau lebih baharu) dan versi untuk Intel.",
   "names": {
    "a": "Aplikasi",
    "s": "Seting Sistem",
@@ -470,7 +470,7 @@
   "allow": "Buksan ang “{s}” → “{p}”, mag-scroll pababa sa Download Manager at i-click ang “{o}”. Isang beses lang ito gagawin.",
   "setup": "Piliin ang iyong wika, saka basahin at tanggapin ang mga tuntunin.",
   "chrome": "Sundin ang mga hakbang sa Download Manager para ikonekta ang Chrome:",
-  "needs": "Kailangan ng Mac na may Apple chip (M1 o mas bago) at macOS 14 o mas bago.",
+  "needs": "Kailangan ng macOS 14 o mas bago. May hiwalay na bersyon para sa Apple chip (M1 o mas bago) at para sa Intel.",
   "names": {
    "a": "Applications",
    "s": "System Settings",
@@ -486,7 +486,7 @@
   "allow": "「{s}」→「{p}」を開き、下にスクロールして Download Manager の「{o}」をクリックします。この操作は一度だけです。",
   "setup": "言語を選び、規約を読んで同意します。",
   "chrome": "Download Manager の案内に従って Chrome を接続します。",
-  "needs": "Apple チップ搭載の Mac（M1 以降）と macOS 14 以降が必要です。",
+  "needs": "macOS 14 以降が必要です。Apple チップ（M1 以降）用と Intel 用のバージョンがあります。",
   "names": {
    "a": "アプリケーション",
    "s": "システム設定",
@@ -502,7 +502,7 @@
   "allow": "‘{s}’ → ‘{p}’을 열고 아래로 스크롤하여 Download Manager의 ‘{o}’를 클릭하세요. 한 번만 하면 됩니다.",
   "setup": "언어를 선택하고 약관을 읽은 후 동의하세요.",
   "chrome": "Download Manager의 안내에 따라 Chrome을 연결하세요:",
-  "needs": "Apple 칩이 탑재된 Mac(M1 이상)과 macOS 14 이상이 필요합니다.",
+  "needs": "macOS 14 이상이 필요합니다. Apple 칩(M1 이상)용과 Intel용 버전이 따로 있습니다.",
   "names": {
    "a": "응용 프로그램",
    "s": "시스템 설정",

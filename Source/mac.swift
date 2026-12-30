@@ -128,6 +128,7 @@ extension Model{
   if let f=x.file{
    if !f.hasDirectoryPath,x.torrent != true,x.stream != true,!SiteSums.places(x.url).isEmpty{Button("核对网站公布的校验值"){self.published(x)}}
    if Signature.kinds.contains(f.pathExtension.lowercased()){Button("检查开发者签名"){self.signature(x)}}
+   Button("发送到附近的设备…"){Nearby.shared.open((self.selected.contains(x.id) ? self.chosen:[x]).compactMap(\.file))}
    Button("移动到文件夹…"){self.moveFiles(self.selected.contains(x.id) ? self.chosen:[x])}
    Button("重命名…"){self.renameFile(x)}.disabled(Seeds.shared.active(x.id))
   }

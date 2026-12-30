@@ -8,7 +8,7 @@
 
 <a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-ru.webp" height="60" alt="Скачать для Mac"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -86,7 +86,7 @@
 
 ## Установка Download Manager
 
-Нужен Mac с чипом Apple (M1 или новее) и macOS 14 или новее.
+Нужна macOS 14 или новее. Есть версия для чипов Apple (M1 или новее) и версия для Intel.
 
 ### Терминал
 
@@ -128,9 +128,10 @@ curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | b
 - **Быстрый.** Делит большие файлы на части и использует до 32 соединений на файл.
 - **Загрузка:** несколько адресов для одного файла, очереди и расписание, пакетные и нумерованные ссылки, Metalink, BitTorrent и magnet-ссылки, проверка MD5 и SHA.
 - **Источники:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, загрузка сайтов и плагины.
-- **Видео и звук:** запись трансляций HLS, фрагменты, субтитры, плейлисты, M4A и MP3, сжатие HEVC, GIF и субтитры из речи прямо на Mac (macOS 26 или новее).
+- **Видео и звук:** запись трансляций HLS/DASH, фрагменты, субтитры, плейлисты, M4A и MP3, сжатие HEVC, GIF и субтитры из речи прямо на Mac (macOS 26 или новее).
 - **Порядок и автоматизация:** категории, автоматические имена, правила для сайтов, распаковка, поиск дубликатов, подписки, лимиты скорости по часам, быстрые команды и копия настроек.
 - **Управление:** телефон, командная строка, ИИ-ассистенты (MCP) и скрипты aria2. Изначально всё выключено.
+- **Кроме того:** обмен файлами с устройствами рядом (LocalSend), скачивание галерей изображений, выбор отдельных файлов из ZIP в интернете, перевод субтитров на Mac (macOS 15 или новее), разделение видео по главам, создание торрентов и загрузка только через VPN.
 - **Приватный.** Без аккаунта, рекламы и сбора статистики использования. Расширение не читает cookie.
 
 <a id="limits"></a>
@@ -139,6 +140,7 @@ curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | b
 
 - Материалы с DRM, например Netflix и Spotify, не поддерживаются. Приложение не обходит оплату, вход и проверку на человека.
 - Сайты часто меняются, поэтому работать будут не все. Пока приложение проверено на одном Mac, а переводы не вычитаны носителями языка.
+- Версию для Intel ещё не пробовали на Mac с Intel.
 
 <a id="faq"></a>
 

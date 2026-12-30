@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Gäller från: 2026-12-31
+Gäller från: 2027-01-01
 
 ## I korthet
 
@@ -35,7 +35,9 @@ Den här policyn gäller Download Manager (”appen”) och dess webbläsartill�
 - Lösenord till arkiv som du sparar. Bara ditt Mac-konto kan läsa filen, men den är inte krypterad.
 - Statistik: hur mycket som blev klart varje dag från varje webbplats, i högst 400 dagar. Du kan rensa den på dess sida.
 - Tal för undertexter. Det tolkas på din Mac och laddas aldrig upp. macOS kan hämta en talmodell från Apple.
+- Undertexter översätts av macOS på din Mac, och appen laddar inte upp något. macOS kan hämta språk från Apple.
 - Säkerhetskopior av inställningarna, som bara sparas där du väljer. De innehåller dina prenumerationer, webbplatsregler och mappar, så behandla dem som privata.
+- Filen för att flytta hämtningar till en annan Mac innehåller länkarna och de delar som redan hämtats. Ge den bara till personer du litar på.
 - Urklipp läses bara om du slår på ”Bevaka urklipp efter hämtningslänkar”.
 - Om du väljer en genväg som ska köras efter varje hämtning får den den färdiga filen.
 - När du konverterar eller klipper en fil skapar appen tillfälliga filer och raderar dem efteråt. Om appen avbryts tar macOS bort dem senare.
@@ -82,6 +84,7 @@ Webbläsartillägget fungerar inte i privata fönster om du inte tillåter det i
 
 - **Med BitTorrent kan andra se din IP-adress och vad du hämtar.** För en torrent eller magnetlänk ansluter appen till dess trackers, till personer som delar samma innehåll och till det öppna BitTorrent-nätverket (DHT), som den går med i via dht.transmissionbt.com.
 - Privata torrenter använder inte DHT. Senaste DHT-adresser finns i mappen FluxLocal. Om du väljer att fortsätta dela laddas en färdig torrent upp tills den når förhållandet du har valt, i högst 24 timmar eller tills du avslutar. Om du aldrig använder torrenter eller magnetlänkar görs ingen av dessa anslutningar.
+- Om du skapar en torrent och delar den direkt kan andra se din IP-adress tills du avslutar appen eller 24 timmar har gått.
 - Ingen kan ta tillbaka det som andra har sett eller fått på det här sättet. De som du utbyter data med kan finnas var som helst i världen och är inte bundna av någon integritetspolicy.
 
 ## 7. Tjänster du väljer att använda
@@ -91,6 +94,8 @@ Webbläsartillägget fungerar inte i privata fönster om du inte tillåter det i
 - Prenumerationer kontaktar varje adress du prenumererar på en gång i timmen medan appen är öppen.
 - Om du slår på den offentliga trackerlistan hämtas den från GitHub en gång om dagen. Privata torrenter använder den inte.
 - Om du slår på versionskontrollen frågar appen GitHub efter det senaste versionsnumret en gång om dagen.
+- När du uppdaterar appen hämtas den från GitHub. Videomotorn hämtas från PyPI när du klickar, eller en gång om dagen om du slår på det.
+- ”Kontrollera anslutning” kontaktar webbplatsen för hämtningen. Om det misslyckas öppnas även en testsida på captive.apple.com för att ta reda på om problemet finns i ditt nätverk. När du hämtar ett galleri kontaktas dess webbplats och servrarna som lagrar bilderna.
 - Tillägg kan kontakta de webbplatser de uppger. Appen visar dessa webbplatser innan du lägger till ett tillägg.
 - Var och en av de här tjänsterna ser din IP-adress och tidpunkten för förfrågan. Appen skickar inte med namn, e-postadress eller enhetsnummer. Använder du inte en funktion kontaktas inte dess tjänst.
 
@@ -99,6 +104,8 @@ Webbläsartillägget fungerar inte i privata fönster om du inte tillåter det i
 - Allt detta är avstängt från början. Kommandoraden och aria2-gränssnittet fungerar bara på den här Macen. Din Mac visar telefonsidan i ditt lokala nätverk, inte via någon annan server.
 - Förfrågningar från telefonen är signerade men inte krypterade, så andra på samma nätverk kan se filnamn och länkar. Nycklarna finns i mappen FluxLocal, och du kan återkalla alla telefoner när som helst.
 - Telefonens webbläsare sparar sin nyckel så att du slipper skanna koden igen. Ta bort den genom att rensa webbläsarens data för sidan. Använd funktionen bara på nätverk du litar på.
+- Så länge fönstret för enheter i närheten är öppet, eller om du tillåter mottagning efter att det stängts, meddelar din Mac sitt namn och sin adress i det lokala nätverket. Andra i nätverket kan se dem. Filer går direkt från enhet till enhet, inte via en server på internet.
+- Överföringar mellan två appar är krypterade om inte den andra enheten har stängt av det. Sidan för webbläsare är inte krypterad, så använd den bara i nätverk du litar på.
 - En AI-assistent som du ansluter kan se din hämtningslista. Leverantörens integritetspolicy gäller för vad den gör med listan.
 
 ## 9. Vad appen inte gör

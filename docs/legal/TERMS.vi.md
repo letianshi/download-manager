@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Ngày có hiệu lực: 2026-12-31
+Ngày có hiệu lực: 2027-01-01
 
 ## Tóm tắt
 
@@ -70,11 +70,14 @@ Khi dùng ứng dụng, bạn không được:
 
 Các quy tắc này cũng áp dụng cho mọi việc bạn làm qua phần bổ trợ, tập lệnh, trợ lý AI hoặc phiên bản ứng dụng đã bị sửa đổi.
 
+Các quy tắc này cũng áp dụng khi bạn trao đổi tệp với thiết bị ở gần. Chỉ gửi những gì bạn được phép chia sẻ và chỉ nhận tệp từ người bạn quen.
+
 ## 6. BitTorrent
 
 - **BitTorrent tải lên trong khi tải xuống.** Khi bạn tải một torrent hoặc liên kết magnet, ứng dụng gửi các phần bạn đã có cho người khác. Ở nhiều nước, tự ý tải một tác phẩm lên khi chưa được phép đã là hành vi xâm phạm. Việc tải lên dừng khi quá trình tải xuống hoàn tất hoặc tạm dừng, trừ khi bạn bật chế độ tiếp tục chia sẻ. Bạn có thể giới hạn tốc độ tải lên trong phần tùy chọn.
 - Những người khác trong cùng torrent có thể thấy địa chỉ IP của bạn. Chủ sở hữu quyền và người khác có thể đang theo dõi. Ứng dụng không ẩn địa chỉ của bạn, và thiết lập proxy của bạn không áp dụng cho BitTorrent.
 - Không ai kiểm tra torrent chứa gì. Tên có thể sai và tệp có thể gây hại. Chỉ mở tệp nếu bạn tin tưởng nguồn.
+- Nếu bạn tạo torrent, chỉ chia sẻ nội dung bạn có quyền phân phối. Ai nhận được đều có thể chuyển tiếp, và bạn không thể thu hồi.
 
 ## 7. Tiện ích trình duyệt
 
@@ -94,6 +97,7 @@ Các quy tắc này cũng áp dụng cho mọi việc bạn làm qua phần bổ
 ## 9. Kết quả xử lý
 
 - Nhận dạng giọng nói, chuyển đổi, cắt, đặt tên tự động, tìm tệp trùng lặp và bỏ đoạn tài trợ đều chạy tự động và có thể sai. **Hãy kiểm tra kết quả trước khi dùng cho việc quan trọng hoặc xóa bản gốc.**
+- Phụ đề dịch do macOS tạo ra và cũng có thể có lỗi.
 - Đoạn tài trợ do người dùng SponsorBlock đánh dấu, không phải tác giả. Nhiều người sáng tạo sống nhờ tài trợ, vì vậy hãy cân nhắc điều này.
 - Tổng kiểm tra trùng khớp cho thấy tệp đúng là tệp đã được dùng để tính tổng đó. Nó không cho thấy tệp an toàn. Ứng dụng không quét phần mềm độc hại trong tệp.
 
@@ -115,7 +119,7 @@ Mã nguồn của các thành phần mà giấy phép yêu cầu, cùng các tha
 
 **Tác giả có thể phát hành bản cập nhật nhưng không bắt buộc. Không có cam kết về hỗ trợ, hoặc rằng ứng dụng sẽ hoạt động với các hệ thống, trình duyệt hay trang web trong tương lai.**
 
-- Ứng dụng không bao giờ tự cài đặt bản cập nhật. Nếu muốn biết về phiên bản mới, hãy bật kiểm tra phiên bản hoặc xem trang dự án. Phiên bản mới có thể sửa lỗi bảo mật, nên bạn nên giữ ứng dụng được cập nhật.
+- Ứng dụng chỉ cài phiên bản mới của chính nó khi bạn bấm nút. Bộ xử lý video (yt-dlp) được cập nhật khi bạn bấm hoặc mỗi ngày một lần nếu bạn bật tùy chọn đó. Phiên bản mới có thể sửa lỗi bảo mật, nên hãy giữ ứng dụng luôn cập nhật.
 - Phiên bản mới có thể thay đổi hoặc bỏ tính năng. Bạn có thể tiếp tục dùng phiên bản trước theo điều khoản đi kèm phiên bản đó và tự chịu rủi ro.
 - Chỉ tải ứng dụng từ trang dự án trên GitHub. Tác giả không thể bảo đảm cho bản sao từ nơi khác. Mỗi phiên bản đều có tổng kiểm tra để bạn so sánh.
 - Ứng dụng không được ký hoặc xác nhận bằng chứng chỉ nhà phát triển của Apple, vì vậy macOS không thể xác nhận ai đã tạo ra nó. Bạn quyết định có mở hay không. Toàn bộ mã nguồn đều công khai và bạn có thể tự dựng ứng dụng.

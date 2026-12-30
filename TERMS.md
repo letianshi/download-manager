@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Effective⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ date: 2026-12-31
+Effective⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ date: 2027-01-01
 
 ## In short
 
@@ -70,11 +70,14 @@ When you use the app, you must not:
 
 The same ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠applies to anything you do through a plug-in, a script, an AI assistant or a changed version of the app.
 
+The same rules apply when you exchange files with nearby devices. Send only what you may share, and accept files only from people you know.
+
 ## 6. BitTorrent
 
 - **BitTorrent uploads while it downloads.** When you download a torrent or magnet link, the app sends the parts you already have to other people. In many countries, uploading a work without permission is itself an infringement. Uploading stops when the download finishes or is paused, unless you turn on seeding. You can limit the upload speed in the options.
 - Other people in the same torrent can see your IP address. Rights holders and others may be watching. The app doesn't hide your address, and your proxy setting doesn't apply to BitTorrent.
 - Nobody checks what is in a torrent. Its name may be wrong and its files may be harmful. Open files only if you trust where they came from.
+- If you create a torrent, share only content that you have the right to distribute. Anyone who receives it can pass it on, and you can't call it back.
 
 ## 7. The browser extension
 
@@ -94,6 +97,7 @@ The same ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​�
 ## 9. Results of processing
 
 - Speech recognition, conversion, clips, automatic names, duplicate search and the removal of sponsor segments work automatically and can make mistakes. **Check the result before you use it for anything important or delete the original.**
+- Translated subtitles come from macOS and can be wrong too.
 - Sponsor segments are marked by the users of SponsorBlock, not by the author. Creators often live from sponsorship, so please keep that in mind.
 - A matching checksum shows that a file is the same as the one the checksum was made for. It doesn't show that the file is safe. The app doesn't scan files for malware.
 
@@ -107,15 +111,15 @@ The same ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​�
 
 ## 11. Third-party components
 
-The app includes components such as FFmpeg, yt-dlp, aria2 and Python. Each has its own license, which you can read under Help → Third-Party Licenses. For a component, its own license comes before these terms, and nothing here limits the rights it gives you.
+The app i⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ncludes components such as FFmpeg, yt-dlp, aria2 and Python. Each has its own license, which you can read under Help → Third-Party Licenses. For a component, its own license comes before these terms, and nothing here limits the rights it gives you.
 
-The sourc⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠e code of the components whose licenses require it is offered next to the installer on GitHub, together with the changes made to them. Some audio and video formats are covered by patents in some countries. The license for the app doesn't include licenses for such patents.
+The source code of the components whose licenses require it is offered next to the installer on GitHub, together with the changes made to them. Some audio and video formats are covered by patents in some countries. The license for the app doesn't include licenses for such patents.
 
 ## 12. Updates and support
 
 **The author may publish updates but doesn't have to. There is no promise of support, or that the app will work with future systems, browsers or sites.**
 
-- The app never installs an update by itself. If you want to know about new versions, turn on the version check or look at the project page. New versions may fix security problems, so it is a good idea to keep the app up to date.
+- The app installs a new version of itself only when you click the button for it. The video engine (yt-dlp) is updated when you click or, if you turn that on, once a day. New versions may fix security problems, so it is a good idea to keep the app up to date.
 - A new version may change or remove features. You can keep using an earlier version under the terms that came with it, at your own risk.
 - Get the app only from the project page on GitHub. The author can't vouch for copies from anywhere else. Every release includes checksums that you can compare.
 - The app isn't signed or notarized with an Apple developer certificate, so macOS can't confirm who made it. You decide whether to open it. All of the source code is public, and you can build the app yourself.
@@ -132,7 +136,7 @@ The sourc⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​�
 
 **The app isn't made for situations in which a failure could cause death, injury or serious damage, such as medical care, traffic, power supply or emergency services. Don't use it there.**
 
-Nothing the author or anyone else says about the app, on GitHub or elsewhere, creates a warranty unless it is expressly called one.
+Nothing t⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠he author or anyone else says about the app, on GitHub or elsewhere, creates a warranty unless it is expressly called one.
 
 ## 15. Limits of liability
 
@@ -145,7 +149,7 @@ Nothing the author or anyone else says about the app, on GitHub or elsewhere, cr
 
 ## 16. Use by organizations
 
-This sect⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ion applies only if you use the app for an organization, not to consumers.
+This section applies only if you use the app for an organization, not to consumers.
 
 - The organization is responsible for making sure that its use is noncommercial and lawful, and for everyone it lets use the app.
 - **As far as the law allows, the organization covers the reasonable costs and damages the author has to pay because of a third party's claim that results from the organization's unlawful use of the app or its breach of these terms.** This doesn't apply to the part the author caused. The author has to tell the organization about the claim promptly and let it take part in the defense.
@@ -188,7 +192,7 @@ This sect⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​�
 
 ## 21. Copyright and other complaints
 
-The app doesn't store what people download, and the author can't remove content from other sites. Please contact the site that hosts it. If you believe the app itself infringes your rights, use the copyright complaint process of the platform where the app is published.
+The app d⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠oesn't store what people download, and the author can't remove content from other sites. Please contact the site that hosts it. If you believe the app itself infringes your rights, use the copyright complaint process of the platform where the app is published.
 
 - A useful complaint says who you are, which right is affected, which file or feature of the project it is about, why it isn't permitted, and what you are asking for. GitHub describes what its form needs.
 - If you run a site and the app causes you problems, open an issue on GitHub and say which site it is and what happens. Leave out anything confidential.

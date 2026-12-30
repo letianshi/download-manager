@@ -8,7 +8,7 @@
 
 <a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-cs.webp" height="60" alt="Stáhnout pro Mac"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -86,7 +86,7 @@ Vypadla Wi-Fi nebo se Mac uspal? Aplikace sama pokračuje. Můžete také stahov
 
 ## Instalace Download Manager
 
-Vyžaduje Mac s čipem Apple (M1 nebo novějším) a macOS 14 nebo novější.
+Vyžaduje macOS 14 nebo novější. K dispozici je verze pro čipy Apple (M1 nebo novější) a verze pro Intel.
 
 ### Terminál
 
@@ -128,9 +128,10 @@ Podle kroků ve Download Manager připojte Chrome:
 - **Rychlý.** Rozděluje velké soubory na části a používá až 32 připojení na soubor.
 - **Stahování:** více adres pro jeden soubor, fronty a plánovač, hromadné a číslované odkazy, Metalink, BitTorrent a odkazy magnet, součty MD5 a SHA.
 - **Zdroje:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, stahování webů a zásuvné moduly.
-- **Video a zvuk:** nahrávání přenosů HLS, úryvky, titulky, playlisty, M4A a MP3, komprese HEVC, GIF a titulky z řeči přímo na Macu (macOS 26 nebo novější).
+- **Video a zvuk:** nahrávání přenosů HLS/DASH, úryvky, titulky, playlisty, M4A a MP3, komprese HEVC, GIF a titulky z řeči přímo na Macu (macOS 26 nebo novější).
 - **Uspořádání a automatizace:** kategorie, automatické názvy, pravidla pro weby, rozbalování, hledání duplicit, odběry, rychlostní limity podle hodin, zkratky a záloha nastavení.
 - **Ovládání:** telefon, příkazový řádek, asistenti AI (MCP) a skripty pro aria2. Ve výchozím stavu je vše vypnuté.
+- **A dále:** výměna souborů se zařízeními v okolí (LocalSend), stahování galerií obrázků, vyjmutí jednotlivých souborů z online archivu ZIP, překlad titulků na Macu (macOS 15 nebo novější), dělení videí podle kapitol, tvorba torrentů a stahování pouze přes VPN.
 - **Soukromý.** Bez účtu, reklam a sledování používání. Rozšíření nečte cookies.
 
 <a id="limits"></a>
@@ -139,6 +140,7 @@ Podle kroků ve Download Manager připojte Chrome:
 
 - Obsah chráněný DRM, například Netflix a Spotify, není podporován. Aplikace neobchází platby, přihlášení ani ověření člověka.
 - Weby se často mění, takže nebudou fungovat všechny. Aplikace byla zatím vyzkoušena na jednom Macu a překlady nezkontrolovali rodilí mluvčí.
+- Verze pro Intel zatím nebyla vyzkoušena na Macu s procesorem Intel.
 
 <a id="faq"></a>
 

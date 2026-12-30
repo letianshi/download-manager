@@ -8,7 +8,7 @@
 
 <a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-bn.webp" height="60" alt="Mac-এর জন্য ডাউনলোড করুন"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -86,7 +86,7 @@ Wi-Fi চলে গেছে, বা Mac স্লিপে গেছে? অ্
 
 ## Download Manager ইনস্টল করুন
 
-Apple চিপযুক্ত Mac (M1 বা নতুন) এবং macOS 14 বা নতুন প্রয়োজন।
+macOS 14 বা নতুন প্রয়োজন। Apple চিপ (M1 বা নতুন) ও Intel-এর জন্য আলাদা সংস্করণ আছে।
 
 ### টার্মিনাল
 
@@ -128,9 +128,10 @@ Chrome সংযুক্ত করতে Download Manager এর ধাপগ�
 - **দ্রুত।** বড় ফাইল ভাগ করে নামায়, প্রতি ফাইলে সর্বোচ্চ 32টি সংযোগ।
 - **ডাউনলোড:** এক ফাইলের জন্য একাধিক ঠিকানা, সারি ও সময়সূচি, একসঙ্গে অনেক ও নম্বরযুক্ত লিংক, Metalink, BitTorrent ও magnet লিংক, MD5 ও SHA যাচাই।
 - **উৎস:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, সাইট গ্র্যাবার ও প্লাগ-ইন।
-- **ভিডিও ও শব্দ:** HLS লাইভ রেকর্ডিং, ক্লিপ, সাবটাইটেল, প্লেলিস্ট, M4A ও MP3, HEVC কমপ্রেশন, GIF এবং নিজের Mac-এ কথা থেকে সাবটাইটেল (macOS 26 বা নতুন)।
+- **ভিডিও ও শব্দ:** HLS/DASH লাইভ রেকর্ডিং, ক্লিপ, সাবটাইটেল, প্লেলিস্ট, M4A ও MP3, HEVC কমপ্রেশন, GIF এবং নিজের Mac-এ কথা থেকে সাবটাইটেল (macOS 26 বা নতুন)।
 - **গোছানো ও স্বয়ংক্রিয়তা:** বিভাগ, স্বয়ংক্রিয় নাম, সাইটের নিয়ম, আর্কাইভ খোলা, সদৃশ ফাইল খোঁজা, সাবস্ক্রিপশন, সময় অনুযায়ী গতির সীমা, শর্টকাট ও সেটিংসের ব্যাকআপ।
 - **নিয়ন্ত্রণ:** ফোন, কমান্ড লাইন, AI সহকারী (MCP) ও aria2 স্ক্রিপ্ট। শুরুতে সবই বন্ধ থাকে।
+- **আরও আছে:** কাছের ডিভাইসের সঙ্গে ফাইল আদান-প্রদান (LocalSend), ছবির গ্যালারি ডাউনলোড, অনলাইন ZIP থেকে আলাদা ফাইল নেওয়া, Mac-এ সাবটাইটেল অনুবাদ (macOS 15 বা নতুন), অধ্যায় অনুযায়ী ভিডিও ভাগ, টরেন্ট তৈরি এবং কেবল VPN দিয়ে ডাউনলোড।
 - **ব্যক্তিগত।** অ্যাকাউন্ট, বিজ্ঞাপন বা ব্যবহার বিশ্লেষণ নেই। এক্সটেনশন কুকি পড়ে না।
 
 <a id="limits"></a>
@@ -139,6 +140,7 @@ Chrome সংযুক্ত করতে Download Manager এর ধাপগ�
 
 - Netflix ও Spotify-এর মতো DRM সুরক্ষিত কনটেন্ট সমর্থিত নয়। অ্যাপটি অর্থপ্রদান, সাইন-ইন বা মানুষ যাচাই এড়িয়ে যায় না।
 - সাইট প্রায়ই বদলায়, তাই সব সাইট কাজ করবে না। অ্যাপটি এখন পর্যন্ত একটি Mac-এ পরীক্ষা করা হয়েছে এবং অনুবাদ মাতৃভাষীরা দেখেননি।
+- Intel সংস্করণটি এখনও কোনো Intel Mac-এ পরীক্ষা করা হয়নি।
 
 <a id="faq"></a>
 

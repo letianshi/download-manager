@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Gültig ab: 2026-12-31
+Gültig ab: 2027-01-01
 
 ## Kurz gesagt
 
@@ -35,7 +35,9 @@ Diese Erklärung gilt für Download Manager („die App“) und die zugehörige 
 - Passwörter für Archive, die Sie speichern. Nur Ihr Mac-Account kann die Datei lesen, sie ist aber nicht verschlüsselt.
 - Statistik: wie viel pro Tag von jeder Website fertig wurde, bis zu 400 Tage lang. Sie können sie auf ihrer Seite löschen.
 - Sprache für Untertitel. Sie wird auf Ihrem Mac erkannt und nie hochgeladen. macOS lädt eventuell ein Sprachmodell von Apple.
+- Untertitel werden von macOS auf Ihrem Mac übersetzt, und die App lädt nichts hoch. macOS kann Sprachen von Apple laden.
 - Sicherungen der Einstellungen, die nur dort gespeichert werden, wo Sie es wollen. Sie enthalten Ihre Abos, Website-Regeln und Ordner. Behandeln Sie sie also vertraulich.
+- Die Datei zum Umziehen von Downloads auf einen anderen Mac enthält die Links und die schon geladenen Teile. Geben Sie sie nur Personen, denen Sie vertrauen.
 - Die Zwischenablage wird nur gelesen, wenn Sie „Zwischenablage auf Download-Links überwachen“ einschalten.
 - Wenn Sie einen Kurzbefehl wählen, der nach jedem Download läuft, erhält er die fertige Datei.
 - Wenn Sie eine Datei umwandeln oder schneiden, legt die App temporäre Dateien an und löscht sie danach. Wird die App unterbrochen, entfernt macOS sie später.
@@ -82,6 +84,7 @@ In privaten Fenstern arbeitet die Erweiterung nicht, es sei denn, Sie erlauben e
 
 - **Bei BitTorrent können andere Ihre IP-Adresse sehen und was Sie herunterladen.** Für einen Torrent oder Magnet-Link verbindet sich die App mit seinen Trackern, mit Personen, die denselben Inhalt teilen, und mit dem öffentlichen BitTorrent-Netz (DHT), dem sie über dht.transmissionbt.com beitritt.
 - Private Torrents nutzen kein DHT. Zuletzt verwendete DHT-Adressen liegen im Ordner FluxLocal. Wenn Sie das Verteilen einschalten, wird ein fertiger Torrent hochgeladen, bis das gewählte Verhältnis erreicht ist, höchstens 24 Stunden oder bis Sie die App beenden. Wenn Sie nie Torrents oder Magnet-Links nutzen, entsteht keine dieser Verbindungen.
+- Wenn Sie einen Torrent erstellen und sofort teilen, können andere Ihre IP-Adresse sehen, bis Sie die App beenden oder 24 Stunden vergangen sind.
 - Niemand kann zurückholen, was andere auf diesem Weg gesehen oder erhalten haben. Die Menschen, mit denen Sie Daten austauschen, können überall auf der Welt sein, und keine Datenschutzerklärung bindet sie.
 
 ## 7. Dienste, die Sie nutzen wollen
@@ -91,6 +94,8 @@ In privaten Fenstern arbeitet die Erweiterung nicht, es sei denn, Sie erlauben e
 - Abos fragen jede abonnierte Adresse einmal pro Stunde ab, solange die App geöffnet ist.
 - Wenn Sie die öffentliche Trackerliste einschalten, wird sie einmal am Tag von GitHub geladen. Private Torrents nutzen sie nicht.
 - Wenn Sie die Versionsprüfung einschalten, fragt die App GitHub einmal am Tag nach der neuesten Versionsnummer.
+- Wenn Sie die App aktualisieren, wird sie von GitHub geladen. Die Video-Engine wird von PyPI geladen, wenn Sie klicken, oder einmal täglich, wenn Sie das einschalten.
+- „Verbindung prüfen“ kontaktiert die Website des Downloads. Schlägt das fehl, öffnet die App zusätzlich eine Testseite auf captive.apple.com, um herauszufinden, ob das Problem in Ihrem Netzwerk liegt. Beim Laden einer Galerie werden deren Website und die Server mit den Bildern kontaktiert.
 - Plug-ins können die Websites kontaktieren, die sie angeben. Die App zeigt diese Websites, bevor Sie ein Plug-in hinzufügen.
 - Jeder dieser Dienste sieht Ihre IP-Adresse und den Zeitpunkt der Anfrage. Die App sendet dabei weder Namen noch E-Mail-Adresse noch Gerätenummer mit. Nutzen Sie eine Funktion nicht, wird ihr Dienst nicht kontaktiert.
 
@@ -99,6 +104,8 @@ In privaten Fenstern arbeitet die Erweiterung nicht, es sei denn, Sie erlauben e
 - All das ist anfangs ausgeschaltet. Die Befehlszeile und die aria2-Schnittstelle funktionieren nur auf diesem Mac. Ihr Mac stellt die Telefonseite in Ihrem lokalen Netz bereit, ohne einen anderen Server.
 - Anfragen vom Telefon sind signiert, aber nicht verschlüsselt. Andere im selben Netz können daher Dateinamen und Links sehen. Die Schlüssel liegen im Ordner FluxLocal, und Sie können jederzeit alle Telefone sperren.
 - Der Browser des Telefons speichert seinen Schlüssel, damit Sie den Code nicht erneut scannen müssen. Um ihn zu entfernen, löschen Sie im Browser die Daten dieser Seite. Nutzen Sie diese Funktion nur in Netzwerken, denen Sie vertrauen.
+- Solange das Fenster für Geräte in der Nähe geöffnet ist oder wenn Sie den Empfang nach dem Schließen erlauben, teilt Ihr Mac dem lokalen Netzwerk seinen Namen und seine Adresse mit. Andere in diesem Netzwerk können beides sehen. Dateien gehen direkt von Gerät zu Gerät, nicht über einen Server im Internet.
+- Übertragungen zwischen zwei Apps sind verschlüsselt, sofern das andere Gerät dies nicht ausgeschaltet hat. Die Seite für Browser ist nicht verschlüsselt. Verwenden Sie sie nur in Netzwerken, denen Sie vertrauen.
 - Ein KI-Assistent, den Sie verbinden, kann Ihre Download-Liste sehen. Für das, was er damit macht, gilt die Datenschutzerklärung seines Anbieters.
 
 ## 9. Was die App nicht tut

@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Fecha de entrada en vigor: 2026-12-31
+Fecha de entrada en vigor: 2027-01-01
 
 ## En pocas palabras
 
@@ -70,11 +70,14 @@ Al usar la aplicación, no debes:
 
 Lo mismo se aplica a todo lo que hagas mediante un complemento, un script, un asistente de IA o una versión modificada de la aplicación.
 
+Las mismas reglas valen cuando intercambias archivos con dispositivos cercanos. Envía solo lo que puedas compartir y acepta archivos únicamente de personas que conozcas.
+
 ## 6. BitTorrent
 
 - **BitTorrent sube datos mientras descarga.** Cuando descargas un torrent o un enlace magnet, la app envía a otras personas las partes que ya tienes. En muchos países, subir una obra sin permiso ya es una infracción por sí misma. La subida se detiene cuando la descarga termina o se pausa, salvo que elijas seguir compartiendo. Puedes limitar la velocidad de subida en las opciones.
 - Las demás personas del mismo torrent pueden ver tu dirección IP. Los titulares de derechos y otras personas pueden estar observando. La aplicación no oculta tu dirección y tu configuración de proxy no se aplica a BitTorrent.
 - Nadie comprueba lo que hay en un torrent. Su nombre puede ser falso y sus archivos pueden ser dañinos. Abre archivos solo si confías en su procedencia.
+- Si creas un torrent, comparte solo contenido que tengas derecho a distribuir. Quien lo reciba puede pasarlo a otros y ya no podrás retirarlo.
 
 ## 7. La extensión del navegador
 
@@ -94,6 +97,7 @@ Lo mismo se aplica a todo lo que hagas mediante un complemento, un script, un as
 ## 9. Resultados del procesamiento
 
 - El reconocimiento de voz, la conversión, los recortes, los nombres automáticos, la búsqueda de duplicados y la eliminación de segmentos patrocinados funcionan de forma automática y pueden equivocarse. **Comprueba el resultado antes de usarlo para algo importante o de borrar el original.**
+- Los subtítulos traducidos proceden de macOS y también pueden contener errores.
 - Los segmentos patrocinados los marcan los usuarios de SponsorBlock, no el autor. Muchos creadores viven de los patrocinios, así que tenlo en cuenta.
 - Que una suma de comprobación coincida demuestra que el archivo es el mismo para el que se calculó. No demuestra que sea seguro. La aplicación no busca software malicioso en los archivos.
 
@@ -115,7 +119,7 @@ El código fuente de los componentes cuyas licencias lo exigen se ofrece junto a
 
 **El autor puede publicar actualizaciones, pero no está obligado a hacerlo. No se promete asistencia ni que la app funcione con sistemas, navegadores o sitios futuros.**
 
-- La aplicación nunca instala una actualización por su cuenta. Si quieres saber si hay versiones nuevas, activa la comprobación de versiones o consulta la página del proyecto. Las versiones nuevas pueden corregir problemas de seguridad, así que conviene mantener la aplicación al día.
+- La app solo instala una versión nueva de sí misma cuando pulsas el botón. El motor de vídeo (yt-dlp) se actualiza cuando pulsas o, si lo activas, una vez al día. Las versiones nuevas pueden corregir problemas de seguridad, así que conviene mantener la app al día.
 - Una versión nueva puede cambiar o quitar funciones. Puedes seguir usando una versión anterior según los términos que la acompañaban, por tu cuenta y riesgo.
 - Obtén la aplicación solo de la página del proyecto en GitHub. El autor no puede responder por copias de otros lugares. Cada versión incluye sumas de comprobación que puedes comparar.
 - La aplicación no está firmada ni certificada con un certificado de desarrollador de Apple, por lo que macOS no puede confirmar quién la hizo. Tú decides si la abres. Todo el código fuente es público y puedes compilar la aplicación por tu cuenta.

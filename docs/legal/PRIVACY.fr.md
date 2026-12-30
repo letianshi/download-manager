@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Date d’entrée en vigueur : 2026-12-31
+Date d’entrée en vigueur : 2027-01-01
 
 ## En bref
 
@@ -35,7 +35,9 @@ Cette politique s’applique à Download Manager (« l’app ») et à son exten
 - Les mots de passe d’archives que vous enregistrez. Seul votre compte Mac peut lire ce fichier, mais il n’est pas chiffré.
 - Statistiques : ce qui a été terminé chaque jour depuis chaque site, pendant 400 jours au plus. Vous pouvez les effacer sur leur page.
 - La parole utilisée pour les sous-titres. Elle est reconnue sur votre Mac et jamais envoyée. macOS peut télécharger un modèle vocal auprès d’Apple.
+- Les sous-titres sont traduits par macOS sur votre Mac, et l’app n’envoie rien. macOS peut télécharger des langues auprès d’Apple.
 - Les sauvegardes des réglages, enregistrées uniquement où vous le choisissez. Elles contiennent vos abonnements, règles de sites et dossiers : traitez-les comme privées.
+- Le fichier servant à déplacer des téléchargements vers un autre Mac contient les liens et les parties déjà téléchargées. Ne le donnez qu’à des personnes de confiance.
 - Le presse-papiers n’est lu que si vous activez « Surveiller les liens de téléchargement dans le presse-papiers ».
 - Si vous choisissez un raccourci à exécuter après chaque téléchargement, le fichier terminé lui est transmis.
 - Lorsque vous convertissez ou découpez un fichier, l'app crée des fichiers temporaires puis les supprime. Si elle est interrompue, macOS les supprime plus tard.
@@ -82,6 +84,7 @@ L'extension ne fonctionne pas dans les fenêtres privées, sauf si vous l'autori
 
 - **Avec BitTorrent, d’autres personnes peuvent voir votre adresse IP et ce que vous téléchargez.** Pour un torrent ou un lien magnet, l’app se connecte à ses trackers, aux personnes qui partagent le même contenu et au réseau BitTorrent public (DHT), qu’elle rejoint par dht.transmissionbt.com.
 - Les torrents privés n’utilisent pas DHT. Les adresses DHT récentes sont conservées dans le dossier FluxLocal. Si vous activez le partage après téléchargement, un torrent terminé est envoyé jusqu’à atteindre le ratio choisi, pendant 24 heures au plus ou jusqu’à ce que vous quittiez l’app. Si vous n’utilisez jamais de torrents ni de liens magnet, aucune de ces connexions n’a lieu.
+- Si vous créez un torrent et le partagez aussitôt, d’autres peuvent voir votre adresse IP jusqu’à ce que vous quittiez l’app ou que 24 heures se soient écoulées.
 - Personne ne peut reprendre ce que d'autres ont vu ou reçu de cette façon. Les personnes avec qui vous échangez des données peuvent se trouver partout dans le monde, et aucune politique de confidentialité ne les engage.
 
 ## 7. Services que vous choisissez d’utiliser
@@ -91,6 +94,8 @@ L'extension ne fonctionne pas dans les fenêtres privées, sauf si vous l'autori
 - Les abonnements consultent chaque adresse à laquelle vous êtes abonné une fois par heure tant que l’app est ouverte.
 - Si vous activez la liste publique de trackers, elle est téléchargée depuis GitHub une fois par jour. Les torrents privés ne l’utilisent pas.
 - Si vous activez la vérification de version, l’app demande à GitHub le numéro de la dernière version une fois par jour.
+- Quand vous mettez l’app à jour, elle est téléchargée depuis GitHub. Le moteur vidéo est téléchargé depuis PyPI quand vous cliquez, ou une fois par jour si vous l’activez.
+- « Vérifier la connexion » contacte le site du téléchargement. En cas d’échec, l’app ouvre aussi une page de test sur captive.apple.com pour savoir si le problème vient de votre réseau. Télécharger une galerie contacte son site et les serveurs qui hébergent les images.
 - Les modules peuvent contacter les sites qu’ils déclarent. L’app affiche ces sites avant que vous n’ajoutiez un module.
 - Chacun de ces services voit votre adresse IP et l'heure de la requête. L'app n'y joint ni nom, ni adresse e-mail, ni numéro d'appareil. Si vous n'utilisez pas une fonction, son service n'est pas contacté.
 
@@ -99,6 +104,8 @@ L'extension ne fonctionne pas dans les fenêtres privées, sauf si vous l'autori
 - Tout cela est désactivé par défaut. La ligne de commande et l’interface aria2 ne fonctionnent que sur ce Mac. Votre Mac fournit la page pour téléphone à votre réseau local, sans passer par un autre serveur.
 - Les requêtes du téléphone sont signées mais pas chiffrées : d’autres personnes sur le même réseau peuvent voir les noms de fichiers et les liens. Les clés sont dans le dossier FluxLocal, et vous pouvez révoquer tous les téléphones à tout moment.
 - Le navigateur du téléphone enregistre sa clé pour vous éviter de scanner de nouveau le code. Pour la retirer, effacez les données de cette page dans le navigateur. N'utilisez cette fonction que sur des réseaux de confiance.
+- Tant que la fenêtre des appareils à proximité est ouverte, ou si vous autorisez la réception après sa fermeture, votre Mac communique son nom et son adresse au réseau local. Les autres personnes de ce réseau peuvent les voir. Les fichiers passent directement d’un appareil à l’autre, sans serveur sur internet.
+- Les transferts entre deux apps sont chiffrés, sauf si l’autre appareil a désactivé le chiffrement. La page pour navigateurs n’est pas chiffrée, utilisez-la donc uniquement sur des réseaux de confiance.
 - Un assistant IA que vous connectez peut voir votre liste de téléchargements. La politique de confidentialité de son fournisseur s’applique à ce qu’il en fait.
 
 ## 9. Ce que l'app ne fait pas

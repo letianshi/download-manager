@@ -14,7 +14,7 @@ extension Worker{
   guard openpty(&master,&slave,nil,nil,&wide)==0 else{throw Failure("BT 下载失败，请稍后再试")}
   _=fcntl(master,F_SETFD,FD_CLOEXEC)
   let end=FileHandle(fileDescriptor:slave,closeOnDealloc:true);defer{Darwin.close(master)}
-  let p=Process();p.executableURL=ariaTool;p.arguments=args;p.currentDirectoryURL=dir
+  let p=Process();p.executableURL=ariaTool;p.arguments=Gate.aria+args;p.currentDirectoryURL=dir
   p.environment=["HOME":dir.path,"PATH":"/usr/bin:/bin","LC_ALL":"en_US.UTF-8"].merging(Aria.block(prefs.btBlock)){a,_ in a}
   p.standardInput=FileHandle.nullDevice;p.standardOutput=end;p.standardError=FileHandle.nullDevice
   lock.lock()
@@ -83,7 +83,7 @@ enum Trackers{
  private static var asked=Date.distantPast
  // 每天最多更新一次
  static func refresh(){
-  guard model.prefs.btTrackers==true,Date().timeIntervalSince(asked)>3600 else{return}
+  guard model.prefs.btTrackers==true,Gate.shared.reason==nil,Date().timeIntervalSince(asked)>3600 else{return}
   let made=(try? fm.attributesOfItem(atPath:file.path)[.modificationDate] as? Date) ?? .distantPast
   guard Date().timeIntervalSince(made)>86400 else{return}
   asked=Date()
@@ -112,7 +112,7 @@ final class Seeds:ObservableObject{
  func start(_ id:UUID){
   lock.lock();let args=ready.removeValue(forKey:id);lock.unlock()
   guard let args else{return}
-  let d=base.appendingPathComponent(id.uuidString),p=Process();p.executableURL=ariaTool;p.arguments=args;p.currentDirectoryURL=d
+  let d=base.appendingPathComponent(id.uuidString),p=Process();p.executableURL=ariaTool;p.arguments=Gate.aria+args;p.currentDirectoryURL=d
   p.environment=["HOME":d.path,"PATH":"/usr/bin:/bin","LC_ALL":"en_US.UTF-8"].merging(Aria.block(Preferences.current.btBlock)){a,_ in a}
   p.standardInput=FileHandle.nullDevice;p.standardOutput=FileHandle.nullDevice;p.standardError=FileHandle.nullDevice
   p.terminationHandler={_ in DispatchQueue.main.async{

@@ -26,6 +26,14 @@ aria2 1.37.0
   https://github.com/letianshi/download-manager/releases
   许可全文 / License text: aria2-GPLv2
 
+gallery-dl 1.32.23
+  独立程序，位于应用包内的 Contents/Resources/gallery。仅 GPL 2.0，未修改源代码，编译成 Python 字节码。
+  A separate program inside the app at Contents/Resources/gallery. GPL version 2 only. The source code is unmodified and compiled to Python bytecode.
+  源代码 / Source code: 与安装包一起放在 GitHub 的 Releases 页 / Provided next to the installer on the GitHub Releases page.
+  https://github.com/letianshi/download-manager/releases
+  许可全文 / License text: gallery-dl-GPLv2
+  它使用 / It uses: Requests 2.34.2 (requests-Apache2), urllib3 2.8.1 (urllib3-MIT), idna 3.22 (idna-BSD), charset-normalizer 3.5.3 (charset-normalizer-MIT), certifi 2026.11.20 (certifi-MPL2, https://github.com/certifi/python-certifi)
+
 yt-dlp 2026.12.12
   Unlicense. 许可全文 / License text: yt-dlp
 

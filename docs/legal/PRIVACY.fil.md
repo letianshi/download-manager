@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Petsa ng bisa: 2026-12-31
+Petsa ng bisa: 2027-01-01
 
 ## Sa madaling salita
 
@@ -35,7 +35,9 @@ Saklaw ng patakarang ito ang Download Manager (“ang app”) at ang extension n
 - Mga password ng archive na sine-save mo. Ang Mac account mo lang ang makakabasa sa file, pero hindi ito naka-encrypt.
 - Estadistika: kung gaano karami ang natapos bawat araw mula sa bawat site, hanggang 400 araw. Puwede mo itong i-clear sa pahina nito.
 - Pananalita para sa subtitle. Kinikilala ito sa Mac mo at hindi kailanman ina-upload. Maaaring mag-download ang macOS ng speech model mula sa Apple.
+- Isinasalin ng macOS ang mga subtitle sa Mac mo, at walang ina-upload ang app. Maaaring mag-download ang macOS ng mga wika mula sa Apple.
 - Mga backup ng setting, na sine-save lang kung saan mo pinili. Nakalista rito ang mga subscription, patakaran sa site, at folder mo, kaya ituring itong pribado.
+- Nasa file para sa paglipat ng mga download sa ibang Mac ang mga link at ang mga bahaging na-download na. Ibigay lang ito sa mga pinagkakatiwalaan mo.
 - Binabasa lang ang clipboard kung i-on mo ang “Bantayan ang clipboard para sa mga link ng download”.
 - Kung pumili ka ng shortcut na tatakbo pagkatapos ng bawat download, ipapasa rito ang natapos na file.
 - Kapag nagko-convert o nagpuputol ka ng file, gumagawa ang app ng mga pansamantalang file at saka binubura ang mga ito. Kung maputol ito, aalisin ng macOS ang mga ito kalaunan.
@@ -82,6 +84,7 @@ Hindi tumatakbo ang extension sa mga pribadong window maliban kung papayagan mo 
 
 - **Sa BitTorrent, makikita ng ibang tao ang IP address mo at ang dina-download mo.** Para sa torrent o magnet link, kumokonekta ang app sa mga tracker nito, sa mga taong nagbabahagi ng parehong content, at sa pampublikong BitTorrent network (DHT), na sinasalihan nito sa pamamagitan ng dht.transmissionbt.com.
 - Hindi gumagamit ng DHT ang mga pribadong torrent. Itinatago sa folder na FluxLocal ang mga kamakailang DHT address. Kung i-on mo ang patuloy na pagbabahagi, ina-upload ang natapos na torrent hanggang maabot ang ratio na pinili mo, hanggang 24 na oras o hanggang isara mo ang app. Kung hindi ka kailanman gumagamit ng torrent o magnet link, wala sa mga koneksyong ito ang nangyayari.
+- Kung gagawa ka ng torrent at ibabahagi mo agad, makikita ng iba ang IP address mo hanggang isara mo ang app o lumipas ang 24 na oras.
 - Walang makababawi sa nakita o natanggap ng iba sa ganitong paraan. Puwedeng nasaan man sa mundo ang mga kapalitan mo ng data at walang patakaran sa privacy na sumasaklaw sa kanila.
 
 ## 7. Mga serbisyong pinili mong gamitin
@@ -91,6 +94,8 @@ Hindi tumatakbo ang extension sa mga pribadong window maliban kung papayagan mo 
 - Kinokontak ng mga subscription ang bawat address na sinubscribe mo nang isang beses kada oras habang bukas ang app.
 - Kung i-on mo ang pampublikong listahan ng tracker, dina-download ito mula sa GitHub nang isang beses kada araw. Hindi ito ginagamit ng mga pribadong torrent.
 - Kung i-on mo ang pagsuri ng bersyon, tinatanong ng app sa GitHub ang numero ng pinakabagong bersyon nang isang beses kada araw.
+- Kapag ina-update mo ang app, dina-download ito mula sa GitHub. Dina-download ang video engine mula sa PyPI kapag nag-click ka, o isang beses sa isang araw kung io-on mo iyon.
+- Kumokonekta ang “Suriin ang koneksyon” sa site ng download. Kung hindi ito gumana, nagbubukas din ito ng test page sa captive.apple.com para malaman kung nasa network mo ang problema. Ang pag-download ng gallery ay kumokonekta sa site nito at sa mga server na may hawak ng mga larawan.
 - Puwedeng kumontak ang mga plug-in sa mga site na idineklara nila. Ipinapakita ng app ang mga site na ito bago ka magdagdag ng plug-in.
 - Nakikita ng bawat isa sa mga serbisyong ito ang IP address mo at ang oras ng request. Hindi nagpapadala ang app ng pangalan, email address, o numero ng device kasama nito. Kung hindi mo ginagamit ang isang feature, hindi kinokontak ang serbisyo nito.
 
@@ -99,6 +104,8 @@ Hindi tumatakbo ang extension sa mga pribadong window maliban kung papayagan mo 
 - Naka-off ang lahat ng ito sa simula. Sa Mac na ito lang gumagana ang command line at ang aria2 interface. Ang Mac mo mismo ang nagbibigay ng pahina para sa telepono sa lokal mong network, hindi sa pamamagitan ng ibang server.
 - May lagda pero hindi naka-encrypt ang mga request ng telepono, kaya maaaring makita ng iba sa parehong network ang mga pangalan ng file at link. Nasa folder na FluxLocal ang mga key, at puwede mong bawiin ang access ng lahat ng telepono anumang oras.
 - Sine-save ng browser ng telepono ang sarili nitong key para hindi mo na kailangang i-scan ulit ang code. Para alisin ito, burahin ang data ng pahinang iyon sa browser. Gamitin lang ang feature na ito sa mga network na pinagkakatiwalaan mo.
+- Habang bukas ang window ng mga kalapit na device, o kung papayagan mong tumanggap kahit isara ito, ipinapaalam ng Mac mo ang pangalan at address nito sa lokal na network. Makikita ito ng iba sa network na iyon. Diretsong pumupunta ang mga file mula sa isang device papunta sa isa pa, hindi dumadaan sa server sa internet.
+- Naka-encrypt ang paglipat sa pagitan ng dalawang app maliban kung in-off ito ng kabilang device. Hindi naka-encrypt ang pahina para sa mga browser, kaya gamitin lang ito sa mga pinagkakatiwalaang network.
 - Makikita ng AI assistant na ikinokonekta mo ang listahan ng download mo. Umiiral ang patakaran sa privacy ng nagbibigay nito sa kung ano ang gagawin nito rito.
 
 ## 9. Ang hindi ginagawa ng app

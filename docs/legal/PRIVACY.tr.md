@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Yürürlük tarihi: 2026-12-31
+Yürürlük tarihi: 2027-01-01
 
 ## Kısaca
 
@@ -35,7 +35,9 @@ Bu politika Download Manager (“uygulama”) ve tarayıcı uzantısını kapsar
 - Kaydettiğiniz arşiv parolaları. Bu dosyayı yalnızca Mac hesabınız okuyabilir ama dosya şifrelenmemiştir.
 - İstatistikler: her gün her siteden ne kadar indirmenin tamamlandığı, en fazla 400 gün boyunca. Bunları kendi sayfasından temizleyebilirsiniz.
 - Altyazı için konuşma. Mac’inizde tanınır ve hiçbir zaman yüklenmez. macOS, Apple sunucularından bir konuşma modeli indirebilir.
+- Altyazıları macOS, Mac’inizde çevirir ve uygulama hiçbir şey yüklemez. macOS, dilleri Apple üzerinden indirebilir.
 - Ayar yedekleri; yalnızca sizin seçtiğiniz yere kaydedilir. Aboneliklerinizi, site kurallarınızı ve klasörlerinizi içerdikleri için gizli tutun.
+- İndirmeleri başka bir Mac’e taşıma dosyası bağlantıları ve şimdiye kadar inen bölümleri içerir. Onu yalnızca güvendiğiniz kişilere verin.
 - Pano yalnızca “Panodaki indirme bağlantılarını izle” seçeneğini açarsanız okunur.
 - Her indirmeden sonra çalışacak bir kestirme seçerseniz tamamlanan dosya ona aktarılır.
 - Bir dosyayı dönüştürdüğünüzde veya kestiğinizde uygulama geçici dosyalar oluşturur ve sonra siler. Yarıda kesilirse macOS onları daha sonra kaldırır.
@@ -82,6 +84,7 @@ Uzantı, tarayıcı ayarlarında izin vermedikçe gizli pencerelerde çalışmaz
 
 - **BitTorrent kullanırken başkaları IP adresinizi ve ne indirdiğinizi görebilir.** Bir torrent veya magnet bağlantısı için uygulama; izleyicilerine, aynı içeriği paylaşan kişilere ve dht.transmissionbt.com üzerinden katıldığı herkese açık BitTorrent ağına (DHT) bağlanır.
 - Özel torrentler DHT kullanmaz. Son DHT adresleri FluxLocal klasöründe tutulur. Paylaşmayı sürdürmeyi seçerseniz tamamlanan torrent, seçtiğiniz orana ulaşana kadar, en fazla 24 saat boyunca veya siz çıkana kadar yüklenir. Torrent veya magnet bağlantısı hiç kullanmazsanız bu bağlantıların hiçbiri kurulmaz.
+- Torrent oluşturup hemen paylaşırsanız, uygulamadan çıkana veya 24 saat geçene kadar başkaları IP adresinizi görebilir.
 - Başkalarının bu yolla gördüğü veya aldığı şeyi kimse geri alamaz. Veri alışverişi yaptığınız kişiler dünyanın herhangi bir yerinde olabilir ve hiçbir gizlilik politikası onları bağlamaz.
 
 ## 7. Kullanmayı seçtiğiniz hizmetler
@@ -91,6 +94,8 @@ Uzantı, tarayıcı ayarlarında izin vermedikçe gizli pencerelerde çalışmaz
 - Abonelikler, uygulama açıkken abone olduğunuz her adrese saatte bir bağlanır.
 - Herkese açık izleyici listesini açarsanız liste günde bir kez GitHub üzerinden indirilir. Özel torrentler bunu kullanmaz.
 - Sürüm denetimini açarsanız uygulama günde bir kez GitHub üzerinden en son sürüm numarasını sorar.
+- Uygulamayı güncellediğinizde GitHub üzerinden indirilir. Video motoru, tıkladığınızda veya bunu açarsanız günde bir kez PyPI üzerinden indirilir.
+- “Bağlantıyı denetle”, indirmenin sitesine bağlanır. Bu başarısız olursa sorunun ağınızda olup olmadığını anlamak için captive.apple.com adresinde bir deneme sayfası da açar. Galeri indirirken galerinin sitesine ve resimleri barındıran sunuculara bağlanılır.
 - Eklentiler, bildirdikleri sitelere bağlanabilir. Uygulama bu siteleri siz eklentiyi eklemeden önce gösterir.
 - Bu hizmetlerin her biri IP adresinizi ve isteğin zamanını görür. Uygulama yanında ad, e-posta adresi veya aygıt numarası göndermez. Bir özelliği kullanmazsanız onun hizmetiyle bağlantı kurulmaz.
 
@@ -99,6 +104,8 @@ Uzantı, tarayıcı ayarlarında izin vermedikçe gizli pencerelerde çalışmaz
 - Bunların tümü başlangıçta kapalıdır. Komut satırı ve aria2 arabirimi yalnızca bu Mac’te çalışır. Telefon sayfasını yerel ağınıza başka bir sunucu değil, Mac’iniz sunar.
 - Telefon istekleri imzalıdır ama şifrelenmemiştir, bu yüzden aynı ağdaki başkaları dosya adlarını ve bağlantıları görebilir. Anahtarlar FluxLocal klasöründedir ve tüm telefonların erişimini istediğiniz zaman iptal edebilirsiniz.
 - Telefonun tarayıcısı, kodu yeniden taramamanız için kendi anahtarını saklar. Kaldırmak için tarayıcıda o sayfanın verilerini silin. Bu özelliği yalnızca güvendiğiniz ağlarda kullanın.
+- Yakındaki aygıtlar penceresi açıkken veya kapattıktan sonra da almaya izin verirseniz Mac’iniz adını ve adresini yerel ağa bildirir. Bu ağdaki başkaları bunları görebilir. Dosyalar internetteki bir sunucudan geçmeden doğrudan aygıttan aygıta gider.
+- İki uygulama arasındaki aktarımlar, diğer aygıt bunu kapatmadıysa şifrelidir. Tarayıcılar için olan sayfa şifreli değildir, bu yüzden onu yalnızca güvendiğiniz ağlarda kullanın.
 - Bağladığınız bir yapay zekâ asistanı indirme listenizi görebilir. Bununla ne yaptığı konusunda sağlayıcısının gizlilik politikası geçerlidir.
 
 ## 9. Uygulamanın yapmadıkları

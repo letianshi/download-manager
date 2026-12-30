@@ -144,3 +144,56 @@ enum Aria{
   return n.count==2 ? (n[0],n[1],c):nil
  }
 }
+struct Unreadable:LocalizedError{var errorDescription:String?{"无法读取这个文件"}}
+// 制作种子
+enum Maker{
+ static func bencode(_ v:Any)->Data{
+  switch v{
+  case let d as Data:return Data("\(d.count):".utf8)+d
+  case let s as String:return bencode(Data(s.utf8))
+  case let n as Int64:return Data("i\(n)e".utf8)
+  case let l as [Any]:return l.reduce(Data("l".utf8)){$0+bencode($1)}+Data("e".utf8)
+  case let t as [String:Any]:return t.sorted{Data($0.key.utf8).lexicographicallyPrecedes(Data($1.key.utf8))}.reduce(Data("d".utf8)){$0+bencode($1.key)+bencode($1.value)}+Data("e".utf8)
+  default:return Data()
+  }
+ }
+ // 每块 1⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠6 KB 到 16 MB，尽量不超过两千块
+ static func step(_ total:Int64)->Int{var n=16384;while n<16<<20,total/Int64(n)>2000{n*=2};return n}
+ static func make(_ f:URL,_ trackers:[String],_ secret:Bool,_ step:(Double)->Bool)throws->Data{
+  let bad=Unreadable(),fm=FileManager.default;var folder:ObjCBool=false
+  guard fm.fileExists(atPath:f.path,isDirectory:&folder) else{throw bad}
+  var list=[(url:URL,path:[String],size:Int64)]()
+  func length(_ u:URL)->Int64?{((try? fm.attributesOfItem(atPath:u.path))?[.size] as? NSNumber)?.int64Value}
+  if folder.boolValue{
+   let base=f.standardizedFileURL.pathComponents.count
+   guard let all=fm.enumerator(at:f.standardizedFileURL,includingPropertiesForKeys:[.isRegularFileKey,.isSymbolicLinkKey],options:[.skipsHiddenFiles]) else{throw bad}
+   for case let u as URL in all{
+    let v=try u.resourceValues(forKeys:[.isRegularFileKey,.isSymbolicLinkKey]);guard v.isRegularFile==true,v.isSymbolicLink != true,let n=length(u) else{continue}
+    list.append((u,Array(u.standardizedFileURL.pathComponents.dropFirst(base)),n))
+   }
+   list.sort{$0.path.joined(separator:"/")<$1.path.joined(separator:"/")}
+  }else{guard let n=length(f) else{throw bad};list=[(f,[],n)]}
+  let total=list.reduce(0){$0+$1.size};guard total>0 else{throw bad}
+  let one=Self.step(total);var pieces=Data(),now=Insecure.SHA1(),inside=0,done:Int64=0
+  for x in list{
+   let h=try FileHandle(forReadingFrom:x.url);defer{try? h.close()};var left=x.size
+   while left>0{
+    let go=try autoreleasepool{()->Bool in
+     guard let d=try h.read(upToCount:Int(min(left,Int64(one-inside)))),!d.isEmpty else{throw bad}
+     now.update(data:d);inside+=d.count;left-=Int64(d.count);done+=Int64(d.count)
+     if inside==one{pieces.append(contentsOf:now.finalize());now=Insecure.SHA1();inside=0}
+     return step(Double(done)/Double(total))
+    }
+    if !go{throw CancellationError()}
+   }
+   // 制作时文⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠件变长了，得到的种子会对不上
+   if length(x.url) != x.size{throw bad}
+  }
+  if inside>0{pieces.append(contentsOf:now.finalize())}
+  var info:[String:Any]=["name":f.lastPathComponent,"piece length":Int64(one),"pieces":pieces]
+  if folder.boolValue{info["files"]=list.map{["length":$0.size,"path":$0.path as [Any]] as [String:Any]}}else{info["length"]=total}
+  if secret{info["private"]=Int64(1)}
+  var top:[String:Any]=["info":info];if let a=trackers.first{top["announce"]=a};if trackers.count>1{top["announce-list"]=trackers.map{[$0] as [Any]} as [Any]}
+  return bencode(top)
+ }
+}

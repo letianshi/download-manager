@@ -8,7 +8,7 @@
 
 <a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-el.webp" height="60" alt="Λήψη για Mac"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -86,7 +86,7 @@
 
 ## Εγκατάσταση του Download Manager
 
-Απαιτείται Mac με chip Apple (M1 ή νεότερο) και macOS 14 ή νεότερο.
+Απαιτείται macOS 14 ή νεότερο. Υπάρχει έκδοση για chip Apple (M1 ή νεότερο) και έκδοση για Intel.
 
 ### Τερματικό
 
@@ -128,9 +128,10 @@ curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | b
 - **Γρήγορο.** Χωρίζει τα μεγάλα αρχεία σε τμήματα, με έως 32 συνδέσεις ανά αρχείο.
 - **Λήψη:** πολλές διευθύνσεις για ένα αρχείο, ουρές και πρόγραμμα, ομαδικοί και αριθμημένοι σύνδεσμοι, Metalink, BitTorrent και σύνδεσμοι magnet, έλεγχος MD5 και SHA.
 - **Πηγές:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, λήψη ιστότοπων και πρόσθετα.
-- **Βίντεο και ήχος:** εγγραφή ζωντανών HLS, αποσπάσματα, υπότιτλοι, λίστες αναπαραγωγής, M4A και MP3, συμπίεση HEVC, GIF και υπότιτλοι από ομιλία στο Mac σας (macOS 26 ή νεότερο).
+- **Βίντεο και ήχος:** εγγραφή ζωντανών HLS/DASH, αποσπάσματα, υπότιτλοι, λίστες αναπαραγωγής, M4A και MP3, συμπίεση HEVC, GIF και υπότιτλοι από ομιλία στο Mac σας (macOS 26 ή νεότερο).
 - **Οργάνωση και αυτοματισμός:** κατηγορίες, αυτόματα ονόματα, κανόνες ιστότοπων, αποσυμπίεση, εύρεση διπλότυπων, συνδρομές, όρια ταχύτητας ανά ώρα, συντομεύσεις και αντίγραφο ρυθμίσεων.
 - **Έλεγχος:** τηλέφωνο, γραμμή εντολών, βοηθοί AI (MCP) και script για aria2. Αρχικά είναι όλα απενεργοποιημένα.
+- **Επιπλέον:** ανταλλαγή αρχείων με κοντινές συσκευές (LocalSend), λήψη συλλογών εικόνων, εξαγωγή μεμονωμένων αρχείων από ZIP στο διαδίκτυο, μετάφραση υποτίτλων στον Mac (macOS 15 ή νεότερο), διαχωρισμός βίντεο ανά κεφάλαιο, δημιουργία torrent και λήψη μόνο μέσω VPN.
 - **Ιδιωτικό.** Χωρίς λογαριασμό, διαφημίσεις ή ανάλυση χρήσης. Η επέκταση δεν διαβάζει cookies.
 
 <a id="limits"></a>
@@ -139,6 +140,7 @@ curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | b
 
 - Δεν υποστηρίζεται περιεχόμενο με DRM, όπως Netflix και Spotify. Η εφαρμογή δεν παρακάμπτει πληρωμές, συνδέσεις λογαριασμού ή επαλήθευση ανθρώπου.
 - Οι ιστότοποι αλλάζουν συχνά και δεν θα λειτουργούν όλοι. Η εφαρμογή έχει δοκιμαστεί ως τώρα σε ένα Mac και οι μεταφράσεις δεν έχουν ελεγχθεί από φυσικούς ομιλητές.
+- Η έκδοση για Intel δεν έχει δοκιμαστεί ακόμη σε Mac με Intel.
 
 <a id="faq"></a>
 

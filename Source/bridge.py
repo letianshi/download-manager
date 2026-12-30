@@ -377,6 +377,12 @@ def media_levels(url):
   u=urllib.parse.urlsplit(url);h=u.hostname or ''
   if u.scheme!='https' or u.username or u.password or u.port or len(url)>2000 or not re.fullmatch(r'(?:[a-z0-9-]+\.)+[a-z][a-z0-9-]*[a-z0-9]',h) or h.endswith(('.local','.localhost','.internal','.lan','.home.arpa')):return send('unsupported')
  modules=app/'Contents/Resources/modules'
+ try:
+  # 单独更新过的视频引擎
+  extra=(root/'Engine/current').read_text()
+  own=next(modules.glob('yt_dlp-*.dist-info')).name[7:-10]
+  if re.fullmatch(r'20\d\d(\.\d{1,6}){2,3}',extra) and [int(x) for x in extra.split('.')]>[int(x) for x in own.split('.')] and (root/'Engine'/extra/'yt_dlp').is_dir():modules=root/'Engine'/extra
+ except (OSError,StopIteration,ValueError):pass
  env=dict(PYTHONPATH=str(modules),PYTHONDONTWRITEBYTECODE='1',PATH='/usr/bin:/bin',HOME='/var/empty',PYTHONNOUSERSITE='1')
  try:
   p=subprocess.run([sys.executable,'-P','-m','yt_dlp','--ignore-config','--no-plugin-dirs','--no-cache-dir','--no-playlist','--socket-timeout','6','--retries','1','--extractor-retries','1',*([] if known else ['--use-extractors','default,-generic','--flat-playlist','--playlist-end','1']),'-J','--',url],capture_output=True,env=env,timeout=18)

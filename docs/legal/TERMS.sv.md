@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Gäller från: 2026-12-31
+Gäller från: 2027-01-01
 
 ## I korthet
 
@@ -70,11 +70,14 @@ När du använder appen får du inte:
 
 Detsamma gäller allt du gör genom ett tillägg, ett skript, en AI-assistent eller en ändrad version av appen.
 
+Samma regler gäller när du utbyter filer med enheter i närheten. Skicka bara det du får dela och ta bara emot filer från personer du känner.
+
 ## 6. BitTorrent
 
 - **BitTorrent laddar upp medan det hämtar.** När du hämtar en torrent eller magnetlänk skickar appen de delar du redan har till andra. I många länder är det ett intrång i sig att ladda upp ett verk utan tillåtelse. Uppladdningen upphör när hämtningen är klar eller pausad, om du inte väljer att fortsätta dela. Du kan begränsa uppladdningshastigheten i inställningarna.
 - Andra i samma torrent kan se din IP-adress. Rättighetshavare och andra kan titta på. Appen döljer inte din adress, och din proxyinställning gäller inte för BitTorrent.
 - Ingen kontrollerar vad som finns i en torrent. Namnet kan vara fel och filerna kan vara skadliga. Öppna bara filer om du litar på var de kommer ifrån.
+- Om du skapar en torrent ska du bara dela innehåll som du har rätt att sprida. Den som får den kan skicka den vidare, och du kan inte ta tillbaka den.
 
 ## 7. Webbläsartillägget
 
@@ -94,6 +97,7 @@ Detsamma gäller allt du gör genom ett tillägg, ett skript, en AI-assistent el
 ## 9. Resultat av bearbetning
 
 - Taligenkänning, konvertering, klipp, automatiska namn, sökning efter dubbletter och borttagning av sponsrade avsnitt sker automatiskt och kan bli fel. **Kontrollera resultatet innan du använder det till något viktigt eller raderar originalet.**
+- Översatta undertexter kommer från macOS och kan också innehålla fel.
 - Sponsrade avsnitt markeras av användarna av SponsorBlock, inte av upphovspersonen. Många kreatörer lever på sponsring, så ha det i åtanke.
 - En kontrollsumma som stämmer visar att filen är samma som den som summan beräknades för. Den visar inte att filen är säker. Appen söker inte efter skadlig kod i filer.
 
@@ -115,7 +119,7 @@ Källkoden till de komponenter vars licenser kräver det erbjuds bredvid install
 
 **Upphovspersonen kan ge ut uppdateringar men måste inte göra det. Det finns inget löfte om support, eller om att appen fungerar med framtida system, webbläsare eller webbplatser.**
 
-- Appen installerar aldrig en uppdatering på egen hand. Vill du veta om nya versioner kan du slå på versionskontrollen eller titta på projektsidan. Nya versioner kan rätta säkerhetsproblem, så det är klokt att hålla appen uppdaterad.
+- Appen installerar bara en ny version av sig själv när du klickar på knappen. Videomotorn (yt-dlp) uppdateras när du klickar eller, om du slår på det, en gång om dagen. Nya versioner kan rätta säkerhetsproblem, så håll gärna appen uppdaterad.
 - En ny version kan ändra eller ta bort funktioner. Du kan fortsätta använda en tidigare version enligt villkoren som följde med den, på egen risk.
 - Hämta appen bara från projektsidan på GitHub. Upphovspersonen kan inte svara för kopior från andra ställen. Till varje version finns kontrollsummor som du kan jämföra.
 - Appen är inte signerad eller notariserad med ett utvecklarcertifikat från Apple, så macOS kan inte bekräfta vem som har gjort den. Du avgör om du vill öppna den. All källkod är offentlig och du kan bygga appen själv.

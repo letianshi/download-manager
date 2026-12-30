@@ -16,19 +16,23 @@ with tempfile.TemporaryDirectory(prefix='flux-install-') as t:
     L=t/'link';L.symlink_to(t)
     s=http.server.ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=str(w)));threading.Thread(target=s.serve_forever,daemon=True).start()
     base=f'http://127.0.0.1:{s.server_port}'
-    def release(v,**k):
+    def release(v,cpu="",**k):
         for f in w.iterdir():f.unlink()
-        d=t/('src'+v+k.get('id',''));app(d,v,**k);f=w/f'DownloadManager-{v}.dmg'
+        d=t/('src'+v+k.get('id',''));app(d,v,**k);f=w/f'DownloadManager-{v}{cpu}.dmg';other=f'DownloadManager-{v}{"" if cpu else "-Intel"}.dmg'
         subprocess.run(['hdiutil','create','-quiet','-volname','DMTest','-srcfolder',str(d),'-fs','HFS+',str(f)],check=True)
-        (w/'SHA256SUMS.txt').write_text(f'{hashlib.sha256(f.read_bytes()).hexdigest()}  {f.name}\n{"0"*64}  ffmpeg-9.0.tar.xz\n');return f
-    def run(script=SH,base=base,lang='zh',loc='en_US.UTF-8'):  # 和“终端”一样用 UTF-8；这时系统自带的 bash 会把 $变量 后面的中文当成变量名
-        r=subprocess.run(['/bin/bash'],input=script,text=True,capture_output=True,timeout=60,env=dict(PATH='/usr/bin:/bin:/usr/sbin:/sbin',HOME=str(t),TMPDIR=str(L)+'/',DM_BASE=base,DM_DIR=str(dest),DM_NO_OPEN='1',DM_LANG=lang,LANG=loc))
+        (w/'SHA256SUMS.txt').write_text(f'{"1"*64}  {other}\n{hashlib.sha256(f.read_bytes()).hexdigest()}  {f.name}\n{"0"*64}  ffmpeg-9.0.tar.xz\n');return f
+    def run(script=SH,base=base,lang='zh',loc='en_US.UTF-8',cpu='1'):  # 和“终端”一样用 UTF-8；这时系统自带的 bash 会把 $变量 后面的中文当成变量名
+        r=subprocess.run(['/bin/bash'],input=script,text=True,capture_output=True,timeout=60,env=dict(PATH='/usr/bin:/bin:/usr/sbin:/sbin',HOME=str(t),TMPDIR=str(L)+'/',DM_BASE=base,DM_DIR=str(dest),DM_NO_OPEN='1',DM_LANG=lang,LANG=loc,FLUX_CPU=cpu))
         # 每次运行后都不留临时文件，也不留挂载的镜像
         left=[p.name for p in dest.glob('.dm*')]+[p.name for p in t.glob('dm.*')];assert not left,(left,r.stderr)
         assert str(t) not in subprocess.run(['hdiutil','info'],capture_output=True,text=True).stdout
         return r.returncode,r.stdout+r.stderr
     ver=lambda:plistlib.loads((dest/'Download Manager.app/Contents/Info.plist').read_bytes())['CFBundleShortVersionString']
-    release('1.0');c,o=run();assert c==0 and '已安装 Download Manager 1.0' in o and ver()=='1.0',o
+    # 校验文件里两种芯片都有，只装适合这台 Mac 的
+    release('0.9',cpu='-Intel');c,o=run();assert c==1 and '下载失败' in o and not (dest/'Download Manager.app').exists(),o
+    c,o=run(cpu='0');assert c==0 and ver()=='0.9',o
+    release('1.0');c,o=run(cpu='0');assert c==1 and ver()=='0.9',o
+    c,o=run();assert c==0 and '已安装 Download Manager 1.0' in o and ver()=='1.0',o
     for lang,loc in(('en','en_US.UTF-8'),('zh','zh_CN.UTF-8'),('zh','C')):c,o=run(lang=lang,loc=loc);assert c==0 and 'unbound' not in o and ('Installed Download Manager 1.0: ' if lang=='en' else '已安装 Download Manager 1.0：')+str(dest) in o,o
     assert 'quarantine' not in subprocess.run(['xattr','-r',str(dest/'Download Manager.app')],capture_output=True,text=True).stdout
     f=release('1.1');b=bytearray(f.read_bytes());b[len(b)//2]^=1;f.write_bytes(b)

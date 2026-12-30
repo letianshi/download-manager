@@ -677,3 +677,122 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 Firefox 关闭后会移除这样装的扩展，重新打开 Firefox 后需要再装一次。	Firefox removes an extension installed this way when it quits. Repeat these steps after you reopen Firefox.
 以前连接过，现在没有收到扩展的消息。如果 Firefox 重新打开过，请再装一次扩展。	Connected before, but the extension isn’t responding now. If Firefox was reopened, install the extension again.
 装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。	With the extension, downloads you click in Chrome go to Download Manager, and web videos get a download button.
+这个文件没有章节	This file has no chapters
+选取 ZIP 里的文件不支持 SOCKS 代理	Picking files from a ZIP doesn’t work through a SOCKS proxy
+网站上的 ZIP 已经换了，请重新选择文件	The ZIP on the site has changed. Pick the files again.
+图集功能不支持这个网站	Galleries from this site aren’t supported
+这个图集要登录才能看，所以不能下载	This gallery needs a sign-in, so it can’t be downloaded
+这个网址里没有找到图片	No pictures found at this address
+无法写入文件，请检查磁盘空间	Couldn’t write the file. Check your disk space.
+下载图集…	Download gallery…
+粘贴图集、相册或作者页面的网址。只能下载不用登录就能看到的图片。	Paste the address of a gallery, album or artist page. Only pictures you can see without signing in can be downloaded.
+无法读取这个文件	Couldn’t read this file
+种子已保存	Torrent saved
+选择文件或文件夹…	Choose file or folder…
+追踪服务器（每行一个，可不填）	Trackers (one per line, optional)
+私有种子，只通过上面的追踪服务器找人	Private torrent: find peers only through these trackers
+做好后马上做种，直到退出 Download Manager 或满 24 小时	Start seeding right away, until Download Manager quits or 24 hours pass
+只分享你有权分享的内容。做种时，其他人能看到你的 IP 地址。	Share only what you have the right to share. Others can see your IP address while you seed.
+拷贝磁力链接	Copy magnet link
+制作种子	Create torrent
+制作种子…	Create torrent…
+这不是 Download Manager 的任务文件，或者文件不完整	This isn’t a Download Manager task file, or it’s damaged
+没有可以搬走的任务。从浏览器接过来的下载不能搬。	No downloads to move. Downloads taken over from the browser can’t be moved.
+请先暂停要搬走的任务	Pause the downloads you want to move first
+把任务搬到另一台 Mac…	Move downloads to another Mac…
+会把没下完的任务和已下载的部分存成一个文件。文件里有下载网址，请只交给你信任的人。	Saves unfinished downloads and what they have so far as one file. It contains the download addresses, so give it only to people you trust.
+打开搬来的任务…	Open moved downloads…
+翻译字幕	Translate subtitles
+翻译字幕…	Translate subtitles…
+按章节拆成多个文件	Split into files by chapter
+正在使用手机热点或低数据模式，换网络后自动继续	On a phone hotspot or in Low Data Mode. Resumes when the network changes.
+没有连接 VPN，连上后自动继续	No VPN connection. Resumes when the VPN is on.
+打开“只在连接 VPN 时下载”后，不能录制直播或只下载片段	Live recording and partial downloads don’t work while “Download only through a VPN” is on
+仍然下载	Download anyway
+用手机热点或低数据模式时暂停下载	Pause downloads on a phone hotspot or in Low Data Mode
+只在连接 VPN 时下载，断开就停止	Download only through a VPN, and stop if it disconnects
+只管 Download Manager 自己的下载。浏览器的流量，以及把网址换成 IP 地址的查询，仍按系统设置走。	Covers only downloads made by Download Manager. Browser traffic and DNS lookups still follow your system settings.
+已经下载过这个文件	You already downloaded this file
+最近 3 分钟	Last 3 minutes
+检查连接	Check connection
+检查连接…	Check connection…
+网络	Network
+这台 Mac 没有连上网络。请检查 Wi-Fi 或网线。	This Mac isn’t connected to a network. Check Wi-Fi or the cable.
+这个网络要先登录或同意条款。请在浏览器里打开任意网页完成登录。	This network needs you to sign in or accept its terms first. Open any page in your browser to do that.
+其他网站也连不上，是网络、VPN 或防火墙的问题。	Other sites can’t be reached either. The problem is your network, VPN or firewall.
+查找网站地址（DNS）	Look up the site (DNS)
+找不到这个网站。网址可能写错，或者网站已关闭；也可以换一个 DNS 再试。	This site can’t be found. The address may be wrong or the site closed. You can also try another DNS server.
+连接网站	Connect to the site
+连不上代理服务器。请检查代理地址，或关闭代理。	Can’t reach the proxy server. Check its address or turn the proxy off.
+只有这个网站连不上，它可能暂时关闭，或在你的网络里被屏蔽。请稍后再试，或换一个网络。	Only this site can’t be reached. It may be down or blocked on your network. Try later or on another network.
+安全连接	Secure connection
+网站的安全证书无效。请先核对 Mac 的日期和时间；公司或学校的网络、杀毒软件也会造成这种情况。	The site’s security certificate isn’t valid. Check your Mac’s date and time first. Work or school networks and antivirus apps can also cause this.
+网站的回答	Reply from the site
+网站正忙、出了故障，或限制了访问次数。请稍后再试。	The site is busy, has a fault, or is limiting requests. Try again later.
+连接正常，可以继续下载。	The connection works. You can resume the download.
+网站要求登录，或不允许访问这个文件。	The site needs a sign-in or doesn’t allow access to this file.
+网址已失效。请回到原网页重新取得下载地址。	This link no longer works. Get a new one from the original page.
+有问题	Problem
+正常	OK
+这个网站不支持只取一部分，只能下载整个 ZIP	This site can’t send part of a file, so only the whole ZIP can be downloaded
+支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV 和 SFTP 文件夹、网上的 ZIP 文件。	Works with public links from GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive and pixeldrain, with WebDAV and SFTP folders, and with ZIP files on the web.
+发送到附近的设备…	Send to nearby device…
+有的图片没有下载成功	Some pictures weren’t downloaded
+只下载其中几个文件…	Download only some of the files…
+附近的设备	Nearby devices
+和附近的设备互传…	Share with nearby devices…
+更新…	Updates…
+翻译字幕需要 macOS 15 或更高版本	Translating subtitles needs macOS 15 or later
+视频旁边没有字幕。请先下载或自动生成字幕。	There are no subtitles next to the video. Download or generate them first.
+另存为音频	Save as audio
+字幕已经是这种语言	The subtitles are already in this language
+字幕已保存到视频旁边	Subtitles saved next to the video
+没有翻译。这种语言可能还没有下载，或者不支持。	Not translated. The language may not be downloaded or supported.
+字幕	Subtitles
+翻译成	Translate into
+保留原文，做成双语字幕	Keep the original text (bilingual subtitles)
+在这台 Mac 上翻译，字幕不会上传。第一次使用一种语言时，macOS 会询问是否从 Apple 下载。	Translation happens on this Mac and nothing is uploaded. The first time you use a language, macOS asks to download it from Apple.
+翻译	Translate
+正在接收…	Receiving…
+正在发送…	Sending…
+传输已取消	Transfer cancelled
+找不到附近的设备，可以改用浏览器收发	Can’t look for nearby devices. Use a browser instead.
+“{}”想给你发送文件	“{}” wants to send you files
+只接收你认识的人发来的文件。	Accept files only from people you know.
+接收	Accept
+拒绝	Decline
+已接收，放在下载文件夹	Received. The files are in your downloads folder.
+只收到一部分文件	Only some of the files arrived
+对方设置了 PIN	The other device needs a PIN
+请输入对方屏幕上的 PIN	Enter the PIN shown on the other device
+对方没有接收	The other device declined
+对方正忙，请稍后再试	The other device is busy. Try again later.
+等待对方确认…	Waiting for the other device…
+可以下载的文件	Files you can download
+发送到这台 Mac	Send to this Mac
+选择文件…	Choose files…
+发送	Send
+正在寻找附近的设备…	Looking for nearby devices…
+对方需要在同一个网络，并打开 LocalSend 或 Download Manager 的这个窗口。LocalSend 免费，手机和电脑都有。	The other device must be on the same network with LocalSend open, or this window in Download Manager. LocalSend is free for phones and computers.
+二维码	QR code
+用手机相机扫码，在浏览器里收发文件。	Scan with your phone’s camera to send and receive files in its browser.
+内容不加密，请只在信任的网络里使用。关掉窗口后网址失效。	Not encrypted, so use it only on networks you trust. The address stops working when you close this window.
+对方没有安装应用，用浏览器收发	The other device has no app: use its browser
+关掉窗口后也能接收	Keep receiving after this window closes
+已是最新版本	You have the latest version
+已更新到新版本	Updated to the new version
+更新并重新打开	Update and reopen
+新版本没有适合这台 Mac 的安装包	The new version has no download for this Mac
+更新没有完成，现在的版本没有改动	The update didn’t finish. Your current version is unchanged.
+更新视频引擎	Update video engine
+网站改版后视频下不了时，先更新它。新版从 PyPI 下载，核对并试运行后才启用。	Update this first if videos stop working after a site changes. New versions come from PyPI and are checked and tested before use.
+每天自动更新视频引擎	Update the video engine automatically every day
+只要声音（FLAC）	Audio only (FLAC)
+只要声音（Opus）	Audio only (Opus)
+视频编码	Video codec
+自动	Automatic
+H.264（兼容性最好）	H.264 (most compatible)
+AV1（文件最小）	AV1 (smallest files)
+没有这种编码时，会选用网站提供的其他编码	If the site doesn’t offer this codec, another one is used
+用来和同一网络里的设备互传文件，以及从这些设备下载。	Lets you send files to and receive files from devices on your network, and download from them.
+更新	Updates

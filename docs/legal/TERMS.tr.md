@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Yürürlük tarihi: 2026-12-31
+Yürürlük tarihi: 2027-01-01
 
 ## Kısaca
 
@@ -70,11 +70,14 @@ Uygulamayı kullanırken şunları yapmamalısınız:
 
 Aynı kurallar bir eklenti, betik, yapay zekâ yardımcısı veya uygulamanın değiştirilmiş bir sürümü aracılığıyla yaptığınız her şey için de geçerlidir.
 
+Yakındaki aygıtlarla dosya alışverişinde de aynı kurallar geçerlidir. Yalnızca paylaşabileceğiniz şeyleri gönderin ve yalnızca tanıdığınız kişilerden dosya kabul edin.
+
 ## 6. BitTorrent
 
 - **BitTorrent indirirken aynı zamanda yükler.** Bir torrent veya magnet bağlantısı indirdiğinizde uygulama, sizde bulunan parçaları başkalarına gönderir. Birçok ülkede bir eseri izinsiz yüklemek başlı başına bir ihlaldir. İndirme bittiğinde veya duraklatıldığında yükleme durur; paylaşmayı sürdürmeyi seçerseniz devam eder. Yükleme hızını seçeneklerden sınırlayabilirsiniz.
 - Aynı torrentteki diğer kişiler IP adresinizi görebilir. Hak sahipleri ve başkaları izliyor olabilir. Uygulama adresinizi gizlemez ve proxy ayarınız BitTorrent için geçerli değildir.
 - Bir torrentin içinde ne olduğunu kimse denetlemez. Adı yanlış, dosyaları zararlı olabilir. Dosyaları yalnızca kaynağına güveniyorsanız açın.
+- Torrent oluşturursanız yalnızca dağıtma hakkınız olan içeriği paylaşın. Alan kişi onu başkalarına verebilir ve siz geri alamazsınız.
 
 ## 7. Tarayıcı uzantısı
 
@@ -94,6 +97,7 @@ Aynı kurallar bir eklenti, betik, yapay zekâ yardımcısı veya uygulamanın d
 ## 9. İşleme sonuçları
 
 - Konuşma tanıma, dönüştürme, kesit alma, otomatik adlandırma, yinelenen dosyaları bulma ve sponsorlu bölümleri çıkarma otomatik çalışır ve hata yapabilir. **Sonucu önemli bir iş için kullanmadan veya özgün dosyayı silmeden önce kontrol edin.**
+- Çevrilen altyazılar macOS tarafından üretilir ve onlarda da hata olabilir.
 - Sponsorlu bölümleri yazar değil, SponsorBlock kullanıcıları işaretler. Birçok içerik üreticisi sponsorlukla geçinir, bunu da göz önünde bulundurun.
 - Sağlama toplamının eşleşmesi, dosyanın toplamın hesaplandığı dosyayla aynı olduğunu gösterir. Güvenli olduğunu göstermez. Uygulama dosyalarda zararlı yazılım aramaz.
 
@@ -115,7 +119,7 @@ Lisansı gerektiren bileşenlerin kaynak kodu, yapılan değişikliklerle birlik
 
 **Yazar güncelleme yayımlayabilir ama yayımlamak zorunda değildir. Destek verileceğine veya uygulamanın gelecekteki sistemler, tarayıcılar ya da sitelerle çalışacağına dair söz verilmez.**
 
-- Uygulama hiçbir zaman kendiliğinden güncelleme yüklemez. Yeni sürümlerden haberdar olmak isterseniz sürüm denetimini açın veya proje sayfasına bakın. Yeni sürümler güvenlik sorunlarını giderebilir, bu nedenle uygulamayı güncel tutmak iyi olur.
+- Uygulama kendi yeni sürümünü yalnızca siz düğmeye tıklayınca kurar. Video motoru (yt-dlp) tıkladığınızda veya bunu açarsanız günde bir kez güncellenir. Yeni sürümler güvenlik sorunlarını giderebilir, bu yüzden uygulamayı güncel tutmak iyi olur.
 - Yeni bir sürüm özellikleri değiştirebilir veya kaldırabilir. Önceki bir sürümü, onunla birlikte gelen koşullara göre ve kendi sorumluluğunuzda kullanmaya devam edebilirsiniz.
 - Uygulamayı yalnızca GitHub üzerindeki proje sayfasından alın. Yazar başka yerlerdeki kopyalara kefil olamaz. Her sürümle birlikte karşılaştırabileceğiniz sağlama toplamları verilir.
 - Uygulama bir Apple geliştirici sertifikasıyla imzalanmamış ve onaylanmamıştır, bu yüzden macOS kimin yaptığını doğrulayamaz. Açıp açmamaya siz karar verirsiniz. Kaynak kodun tamamı herkese açıktır ve uygulamayı kendiniz de derleyebilirsiniz.

@@ -7,6 +7,28 @@ import yt_dlp
 from yt_dlp.networking import Response
 revision='6c7473fb00aff6741f8c'
 
+# 只在连接 ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠VPN 时下载：把连接绑在 VPN 的接口上，断开后就连不出去；本机地址不受影响
+def bound(name):
+    import ipaddress,socket
+    for how in('connect','connect_ex'):
+        def make(plain):
+            def connect(s,address):
+                if s.family in(socket.AF_INET,socket.AF_INET6):
+                    try:local=ipaddress.ip_address(address[0].split('%')[0]).is_loopback
+                    except ValueError:local=address[0]=='localhost'
+                    if not local:
+                        six=s.family==socket.AF_INET6
+                        s.setsockopt(socket.IPPROTO_IPV6 if six else socket.IPPROTO_IP,125 if six else 25,socket.if_nametoindex(name))
+                return plain(s,address)
+            return connect
+        setattr(socket.socket,how,make(getattr(socket.socket,how)))
+import os
+if os.environ.get('FLUX_IF'):
+    bound(os.environ['FLUX_IF'])
+    # FFmpe⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠g 自己联网时不能绑定接口，所以不让它下载
+    import yt_dlp.downloader.external as external
+    def refuse(*a,**k):raise yt_dlp.utils.DownloadError('FLUXVPN')
+    external.FFmpegFD.real_download=external.FFmpegFD._call_downloader=refuse
 LIMIT=256*1024*1024
 def unwrap(data):
     if data[:8]!=b'\x89PNG\r\n\x1a\n':

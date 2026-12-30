@@ -5,7 +5,7 @@ import Network
 import CryptoKit
 
 let waitNote="网络中断，恢复后自动继续"
-extension Item{var waiting:Bool{state=="等待中" || state==waitNote}}
+extension Item{var waiting:Bool{state=="等待中" || state==waitNote || state==meterNote || state==tunnelNote}}
 // 网络断开⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠、换 Wi-Fi 或睡眠后，把因此中断的任务接着下
 final class Link{
  static let shared=Link()
@@ -13,7 +13,7 @@ final class Link{
  private let monitor=NWPathMonitor()
  private var plans=[UUID:Retry]()
  func start(){
-  monitor.pathUpdateHandler={p in DispatchQueue.main.async{let on=p.status == .satisfied;if on,!self.online{self.back(2)};self.online=on}}
+  monitor.pathUpdateHandler={p in Gate.shared.seen(p);DispatchQueue.main.async{let on=p.status == .satisfied;if on,!self.online{self.back(2)};self.online=on}}
   monitor.start(queue:DispatchQueue(label:"flux.link"))
   NSWorkspace.shared.notificationCenter.addObserver(forName:NSWorkspace.didWakeNotification,object:nil,queue:.main){_ in self.back(4)}
  }
@@ -106,7 +106,7 @@ final class Feeds:ObservableObject{
    let new=r.problem==nil ? self.list[i].take(r.list,first:nil):[];self.save();self.send(new)
   }}
  }
- func tick(){guard Link.shared.online else{return};for f in list where f.on && Date().timeIntervalSince(f.checked ?? .distantPast)>3600{check(f)}}
+ func tick(){guard Link.shared.online,Gate.shared.reason==nil else{return};for f in list where f.on && Date().timeIntervalSince(f.checked ?? .distantPast)>3600{check(f)}}
  func change(_ id:UUID,_ f:(inout Feed)->Void){if let i=list.firstIndex(where:{$0.id==id}){f(&list[i]);save()}}
  func replace(_ l:[Feed]){list=l;save()}
  func remove(_ id:UUID){list.removeAll{$0.id==id};save()}

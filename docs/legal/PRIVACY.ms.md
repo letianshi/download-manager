@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Tarikh berkuat kuasa: 2026-12-31
+Tarikh berkuat kuasa: 2027-01-01
 
 ## Secara ringkas
 
@@ -35,7 +35,9 @@ Dasar ini meliputi Download Manager (“aplikasi”) dan sambungan pelayarnya.
 - Kata laluan arkib yang anda simpan. Hanya akaun Mac anda boleh membaca fail itu, tetapi fail itu tidak disulitkan.
 - Statistik: berapa banyak yang selesai setiap hari dari setiap laman, sehingga 400 hari. Anda boleh mengosongkannya di halamannya.
 - Pertuturan untuk sari kata. Pertuturan dikenali di Mac anda dan tidak sekali-kali dimuat naik. macOS mungkin memuat turun model pertuturan daripada Apple.
+- Sari kata diterjemah oleh macOS pada Mac anda, dan aplikasi tidak memuat naik apa-apa. macOS mungkin memuat turun bahasa daripada Apple.
 - Sandaran tetapan, yang disimpan hanya di tempat pilihan anda. Sandaran ini mengandungi langganan, peraturan laman dan folder anda, jadi anggaplah ia peribadi.
+- Fail untuk memindahkan muat turun ke Mac lain mengandungi pautan dan bahagian yang sudah dimuat turun. Berikan hanya kepada orang yang anda percayai.
 - Papan klip hanya dibaca jika anda menghidupkan “Pantau papan klip untuk pautan muat turun”.
 - Jika anda memilih pintasan untuk berjalan selepas setiap muat turun, fail yang siap dihantar kepadanya.
 - Apabila anda menukar atau memotong fail, aplikasi membuat fail sementara dan kemudian memadamkannya. Jika terganggu, macOS akan membuangnya kemudian.
@@ -82,6 +84,7 @@ Sambungan pelayar tidak berjalan dalam tetingkap peribadi melainkan anda membena
 
 - **Dengan BitTorrent, orang lain boleh melihat alamat IP anda dan apa yang sedang anda muat turun.** Bagi torrent atau pautan magnet, aplikasi bersambung ke tracker-nya, kepada orang yang berkongsi kandungan yang sama dan ke rangkaian BitTorrent awam (DHT), yang disertainya melalui dht.transmissionbt.com.
 - Torrent peribadi tidak menggunakan DHT. Alamat DHT terkini disimpan dalam folder FluxLocal. Jika anda menghidupkan perkongsian berterusan, torrent yang siap dimuat naik sehingga mencapai nisbah pilihan anda, paling lama 24 jam atau sehingga anda keluar. Jika anda tidak pernah menggunakan torrent atau pautan magnet, tiada sambungan ini dibuat.
+- Jika anda mencipta torrent dan terus berkongsi, orang lain boleh melihat alamat IP anda sehingga anda keluar dari aplikasi atau 24 jam berlalu.
 - Tiada sesiapa boleh menarik balik apa yang telah dilihat atau diterima orang lain dengan cara ini. Orang yang bertukar data dengan anda mungkin berada di mana-mana di dunia dan tidak terikat dengan apa-apa dasar privasi.
 
 ## 7. Perkhidmatan yang anda pilih untuk digunakan
@@ -91,6 +94,8 @@ Sambungan pelayar tidak berjalan dalam tetingkap peribadi melainkan anda membena
 - Langganan menghubungi setiap alamat yang anda langgan sekali sejam semasa aplikasi terbuka.
 - Jika anda menghidupkan senarai tracker awam, senarai itu dimuat turun dari GitHub sekali sehari. Torrent peribadi tidak menggunakannya.
 - Jika anda menghidupkan semakan versi, aplikasi bertanya GitHub nombor versi terkini sekali sehari.
+- Apabila anda mengemas kini aplikasi, ia dimuat turun dari GitHub. Enjin video dimuat turun dari PyPI apabila anda mengklik, atau sekali sehari jika anda menghidupkannya.
+- “Semak sambungan” menghubungi laman muat turun. Jika gagal, aplikasi juga membuka halaman ujian di captive.apple.com untuk mengetahui sama ada masalahnya pada rangkaian anda. Memuat turun galeri menghubungi lamannya dan pelayan yang menyimpan gambar.
 - Pemalam boleh menghubungi laman yang diisytiharkannya. Aplikasi memaparkan laman ini sebelum anda menambah pemalam.
 - Setiap perkhidmatan ini melihat alamat IP anda dan masa permintaan. Aplikasi tidak menghantar nama, alamat e-mel atau nombor peranti bersamanya. Jika anda tidak menggunakan sesuatu ciri, perkhidmatannya tidak dihubungi.
 
@@ -99,6 +104,8 @@ Sambungan pelayar tidak berjalan dalam tetingkap peribadi melainkan anda membena
 - Semua ini dimatikan pada mulanya. Baris arahan dan antara muka aria2 hanya berfungsi di Mac ini. Mac anda sendiri menyediakan halaman telefon kepada rangkaian setempat anda, bukan melalui pelayan lain.
 - Permintaan telefon ditandatangani tetapi tidak disulitkan, jadi orang lain dalam rangkaian yang sama mungkin melihat nama fail dan pautan. Kuncinya ada dalam folder FluxLocal, dan anda boleh membatalkan akses semua telefon pada bila-bila masa.
 - Pelayar telefon menyimpan kuncinya sendiri supaya anda tidak perlu mengimbas kod lagi. Untuk membuangnya, kosongkan data halaman itu dalam pelayar. Gunakan ciri ini hanya di rangkaian yang anda percayai.
+- Semasa tetingkap peranti berdekatan dibuka, atau jika anda membenarkan penerimaan selepas ia ditutup, Mac anda memaklumkan nama dan alamatnya kepada rangkaian setempat. Orang lain pada rangkaian itu boleh melihatnya. Fail dihantar terus dari peranti ke peranti, bukan melalui pelayan di internet.
+- Pemindahan antara dua aplikasi disulitkan, melainkan peranti lain mematikannya. Halaman untuk pelayar tidak disulitkan, jadi gunakan hanya pada rangkaian yang anda percayai.
 - Pembantu AI yang anda sambungkan boleh melihat senarai muat turun anda. Dasar privasi pembekalnya terpakai pada apa yang dilakukannya dengan senarai itu.
 
 ## 9. Apa yang tidak dilakukan aplikasi

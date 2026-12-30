@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Hatályos: 2026-12-31
+Hatályos: 2027-01-01
 
 ## Röviden
 
@@ -35,7 +35,9 @@ Ez a tájékoztató a Download Manager appra („az app”) és annak böngész�
 - A mentett archívumjelszavak. Ezt a fájlt csak az Ön Mac-fiókja olvashatja, de nincs titkosítva.
 - Statisztikák: naponta mennyi letöltés fejeződött be az egyes webhelyekről, legfeljebb 400 napig. A saját oldalukon törölheti őket.
 - A feliratokhoz használt beszéd. A felismerés az Ön Macjén történik, a hang soha nem kerül feltöltésre. A macOS letölthet egy beszédmodellt az Apple kiszolgálóiról.
+- A feliratokat a macOS fordítja le az Ön Macjén, az app semmit sem tölt fel. A macOS nyelveket tölthet le az Apple szervereiről.
 - A beállítások biztonsági másolatai, amelyek csak oda kerülnek, ahová Ön választja. Tartalmazzák a feliratkozásokat, a webhelyszabályokat és a mappákat, ezért kezelje őket bizalmasan.
+- A letöltések másik Macre költöztetéséhez készült fájl tartalmazza a hivatkozásokat és az eddig letöltött részeket. Csak megbízható embereknek adja oda.
 - Az app csak akkor olvassa a vágólapot, ha bekapcsolja ezt: „Letöltési linkek figyelése a vágólapon”.
 - Ha olyan parancsot választ, amely minden letöltés után lefut, az megkapja a kész fájlt.
 - Fájl átalakításakor vagy vágásakor az app ideiglenes fájlokat hoz létre, majd törli őket. Ha közben megszakad, a macOS később eltávolítja őket.
@@ -82,6 +84,7 @@ A böngészőbővítmény privát ablakban nem működik, hacsak nem engedi a b�
 
 - **BitTorrent esetén mások láthatják az IP-címét és azt, hogy mit tölt le.** Torrent vagy magnet link esetén az app csatlakozik annak trackereihez, az ugyanazt a tartalmat megosztókhoz és a nyilvános BitTorrent-hálózathoz (DHT), amelyhez a dht.transmissionbt.com címen keresztül kapcsolódik.
 - A privát torrentek nem használnak DHT-t. A legutóbbi DHT címek a FluxLocal mappában vannak. Ha bekapcsolja a további megosztást, a kész torrent feltöltése a választott arány eléréséig tart, legfeljebb 24 órán át vagy a kilépésig. Ha soha nem használ torrentet vagy magnet linket, ezek a kapcsolatok nem jönnek létre.
+- Ha torrentet készít és azonnal megosztja, mások láthatják az IP-címét, amíg ki nem lép az appból, vagy el nem telik 24 óra.
 - Senki nem vonhatja vissza, amit mások így láttak vagy megkaptak. Akikkel adatot cserél, bárhol lehetnek a világon, és semmilyen adatvédelmi tájékoztató nem köti őket.
 
 ## 7. Szolgáltatások, amelyeket használni szeretne
@@ -91,6 +94,8 @@ A böngészőbővítmény privát ablakban nem működik, hacsak nem engedi a b�
 - A feliratkozások óránként egyszer ellenőrzik az összes címet, amíg az app nyitva van.
 - Ha bekapcsolja a nyilvános trackerlistát, az naponta egyszer letöltődik a GitHub webhelyéről. A privát torrentek nem használják.
 - Ha bekapcsolja a verzióellenőrzést, az app naponta egyszer lekérdezi a legújabb verziószámot a GitHub webhelyéről.
+- Az app frissítésekor az új verzió a GitHub oldaláról töltődik le. A videómotor a PyPI oldaláról töltődik le kattintásra, vagy naponta egyszer, ha ezt bekapcsolja.
+- A(z) „Kapcsolat ellenőrzése” a letöltés webhelyéhez kapcsolódik. Ha ez nem sikerül, megnyit egy tesztoldalt is a captive.apple.com címen, hogy kiderüljön, az Ön hálózatában van-e a hiba. Galéria letöltésekor az app annak webhelyéhez és a képeket tároló szerverekhez kapcsolódik.
 - A bővítmények az általuk megadott webhelyekhez csatlakozhatnak. Az app a bővítmény hozzáadása előtt megmutatja ezeket.
 - Ezek a szolgáltatások mind látják az IP-címét és a kérés időpontját. Az app nem küld mellé nevet, e-mail-címet vagy eszközszámot. Ha egy funkciót nem használ, az app nem lép kapcsolatba a szolgáltatásával.
 
@@ -99,6 +104,8 @@ A böngészőbővítmény privát ablakban nem működik, hacsak nem engedi a b�
 - Ezek alapértelmezés szerint ki vannak kapcsolva. A parancssor és az aria2 felület csak ezen a Macen működik. A telefonos oldalt az Ön Macje szolgáltatja a helyi hálózaton, más kiszolgáló nélkül.
 - A telefon kérései alá vannak írva, de nincsenek titkosítva, ezért az azonos hálózaton lévők láthatják a fájlneveket és a linkeket. A kulcsok a FluxLocal mappában vannak, és bármikor visszavonhatja az összes telefon hozzáférését.
 - A telefon böngészője elmenti a saját kulcsát, hogy ne kelljen újra beolvasni a kódot. Az eltávolításához törölje az oldal adatait a böngészőben. Ezt a funkciót csak megbízható hálózaton használja.
+- Amíg a közeli eszközök ablaka nyitva van, vagy ha bezárás után is engedélyezi a fogadást, a Mac közli a nevét és a címét a helyi hálózattal. A hálózaton lévők ezt láthatják. A fájlok közvetlenül az eszközök között mozognak, nem internetes szerveren keresztül.
+- Két app között az átvitel titkosított, hacsak a másik eszközön ki nem kapcsolták. A böngészőknek szánt oldal nem titkosított, ezért csak megbízható hálózaton használja.
 - A csatlakoztatott MI-asszisztens láthatja a letöltési listát. Arra, hogy mit tesz vele, a szolgáltatója adatvédelmi szabályzata vonatkozik.
 
 ## 9. Amit az app nem tesz

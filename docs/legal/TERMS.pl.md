@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Data wejścia w życie: 2026-12-31
+Data wejścia w życie: 2027-01-01
 
 ## W skrócie
 
@@ -70,11 +70,14 @@ Korzystając z aplikacji, nie wolno ci:
 
 To samo dotyczy wszystkiego, co robisz przez wtyczkę, skrypt, asystenta AI lub zmienioną wersję aplikacji.
 
+Te same zasady dotyczą wymiany plików z urządzeniami w pobliżu. Wysyłaj tylko to, co wolno ci udostępniać, i przyjmuj pliki tylko od znanych osób.
+
 ## 6. BitTorrent
 
 - **BitTorrent wysyła dane podczas pobierania.** Gdy pobierasz torrent lub link magnet, aplikacja wysyła innym osobom części, które już masz. W wielu krajach samo przesłanie utworu bez zgody jest naruszeniem. Wysyłanie kończy się, gdy pobieranie zostanie ukończone lub wstrzymane, chyba że włączysz dalsze udostępnianie. Szybkość wysyłania możesz ograniczyć w opcjach.
 - Inne osoby w tym samym torrencie widzą twój adres IP. Mogą to obserwować uprawnieni i inne osoby. Aplikacja nie ukrywa twojego adresu, a ustawienie serwera proxy nie działa dla BitTorrent.
 - Nikt nie sprawdza, co jest w torrencie. Nazwa może być fałszywa, a pliki szkodliwe. Otwieraj pliki tylko wtedy, gdy ufasz ich pochodzeniu.
+- Jeśli tworzysz torrent, udostępniaj tylko treści, które masz prawo rozpowszechniać. Każdy odbiorca może przekazać go dalej i nie da się tego cofnąć.
 
 ## 7. Rozszerzenie przeglądarki
 
@@ -94,6 +97,7 @@ To samo dotyczy wszystkiego, co robisz przez wtyczkę, skrypt, asystenta AI lub 
 ## 9. Wyniki przetwarzania
 
 - Rozpoznawanie mowy, konwersja, wycinanie fragmentów, automatyczne nazwy, wyszukiwanie duplikatów i usuwanie fragmentów sponsorowanych działają automatycznie i mogą się mylić. **Sprawdź wynik, zanim użyjesz go do czegoś ważnego lub usuniesz oryginał.**
+- Przetłumaczone napisy pochodzą z macOS i też mogą zawierać błędy.
 - Fragmenty sponsorowane oznaczają użytkownicy SponsorBlock, a nie autor. Wielu twórców utrzymuje się ze sponsoringu, więc weź to pod uwagę.
 - Zgodna suma kontrolna pokazuje, że plik jest tym samym, dla którego ją obliczono. Nie pokazuje, że plik jest bezpieczny. Aplikacja nie skanuje plików w poszukiwaniu złośliwego oprogramowania.
 
@@ -115,7 +119,7 @@ Kod źródłowy składników, których licencje tego wymagają, jest dostępny o
 
 **Autor może wydawać aktualizacje, ale nie musi. Nie obiecuje pomocy technicznej ani tego, że aplikacja będzie działać z przyszłymi systemami, przeglądarkami lub witrynami.**
 
-- Aplikacja nigdy nie instaluje aktualizacji sama. Jeśli chcesz wiedzieć o nowych wersjach, włącz sprawdzanie wersji lub zajrzyj na stronę projektu. Nowe wersje mogą usuwać problemy z bezpieczeństwem, więc warto aktualizować aplikację.
+- Aplikacja instaluje swoją nową wersję tylko po kliknięciu przycisku. Silnik wideo (yt-dlp) aktualizuje się po kliknięciu albo, jeśli to włączysz, raz dziennie. Nowe wersje mogą usuwać problemy z bezpieczeństwem, dlatego warto aktualizować aplikację.
 - Nowa wersja może zmienić lub usunąć funkcje. Możesz nadal używać wcześniejszej wersji na dołączonych do niej warunkach, na własne ryzyko.
 - Pobieraj aplikację tylko ze strony projektu na GitHub. Autor nie może ręczyć za kopie z innych miejsc. Do każdej wersji dołączone są sumy kontrolne, które możesz porównać.
 - Aplikacja nie jest podpisana ani notaryzowana certyfikatem dewelopera Apple, więc macOS nie może potwierdzić, kto ją stworzył. To ty decydujesz, czy ją otworzyć. Cały kod źródłowy jest publiczny i możesz samodzielnie zbudować aplikację.

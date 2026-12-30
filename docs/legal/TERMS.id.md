@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Tanggal berlaku: 2026-12-31
+Tanggal berlaku: 2027-01-01
 
 ## Ringkasnya
 
@@ -70,11 +70,14 @@ Saat menggunakan aplikasi, Anda tidak boleh:
 
 Aturan yang sama berlaku untuk semua yang Anda lakukan melalui plugin, skrip, asisten AI, atau versi aplikasi yang diubah.
 
+Aturan yang sama berlaku saat Anda bertukar file dengan perangkat terdekat. Kirim hanya yang boleh Anda bagikan, dan terima file hanya dari orang yang Anda kenal.
+
 ## 6. BitTorrent
 
 - **BitTorrent mengunggah saat mengunduh.** Saat Anda mengunduh torrent atau tautan magnet, aplikasi mengirim bagian yang sudah Anda miliki ke orang lain. Di banyak negara, mengunggah karya tanpa izin sudah merupakan pelanggaran. Pengunggahan berhenti saat unduhan selesai atau dijeda, kecuali Anda mengaktifkan berbagi lebih lanjut. Anda dapat membatasi kecepatan unggah di opsi.
 - Orang lain di torrent yang sama dapat melihat alamat IP Anda. Pemegang hak dan pihak lain mungkin mengawasi. Aplikasi tidak menyembunyikan alamat Anda, dan pengaturan proksi Anda tidak berlaku untuk BitTorrent.
 - Tidak ada yang memeriksa isi torrent. Namanya bisa salah dan filenya bisa berbahaya. Buka file hanya jika Anda memercayai sumbernya.
+- Jika Anda membuat torrent, bagikan hanya konten yang berhak Anda distribusikan. Siapa pun yang menerimanya dapat meneruskannya, dan Anda tidak dapat menariknya kembali.
 
 ## 7. Ekstensi peramban
 
@@ -94,6 +97,7 @@ Aturan yang sama berlaku untuk semua yang Anda lakukan melalui plugin, skrip, as
 ## 9. Hasil pemrosesan
 
 - Pengenalan ucapan, konversi, pemotongan, penamaan otomatis, pencarian duplikat, dan penghapusan segmen sponsor berjalan otomatis dan bisa keliru. **Periksa hasilnya sebelum memakainya untuk hal penting atau menghapus aslinya.**
+- Subtitel terjemahan berasal dari macOS dan juga bisa mengandung kesalahan.
 - Segmen sponsor ditandai oleh pengguna SponsorBlock, bukan oleh pembuat. Banyak kreator hidup dari sponsor, jadi pertimbangkan hal itu.
 - Checksum yang cocok menunjukkan bahwa file itu sama dengan file yang dihitung checksum-nya. Itu tidak menunjukkan bahwa file tersebut aman. Aplikasi tidak memindai file untuk mencari perangkat lunak berbahaya.
 
@@ -115,7 +119,7 @@ Kode sumber komponen yang lisensinya mewajibkan, beserta perubahan yang dibuat, 
 
 **Pembuat dapat menerbitkan pembaruan tetapi tidak wajib. Tidak ada janji dukungan, atau bahwa aplikasi akan berfungsi dengan sistem, peramban, atau situs di masa depan.**
 
-- Aplikasi tidak pernah memasang pembaruan sendiri. Jika ingin tahu tentang versi baru, nyalakan pemeriksaan versi atau lihat halaman proyek. Versi baru dapat memperbaiki masalah keamanan, jadi sebaiknya aplikasi tetap diperbarui.
+- Aplikasi hanya memasang versi barunya sendiri saat Anda mengeklik tombolnya. Mesin video (yt-dlp) diperbarui saat Anda mengeklik atau, jika Anda mengaktifkannya, sekali sehari. Versi baru mungkin memperbaiki masalah keamanan, jadi sebaiknya aplikasi selalu diperbarui.
 - Versi baru dapat mengubah atau menghapus fitur. Anda boleh terus memakai versi sebelumnya menurut ketentuan yang menyertainya, dengan risiko sendiri.
 - Ambil aplikasi hanya dari halaman proyek di GitHub. Pembuat tidak dapat menjamin salinan dari tempat lain. Setiap versi disertai checksum yang dapat Anda bandingkan.
 - Aplikasi tidak ditandatangani atau disahkan dengan sertifikat pengembang Apple, jadi macOS tidak dapat memastikan siapa yang membuatnya. Anda yang memutuskan apakah akan membukanya. Seluruh kode sumber terbuka untuk umum dan Anda dapat membangun aplikasi sendiri.

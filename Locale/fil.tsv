@@ -677,3 +677,122 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 Firefox 关闭后会移除这样装的扩展，重新打开 Firefox 后需要再装一次。	Inaalis ng Firefox ang extension na ininstall nang ganito kapag isinara ito. Ulitin ang mga hakbang pagkatapos buksan muli ang Firefox.
 以前连接过，现在没有收到扩展的消息。如果 Firefox 重新打开过，请再装一次扩展。	Nakakonekta na dati, pero hindi tumutugon ang extension ngayon. Kung binuksan muli ang Firefox, i-install ulit ito.
 装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。	Sa extension, napupunta sa Download Manager ang mga download na kinlik mo sa Chrome at nagkakaroon ng button ng download ang mga web video.
+这个文件没有章节	Walang mga kabanata ang file na ito
+选取 ZIP 里的文件不支持 SOCKS 代理	Hindi gumagana ang pagpili ng file mula sa ZIP sa SOCKS proxy
+网站上的 ZIP 已经换了，请重新选择文件	Nagbago ang ZIP sa site. Piliin muli ang mga file.
+图集功能不支持这个网站	Hindi suportado ang mga gallery mula sa site na ito
+这个图集要登录才能看，所以不能下载	Kailangang mag-sign in sa gallery na ito kaya hindi ito mada-download
+这个网址里没有找到图片	Walang nakitang larawan sa address na ito
+无法写入文件，请检查磁盘空间	Hindi maisulat ang file. Suriin ang espasyo sa disk.
+下载图集…	Mag-download ng gallery…
+粘贴图集、相册或作者页面的网址。只能下载不用登录就能看到的图片。	I-paste ang address ng gallery, album o pahina ng artist. Mga larawang nakikita nang hindi nagsa-sign in lang ang mada-download.
+无法读取这个文件	Hindi mabasa ang file na ito
+种子已保存	Na-save ang torrent
+选择文件或文件夹…	Pumili ng file o folder…
+追踪服务器（每行一个，可不填）	Mga tracker (isa bawat linya, opsyonal)
+私有种子，只通过上面的追踪服务器找人	Pribadong torrent: maghanap ng peer sa mga tracker na ito lang
+做好后马上做种，直到退出 Download Manager 或满 24 小时	Mag-seed kaagad, hanggang isara ang Download Manager o lumipas ang 24 na oras
+只分享你有权分享的内容。做种时，其他人能看到你的 IP 地址。	Ibahagi lang ang may karapatan kang ibahagi. Makikita ng iba ang IP address mo habang nagse-seed.
+拷贝磁力链接	Kopyahin ang magnet link
+制作种子	Gumawa ng torrent
+制作种子…	Gumawa ng torrent…
+这不是 Download Manager 的任务文件，或者文件不完整	Hindi ito task file ng Download Manager, o sira ito
+没有可以搬走的任务。从浏览器接过来的下载不能搬。	Walang download na maililipat. Hindi maililipat ang mga galing sa browser.
+请先暂停要搬走的任务	I-pause muna ang mga download na ililipat
+把任务搬到另一台 Mac…	Ilipat ang mga download sa ibang Mac…
+会把没下完的任务和已下载的部分存成一个文件。文件里有下载网址，请只交给你信任的人。	Sine-save sa isang file ang mga hindi tapos na download at ang nakuha na. May mga address ng download ito, kaya ibigay lang sa mga pinagkakatiwalaan mo.
+打开搬来的任务…	Buksan ang mga inilipat na download…
+翻译字幕	Isalin ang mga subtitle
+翻译字幕…	Isalin ang mga subtitle…
+按章节拆成多个文件	Hatiin sa mga file ayon sa kabanata
+正在使用手机热点或低数据模式，换网络后自动继续	Hotspot ng telepono o Low Data Mode. Magpapatuloy kapag nagbago ang network.
+没有连接 VPN，连上后自动继续	Walang koneksyon sa VPN. Magpapatuloy kapag naka-on ang VPN.
+打开“只在连接 VPN 时下载”后，不能录制直播或只下载片段	Hindi gumagana ang live recording at bahagyang download habang naka-on ang “Mag-download lang sa VPN”
+仍然下载	I-download pa rin
+用手机热点或低数据模式时暂停下载	I-pause ang mga download sa hotspot ng telepono o Low Data Mode
+只在连接 VPN 时下载，断开就停止	Mag-download lang sa VPN, at huminto kapag naputol ito
+只管 Download Manager 自己的下载。浏览器的流量，以及把网址换成 IP 地址的查询，仍按系统设置走。	Para lang sa mga download ng Download Manager. Sumusunod pa rin sa system settings ang trapiko ng browser at mga DNS lookup.
+已经下载过这个文件	Na-download mo na ang file na ito
+最近 3 分钟	Huling 3 minuto
+检查连接	Suriin ang koneksyon
+检查连接…	Suriin ang koneksyon…
+网络	Network
+这台 Mac 没有连上网络。请检查 Wi-Fi 或网线。	Hindi nakakonekta sa network ang Mac na ito. Suriin ang Wi-Fi o ang kable.
+这个网络要先登录或同意条款。请在浏览器里打开任意网页完成登录。	Kailangan munang mag-sign in o tanggapin ang mga tuntunin sa network na ito. Magbukas ng kahit anong pahina sa browser para gawin iyon.
+其他网站也连不上，是网络、VPN 或防火墙的问题。	Hindi rin maabot ang ibang site. Nasa network, VPN o firewall ang problema.
+查找网站地址（DNS）	Paghahanap sa site (DNS)
+找不到这个网站。网址可能写错，或者网站已关闭；也可以换一个 DNS 再试。	Hindi mahanap ang site na ito. Baka mali ang address o sarado na ang site. Puwede ring subukan ang ibang DNS server.
+连接网站	Pagkonekta sa site
+连不上代理服务器。请检查代理地址，或关闭代理。	Hindi maabot ang proxy server. Suriin ang address nito o i-off ang proxy.
+只有这个网站连不上，它可能暂时关闭，或在你的网络里被屏蔽。请稍后再试，或换一个网络。	Ang site lang na ito ang hindi maabot. Baka hindi ito gumagana o naka-block sa network mo. Subukan mamaya o sa ibang network.
+安全连接	Ligtas na koneksyon
+网站的安全证书无效。请先核对 Mac 的日期和时间；公司或学校的网络、杀毒软件也会造成这种情况。	Hindi valid ang security certificate ng site. Suriin muna ang petsa at oras ng Mac. Puwede ring dahilan ang network ng trabaho o paaralan at mga antivirus app.
+网站的回答	Sagot ng site
+网站正忙、出了故障，或限制了访问次数。请稍后再试。	Abala ang site, may sira, o naglilimita ng mga kahilingan. Subukan muli mamaya.
+连接正常，可以继续下载。	Gumagana ang koneksyon. Puwede mong ituloy ang download.
+网站要求登录，或不允许访问这个文件。	Kailangan ng site ng pag-sign in o hindi nito pinapayagan ang access sa file na ito.
+网址已失效。请回到原网页重新取得下载地址。	Hindi na gumagana ang link na ito. Kumuha ng bago sa orihinal na pahina.
+有问题	May problema
+正常	OK
+这个网站不支持只取一部分，只能下载整个 ZIP	Hindi makapagpadala ang site na ito ng bahagi ng file, kaya buong ZIP lang ang mada-download
+支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV 和 SFTP 文件夹、网上的 ZIP 文件。	Gumagana sa mga pampublikong link ng GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive at pixeldrain, sa mga folder ng WebDAV at SFTP, at sa mga ZIP file sa web.
+发送到附近的设备…	Ipadala sa kalapit na device…
+有的图片没有下载成功	May mga larawang hindi na-download
+只下载其中几个文件…	Mag-download ng ilan lang sa mga file…
+附近的设备	Mga kalapit na device
+和附近的设备互传…	Magbahagi sa mga kalapit na device…
+更新…	Mga update…
+翻译字幕需要 macOS 15 或更高版本	Kailangan ng macOS 15 o mas bago para magsalin ng subtitle
+视频旁边没有字幕。请先下载或自动生成字幕。	Walang subtitle sa tabi ng video. I-download o gawin muna ang mga ito.
+另存为音频	I-save bilang audio
+字幕已经是这种语言	Nasa wikang ito na ang mga subtitle
+字幕已保存到视频旁边	Na-save ang mga subtitle sa tabi ng video
+没有翻译。这种语言可能还没有下载，或者不支持。	Hindi naisalin. Baka hindi pa na-download o hindi suportado ang wika.
+字幕	Mga subtitle
+翻译成	Isalin sa
+保留原文，做成双语字幕	Panatilihin ang orihinal na teksto (subtitle sa dalawang wika)
+在这台 Mac 上翻译，字幕不会上传。第一次使用一种语言时，macOS 会询问是否从 Apple 下载。	Sa Mac na ito ginagawa ang pagsasalin at walang ina-upload. Sa unang paggamit ng wika, tatanungin ng macOS kung ida-download ito mula sa Apple.
+翻译	Isalin
+正在接收…	Tumatanggap…
+正在发送…	Nagpapadala…
+传输已取消	Kinansela ang paglipat
+找不到附近的设备，可以改用浏览器收发	Hindi makapaghanap ng mga kalapit na device. Gumamit na lang ng browser.
+“{}”想给你发送文件	Gustong magpadala ng mga file sa iyo ni “{}”
+只接收你认识的人发来的文件。	Tumanggap lang ng mga file mula sa mga kakilala mo.
+接收	Tanggapin
+拒绝	Tanggihan
+已接收，放在下载文件夹	Natanggap. Nasa downloads folder mo ang mga file.
+只收到一部分文件	Ilan lang sa mga file ang dumating
+对方设置了 PIN	Humihingi ng PIN ang kabilang device
+请输入对方屏幕上的 PIN	Ilagay ang PIN na nakikita sa kabilang device
+对方没有接收	Tumanggi ang kabilang device
+对方正忙，请稍后再试	Abala ang kabilang device. Subukan muli mamaya.
+等待对方确认…	Hinihintay ang kabilang device…
+可以下载的文件	Mga file na puwede mong i-download
+发送到这台 Mac	Ipadala sa Mac na ito
+选择文件…	Pumili ng mga file…
+发送	Ipadala
+正在寻找附近的设备…	Naghahanap ng mga kalapit na device…
+对方需要在同一个网络，并打开 LocalSend 或 Download Manager 的这个窗口。LocalSend 免费，手机和电脑都有。	Dapat nasa parehong network ang kabilang device at bukas ang LocalSend o ang window na ito sa Download Manager. Libre ang LocalSend sa mga telepono at computer.
+二维码	QR code
+用手机相机扫码，在浏览器里收发文件。	I-scan gamit ang camera ng telepono para magpadala at tumanggap ng mga file sa browser nito.
+内容不加密，请只在信任的网络里使用。关掉窗口后网址失效。	Hindi naka-encrypt, kaya gamitin lang sa mga pinagkakatiwalaang network. Hihinto ang address kapag isinara ang window na ito.
+对方没有安装应用，用浏览器收发	Walang app ang kabilang device: gamitin ang browser nito
+关掉窗口后也能接收	Magpatuloy sa pagtanggap kahit isara ang window na ito
+已是最新版本	Nasa iyo ang pinakabagong bersyon
+已更新到新版本	Na-update sa bagong bersyon
+更新并重新打开	I-update at buksan muli
+新版本没有适合这台 Mac 的安装包	Walang download para sa Mac na ito ang bagong bersyon
+更新没有完成，现在的版本没有改动	Hindi natapos ang update. Walang nagbago sa kasalukuyan mong bersyon.
+更新视频引擎	I-update ang video engine
+网站改版后视频下不了时，先更新它。新版从 PyPI 下载，核对并试运行后才启用。	I-update muna ito kung hindi na gumagana ang mga video matapos magbago ang isang site. Galing sa PyPI ang mga bagong bersyon at sinusuri at sinusubok bago gamitin.
+每天自动更新视频引擎	Awtomatikong i-update ang video engine araw-araw
+只要声音（FLAC）	Audio lang (FLAC)
+只要声音（Opus）	Audio lang (Opus)
+视频编码	Video codec
+自动	Awtomatiko
+H.264（兼容性最好）	H.264 (pinakakatugma)
+AV1（文件最小）	AV1 (pinakamaliit na file)
+没有这种编码时，会选用网站提供的其他编码	Kung wala ang codec na ito sa site, iba ang gagamitin
+用来和同一网络里的设备互传文件，以及从这些设备下载。	Para makapagpalitan ka ng mga file sa mga device sa iyong network at makapag-download mula sa mga ito.
+更新	Mga update

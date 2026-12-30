@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Platí od: 2026-12-31
+Platí od: 2027-01-01
 
 ## Ve zkratce
 
@@ -70,11 +70,14 @@ Při používání aplikace nesmíte:
 
 Totéž platí pro vše, co děláte prostřednictvím doplňku, skriptu, asistenta AI nebo upravené verze aplikace.
 
+Stejná pravidla platí při výměně souborů se zařízeními v okolí. Posílejte jen to, co smíte sdílet, a přijímejte soubory jen od lidí, které znáte.
+
 ## 6. BitTorrent
 
 - **BitTorrent při stahování také odesílá.** Když stahujete torrent nebo odkaz magnet, aplikace posílá části, které už máte, dalším lidem. V mnoha zemích je nahrání díla bez povolení samo o sobě porušením práv. Odesílání skončí, když se stahování dokončí nebo pozastaví, pokud nezapnete další sdílení. Rychlost odesílání můžete omezit v možnostech.
 - Ostatní lidé ve stejném torrentu vidí vaši IP adresu. Sledovat to mohou držitelé práv i další lidé. Aplikace vaši adresu neskrývá a vaše nastavení proxy se na BitTorrent nevztahuje.
 - Nikdo nekontroluje, co v torrentu je. Název může být nesprávný a soubory mohou být škodlivé. Soubory otevírejte, jen pokud důvěřujete jejich původu.
+- Pokud vytvoříte torrent, sdílejte jen obsah, který smíte šířit. Kdo ho získá, může ho předat dál a vy ho už nevezmete zpět.
 
 ## 7. Rozšíření prohlížeče
 
@@ -94,6 +97,7 @@ Totéž platí pro vše, co děláte prostřednictvím doplňku, skriptu, asiste
 ## 9. Výsledky zpracování
 
 - Rozpoznávání řeči, převod, výstřižky, automatické názvy, hledání duplicit a odstraňování sponzorovaných částí probíhají automaticky a mohou se mýlit. **Než výsledek použijete k něčemu důležitému nebo smažete originál, zkontrolujte ho.**
+- Přeložené titulky pocházejí z macOS a také mohou obsahovat chyby.
 - Sponzorované části označují uživatelé SponsorBlock, ne autor. Mnoho tvůrců žije ze sponzoringu, berte to prosím v úvahu.
 - Shodný kontrolní součet ukazuje, že je soubor tentýž, pro který byl součet vypočten. Neukazuje, že je bezpečný. Aplikace v souborech nehledá škodlivý software.
 
@@ -115,7 +119,7 @@ Zdrojový kód součástí, jejichž licence to vyžadují, je nabízen vedle in
 
 **Autor může vydávat aktualizace, ale nemusí. Neslibuje podporu ani to, že aplikace bude fungovat s budoucími systémy, prohlížeči nebo weby.**
 
-- Aplikace nikdy sama neinstaluje aktualizace. Chcete-li vědět o nových verzích, zapněte kontrolu verze nebo se podívejte na stránku projektu. Nové verze mohou opravovat bezpečnostní problémy, proto je rozumné aplikaci aktualizovat.
+- Aplikace nainstaluje svou novou verzi, jen když kliknete na příslušné tlačítko. Video engine (yt-dlp) se aktualizuje po kliknutí, nebo jednou denně, pokud to zapnete. Nové verze mohou opravovat bezpečnostní problémy, proto je dobré aplikaci aktualizovat.
 - Nová verze může funkce změnit nebo odebrat. Dřívější verzi můžete dál používat podle podmínek, které k ní patřily, na vlastní riziko.
 - Aplikaci získávejte jen ze stránky projektu na GitHub. Za kopie odjinud autor nemůže ručit. Ke každé verzi patří kontrolní součty, které si můžete porovnat.
 - Aplikace není podepsána ani notářsky ověřena vývojářským certifikátem Apple, takže macOS nemůže potvrdit, kdo ji vytvořil. Zda ji otevřete, je na vás. Veškerý zdrojový kód je veřejný a aplikaci si můžete sestavit sami.

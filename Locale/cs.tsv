@@ -677,3 +677,122 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 Firefox 关闭后会移除这样装的扩展，重新打开 Firefox 后需要再装一次。	Firefox takto nainstalované rozšíření při ukončení odebere. Po znovuotevření Firefoxu kroky zopakujte.
 以前连接过，现在没有收到扩展的消息。如果 Firefox 重新打开过，请再装一次扩展。	Dříve bylo připojeno, ale rozšíření teď neodpovídá. Pokud byl Firefox znovu otevřen, nainstalujte ho znovu.
 装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。	S rozšířením se stahování, na která kliknete v Chromu, posílají do Download Manager a u webových videí se objeví tlačítko stažení.
+这个文件没有章节	Tento soubor nemá kapitoly
+选取 ZIP 里的文件不支持 SOCKS 代理	Výběr souborů ze ZIPu nefunguje přes proxy SOCKS
+网站上的 ZIP 已经换了，请重新选择文件	ZIP na webu se změnil. Vyberte soubory znovu.
+图集功能不支持这个网站	Galerie z tohoto webu nejsou podporovány
+这个图集要登录才能看，所以不能下载	Tato galerie vyžaduje přihlášení, takže ji nelze stáhnout
+这个网址里没有找到图片	Na této adrese nebyly nalezeny žádné obrázky
+无法写入文件，请检查磁盘空间	Soubor nelze zapsat. Zkontrolujte místo na disku.
+下载图集…	Stáhnout galerii…
+粘贴图集、相册或作者页面的网址。只能下载不用登录就能看到的图片。	Vložte adresu galerie, alba nebo stránky autora. Stáhnout lze jen obrázky viditelné bez přihlášení.
+无法读取这个文件	Tento soubor nelze přečíst
+种子已保存	Torrent uložen
+选择文件或文件夹…	Vybrat soubor nebo složku…
+追踪服务器（每行一个，可不填）	Trackery (jeden na řádek, nepovinné)
+私有种子，只通过上面的追踪服务器找人	Soukromý torrent: hledat protějšky jen přes tyto trackery
+做好后马上做种，直到退出 Download Manager 或满 24 小时	Ihned sdílet, dokud se Download Manager neukončí nebo neuplyne 24 hodin
+只分享你有权分享的内容。做种时，其他人能看到你的 IP 地址。	Sdílejte jen to, na co máte právo. Při sdílení ostatní vidí vaši IP adresu.
+拷贝磁力链接	Kopírovat magnet odkaz
+制作种子	Vytvořit torrent
+制作种子…	Vytvořit torrent…
+这不是 Download Manager 的任务文件，或者文件不完整	Toto není soubor úloh Download Manager nebo je poškozený
+没有可以搬走的任务。从浏览器接过来的下载不能搬。	Není co přesunout. Stahování převzatá z prohlížeče přesunout nelze.
+请先暂停要搬走的任务	Nejprve pozastavte stahování, která chcete přesunout
+把任务搬到另一台 Mac…	Přesunout stahování na jiný Mac…
+会把没下完的任务和已下载的部分存成一个文件。文件里有下载网址，请只交给你信任的人。	Uloží nedokončená stahování i dosud stažená data do jednoho souboru. Obsahuje adresy stahování, proto ho dávejte jen lidem, kterým důvěřujete.
+打开搬来的任务…	Otevřít přesunutá stahování…
+翻译字幕	Přeložit titulky
+翻译字幕…	Přeložit titulky…
+按章节拆成多个文件	Rozdělit na soubory podle kapitol
+正在使用手机热点或低数据模式，换网络后自动继续	Hotspot z telefonu nebo režim nízkých dat. Pokračuje po změně sítě.
+没有连接 VPN，连上后自动继续	Bez připojení VPN. Pokračuje po zapnutí VPN.
+打开“只在连接 VPN 时下载”后，不能录制直播或只下载片段	Živý záznam a částečné stahování nefungují, když je zapnuto „Stahovat jen přes VPN“
+仍然下载	Přesto stáhnout
+用手机热点或低数据模式时暂停下载	Pozastavit stahování při hotspotu z telefonu nebo režimu nízkých dat
+只在连接 VPN 时下载，断开就停止	Stahovat jen přes VPN a při odpojení zastavit
+只管 Download Manager 自己的下载。浏览器的流量，以及把网址换成 IP 地址的查询，仍按系统设置走。	Týká se jen stahování aplikace Download Manager. Provoz prohlížeče a dotazy DNS se dál řídí nastavením systému.
+已经下载过这个文件	Tento soubor jste už stáhli
+最近 3 分钟	Poslední 3 minuty
+检查连接	Zkontrolovat připojení
+检查连接…	Zkontrolovat připojení…
+网络	Síť
+这台 Mac 没有连上网络。请检查 Wi-Fi 或网线。	Tento Mac není připojen k síti. Zkontrolujte Wi-Fi nebo kabel.
+这个网络要先登录或同意条款。请在浏览器里打开任意网页完成登录。	Tato síť nejprve vyžaduje přihlášení nebo souhlas s podmínkami. Otevřete v prohlížeči libovolnou stránku.
+其他网站也连不上，是网络、VPN 或防火墙的问题。	Nedostupné jsou i jiné weby. Problém je v síti, VPN nebo firewallu.
+查找网站地址（DNS）	Vyhledání webu (DNS)
+找不到这个网站。网址可能写错，或者网站已关闭；也可以换一个 DNS 再试。	Tento web nebyl nalezen. Adresa může být chybná nebo je web zrušený. Můžete také zkusit jiný server DNS.
+连接网站	Připojení k webu
+连不上代理服务器。请检查代理地址，或关闭代理。	Proxy server není dostupný. Zkontrolujte jeho adresu nebo proxy vypněte.
+只有这个网站连不上，它可能暂时关闭，或在你的网络里被屏蔽。请稍后再试，或换一个网络。	Nedostupný je jen tento web. Může mít výpadek nebo být ve vaší síti blokován. Zkuste to později nebo v jiné síti.
+安全连接	Zabezpečené připojení
+网站的安全证书无效。请先核对 Mac 的日期和时间；公司或学校的网络、杀毒软件也会造成这种情况。	Bezpečnostní certifikát webu není platný. Nejprve zkontrolujte datum a čas Macu. Příčinou může být i firemní či školní síť nebo antivirus.
+网站的回答	Odpověď webu
+网站正忙、出了故障，或限制了访问次数。请稍后再试。	Web je přetížený, má poruchu nebo omezuje počet požadavků. Zkuste to později.
+连接正常，可以继续下载。	Připojení funguje. Můžete pokračovat ve stahování.
+网站要求登录，或不允许访问这个文件。	Web vyžaduje přihlášení nebo k tomuto souboru nepovoluje přístup.
+网址已失效。请回到原网页重新取得下载地址。	Tento odkaz už nefunguje. Získejte nový na původní stránce.
+有问题	Problém
+正常	OK
+这个网站不支持只取一部分，只能下载整个 ZIP	Tento web neumí poslat část souboru, takže lze stáhnout jen celý ZIP
+支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV 和 SFTP 文件夹、网上的 ZIP 文件。	Funguje s veřejnými odkazy GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive a pixeldrain, se složkami WebDAV a SFTP a se soubory ZIP na webu.
+发送到附近的设备…	Odeslat do zařízení v okolí…
+有的图片没有下载成功	Některé obrázky se nestáhly
+只下载其中几个文件…	Stáhnout jen některé soubory…
+附近的设备	Zařízení v okolí
+和附近的设备互传…	Sdílet se zařízeními v okolí…
+更新…	Aktualizace…
+翻译字幕需要 macOS 15 或更高版本	Překlad titulků vyžaduje macOS 15 nebo novější
+视频旁边没有字幕。请先下载或自动生成字幕。	Vedle videa nejsou titulky. Nejprve je stáhněte nebo vytvořte.
+另存为音频	Uložit jako zvuk
+字幕已经是这种语言	Titulky už jsou v tomto jazyce
+字幕已保存到视频旁边	Titulky uloženy vedle videa
+没有翻译。这种语言可能还没有下载，或者不支持。	Nepřeloženo. Jazyk možná není stažený nebo podporovaný.
+字幕	Titulky
+翻译成	Přeložit do
+保留原文，做成双语字幕	Ponechat původní text (dvojjazyčné titulky)
+在这台 Mac 上翻译，字幕不会上传。第一次使用一种语言时，macOS 会询问是否从 Apple 下载。	Překlad probíhá na tomto Macu a nic se neodesílá. Při prvním použití jazyka se macOS zeptá na stažení od Applu.
+翻译	Přeložit
+正在接收…	Přijímání…
+正在发送…	Odesílání…
+传输已取消	Přenos zrušen
+找不到附近的设备，可以改用浏览器收发	Zařízení v okolí nelze hledat. Použijte prohlížeč.
+“{}”想给你发送文件	„{}“ vám chce poslat soubory
+只接收你认识的人发来的文件。	Přijímejte soubory jen od lidí, které znáte.
+接收	Přijmout
+拒绝	Odmítnout
+已接收，放在下载文件夹	Přijato. Soubory jsou ve složce stahování.
+只收到一部分文件	Dorazila jen část souborů
+对方设置了 PIN	Druhé zařízení vyžaduje PIN
+请输入对方屏幕上的 PIN	Zadejte PIN zobrazený na druhém zařízení
+对方没有接收	Druhé zařízení odmítlo
+对方正忙，请稍后再试	Druhé zařízení je zaneprázdněné. Zkuste to později.
+等待对方确认…	Čeká se na druhé zařízení…
+可以下载的文件	Soubory ke stažení
+发送到这台 Mac	Odeslat do tohoto Macu
+选择文件…	Vybrat soubory…
+发送	Odeslat
+正在寻找附近的设备…	Hledání zařízení v okolí…
+对方需要在同一个网络，并打开 LocalSend 或 Download Manager 的这个窗口。LocalSend 免费，手机和电脑都有。	Druhé zařízení musí být ve stejné síti a mít otevřený LocalSend nebo toto okno ve Download Manager. LocalSend je zdarma pro telefony i počítače.
+二维码	QR kód
+用手机相机扫码，在浏览器里收发文件。	Naskenujte fotoaparátem telefonu a posílejte a přijímejte soubory v jeho prohlížeči.
+内容不加密，请只在信任的网络里使用。关掉窗口后网址失效。	Bez šifrování, používejte jen v důvěryhodných sítích. Po zavření okna adresa přestane fungovat.
+对方没有安装应用，用浏览器收发	Druhé zařízení nemá aplikaci: použít jeho prohlížeč
+关掉窗口后也能接收	Přijímat i po zavření tohoto okna
+已是最新版本	Máte nejnovější verzi
+已更新到新版本	Aktualizováno na novou verzi
+更新并重新打开	Aktualizovat a znovu otevřít
+新版本没有适合这台 Mac 的安装包	Nová verze nemá soubor pro tento Mac
+更新没有完成，现在的版本没有改动	Aktualizace se nedokončila. Současná verze zůstala beze změny.
+更新视频引擎	Aktualizovat video modul
+网站改版后视频下不了时，先更新它。新版从 PyPI 下载，核对并试运行后才启用。	Aktualizujte ho jako první, když videa po změně webu přestanou fungovat. Nové verze pocházejí z PyPI a před použitím se ověří a vyzkoušejí.
+每天自动更新视频引擎	Každý den automaticky aktualizovat video modul
+只要声音（FLAC）	Jen zvuk (FLAC)
+只要声音（Opus）	Jen zvuk (Opus)
+视频编码	Video kodek
+自动	Automaticky
+H.264（兼容性最好）	H.264 (nejkompatibilnější)
+AV1（文件最小）	AV1 (nejmenší soubory)
+没有这种编码时，会选用网站提供的其他编码	Pokud web tento kodek nenabízí, použije se jiný
+用来和同一网络里的设备互传文件，以及从这些设备下载。	Umožňuje vyměňovat soubory se zařízeními v síti a stahovat z nich.
+更新	Aktualizace

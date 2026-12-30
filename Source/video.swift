@@ -46,8 +46,9 @@ struct VideoFields:View{
   VStack(alignment:.leading,spacing:8){
    HStack{
     if m.incoming?.quality==nil{Picker("清晰度",selection:$m.video.cap){Text("最高").tag(Int?.none);ForEach([2160,1440,1080,720,480],id:\.self){Text(verbatim:"≤ \($0)p").tag(Int?.some($0))}}.fixedSize().disabled(m.video.sound != nil)}
-    Picker("保存为",selection:$m.video.sound){Text(verbatim:"MP4").tag(String?.none);Text("只要声音（M4A）").tag(String?.some("m4a"));Text("只要声音（MP3）").tag(String?.some("mp3"))}.fixedSize()
+    Picker("保存为",selection:$m.video.sound){Text(verbatim:"MP4").tag(String?.none);Text("只要声音（M4A）").tag(String?.some("m4a"));Text("只要声音（MP3）").tag(String?.some("mp3"));Text("只要声音（FLAC）").tag(String?.some("flac"));Text("只要声音（Opus）").tag(String?.some("opus"))}.fixedSize()
    }
+   Picker("视频编码",selection:$m.video.codec){Text("自动").tag(String?.none);Text("H.264（兼容性最好）").tag(String?.some("h264"));Text("HEVC（H.265）").tag(String?.some("hevc"));Text("AV1（文件最小）").tag(String?.some("av1"))}.fixedSize().disabled(m.video.sound != nil).help("没有这种编码时，会选用网站提供的其他编码")
    HStack{Text("只下载片段");TextField("开始时间",text:$m.video.from).frame(width:90);Text(verbatim:"–");TextField("停止时间",text:$m.video.to).frame(width:90);Spacer()
     Text("音轨语言");TextField("en",text:$m.video.lang).frame(width:60)}
    Toggle("写入封面和章节",isOn:$m.video.cover)
@@ -57,6 +58,7 @@ struct VideoFields:View{
 // 直播：录⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠成 TS，停止后转成 MP4。暂停后继续会接着录，中间没录到的部分不会补
 extension Worker{
  static func live(_ url:URL,_ referer:String?,_ quality:Int?)->URL?{
+  if url.pathExtension.lowercased()=="mpd",let p=StreamSize.fetch(url,referer),p.text.range(of:"<MPD[^>]+type=[\"']dynamic",options:.regularExpression) != nil,!p.text.contains("ContentProtection"){return url}
   guard url.pathExtension.lowercased()=="m3u8",var page=StreamSize.fetch(url,referer),page.text.hasPrefix("#EXTM3U") else{return nil}
   var record=url
   if page.text.contains("#EXT-X-STREAM-INF"){
@@ -77,17 +79,22 @@ extension Worker{
  func record(_ item:Item,_ url:URL,_ report:@escaping(Int64,Int64,Int)->Void)throws->URL{
   let d=item.dir
   func parts()->[URL]{((try? fm.contentsOfDirectory(at:d,includingPropertiesForKeys:nil)) ?? []).filter{$0.lastPathComponent.hasPrefix("live-") && size($0)>0}.sorted{$0.lastPathComponent<$1.lastPathComponent}}
-  let old=parts(),out=d.appendingPathComponent(String(format:"live-%04d.ts",old.count)),base=old.map(size).reduce(0,+)
+  let old=parts(),out=d.appendingPathComponent(String(format:"live-%04d.ts",old.count)),base=old.map(size).reduce(0,+),dash=url.pathExtension.lowercased()=="mpd",feed=Pipe()
   var args=["-nostdin","-v","error","-y","-protocol_whitelist","http,https,tls,tcp,crypto","-rw_timeout","30000000"]
   if let r=item.referer{args+=["-referer",r]}
   args+=["-i",url.absoluteString]
   let p=Process();p.executableURL=ffmpegTool;p.arguments=args+["-c","copy","-f","mpegts",out.path];p.currentDirectoryURL=d
-  p.standardInput=FileHandle.nullDevice;p.standardOutput=FileHandle.nullDevice;p.standardError=FileHandle.nullDevice
+  if dash{p.executableURL=python;p.arguments=["-I","-B",helper("dashlive")]}
+  p.standardInput=dash ? feed:FileHandle.nullDevice;p.standardOutput=FileHandle.nullDevice;p.standardError=FileHandle.nullDevice
   lock.lock()
   if stopped{lock.unlock();throw CancellationError()}
   do{try p.run()}catch{lock.unlock();throw error}
   processes.append(p);lock.unlock()
-  while p.isRunning{report(base+size(out),0,2);Thread.sleep(forTimeInterval:0.4)}
+  if dash{
+   var job:[String:Any]=["url":url.absoluteString,"dir":d.path,"ffmpeg":ffmpegTool.path];job["referer"]=item.referer;job["height"]=item.quality ?? item.options?.cap
+   try? feed.fileHandleForWriting.write(contentsOf:JSONSerialization.data(withJSONObject:job)+Data("\n".utf8));try? feed.fileHandleForWriting.close()
+  }
+  while p.isRunning{report(dash ? (parts()+["rec.video","rec.audio"].map(d.appendingPathComponent)).map(size).reduce(0,+):base+size(out),0,2);Thread.sleep(forTimeInterval:0.4)}
   try check()
   lock.lock();let ended=wrapping || p.terminationStatus==0;lock.unlock()
   guard ended else{throw Failure("传输中断，已保留分段，请重试")}
@@ -95,7 +102,7 @@ extension Worker{
   let list=d.appendingPathComponent("live.txt"),made=d.appendingPathComponent("media.mp4")
   try all.map{"file '"+$0.lastPathComponent+"'\n"}.joined().write(to:list,atomically:true,encoding:.utf8)
   report(all.map(size).reduce(0,+),0,0)
-  let r=FileTools.run(ffmpegTool,["-nostdin","-v","error","-y","-fflags","+genpts","-f","concat","-safe","0","-i",list.path,"-map","0","-c","copy","-bsf:a","aac_adtstoasc","-movflags","+faststart",made.path])
+  let r=FileTools.run(ffmpegTool,["-nostdin","-v","error","-y","-fflags","+genpts","-f","concat","-safe","0","-i",list.path,"-map","0","-c","copy"]+(dash ? []:["-bsf:a","aac_adtstoasc"])+["-movflags","+faststart",made.path])
   guard r.code==0,size(made)>0 else{throw Failure("视频合并失败，请检查链接、访问权限或媒体格式")}
   report(size(made),size(made),1);return try finish(item,made,d)
  }

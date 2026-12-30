@@ -8,7 +8,7 @@
 
 <a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-ja.webp" height="60" alt="Mac 版をダウンロード"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -86,7 +86,7 @@ Wi-Fi が切れたり、Mac がスリープしたりしても、アプリが自�
 
 ## Download Manager をインストール
 
-Apple チップ搭載の Mac（M1 以降）と macOS 14 以降が必要です。
+macOS 14 以降が必要です。Apple チップ（M1 以降）用と Intel 用のバージョンがあります。
 
 ### ターミナル
 
@@ -128,9 +128,10 @@ Download Manager の案内に従って Chrome を接続します。
 - **速い。** 大きなファイルを分割し、1ファイルあたり最大32接続でダウンロードします。
 - **ダウンロード：** 複数アドレスからの同時取得、キューとスケジューラ、一括リンクと番号付きリンク、Metalink、BitTorrentとマグネットリンク、MD5とSHAの確認。
 - **入手元：** GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive、pixeldrain、WebDAV、SFTP、サイトの一括取得、プラグイン。
-- **動画と音声：** HLSライブの録画、切り抜き、字幕、再生リスト、M4AとMP3、HEVC圧縮、GIF、Mac上での音声からの字幕作成（macOS 26以降）。
+- **動画と音声：** HLS/DASHライブの録画、切り抜き、字幕、再生リスト、M4AとMP3、HEVC圧縮、GIF、Mac上での音声からの字幕作成（macOS 26以降）。
 - **整理と自動化：** カテゴリ、自動命名、サイト別ルール、解凍、重複ファイルの検索、購読、時間帯ごとの速度制限、ショートカット、設定のバックアップ。
 - **操作：** スマートフォン、コマンドライン、AIアシスタント（MCP）、aria2用スクリプト。最初はすべてオフです。
+- **ほかにも：** 近くのデバイスとのファイルのやり取り（LocalSend）、画像ギャラリーのダウンロード、Web 上の ZIP から一部のファイルだけを取り出す機能、Mac 上での字幕の翻訳（macOS 15 以降）、チャプタごとのビデオ分割、Torrent の作成、VPN 経由だけのダウンロード。
 - **プライバシーを尊重。** アカウント登録、広告、利用状況の収集はありません。拡張機能はCookieを読み取りません。
 
 <a id="limits"></a>
@@ -139,6 +140,7 @@ Download Manager の案内に従って Chrome を接続します。
 
 - NetflixやSpotifyなど、DRMで保護されたコンテンツには対応していません。支払い、ログイン、人間かどうかの確認を回避することもありません。
 - サイトは頻繁に変わるため、すべてのサイトで使えるわけではありません。アプリの動作確認は今のところ1台のMacだけで、翻訳は母語話者の校正を受けていません。
+- Intel 版は、まだ Intel 搭載の Mac で試していません。
 
 <a id="faq"></a>
 

@@ -147,7 +147,7 @@ final class Updates:ObservableObject{
 }
 struct UpdateHint:View{
  @ObservedObject var u=Updates.shared
- var body:some View{if let v=u.latest{Button{NSWorkspace.shared.open(homepage.appendingPathComponent("releases"))}label:{Text(verbatim:tr("有新版本")+" "+v)}.buttonStyle(.link)}}
+ var body:some View{if let v=u.latest{Button{if model.page.isEmpty{model.page="更新"}}label:{Text(verbatim:tr("有新版本")+" "+v)}.buttonStyle(.link)}}
 }
 struct FinishOptions:View{
  @ObservedObject var m:Model

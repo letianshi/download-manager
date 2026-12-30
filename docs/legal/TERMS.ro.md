@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-În vigoare de la: 2026-12-31
+În vigoare de la: 2027-01-01
 
 ## Pe scurt
 
@@ -70,11 +70,14 @@ Când folosești aplicația, nu ai voie:
 
 Același lucru e valabil pentru tot ce faci printr-un plugin, un script, un asistent AI sau o versiune modificată a aplicației.
 
+Aceleași reguli se aplică atunci când schimbați fișiere cu dispozitive din apropiere. Trimiteți doar ce aveți voie să distribuiți și acceptați fișiere doar de la persoane cunoscute.
+
 ## 6. BitTorrent
 
 - **BitTorrent încarcă în timp ce descarcă.** Când descarci un torrent sau un link magnet, aplicația trimite altor persoane părțile pe care le ai deja. În multe țări, încărcarea unei opere fără permisiune este în sine o încălcare. Încărcarea se oprește când descărcarea se termină sau este pusă în pauză, cu excepția cazului în care alegi să partajezi în continuare. Poți limita viteza de încărcare în opțiuni.
 - Ceilalți oameni din același torrent îți pot vedea adresa IP. Titularii de drepturi și alții pot urmări. Aplicația nu îți ascunde adresa, iar setarea de proxy nu se aplică pentru BitTorrent.
 - Nimeni nu verifică ce se află într-un torrent. Numele poate fi greșit, iar fișierele pot fi dăunătoare. Deschide fișiere doar dacă ai încredere în originea lor.
+- Dacă creați un torrent, distribuiți doar conținut pe care aveți dreptul să îl răspândiți. Cine îl primește îl poate da mai departe, iar dvs. nu îl mai puteți retrage.
 
 ## 7. Extensia de browser
 
@@ -94,6 +97,7 @@ Același lucru e valabil pentru tot ce faci printr-un plugin, un script, un asis
 ## 9. Rezultatele prelucrării
 
 - Recunoașterea vorbirii, conversia, decupajele, numele automate, căutarea duplicatelor și eliminarea segmentelor sponsorizate sunt automate și pot greși. **Verifică rezultatul înainte să îl folosești pentru ceva important sau să ștergi originalul.**
+- Subtitrările traduse provin de la macOS și pot conține și ele greșeli.
 - Segmentele sponsorizate sunt marcate de utilizatorii SponsorBlock, nu de autor. Mulți creatori trăiesc din sponsorizări, așa că ține cont de asta.
 - O sumă de control identică arată că fișierul este același cu cel pentru care a fost calculată. Nu arată că fișierul este sigur. Aplicația nu caută programe dăunătoare în fișiere.
 
@@ -115,7 +119,7 @@ Codul sursă al componentelor ale căror licențe îl cer este oferit lângă pr
 
 **Autorul poate publica actualizări, dar nu este obligat. Nu se promite asistență și nici că aplicația va funcționa cu sisteme, browsere sau site-uri viitoare.**
 
-- Aplicația nu instalează niciodată singură o actualizare. Dacă vrei să afli de versiuni noi, activează verificarea versiunii sau uită-te pe pagina proiectului. Versiunile noi pot repara probleme de securitate, deci este bine să ții aplicația la zi.
+- Aplicația instalează o versiune nouă a ei doar când faceți clic pe buton. Motorul video (yt-dlp) se actualizează când faceți clic sau, dacă activați opțiunea, o dată pe zi. Versiunile noi pot rezolva probleme de securitate, așa că este bine să mențineți aplicația la zi.
 - O versiune nouă poate schimba sau elimina funcții. Poți folosi în continuare o versiune anterioară, în termenii care au însoțit-o, pe riscul tău.
 - Ia aplicația doar de pe pagina proiectului de pe GitHub. Autorul nu poate garanta pentru copii din alte locuri. Fiecare versiune vine cu sume de control pe care le poți compara.
 - Aplicația nu este semnată sau notarizată cu un certificat de dezvoltator Apple, așa că macOS nu poate confirma cine a făcut-o. Tu hotărăști dacă o deschizi. Tot codul sursă este public și poți compila singur aplicația.

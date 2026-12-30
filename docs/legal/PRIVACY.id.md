@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Tanggal berlaku: 2026-12-31
+Tanggal berlaku: 2027-01-01
 
 ## Ringkasnya
 
@@ -35,7 +35,9 @@ Kebijakan ini mencakup Download Manager (“aplikasi”) dan ekstensi perambanny
 - Kata sandi arsip yang Anda simpan. Hanya akun Mac Anda yang dapat membaca file itu, tetapi file itu tidak dienkripsi.
 - Statistik: berapa banyak yang selesai setiap hari dari setiap situs, hingga 400 hari. Anda dapat menghapusnya di halamannya.
 - Ucapan untuk takarir. Ucapan dikenali di Mac Anda dan tidak pernah diunggah. macOS mungkin mengunduh model ucapan dari Apple.
+- Subtitel diterjemahkan oleh macOS di Mac Anda, dan aplikasi tidak mengunggah apa pun. macOS mungkin mengunduh bahasa dari Apple.
 - Cadangan pengaturan, yang hanya disimpan di tempat pilihan Anda. Isinya langganan, aturan situs, dan folder Anda, jadi perlakukan sebagai pribadi.
+- File untuk memindahkan unduhan ke Mac lain berisi tautan dan bagian yang sudah diunduh. Berikan hanya kepada orang yang Anda percaya.
 - Papan klip hanya dibaca jika Anda mengaktifkan “Pantau papan klip untuk tautan unduhan”.
 - Jika Anda memilih pintasan yang berjalan setelah setiap unduhan, file yang selesai diteruskan ke pintasan itu.
 - Saat Anda mengonversi atau memotong file, aplikasi membuat file sementara lalu menghapusnya. Jika terputus, macOS akan membersihkannya nanti.
@@ -82,6 +84,7 @@ Ekstensi tidak berjalan di jendela pribadi kecuali Anda mengizinkannya di pengat
 
 - **Dengan BitTorrent, orang lain dapat melihat alamat IP Anda dan apa yang Anda unduh.** Untuk torrent atau tautan magnet, aplikasi terhubung ke tracker-nya, ke orang yang membagikan konten yang sama, dan ke jaringan BitTorrent publik (DHT), yang diikutinya melalui dht.transmissionbt.com.
 - Torrent pribadi tidak menggunakan DHT. Alamat DHT terbaru disimpan di folder FluxLocal. Jika Anda mengaktifkan berbagi lebih lanjut, torrent yang selesai diunggah sampai mencapai rasio pilihan Anda, paling lama 24 jam atau sampai Anda keluar. Jika Anda tidak pernah menggunakan torrent atau tautan magnet, tidak ada koneksi ini yang dibuat.
+- Jika Anda membuat torrent lalu langsung membagikannya, orang lain dapat melihat alamat IP Anda sampai Anda keluar dari aplikasi atau 24 jam berlalu.
 - Tidak ada yang dapat menarik kembali apa yang sudah dilihat atau diterima orang lain dengan cara ini. Orang yang bertukar data dengan Anda bisa berada di mana saja di dunia dan tidak terikat kebijakan privasi apa pun.
 
 ## 7. Layanan yang Anda pilih untuk digunakan
@@ -91,6 +94,8 @@ Ekstensi tidak berjalan di jendela pribadi kecuali Anda mengizinkannya di pengat
 - Langganan menghubungi setiap alamat yang Anda ikuti sekali per jam selama aplikasi terbuka.
 - Jika Anda mengaktifkan daftar tracker publik, daftar itu diunduh dari GitHub sekali sehari. Torrent pribadi tidak menggunakannya.
 - Jika Anda mengaktifkan pemeriksaan versi, aplikasi menanyakan nomor versi terbaru ke GitHub sekali sehari.
+- Saat Anda memperbarui aplikasi, aplikasi diunduh dari GitHub. Mesin video diunduh dari PyPI saat Anda mengeklik, atau sekali sehari jika Anda mengaktifkannya.
+- “Periksa koneksi” menghubungi situs unduhan. Jika gagal, aplikasi juga membuka halaman uji di captive.apple.com untuk mengetahui apakah masalahnya ada di jaringan Anda. Mengunduh galeri akan menghubungi situsnya dan server yang menyimpan gambar.
 - Plugin dapat menghubungi situs yang dinyatakannya. Aplikasi menampilkan situs-situs ini sebelum Anda menambahkan plugin.
 - Setiap layanan ini melihat alamat IP Anda dan waktu permintaan. Aplikasi tidak menyertakan nama, alamat email, atau nomor perangkat. Jika Anda tidak memakai suatu fitur, layanannya tidak dihubungi.
 
@@ -99,6 +104,8 @@ Ekstensi tidak berjalan di jendela pribadi kecuali Anda mengizinkannya di pengat
 - Semua ini nonaktif pada awalnya. Baris perintah dan antarmuka aria2 hanya berfungsi di Mac ini. Mac Anda sendiri yang menyediakan halaman ponsel ke jaringan lokal Anda, bukan melalui server lain.
 - Permintaan dari ponsel ditandatangani tetapi tidak dienkripsi, jadi orang lain di jaringan yang sama mungkin melihat nama file dan tautan. Kuncinya ada di folder FluxLocal, dan Anda dapat mencabut akses semua ponsel kapan saja.
 - Peramban di ponsel menyimpan kuncinya sendiri agar Anda tidak perlu memindai kode lagi. Untuk menghapusnya, bersihkan data halaman itu di peramban. Gunakan fitur ini hanya di jaringan yang Anda percayai.
+- Selama jendela perangkat terdekat terbuka, atau jika Anda mengizinkan penerimaan setelah jendela ditutup, Mac Anda memberitahukan nama dan alamatnya ke jaringan lokal. Orang lain di jaringan itu dapat melihatnya. File berpindah langsung dari perangkat ke perangkat, tidak melalui server di internet.
+- Transfer antara dua aplikasi dienkripsi, kecuali perangkat lain menonaktifkannya. Halaman untuk browser tidak dienkripsi, jadi gunakan hanya di jaringan tepercaya.
 - Asisten AI yang Anda hubungkan dapat melihat daftar unduhan Anda. Kebijakan privasi penyedianya berlaku untuk apa yang dilakukannya dengan daftar itu.
 
 ## 9. Yang tidak dilakukan aplikasi

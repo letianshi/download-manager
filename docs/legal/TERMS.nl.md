@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Geldig vanaf: 2026-12-31
+Geldig vanaf: 2027-01-01
 
 ## In het kort
 
@@ -70,11 +70,14 @@ Als je de app gebruikt, mag je niet:
 
 Hetzelfde geldt voor alles wat je doet via een plug-in, een script, een AI-assistent of een aangepaste versie van de app.
 
+Dezelfde regels gelden als je bestanden uitwisselt met apparaten in de buurt. Stuur alleen wat je mag delen en accepteer alleen bestanden van mensen die je kent.
+
 ## 6. BitTorrent
 
 - **BitTorrent uploadt tijdens het downloaden.** Als je een torrent of magnetlink downloadt, stuurt de app de delen die je al hebt naar anderen. In veel landen is het uploaden van een werk zonder toestemming op zich al een inbreuk. Het uploaden stopt als de download klaar is of is gepauzeerd, tenzij je kiest om te blijven delen. Je kunt de uploadsnelheid beperken in de opties.
 - Andere mensen in dezelfde torrent kunnen je IP-adres zien. Rechthebbenden en anderen kunnen meekijken. De app verbergt je adres niet en je proxyinstelling geldt niet voor BitTorrent.
 - Niemand controleert wat er in een torrent zit. De naam kan onjuist zijn en de bestanden kunnen schadelijk zijn. Open bestanden alleen als je de herkomst vertrouwt.
+- Als je een torrent maakt, deel dan alleen inhoud die je mag verspreiden. Wie hem ontvangt, kan hem doorgeven en je kunt hem niet terughalen.
 
 ## 7. De browserextensie
 
@@ -94,6 +97,7 @@ Hetzelfde geldt voor alles wat je doet via een plug-in, een script, een AI-assis
 ## 9. Resultaten van bewerkingen
 
 - Spraakherkenning, omzetten, fragmenten, automatische namen, het zoeken naar dubbele bestanden en het weghalen van sponsorfragmenten gaan automatisch en kunnen fouten maken. **Controleer het resultaat voordat je het voor iets belangrijks gebruikt of het origineel verwijdert.**
+- Vertaalde ondertitels komen van macOS en kunnen ook fouten bevatten.
 - Sponsorfragmenten worden gemarkeerd door de gebruikers van SponsorBlock, niet door de auteur. Makers leven vaak van sponsoring, dus houd daar rekening mee.
 - Een gelijke controlesom laat zien dat een bestand hetzelfde is als het bestand waarvoor de som is berekend. Ze laat niet zien dat het bestand veilig is. De app scant bestanden niet op malware.
 
@@ -115,7 +119,7 @@ De broncode van de componenten waarvan de licentie dat vereist, wordt naast het 
 
 **De maker kan updates uitbrengen, maar hoeft dat niet. Er is geen belofte van ondersteuning, of dat de app werkt met toekomstige systemen, browsers of sites.**
 
-- De app installeert nooit zelf een update. Wil je van nieuwe versies weten, schakel dan de versiecontrole in of kijk op de projectpagina. Nieuwe versies kunnen beveiligingsproblemen oplossen, dus het is verstandig de app bij te werken.
+- De app installeert alleen een nieuwe versie van zichzelf als je op de knop klikt. De video-engine (yt-dlp) wordt bijgewerkt als je klikt of, als je dat aanzet, één keer per dag. Nieuwe versies kunnen beveiligingsproblemen oplossen, dus houd de app bij voorkeur actueel.
 - Een nieuwe versie kan functies wijzigen of weghalen. Je kunt een eerdere versie blijven gebruiken onder de voorwaarden die erbij hoorden, op eigen risico.
 - Haal de app alleen van de projectpagina op GitHub. Voor kopieën van elders kan de auteur niet instaan. Bij elke versie horen controlesommen die je kunt vergelijken.
 - De app is niet ondertekend of genotariseerd met een ontwikkelaarscertificaat van Apple, dus macOS kan niet bevestigen wie de app heeft gemaakt. Jij beslist of je de app opent. Alle broncode is openbaar en je kunt de app zelf bouwen.

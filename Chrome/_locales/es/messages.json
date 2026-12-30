@@ -541,5 +541,23 @@
 },
 "s170": {
 "message": "Contraer"
+},
+"s171": {
+"message": "Aceptar"
+},
+"s172": {
+"message": "Aceptar"
+},
+"s173": {
+"message": "Rechazar"
+},
+"s174": {
+"message": "Enviar"
+},
+"s175": {
+"message": "Automático"
+},
+"s176": {
+"message": "Actualizaciones"
 }
 }

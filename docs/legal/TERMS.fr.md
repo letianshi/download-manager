@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Date d’entrée en vigueur : 2026-12-31
+Date d’entrée en vigueur : 2027-01-01
 
 ## En bref
 
@@ -70,11 +70,14 @@ Lorsque vous utilisez l'app, vous ne devez pas :
 
 Il en va de même pour tout ce que vous faites au moyen d'un module, d'un script, d'un assistant IA ou d'une version modifiée de l'app.
 
+Les mêmes règles valent lorsque vous échangez des fichiers avec des appareils à proximité. N’envoyez que ce que vous pouvez partager et n’acceptez que les fichiers de personnes que vous connaissez.
+
 ## 6. BitTorrent
 
 - **BitTorrent envoie des données pendant qu’il télécharge.** Quand vous téléchargez un torrent ou un lien magnet, l’app envoie à d’autres personnes les parties que vous avez déjà. Dans de nombreux pays, envoyer une œuvre sans autorisation est en soi une contrefaçon. L’envoi s’arrête quand le téléchargement est terminé ou en pause, sauf si vous activez le partage après téléchargement. Vous pouvez limiter la vitesse d’envoi dans les options.
 - Les autres personnes du même torrent peuvent voir votre adresse IP. Des titulaires de droits et d'autres personnes peuvent observer. L'app ne masque pas votre adresse, et votre réglage de proxy ne s'applique pas à BitTorrent.
 - Personne ne vérifie ce que contient un torrent. Son nom peut être faux et ses fichiers peuvent être nuisibles. N'ouvrez des fichiers que si vous avez confiance en leur origine.
+- Si vous créez un torrent, ne partagez que des contenus que vous avez le droit de diffuser. Toute personne qui le reçoit peut le transmettre, et vous ne pourrez plus le retirer.
 
 ## 7. L'extension du navigateur
 
@@ -94,6 +97,7 @@ Il en va de même pour tout ce que vous faites au moyen d'un module, d'un script
 ## 9. Résultats des traitements
 
 - La reconnaissance vocale, la conversion, les extraits, les noms automatiques, la recherche de doublons et le retrait des passages sponsorisés sont automatiques et peuvent se tromper. **Vérifiez le résultat avant de l'utiliser pour quelque chose d'important ou de supprimer l'original.**
+- Les sous-titres traduits viennent de macOS et peuvent aussi contenir des erreurs.
 - Les passages sponsorisés sont signalés par les utilisateurs de SponsorBlock, pas par l'auteur. Beaucoup de créateurs vivent du sponsoring, pensez-y.
 - Une somme de contrôle identique montre que le fichier est celui pour lequel elle a été calculée. Elle ne montre pas qu'il est sûr. L'app ne recherche pas de logiciels malveillants dans les fichiers.
 
@@ -115,7 +119,7 @@ Le code source des composants dont la licence l'exige est proposé à côté du 
 
 **L’auteur peut publier des mises à jour, mais n’y est pas tenu. Il ne promet ni assistance, ni que l’app fonctionnera avec de futurs systèmes, navigateurs ou sites.**
 
-- L'app n'installe jamais une mise à jour d'elle-même. Pour connaître les nouvelles versions, activez la vérification de version ou consultez la page du projet. Une nouvelle version peut corriger des problèmes de sécurité, il est donc conseillé de tenir l'app à jour.
+- L’app n’installe une nouvelle version d’elle-même que lorsque vous cliquez sur le bouton. Le moteur vidéo (yt-dlp) est mis à jour quand vous cliquez ou, si vous l’activez, une fois par jour. Les nouvelles versions peuvent corriger des problèmes de sécurité, il est donc conseillé de garder l’app à jour.
 - Une nouvelle version peut modifier ou retirer des fonctions. Vous pouvez continuer à utiliser une version antérieure selon les conditions qui l'accompagnaient, à vos propres risques.
 - Procurez-vous l'app uniquement sur la page du projet sur GitHub. L'auteur ne peut pas répondre de copies venant d'ailleurs. Chaque version est accompagnée de sommes de contrôle que vous pouvez comparer.
 - L'app n'est ni signée ni notariée avec un certificat de développeur Apple, macOS ne peut donc pas confirmer qui l'a créée. C'est à vous de décider de l'ouvrir. Tout le code source est public et vous pouvez compiler l'app vous-même.

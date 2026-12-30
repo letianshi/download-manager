@@ -8,7 +8,7 @@
 
 <a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-sv.webp" height="60" alt="Hämta för Mac"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -86,7 +86,7 @@ Försvann Wi-Fi eller gick Mac-datorn i vila? Appen fortsätter av sig själv. D
 
 ## Installera Download Manager
 
-Kräver en Mac med Apple-chip (M1 eller senare) och macOS 14 eller senare.
+Kräver macOS 14 eller senare. Det finns en version för Apple-chip (M1 eller senare) och en för Intel.
 
 ### Terminal
 
@@ -128,9 +128,10 @@ Följ stegen i Download Manager för att ansluta Chrome:
 - **Snabb.** Delar upp stora filer i segment, med upp till 32 anslutningar per fil.
 - **Hämtning:** flera adresser till en fil, köer och schemaläggare, flera och numrerade länkar, Metalink, BitTorrent och magnetlänkar, MD5- och SHA-kontroll.
 - **Källor:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, webbplatshämtare och insticksprogram.
-- **Video och ljud:** inspelning av HLS-sändningar, klipp, undertexter, spellistor, M4A och MP3, HEVC-komprimering, GIF och undertexter från tal på din Mac (macOS 26 eller senare).
+- **Video och ljud:** inspelning av HLS/DASH-sändningar, klipp, undertexter, spellistor, M4A och MP3, HEVC-komprimering, GIF och undertexter från tal på din Mac (macOS 26 eller senare).
 - **Ordning och automatisering:** kategorier, automatiska namn, webbplatsregler, uppackning, dubblettsökning, prenumerationer, hastighetsgränser efter klockslag, genvägar och säkerhetskopia av inställningar.
 - **Styrning:** telefon, kommandorad, AI-assistenter (MCP) och aria2-skript. Allt är avstängt från början.
+- **Dessutom:** utbyta filer med enheter i närheten (LocalSend), hämta bildgallerier, plocka enstaka filer ur en ZIP på nätet, översätta undertexter på din Mac (macOS 15 eller senare), dela upp videor efter kapitel, skapa torrenter och hämta enbart via VPN.
 - **Privat.** Inget konto, inga annonser och ingen användningsanalys. Tillägget läser inte kakor.
 
 <a id="limits"></a>
@@ -139,6 +140,7 @@ Följ stegen i Download Manager för att ansluta Chrome:
 
 - Innehåll med DRM, som Netflix och Spotify, stöds inte. Appen kringgår inte betalning, inloggning eller mänsklig verifiering.
 - Webbplatser ändras ofta, så alla fungerar inte. Appen har hittills testats på en Mac, och översättningarna har inte granskats av modersmålstalare.
+- Intel-versionen har ännu inte provats på en Intel-Mac.
 
 <a id="faq"></a>
 

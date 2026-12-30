@@ -10,7 +10,7 @@
 
 or [install it with one line in Terminal](#install)
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon and Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -64,6 +64,9 @@ Wi-Fi dropped, or the Mac went to sleep? Download Manager continues by itself. Y
 | **Keep only the sound, or one scene** | Saves M4A or MP3, cuts clips, and turns speech into subtitles on your Mac |
 | **Pick files from GitHub, Hugging Face or Google Drive** | Paste the link and tick the files you want |
 | **Add a download from your phone** | Open the page your Mac shows on your own network and paste the link |
+| **Take one file out of a huge ZIP** | Reads the list inside the online ZIP and downloads only what you tick |
+| **Send files between your devices** | Exchanges files with phones and computers on the same Wi‑Fi, also with the LocalSend app |
+| **Watch with subtitles in your language** | Translates subtitles on your Mac and can keep both languages |
 | **Let an AI assistant do it** | Connect one through MCP, or use the `dm` command |
 
 > [!IMPORTANT]
@@ -90,7 +93,7 @@ Wi-Fi dropped, or the Mac went to sleep? Download Manager continues by itself. Y
 
 ## Install
 
-Requires ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠macOS 14 or later and a Mac with Apple silicon (M1 or later).
+Requires ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠macOS 14 or later. There are separate versions for Apple silicon (M1 or later) and for Intel.
 
 ### Terminal
 
@@ -98,17 +101,17 @@ Requires ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​�
 curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | bash
 ```
 
-The script downloads the latest release, checks its SHA-256 and installs it to Applications. It needs no administrator password and changes no system settings. To update, quit the app and run the same line again.
+The script picks the version for your Mac, downloads the latest release, checks its SHA-256 and installs it to Applications. It needs no administrator password and changes no system settings. To update later, choose Help → Updates in the app, or quit it and run the same line again.
 
 Installin⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠g this way usually skips the check macOS makes on apps downloaded from the internet, so you may want to read [install.sh](install.sh) first.
 
 ### Disk image
 
-1. Download the dmg from [Releases](https://github.com/letianshi/download-manager/releases/latest), open it and drag Download Manager to Applications.
+1. Download the dmg from [Releases](https://github.com/letianshi/download-manager/releases/latest). On an Intel Mac, take the one with “Intel” in its name. Open it and drag Download Manager to Applications.
 2. Open the app. It isn't notarized by Apple, so macOS says it can't verify the developer. Click **Done**.
 3. Go to **System Settings → Privacy & Security**, scroll down to Download Manager and click **Open Anyway**. You only do this once.
 
-The disk image includes an install guide in 32 languages. To update, quit the app and replace the copy in Applications. Your downloads and settings are kept.
+The disk image includes an install guide in 32 languages. To update, use the button in the app, or quit the app and replace the copy in Applications. Your downloads and settings are kept.
 
 ### Connect your browser
 
@@ -131,27 +134,26 @@ Microsoft Edge, Brave, Vivaldi, Opera, Arc and Chromium can use the same extensi
 
 | Area | What you get |
 | --- | --- |
-| **Downloading** | Splits a file into segments, with up to 32 connections · checks that the file hasn't changed before continuing · several addresses for one file · speed limits you can change while downloading · queues and scheduler · batch and numbered links such as `photo[001-100].jpg` · Metalink · BitTorrent and magnet links · MD5 and SHA checksums, including those a site publishes |
-| **Sources** | Choose files from GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV and SFTP · site grabber · all images and videos on a page · [plug-ins](docs/plugins.md) |
-| **Video and audio** | HLS live recording · clips · subtitles and playlists · M4A and MP3 · HEVC compression · GIF · MKV and TS to MP4 without re-encoding · embedded subtitles, covers and chapters · speech to subtitles on your Mac (macOS 26 or later) |
-| **Organizing** | Categories · naming patterns · site rules for speed, connections, proxy and folder · move and rename from the list · ZIP extraction with saved passwords · duplicate finder · statistics |
-| **Automation** | Subscriptions to podcasts, RSS, channels and playlists · speed limits by hour · shortcuts after each download · watched folder for torrents · settings backup |
-| **Control** | [Phone, command line, AI assistants (MCP) and aria2 scripts](docs/automation.md) · Share menu · Services · Shortcuts |
+| **Downloading** | Splits a file into segments, with up to 32 connections · checks that the file hasn't changed before continuing · several addresses for one file · speed limits you can change while downloading · queues and scheduler · batch and numbered links such as `photo[001-100].jpg` · Metalink · BitTorrent and magnet links · making torrents · MD5 and SHA checksums, including those a site publishes · speed graph · pausing on a phone hotspot · downloading only through a VPN · a check that explains why a site can't be reached |
+| **Sources** | Choose files from GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV and SFTP · single files from an online ZIP · image galleries · site grabber · all images and videos on a page · [plug-ins](docs/plugins.md) |
+| **Video and audio** | HLS and DASH live recording · H.264 or AV1 · clips · splitting by chapter · subtitles and playlists · M4A, MP3, FLAC and Opus · HEVC compression · GIF · MKV and TS to MP4 without re-encoding · embedded subtitles, covers and chapters · speech to subtitles on your Mac (macOS 26 or later) · subtitle translation on your Mac (macOS 15 or later) |
+| **Organizing** | Categories · naming patterns · site rules for speed, connections, proxy and folder · move and rename from the list · ZIP extraction with saved passwords · duplicate finder · reminder when you already have a file · statistics |
+| **Automation** | Subscriptions to podcasts, RSS, channels and playlists · speed limits by hour · shortcuts after each download · watched folder for torrents · settings backup · moving unfinished downloads to another Mac |
+| **Control** | [Phone, command line, AI assistants (MCP) and aria2 scripts](docs/automation.md) · exchanging files with nearby devices (LocalSend) · Share menu · Services · Shortcuts |
 | **Mac** | Light and dark appearance · Dock and menu bar progress · notifications · Quick Look · drag files out of the list · developer signature check · Finder tags · [VoiceOver, full keyboard control, larger text and higher contrast](docs/accessibility.md) · keeps the Mac awake while downloading · 32 languages |
 
 ## Limits
 
 - DRM-protected media, such as Netflix and Spotify, isn't supported. Download Manager doesn't get around payment, sign-in or human verification.
 - Sites change often, so not every site will work.
-- DASH live streams aren't supported yet.
-- So far the app has been tested on one Mac. Reports from other models and from macOS 14 are welcome.
+- So far the app has been tested on one Mac with Apple silicon. The Intel version hasn't been tried on an Intel Mac yet. Reports from other models and from macOS 14 are welcome.
 
 ## Privacy and security
 
 - No account, no ads and no analytics. The author doesn't collect any of your data, and the browser extension doesn't read cookies.
 - The app connects to the sites you download from and the services you choose to use. See the [privacy policy](PRIVACY.md).
 - Phone, command line and aria2 access are off until you turn them on. They can't delete tasks, read your files or change settings.
-- The daily version check is off by default. It only tells you about a new version, and never installs anything.
+- The daily version check is off by default. It only tells you about a new version. The app is updated when you click the button, after the download has been checked.
 - Every release includes `SHA256SUMS.txt`, and you can [build the app yourself](docs/development.md).
 
 ## Questions and answers
@@ -230,7 +232,7 @@ Copyright⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​�
 
 You may study, use, change and share it for noncommercial purposes. **Commercial use is not allowed**, including selling it, charging for access or putting it in a paid product. Keep the Required Notice from LICENSE when you share it. This makes it source-available software, not open source as the OSI defines it.
 
-Download ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠Manager is built with [yt-dlp](https://github.com/yt-dlp/yt-dlp), [FFmpeg](https://ffmpeg.org), [LAME](https://lame.sourceforge.io) and [aria2](https://aria2.github.io). See [THIRD_PARTY.md](THIRD_PARTY.md) for their licenses.
+Download ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠Manager is built with [yt-dlp](https://github.com/yt-dlp/yt-dlp), [FFmpeg](https://ffmpeg.org), [LAME](https://lame.sourceforge.io) [aria2](https://aria2.github.io) and [gallery-dl](https://github.com/mikf/gallery-dl). See [THIRD_PARTY.md](THIRD_PARTY.md) for their licenses.
 
 ## Legal
 

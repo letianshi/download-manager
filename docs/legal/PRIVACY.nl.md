@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Geldig vanaf: 2026-12-31
+Geldig vanaf: 2027-01-01
 
 ## In het kort
 
@@ -35,7 +35,9 @@ Dit beleid geldt voor Download Manager (‘de app’) en de bijbehorende browser
 - Wachtwoorden voor archieven die je bewaart. Alleen je Mac-account kan dat bestand lezen, maar het is niet versleuteld.
 - Statistieken: hoeveel er per dag van elke site klaar was, maximaal 400 dagen lang. Je kunt ze wissen op hun pagina.
 - Spraak voor ondertitels. Die wordt op je Mac herkend en nooit geüpload. macOS kan een spraakmodel van Apple downloaden.
+- Ondertitels worden door macOS op je Mac vertaald en de app uploadt niets. macOS kan talen van Apple downloaden.
 - Reservekopieën van de instellingen, alleen op de plek die je kiest. Er staan je abonnementen, siteregels en mappen in, dus behandel ze als privé.
+- Het bestand om downloads naar een andere Mac te verplaatsen bevat de links en de al gedownloade delen. Geef het alleen aan mensen die je vertrouwt.
 - Het klembord wordt alleen gelezen als je ‘Klembord controleren op downloadlinks’ aanzet.
 - Als je een opdracht kiest die na elke download wordt uitgevoerd, krijgt die het voltooide bestand.
 - Als je een bestand omzet of knipt, maakt de app tijdelijke bestanden en verwijdert die daarna. Wordt de app onderbroken, dan ruimt macOS ze later op.
@@ -82,6 +84,7 @@ De extensie werkt niet in privévensters, tenzij je dat in de browserinstellinge
 
 - **Met BitTorrent kunnen anderen je IP-adres zien en wat je downloadt.** Voor een torrent of magnetlink maakt de app verbinding met de trackers, met mensen die dezelfde inhoud delen en met het openbare BitTorrent-netwerk (DHT), waaraan de app deelneemt via dht.transmissionbt.com.
 - Privétorrents gebruiken geen DHT. Recente DHT-adressen staan in de map FluxLocal. Als je kiest om te blijven delen, wordt een voltooide torrent geüpload tot de gekozen verhouding is bereikt, maximaal 24 uur of tot je de app afsluit. Als je nooit torrents of magnetlinks gebruikt, wordt geen van deze verbindingen gemaakt.
+- Als je een torrent maakt en meteen deelt, kunnen anderen je IP-adres zien totdat je de app sluit of 24 uur voorbij zijn.
 - Niemand kan terughalen wat anderen op deze manier hebben gezien of ontvangen. De mensen met wie je gegevens uitwisselt, kunnen overal ter wereld zijn en zijn aan geen enkel privacybeleid gebonden.
 
 ## 7. Diensten die je zelf kiest
@@ -91,6 +94,8 @@ De extensie werkt niet in privévensters, tenzij je dat in de browserinstellinge
 - Abonnementen controleren elk adres waarop je bent geabonneerd één keer per uur zolang de app open is.
 - Als je de openbare trackerlijst aanzet, wordt die één keer per dag van GitHub gedownload. Privétorrents gebruiken die niet.
 - Als je de versiecontrole aanzet, vraagt de app GitHub één keer per dag naar het nieuwste versienummer.
+- Als je de app bijwerkt, wordt die van GitHub gedownload. De video-engine wordt van PyPI gedownload als je klikt, of één keer per dag als je dat aanzet.
+- ‘Verbinding controleren’ maakt verbinding met de site van de download. Lukt dat niet, dan opent de app ook een testpagina op captive.apple.com om te zien of het probleem in je netwerk zit. Bij het downloaden van een galerij wordt verbinding gemaakt met de site en de servers met de afbeeldingen.
 - Plug-ins kunnen verbinding maken met de sites die ze opgeven. De app toont die sites voordat je een plug-in toevoegt.
 - Elk van deze diensten ziet je IP-adres en het tijdstip van het verzoek. De app stuurt geen naam, e-mailadres of apparaatnummer mee. Gebruik je een functie niet, dan wordt er geen contact gemaakt met de dienst erachter.
 
@@ -99,6 +104,8 @@ De extensie werkt niet in privévensters, tenzij je dat in de browserinstellinge
 - Dit staat allemaal standaard uit. De opdrachtregel en de aria2-koppeling werken alleen op deze Mac. Je Mac levert de telefoonpagina zelf aan je lokale netwerk, niet via een andere server.
 - Verzoeken van de telefoon zijn ondertekend maar niet versleuteld, dus anderen op hetzelfde netwerk kunnen bestandsnamen en links zien. De sleutels staan in de map FluxLocal en je kunt alle telefoons op elk moment intrekken.
 - De browser van de telefoon bewaart zijn sleutel, zodat je de code niet opnieuw hoeft te scannen. Wis de browsergegevens van die pagina om de sleutel te verwijderen. Gebruik deze functie alleen op netwerken die je vertrouwt.
+- Zolang het venster voor apparaten in de buurt open is, of als je ontvangen na het sluiten toestaat, maakt je Mac zijn naam en adres bekend in het lokale netwerk. Anderen in dat netwerk kunnen die zien. Bestanden gaan rechtstreeks van apparaat naar apparaat, niet via een server op internet.
+- Overdrachten tussen twee apps zijn versleuteld, tenzij het andere apparaat dat heeft uitgezet. De pagina voor browsers is niet versleuteld, dus gebruik die alleen op netwerken die je vertrouwt.
 - Een AI-assistent die je koppelt, kan je downloadlijst zien. Voor wat die ermee doet, geldt het privacybeleid van de aanbieder.
 
 ## 9. Wat de app niet doet

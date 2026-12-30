@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Effective⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ date: 2026-12-31
+Effective⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ date: 2027-01-01
 
 ## In short
 
@@ -35,7 +35,9 @@ This policy covers Download Manager (“the app”) and its browser extension.
 - Archive passwords you save. Only your Mac account can read the file, but it isn't encrypted.
 - Statistics: how much finished each day from each site, for up to 400 days. You can clear them on their page.
 - Speech for subtitles. It is recognised on your Mac and never uploaded. macOS may download a speech model from Apple.
+- Subtitles are translated by macOS on your Mac, and the app uploads nothing. macOS may download languages from Apple.
 - Settings backups, saved only where you choose. They list your subscriptions, site rules and folders, so treat them as private.
+- The file for moving downloads to another Mac contains the links and the parts downloaded so far. Give it only to people you trust.
 - The clipboard is read only if you turn on “Watch the clipboard for download links”.
 - If you choose a shortcut to run after each download, the finished file is passed to it.
 - When you convert or cut a file, the app makes temporary files and deletes them afterwards. If the app is interrupted, macOS removes them later.
@@ -82,6 +84,7 @@ The extension doesn't work in private windows unless you allow it in the browser
 
 - **With BitTorrent, other people can see your IP address and what you are downloading.** For a torrent or magnet link, the app connects to its trackers, to people sharing the same content and to the public BitTorrent network (DHT), which it joins through dht.transmissionbt.com.
 - Private torrents don't use DHT. Recent DHT addresses are kept in the FluxLocal folder. If you turn on seeding, a finished torrent is uploaded until it reaches the ratio you chose, for up to 24 hours or until you quit. If you never use torrents or magnet links, none of these connections are made.
+- If you create a torrent and share it right away, others can see your IP address until you quit the app or 24 hours have passed.
 - Nobody can take back what others have seen or received this way. The people you exchange data with may be anywhere in the world, and no privacy policy binds them.
 
 ## 7. Services you choose to use
@@ -91,6 +94,8 @@ The extension doesn't work in private windows unless you allow it in the browser
 - Subscriptions contact each address you subscribed to once an hour while the app is open.
 - If you turn on the public tracker list, it is downloaded from GitHub once a day. Private torrents don't use it.
 - If you turn on the version check, the app asks GitHub for the latest version number once a day.
+- When you update the app, it is downloaded from GitHub. The video engine is downloaded from PyPI when you click, or once a day if you turn that on.
+- “Check connection” contacts the site of the download. If that fails, it also opens a test page at captive.apple.com to find out whether the problem is in your network. Downloading a gallery contacts its site and the servers that hold the images.
 - Plug-ins can contact the sites they declare. The app shows these sites before you add a plug-in.
 - Each of these services sees your IP address and the time of the request. The app sends no name, email address or device number with it. If you don't use a feature, its service isn't contacted.
 
@@ -99,6 +104,8 @@ The extension doesn't work in private windows unless you allow it in the browser
 - All of these are off by default. The command line and the aria2 interface work only on this Mac. Your Mac serves the phone page to your local network, not through any other server.
 - Phone requests are signed but not encrypted, so others on the same network may see file names and links. The keys are in the FluxLocal folder, and you can revoke all phones at any time.
 - The phone's browser saves its key so that you don't have to scan the code again. Clear the browser's data for that page to remove it. Use this feature only on networks you trust.
+- While the window for nearby devices is open, or if you let the app receive files after you close it, your Mac tells your local network its name and address. Others on that network can see them. Files go straight from device to device, not through a server on the internet.
+- Transfers between two apps are encrypted unless the other device has turned that off. The page for browsers isn't encrypted, so use it only on networks you trust.
 - An AI assistant you connect can see your download list. Its provider's privacy policy applies to what it does with it.
 
 ## 9. What the app doesn't do

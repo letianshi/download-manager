@@ -46,6 +46,6 @@ Test only on your own devices, with your own accounts and data. Don't attack web
 - Those interfaces can't delete tasks, read your files or change settings.
 - Plug-ins run separately, without access to your files, settings or site logins.
 - Site passwords are kept in the macOS keychain.
-- The app never installs an update by itself. Each release has a list of SHA-256 checksums.
+- The app updates itself only when you click the button, and compares the download with the SHA-256 list of the release. The video engine can be updated every day if you turn that on; it is compared with the checksum on PyPI.
 
 The [privacy policy](PRIVACY.md) describes what is stored and which connections the app makes.

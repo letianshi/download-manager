@@ -163,3 +163,20 @@ enum Release{
   guard let a=parts(tag),let b=parts(old) else{return false};return b.lexicographicallyPrecedes(a)
  }
 }
+extension Cue{
+ // SRT ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠和 WebVTT 都能读；去掉样式标记
+ static func read(_ s:String)->[Cue]{
+  func time(_ t:Substring)->Double?{
+   let p=(t.trimmingCharacters(in:.whitespaces).split(separator:" ").first ?? "").replacingOccurrences(of:",",with:".").split(separator:":").map{Double($0)}
+   return (2...3).contains(p.count) && !p.contains{$0==nil} ? p.reduce(0){$0*60+$1!}:nil
+  }
+  let lines=s.replacingOccurrences(of:"\r\n",with:"\n").replacingOccurrences(of:"\r",with:"\n").components(separatedBy:"\n");var out=[Cue](),i=0
+  while i<lines.count{
+   guard let r=lines[i].range(of:"-->"),let a=time(lines[i][..<r.lowerBound]),let b=time(lines[i][r.upperBound...]) else{i+=1;continue}
+   i+=1;var text=[String]();while i<lines.count,!lines[i].trimmingCharacters(in:.whitespaces).isEmpty{text.append(lines[i]);i+=1}
+   let t=text.joined(separator:"\n").replacingOccurrences(of:"<[^>]*>|\\{\\\\[^}]*\\}",with:"",options:.regularExpression).replacingOccurrences(of:"&amp;",with:"&").replacingOccurrences(of:"&lt;",with:"<").replacingOccurrences(of:"&gt;",with:">").replacingOccurrences(of:"&nbsp;",with:" ").trimmingCharacters(in:.whitespacesAndNewlines)
+   if !t.isEmpty,b>a{out.append(Cue(from:a,to:b,text:t))}
+  }
+  return out
+ }
+}

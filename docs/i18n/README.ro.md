@@ -8,7 +8,7 @@
 
 <a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-ro.webp" height="60" alt="Descarcă pentru Mac"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -86,7 +86,7 @@ A căzut Wi-Fi-ul sau Mac-ul a intrat în repaus? Aplicația continuă singură.
 
 ## Instalați Download Manager
 
-Necesită un Mac cu cip Apple (M1 sau mai nou) și macOS 14 sau mai nou.
+Necesită macOS 14 sau mai nou. Există o versiune pentru cip Apple (M1 sau mai nou) și una pentru Intel.
 
 ### Terminal
 
@@ -128,9 +128,10 @@ Urmați pașii din Download Manager pentru a conecta Chrome:
 - **Rapid.** Împarte fișierele mari în segmente, cu până la 32 de conexiuni pe fișier.
 - **Descărcare:** mai multe adrese pentru un fișier, cozi și planificator, linkuri multiple și numerotate, Metalink, BitTorrent și linkuri magnet, sume MD5 și SHA.
 - **Surse:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, captură de site-uri și pluginuri.
-- **Video și sunet:** înregistrare HLS în direct, fragmente, subtitrări, liste de redare, M4A și MP3, compresie HEVC, GIF și subtitrări din vorbire pe Mac (macOS 26 sau mai nou).
+- **Video și sunet:** înregistrare HLS/DASH în direct, fragmente, subtitrări, liste de redare, M4A și MP3, compresie HEVC, GIF și subtitrări din vorbire pe Mac (macOS 26 sau mai nou).
 - **Organizare și automatizare:** categorii, nume automate, reguli pe site, extragerea arhivelor, căutarea duplicatelor, abonamente, limite de viteză pe ore, scurtături și copie a setărilor.
 - **Control:** telefon, linie de comandă, asistenți AI (MCP) și scripturi aria2. La început totul este dezactivat.
+- **În plus:** schimb de fișiere cu dispozitive din apropiere (LocalSend), descărcarea galeriilor de imagini, extragerea câtorva fișiere dintr-un ZIP online, traducerea subtitrărilor pe Mac (macOS 15 sau mai nou), împărțirea videoclipurilor pe capitole, crearea de torrente și descărcarea numai prin VPN.
 - **Privat.** Fără cont, fără reclame și fără analiza utilizării. Extensia nu citește cookie-urile.
 
 <a id="limits"></a>
@@ -139,6 +140,7 @@ Urmați pașii din Download Manager pentru a conecta Chrome:
 
 - Conținutul protejat cu DRM, precum Netflix și Spotify, nu este acceptat. Aplicația nu ocolește plata, autentificarea sau verificarea umană.
 - Site-urile se schimbă des și nu toate vor funcționa. Aplicația a fost testată până acum pe un singur Mac, iar traducerile nu au fost revizuite de vorbitori nativi.
+- Versiunea pentru Intel nu a fost încă încercată pe un Mac cu Intel.
 
 <a id="faq"></a>
 

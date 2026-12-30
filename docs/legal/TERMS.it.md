@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-In vigore dal: 2026-12-31
+In vigore dal: 2027-01-01
 
 ## In breve
 
@@ -70,11 +70,14 @@ Quando usi l'app, non devi:
 
 Lo stesso vale per tutto ciò che fai tramite un plug-in, uno script, un assistente IA o una versione modificata dell'app.
 
+Le stesse regole valgono quando scambi file con dispositivi vicini. Invia solo ciò che puoi condividere e accetta file solo da persone che conosci.
+
 ## 6. BitTorrent
 
 - **BitTorrent invia dati mentre scarica.** Quando scarichi un torrent o un link magnet, l’app invia ad altre persone le parti che hai già. In molti paesi caricare un’opera senza permesso è di per sé una violazione. L’invio si ferma quando il download termina o è in pausa, a meno che tu non scelga di continuare a condividere. Puoi limitare la velocità di invio nelle opzioni.
 - Le altre persone nello stesso torrent possono vedere il tuo indirizzo IP. I titolari dei diritti e altri potrebbero osservare. L'app non nasconde il tuo indirizzo e la tua impostazione proxy non vale per BitTorrent.
 - Nessuno controlla che cosa c'è in un torrent. Il nome può essere sbagliato e i file possono essere dannosi. Apri i file solo se ti fidi della loro provenienza.
+- Se crei un torrent, condividi solo contenuti che hai il diritto di distribuire. Chi lo riceve può passarlo ad altri e non potrai più ritirarlo.
 
 ## 7. L'estensione del browser
 
@@ -94,6 +97,7 @@ Lo stesso vale per tutto ciò che fai tramite un plug-in, uno script, un assiste
 ## 9. Risultati delle elaborazioni
 
 - Riconoscimento vocale, conversione, ritagli, nomi automatici, ricerca dei duplicati e rimozione dei segmenti sponsorizzati sono automatici e possono sbagliare. **Controlla il risultato prima di usarlo per qualcosa di importante o di eliminare l'originale.**
+- I sottotitoli tradotti vengono da macOS e possono contenere errori.
 - I segmenti sponsorizzati sono segnalati dagli utenti di SponsorBlock, non dall'autore. Molti creatori vivono di sponsorizzazioni, tienilo presente.
 - Un checksum uguale dimostra che il file è lo stesso per cui è stato calcolato. Non dimostra che il file sia sicuro. L'app non cerca software dannoso nei file.
 
@@ -115,7 +119,7 @@ Il codice sorgente dei componenti le cui licenze lo richiedono è offerto accant
 
 **L’autore può pubblicare aggiornamenti ma non è tenuto a farlo. Non si promette assistenza, né che l’app funzioni con sistemi, browser o siti futuri.**
 
-- L'app non installa mai un aggiornamento da sola. Se vuoi sapere delle nuove versioni, attiva il controllo della versione o guarda la pagina del progetto. Le nuove versioni possono correggere problemi di sicurezza, quindi è bene tenere aggiornata l'app.
+- L’app installa una nuova versione di sé stessa solo quando fai clic sul pulsante. Il motore video (yt-dlp) si aggiorna quando fai clic oppure, se lo attivi, una volta al giorno. Le nuove versioni possono risolvere problemi di sicurezza, quindi è bene tenere l’app aggiornata.
 - Una nuova versione può cambiare o togliere funzioni. Puoi continuare a usare una versione precedente secondo i termini che la accompagnavano, a tuo rischio.
 - Procurati l'app solo dalla pagina del progetto su GitHub. L'autore non può garantire per copie provenienti da altrove. Ogni versione comprende checksum che puoi confrontare.
 - L'app non è firmata né autenticata con un certificato per sviluppatori Apple, quindi macOS non può confermare chi l'ha creata. Decidi tu se aprirla. Tutto il codice sorgente è pubblico e puoi compilare l'app da te.

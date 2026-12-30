@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Tarikh berkuat kuasa: 2026-12-31
+Tarikh berkuat kuasa: 2027-01-01
 
 ## Secara ringkas
 
@@ -70,11 +70,14 @@ Semasa menggunakan aplikasi, anda tidak boleh:
 
 Peraturan yang sama terpakai kepada semua yang anda lakukan melalui pemalam, skrip, pembantu AI atau versi aplikasi yang diubah.
 
+Peraturan yang sama terpakai apabila anda bertukar fail dengan peranti berdekatan. Hantar hanya yang boleh anda kongsi, dan terima fail hanya daripada orang yang anda kenali.
+
 ## 6. BitTorrent
 
 - **BitTorrent memuat naik semasa memuat turun.** Apabila anda memuat turun torrent atau pautan magnet, aplikasi menghantar bahagian yang sudah anda miliki kepada orang lain. Di banyak negara, memuat naik karya tanpa kebenaran sudah merupakan pelanggaran. Muat naik berhenti apabila muat turun selesai atau dijeda, melainkan anda menghidupkan perkongsian berterusan. Anda boleh mengehadkan kelajuan muat naik dalam pilihan.
 - Orang lain dalam torrent yang sama boleh melihat alamat IP anda. Pemegang hak dan pihak lain mungkin memerhati. Aplikasi tidak menyembunyikan alamat anda, dan tetapan proksi anda tidak terpakai kepada BitTorrent.
 - Tiada sesiapa memeriksa kandungan torrent. Namanya mungkin salah dan failnya mungkin berbahaya. Buka fail hanya jika anda mempercayai sumbernya.
+- Jika anda mencipta torrent, kongsi hanya kandungan yang anda berhak edarkan. Sesiapa yang menerimanya boleh menyebarkannya, dan anda tidak boleh menariknya balik.
 
 ## 7. Sambungan pelayar
 
@@ -94,6 +97,7 @@ Peraturan yang sama terpakai kepada semua yang anda lakukan melalui pemalam, skr
 ## 9. Hasil pemprosesan
 
 - Pengecaman pertuturan, penukaran, pemotongan, penamaan automatik, pencarian pendua dan pembuangan segmen penaja berjalan secara automatik dan boleh tersilap. **Semak hasilnya sebelum menggunakannya untuk perkara penting atau memadamkan fail asal.**
+- Sari kata terjemahan datang daripada macOS dan juga boleh mengandungi kesilapan.
 - Segmen penaja ditandakan oleh pengguna SponsorBlock, bukan oleh pembuat. Ramai pencipta kandungan hidup daripada tajaan, jadi pertimbangkan hal itu.
 - Hasil tambah semak yang sepadan menunjukkan fail itu sama dengan fail yang dikira hasil tambahnya. Ia tidak menunjukkan bahawa fail itu selamat. Aplikasi tidak mengimbas fail untuk mencari perisian berbahaya.
 
@@ -115,7 +119,7 @@ Kod sumber komponen yang lesennya menghendakinya, bersama perubahan yang dibuat,
 
 **Pembuat boleh menerbitkan kemas kini tetapi tidak wajib. Tiada janji sokongan, atau bahawa aplikasi akan berfungsi dengan sistem, pelayar atau laman pada masa hadapan.**
 
-- Aplikasi tidak pernah memasang kemas kini sendiri. Jika anda ingin tahu tentang versi baharu, hidupkan semakan versi atau lihat halaman projek. Versi baharu mungkin membetulkan masalah keselamatan, jadi elok pastikan aplikasi sentiasa dikemas kini.
+- Aplikasi hanya memasang versi baharunya sendiri apabila anda mengklik butang. Enjin video (yt-dlp) dikemas kini apabila anda mengklik atau, jika anda menghidupkannya, sekali sehari. Versi baharu mungkin membaiki masalah keselamatan, jadi elok pastikan aplikasi sentiasa dikemas kini.
 - Versi baharu mungkin mengubah atau membuang ciri. Anda boleh terus menggunakan versi terdahulu mengikut terma yang disertakan dengannya, atas risiko sendiri.
 - Dapatkan aplikasi hanya dari halaman projek di GitHub. Pembuat tidak dapat menjamin salinan dari tempat lain. Setiap versi disertakan hasil tambah semak yang boleh anda bandingkan.
 - Aplikasi tidak ditandatangani atau disahkan dengan sijil pembangun Apple, jadi macOS tidak dapat mengesahkan siapa yang membuatnya. Anda yang memutuskan sama ada mahu membukanya. Semua kod sumber terbuka kepada umum dan anda boleh membina aplikasi sendiri.

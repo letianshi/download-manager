@@ -5,9 +5,9 @@ import JavaScriptCore
 
 // 从一个链⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠接列出多个文件再选择下载：GitHub、Hugging Face、WebDAV、SFTP、网盘公开链接，以及用户自己装的插件
 struct Listed:Decodable{
- struct File:Decodable,Identifiable{var path:String,url:String,size:Int64?,sum:String?;var id:String{path}}
+ struct File:Decodable,Identifiable{var path:String,url:String,size:Int64?,sum:String?,zip:[Int64]?;var id:String{path}}
  var title:String?,files:[File]?,more:Bool?,error:String?
- static let reasons=["login":"无权访问，请检查登录状态","missing":"没有找到文件，请检查链接","big":"没有找到文件，请检查链接","busy":"服务器繁忙，请稍后继续","https":"授权下载需要 HTTPS","changed":"服务器的身份与上次不同，已停止连接","plugin":"没有找到文件，请检查链接"]
+ static let reasons=["login":"无权访问，请检查登录状态","missing":"没有找到文件，请检查链接","big":"没有找到文件，请检查链接","busy":"服务器繁忙，请稍后继续","range":"这个网站不支持只取一部分，只能下载整个 ZIP","https":"授权下载需要 HTTPS","changed":"服务器的身份与上次不同，已停止连接","plugin":"没有找到文件，请检查链接"]
  var reason:String{Self.reasons[error ?? ""] ?? "连接失败，请稍后再试"}
 }
 // 插件是一⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠个 .js 文件，开头的注释写明名称、适用网站和允许访问的网站：
@@ -74,6 +74,7 @@ final class Picking:ObservableObject{
  static func safe(_ s:String)->[String]{s.split(separator:"/").map{String($0).replacingOccurrences(of:":",with:"_").trimmingCharacters(in:.controlCharacters)}.filter{!$0.isEmpty && $0 != "." && $0 != ".." && $0.utf8.count<240}}
  func load(){
   guard let u=url else{return}
+  if Gate.shared.shut{note=tunnelNote;return}
   turn+=1;let mine=turn;busy=true;note="";files=[];chosen=[]
   var user=user,pw=password
   if pw.isEmpty,let (l,p)=model.siteLogin(u){user=l.user;pw=p}
@@ -128,8 +129,8 @@ extension Model{
   }
   let list=d.files.filter{d.chosen.contains($0.path)},base=list.count>1 && !d.title.isEmpty ? d.folder.appendingPathComponent(d.title):d.folder
   for f in list.reversed(){
-   guard let u=URL(string:f.url),let name=Picking.safe(f.path).last,!items.contains(where:{$0.url==u && $0.file==nil}) else{continue}
-   var x=Item(url:u,name:name,count:conn(u),speedLimit:rate);x.sum=f.sum;x.queued=true;x.queueName=selectedQueue
+   guard let u=URL(string:f.url),let name=Picking.safe(f.path).last,!items.contains(where:{$0.url==u && $0.zip==f.zip && $0.file==nil}) else{continue}
+   var x=Item(url:u,name:name,count:conn(u),speedLimit:rate);x.sum=f.sum;x.zip=f.zip;if let z=f.zip,z.count==5{x.total=z[1];x.count=1};x.queued=true;x.queueName=selectedQueue
    x.folder=list.count>1 ? Picking.safe(f.path).dropLast().reduce(base){$0.appendingPathComponent($1)}:base
    x.category=group(name,u);items.insert(x,at:0);items[0].added=Date()
   }
@@ -153,7 +154,7 @@ struct ListingPage:View{
  var body:some View{
   VStack(alignment:.leading,spacing:10){
    HStack{TextField("地址",text:$d.link).onSubmit{d.load()};Button("显示文件"){d.load()}.disabled(d.url==nil || d.busy)}
-   Text("支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV 和 SFTP 文件夹。").font(.caption).foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
+   Text("支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV 和 SFTP 文件夹、网上的 ZIP 文件。").font(.caption).foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
    HStack{TextField("用户名",text:$d.user);SecureField("密码",text:$d.password)}
    if d.files.isEmpty{
     HStack{if d.busy{ProgressView().controlSize(.small)}else{Text(tr(d.note)).foregroundStyle(.red)}}.frame(minHeight:20)
@@ -190,7 +191,7 @@ struct PluginPage:View{
 extension Worker{
  func sftp(_ item:Item,_ report:@escaping(Int64,Int64,Int)->Void)throws->URL{
   let d=item.dir,part=d.appendingPathComponent("payload");try fm.createDirectory(at:d,withIntermediateDirectories:true)
-  let p=Process(),input=Pipe(),out=Pipe();p.executableURL=python;p.arguments=["-I","-B",helper("listing")];p.currentDirectoryURL=d
+  let p=Process(),input=Pipe(),out=Pipe();p.executableURL=python;p.arguments=["-I","-B",helper("listing")];p.currentDirectoryURL=d;p.environment=Gate.env
   p.standardInput=input;p.standardOutput=out;p.standardError=FileHandle.nullDevice
   let job:[String:Any]=["url":item.url.absoluteString,"user":sshLogin?.0 ?? "","password":sshLogin?.1 ?? "","root":root.path,"part":part.path,"rate":item.speedLimit ?? 0]
   let body=try JSONSerialization.data(withJSONObject:job)+Data("\n".utf8)

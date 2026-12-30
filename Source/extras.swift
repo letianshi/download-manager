@@ -2,7 +2,7 @@
 import SwiftUI
 import AppKit
 
-let engineTools=FileTools.Engine(python:python,script:(Bundle.main.resourceURL ?? Bundle.main.bundleURL).appendingPathComponent("engine.py"),modules:(Bundle.main.resourceURL ?? Bundle.main.bundleURL).appendingPathComponent("modules"))
+var engineTools:FileTools.Engine{FileTools.Engine(python:python,script:(Bundle.main.resourceURL ?? Bundle.main.bundleURL).appendingPathComponent("engine.py"),modules:EngineStore.modules)}
 private var busy=Set<UUID>()
 extension Model{
  // 上次退出⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠时没处理完的，恢复为已完成
@@ -66,10 +66,9 @@ extension Model{
    Divider()
    Button("核对文件…"){self.verify(x)}
    if FileTools.archive(f) != nil{Button("解压"){self.unpack(x)}}
-   if ["视频","音乐"].contains(classify(f.lastPathComponent)){Button("自动生成字幕…"){self.caption(x)}}
+   if ["视频","音乐"].contains(classify(f.lastPathComponent)){Button("自动生成字幕…"){self.caption(x)};Button("翻译字幕…"){self.translate(x)};Button("按章节拆成多个文件"){self.chapters(x)}}
    if classify(f.lastPathComponent)=="视频"{
-    Button("另存为音频（M4A）"){self.process(x){[try FileTools.audio($0,Bundle.main.executableURL!.deletingLastPathComponent().appendingPathComponent("ffmpeg"))]}}
-    Button("另存为音频（MP3）"){self.process(x){[try FileTools.mp3($0,ffmpegTool)]}}
+    self.soundMenu(x)
     self.videoMenu(x)
     if x.stream==true{Button("下载字幕"){self.process(x){try FileTools.subtitles(x.url,x.referer,$0,engineTools)}}}
    }

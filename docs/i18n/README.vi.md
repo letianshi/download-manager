@@ -8,7 +8,7 @@
 
 <a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-vi.webp" height="60" alt="Tải về cho Mac"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -86,7 +86,7 @@ Mất Wi-Fi hoặc Mac ngủ? Ứng dụng tự tải tiếp. Bạn cũng có th
 
 ## Cài đặt Download Manager
 
-Cần máy Mac dùng chip Apple (M1 trở lên) và macOS 14 trở lên.
+Cần macOS 14 trở lên. Có phiên bản riêng cho chip Apple (M1 trở lên) và cho Intel.
 
 ### Terminal
 
@@ -128,9 +128,10 @@ Làm theo các bước trong Download Manager để kết nối Chrome:
 - **Nhanh.** Chia tệp lớn thành nhiều đoạn, tối đa 32 kết nối cho mỗi tệp.
 - **Tải xuống:** nhiều địa chỉ cho một tệp, hàng đợi và lịch, liên kết hàng loạt và đánh số, Metalink, BitTorrent và liên kết magnet, kiểm tra MD5 và SHA.
 - **Nguồn:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, công cụ lấy trang web và plug-in.
-- **Video và âm thanh:** ghi phát trực tiếp HLS, cắt đoạn, phụ đề, danh sách phát, M4A và MP3, nén HEVC, GIF và tạo phụ đề từ lời nói ngay trên Mac (macOS 26 trở lên).
+- **Video và âm thanh:** ghi phát trực tiếp HLS/DASH, cắt đoạn, phụ đề, danh sách phát, M4A và MP3, nén HEVC, GIF và tạo phụ đề từ lời nói ngay trên Mac (macOS 26 trở lên).
 - **Sắp xếp và tự động:** danh mục, đặt tên tự động, quy tắc cho trang web, giải nén, tìm tệp trùng, đăng ký theo dõi, giới hạn tốc độ theo giờ, phím tắt và sao lưu cài đặt.
 - **Điều khiển:** điện thoại, dòng lệnh, trợ lý AI (MCP) và tập lệnh aria2. Ban đầu tất cả đều tắt.
+- **Ngoài ra:** trao đổi tệp với thiết bị ở gần (LocalSend), tải bộ sưu tập ảnh, lấy riêng vài tệp trong ZIP trên mạng, dịch phụ đề trên máy Mac (macOS 15 trở lên), tách video theo chương, tạo torrent và chỉ tải qua VPN.
 - **Riêng tư.** Không tài khoản, không quảng cáo, không phân tích sử dụng. Tiện ích không đọc cookie.
 
 <a id="limits"></a>
@@ -139,6 +140,7 @@ Làm theo các bước trong Download Manager để kết nối Chrome:
 
 - Không hỗ trợ nội dung có DRM như Netflix và Spotify. Ứng dụng không vượt qua thanh toán, đăng nhập hay xác minh con người.
 - Trang web thay đổi thường xuyên nên không phải trang nào cũng dùng được. Đến nay ứng dụng mới được thử trên một máy Mac, và bản dịch chưa được người bản ngữ kiểm tra.
+- Phiên bản Intel chưa được thử trên máy Mac dùng Intel.
 
 <a id="faq"></a>
 

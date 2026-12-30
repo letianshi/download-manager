@@ -8,7 +8,7 @@
 
 <a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-nl.webp" height="60" alt="Download voor Mac"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -86,7 +86,7 @@ Wifi weggevallen of de Mac in sluimerstand? De app gaat vanzelf verder. Je kunt 
 
 ## Download Manager installeren
 
-Vereist een Mac met Apple-chip (M1 of nieuwer) en macOS 14 of nieuwer.
+Vereist macOS 14 of nieuwer. Er is een versie voor Apple-chips (M1 of nieuwer) en een voor Intel.
 
 ### Terminal
 
@@ -128,9 +128,10 @@ Volg de stappen in Download Manager om Chrome te verbinden:
 - **Snel.** Splitst grote bestanden in segmenten, met maximaal 32 verbindingen per bestand.
 - **Downloaden:** meerdere adressen voor één bestand, wachtrijen en planner, reeksen en genummerde links, Metalink, BitTorrent en magneetlinks, MD5- en SHA-controle.
 - **Bronnen:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, sitegrabber en plug-ins.
-- **Video en geluid:** HLS-livestreams opnemen, fragmenten, ondertitels, afspeellijsten, M4A en MP3, HEVC-compressie, GIF en ondertitels uit spraak op je Mac (macOS 26 of nieuwer).
+- **Video en geluid:** HLS/DASH-livestreams opnemen, fragmenten, ondertitels, afspeellijsten, M4A en MP3, HEVC-compressie, GIF en ondertitels uit spraak op je Mac (macOS 26 of nieuwer).
 - **Ordenen en automatiseren:** categorieën, automatische namen, siteregels, uitpakken, dubbele bestanden zoeken, abonnementen, snelheidslimieten per tijdstip, opdrachten en reservekopie van instellingen.
 - **Bediening:** telefoon, opdrachtregel, AI-assistenten (MCP) en aria2-scripts. Alles staat standaard uit.
+- **En verder:** bestanden uitwisselen met apparaten in de buurt (LocalSend), afbeeldingsgalerijen downloaden, losse bestanden uit een online ZIP halen, ondertitels op je Mac vertalen (macOS 15 of nieuwer), video’s per hoofdstuk splitsen, torrents maken en alleen via een VPN downloaden.
 - **Privé.** Geen account, geen advertenties en geen gebruiksanalyse. De extensie leest geen cookies.
 
 <a id="limits"></a>
@@ -139,6 +140,7 @@ Volg de stappen in Download Manager om Chrome te verbinden:
 
 - Inhoud met DRM, zoals Netflix en Spotify, wordt niet ondersteund. De app omzeilt geen betaling, inlog of menselijke verificatie.
 - Sites veranderen vaak, dus niet elke site werkt. De app is tot nu toe op één Mac getest en de vertalingen zijn niet door moedertaalsprekers nagekeken.
+- De Intel-versie is nog niet op een Intel-Mac geprobeerd.
 
 <a id="faq"></a>
 

@@ -8,7 +8,7 @@
 
 <a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-fa.webp" height="60" alt="بارگیری برای Mac"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -88,7 +88,7 @@
 
 ## نصب Download Manager
 
-به مک با تراشهٔ Apple (‏M1 یا جدیدتر) و macOS 14 یا جدیدتر نیاز دارد.
+به macOS 14 یا جدیدتر نیاز دارد. برای تراشه‌های Apple (‏M1 یا جدیدتر) و برای Intel نسخه‌های جداگانه هست.
 
 ### پایانه
 
@@ -134,9 +134,10 @@ curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | b
 - **سریع.** فایل‌های بزرگ را به چند بخش تقسیم می‌کند و برای هر فایل تا ۳۲ اتصال به کار می‌برد.
 - **بارگیری:** چند نشانی برای یک فایل، صف و زمان‌بندی، پیوندهای گروهی و شماره‌دار، Metalink، BitTorrent و پیوندهای magnet، بررسی MD5 و SHA.
 - **منابع:** GitHub، Hugging Face، Internet Archive، Dropbox، Google Drive، pixeldrain، WebDAV، SFTP، گردآوری وب‌سایت و افزونه‌ها.
-- **ویدیو و صدا:** ضبط پخش زندهٔ HLS، برش، زیرنویس، فهرست پخش، M4A و MP3، فشرده‌سازی HEVC، GIF و ساخت زیرنویس از گفتار روی Mac (macOS 26 یا بالاتر).
+- **ویدیو و صدا:** ضبط پخش زندهٔ HLS/DASH، برش، زیرنویس، فهرست پخش، M4A و MP3، فشرده‌سازی HEVC، GIF و ساخت زیرنویس از گفتار روی Mac (macOS 26 یا بالاتر).
 - **سامان‌دهی و خودکارسازی:** دسته‌ها، نام‌گذاری خودکار، قواعد وب‌سایت، بازکردن بایگانی، یافتن فایل‌های تکراری، اشتراک‌ها، محدودیت سرعت بر پایهٔ ساعت، میان‌برها و پشتیبان تنظیمات.
 - **کنترل:** تلفن، خط فرمان، دستیارهای هوش مصنوعی (MCP) و اسکریپت‌های aria2. در آغاز همه خاموش‌اند.
+- **همچنین:** تبادل فایل با دستگاه‌های نزدیک (LocalSend)، دانلود گالری تصویر، برداشتن چند فایل از ZIP آنلاین، ترجمهٔ زیرنویس روی Mac (‏macOS 15 یا جدیدتر)، تقسیم ویدیو بر اساس فصل، ساخت تورنت و دانلود فقط از طریق VPN.
 - **خصوصی.** بدون حساب، تبلیغ و تحلیل استفاده. افزونه کوکی‌ها را نمی‌خواند.
 
 <a id="limits"></a>
@@ -145,6 +146,7 @@ curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | b
 
 - محتوای دارای DRM مانند Netflix و Spotify پشتیبانی نمی‌شود. برنامه پرداخت، ورود یا تأیید انسان بودن را دور نمی‌زند.
 - وب‌سایت‌ها پیوسته تغییر می‌کنند و همه کار نخواهند کرد. برنامه تاکنون تنها روی یک Mac آزموده شده و ترجمه‌ها را گویشوران بومی بازبینی نکرده‌اند.
+- نسخهٔ Intel هنوز روی Mac دارای Intel امتحان نشده است.
 
 <a id="faq"></a>
 

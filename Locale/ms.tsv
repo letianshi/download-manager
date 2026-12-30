@@ -677,3 +677,122 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 Firefox 关闭后会移除这样装的扩展，重新打开 Firefox 后需要再装一次。	Firefox membuang sambungan yang dipasang begini apabila ditutup. Ulangi langkah ini selepas membuka semula Firefox.
 以前连接过，现在没有收到扩展的消息。如果 Firefox 重新打开过，请再装一次扩展。	Pernah disambungkan, tetapi sambungan tidak memberi respons sekarang. Jika Firefox dibuka semula, pasangnya sekali lagi.
 装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。	Dengan sambungan ini, muat turun yang anda klik dalam Chrome dihantar ke Download Manager dan video web mendapat butang muat turun.
+这个文件没有章节	Fail ini tiada bab
+选取 ZIP 里的文件不支持 SOCKS 代理	Memilih fail daripada ZIP tidak berfungsi melalui proksi SOCKS
+网站上的 ZIP 已经换了，请重新选择文件	ZIP di laman telah berubah. Pilih fail sekali lagi.
+图集功能不支持这个网站	Galeri dari laman ini tidak disokong
+这个图集要登录才能看，所以不能下载	Galeri ini perlu log masuk, jadi tidak boleh dimuat turun
+这个网址里没有找到图片	Tiada gambar ditemui di alamat ini
+无法写入文件，请检查磁盘空间	Fail tidak dapat ditulis. Semak ruang cakera.
+下载图集…	Muat turun galeri…
+粘贴图集、相册或作者页面的网址。只能下载不用登录就能看到的图片。	Tampal alamat galeri, album atau halaman artis. Hanya gambar yang boleh dilihat tanpa log masuk dapat dimuat turun.
+无法读取这个文件	Fail ini tidak dapat dibaca
+种子已保存	Torrent disimpan
+选择文件或文件夹…	Pilih fail atau folder…
+追踪服务器（每行一个，可不填）	Tracker (satu setiap baris, pilihan)
+私有种子，只通过上面的追踪服务器找人	Torrent peribadi: cari rakan hanya melalui tracker ini
+做好后马上做种，直到退出 Download Manager 或满 24 小时	Terus kongsi, sehingga Download Manager ditutup atau 24 jam berlalu
+只分享你有权分享的内容。做种时，其他人能看到你的 IP 地址。	Kongsi hanya yang anda berhak kongsi. Semasa berkongsi, orang lain boleh melihat alamat IP anda.
+拷贝磁力链接	Salin pautan magnet
+制作种子	Cipta torrent
+制作种子…	Cipta torrent…
+这不是 Download Manager 的任务文件，或者文件不完整	Ini bukan fail tugas Download Manager, atau fail rosak
+没有可以搬走的任务。从浏览器接过来的下载不能搬。	Tiada muat turun untuk dipindahkan. Muat turun daripada pelayar tidak boleh dipindahkan.
+请先暂停要搬走的任务	Jeda dahulu muat turun yang hendak dipindahkan
+把任务搬到另一台 Mac…	Pindahkan muat turun ke Mac lain…
+会把没下完的任务和已下载的部分存成一个文件。文件里有下载网址，请只交给你信任的人。	Menyimpan muat turun yang belum siap serta bahagian yang sudah diterima dalam satu fail. Fail ini mengandungi alamat muat turun, jadi berikan hanya kepada orang yang anda percayai.
+打开搬来的任务…	Buka muat turun yang dipindahkan…
+翻译字幕	Terjemah sari kata
+翻译字幕…	Terjemah sari kata…
+按章节拆成多个文件	Asingkan kepada fail mengikut bab
+正在使用手机热点或低数据模式，换网络后自动继续	Hotspot telefon atau Mod Data Rendah. Disambung semula apabila rangkaian berubah.
+没有连接 VPN，连上后自动继续	Tiada sambungan VPN. Disambung semula apabila VPN aktif.
+打开“只在连接 VPN 时下载”后，不能录制直播或只下载片段	Rakaman langsung dan muat turun separa tidak berfungsi semasa “Muat turun hanya melalui VPN” dihidupkan
+仍然下载	Muat turun juga
+用手机热点或低数据模式时暂停下载	Jeda muat turun pada hotspot telefon atau Mod Data Rendah
+只在连接 VPN 时下载，断开就停止	Muat turun hanya melalui VPN dan berhenti jika terputus
+只管 Download Manager 自己的下载。浏览器的流量，以及把网址换成 IP 地址的查询，仍按系统设置走。	Hanya untuk muat turun Download Manager. Trafik pelayar dan carian DNS masih mengikut tetapan sistem.
+已经下载过这个文件	Anda sudah memuat turun fail ini
+最近 3 分钟	3 minit terakhir
+检查连接	Semak sambungan
+检查连接…	Semak sambungan…
+网络	Rangkaian
+这台 Mac 没有连上网络。请检查 Wi-Fi 或网线。	Mac ini tidak bersambung ke rangkaian. Semak Wi-Fi atau kabel.
+这个网络要先登录或同意条款。请在浏览器里打开任意网页完成登录。	Rangkaian ini memerlukan log masuk atau persetujuan terma dahulu. Buka mana-mana halaman dalam pelayar untuk melakukannya.
+其他网站也连不上，是网络、VPN 或防火墙的问题。	Laman lain juga tidak dapat dicapai. Masalahnya pada rangkaian, VPN atau tembok api.
+查找网站地址（DNS）	Cari laman (DNS)
+找不到这个网站。网址可能写错，或者网站已关闭；也可以换一个 DNS 再试。	Laman ini tidak ditemui. Alamat mungkin salah atau laman telah ditutup. Anda juga boleh mencuba pelayan DNS lain.
+连接网站	Sambung ke laman
+连不上代理服务器。请检查代理地址，或关闭代理。	Pelayan proksi tidak dapat dicapai. Semak alamatnya atau matikan proksi.
+只有这个网站连不上，它可能暂时关闭，或在你的网络里被屏蔽。请稍后再试，或换一个网络。	Hanya laman ini tidak dapat dicapai. Laman mungkin tergendala atau disekat pada rangkaian anda. Cuba kemudian atau pada rangkaian lain.
+安全连接	Sambungan selamat
+网站的安全证书无效。请先核对 Mac 的日期和时间；公司或学校的网络、杀毒软件也会造成这种情况。	Sijil keselamatan laman tidak sah. Semak dahulu tarikh dan masa Mac. Rangkaian pejabat atau sekolah dan aplikasi antivirus juga boleh menjadi punca.
+网站的回答	Jawapan laman
+网站正忙、出了故障，或限制了访问次数。请稍后再试。	Laman sibuk, rosak atau mengehadkan permintaan. Cuba lagi kemudian.
+连接正常，可以继续下载。	Sambungan berfungsi. Anda boleh menyambung muat turun.
+网站要求登录，或不允许访问这个文件。	Laman memerlukan log masuk atau tidak membenarkan akses kepada fail ini.
+网址已失效。请回到原网页重新取得下载地址。	Pautan ini tidak lagi berfungsi. Dapatkan yang baharu dari halaman asal.
+有问题	Masalah
+正常	OK
+这个网站不支持只取一部分，只能下载整个 ZIP	Laman ini tidak dapat menghantar sebahagian fail, jadi hanya ZIP penuh boleh dimuat turun
+支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV 和 SFTP 文件夹、网上的 ZIP 文件。	Berfungsi dengan pautan awam GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive dan pixeldrain, folder WebDAV dan SFTP, serta fail ZIP di web.
+发送到附近的设备…	Hantar ke peranti berdekatan…
+有的图片没有下载成功	Sesetengah gambar tidak dimuat turun
+只下载其中几个文件…	Muat turun sebahagian fail sahaja…
+附近的设备	Peranti berdekatan
+和附近的设备互传…	Kongsi dengan peranti berdekatan…
+更新…	Kemas kini…
+翻译字幕需要 macOS 15 或更高版本	Terjemahan sari kata memerlukan macOS 15 atau lebih baharu
+视频旁边没有字幕。请先下载或自动生成字幕。	Tiada sari kata di sebelah video. Muat turun atau jana dahulu.
+另存为音频	Simpan sebagai audio
+字幕已经是这种语言	Sari kata sudah dalam bahasa ini
+字幕已保存到视频旁边	Sari kata disimpan di sebelah video
+没有翻译。这种语言可能还没有下载，或者不支持。	Tidak diterjemah. Bahasa mungkin belum dimuat turun atau tidak disokong.
+字幕	Sari kata
+翻译成	Terjemah kepada
+保留原文，做成双语字幕	Kekalkan teks asal (sari kata dwibahasa)
+在这台 Mac 上翻译，字幕不会上传。第一次使用一种语言时，macOS 会询问是否从 Apple 下载。	Terjemahan dibuat pada Mac ini dan tiada apa-apa dimuat naik. Kali pertama anda menggunakan sesuatu bahasa, macOS akan bertanya sama ada mahu memuat turunnya daripada Apple.
+翻译	Terjemah
+正在接收…	Menerima…
+正在发送…	Menghantar…
+传输已取消	Pemindahan dibatalkan
+找不到附近的设备，可以改用浏览器收发	Tidak dapat mencari peranti berdekatan. Gunakan pelayar.
+“{}”想给你发送文件	“{}” mahu menghantar fail kepada anda
+只接收你认识的人发来的文件。	Terima fail hanya daripada orang yang anda kenali.
+接收	Terima
+拒绝	Tolak
+已接收，放在下载文件夹	Diterima. Fail berada dalam folder muat turun anda.
+只收到一部分文件	Hanya sebahagian fail tiba
+对方设置了 PIN	Peranti lain memerlukan PIN
+请输入对方屏幕上的 PIN	Masukkan PIN yang dipaparkan pada peranti lain
+对方没有接收	Peranti lain menolak
+对方正忙，请稍后再试	Peranti lain sibuk. Cuba lagi kemudian.
+等待对方确认…	Menunggu peranti lain…
+可以下载的文件	Fail yang boleh anda muat turun
+发送到这台 Mac	Hantar ke Mac ini
+选择文件…	Pilih fail…
+发送	Hantar
+正在寻找附近的设备…	Mencari peranti berdekatan…
+对方需要在同一个网络，并打开 LocalSend 或 Download Manager 的这个窗口。LocalSend 免费，手机和电脑都有。	Peranti lain mesti berada pada rangkaian yang sama dengan LocalSend dibuka, atau tetingkap ini dalam Download Manager. LocalSend percuma untuk telefon dan komputer.
+二维码	Kod QR
+用手机相机扫码，在浏览器里收发文件。	Imbas dengan kamera telefon untuk menghantar dan menerima fail dalam pelayarnya.
+内容不加密，请只在信任的网络里使用。关掉窗口后网址失效。	Tidak disulitkan, jadi gunakan hanya pada rangkaian yang anda percayai. Alamat tidak lagi berfungsi apabila tetingkap ini ditutup.
+对方没有安装应用，用浏览器收发	Peranti lain tiada aplikasi: gunakan pelayarnya
+关掉窗口后也能接收	Terus menerima selepas tetingkap ini ditutup
+已是最新版本	Anda menggunakan versi terkini
+已更新到新版本	Dikemas kini kepada versi baharu
+更新并重新打开	Kemas kini dan buka semula
+新版本没有适合这台 Mac 的安装包	Versi baharu tiada muat turun untuk Mac ini
+更新没有完成，现在的版本没有改动	Kemas kini tidak selesai. Versi semasa anda tidak berubah.
+更新视频引擎	Kemas kini enjin video
+网站改版后视频下不了时，先更新它。新版从 PyPI 下载，核对并试运行后才启用。	Kemas kini ini dahulu jika video tidak berfungsi selepas laman berubah. Versi baharu datang dari PyPI serta disemak dan diuji sebelum digunakan.
+每天自动更新视频引擎	Kemas kini enjin video secara automatik setiap hari
+只要声音（FLAC）	Audio sahaja (FLAC)
+只要声音（Opus）	Audio sahaja (Opus)
+视频编码	Codec video
+自动	Automatik
+H.264（兼容性最好）	H.264 (paling serasi)
+AV1（文件最小）	AV1 (fail paling kecil)
+没有这种编码时，会选用网站提供的其他编码	Jika laman tiada codec ini, codec lain digunakan
+用来和同一网络里的设备互传文件，以及从这些设备下载。	Membolehkan anda bertukar fail dengan peranti pada rangkaian anda dan memuat turun daripadanya.
+更新	Kemas kini

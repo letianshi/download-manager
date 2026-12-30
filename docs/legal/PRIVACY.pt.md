@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Data de entrada em vigor: 2026-12-31
+Data de entrada em vigor: 2027-01-01
 
 ## Em resumo
 
@@ -35,7 +35,9 @@ Esta política se aplica ao Download Manager (“o app”) e à sua extensão pa
 - As senhas de arquivos compactados que você salva. Só a sua conta do Mac consegue ler esse arquivo, mas ele não é criptografado.
 - Estatísticas: quanto foi concluído por dia em cada site, por até 400 dias. Você pode limpá-las na página delas.
 - A fala usada para legendas. Ela é reconhecida no seu Mac e nunca é enviada. O macOS pode baixar um modelo de fala da Apple.
+- As legendas são traduzidas pelo macOS no seu Mac, e o app não envia nada. O macOS pode baixar idiomas da Apple.
 - Cópias dos ajustes, salvas apenas onde você escolher. Elas listam suas assinaturas, regras de sites e pastas, então trate-as como privadas.
+- O arquivo para mover downloads para outro Mac contém os links e as partes já baixadas. Entregue-o apenas a pessoas de confiança.
 - A área de transferência só é lida se você ativar “Observar a área de transferência em busca de links”.
 - Se você escolher um atalho para rodar após cada download, ele recebe o arquivo concluído.
 - Quando você converte ou corta um arquivo, o app cria arquivos temporários e depois os apaga. Se ele for interrompido, o macOS os remove mais tarde.
@@ -82,6 +84,7 @@ A extensão não funciona em janelas anônimas, a menos que você permita isso n
 
 - **Com o BitTorrent, outras pessoas podem ver seu endereço IP e o que você está baixando.** Para um torrent ou link magnético, o app se conecta aos trackers dele, a pessoas que compartilham o mesmo conteúdo e à rede pública do BitTorrent (DHT), na qual entra por meio de dht.transmissionbt.com.
 - Torrents privados não usam DHT. Os endereços DHT recentes ficam na pasta FluxLocal. Se você escolher continuar compartilhando, um torrent concluído continua sendo enviado até atingir a proporção que você escolheu, por até 24 horas ou até você sair. Se você nunca usar torrents nem links magnéticos, nenhuma dessas conexões é feita.
+- Se você criar um torrent e o compartilhar em seguida, outras pessoas poderão ver seu endereço IP até você encerrar o app ou passarem 24 horas.
 - Ninguém pode desfazer o que outros já viram ou receberam dessa forma. As pessoas com quem você troca dados podem estar em qualquer lugar do mundo, e nenhuma política de privacidade as obriga.
 
 ## 7. Serviços que você decide usar
@@ -91,6 +94,8 @@ A extensão não funciona em janelas anônimas, a menos que você permita isso n
 - As assinaturas consultam cada endereço que você assinou uma vez por hora enquanto o app está aberto.
 - Se você ativar a lista pública de trackers, ela é baixada do GitHub uma vez por dia. Torrents privados não a usam.
 - Se você ativar a verificação de versão, o app pergunta ao GitHub o número da versão mais recente uma vez por dia.
+- Quando você atualiza o app, ele é baixado do GitHub. O motor de vídeo é baixado do PyPI quando você clica, ou uma vez por dia se ativar essa opção.
+- “Verificar conexão” contata o site do download. Se isso falhar, abre também uma página de teste em captive.apple.com para saber se o problema está na sua rede. Baixar uma galeria contata o site dela e os servidores que guardam as imagens.
 - Os plug-ins podem se conectar aos sites que declaram. O app mostra esses sites antes de você adicionar um plug-in.
 - Cada um desses serviços vê o seu endereço IP e a hora da solicitação. O app não envia nome, e-mail nem número de dispositivo junto com ela. Se você não usar um recurso, o serviço dele não é contatado.
 
@@ -99,6 +104,8 @@ A extensão não funciona em janelas anônimas, a menos que você permita isso n
 - Tudo isso vem desativado. A linha de comando e a interface aria2 só funcionam neste Mac. O seu Mac oferece a página do telefone à sua rede local, sem passar por nenhum outro servidor.
 - Os pedidos do telefone são assinados, mas não criptografados, então outras pessoas na mesma rede podem ver nomes de arquivos e links. As chaves ficam na pasta FluxLocal, e você pode revogar todos os telefones a qualquer momento.
 - O navegador do celular guarda a própria chave para que você não precise ler o código de novo. Para removê-la, apague os dados dessa página no navegador. Use este recurso somente em redes confiáveis.
+- Enquanto a janela de dispositivos próximos está aberta, ou se você permitir receber arquivos depois de fechá-la, seu Mac informa o próprio nome e endereço à rede local. Outras pessoas nessa rede podem vê-los. Os arquivos vão direto de um dispositivo para o outro, sem passar por um servidor na internet.
+- As transferências entre dois apps são criptografadas, a menos que o outro dispositivo tenha desativado isso. A página para navegadores não é criptografada, por isso use-a apenas em redes de confiança.
 - Um assistente de IA que você conectar pode ver sua lista de downloads. A política de privacidade do provedor dele vale para o que ele fizer com ela.
 
 ## 9. O que o app não faz

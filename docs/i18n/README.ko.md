@@ -8,7 +8,7 @@
 
 <a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-ko.webp" height="60" alt="Mac용 다운로드"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -86,7 +86,7 @@ Wi-Fi가 끊기거나 Mac이 잠자기에 들어갔나요? 앱이 알아서 이�
 
 ## Download Manager 설치
 
-Apple 칩이 탑재된 Mac(M1 이상)과 macOS 14 이상이 필요합니다.
+macOS 14 이상이 필요합니다. Apple 칩(M1 이상)용과 Intel용 버전이 따로 있습니다.
 
 ### 터미널
 
@@ -128,9 +128,10 @@ Download Manager의 안내에 따라 Chrome을 연결하세요:
 - **빠릅니다.** 큰 파일을 나누어 파일당 최대 32개 연결로 받습니다.
 - **다운로드:** 한 파일을 여러 주소에서 받기, 대기열과 일정, 일괄 링크와 번호 링크, Metalink, BitTorrent와 마그넷 링크, MD5와 SHA 확인.
 - **출처:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, 사이트 수집기, 플러그인.
-- **동영상과 소리:** HLS 라이브 녹화, 구간 자르기, 자막, 재생 목록, M4A와 MP3, HEVC 압축, GIF, Mac에서 음성으로 자막 만들기(macOS 26 이상).
+- **동영상과 소리:** HLS/DASH 라이브 녹화, 구간 자르기, 자막, 재생 목록, M4A와 MP3, HEVC 압축, GIF, Mac에서 음성으로 자막 만들기(macOS 26 이상).
 - **정리와 자동화:** 분류, 자동 이름, 사이트 규칙, 압축 풀기, 중복 파일 찾기, 구독, 시간대별 속도 제한, 단축어, 설정 백업.
 - **제어:** 휴대폰, 명령줄, AI 비서(MCP), aria2 스크립트. 처음에는 모두 꺼져 있습니다.
+- **그 밖에:** 근처 기기와 파일 주고받기(LocalSend), 이미지 갤러리 다운로드, 온라인 ZIP에서 일부 파일만 꺼내기, Mac에서 자막 번역(macOS 15 이상), 챕터별 비디오 나누기, 토렌트 만들기, VPN으로만 다운로드.
 - **개인 정보를 지킵니다.** 계정, 광고, 사용 분석이 없습니다. 확장 프로그램은 쿠키를 읽지 않습니다.
 
 <a id="limits"></a>
@@ -139,6 +140,7 @@ Download Manager의 안내에 따라 Chrome을 연결하세요:
 
 - Netflix, Spotify처럼 DRM으로 보호된 콘텐츠는 지원하지 않습니다. 결제, 로그인, 사람 확인을 우회하지 않습니다.
 - 사이트는 자주 바뀌므로 모든 사이트가 되지는 않습니다. 지금까지 Mac 한 대에서만 시험했으며, 번역은 원어민이 검토하지 않았습니다.
+- Intel 버전은 아직 Intel Mac에서 시험해 보지 않았습니다.
 
 <a id="faq"></a>
 

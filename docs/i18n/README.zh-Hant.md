@@ -8,7 +8,7 @@
 
 <a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-zh-Hant.webp" height="60" alt="下載 Mac 版"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -86,7 +86,7 @@ Wi-Fi 斷了，或 Mac 睡眠了？App 會自己接著下載。你也可以先�
 
 ## 安裝 Download Manager
 
-需要 Apple 晶片的 Mac（M1 或更新）和 macOS 14 或以上版本。
+需要 macOS 14 或以上版本。Apple 晶片（M1 或更新）和 Intel 各有一個版本。
 
 ### 終端機
 
@@ -128,9 +128,10 @@ curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | b
 - **快。** 大型檔案分段下載，每個檔案最多 32 個連線。
 - **下載：** 多個網址同時下載一個檔案、佇列與排程、批次與編號連結、Metalink、BitTorrent 與磁力連結、MD5 與 SHA 核對。
 - **來源：** GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive、pixeldrain、WebDAV、SFTP、網站抓取與外掛程式。
-- **影片與聲音：** 錄製 HLS 直播、擷取片段、字幕、播放列表、M4A 與 MP3、HEVC 壓縮、GIF，以及在本機把語音轉成字幕（macOS 26 或以上版本）。
+- **影片與聲音：** 錄製 HLS/DASH 直播、擷取片段、字幕、播放列表、M4A 與 MP3、HEVC 壓縮、GIF，以及在本機把語音轉成字幕（macOS 26 或以上版本）。
 - **整理與自動化：** 分類、自動命名、網站規則、解壓縮、尋找重複檔案、訂閱、分時段限速、捷徑與設定備份。
 - **控制：** 手機、命令列、AI 助理（MCP）與 aria2 指令稿。預設全部關閉。
+- **更多：** 與附近的裝置互傳檔案（LocalSend）、下載圖集、從網路上的 ZIP 裡只取幾個檔案、在本機翻譯字幕（macOS 15 或以上版本）、依章節拆分影片、製作種子，以及只透過 VPN 下載。
 - **保護隱私。** 不用註冊，沒有廣告，不收集使用資料。擴充功能不讀取 Cookie。
 
 <a id="limits"></a>
@@ -139,6 +140,7 @@ curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | b
 
 - 不支援受 DRM 保護的內容，例如 Netflix 與 Spotify，也不會繞過付費、登入或真人驗證。
 - 網站經常變動，不保證每個網站都能使用。目前只在一台 Mac 上測試過，譯文未經母語人士校對。
+- Intel 版還沒有在 Intel Mac 上試過。
 
 <a id="faq"></a>
 

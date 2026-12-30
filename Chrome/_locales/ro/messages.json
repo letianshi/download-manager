@@ -541,5 +541,23 @@
 },
 "s170": {
 "message": "Restrânge"
+},
+"s171": {
+"message": "OK"
+},
+"s172": {
+"message": "Acceptă"
+},
+"s173": {
+"message": "Refuză"
+},
+"s174": {
+"message": "Trimite"
+},
+"s175": {
+"message": "Automat"
+},
+"s176": {
+"message": "Actualizări"
 }
 }

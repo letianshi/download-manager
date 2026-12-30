@@ -8,7 +8,7 @@
 
 <a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-fil.webp" height="60" alt="I-download para sa Mac"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -86,7 +86,7 @@ Nawala ang Wi-Fi, o natulog ang Mac? Kusang nagpapatuloy ang app. Puwede mo ring
 
 ## I-install ang Download Manager
 
-Kailangan ng Mac na may Apple chip (M1 o mas bago) at macOS 14 o mas bago.
+Kailangan ng macOS 14 o mas bago. May hiwalay na bersyon para sa Apple chip (M1 o mas bago) at para sa Intel.
 
 ### Terminal
 
@@ -128,9 +128,10 @@ Sundin ang mga hakbang sa Download Manager para ikonekta ang Chrome:
 - **Mabilis.** Hinahati ang malalaking file sa mga segment, hanggang 32 koneksyon bawat file.
 - **Pag-download:** maraming address para sa isang file, mga queue at scheduler, maramihan at may numerong link, Metalink, BitTorrent at mga magnet link, pagsusuri ng MD5 at SHA.
 - **Mga pinagmulan:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, site grabber, at mga plug-in.
-- **Video at audio:** pag-record ng HLS live, mga clip, subtitle, playlist, M4A at MP3, HEVC compression, GIF, at subtitle mula sa pananalita sa iyong Mac (macOS 26 o mas bago).
+- **Video at audio:** pag-record ng HLS/DASH live, mga clip, subtitle, playlist, M4A at MP3, HEVC compression, GIF, at subtitle mula sa pananalita sa iyong Mac (macOS 26 o mas bago).
 - **Pag-aayos at automation:** mga kategorya, awtomatikong pangalan, mga patakaran sa site, pag-extract ng archive, paghahanap ng duplicate, mga subscription, limitasyon ng bilis ayon sa oras, mga shortcut, at backup ng mga setting.
 - **Kontrol:** telepono, command line, mga AI assistant (MCP), at mga script para sa aria2. Naka-off ang lahat sa simula.
+- **Bukod dito:** makipagpalitan ng file sa mga kalapit na device (LocalSend), mag-download ng mga gallery ng larawan, kumuha ng ilang file lang mula sa online na ZIP, magsalin ng subtitle sa Mac (macOS 15 o mas bago), hatiin ang video ayon sa kabanata, gumawa ng torrent at mag-download lang sa VPN.
 - **Pribado.** Walang account, ad, o pagsusuri ng paggamit. Hindi nagbabasa ng cookies ang extension.
 
 <a id="limits"></a>
@@ -139,6 +140,7 @@ Sundin ang mga hakbang sa Download Manager para ikonekta ang Chrome:
 
 - Hindi suportado ang nilalamang may DRM, gaya ng Netflix at Spotify. Hindi nilalampasan ng app ang bayad, pag-sign in, o pagpapatunay na tao ka.
 - Madalas magbago ang mga site kaya hindi lahat ay gagana. Sa isang Mac pa lang nasubukan ang app, at hindi pa nasuri ng mga katutubong tagapagsalita ang mga salin.
+- Hindi pa nasusubukan ang bersyong Intel sa isang Intel na Mac.
 
 <a id="faq"></a>
 

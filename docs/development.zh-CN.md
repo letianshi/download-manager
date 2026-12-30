@@ -10,7 +10,7 @@
 bash build.sh
 ```
 
-第一次构建会下载 Python、yt-dlp、FFmpeg、LAME 和 aria2 源代码，核对 SHA-256，并编译后三个。做安装镜像用 `bash dmg.sh`。
+第一次构建会下载 Python、yt-dlp、FFmpeg、LAME 和 aria2 源代码，核对 SHA-256，并编译后三个。`ARCH=x86_64 bash build.sh` 生成 Intel 版，放在 `build/intel`。两个都构建好以后，用 `bash dmg.sh` 做两个安装镜像。
 
 ## 测试
 
@@ -38,7 +38,12 @@ bash test.sh
 | Source/rules.swift、automation.swift、feeds.py、unlock.py | 自动重试、命名、订阅、压缩包密码、重复文件和统计 |
 | Source/mac.swift、mactools.swift | 菜单栏、拖放、监视文件夹、网站公布的校验值、开发者签名和访达信息 |
 | Source/plus.swift | 视频转换、设置备份、快捷指令、检查新版本 |
-| Source/captions.swift | 自动生成字幕 |
+| Source/captions.swift、media.swift | 自动生成字幕、翻译字幕、制作种子 |
+| Source/updates.swift | 更新应用和视频引擎 |
+| Source/gate.swift | 热点和 VPN 规则、检查连接 |
+| Source/collect.swift | 图集、把任务搬到另一台 Mac |
+| Source/nearby.swift、nearby.py | 与附近的设备互传文件（LocalSend 协议） |
+| Source/dashlive.py | 录制 DASH 直播 |
 | Source/aria.swift | 供 aria2 脚本使用的接口 |
 | Source/intents.swift、share.swift | 快捷指令和共享菜单 |
 | aria2.patch | 对 aria2 的唯一一处改动 |

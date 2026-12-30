@@ -677,3 +677,122 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 Firefox 关闭后会移除这样装的扩展，重新打开 Firefox 后需要再装一次。	Firefox supprime une extension installée ainsi à sa fermeture. Recommencez ces étapes après avoir rouvert Firefox.
 以前连接过，现在没有收到扩展的消息。如果 Firefox 重新打开过，请再装一次扩展。	Déjà connectée auparavant, mais l’extension ne répond pas. Si Firefox a été rouvert, installez-la de nouveau.
 装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。	Avec l’extension, les téléchargements lancés dans Chrome passent par Download Manager et les vidéos web affichent un bouton de téléchargement.
+这个文件没有章节	Ce fichier n’a pas de chapitres
+选取 ZIP 里的文件不支持 SOCKS 代理	La sélection de fichiers dans un ZIP ne fonctionne pas avec un proxy SOCKS
+网站上的 ZIP 已经换了，请重新选择文件	Le ZIP du site a changé. Choisissez à nouveau les fichiers.
+图集功能不支持这个网站	Les galeries de ce site ne sont pas prises en charge
+这个图集要登录才能看，所以不能下载	Cette galerie exige une connexion et ne peut pas être téléchargée
+这个网址里没有找到图片	Aucune image trouvée à cette adresse
+无法写入文件，请检查磁盘空间	Impossible d’écrire le fichier. Vérifiez l’espace disque.
+下载图集…	Télécharger une galerie…
+粘贴图集、相册或作者页面的网址。只能下载不用登录就能看到的图片。	Collez l’adresse d’une galerie, d’un album ou d’une page d’artiste. Seules les images visibles sans connexion peuvent être téléchargées.
+无法读取这个文件	Impossible de lire ce fichier
+种子已保存	Torrent enregistré
+选择文件或文件夹…	Choisir un fichier ou un dossier…
+追踪服务器（每行一个，可不填）	Trackers (un par ligne, facultatif)
+私有种子，只通过上面的追踪服务器找人	Torrent privé : chercher des pairs uniquement via ces trackers
+做好后马上做种，直到退出 Download Manager 或满 24 小时	Partager aussitôt, jusqu’à la fermeture de Download Manager ou pendant 24 heures
+只分享你有权分享的内容。做种时，其他人能看到你的 IP 地址。	Ne partagez que ce que vous avez le droit de partager. Pendant le partage, d’autres peuvent voir votre adresse IP.
+拷贝磁力链接	Copier le lien magnet
+制作种子	Créer un torrent
+制作种子…	Créer un torrent…
+这不是 Download Manager 的任务文件，或者文件不完整	Ce n’est pas un fichier de tâches Download Manager, ou il est endommagé
+没有可以搬走的任务。从浏览器接过来的下载不能搬。	Aucun téléchargement à déplacer. Ceux repris du navigateur ne peuvent pas être déplacés.
+请先暂停要搬走的任务	Suspendez d’abord les téléchargements à déplacer
+把任务搬到另一台 Mac…	Déplacer des téléchargements vers un autre Mac…
+会把没下完的任务和已下载的部分存成一个文件。文件里有下载网址，请只交给你信任的人。	Enregistre dans un seul fichier les téléchargements inachevés et ce qui a déjà été reçu. Il contient les adresses de téléchargement : ne le donnez qu’à des personnes de confiance.
+打开搬来的任务…	Ouvrir des téléchargements déplacés…
+翻译字幕	Traduire les sous-titres
+翻译字幕…	Traduire les sous-titres…
+按章节拆成多个文件	Diviser en fichiers par chapitre
+正在使用手机热点或低数据模式，换网络后自动继续	Partage de connexion ou mode données réduites actif. Reprise au changement de réseau.
+没有连接 VPN，连上后自动继续	Pas de connexion VPN. Reprise dès que le VPN est actif.
+打开“只在连接 VPN 时下载”后，不能录制直播或只下载片段	L’enregistrement en direct et les téléchargements partiels ne fonctionnent pas quand « Télécharger uniquement via un VPN » est activé
+仍然下载	Télécharger quand même
+用手机热点或低数据模式时暂停下载	Suspendre les téléchargements en partage de connexion ou en mode données réduites
+只在连接 VPN 时下载，断开就停止	Télécharger uniquement via un VPN et arrêter s’il se déconnecte
+只管 Download Manager 自己的下载。浏览器的流量，以及把网址换成 IP 地址的查询，仍按系统设置走。	Concerne uniquement les téléchargements de Download Manager. Le trafic du navigateur et les requêtes DNS suivent toujours les réglages du système.
+已经下载过这个文件	Vous avez déjà téléchargé ce fichier
+最近 3 分钟	3 dernières minutes
+检查连接	Vérifier la connexion
+检查连接…	Vérifier la connexion…
+网络	Réseau
+这台 Mac 没有连上网络。请检查 Wi-Fi 或网线。	Ce Mac n’est connecté à aucun réseau. Vérifiez le Wi-Fi ou le câble.
+这个网络要先登录或同意条款。请在浏览器里打开任意网页完成登录。	Ce réseau demande d’abord une connexion ou l’acceptation de conditions. Ouvrez n’importe quelle page dans votre navigateur pour le faire.
+其他网站也连不上，是网络、VPN 或防火墙的问题。	Les autres sites sont aussi inaccessibles. Le problème vient du réseau, du VPN ou du pare-feu.
+查找网站地址（DNS）	Recherche du site (DNS)
+找不到这个网站。网址可能写错，或者网站已关闭；也可以换一个 DNS 再试。	Ce site est introuvable. L’adresse est peut-être erronée ou le site fermé. Vous pouvez aussi essayer un autre serveur DNS.
+连接网站	Connexion au site
+连不上代理服务器。请检查代理地址，或关闭代理。	Serveur proxy inaccessible. Vérifiez son adresse ou désactivez le proxy.
+只有这个网站连不上，它可能暂时关闭，或在你的网络里被屏蔽。请稍后再试，或换一个网络。	Seul ce site est inaccessible. Il est peut-être en panne ou bloqué sur votre réseau. Réessayez plus tard ou depuis un autre réseau.
+安全连接	Connexion sécurisée
+网站的安全证书无效。请先核对 Mac 的日期和时间；公司或学校的网络、杀毒软件也会造成这种情况。	Le certificat de sécurité du site n’est pas valide. Vérifiez d’abord la date et l’heure du Mac. Un réseau d’entreprise ou d’école, ou un antivirus, peut aussi en être la cause.
+网站的回答	Réponse du site
+网站正忙、出了故障，或限制了访问次数。请稍后再试。	Le site est surchargé, en panne ou limite les requêtes. Réessayez plus tard.
+连接正常，可以继续下载。	La connexion fonctionne. Vous pouvez reprendre le téléchargement.
+网站要求登录，或不允许访问这个文件。	Le site exige une connexion ou n’autorise pas l’accès à ce fichier.
+网址已失效。请回到原网页重新取得下载地址。	Ce lien ne fonctionne plus. Récupérez-en un nouveau sur la page d’origine.
+有问题	Problème
+正常	OK
+这个网站不支持只取一部分，只能下载整个 ZIP	Ce site ne peut pas envoyer une partie d’un fichier : seul le ZIP entier peut être téléchargé
+支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV 和 SFTP 文件夹、网上的 ZIP 文件。	Fonctionne avec les liens publics de GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive et pixeldrain, les dossiers WebDAV et SFTP, et les fichiers ZIP sur le web.
+发送到附近的设备…	Envoyer à un appareil proche…
+有的图片没有下载成功	Certaines images n’ont pas été téléchargées
+只下载其中几个文件…	Télécharger seulement certains fichiers…
+附近的设备	Appareils à proximité
+和附近的设备互传…	Partager avec des appareils proches…
+更新…	Mises à jour…
+翻译字幕需要 macOS 15 或更高版本	La traduction des sous-titres nécessite macOS 15 ou version ultérieure
+视频旁边没有字幕。请先下载或自动生成字幕。	Aucun sous-titre à côté de la vidéo. Téléchargez-les ou générez-les d’abord.
+另存为音频	Enregistrer en audio
+字幕已经是这种语言	Les sous-titres sont déjà dans cette langue
+字幕已保存到视频旁边	Sous-titres enregistrés à côté de la vidéo
+没有翻译。这种语言可能还没有下载，或者不支持。	Non traduit. La langue n’est peut-être pas téléchargée ou pas prise en charge.
+字幕	Sous-titres
+翻译成	Traduire en
+保留原文，做成双语字幕	Garder le texte d’origine (sous-titres bilingues)
+在这台 Mac 上翻译，字幕不会上传。第一次使用一种语言时，macOS 会询问是否从 Apple 下载。	La traduction se fait sur ce Mac et rien n’est envoyé. À la première utilisation d’une langue, macOS propose de la télécharger auprès d’Apple.
+翻译	Traduire
+正在接收…	Réception…
+正在发送…	Envoi…
+传输已取消	Transfert annulé
+找不到附近的设备，可以改用浏览器收发	Impossible de chercher des appareils proches. Utilisez plutôt un navigateur.
+“{}”想给你发送文件	« {} » veut vous envoyer des fichiers
+只接收你认识的人发来的文件。	N’acceptez que les fichiers de personnes que vous connaissez.
+接收	Accepter
+拒绝	Refuser
+已接收，放在下载文件夹	Reçu. Les fichiers sont dans votre dossier de téléchargement.
+只收到一部分文件	Seule une partie des fichiers est arrivée
+对方设置了 PIN	L’autre appareil demande un code PIN
+请输入对方屏幕上的 PIN	Saisissez le code PIN affiché sur l’autre appareil
+对方没有接收	L’autre appareil a refusé
+对方正忙，请稍后再试	L’autre appareil est occupé. Réessayez plus tard.
+等待对方确认…	En attente de l’autre appareil…
+可以下载的文件	Fichiers à télécharger
+发送到这台 Mac	Envoyer à ce Mac
+选择文件…	Choisir des fichiers…
+发送	Envoyer
+正在寻找附近的设备…	Recherche d’appareils à proximité…
+对方需要在同一个网络，并打开 LocalSend 或 Download Manager 的这个窗口。LocalSend 免费，手机和电脑都有。	L’autre appareil doit être sur le même réseau, avec LocalSend ouvert ou cette fenêtre de Download Manager. LocalSend est gratuit sur téléphone et ordinateur.
+二维码	Code QR
+用手机相机扫码，在浏览器里收发文件。	Scannez avec l’appareil photo de votre téléphone pour envoyer et recevoir des fichiers dans son navigateur.
+内容不加密，请只在信任的网络里使用。关掉窗口后网址失效。	Non chiffré : à utiliser uniquement sur un réseau de confiance. L’adresse cesse de fonctionner à la fermeture de cette fenêtre.
+对方没有安装应用，用浏览器收发	L’autre appareil n’a pas d’app : utiliser son navigateur
+关掉窗口后也能接收	Continuer à recevoir après la fermeture de cette fenêtre
+已是最新版本	Vous avez la dernière version
+已更新到新版本	Mis à jour vers la nouvelle version
+更新并重新打开	Mettre à jour et rouvrir
+新版本没有适合这台 Mac 的安装包	La nouvelle version n’a pas de téléchargement pour ce Mac
+更新没有完成，现在的版本没有改动	La mise à jour n’a pas abouti. Votre version actuelle est inchangée.
+更新视频引擎	Mettre à jour le moteur vidéo
+网站改版后视频下不了时，先更新它。新版从 PyPI 下载，核对并试运行后才启用。	Commencez par cette mise à jour si les vidéos ne fonctionnent plus après un changement du site. Les nouvelles versions viennent de PyPI et sont vérifiées et testées avant usage.
+每天自动更新视频引擎	Mettre à jour le moteur vidéo chaque jour automatiquement
+只要声音（FLAC）	Audio seul (FLAC)
+只要声音（Opus）	Audio seul (Opus)
+视频编码	Codec vidéo
+自动	Automatique
+H.264（兼容性最好）	H.264 (le plus compatible)
+AV1（文件最小）	AV1 (fichiers les plus petits)
+没有这种编码时，会选用网站提供的其他编码	Si le site ne propose pas ce codec, un autre est utilisé
+用来和同一网络里的设备互传文件，以及从这些设备下载。	Permet d’échanger des fichiers avec les appareils de votre réseau et de télécharger depuis ces appareils.
+更新	Mises à jour

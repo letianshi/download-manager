@@ -8,7 +8,7 @@
 
 <a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-id.webp" height="60" alt="Unduh untuk Mac"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -86,7 +86,7 @@ Wi-Fi terputus atau Mac tidur? Aplikasi melanjutkannya sendiri. Anda juga bisa m
 
 ## Instal Download Manager
 
-Memerlukan Mac dengan chip Apple (M1 atau lebih baru) dan macOS 14 atau lebih baru.
+Memerlukan macOS 14 atau lebih baru. Tersedia versi untuk chip Apple (M1 atau lebih baru) dan versi untuk Intel.
 
 ### Terminal
 
@@ -128,9 +128,10 @@ Ikuti langkah di Download Manager untuk menghubungkan Chrome:
 - **Cepat.** Membagi file besar menjadi segmen, hingga 32 koneksi per file.
 - **Pengunduhan:** beberapa alamat untuk satu file, antrean dan penjadwal, tautan massal dan bernomor, Metalink, BitTorrent dan tautan magnet, pemeriksaan MD5 dan SHA.
 - **Sumber:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, pengambil situs, dan plug-in.
-- **Video dan audio:** perekaman siaran HLS, potongan klip, subtitle, playlist, M4A dan MP3, kompresi HEVC, GIF, dan subtitle dari ucapan di Mac Anda (macOS 26 atau lebih baru).
+- **Video dan audio:** perekaman siaran HLS/DASH, potongan klip, subtitle, playlist, M4A dan MP3, kompresi HEVC, GIF, dan subtitle dari ucapan di Mac Anda (macOS 26 atau lebih baru).
 - **Pengaturan dan otomatisasi:** kategori, nama otomatis, aturan situs, ekstraksi arsip, pencarian duplikat, langganan, batas kecepatan per jam, pintasan, dan cadangan pengaturan.
 - **Kontrol:** ponsel, baris perintah, asisten AI (MCP), dan skrip aria2. Awalnya semua nonaktif.
+- **Selain itu:** bertukar file dengan perangkat terdekat (LocalSend), mengunduh galeri gambar, mengambil beberapa file saja dari ZIP daring, menerjemahkan subtitel di Mac (macOS 15 atau lebih baru), memisahkan video per bab, membuat torrent, dan mengunduh hanya melalui VPN.
 - **Privat.** Tanpa akun, iklan, atau analisis penggunaan. Ekstensi tidak membaca cookie.
 
 <a id="limits"></a>
@@ -139,6 +140,7 @@ Ikuti langkah di Download Manager untuk menghubungkan Chrome:
 
 - Konten berpelindung DRM, seperti Netflix dan Spotify, tidak didukung. Aplikasi tidak menembus pembayaran, proses masuk, atau verifikasi manusia.
 - Situs sering berubah, jadi tidak semuanya berfungsi. Sejauh ini aplikasi baru diuji di satu Mac, dan terjemahan belum diperiksa penutur asli.
+- Versi Intel belum dicoba di Mac dengan Intel.
 
 <a id="faq"></a>
 

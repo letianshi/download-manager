@@ -34,6 +34,30 @@ Only ZIP is supported. Encrypted 7z and RAR files are not.
 
 Download Manager uses your SSH keys, or the user name and password you enter. If a server's identity changes, Download Manager refuses to connect.
 
+### Checking why a site can't be reached
+
+Right-click the download and choose Check connection. It tests your network, the site's address, the connection and the answer one after another, and says what you can do.
+
+### Only one file from a big ZIP
+
+Paste the address of the ZIP under “Choose files from a link”. The server must be able to send parts of a file. Download Manager checks each file against the checksum stored in the ZIP. ZIP files with a password have to be downloaded whole.
+
+### Phone hotspot and VPN
+
+Both options are under Options → Connection and are off at first. “Download only through a VPN” covers Download Manager's own downloads, not the browser and not DNS lookups. Live recording and partial video downloads don't work while it is on.
+
+### Moving downloads to another Mac
+
+Pause them, choose File → Move downloads to another Mac, copy the file over and open it there. Downloads that came from the browser can't be moved, because they depend on its sign-in.
+
+### Image galleries
+
+Only pictures that anyone can see without signing in can be downloaded, up to 3,000 at a time. The sites are recognised by [gallery-dl](https://github.com/mikf/gallery-dl).
+
+### Files from and to nearby devices
+
+Both devices must be on the same network. If nothing appears, check that macOS allows Download Manager under System Settings → Privacy & Security → Local Network, and that the network lets devices see each other; guest networks often don't. You can use a browser instead of an app on the other device.
+
 ### Subscriptions
 
 Download Manager checks every hour while it is open, and only finds content that can be reached without signing in.
@@ -52,7 +76,7 @@ For DMG, PKG and app files, **Check developer signature** shows who signed the f
 
 ### Live streams
 
-Recording starts from the moment you add it. Choose Stop recording and save when you have enough. DASH live streams aren't supported yet.
+Recording starts from the moment you add it. Choose Stop recording and save when you have enough. HLS and DASH live streams work. For DASH, some sites offer only the last few seconds, so recording may start a little later than what you see.
 
 ### Generated subtitles
 
@@ -61,6 +85,14 @@ They need macOS 26 or later and use the speech recognition built into macOS. The
 ### Converting videos
 
 The original is always kept. If a compressed copy isn't smaller, Download Manager discards the copy. HDR may look different in a GIF.
+
+### Translated subtitles
+
+They need macOS 15 or later. macOS translates on your Mac and asks before it downloads a language from Apple. The translation is saved as a new file next to the video.
+
+### Splitting by chapter
+
+The video must contain chapters. It is cut without re-encoding, so a part may begin a moment early, at the nearest key frame.
 
 ### Sponsor segments
 
@@ -82,9 +114,11 @@ Download Manager recognises them by the name they report, so a client that hides
 
 ## The app
 
-### Check for a new version
+### Updating
 
-Choose Help → About Download Manager → Check for new versions. You can also turn on a daily check in the options. It's off by default, and only shows a hint; it never downloads or installs anything.
+Choose Help → Updates. The app downloads the new version from GitHub, compares its SHA-256, replaces itself and opens again. The old version is kept until the new one is in place. A daily check is off by default and only shows a hint.
+
+If videos stop working after a site changes, update the video engine there first. It comes from PyPI, and the engine you have stays in use if the new one doesn't pass its test.
 
 ### Download Manager is missing from the Share menu
 

@@ -8,7 +8,7 @@
 
 <a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-ur.webp" height="60" alt="ڈاؤن لوڈ برائے Mac"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -88,7 +88,7 @@
 
 ## ‏Download Manager انسٹال کریں
 
-‏Apple چپ والا Mac (‏M1 یا نیا) اور macOS 14 یا نیا درکار ہے۔
+درکار نظام macOS 14 یا نیا ہے۔ Apple چپ (‏M1 یا نیا) اور Intel کے لیے الگ الگ ورژن ہیں۔
 
 ### ٹرمینل
 
@@ -134,9 +134,10 @@ curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | b
 - **تیز۔** بڑی فائلوں کو حصوں میں بانٹتا ہے اور ہر فائل کے لیے 32 تک کنکشن استعمال کرتا ہے۔
 - **ڈاؤن لوڈ:** ایک فائل کے لیے کئی پتے، قطاریں اور شیڈولر، اکٹھے اور نمبر والے لنکس، Metalink، BitTorrent اور magnet لنکس، MD5 اور SHA کی جانچ۔
 - **ذرائع:** GitHub، Hugging Face، Internet Archive، Dropbox، Google Drive، pixeldrain، WebDAV، SFTP، سائٹ گریبر اور پلگ اِن۔
-- **ویڈیو اور آواز:** HLS لائیو ریکارڈنگ، کلپس، سب ٹائٹل، پلے لسٹس، M4A اور MP3، HEVC کمپریشن، GIF اور اپنے Mac پر گفتگو سے سب ٹائٹل (macOS 26 یا نیا)۔
+- **ویڈیو اور آواز:** HLS/DASH لائیو ریکارڈنگ، کلپس، سب ٹائٹل، پلے لسٹس، M4A اور MP3، HEVC کمپریشن، GIF اور اپنے Mac پر گفتگو سے سب ٹائٹل (macOS 26 یا نیا)۔
 - **ترتیب اور خودکاری:** زمرے، خودکار نام، سائٹ کے اصول، آرکائیو کھولنا، دہری فائلیں ڈھونڈنا، سبسکرپشن، وقت کے مطابق رفتار کی حد، شارٹ کٹ اور ترتیبات کا بیک اپ۔
 - **کنٹرول:** فون، کمانڈ لائن، AI معاون (MCP) اور aria2 اسکرپٹس۔ شروع میں سب بند ہوتے ہیں۔
+- **مزید:** قریبی آلات کے ساتھ فائلوں کا تبادلہ (LocalSend)، تصویری گیلریاں ڈاؤن لوڈ کرنا، آن لائن ZIP سے چند فائلیں لینا، Mac پر سب ٹائٹل کا ترجمہ (‏macOS 15 یا نیا)، ابواب کے مطابق ویڈیو تقسیم کرنا، ٹورنٹ بنانا اور صرف VPN سے ڈاؤن لوڈ کرنا۔
 - **نجی۔** نہ اکاؤنٹ، نہ اشتہار، نہ استعمال کا تجزیہ۔ ایکسٹینشن کوکیز نہیں پڑھتی۔
 
 <a id="limits"></a>
@@ -145,6 +146,7 @@ curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | b
 
 - ‏DRM سے محفوظ مواد، جیسے Netflix اور Spotify، معاون نہیں۔ ایپ ادائیگی، سائن اِن یا انسانی تصدیق کو نظرانداز نہیں کرتی۔
 - سائٹیں اکثر بدلتی ہیں، اس لیے ہر سائٹ کام نہیں کرے گی۔ ایپ اب تک صرف ایک Mac پر آزمائی گئی ہے اور ترجمے اہلِ زبان نے نہیں دیکھے۔
+- یہ Intel ورژن ابھی کسی Intel والے Mac پر نہیں آزمایا گیا۔
 
 <a id="faq"></a>
 

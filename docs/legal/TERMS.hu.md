@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Hatályos: 2026-12-31
+Hatályos: 2027-01-01
 
 ## Röviden
 
@@ -70,11 +70,14 @@ Az app használata közben tilos:
 
 Ugyanez vonatkozik mindenre, amit bővítményen, szkripten, MI-asszisztensen vagy az app módosított változatán keresztül tesz.
 
+Ugyanezek a szabályok érvényesek, ha közeli eszközökkel cserél fájlokat. Csak azt küldje el, amit megoszthat, és csak ismerősöktől fogadjon fájlokat.
+
 ## 6. BitTorrent
 
 - **A BitTorrent letöltés közben fel is tölt.** Torrent vagy magnet link letöltésekor az app elküldi másoknak a már meglévő részeket. Sok országban egy mű engedély nélküli feltöltése önmagában is jogsértés. A feltöltés leáll, amikor a letöltés befejeződik vagy szünetel, kivéve, ha bekapcsolja a további megosztást. A feltöltési sebességet a beállításokban korlátozhatja.
 - Az ugyanabban a torrentben lévő többi ember láthatja az IP-címét. Jogtulajdonosok és mások is figyelhetik. Az app nem rejti el a címét, és a proxybeállítás nem érvényes a BitTorrent forgalomra.
 - Senki nem ellenőrzi, mi van egy torrentben. A neve lehet hamis, a fájljai károsak. Csak akkor nyisson meg fájlt, ha megbízik az eredetében.
+- Ha torrentet készít, csak olyan tartalmat osszon meg, amelyet joga van terjeszteni. Aki megkapja, továbbadhatja, és Ön már nem vonhatja vissza.
 
 ## 7. A böngészőbővítmény
 
@@ -94,6 +97,7 @@ Ugyanez vonatkozik mindenre, amit bővítményen, szkripten, MI-asszisztensen va
 ## 9. A feldolgozás eredményei
 
 - A beszédfelismerés, az átalakítás, a kivágás, az automatikus elnevezés, az ismétlődő fájlok keresése és a szponzorált részek eltávolítása automatikus, és hibázhat. **Ellenőrizze az eredményt, mielőtt fontos célra használja vagy törli az eredetit.**
+- A lefordított feliratok a macOS rendszertől származnak, és szintén tartalmazhatnak hibákat.
 - A szponzorált részeket a SponsorBlock felhasználói jelölik meg, nem a szerző. Sok alkotó szponzorációból él, ezt is vegye figyelembe.
 - Az egyező ellenőrzőösszeg azt mutatja, hogy a fájl ugyanaz, mint amelyre kiszámították. Azt nem, hogy biztonságos. Az app nem keres kártevőt a fájlokban.
 
@@ -115,7 +119,7 @@ Azoknak az összetevőknek a forráskódja, amelyek licence ezt megköveteli, a 
 
 **A szerző kiadhat frissítéseket, de nem köteles rá. Nem ígér támogatást, sem azt, hogy az app működni fog jövőbeli rendszerekkel, böngészőkkel vagy webhelyekkel.**
 
-- Az app soha nem telepít magától frissítést. Ha tudni szeretne az új verziókról, kapcsolja be a verzióellenőrzést, vagy nézze meg a projekt oldalát. Az új verziók biztonsági hibákat is javíthatnak, ezért érdemes frissíteni.
+- Az app csak akkor telepíti saját új verzióját, ha a gombra kattint. A videómotor (yt-dlp) kattintásra frissül, vagy naponta egyszer, ha ezt bekapcsolja. Az új verziók biztonsági hibákat is javíthatnak, ezért érdemes az appot naprakészen tartani.
 - Az új verzió módosíthat vagy eltávolíthat funkciókat. Egy korábbi verziót a hozzá mellékelt feltételek szerint, saját felelősségére tovább használhat.
 - Az appot csak a projekt GitHub oldaláról szerezze be. A máshonnan származó másolatokért a szerző nem felelhet. Minden verzióhoz tartoznak ellenőrzőösszegek, amelyeket összehasonlíthat.
 - Az app nincs Apple fejlesztői tanúsítvánnyal aláírva vagy hitelesítve, ezért a macOS nem tudja megerősíteni, ki készítette. Ön dönti el, megnyitja-e. A teljes forráskód nyilvános, és Ön is lefordíthatja az appot.

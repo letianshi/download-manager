@@ -677,3 +677,122 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 Firefox 关闭后会移除这样装的扩展，重新打开 Firefox 后需要再装一次。	Firefox entfernt eine so installierte Erweiterung beim Beenden. Wiederhole die Schritte nach jedem Neustart von Firefox.
 以前连接过，现在没有收到扩展的消息。如果 Firefox 重新打开过，请再装一次扩展。	War schon verbunden, aber die Erweiterung antwortet gerade nicht. Installiere sie erneut, falls Firefox neu gestartet wurde.
 装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。	Mit der Erweiterung gehen in Chrome angeklickte Downloads an Download Manager, und Webvideos erhalten einen Download-Button.
+这个文件没有章节	Diese Datei hat keine Kapitel
+选取 ZIP 里的文件不支持 SOCKS 代理	Dateien aus einem ZIP auswählen funktioniert nicht über einen SOCKS-Proxy
+网站上的 ZIP 已经换了，请重新选择文件	Das ZIP auf der Website wurde geändert. Wählen Sie die Dateien erneut aus.
+图集功能不支持这个网站	Galerien dieser Website werden nicht unterstützt
+这个图集要登录才能看，所以不能下载	Diese Galerie erfordert eine Anmeldung und kann nicht geladen werden
+这个网址里没有找到图片	Unter dieser Adresse wurden keine Bilder gefunden
+无法写入文件，请检查磁盘空间	Datei konnte nicht geschrieben werden. Prüfen Sie den Speicherplatz.
+下载图集…	Galerie laden…
+粘贴图集、相册或作者页面的网址。只能下载不用登录就能看到的图片。	Fügen Sie die Adresse einer Galerie, eines Albums oder einer Künstlerseite ein. Es werden nur Bilder geladen, die ohne Anmeldung sichtbar sind.
+无法读取这个文件	Diese Datei konnte nicht gelesen werden
+种子已保存	Torrent gesichert
+选择文件或文件夹…	Datei oder Ordner auswählen…
+追踪服务器（每行一个，可不填）	Tracker (einer pro Zeile, optional)
+私有种子，只通过上面的追踪服务器找人	Privater Torrent: Peers nur über diese Tracker suchen
+做好后马上做种，直到退出 Download Manager 或满 24 小时	Sofort seeden, bis Download Manager beendet wird oder 24 Stunden vergangen sind
+只分享你有权分享的内容。做种时，其他人能看到你的 IP 地址。	Teilen Sie nur, was Sie teilen dürfen. Beim Seeden können andere Ihre IP-Adresse sehen.
+拷贝磁力链接	Magnet-Link kopieren
+制作种子	Torrent erstellen
+制作种子…	Torrent erstellen…
+这不是 Download Manager 的任务文件，或者文件不完整	Das ist keine Download-Manager-Aufgabendatei oder sie ist beschädigt
+没有可以搬走的任务。从浏览器接过来的下载不能搬。	Keine Downloads zum Umziehen. Vom Browser übernommene Downloads können nicht umziehen.
+请先暂停要搬走的任务	Pausieren Sie zuerst die Downloads, die umziehen sollen
+把任务搬到另一台 Mac…	Downloads auf einen anderen Mac umziehen…
+会把没下完的任务和已下载的部分存成一个文件。文件里有下载网址，请只交给你信任的人。	Sichert unfertige Downloads mit den schon geladenen Teilen in einer Datei. Sie enthält die Download-Adressen. Geben Sie sie nur Personen, denen Sie vertrauen.
+打开搬来的任务…	Umgezogene Downloads öffnen…
+翻译字幕	Untertitel übersetzen
+翻译字幕…	Untertitel übersetzen…
+按章节拆成多个文件	Nach Kapiteln in Dateien aufteilen
+正在使用手机热点或低数据模式，换网络后自动继续	Persönlicher Hotspot oder Datensparmodus aktiv. Wird nach einem Netzwerkwechsel fortgesetzt.
+没有连接 VPN，连上后自动继续	Keine VPN-Verbindung. Wird fortgesetzt, sobald das VPN aktiv ist.
+打开“只在连接 VPN 时下载”后，不能录制直播或只下载片段	Live-Aufnahmen und Teildownloads funktionieren nicht, solange „Nur über ein VPN laden“ aktiv ist
+仍然下载	Trotzdem laden
+用手机热点或低数据模式时暂停下载	Downloads bei persönlichem Hotspot oder Datensparmodus pausieren
+只在连接 VPN 时下载，断开就停止	Nur über ein VPN laden und bei Trennung stoppen
+只管 Download Manager 自己的下载。浏览器的流量，以及把网址换成 IP 地址的查询，仍按系统设置走。	Gilt nur für Downloads von Download Manager. Browserverkehr und DNS-Abfragen folgen weiter Ihren Systemeinstellungen.
+已经下载过这个文件	Diese Datei haben Sie schon geladen
+最近 3 分钟	Letzte 3 Minuten
+检查连接	Verbindung prüfen
+检查连接…	Verbindung prüfen…
+网络	Netzwerk
+这台 Mac 没有连上网络。请检查 Wi-Fi 或网线。	Dieser Mac ist mit keinem Netzwerk verbunden. Prüfen Sie WLAN oder Kabel.
+这个网络要先登录或同意条款。请在浏览器里打开任意网页完成登录。	In diesem Netzwerk müssen Sie sich zuerst anmelden oder Bedingungen akzeptieren. Öffnen Sie dazu eine beliebige Seite im Browser.
+其他网站也连不上，是网络、VPN 或防火墙的问题。	Auch andere Websites sind nicht erreichbar. Das Problem liegt an Netzwerk, VPN oder Firewall.
+查找网站地址（DNS）	Website suchen (DNS)
+找不到这个网站。网址可能写错，或者网站已关闭；也可以换一个 DNS 再试。	Diese Website wurde nicht gefunden. Die Adresse ist vielleicht falsch oder die Website geschlossen. Du kannst auch einen anderen DNS-Server probieren.
+连接网站	Mit der Website verbinden
+连不上代理服务器。请检查代理地址，或关闭代理。	Der Proxyserver ist nicht erreichbar. Prüfen Sie seine Adresse oder schalten Sie den Proxy aus.
+只有这个网站连不上，它可能暂时关闭，或在你的网络里被屏蔽。请稍后再试，或换一个网络。	Nur diese Website ist nicht erreichbar. Sie ist vielleicht offline oder in Ihrem Netzwerk gesperrt. Versuchen Sie es später oder in einem anderen Netzwerk.
+安全连接	Sichere Verbindung
+网站的安全证书无效。请先核对 Mac 的日期和时间；公司或学校的网络、杀毒软件也会造成这种情况。	Das Sicherheitszertifikat der Website ist ungültig. Prüfen Sie zuerst Datum und Uhrzeit Ihres Mac. Auch Firmen- oder Schulnetzwerke und Virenscanner können die Ursache sein.
+网站的回答	Antwort der Website
+网站正忙、出了故障，或限制了访问次数。请稍后再试。	Die Website ist überlastet, gestört oder begrenzt die Anfragen. Versuchen Sie es später erneut.
+连接正常，可以继续下载。	Die Verbindung funktioniert. Du kannst den Download fortsetzen.
+网站要求登录，或不允许访问这个文件。	Die Website verlangt eine Anmeldung oder erlaubt keinen Zugriff auf diese Datei.
+网址已失效。请回到原网页重新取得下载地址。	Dieser Link funktioniert nicht mehr. Holen Sie sich einen neuen auf der ursprünglichen Seite.
+有问题	Problem
+正常	OK
+这个网站不支持只取一部分，只能下载整个 ZIP	Diese Website kann keine Dateiteile senden. Nur das ganze ZIP kann geladen werden
+支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV 和 SFTP 文件夹、网上的 ZIP 文件。	Funktioniert mit öffentlichen Links von GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive und pixeldrain, mit WebDAV- und SFTP-Ordnern sowie mit ZIP-Dateien im Web.
+发送到附近的设备…	An Gerät in der Nähe senden…
+有的图片没有下载成功	Einige Bilder wurden nicht geladen
+只下载其中几个文件…	Nur einige der Dateien laden…
+附近的设备	Geräte in der Nähe
+和附近的设备互传…	Mit Geräten in der Nähe teilen…
+更新…	Updates…
+翻译字幕需要 macOS 15 或更高版本	Untertitel übersetzen erfordert macOS 15 oder neuer
+视频旁边没有字幕。请先下载或自动生成字幕。	Neben dem Video liegen keine Untertitel. Laden oder erstellen Sie sie zuerst.
+另存为音频	Als Audio sichern
+字幕已经是这种语言	Die Untertitel sind bereits in dieser Sprache
+字幕已保存到视频旁边	Untertitel neben dem Video gesichert
+没有翻译。这种语言可能还没有下载，或者不支持。	Nicht übersetzt. Die Sprache ist vielleicht nicht geladen oder wird nicht unterstützt.
+字幕	Untertitel
+翻译成	Übersetzen in
+保留原文，做成双语字幕	Originaltext behalten (zweisprachige Untertitel)
+在这台 Mac 上翻译，字幕不会上传。第一次使用一种语言时，macOS 会询问是否从 Apple 下载。	Die Übersetzung läuft auf diesem Mac, nichts wird hochgeladen. Beim ersten Verwenden einer Sprache fragt macOS, ob sie von Apple geladen werden soll.
+翻译	Übersetzen
+正在接收…	Empfangen…
+正在发送…	Senden…
+传输已取消	Übertragung abgebrochen
+找不到附近的设备，可以改用浏览器收发	Suche nach Geräten in der Nähe nicht möglich. Verwenden Sie stattdessen einen Browser.
+“{}”想给你发送文件	„{}“ möchte Ihnen Dateien senden
+只接收你认识的人发来的文件。	Nehmen Sie nur Dateien von Personen an, die Sie kennen.
+接收	Annehmen
+拒绝	Ablehnen
+已接收，放在下载文件夹	Empfangen. Die Dateien liegen in Ihrem Download-Ordner.
+只收到一部分文件	Nur ein Teil der Dateien ist angekommen
+对方设置了 PIN	Das andere Gerät verlangt eine PIN
+请输入对方屏幕上的 PIN	Geben Sie die PIN ein, die auf dem anderen Gerät steht
+对方没有接收	Das andere Gerät hat abgelehnt
+对方正忙，请稍后再试	Das andere Gerät ist beschäftigt. Versuchen Sie es später erneut.
+等待对方确认…	Warten auf das andere Gerät…
+可以下载的文件	Dateien zum Laden
+发送到这台 Mac	An diesen Mac senden
+选择文件…	Dateien auswählen…
+发送	Senden
+正在寻找附近的设备…	Geräte in der Nähe werden gesucht…
+对方需要在同一个网络，并打开 LocalSend 或 Download Manager 的这个窗口。LocalSend 免费，手机和电脑都有。	Das andere Gerät muss im selben Netzwerk sein und LocalSend oder dieses Fenster in Download Manager geöffnet haben. LocalSend ist kostenlos für Smartphones und Computer.
+二维码	QR-Code
+用手机相机扫码，在浏览器里收发文件。	Scannen Sie den Code mit der Kamera Ihres Smartphones, um Dateien im Browser zu senden und zu empfangen.
+内容不加密，请只在信任的网络里使用。关掉窗口后网址失效。	Nicht verschlüsselt, daher nur in vertrauenswürdigen Netzwerken verwenden. Die Adresse gilt nur, solange dieses Fenster offen ist.
+对方没有安装应用，用浏览器收发	Das andere Gerät hat keine App: dessen Browser verwenden
+关掉窗口后也能接收	Auch nach dem Schließen dieses Fensters empfangen
+已是最新版本	Du hast die neueste Version
+已更新到新版本	Auf die neue Version aktualisiert
+更新并重新打开	Aktualisieren und neu öffnen
+新版本没有适合这台 Mac 的安装包	Die neue Version bietet keinen Download für diesen Mac
+更新没有完成，现在的版本没有改动	Das Update wurde nicht abgeschlossen. Deine aktuelle Version ist unverändert.
+更新视频引擎	Video-Engine aktualisieren
+网站改版后视频下不了时，先更新它。新版从 PyPI 下载，核对并试运行后才启用。	Aktualisieren Sie zuerst dies, wenn Videos nach einer Änderung der Website nicht mehr laden. Neue Versionen kommen von PyPI und werden vor dem Einsatz geprüft und getestet.
+每天自动更新视频引擎	Video-Engine täglich automatisch aktualisieren
+只要声音（FLAC）	Nur Audio (FLAC)
+只要声音（Opus）	Nur Audio (Opus)
+视频编码	Video-Codec
+自动	Automatisch
+H.264（兼容性最好）	H.264 (am kompatibelsten)
+AV1（文件最小）	AV1 (kleinste Dateien)
+没有这种编码时，会选用网站提供的其他编码	Bietet die Website diesen Codec nicht an, wird ein anderer verwendet
+用来和同一网络里的设备互传文件，以及从这些设备下载。	Damit können Sie Dateien an Geräte in Ihrem Netzwerk senden, von ihnen empfangen und von ihnen laden.
+更新	Updates

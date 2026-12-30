@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Data wejścia w życie: 2026-12-31
+Data wejścia w życie: 2027-01-01
 
 ## W skrócie
 
@@ -35,7 +35,9 @@ Ta polityka dotyczy programu Download Manager („aplikacja”) i jego rozszerze
 - Zapisane hasła do archiwów. Ten plik może odczytać tylko twoje konto na Macu, ale nie jest on zaszyfrowany.
 - Statystyki: ile ukończono każdego dnia z każdej witryny, przez maksymalnie 400 dni. Możesz je wyczyścić na ich stronie.
 - Mowa do napisów. Jest rozpoznawana na twoim Macu i nigdy nie jest wysyłana. macOS może pobrać model mowy od Apple.
+- Napisy tłumaczy macOS na twoim Macu, a aplikacja niczego nie wysyła. macOS może pobierać języki od Apple.
 - Kopie zapasowe ustawień, zapisywane tylko tam, gdzie wybierzesz. Zawierają subskrypcje, reguły witryn i foldery, więc traktuj je jako prywatne.
+- Plik do przenoszenia pobrań na innego Maca zawiera linki i pobrane już części. Przekazuj go tylko zaufanym osobom.
 - Schowek jest odczytywany tylko po włączeniu „Obserwuj schowek w poszukiwaniu odnośników”.
 - Jeśli wybierzesz skrót uruchamiany po każdym pobraniu, otrzyma on ukończony plik.
 - Gdy konwertujesz lub przycinasz plik, aplikacja tworzy pliki tymczasowe, a potem je usuwa. Jeśli jej praca zostanie przerwana, macOS usunie je później.
@@ -82,6 +84,7 @@ Rozszerzenie nie działa w oknach prywatnych, chyba że pozwolisz na to w ustawi
 
 - **W sieci BitTorrent inne osoby mogą widzieć twój adres IP i to, co pobierasz.** W przypadku torrenta lub linku magnet aplikacja łączy się z jego trackerami, z osobami udostępniającymi te same treści i z publiczną siecią BitTorrent (DHT), do której dołącza przez dht.transmissionbt.com.
 - Prywatne torrenty nie używają DHT. Ostatnie adresy DHT są w folderze FluxLocal. Jeśli włączysz dalsze udostępnianie, ukończony torrent jest wysyłany do osiągnięcia wybranego współczynnika, maksymalnie przez 24 godziny lub do zamknięcia aplikacji. Jeśli nigdy nie używasz torrentów ani linków magnet, żadne z tych połączeń nie powstaje.
+- Jeśli utworzysz torrent i od razu go udostępnisz, inni będą widzieć twój adres IP do zamknięcia aplikacji lub upływu 24 godzin.
 - Nikt nie może cofnąć tego, co inni w ten sposób zobaczyli lub otrzymali. Osoby, z którymi wymieniasz dane, mogą być w dowolnym miejscu na świecie i nie wiąże ich żadna polityka prywatności.
 
 ## 7. Usługi, których chcesz używać
@@ -91,6 +94,8 @@ Rozszerzenie nie działa w oknach prywatnych, chyba że pozwolisz na to w ustawi
 - Subskrypcje sprawdzają każdy subskrybowany adres raz na godzinę, gdy aplikacja jest otwarta.
 - Jeśli włączysz publiczną listę trackerów, jest ona pobierana z GitHub raz dziennie. Prywatne torrenty jej nie używają.
 - Jeśli włączysz sprawdzanie wersji, aplikacja raz dziennie pyta GitHub o numer najnowszej wersji.
+- Podczas aktualizacji aplikacja jest pobierana z GitHub. Silnik wideo jest pobierany z PyPI po kliknięciu albo raz dziennie, jeśli to włączysz.
+- „Sprawdź połączenie” łączy się z witryną pobierania. Jeśli to się nie uda, otwiera też stronę testową captive.apple.com, aby ustalić, czy problem leży w twojej sieci. Pobieranie galerii łączy z jej witryną i serwerami przechowującymi obrazy.
 - Wtyczki mogą łączyć się z witrynami, które deklarują. Aplikacja pokazuje te witryny przed dodaniem wtyczki.
 - Każda z tych usług widzi twój adres IP i czas żądania. Aplikacja nie dołącza imienia, adresu e-mail ani numeru urządzenia. Jeśli nie używasz danej funkcji, jej usługa nie jest kontaktowana.
 
@@ -99,6 +104,8 @@ Rozszerzenie nie działa w oknach prywatnych, chyba że pozwolisz na to w ustawi
 - Wszystko to jest domyślnie wyłączone. Wiersz poleceń i interfejs aria2 działają tylko na tym Macu. Stronę dla telefonu udostępnia w sieci lokalnej twój Mac, bez żadnego innego serwera.
 - Żądania z telefonu są podpisane, ale nie zaszyfrowane, więc inne osoby w tej samej sieci mogą zobaczyć nazwy plików i linki. Klucze są w folderze FluxLocal i w każdej chwili możesz unieważnić wszystkie telefony.
 - Przeglądarka telefonu zapisuje swój klucz, aby nie trzeba było ponownie skanować kodu. Aby go usunąć, wyczyść w przeglądarce dane tej strony. Używaj tej funkcji tylko w sieciach, którym ufasz.
+- Gdy okno urządzeń w pobliżu jest otwarte albo gdy zezwolisz na odbieranie po jego zamknięciu, Mac podaje w sieci lokalnej swoją nazwę i adres. Inne osoby w tej sieci mogą je zobaczyć. Pliki trafiają bezpośrednio z urządzenia na urządzenie, bez serwera w internecie.
+- Transfery między dwiema aplikacjami są szyfrowane, chyba że drugie urządzenie to wyłączyło. Strona dla przeglądarek nie jest szyfrowana, więc używaj jej tylko w zaufanych sieciach.
 - Podłączony asystent AI widzi twoją listę pobierania. Do tego, co z nią zrobi, stosuje się polityka prywatności jego dostawcy.
 
 ## 9. Czego aplikacja nie robi

@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Platí od: 2026-12-31
+Platí od: 2027-01-01
 
 ## Ve zkratce
 
@@ -35,7 +35,9 @@ Tyto zásady se vztahují na Download Manager („aplikace“) a jeho rozšíře
 - Uložená hesla k archivům. Tento soubor může číst jen váš účet na Macu, není však zašifrovaný.
 - Statistiky: kolik se každý den dokončilo z každého webu, nejvýše za 400 dní. Můžete je vymazat na jejich stránce.
 - Řeč pro titulky. Rozpoznává se na vašem Macu a nikdy se nenahrává. macOS může stáhnout jazykový model od společnosti Apple.
+- Titulky překládá macOS na vašem Macu a aplikace nic neodesílá. macOS může stahovat jazyky od společnosti Apple.
 - Zálohy nastavení, které se ukládají jen tam, kam určíte. Obsahují vaše odběry, pravidla webů a složky, proto s nimi zacházejte jako se soukromými.
+- Soubor pro přesun stahování na jiný Mac obsahuje odkazy a dosud stažené části. Dávejte ho jen lidem, kterým důvěřujete.
 - Schránka se čte, jen když zapnete „Sledovat odkazy ke stažení ve schránce“.
 - Pokud vyberete zkratku, která se má spustit po každém stažení, předá se jí dokončený soubor.
 - Když soubor převádíte nebo stříháte, aplikace vytvoří dočasné soubory a potom je smaže. Pokud je přerušena, odstraní je později macOS.
@@ -82,6 +84,7 @@ V anonymních oknech rozšíření nefunguje, pokud to nepovolíte v nastavení 
 
 - **U BitTorrentu mohou ostatní vidět vaši adresu IP a to, co stahujete.** U torrentu nebo odkazu magnet se aplikace připojuje k jeho trackerům, k lidem, kteří sdílejí stejný obsah, a k veřejné síti BitTorrent (DHT), do které vstupuje přes dht.transmissionbt.com.
 - Soukromé torrenty DHT nepoužívají. Poslední adresy DHT jsou ve složce FluxLocal. Pokud zapnete další sdílení, dokončený torrent se odesílá, dokud nedosáhne zvoleného poměru, nejdéle 24 hodin nebo do ukončení aplikace. Pokud torrenty ani odkazy magnet nikdy nepoužijete, žádné z těchto připojení nevznikne.
+- Pokud vytvoříte torrent a hned ho začnete sdílet, ostatní uvidí vaši IP adresu, dokud aplikaci neukončíte nebo neuplyne 24 hodin.
 - Nikdo nemůže vzít zpět to, co jiní takto viděli nebo dostali. Lidé, se kterými si vyměňujete data, mohou být kdekoli na světě a žádné zásady ochrany soukromí je nezavazují.
 
 ## 7. Služby, které se rozhodnete používat
@@ -91,6 +94,8 @@ V anonymních oknech rozšíření nefunguje, pokud to nepovolíte v nastavení 
 - Odběry se připojují ke každé odebírané adrese jednou za hodinu, dokud je aplikace otevřená.
 - Pokud zapnete veřejný seznam trackerů, stahuje se jednou denně z GitHubu. Soukromé torrenty ho nepoužívají.
 - Pokud zapnete kontrolu verze, aplikace se jednou denně zeptá GitHubu na číslo nejnovější verze.
+- Při aktualizaci se aplikace stahuje z GitHub. Video engine se stahuje z PyPI po kliknutí, nebo jednou denně, pokud to zapnete.
+- „Zkontrolovat připojení“ kontaktuje web, ze kterého stahujete. Když to selže, otevře také testovací stránku captive.apple.com, aby zjistila, zda je problém ve vaší síti. Stahování galerie kontaktuje její web a servery s obrázky.
 - Doplňky se mohou připojovat k webům, které uvádějí. Aplikace tyto weby ukáže, než doplněk přidáte.
 - Každá z těchto služeb vidí vaši IP adresu a čas požadavku. Aplikace k němu nepřikládá jméno, e-mailovou adresu ani číslo zařízení. Pokud funkci nepoužíváte, její služba se nekontaktuje.
 
@@ -99,6 +104,8 @@ V anonymních oknech rozšíření nefunguje, pokud to nepovolíte v nastavení 
 - Vše je ve výchozím stavu vypnuté. Příkazový řádek a rozhraní aria2 fungují jen na tomto Macu. Stránku pro telefon poskytuje do místní sítě váš Mac, ne jiný server.
 - Požadavky z telefonu jsou podepsané, ale nešifrované, takže ostatní ve stejné síti mohou vidět názvy souborů a odkazy. Klíče jsou ve složce FluxLocal a přístup všech telefonů můžete kdykoli zrušit.
 - Prohlížeč telefonu si ukládá svůj klíč, abyste kód nemuseli skenovat znovu. Odstraníte ho vymazáním dat této stránky v prohlížeči. Funkci používejte jen v sítích, kterým důvěřujete.
+- Když je otevřené okno zařízení v okolí, nebo když povolíte příjem i po jeho zavření, oznamuje váš Mac v místní síti svůj název a adresu. Ostatní v této síti je mohou vidět. Soubory jdou přímo ze zařízení do zařízení, ne přes server na internetu.
+- Přenosy mezi dvěma aplikacemi jsou šifrované, pokud to druhé zařízení nevypnulo. Stránka pro prohlížeče šifrovaná není, proto ji používejte jen v sítích, kterým důvěřujete.
 - Asistent AI, kterého připojíte, vidí váš seznam stahování. Na to, co s ním udělá, se vztahují zásady ochrany soukromí jeho poskytovatele.
 
 ## 9. Co aplikace nedělá

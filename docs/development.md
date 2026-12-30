@@ -10,7 +10,7 @@ You need the Command Line Tools. Homebrew isn't required.
 bash build.sh
 ```
 
-The first build downloads Python, yt-dlp and the FFmpeg, LAME and aria2 source, checks their SHA-256 and compiles them. Run `bash dmg.sh` to make the disk image.
+The first build downloads Python, yt-dlp and the FFmpeg, LAME and aria2 source, checks their SHA-256 and compiles FFmpeg, LAME and aria2. `ARCH=x86_64 bash build.sh` makes the Intel version in `build/intel`. After both builds, `bash dmg.sh` makes the two disk images.
 
 ## Tests
 
@@ -39,7 +39,12 @@ bash test.sh
 | Source/rules.swift, automation.swift, feeds.py, unlock.py | Automatic retries, naming, subscriptions, archive passwords, duplicates and statistics |
 | Source/mac.swift, mactools.swift | Menu bar, drag and drop, watched folder, published checksums, developer signatures and Finder info |
 | Source/plus.swift | Video conversion, settings backup, shortcuts and the version check |
-| Source/captions.swift | Subtitles from speech |
+| Source/captions.swift, media.swift | Subtitles from speech, subtitle translation, making torrents |
+| Source/updates.swift | Updating the app and the video engine |
+| Source/gate.swift | Hotspot and VPN rules, connection check |
+| Source/collect.swift | Image galleries, moving downloads to another Mac |
+| Source/nearby.swift, nearby.py | Exchanging files with nearby devices (LocalSend protocol) |
+| Source/dashlive.py | DASH live recording |
 | Source/aria.swift | Interface for aria2 scripts |
 | Source/intents.swift, share.swift | Shortcuts actions and the Share menu |
 | aria2.patch | The one change made to aria2 |

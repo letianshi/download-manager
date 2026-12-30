@@ -1,9 +1,27 @@
 # Copyright ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠(c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
 """把一个链接展开成文件列表。标准输入读 JSON {url,user,password,hosts}，标准输出写 {title,files:[{path,url,size,sum}]} 或 {error}。
 支持 GitHub 项目和发布页、Hugging Face、Internet Archive、WebDAV 和 SFTP 文件夹，以及 Dropbox、Google Drive、pixeldrain 的公开链接。"""
-import base64,json,os,re,signal,subprocess,sys,time,urllib.error,urllib.parse as U,urllib.request as R
+import base64,json,os,re,signal,struct,subprocess,sys,time,zlib,urllib.error,urllib.parse as U,urllib.request as R
 import xml.etree.ElementTree as X
+from pathlib import Path
 LIMIT=5000
+# 只在连接 ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠VPN 时下载：把连接绑在 VPN 的接口上，断开后就连不出去；本机地址不受影响
+def bound(name):
+    import ipaddress,socket
+    for how in('connect','connect_ex'):
+        def make(plain):
+            def connect(s,address):
+                if s.family in(socket.AF_INET,socket.AF_INET6):
+                    try:local=ipaddress.ip_address(address[0].split('%')[0]).is_loopback
+                    except ValueError:local=address[0]=='localhost'
+                    if not local:
+                        six=s.family==socket.AF_INET6
+                        s.setsockopt(socket.IPPROTO_IPV6 if six else socket.IPPROTO_IP,125 if six else 25,socket.if_nametoindex(name))
+                return plain(s,address)
+            return connect
+        setattr(socket.socket,how,make(getattr(socket.socket,how)))
+TUNNEL=os.environ.get('FLUX_IF')
+if TUNNEL:bound(TUNNEL)
 class Stop(Exception):pass
 class Same(R.HTTPRedirectHandler):
     "登录信息只发给原来的主机"
@@ -97,7 +115,7 @@ def sftp(url,user,pw,commands,root,extra=()):
     u=U.urlsplit(url);user=U.unquote(u.username or '') or user
     if not u.hostname or u.hostname.startswith('-') or user.startswith('-') or re.search(r'[\s\x00-\x1f]',user):raise Stop('missing')
     # 第一次连接⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠时记住对方的密钥，以后变了就拒绝。没有密码时使用用户自己的 SSH 密钥
-    a=['/usr/bin/sftp','-oLogLevel=ERROR','-oStrictHostKeyChecking=accept-new',f'-oUserKnownHostsFile="{root}/known_hosts" ~/.ssh/known_hosts','-oConnectTimeout=15','-oServerAliveInterval=15','-oNumberOfPasswordPrompts=1','-oBatchMode='+('no' if pw else 'yes'),*extra]
+    a=['/usr/bin/sftp','-oLogLevel=ERROR','-oStrictHostKeyChecking=accept-new',f'-oUserKnownHostsFile="{root}/known_hosts" ~/.ssh/known_hosts','-oConnectTimeout=15','-oServerAliveInterval=15','-oNumberOfPasswordPrompts=1','-oBatchMode='+('no' if pw else 'yes'),*(['-oBindInterface='+TUNNEL] if TUNNEL else []),*extra]
     if os.path.exists(root+'/ssh_config'):a[1:1]=['-F',root+'/ssh_config']
     if u.port:a+=['-P',str(u.port)]
     if user:a+=['-oUser='+user]
@@ -152,6 +170,83 @@ def fetch(job):
     rate=['-l',str(job['rate']*8192)] if job.get('rate') else []
     talk(*sftp(url,job['user'],job['password'],[('reget ' if os.path.exists(part) else 'get ')+quote(path)+' '+quote(part)],root,rate),None)
     if os.path.getsize(part)!=size:raise Stop('network')
+def ranged(url,a,b=None):
+    "取 a 到 b（不含 b）之间的内容，返回响应、总长度和版本标识；b 为空时取到末尾"
+    try:r=R.build_opener(Same).open(R.Request(url,headers={'User-Agent':'Mozilla/5.0','Accept-Encoding':'identity','Range':f'bytes={a}-{"" if b is None else b-1}'}),timeout=25)
+    except urllib.error.HTTPError as e:raise Stop({401:'login',403:'login',404:'missing',429:'busy',416:'range'}.get(e.code,'network')) from None
+    except (OSError,ValueError):raise Stop('network') from None
+    m=re.fullmatch(r'bytes (\d+)-(\d+)/(\d+)',r.headers.get('Content-Range') or '')
+    if r.status!=206 or not m or int(m[1])!=a:r.close();raise Stop('range')
+    return r,int(m[3]),r.headers.get('ETag') or r.headers.get('Last-Modified') or ''
+def piece(url,a,b):
+    r,_,_=ranged(url,a,b)
+    with r:d=r.read(b-a)
+    if len(d)!=b-a:raise Stop('network')
+    return d
+def zipped(url):
+    "读 ZIP 末尾的目录，列出里面的文件，不下载其他内容"
+    r,total,_=ranged(url,0,1);r.close();at=max(0,total-65557-20);tail=piece(url,at,total);i=tail.rfind(b'PK\5\6')
+    if i<0 or len(tail)-i<22:raise Stop('missing')
+    n,size,start=struct.unpack('<H2I',tail[i+10:i+20])
+    if n==0xffff or 0xffffffff in(size,start):
+        j=tail.rfind(b'PK\6\7',0,i)
+        if j<0:raise Stop('missing')
+        x=struct.unpack('<Q',tail[j+8:j+16])[0];e=piece(url,x,x+56)
+        if e[:4]!=b'PK\6\6':raise Stop('missing')
+        n,size,start=struct.unpack('<3Q',e[32:56])
+    if size>24<<20 or start+size>total:raise Stop('big')
+    d=tail[start-at:start-at+size] if start>=at else piece(url,start,start+size) if size else b'';out=[];p=0
+    while p+46<=len(d) and d[p:p+4]==b'PK\1\2':
+        flag,how=struct.unpack('<2H',d[p+8:p+12]);crc,small,full=struct.unpack('<3I',d[p+16:p+28]);a,b,c=struct.unpack('<3H',d[p+28:p+34]);off=struct.unpack('<I',d[p+42:p+46])[0]
+        raw,extra=d[p+46:p+46+a],d[p+46+a:p+46+a+b];p+=46+a+b+c
+        while len(extra)>=4:
+            k,l=struct.unpack('<2H',extra[:4]);v,extra=extra[4:4+l],extra[4+l:]
+            if k==1:
+                q=[struct.unpack('<Q',v[z:z+8])[0] for z in range(0,len(v)-7,8)]
+                if full==0xffffffff and q:full=q.pop(0)
+                if small==0xffffffff and q:small=q.pop(0)
+                if off==0xffffffff and q:off=q.pop(0)
+        # 有密码的和⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠少见的压缩方式不列出
+        if flag&1 or how not in(0,8) or raw.endswith(b'/') or off+small>total:continue
+        for code in(['utf-8'] if flag&0x800 else ['utf-8','gb18030','cp437']):
+            try:name=raw.decode(code);break
+            except UnicodeDecodeError:name=raw.decode('cp437')
+        f=row(name,url,full);f['zip']=[off,small,how,crc,full];out.append(f)
+    return U.unquote(url.split('?')[0].rsplit('/',1)[-1])[:-4],out
+def unzip(job):
+    "取出 ZIP 里的一个文件：断点续传，解开后核对大小和 CRC"
+    url,part=job['url'],Path(job['part']);off,small,how,crc,full=job['zip'];raw=part.with_name(part.name+'.z');tag=part.with_name(part.name+'.z.tag')
+    r,total,mark=ranged(url,off,off+30)
+    with r:h=r.read(30)
+    if len(h)!=30 or h[:4]!=b'PK\3\4' or struct.unpack('<H',h[8:10])[0]!=how:raise Stop('other')
+    begin=off+30+sum(struct.unpack('<2H',h[26:30]));mark=f'{total} {off} {mark}'
+    if begin+small>total:raise Stop('other')
+    if not raw.exists() or not tag.exists() or tag.read_text()!=mark or raw.stat().st_size>small:raw.write_bytes(b'');tag.write_text(mark)
+    rate=(job.get('rate') or 0)<<20;fails=0
+    while (have:=raw.stat().st_size)<small:
+        try:
+            r,n,_=ranged(url,begin+have,begin+small)
+            if n!=total:raise Stop('other')
+            t=time.monotonic();got=0
+            with r,open(raw,'ab') as f:
+                while d:=r.read(min(1<<18,small-have-got)):
+                    f.write(d);f.flush();got+=len(d);fails=0
+                    if rate:time.sleep(max(0,got/rate-(time.monotonic()-t)))
+            if not got:raise OSError
+        except (Stop,OSError) as e:
+            fails+=1
+            if fails>5 or isinstance(e,Stop) and str(e) not in('network','busy'):raise Stop(str(e) or 'network') from None
+            time.sleep(min(8,2**fails))
+    z=zlib.decompressobj(-15);sum_=size=0
+    with open(raw,'rb') as i,open(part,'wb') as o:
+        while d:=i.read(1<<20):
+            while d:
+                b=z.decompress(d,1<<22) if how==8 else d;d=z.unconsumed_tail if how==8 else b''
+                size+=len(b);sum_=zlib.crc32(b,sum_)
+                if size>full:raise Stop('other')
+                o.write(b)
+    if size!=full or sum_!=crc:raw.unlink();part.unlink();raise Stop('other')
+    raw.unlink();tag.unlink()
 def main(job):
     url,user,pw=job['url'],job.get('user') or '',job.get('password') or '';u=U.urlsplit(url);h=(u.hostname or '').lower().removeprefix('www.');p=[U.unquote(x) for x in u.path.split('/') if x]
     if u.scheme=='sftp':return remote(url,user,pw,job['root'])
@@ -162,11 +257,13 @@ def main(job):
     if h=='dropbox.com' and len(p)>1:return dropbox(u,p)
     if h=='drive.google.com':return drive(u,p)
     if h=='pixeldrain.com' and len(p)==2:return pixel(u,p)
+    if u.path.lower().endswith('.zip'):return zipped(url)
     return dav(url,user,pw)
 if __name__=='__main__':
     job=json.loads(sys.stdin.readline())
     try:
-        if job.get('part'):fetch(job)
+        if job.get('zip'):unzip(job)
+        elif job.get('part'):fetch(job)
         else:
             t,f=main(job);seen={};f=[seen.setdefault(x['path'],x) for x in f if x['path'] and x['path'] not in seen]
             print(json.dumps(dict(title=clean(t).replace('/','_') or 'files',files=f[:LIMIT],more=len(f)>LIMIT)))

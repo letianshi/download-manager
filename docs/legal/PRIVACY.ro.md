@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-În vigoare de la: 2026-12-31
+În vigoare de la: 2027-01-01
 
 ## Pe scurt
 
@@ -35,7 +35,9 @@ Această politică se aplică pentru Download Manager („aplicația”) și pen
 - Parolele de arhive pe care le salvezi. Doar contul tău de Mac poate citi fișierul, dar acesta nu este criptat.
 - Statistici: cât s-a terminat în fiecare zi de pe fiecare site, timp de cel mult 400 de zile. Le poți șterge pe pagina lor.
 - Vorbirea pentru subtitrări. Este recunoscută pe Mac-ul tău și nu este încărcată niciodată. macOS poate descărca un model de vorbire de la Apple.
+- Subtitrările sunt traduse de macOS pe Mac-ul dvs., iar aplicația nu încarcă nimic. macOS poate descărca limbi de la Apple.
 - Copiile de rezervă ale setărilor, salvate doar unde alegi tu. Ele conțin abonamentele, regulile pentru site-uri și dosarele tale, așa că tratează-le ca private.
+- Fișierul pentru mutarea descărcărilor pe alt Mac conține linkurile și părțile descărcate până acum. Dați-l doar persoanelor de încredere.
 - Clipboardul este citit doar dacă activezi „Urmărește linkurile de descărcare din clipboard”.
 - Dacă alegi o scurtătură care să ruleze după fiecare descărcare, ea primește fișierul terminat.
 - Când convertești sau decupezi un fișier, aplicația creează fișiere temporare și apoi le șterge. Dacă este întreruptă, macOS le elimină mai târziu.
@@ -82,6 +84,7 @@ Extensia nu funcționează în ferestre private decât dacă permiți asta în s
 
 - **Cu BitTorrent, alte persoane îți pot vedea adresa IP și ce descarci.** Pentru un torrent sau un link magnet, aplicația se conectează la trackerele lui, la persoanele care partajează același conținut și la rețeaua publică BitTorrent (DHT), la care se alătură prin dht.transmissionbt.com.
 - Torrentele private nu folosesc DHT. Adresele DHT recente sunt în dosarul FluxLocal. Dacă alegi să partajezi în continuare, un torrent terminat este încărcat până atinge raportul ales, timp de cel mult 24 de ore sau până închizi aplicația. Dacă nu folosești niciodată torrente sau linkuri magnet, nu se face niciuna dintre aceste conexiuni.
+- Dacă creați un torrent și îl distribuiți imediat, alții vă pot vedea adresa IP până când închideți aplicația sau trec 24 de ore.
 - Nimeni nu poate lua înapoi ce au văzut sau primit alții în acest fel. Oamenii cu care schimbi date pot fi oriunde în lume și nu sunt legați de nicio politică de confidențialitate.
 
 ## 7. Servicii pe care alegi să le folosești
@@ -91,6 +94,8 @@ Extensia nu funcționează în ferestre private decât dacă permiți asta în s
 - Abonamentele contactează fiecare adresă la care te-ai abonat o dată pe oră, cât timp aplicația este deschisă.
 - Dacă activezi lista publică de trackere, ea se descarcă de pe GitHub o dată pe zi. Torrentele private nu o folosesc.
 - Dacă activezi verificarea versiunii, aplicația întreabă GitHub o dată pe zi care este cel mai nou număr de versiune.
+- Când actualizați aplicația, aceasta se descarcă de pe GitHub. Motorul video se descarcă de pe PyPI când faceți clic sau o dată pe zi, dacă activați opțiunea.
+- „Verifică conexiunea” contactează site-ul descărcării. Dacă nu reușește, deschide și o pagină de test la captive.apple.com, pentru a afla dacă problema este în rețeaua dvs. Descărcarea unei galerii contactează site-ul ei și serverele care păstrează imaginile.
 - Pluginurile pot contacta site-urile pe care le declară. Aplicația arată aceste site-uri înainte să adaugi un plugin.
 - Fiecare dintre aceste servicii vede adresa ta IP și ora cererii. Aplicația nu trimite odată cu ea nume, adresă de e-mail sau număr de dispozitiv. Dacă nu folosești o funcție, serviciul ei nu este contactat.
 
@@ -99,6 +104,8 @@ Extensia nu funcționează în ferestre private decât dacă permiți asta în s
 - Toate acestea sunt dezactivate inițial. Linia de comandă și interfața aria2 funcționează doar pe acest Mac. Pagina pentru telefon este oferită rețelei tale locale chiar de Mac-ul tău, nu prin alt server.
 - Cererile telefonului sunt semnate, dar nu criptate, așa că alte persoane din aceeași rețea pot vedea numele fișierelor și linkurile. Cheile sunt în dosarul FluxLocal și poți revoca oricând toate telefoanele.
 - Browserul telefonului își salvează cheia ca să nu mai scanezi codul. Ca să o elimini, șterge datele acelei pagini din browser. Folosește această funcție doar în rețele în care ai încredere.
+- Cât timp fereastra dispozitivelor din apropiere este deschisă sau dacă permiteți primirea după închiderea ei, Mac-ul își comunică numele și adresa în rețeaua locală. Ceilalți din rețea le pot vedea. Fișierele trec direct de la un dispozitiv la altul, nu printr-un server de pe internet.
+- Transferurile între două aplicații sunt criptate, dacă celălalt dispozitiv nu a dezactivat acest lucru. Pagina pentru browsere nu este criptată, deci folosiți-o doar în rețele de încredere.
 - Un asistent AI pe care îl conectezi poate vedea lista ta de descărcări. Pentru ce face cu ea se aplică politica de confidențialitate a furnizorului său.
 
 ## 9. Ce nu face aplicația

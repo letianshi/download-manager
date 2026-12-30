@@ -8,7 +8,7 @@
 
 <a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-tr.webp" height="60" alt="Mac için indir"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -86,7 +86,7 @@ Wi-Fi koptu veya Mac uykuya mı geçti? Uygulama kendiliğinden devam eder. Dura
 
 ## Download Manager’ı yükleyin
 
-Apple çipli bir Mac (M1 veya sonrası) ve macOS 14 veya sonrası gerekir.
+macOS 14 veya sonrası gerekir. Apple çipleri (M1 veya sonrası) ve Intel için ayrı sürümler vardır.
 
 ### Terminal
 
@@ -128,9 +128,10 @@ Chrome’u bağlamak için Download Manager’daki adımları izleyin:
 - **Hızlı.** Büyük dosyaları parçalara böler, dosya başına en fazla 32 bağlantı kullanır.
 - **İndirme:** bir dosya için birden çok adres, kuyruklar ve zamanlayıcı, toplu ve numaralı bağlantılar, Metalink, BitTorrent ve magnet bağlantıları, MD5 ve SHA denetimi.
 - **Kaynaklar:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, site yakalayıcı ve eklentiler.
-- **Video ve ses:** HLS canlı yayın kaydı, kesitler, altyazılar, oynatma listeleri, M4A ve MP3, HEVC sıkıştırma, GIF ve Mac’inizde konuşmadan altyazı (macOS 26 veya sonrası).
+- **Video ve ses:** HLS/DASH canlı yayın kaydı, kesitler, altyazılar, oynatma listeleri, M4A ve MP3, HEVC sıkıştırma, GIF ve Mac’inizde konuşmadan altyazı (macOS 26 veya sonrası).
 - **Düzen ve otomasyon:** kategoriler, otomatik adlar, site kuralları, arşiv açma, yinelenen dosyaları bulma, abonelikler, saate göre hız sınırı, kestirmeler ve ayar yedeği.
 - **Denetim:** telefon, komut satırı, yapay zekâ asistanları (MCP) ve aria2 betikleri. Başlangıçta hepsi kapalıdır.
+- **Ayrıca:** yakındaki aygıtlarla dosya alışverişi (LocalSend), resim galerilerini indirme, çevrimiçi bir ZIP’ten tek tek dosya alma, altyazıları Mac’te çevirme (macOS 15 veya sonrası), videoları bölümlere ayırma, torrent oluşturma ve yalnızca VPN üzerinden indirme.
 - **Gizliliğe saygılı.** Hesap, reklam ve kullanım analizi yoktur. Uzantı çerezleri okumaz.
 
 <a id="limits"></a>
@@ -139,6 +140,7 @@ Chrome’u bağlamak için Download Manager’daki adımları izleyin:
 
 - Netflix ve Spotify gibi DRM korumalı içerikler desteklenmez. Uygulama ödeme, oturum açma veya insan doğrulamasını aşmaz.
 - Siteler sık değişir, bu yüzden hepsi çalışmaz. Uygulama şimdiye kadar tek bir Mac’te denendi ve çevirileri ana dili konuşanlar gözden geçirmedi.
+- Intel sürümü henüz Intel işlemcili bir Mac’te denenmedi.
 
 <a id="faq"></a>
 

@@ -19,6 +19,7 @@ if len(sys.argv)>1:
         (d/'Localizable.strings').write_text(''.join(f'{q(k)} = {q(v)};\n' for k,v in rows.items() if '{}' not in k))
         # 其他应用“⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠服务”菜单里的名称
         (d/'ServicesMenu.strings').write_text(f'"Download with Download Manager" = {q(t.get("@menuLink") or "用 Download Manager 下载")};\n')
+        k='用来和同一网络里的设备互传文件，以及从这些设备下载。';(d/'InfoPlist.strings').write_text(f'NSLocalNetworkUsageDescription = {q(t.get(k) or k)};\n')
         if lang!='zh-Hans':(d/'Phrases.tsv').write_text(''.join(f'{k}\t{v}\n' for k,v in rows.items()))
 else:
     C=G/'Chrome';text='\n'.join((C/f).read_text() for f in('capture.js','popup.js','quality.js','video.js','popup.html'))

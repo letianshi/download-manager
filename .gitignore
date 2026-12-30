@@ -3,6 +3,7 @@ __pycache__/
 *.pyc
 /build/
 /vendor/
+/vendor-x86_64/
 /DownloadManager.app/
 /.env
 *.pem

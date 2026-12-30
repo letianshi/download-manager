@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Ngày có hiệu lực: 2026-12-31
+Ngày có hiệu lực: 2027-01-01
 
 ## Tóm tắt
 
@@ -35,7 +35,9 @@ Chính sách này áp dụng cho Download Manager (“ứng dụng”) và tiệ
 - Mật khẩu tệp nén bạn lưu. Chỉ tài khoản Mac của bạn đọc được tệp này, nhưng tệp không được mã hóa.
 - Thống kê: mỗi ngày tải xong bao nhiêu từ từng trang web, tối đa 400 ngày. Bạn có thể xóa trên trang thống kê.
 - Giọng nói dùng cho phụ đề. Giọng nói được nhận dạng trên máy Mac của bạn và không bao giờ được tải lên. macOS có thể tải một mô hình giọng nói từ Apple.
+- macOS dịch phụ đề ngay trên máy Mac của bạn và ứng dụng không tải gì lên. macOS có thể tải ngôn ngữ từ Apple.
 - Bản sao lưu cài đặt, chỉ được lưu ở nơi bạn chọn. Chúng chứa các mục đăng ký theo dõi, quy tắc trang web và thư mục của bạn, vì vậy hãy giữ riêng tư.
+- Tệp dùng để chuyển tải xuống sang máy Mac khác chứa liên kết và các phần đã tải. Chỉ đưa cho người bạn tin tưởng.
 - Bảng nhớ tạm chỉ được đọc nếu bạn bật “Theo dõi liên kết tải trong bộ nhớ tạm”.
 - Nếu bạn chọn một phím tắt để chạy sau mỗi lần tải, tệp đã tải xong sẽ được chuyển cho phím tắt đó.
 - Khi bạn chuyển đổi hoặc cắt tệp, ứng dụng tạo tệp tạm rồi xóa đi. Nếu bị gián đoạn, macOS sẽ dọn chúng sau.
@@ -82,6 +84,7 @@ Tiện ích không chạy trong cửa sổ riêng tư, trừ khi bạn cho phép
 
 - **Với BitTorrent, người khác có thể thấy địa chỉ IP của bạn và những gì bạn đang tải.** Với một torrent hoặc liên kết magnet, ứng dụng kết nối với các tracker của nó, với những người chia sẻ cùng nội dung và với mạng BitTorrent công cộng (DHT) mà ứng dụng tham gia qua dht.transmissionbt.com.
 - Torrent riêng tư không dùng DHT. Các địa chỉ DHT gần đây được giữ trong thư mục FluxLocal. Nếu bạn bật chế độ tiếp tục chia sẻ, torrent đã xong được tải lên cho đến khi đạt tỷ lệ bạn chọn, tối đa 24 giờ hoặc cho đến khi bạn thoát. Nếu bạn không bao giờ dùng torrent hay liên kết magnet thì không có kết nối nào trong số này.
+- Nếu bạn tạo torrent rồi chia sẻ ngay, người khác thấy được địa chỉ IP của bạn cho đến khi bạn thoát ứng dụng hoặc đủ 24 giờ.
 - Không ai thu hồi được những gì người khác đã thấy hoặc nhận theo cách này. Những người bạn trao đổi dữ liệu có thể ở bất cứ đâu trên thế giới và không bị chính sách quyền riêng tư nào ràng buộc.
 
 ## 7. Các dịch vụ bạn chọn dùng
@@ -91,6 +94,8 @@ Tiện ích không chạy trong cửa sổ riêng tư, trừ khi bạn cho phép
 - Các mục đăng ký theo dõi liên hệ từng địa chỉ bạn đã đăng ký mỗi giờ một lần khi ứng dụng đang mở.
 - Nếu bạn bật danh sách tracker công khai, danh sách được tải từ GitHub mỗi ngày một lần. Torrent riêng tư không dùng danh sách này.
 - Nếu bạn bật kiểm tra phiên bản, ứng dụng hỏi GitHub số phiên bản mới nhất mỗi ngày một lần.
+- Khi bạn cập nhật, ứng dụng được tải từ GitHub. Bộ xử lý video được tải từ PyPI khi bạn bấm, hoặc mỗi ngày một lần nếu bạn bật tùy chọn đó.
+- “Kiểm tra kết nối” kết nối tới trang của tải xuống. Nếu không được, ứng dụng còn mở một trang thử tại captive.apple.com để xem vấn đề có nằm ở mạng của bạn không. Khi tải bộ sưu tập ảnh, ứng dụng kết nối tới trang đó và các máy chủ chứa ảnh.
 - Phần bổ trợ có thể kết nối với các trang web mà chúng khai báo. Ứng dụng hiển thị các trang web này trước khi bạn thêm phần bổ trợ.
 - Mỗi dịch vụ này thấy địa chỉ IP của bạn và thời điểm yêu cầu. Ứng dụng không gửi kèm tên, địa chỉ email hay số hiệu thiết bị. Nếu bạn không dùng một tính năng, dịch vụ của nó không được liên hệ.
 
@@ -99,6 +104,8 @@ Tiện ích không chạy trong cửa sổ riêng tư, trừ khi bạn cho phép
 - Tất cả đều tắt lúc đầu. Dòng lệnh và giao diện aria2 chỉ hoạt động trên máy Mac này. Máy Mac của bạn tự cung cấp trang dành cho điện thoại trong mạng cục bộ, không qua máy chủ nào khác.
 - Yêu cầu từ điện thoại được ký nhưng không được mã hóa, nên người khác trong cùng mạng có thể thấy tên tệp và liên kết. Các khóa nằm trong thư mục FluxLocal, và bạn có thể thu hồi quyền của tất cả điện thoại bất cứ lúc nào.
 - Trình duyệt trên điện thoại lưu khóa của mình để bạn không phải quét mã lại. Muốn xóa, hãy xóa dữ liệu của trang đó trong trình duyệt. Chỉ dùng tính năng này trong mạng bạn tin tưởng.
+- Khi cửa sổ thiết bị ở gần đang mở, hoặc nếu bạn cho phép nhận tệp sau khi đóng, máy Mac sẽ thông báo tên và địa chỉ của nó trong mạng nội bộ. Người khác trong mạng đó có thể thấy. Tệp đi thẳng từ thiết bị này sang thiết bị kia, không qua máy chủ trên internet.
+- Việc truyền giữa hai ứng dụng được mã hóa, trừ khi thiết bị kia đã tắt. Trang dành cho trình duyệt không được mã hóa, nên chỉ dùng trên mạng bạn tin tưởng.
 - Trợ lý AI bạn kết nối có thể thấy danh sách tải xuống của bạn. Chính sách quyền riêng tư của nhà cung cấp trợ lý áp dụng cho những gì trợ lý làm với danh sách đó.
 
 ## 9. Những gì ứng dụng không làm

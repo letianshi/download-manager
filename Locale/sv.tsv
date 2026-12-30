@@ -677,3 +677,122 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 Firefox 关闭后会移除这样装的扩展，重新打开 Firefox 后需要再装一次。	Firefox tar bort tillägg som installerats så här när det avslutas. Upprepa stegen när du har öppnat Firefox igen.
 以前连接过，现在没有收到扩展的消息。如果 Firefox 重新打开过，请再装一次扩展。	Har varit anslutet, men tillägget svarar inte nu. Installera det igen om Firefox har öppnats på nytt.
 装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。	Med tillägget skickas hämtningar du klickar på i Chrome till Download Manager, och webbvideor får en hämtningsknapp.
+这个文件没有章节	Filen har inga kapitel
+选取 ZIP 里的文件不支持 SOCKS 代理	Det går inte att välja filer ur en ZIP via en SOCKS-proxy
+网站上的 ZIP 已经换了，请重新选择文件	ZIP-filen på webbplatsen har ändrats. Välj filerna igen.
+图集功能不支持这个网站	Gallerier från den här webbplatsen stöds inte
+这个图集要登录才能看，所以不能下载	Galleriet kräver inloggning och kan inte hämtas
+这个网址里没有找到图片	Inga bilder hittades på adressen
+无法写入文件，请检查磁盘空间	Det gick inte att skriva filen. Kontrollera diskutrymmet.
+下载图集…	Hämta galleri…
+粘贴图集、相册或作者页面的网址。只能下载不用登录就能看到的图片。	Klistra in adressen till ett galleri, ett album eller en artistsida. Bara bilder som syns utan inloggning kan hämtas.
+无法读取这个文件	Det gick inte att läsa filen
+种子已保存	Torrent sparad
+选择文件或文件夹…	Välj fil eller mapp…
+追踪服务器（每行一个，可不填）	Trackers (en per rad, valfritt)
+私有种子，只通过上面的追踪服务器找人	Privat torrent: hitta andra bara via dessa trackers
+做好后马上做种，直到退出 Download Manager 或满 24 小时	Börja dela direkt, tills Download Manager avslutas eller 24 timmar har gått
+只分享你有权分享的内容。做种时，其他人能看到你的 IP 地址。	Dela bara det du har rätt att dela. Andra kan se din IP-adress medan du delar.
+拷贝磁力链接	Kopiera magnetlänk
+制作种子	Skapa torrent
+制作种子…	Skapa torrent…
+这不是 Download Manager 的任务文件，或者文件不完整	Det här är ingen uppgiftsfil från Download Manager, eller så är den skadad
+没有可以搬走的任务。从浏览器接过来的下载不能搬。	Inga hämtningar att flytta. Hämtningar från webbläsaren kan inte flyttas.
+请先暂停要搬走的任务	Pausa först hämtningarna du vill flytta
+把任务搬到另一台 Mac…	Flytta hämtningar till en annan Mac…
+会把没下完的任务和已下载的部分存成一个文件。文件里有下载网址，请只交给你信任的人。	Sparar oavslutade hämtningar och det som redan hämtats i en fil. Den innehåller hämtningsadresserna, så ge den bara till personer du litar på.
+打开搬来的任务…	Öppna flyttade hämtningar…
+翻译字幕	Översätt undertexter
+翻译字幕…	Översätt undertexter…
+按章节拆成多个文件	Dela upp i filer efter kapitel
+正在使用手机热点或低数据模式，换网络后自动继续	Mobil surfzon eller lågdataläge. Fortsätter när nätverket byts.
+没有连接 VPN，连上后自动继续	Ingen VPN-anslutning. Fortsätter när VPN är på.
+打开“只在连接 VPN 时下载”后，不能录制直播或只下载片段	Liveinspelning och delvis hämtning fungerar inte när ”Hämta bara via VPN” är på
+仍然下载	Hämta ändå
+用手机热点或低数据模式时暂停下载	Pausa hämtningar vid mobil surfzon eller lågdataläge
+只在连接 VPN 时下载，断开就停止	Hämta bara via VPN och stoppa om det kopplas från
+只管 Download Manager 自己的下载。浏览器的流量，以及把网址换成 IP 地址的查询，仍按系统设置走。	Gäller bara hämtningar i Download Manager. Webbläsarens trafik och DNS-uppslag följer fortfarande systeminställningarna.
+已经下载过这个文件	Du har redan hämtat den här filen
+最近 3 分钟	Senaste 3 minuterna
+检查连接	Kontrollera anslutning
+检查连接…	Kontrollera anslutning…
+网络	Nätverk
+这台 Mac 没有连上网络。请检查 Wi-Fi 或网线。	Den här datorn är inte ansluten till något nätverk. Kontrollera wifi eller kabeln.
+这个网络要先登录或同意条款。请在浏览器里打开任意网页完成登录。	Nätverket kräver att du först loggar in eller godkänner villkor. Öppna valfri sida i webbläsaren för att göra det.
+其他网站也连不上，是网络、VPN 或防火墙的问题。	Andra webbplatser går inte heller att nå. Felet ligger i nätverket, VPN eller brandväggen.
+查找网站地址（DNS）	Slå upp webbplatsen (DNS)
+找不到这个网站。网址可能写错，或者网站已关闭；也可以换一个 DNS 再试。	Webbplatsen hittades inte. Adressen kan vara fel eller webbplatsen stängd. Du kan också prova en annan DNS-server.
+连接网站	Anslut till webbplatsen
+连不上代理服务器。请检查代理地址，或关闭代理。	Det går inte att nå proxyservern. Kontrollera adressen eller stäng av proxyn.
+只有这个网站连不上，它可能暂时关闭，或在你的网络里被屏蔽。请稍后再试，或换一个网络。	Bara den här webbplatsen går inte att nå. Den kan ligga nere eller vara blockerad i ditt nätverk. Försök senare eller från ett annat nätverk.
+安全连接	Säker anslutning
+网站的安全证书无效。请先核对 Mac 的日期和时间；公司或学校的网络、杀毒软件也会造成这种情况。	Webbplatsens säkerhetscertifikat är inte giltigt. Kontrollera först datorns datum och tid. Nätverk på jobb eller skola och antivirusprogram kan också orsaka detta.
+网站的回答	Svar från webbplatsen
+网站正忙、出了故障，或限制了访问次数。请稍后再试。	Webbplatsen är överbelastad, har ett fel eller begränsar antalet förfrågningar. Försök igen senare.
+连接正常，可以继续下载。	Anslutningen fungerar. Du kan fortsätta hämtningen.
+网站要求登录，或不允许访问这个文件。	Webbplatsen kräver inloggning eller tillåter inte åtkomst till filen.
+网址已失效。请回到原网页重新取得下载地址。	Länken fungerar inte längre. Hämta en ny från den ursprungliga sidan.
+有问题	Problem
+正常	OK
+这个网站不支持只取一部分，只能下载整个 ZIP	Webbplatsen kan inte skicka delar av en fil, så bara hela ZIP-filen kan hämtas
+支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV 和 SFTP 文件夹、网上的 ZIP 文件。	Fungerar med offentliga länkar från GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive och pixeldrain, med WebDAV- och SFTP-mappar och med ZIP-filer på webben.
+发送到附近的设备…	Skicka till enhet i närheten…
+有的图片没有下载成功	Vissa bilder hämtades inte
+只下载其中几个文件…	Hämta bara några av filerna…
+附近的设备	Enheter i närheten
+和附近的设备互传…	Dela med enheter i närheten…
+更新…	Uppdateringar…
+翻译字幕需要 macOS 15 或更高版本	Att översätta undertexter kräver macOS 15 eller senare
+视频旁边没有字幕。请先下载或自动生成字幕。	Det finns inga undertexter bredvid videon. Hämta eller skapa dem först.
+另存为音频	Spara som ljud
+字幕已经是这种语言	Undertexterna är redan på det här språket
+字幕已保存到视频旁边	Undertexter sparade bredvid videon
+没有翻译。这种语言可能还没有下载，或者不支持。	Inte översatt. Språket kanske inte är hämtat eller stöds inte.
+字幕	Undertexter
+翻译成	Översätt till
+保留原文，做成双语字幕	Behåll originaltexten (tvåspråkiga undertexter)
+在这台 Mac 上翻译，字幕不会上传。第一次使用一种语言时，macOS 会询问是否从 Apple 下载。	Översättningen sker på den här datorn och inget laddas upp. Första gången du använder ett språk frågar macOS om det ska hämtas från Apple.
+翻译	Översätt
+正在接收…	Tar emot…
+正在发送…	Skickar…
+传输已取消	Överföringen avbröts
+找不到附近的设备，可以改用浏览器收发	Det går inte att söka efter enheter i närheten. Använd en webbläsare i stället.
+“{}”想给你发送文件	”{}” vill skicka filer till dig
+只接收你认识的人发来的文件。	Ta bara emot filer från personer du känner.
+接收	Ta emot
+拒绝	Avvisa
+已接收，放在下载文件夹	Mottaget. Filerna finns i din hämtningsmapp.
+只收到一部分文件	Bara en del av filerna kom fram
+对方设置了 PIN	Den andra enheten kräver en PIN-kod
+请输入对方屏幕上的 PIN	Ange PIN-koden som visas på den andra enheten
+对方没有接收	Den andra enheten avvisade
+对方正忙，请稍后再试	Den andra enheten är upptagen. Försök igen senare.
+等待对方确认…	Väntar på den andra enheten…
+可以下载的文件	Filer du kan hämta
+发送到这台 Mac	Skicka till den här datorn
+选择文件…	Välj filer…
+发送	Skicka
+正在寻找附近的设备…	Söker efter enheter i närheten…
+对方需要在同一个网络，并打开 LocalSend 或 Download Manager 的这个窗口。LocalSend 免费，手机和电脑都有。	Den andra enheten måste vara på samma nätverk med LocalSend öppet, eller det här fönstret i Download Manager. LocalSend är gratis för telefoner och datorer.
+二维码	QR-kod
+用手机相机扫码，在浏览器里收发文件。	Skanna med telefonens kamera för att skicka och ta emot filer i dess webbläsare.
+内容不加密，请只在信任的网络里使用。关掉窗口后网址失效。	Inte krypterat, så använd det bara på nätverk du litar på. Adressen slutar fungera när du stänger fönstret.
+对方没有安装应用，用浏览器收发	Den andra enheten har ingen app: använd dess webbläsare
+关掉窗口后也能接收	Fortsätt ta emot när fönstret är stängt
+已是最新版本	Du har den senaste versionen
+已更新到新版本	Uppdaterad till den nya versionen
+更新并重新打开	Uppdatera och öppna igen
+新版本没有适合这台 Mac 的安装包	Den nya versionen har ingen hämtning för den här datorn
+更新没有完成，现在的版本没有改动	Uppdateringen slutfördes inte. Din nuvarande version är oförändrad.
+更新视频引擎	Uppdatera videomotorn
+网站改版后视频下不了时，先更新它。新版从 PyPI 下载，核对并试运行后才启用。	Uppdatera den här först om videor slutar fungera efter att en webbplats ändrats. Nya versioner kommer från PyPI och kontrolleras och testas före användning.
+每天自动更新视频引擎	Uppdatera videomotorn automatiskt varje dag
+只要声音（FLAC）	Bara ljud (FLAC)
+只要声音（Opus）	Bara ljud (Opus)
+视频编码	Videokodek
+自动	Automatiskt
+H.264（兼容性最好）	H.264 (mest kompatibel)
+AV1（文件最小）	AV1 (minst filer)
+没有这种编码时，会选用网站提供的其他编码	Om webbplatsen saknar denna kodek används en annan
+用来和同一网络里的设备互传文件，以及从这些设备下载。	Låter dig utbyta filer med enheter i ditt nätverk och hämta från dem.
+更新	Uppdateringar

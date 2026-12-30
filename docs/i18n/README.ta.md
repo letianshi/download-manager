@@ -8,7 +8,7 @@
 
 <a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-ta.webp" height="60" alt="Mac பதிப்பைப் பதிவிறக்கு"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -86,7 +86,7 @@ Wi-Fi துண்டிக்கப்பட்டதா, அல்லது Ma
 
 ## Download Manager ஐ நிறுவவும்
 
-Apple சிப் கொண்ட Mac (M1 அல்லது புதியது), macOS 14 அல்லது புதியது தேவை.
+macOS 14 அல்லது புதியது தேவை. Apple சிப் (M1 அல்லது புதியது), Intel ஆகியவற்றுக்குத் தனித்தனிப் பதிப்புகள் உள்ளன.
 
 ### டெர்மினல்
 
@@ -128,9 +128,10 @@ Chrome ஐ இணைக்க Download Manager இல் உள்ள படி�
 - **வேகமானது.** பெரிய கோப்புகளைப் பகுதிகளாகப் பிரித்து, ஒரு கோப்புக்கு 32 இணைப்புகள் வரை பயன்படுத்துகிறது.
 - **பதிவிறக்கம்:** ஒரு கோப்புக்குப் பல முகவரிகள், வரிசைகளும் அட்டவணையும், தொகுப்பு மற்றும் எண்ணிட்ட இணைப்புகள், Metalink, BitTorrent மற்றும் magnet இணைப்புகள், MD5 மற்றும் SHA சரிபார்ப்பு.
 - **மூலங்கள்:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, தளப் பதிவிறக்கி மற்றும் செருகுநிரல்கள்.
-- **வீடியோவும் ஒலியும்:** HLS நேரலைப் பதிவு, துணுக்குகள், வசனங்கள், பாடல் பட்டியல்கள், M4A மற்றும் MP3, HEVC சுருக்கம், GIF, உங்கள் Mac-இல் பேச்சிலிருந்து வசனங்கள் (macOS 26 அல்லது புதியது).
+- **வீடியோவும் ஒலியும்:** HLS/DASH நேரலைப் பதிவு, துணுக்குகள், வசனங்கள், பாடல் பட்டியல்கள், M4A மற்றும் MP3, HEVC சுருக்கம், GIF, உங்கள் Mac-இல் பேச்சிலிருந்து வசனங்கள் (macOS 26 அல்லது புதியது).
 - **ஒழுங்கும் தானியக்கமும்:** வகைகள், தானியங்கிப் பெயர்கள், தள விதிகள், காப்பகம் திறத்தல், நகல் தேடல், சந்தாக்கள், நேரத்துக்கேற்ற வேக வரம்பு, குறுக்குவழிகள், அமைப்புகளின் காப்புப் பிரதி.
 - **கட்டுப்பாடு:** தொலைபேசி, கட்டளை வரி, AI உதவியாளர்கள் (MCP), aria2 ஸ்கிரிப்டுகள். தொடக்கத்தில் அனைத்தும் அணைந்திருக்கும்.
+- **மேலும்:** அருகிலுள்ள சாதனங்களுடன் கோப்புப் பரிமாற்றம் (LocalSend), படத் தொகுப்புகளைப் பதிவிறக்குதல், இணைய ZIP இலிருந்து சில கோப்புகளை மட்டும் எடுத்தல், Mac இல் வசன வரி மொழிபெயர்ப்பு (macOS 15 அல்லது புதியது), அத்தியாயப்படி வீடியோ பிரித்தல், டொரண்ட் உருவாக்குதல், VPN வழியாக மட்டும் பதிவிறக்குதல்.
 - **தனியுரிமை.** கணக்கு, விளம்பரம், பயன்பாட்டுப் பகுப்பாய்வு எதுவும் இல்லை. நீட்டிப்பு குக்கீகளைப் படிக்காது.
 
 <a id="limits"></a>
@@ -139,6 +140,7 @@ Chrome ஐ இணைக்க Download Manager இல் உள்ள படி�
 
 - Netflix, Spotify போன்ற DRM பாதுகாப்புள்ள உள்ளடக்கம் ஆதரிக்கப்படாது. கட்டணம், உள்நுழைவு, மனிதர் சரிபார்ப்பு ஆகியவற்றைச் செயலி தவிர்க்காது.
 - தளங்கள் அடிக்கடி மாறுவதால் எல்லாத் தளங்களும் இயங்காது. இதுவரை ஒரே ஒரு Mac-இல் மட்டுமே சோதிக்கப்பட்டது; மொழிபெயர்ப்புகளைத் தாய்மொழியாளர்கள் சரிபார்க்கவில்லை.
+- Intel பதிப்பு இன்னும் Intel Mac இல் சோதிக்கப்படவில்லை.
 
 <a id="faq"></a>
 

@@ -8,7 +8,7 @@
 
 <a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-it.webp" height="60" alt="Scarica per Mac"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -86,7 +86,7 @@ Avvialo, fai clic sul pulsante nel lettore e scegli la qualità.
 
 ## Installa Download Manager
 
-Richiede un Mac con chip Apple (M1 o successivo) e macOS 14 o successivo.
+Richiede macOS 14 o successivo. C’è una versione per chip Apple (M1 o successivo) e una per Intel.
 
 ### Terminal
 
@@ -128,9 +128,10 @@ Segui i passaggi in Download Manager per collegare Chrome:
 - **Veloce.** Divide i file grandi in segmenti, con un massimo di 32 connessioni per file.
 - **Download:** più indirizzi per un file, code e pianificazione, link in blocco e numerati, Metalink, BitTorrent e link magnet, checksum MD5 e SHA.
 - **Fonti:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, cattura di siti e plug-in.
-- **Video e audio:** registrazione di dirette HLS, ritagli, sottotitoli, playlist, M4A e MP3, compressione HEVC, GIF e sottotitoli dal parlato sul tuo Mac (macOS 26 o successivo).
+- **Video e audio:** registrazione di dirette HLS/DASH, ritagli, sottotitoli, playlist, M4A e MP3, compressione HEVC, GIF e sottotitoli dal parlato sul tuo Mac (macOS 26 o successivo).
 - **Organizzazione e automazione:** categorie, nomi automatici, regole per sito, estrazione di archivi, ricerca di duplicati, abbonamenti, limiti di velocità a orario, comandi rapidi e copia delle impostazioni.
 - **Controllo:** telefono, riga di comando, assistenti IA (MCP) e script aria2. All’inizio è tutto disattivato.
+- **E inoltre:** scambiare file con dispositivi vicini (LocalSend), scaricare gallerie di immagini, prendere singoli file da uno ZIP online, tradurre sottotitoli sul Mac (macOS 15 o successivo), dividere video per capitoli, creare torrent e scaricare solo tramite una VPN.
 - **Riservato.** Nessun account, nessuna pubblicità, nessuna analisi d’uso. L’estensione non legge i cookie.
 
 <a id="limits"></a>
@@ -139,6 +140,7 @@ Segui i passaggi in Download Manager per collegare Chrome:
 
 - I contenuti protetti da DRM, come Netflix e Spotify, non sono supportati. L’app non aggira pagamenti, accessi o verifiche umane.
 - I siti cambiano spesso e non tutti funzioneranno. Finora l’app è stata provata su un solo Mac e le traduzioni non sono state riviste da madrelingua.
+- La versione Intel non è ancora stata provata su un Mac Intel.
 
 <a id="faq"></a>
 

@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Petsa ng bisa: 2026-12-31
+Petsa ng bisa: 2027-01-01
 
 ## Sa madaling salita
 
@@ -70,11 +70,14 @@ Kapag ginagamit ang app, hindi mo dapat:
 
 Pareho ang mga patakaran para sa lahat ng ginagawa mo sa pamamagitan ng plug-in, script, AI assistant, o binagong bersyon ng app.
 
+Ganoon din ang mga tuntunin kapag nakikipagpalitan ka ng file sa mga kalapit na device. Ipadala lang ang puwede mong ibahagi, at tumanggap lang ng mga file mula sa mga kakilala mo.
+
 ## 6. BitTorrent
 
 - **Nag-a-upload ang BitTorrent habang nagda-download.** Kapag nag-download ka ng torrent o magnet link, ipinapadala ng app sa ibang tao ang mga bahaging nasa iyo na. Sa maraming bansa, paglabag na mismo ang pag-upload ng isang akda nang walang pahintulot. Humihinto ang pag-upload kapag natapos o na-pause ang download, maliban kung i-on mo ang patuloy na pagbabahagi. Puwede mong limitahan ang bilis ng upload sa mga opsyon.
 - Nakikita ng iba sa parehong torrent ang IP address mo. Maaaring nagbabantay ang mga may-ari ng karapatan at ang iba pa. Hindi itinatago ng app ang address mo, at hindi umiiral sa BitTorrent ang proxy setting mo.
 - Walang sumusuri kung ano ang laman ng isang torrent. Maaaring mali ang pangalan at mapaminsala ang mga file. Magbukas lang ng file kung pinagkakatiwalaan mo ang pinagmulan.
+- Kung gagawa ka ng torrent, ibahagi lang ang content na may karapatan kang ipamahagi. Puwede itong ipasa ng sinumang makatanggap, at hindi mo na ito mababawi.
 
 ## 7. Extension sa browser
 
@@ -94,6 +97,7 @@ Pareho ang mga patakaran para sa lahat ng ginagawa mo sa pamamagitan ng plug-in,
 ## 9. Resulta ng pagpoproseso
 
 - Awtomatiko ang pagkilala ng pananalita, pag-convert, pagputol, awtomatikong pagpapangalan, paghahanap ng magkakaparehong file, at pag-alis ng mga bahaging may sponsor, at puwede itong magkamali. **Suriin ang resulta bago ito gamitin sa mahalagang bagay o burahin ang orihinal.**
+- Galing sa macOS ang mga isinaling subtitle at maaari ring may mali.
 - Mga gumagamit ng SponsorBlock ang nagmamarka ng mga bahaging may sponsor, hindi ang may-akda. Maraming creator ang nabubuhay sa sponsorship, kaya isaalang-alang iyon.
 - Ipinapakita ng tugmang checksum na iyon mismo ang file na pinagkunan ng checksum. Hindi nito ipinapakitang ligtas ang file. Hindi naghahanap ang app ng mapaminsalang software sa mga file.
 
@@ -115,7 +119,7 @@ Ang source code ng mga bahaging inaatasan ng lisensya nito, kasama ang mga ginaw
 
 **Puwedeng maglabas ng update ang may-akda pero hindi obligado. Walang pangako ng suporta, o na gagana ang app sa mga susunod na system, browser, o site.**
 
-- Hindi kailanman nag-i-install ng update ang app nang kusa. Kung gusto mong malaman ang mga bagong bersyon, buksan ang pagsuri ng bersyon o tingnan ang pahina ng proyekto. Maaaring mag-ayos ng problema sa seguridad ang mga bagong bersyon, kaya mabuting panatilihing updated ang app.
+- Nag-i-install lang ang app ng bagong bersyon nito kapag kinlik mo ang button. Ina-update ang video engine (yt-dlp) kapag nag-click ka o, kung io-on mo iyon, isang beses sa isang araw. Maaaring ayusin ng mga bagong bersyon ang mga problema sa seguridad, kaya mainam na laging updated ang app.
 - Maaaring magbago o mag-alis ng feature ang bagong bersyon. Puwede mong patuloy na gamitin ang naunang bersyon ayon sa mga tuntuning kasama nito, sa sarili mong pananagutan.
 - Kunin lang ang app sa pahina ng proyekto sa GitHub. Hindi magagarantiyahan ng may-akda ang mga kopya mula sa iba. May kasamang checksum ang bawat bersyon na puwede mong ikumpara.
 - Hindi nilagdaan o pinatunayan ang app gamit ang developer certificate ng Apple, kaya hindi makumpirma ng macOS kung sino ang gumawa nito. Ikaw ang nagpapasya kung bubuksan ito. Publiko ang buong source code at puwede mong i-build ang app nang mag-isa.

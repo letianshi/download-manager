@@ -677,3 +677,122 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 Firefox 关闭后会移除这样装的扩展，重新打开 Firefox 后需要再装一次。	Firefox verwijdert een zo geïnstalleerde extensie bij het afsluiten. Herhaal deze stappen nadat je Firefox opnieuw hebt geopend.
 以前连接过，现在没有收到扩展的消息。如果 Firefox 重新打开过，请再装一次扩展。	Eerder verbonden, maar de extensie reageert nu niet. Installeer de extensie opnieuw als Firefox opnieuw is geopend.
 装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。	Met de extensie gaan downloads die je in Chrome aanklikt naar Download Manager en krijgen webvideo’s een downloadknop.
+这个文件没有章节	Dit bestand heeft geen hoofdstukken
+选取 ZIP 里的文件不支持 SOCKS 代理	Bestanden uit een ZIP kiezen werkt niet via een SOCKS-proxy
+网站上的 ZIP 已经换了，请重新选择文件	De ZIP op de site is gewijzigd. Kies de bestanden opnieuw.
+图集功能不支持这个网站	Galerijen van deze site worden niet ondersteund
+这个图集要登录才能看，所以不能下载	Voor deze galerij moet je inloggen, dus downloaden kan niet
+这个网址里没有找到图片	Geen afbeeldingen gevonden op dit adres
+无法写入文件，请检查磁盘空间	Kan het bestand niet schrijven. Controleer de schijfruimte.
+下载图集…	Galerij downloaden…
+粘贴图集、相册或作者页面的网址。只能下载不用登录就能看到的图片。	Plak het adres van een galerij, album of artiestenpagina. Alleen afbeeldingen die je zonder inloggen kunt zien, kunnen worden gedownload.
+无法读取这个文件	Kan dit bestand niet lezen
+种子已保存	Torrent bewaard
+选择文件或文件夹…	Kies bestand of map…
+追踪服务器（每行一个，可不填）	Trackers (één per regel, optioneel)
+私有种子，只通过上面的追踪服务器找人	Privétorrent: alleen via deze trackers peers zoeken
+做好后马上做种，直到退出 Download Manager 或满 24 小时	Meteen seeden, tot Download Manager stopt of 24 uur voorbij is
+只分享你有权分享的内容。做种时，其他人能看到你的 IP 地址。	Deel alleen wat je mag delen. Tijdens het seeden kunnen anderen je IP-adres zien.
+拷贝磁力链接	Magnetlink kopiëren
+制作种子	Torrent maken
+制作种子…	Torrent maken…
+这不是 Download Manager 的任务文件，或者文件不完整	Dit is geen Download Manager-takenbestand, of het is beschadigd
+没有可以搬走的任务。从浏览器接过来的下载不能搬。	Geen downloads om te verplaatsen. Downloads uit de browser kunnen niet worden verplaatst.
+请先暂停要搬走的任务	Pauzeer eerst de downloads die je wilt verplaatsen
+把任务搬到另一台 Mac…	Downloads naar een andere Mac verplaatsen…
+会把没下完的任务和已下载的部分存成一个文件。文件里有下载网址，请只交给你信任的人。	Bewaart onvoltooide downloads en wat al binnen is als één bestand. Het bevat de downloadadressen, dus geef het alleen aan mensen die je vertrouwt.
+打开搬来的任务…	Verplaatste downloads openen…
+翻译字幕	Ondertitels vertalen
+翻译字幕…	Ondertitels vertalen…
+按章节拆成多个文件	Splitsen in bestanden per hoofdstuk
+正在使用手机热点或低数据模式，换网络后自动继续	Telefoonhotspot of beperktedatamodus actief. Gaat verder als het netwerk verandert.
+没有连接 VPN，连上后自动继续	Geen VPN-verbinding. Gaat verder als de VPN aan is.
+打开“只在连接 VPN 时下载”后，不能录制直播或只下载片段	Live opnemen en gedeeltelijk downloaden werken niet als ‘Alleen via een VPN downloaden’ aan staat
+仍然下载	Toch downloaden
+用手机热点或低数据模式时暂停下载	Downloads pauzeren bij telefoonhotspot of beperktedatamodus
+只在连接 VPN 时下载，断开就停止	Alleen via een VPN downloaden en stoppen als die wegvalt
+只管 Download Manager 自己的下载。浏览器的流量，以及把网址换成 IP 地址的查询，仍按系统设置走。	Geldt alleen voor downloads van Download Manager. Browserverkeer en DNS-opzoekingen volgen nog steeds je systeeminstellingen.
+已经下载过这个文件	Je hebt dit bestand al gedownload
+最近 3 分钟	Laatste 3 minuten
+检查连接	Verbinding controleren
+检查连接…	Verbinding controleren…
+网络	Netwerk
+这台 Mac 没有连上网络。请检查 Wi-Fi 或网线。	Deze Mac is niet met een netwerk verbonden. Controleer wifi of de kabel.
+这个网络要先登录或同意条款。请在浏览器里打开任意网页完成登录。	Op dit netwerk moet je eerst inloggen of voorwaarden accepteren. Open een willekeurige pagina in je browser om dat te doen.
+其他网站也连不上，是网络、VPN 或防火墙的问题。	Andere sites zijn ook niet bereikbaar. Het probleem zit in je netwerk, VPN of firewall.
+查找网站地址（DNS）	Site opzoeken (DNS)
+找不到这个网站。网址可能写错，或者网站已关闭；也可以换一个 DNS 再试。	Deze site is niet gevonden. Het adres klopt misschien niet of de site is gesloten. Je kunt ook een andere DNS-server proberen.
+连接网站	Verbinden met de site
+连不上代理服务器。请检查代理地址，或关闭代理。	Kan de proxyserver niet bereiken. Controleer het adres of zet de proxy uit.
+只有这个网站连不上，它可能暂时关闭，或在你的网络里被屏蔽。请稍后再试，或换一个网络。	Alleen deze site is niet bereikbaar. Hij is misschien offline of geblokkeerd op je netwerk. Probeer het later of via een ander netwerk.
+安全连接	Beveiligde verbinding
+网站的安全证书无效。请先核对 Mac 的日期和时间；公司或学校的网络、杀毒软件也会造成这种情况。	Het beveiligingscertificaat van de site is niet geldig. Controleer eerst de datum en tijd van je Mac. Ook netwerken van werk of school en virusscanners kunnen de oorzaak zijn.
+网站的回答	Antwoord van de site
+网站正忙、出了故障，或限制了访问次数。请稍后再试。	De site is druk, heeft een storing of beperkt het aantal verzoeken. Probeer het later opnieuw.
+连接正常，可以继续下载。	De verbinding werkt. Je kunt de download hervatten.
+网站要求登录，或不允许访问这个文件。	De site vraagt om in te loggen of geeft geen toegang tot dit bestand.
+网址已失效。请回到原网页重新取得下载地址。	Deze link werkt niet meer. Haal een nieuwe op van de oorspronkelijke pagina.
+有问题	Probleem
+正常	OK
+这个网站不支持只取一部分，只能下载整个 ZIP	Deze site kan geen deel van een bestand sturen, dus alleen de hele ZIP kan worden gedownload
+支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV 和 SFTP 文件夹、网上的 ZIP 文件。	Werkt met openbare links van GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive en pixeldrain, met WebDAV- en SFTP-mappen en met ZIP-bestanden op het web.
+发送到附近的设备…	Naar apparaat in de buurt sturen…
+有的图片没有下载成功	Sommige afbeeldingen zijn niet gedownload
+只下载其中几个文件…	Alleen enkele bestanden downloaden…
+附近的设备	Apparaten in de buurt
+和附近的设备互传…	Delen met apparaten in de buurt…
+更新…	Updates…
+翻译字幕需要 macOS 15 或更高版本	Ondertitels vertalen vereist macOS 15 of nieuwer
+视频旁边没有字幕。请先下载或自动生成字幕。	Er staan geen ondertitels naast de video. Download of maak ze eerst.
+另存为音频	Bewaren als audio
+字幕已经是这种语言	De ondertitels zijn al in deze taal
+字幕已保存到视频旁边	Ondertitels naast de video bewaard
+没有翻译。这种语言可能还没有下载，或者不支持。	Niet vertaald. De taal is misschien niet gedownload of wordt niet ondersteund.
+字幕	Ondertitels
+翻译成	Vertalen naar
+保留原文，做成双语字幕	Oorspronkelijke tekst behouden (tweetalige ondertitels)
+在这台 Mac 上翻译，字幕不会上传。第一次使用一种语言时，macOS 会询问是否从 Apple 下载。	Het vertalen gebeurt op deze Mac en er wordt niets geüpload. De eerste keer dat je een taal gebruikt, vraagt macOS om die bij Apple te downloaden.
+翻译	Vertalen
+正在接收…	Ontvangen…
+正在发送…	Verzenden…
+传输已取消	Overdracht geannuleerd
+找不到附近的设备，可以改用浏览器收发	Kan niet naar apparaten in de buurt zoeken. Gebruik een browser.
+“{}”想给你发送文件	‘{}’ wil je bestanden sturen
+只接收你认识的人发来的文件。	Accepteer alleen bestanden van mensen die je kent.
+接收	Accepteren
+拒绝	Weigeren
+已接收，放在下载文件夹	Ontvangen. De bestanden staan in je downloadmap.
+只收到一部分文件	Slechts een deel van de bestanden is aangekomen
+对方设置了 PIN	Het andere apparaat vraagt om een pincode
+请输入对方屏幕上的 PIN	Voer de pincode in die op het andere apparaat staat
+对方没有接收	Het andere apparaat heeft geweigerd
+对方正忙，请稍后再试	Het andere apparaat is bezet. Probeer het later opnieuw.
+等待对方确认…	Wachten op het andere apparaat…
+可以下载的文件	Bestanden die je kunt downloaden
+发送到这台 Mac	Naar deze Mac sturen
+选择文件…	Kies bestanden…
+发送	Verstuur
+正在寻找附近的设备…	Apparaten in de buurt zoeken…
+对方需要在同一个网络，并打开 LocalSend 或 Download Manager 的这个窗口。LocalSend 免费，手机和电脑都有。	Het andere apparaat moet op hetzelfde netwerk zitten met LocalSend open, of dit venster in Download Manager. LocalSend is gratis voor telefoons en computers.
+二维码	QR-code
+用手机相机扫码，在浏览器里收发文件。	Scan met de camera van je telefoon om in de browser bestanden te sturen en ontvangen.
+内容不加密，请只在信任的网络里使用。关掉窗口后网址失效。	Niet versleuteld, dus gebruik dit alleen op netwerken die je vertrouwt. Het adres werkt niet meer als je dit venster sluit.
+对方没有安装应用，用浏览器收发	Het andere apparaat heeft geen app: gebruik de browser
+关掉窗口后也能接收	Blijven ontvangen als dit venster dicht is
+已是最新版本	Je hebt de nieuwste versie
+已更新到新版本	Bijgewerkt naar de nieuwe versie
+更新并重新打开	Werk bij en open opnieuw
+新版本没有适合这台 Mac 的安装包	De nieuwe versie heeft geen download voor deze Mac
+更新没有完成，现在的版本没有改动	De update is niet voltooid. Je huidige versie is ongewijzigd.
+更新视频引擎	Video-engine bijwerken
+网站改版后视频下不了时，先更新它。新版从 PyPI 下载，核对并试运行后才启用。	Werk dit eerst bij als video’s niet meer werken na een wijziging van een site. Nieuwe versies komen van PyPI en worden vóór gebruik gecontroleerd en getest.
+每天自动更新视频引擎	Video-engine elke dag automatisch bijwerken
+只要声音（FLAC）	Alleen audio (FLAC)
+只要声音（Opus）	Alleen audio (Opus)
+视频编码	Videocodec
+自动	Automatisch
+H.264（兼容性最好）	H.264 (meest compatibel)
+AV1（文件最小）	AV1 (kleinste bestanden)
+没有这种编码时，会选用网站提供的其他编码	Als de site deze codec niet heeft, wordt een andere gebruikt
+用来和同一网络里的设备互传文件，以及从这些设备下载。	Hiermee kun je bestanden uitwisselen met apparaten in je netwerk en ervan downloaden.
+更新	Updates

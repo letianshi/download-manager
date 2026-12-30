@@ -8,7 +8,7 @@
 
 <a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-hu.webp" height="60" alt="Letöltés Macre"></a>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon](https://img.shields.io/badge/Apple%20silicon-arm64-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
 
 <details>
 <summary>🌐 English · 简体中文 · Español · العربية · 日本語 · +27</summary>
@@ -86,7 +86,7 @@ Megszakadt a Wi-Fi, vagy elaludt a Mac? Az app magától folytatja. Szüneteltet
 
 ## A Download Manager telepítése
 
-Apple chipes Mac (M1 vagy újabb) és macOS 14 vagy újabb szükséges.
+macOS 14 vagy újabb szükséges. Külön verzió van Apple chiphez (M1 vagy újabb) és Intelhez.
 
 ### Terminál
 
@@ -128,9 +128,10 @@ Kövesse a Download Manager lépéseit a Chrome csatlakoztatásához:
 - **Gyors.** Részekre bontja a nagy fájlokat, fájlonként legfeljebb 32 kapcsolattal.
 - **Letöltés:** több cím egy fájlhoz, várólisták és ütemező, kötegelt és számozott linkek, Metalink, BitTorrent és magnet linkek, MD5- és SHA-ellenőrzés.
 - **Források:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, webhelyletöltő és beépülő modulok.
-- **Videó és hang:** HLS élő adás rögzítése, kivágás, feliratok, lejátszási listák, M4A és MP3, HEVC-tömörítés, GIF, valamint feliratok beszédből a Macen (macOS 26 vagy újabb).
+- **Videó és hang:** HLS/DASH élő adás rögzítése, kivágás, feliratok, lejátszási listák, M4A és MP3, HEVC-tömörítés, GIF, valamint feliratok beszédből a Macen (macOS 26 vagy újabb).
 - **Rendezés és automatizálás:** kategóriák, automatikus nevek, webhelyszabályok, kicsomagolás, duplikátumok keresése, feliratkozások, időszakos sebességkorlát, parancsok és a beállítások mentése.
 - **Vezérlés:** telefon, parancssor, MI-asszisztensek (MCP) és aria2-szkriptek. Alapból minden ki van kapcsolva.
+- **Továbbá:** fájlcsere közeli eszközökkel (LocalSend), képgalériák letöltése, egyes fájlok kivétele egy online ZIP-ből, feliratok fordítása a Macen (macOS 15 vagy újabb), videók felosztása fejezetenként, torrentek készítése és letöltés kizárólag VPN-en át.
 - **Magánszféra.** Nincs fiók, reklám és használatelemzés. A bővítmény nem olvassa a sütiket.
 
 <a id="limits"></a>
@@ -139,6 +140,7 @@ Kövesse a Download Manager lépéseit a Chrome csatlakoztatásához:
 
 - A DRM-mel védett tartalom, például a Netflix és a Spotify, nem támogatott. Az app nem kerül meg fizetést, bejelentkezést vagy emberi ellenőrzést.
 - A webhelyek gyakran változnak, ezért nem mindegyik működik. Az appot eddig egyetlen Macen próbáltuk ki, a fordításokat pedig nem nézték át anyanyelvi beszélők.
+- Az Intel-verziót még nem próbáltuk ki Intel processzoros Macen.
 
 <a id="faq"></a>
 

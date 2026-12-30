@@ -52,6 +52,8 @@
 			</array>
 		</dict>
 	</array>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Lets you send files to and receive files from devices on your network, and download from devices on your network.</string>
 	<key>NSServices</key>
 	<array>
 		<dict>

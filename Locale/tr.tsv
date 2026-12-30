@@ -677,3 +677,122 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 Firefox 关闭后会移除这样装的扩展，重新打开 Firefox 后需要再装一次。	Firefox kapanırken bu şekilde yüklenen eklentiyi kaldırır. Firefox’u yeniden açtıktan sonra bu adımları tekrarlayın.
 以前连接过，现在没有收到扩展的消息。如果 Firefox 重新打开过，请再装一次扩展。	Daha önce bağlandı ancak eklenti şu anda yanıt vermiyor. Firefox yeniden açıldıysa eklentiyi tekrar yükleyin.
 装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。	Uzantı ile Chrome’da tıkladığınız indirmeler Download Manager’a gider, web videolarında indirme düğmesi görünür.
+这个文件没有章节	Bu dosyada bölüm yok
+选取 ZIP 里的文件不支持 SOCKS 代理	ZIP içinden dosya seçme, SOCKS vekil sunucusuyla çalışmaz
+网站上的 ZIP 已经换了，请重新选择文件	Sitedeki ZIP değişmiş. Dosyaları yeniden seçin.
+图集功能不支持这个网站	Bu sitenin galerileri desteklenmiyor
+这个图集要登录才能看，所以不能下载	Bu galeri oturum açmayı gerektiriyor, bu yüzden indirilemez
+这个网址里没有找到图片	Bu adreste resim bulunamadı
+无法写入文件，请检查磁盘空间	Dosya yazılamadı. Disk alanını kontrol edin.
+下载图集…	Galeri indir…
+粘贴图集、相册或作者页面的网址。只能下载不用登录就能看到的图片。	Bir galerinin, albümün veya sanatçı sayfasının adresini yapıştırın. Yalnızca oturum açmadan görülebilen resimler indirilebilir.
+无法读取这个文件	Bu dosya okunamadı
+种子已保存	Torrent kaydedildi
+选择文件或文件夹…	Dosya veya klasör seç…
+追踪服务器（每行一个，可不填）	İzleyiciler (her satıra bir tane, isteğe bağlı)
+私有种子，只通过上面的追踪服务器找人	Özel torrent: eşleri yalnızca bu izleyicilerle bul
+做好后马上做种，直到退出 Download Manager 或满 24 小时	Download Manager kapanana veya 24 saat dolana kadar hemen paylaş
+只分享你有权分享的内容。做种时，其他人能看到你的 IP 地址。	Yalnızca paylaşma hakkınız olanları paylaşın. Paylaşırken başkaları IP adresinizi görebilir.
+拷贝磁力链接	Magnet bağlantısını kopyala
+制作种子	Torrent oluştur
+制作种子…	Torrent oluştur…
+这不是 Download Manager 的任务文件，或者文件不完整	Bu bir Download Manager görev dosyası değil veya hasarlı
+没有可以搬走的任务。从浏览器接过来的下载不能搬。	Taşınacak indirme yok. Tarayıcıdan alınan indirmeler taşınamaz.
+请先暂停要搬走的任务	Önce taşımak istediğiniz indirmeleri duraklatın
+把任务搬到另一台 Mac…	İndirmeleri başka bir Mac’e taşı…
+会把没下完的任务和已下载的部分存成一个文件。文件里有下载网址，请只交给你信任的人。	Bitmemiş indirmeleri ve şimdiye kadar inenleri tek dosyaya kaydeder. İndirme adreslerini içerir, bu yüzden yalnızca güvendiğiniz kişilere verin.
+打开搬来的任务…	Taşınan indirmeleri aç…
+翻译字幕	Altyazıları çevir
+翻译字幕…	Altyazıları çevir…
+按章节拆成多个文件	Bölümlere göre dosyalara ayır
+正在使用手机热点或低数据模式，换网络后自动继续	Telefon erişim noktası veya Düşük Veri Modu. Ağ değişince sürer.
+没有连接 VPN，连上后自动继续	VPN bağlantısı yok. VPN açılınca sürer.
+打开“只在连接 VPN 时下载”后，不能录制直播或只下载片段	“Yalnızca VPN üzerinden indir” açıkken canlı kayıt ve kısmi indirme çalışmaz
+仍然下载	Yine de indir
+用手机热点或低数据模式时暂停下载	Telefon erişim noktasında veya Düşük Veri Modu’nda indirmeleri duraklat
+只在连接 VPN 时下载，断开就停止	Yalnızca VPN üzerinden indir, bağlantı kesilirse durdur
+只管 Download Manager 自己的下载。浏览器的流量，以及把网址换成 IP 地址的查询，仍按系统设置走。	Yalnızca Download Manager indirmelerini kapsar. Tarayıcı trafiği ve DNS sorguları sistem ayarlarınızı izlemeye devam eder.
+已经下载过这个文件	Bu dosyayı zaten indirdiniz
+最近 3 分钟	Son 3 dakika
+检查连接	Bağlantıyı denetle
+检查连接…	Bağlantıyı denetle…
+网络	Ağ
+这台 Mac 没有连上网络。请检查 Wi-Fi 或网线。	Bu Mac bir ağa bağlı değil. Wi-Fi’yi veya kabloyu kontrol edin.
+这个网络要先登录或同意条款。请在浏览器里打开任意网页完成登录。	Bu ağ önce oturum açmanızı veya koşulları kabul etmenizi istiyor. Bunun için tarayıcınızda herhangi bir sayfayı açın.
+其他网站也连不上，是网络、VPN 或防火墙的问题。	Diğer sitelere de ulaşılamıyor. Sorun ağınızda, VPN’de veya güvenlik duvarında.
+查找网站地址（DNS）	Siteyi bulma (DNS)
+找不到这个网站。网址可能写错，或者网站已关闭；也可以换一个 DNS 再试。	Bu site bulunamadı. Adres yanlış veya site kapanmış olabilir. Başka bir DNS sunucusu da deneyebilirsiniz.
+连接网站	Siteye bağlanma
+连不上代理服务器。请检查代理地址，或关闭代理。	Vekil sunucuya ulaşılamıyor. Adresini kontrol edin veya vekil sunucuyu kapatın.
+只有这个网站连不上，它可能暂时关闭，或在你的网络里被屏蔽。请稍后再试，或换一个网络。	Yalnızca bu siteye ulaşılamıyor. Kapalı veya ağınızda engellenmiş olabilir. Daha sonra veya başka bir ağda deneyin.
+安全连接	Güvenli bağlantı
+网站的安全证书无效。请先核对 Mac 的日期和时间；公司或学校的网络、杀毒软件也会造成这种情况。	Sitenin güvenlik sertifikası geçerli değil. Önce Mac’inizin tarihini ve saatini kontrol edin. İş veya okul ağları ve antivirüs uygulamaları da buna yol açabilir.
+网站的回答	Sitenin yanıtı
+网站正忙、出了故障，或限制了访问次数。请稍后再试。	Site yoğun, arızalı veya istekleri sınırlıyor. Daha sonra yeniden deneyin.
+连接正常，可以继续下载。	Bağlantı çalışıyor. İndirmeyi sürdürebilirsiniz.
+网站要求登录，或不允许访问这个文件。	Site oturum açmanızı istiyor veya bu dosyaya erişime izin vermiyor.
+网址已失效。请回到原网页重新取得下载地址。	Bu bağlantı artık çalışmıyor. Özgün sayfadan yenisini alın.
+有问题	Sorun
+正常	Tamam
+这个网站不支持只取一部分，只能下载整个 ZIP	Bu site dosyanın bir bölümünü gönderemiyor, bu yüzden yalnızca ZIP’in tamamı indirilebilir
+支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV 和 SFTP 文件夹、网上的 ZIP 文件。	GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive ve pixeldrain’in herkese açık bağlantılarıyla, WebDAV ve SFTP klasörleriyle ve web’deki ZIP dosyalarıyla çalışır.
+发送到附近的设备…	Yakındaki aygıta gönder…
+有的图片没有下载成功	Bazı resimler indirilemedi
+只下载其中几个文件…	Yalnızca bazı dosyaları indir…
+附近的设备	Yakındaki aygıtlar
+和附近的设备互传…	Yakındaki aygıtlarla paylaş…
+更新…	Güncellemeler…
+翻译字幕需要 macOS 15 或更高版本	Altyazı çevirmek için macOS 15 veya sonrası gerekir
+视频旁边没有字幕。请先下载或自动生成字幕。	Videonun yanında altyazı yok. Önce indirin veya oluşturun.
+另存为音频	Ses olarak kaydet
+字幕已经是这种语言	Altyazılar zaten bu dilde
+字幕已保存到视频旁边	Altyazılar videonun yanına kaydedildi
+没有翻译。这种语言可能还没有下载，或者不支持。	Çevrilmedi. Dil indirilmemiş veya desteklenmiyor olabilir.
+字幕	Altyazılar
+翻译成	Şu dile çevir
+保留原文，做成双语字幕	Özgün metni koru (iki dilli altyazı)
+在这台 Mac 上翻译，字幕不会上传。第一次使用一种语言时，macOS 会询问是否从 Apple 下载。	Çeviri bu Mac’te yapılır ve hiçbir şey yüklenmez. Bir dili ilk kullandığınızda macOS, Apple’dan indirmek için sorar.
+翻译	Çevir
+正在接收…	Alınıyor…
+正在发送…	Gönderiliyor…
+传输已取消	Aktarım iptal edildi
+找不到附近的设备，可以改用浏览器收发	Yakındaki aygıtlar aranamıyor. Bunun yerine tarayıcı kullanın.
+“{}”想给你发送文件	“{}” size dosya göndermek istiyor
+只接收你认识的人发来的文件。	Yalnızca tanıdığınız kişilerden dosya kabul edin.
+接收	Kabul et
+拒绝	Reddet
+已接收，放在下载文件夹	Alındı. Dosyalar indirme klasörünüzde.
+只收到一部分文件	Dosyaların yalnızca bir kısmı geldi
+对方设置了 PIN	Diğer aygıt PIN istiyor
+请输入对方屏幕上的 PIN	Diğer aygıtta gösterilen PIN’i girin
+对方没有接收	Diğer aygıt reddetti
+对方正忙，请稍后再试	Diğer aygıt meşgul. Daha sonra yeniden deneyin.
+等待对方确认…	Diğer aygıt bekleniyor…
+可以下载的文件	İndirebileceğiniz dosyalar
+发送到这台 Mac	Bu Mac’e gönder
+选择文件…	Dosya seç…
+发送	Gönder
+正在寻找附近的设备…	Yakındaki aygıtlar aranıyor…
+对方需要在同一个网络，并打开 LocalSend 或 Download Manager 的这个窗口。LocalSend 免费，手机和电脑都有。	Diğer aygıt aynı ağda olmalı ve LocalSend veya Download Manager’daki bu pencere açık olmalı. LocalSend telefon ve bilgisayarlar için ücretsizdir.
+二维码	QR kodu
+用手机相机扫码，在浏览器里收发文件。	Telefonunuzun kamerasıyla tarayarak tarayıcısında dosya gönderip alın.
+内容不加密，请只在信任的网络里使用。关掉窗口后网址失效。	Şifreli değildir, yalnızca güvendiğiniz ağlarda kullanın. Bu pencereyi kapatınca adres çalışmaz.
+对方没有安装应用，用浏览器收发	Diğer aygıtta uygulama yok: tarayıcısını kullan
+关掉窗口后也能接收	Bu pencere kapandıktan sonra da al
+已是最新版本	En son sürümü kullanıyorsunuz
+已更新到新版本	Yeni sürüme güncellendi
+更新并重新打开	Güncelle ve yeniden aç
+新版本没有适合这台 Mac 的安装包	Yeni sürümde bu Mac için dosya yok
+更新没有完成，现在的版本没有改动	Güncelleme tamamlanmadı. Şu anki sürümünüz değişmedi.
+更新视频引擎	Video motorunu güncelle
+网站改版后视频下不了时，先更新它。新版从 PyPI 下载，核对并试运行后才启用。	Bir site değiştikten sonra videolar çalışmazsa önce bunu güncelleyin. Yeni sürümler PyPI’den gelir, kullanılmadan önce denetlenir ve denenir.
+每天自动更新视频引擎	Video motorunu her gün otomatik güncelle
+只要声音（FLAC）	Yalnızca ses (FLAC)
+只要声音（Opus）	Yalnızca ses (Opus)
+视频编码	Video kodlayıcı
+自动	Otomatik
+H.264（兼容性最好）	H.264 (en uyumlu)
+AV1（文件最小）	AV1 (en küçük dosyalar)
+没有这种编码时，会选用网站提供的其他编码	Site bu kodlayıcıyı sunmuyorsa başka biri kullanılır
+用来和同一网络里的设备互传文件，以及从这些设备下载。	Ağınızdaki aygıtlarla dosya alışverişi yapmanızı ve onlardan indirmenizi sağlar.
+更新	Güncellemeler

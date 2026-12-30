@@ -677,3 +677,122 @@ name 是原文件名，site 是网站，type 是分类。子文件夹用 / 分�
 Firefox 关闭后会移除这样装的扩展，重新打开 Firefox 后需要再装一次。	Firefox sẽ gỡ tiện ích được cài theo cách này khi đóng. Hãy làm lại các bước này sau khi mở lại Firefox.
 以前连接过，现在没有收到扩展的消息。如果 Firefox 重新打开过，请再装一次扩展。	Đã từng kết nối nhưng tiện ích hiện không phản hồi. Nếu Firefox đã được mở lại, hãy cài lại tiện ích.
 装上扩展后，在 Chrome 里点下载会交给 Download Manager，网页视频上会出现下载按钮。	Khi có tiện ích, các lượt tải bạn bấm trong Chrome sẽ chuyển sang Download Manager và video trên web có nút tải.
+这个文件没有章节	Tệp này không có chương
+选取 ZIP 里的文件不支持 SOCKS 代理	Không thể chọn tệp trong ZIP qua proxy SOCKS
+网站上的 ZIP 已经换了，请重新选择文件	Tệp ZIP trên trang đã thay đổi. Hãy chọn lại các tệp.
+图集功能不支持这个网站	Không hỗ trợ bộ sưu tập của trang này
+这个图集要登录才能看，所以不能下载	Bộ sưu tập này cần đăng nhập nên không tải được
+这个网址里没有找到图片	Không tìm thấy ảnh nào ở địa chỉ này
+无法写入文件，请检查磁盘空间	Không ghi được tệp. Hãy kiểm tra dung lượng đĩa.
+下载图集…	Tải bộ sưu tập ảnh…
+粘贴图集、相册或作者页面的网址。只能下载不用登录就能看到的图片。	Dán địa chỉ của bộ sưu tập, album hoặc trang tác giả. Chỉ tải được ảnh xem được mà không cần đăng nhập.
+无法读取这个文件	Không đọc được tệp này
+种子已保存	Đã lưu torrent
+选择文件或文件夹…	Chọn tệp hoặc thư mục…
+追踪服务器（每行一个，可不填）	Tracker (mỗi dòng một địa chỉ, không bắt buộc)
+私有种子，只通过上面的追踪服务器找人	Torrent riêng tư: chỉ tìm người dùng qua các tracker này
+做好后马上做种，直到退出 Download Manager 或满 24 小时	Chia sẻ ngay, đến khi thoát Download Manager hoặc đủ 24 giờ
+只分享你有权分享的内容。做种时，其他人能看到你的 IP 地址。	Chỉ chia sẻ nội dung bạn có quyền chia sẻ. Khi chia sẻ, người khác thấy được địa chỉ IP của bạn.
+拷贝磁力链接	Sao chép liên kết magnet
+制作种子	Tạo torrent
+制作种子…	Tạo torrent…
+这不是 Download Manager 的任务文件，或者文件不完整	Đây không phải tệp tác vụ của Download Manager hoặc tệp đã hỏng
+没有可以搬走的任务。从浏览器接过来的下载不能搬。	Không có tải xuống nào để chuyển. Không thể chuyển tải xuống nhận từ trình duyệt.
+请先暂停要搬走的任务	Hãy tạm dừng các tải xuống cần chuyển trước
+把任务搬到另一台 Mac…	Chuyển tải xuống sang máy Mac khác…
+会把没下完的任务和已下载的部分存成一个文件。文件里有下载网址，请只交给你信任的人。	Lưu các tải xuống chưa xong cùng phần đã tải vào một tệp. Tệp chứa địa chỉ tải xuống, nên chỉ đưa cho người bạn tin tưởng.
+打开搬来的任务…	Mở tải xuống đã chuyển…
+翻译字幕	Dịch phụ đề
+翻译字幕…	Dịch phụ đề…
+按章节拆成多个文件	Tách thành nhiều tệp theo chương
+正在使用手机热点或低数据模式，换网络后自动继续	Đang dùng điểm truy cập từ điện thoại hoặc chế độ dữ liệu thấp. Sẽ tiếp tục khi đổi mạng.
+没有连接 VPN，连上后自动继续	Chưa kết nối VPN. Sẽ tiếp tục khi bật VPN.
+打开“只在连接 VPN 时下载”后，不能录制直播或只下载片段	Không ghi được phát trực tiếp hay tải một phần khi bật “Chỉ tải qua VPN”
+仍然下载	Vẫn tải
+用手机热点或低数据模式时暂停下载	Tạm dừng tải khi dùng điểm truy cập từ điện thoại hoặc chế độ dữ liệu thấp
+只在连接 VPN 时下载，断开就停止	Chỉ tải qua VPN và dừng nếu mất kết nối
+只管 Download Manager 自己的下载。浏览器的流量，以及把网址换成 IP 地址的查询，仍按系统设置走。	Chỉ áp dụng cho tải xuống của Download Manager. Lưu lượng trình duyệt và truy vấn DNS vẫn theo cài đặt hệ thống.
+已经下载过这个文件	Bạn đã tải tệp này rồi
+最近 3 分钟	3 phút gần nhất
+检查连接	Kiểm tra kết nối
+检查连接…	Kiểm tra kết nối…
+网络	Mạng
+这台 Mac 没有连上网络。请检查 Wi-Fi 或网线。	Máy Mac này chưa kết nối mạng. Hãy kiểm tra Wi-Fi hoặc cáp.
+这个网络要先登录或同意条款。请在浏览器里打开任意网页完成登录。	Mạng này yêu cầu đăng nhập hoặc đồng ý điều khoản trước. Hãy mở một trang bất kỳ trong trình duyệt để làm việc đó.
+其他网站也连不上，是网络、VPN 或防火墙的问题。	Các trang khác cũng không truy cập được. Vấn đề nằm ở mạng, VPN hoặc tường lửa.
+查找网站地址（DNS）	Tìm trang (DNS)
+找不到这个网站。网址可能写错，或者网站已关闭；也可以换一个 DNS 再试。	Không tìm thấy trang này. Địa chỉ có thể sai hoặc trang đã đóng. Bạn cũng có thể thử máy chủ DNS khác.
+连接网站	Kết nối tới trang
+连不上代理服务器。请检查代理地址，或关闭代理。	Không kết nối được máy chủ proxy. Hãy kiểm tra địa chỉ hoặc tắt proxy.
+只有这个网站连不上，它可能暂时关闭，或在你的网络里被屏蔽。请稍后再试，或换一个网络。	Chỉ trang này không truy cập được. Trang có thể đang ngừng hoạt động hoặc bị chặn trên mạng của bạn. Hãy thử lại sau hoặc dùng mạng khác.
+安全连接	Kết nối bảo mật
+网站的安全证书无效。请先核对 Mac 的日期和时间；公司或学校的网络、杀毒软件也会造成这种情况。	Chứng chỉ bảo mật của trang không hợp lệ. Trước tiên hãy kiểm tra ngày giờ của máy Mac. Mạng cơ quan, trường học và phần mềm diệt virus cũng có thể gây ra lỗi này.
+网站的回答	Phản hồi của trang
+网站正忙、出了故障，或限制了访问次数。请稍后再试。	Trang đang bận, gặp lỗi hoặc giới hạn số yêu cầu. Hãy thử lại sau.
+连接正常，可以继续下载。	Kết nối hoạt động tốt. Bạn có thể tiếp tục tải.
+网站要求登录，或不允许访问这个文件。	Trang yêu cầu đăng nhập hoặc không cho phép truy cập tệp này.
+网址已失效。请回到原网页重新取得下载地址。	Liên kết này không còn dùng được. Hãy lấy liên kết mới từ trang gốc.
+有问题	Có vấn đề
+正常	OK
+这个网站不支持只取一部分，只能下载整个 ZIP	Trang này không gửi được một phần tệp, nên chỉ tải được toàn bộ ZIP
+支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV 和 SFTP 文件夹、网上的 ZIP 文件。	Hỗ trợ liên kết công khai của GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive và pixeldrain, thư mục WebDAV và SFTP, cùng tệp ZIP trên web.
+发送到附近的设备…	Gửi tới thiết bị ở gần…
+有的图片没有下载成功	Một số ảnh chưa tải được
+只下载其中几个文件…	Chỉ tải một số tệp…
+附近的设备	Thiết bị ở gần
+和附近的设备互传…	Chia sẻ với thiết bị ở gần…
+更新…	Cập nhật…
+翻译字幕需要 macOS 15 或更高版本	Dịch phụ đề cần macOS 15 trở lên
+视频旁边没有字幕。请先下载或自动生成字幕。	Không có phụ đề cạnh video. Hãy tải hoặc tạo phụ đề trước.
+另存为音频	Lưu thành âm thanh
+字幕已经是这种语言	Phụ đề đã ở ngôn ngữ này
+字幕已保存到视频旁边	Đã lưu phụ đề cạnh video
+没有翻译。这种语言可能还没有下载，或者不支持。	Chưa dịch được. Ngôn ngữ có thể chưa được tải hoặc không được hỗ trợ.
+字幕	Phụ đề
+翻译成	Dịch sang
+保留原文，做成双语字幕	Giữ văn bản gốc (phụ đề song ngữ)
+在这台 Mac 上翻译，字幕不会上传。第一次使用一种语言时，macOS 会询问是否从 Apple 下载。	Việc dịch diễn ra trên máy Mac này và không tải gì lên. Lần đầu dùng một ngôn ngữ, macOS sẽ hỏi có tải từ Apple không.
+翻译	Dịch
+正在接收…	Đang nhận…
+正在发送…	Đang gửi…
+传输已取消	Đã hủy truyền
+找不到附近的设备，可以改用浏览器收发	Không tìm được thiết bị ở gần. Hãy dùng trình duyệt.
+“{}”想给你发送文件	“{}” muốn gửi tệp cho bạn
+只接收你认识的人发来的文件。	Chỉ nhận tệp từ người bạn quen.
+接收	Nhận
+拒绝	Từ chối
+已接收，放在下载文件夹	Đã nhận. Các tệp nằm trong thư mục tải xuống.
+只收到一部分文件	Chỉ nhận được một phần tệp
+对方设置了 PIN	Thiết bị kia yêu cầu mã PIN
+请输入对方屏幕上的 PIN	Nhập mã PIN hiển thị trên thiết bị kia
+对方没有接收	Thiết bị kia đã từ chối
+对方正忙，请稍后再试	Thiết bị kia đang bận. Hãy thử lại sau.
+等待对方确认…	Đang chờ thiết bị kia…
+可以下载的文件	Các tệp bạn có thể tải
+发送到这台 Mac	Gửi tới máy Mac này
+选择文件…	Chọn tệp…
+发送	Gửi
+正在寻找附近的设备…	Đang tìm thiết bị ở gần…
+对方需要在同一个网络，并打开 LocalSend 或 Download Manager 的这个窗口。LocalSend 免费，手机和电脑都有。	Thiết bị kia phải ở cùng mạng và đang mở LocalSend hoặc cửa sổ này trong Download Manager. LocalSend miễn phí cho điện thoại và máy tính.
+二维码	Mã QR
+用手机相机扫码，在浏览器里收发文件。	Quét bằng camera điện thoại để gửi và nhận tệp trong trình duyệt của máy đó.
+内容不加密，请只在信任的网络里使用。关掉窗口后网址失效。	Không mã hóa, nên chỉ dùng trên mạng bạn tin tưởng. Địa chỉ hết hiệu lực khi đóng cửa sổ này.
+对方没有安装应用，用浏览器收发	Thiết bị kia không có ứng dụng: dùng trình duyệt của máy đó
+关掉窗口后也能接收	Tiếp tục nhận sau khi đóng cửa sổ này
+已是最新版本	Bạn đang dùng phiên bản mới nhất
+已更新到新版本	Đã cập nhật lên phiên bản mới
+更新并重新打开	Cập nhật và mở lại
+新版本没有适合这台 Mac 的安装包	Phiên bản mới không có bản tải cho máy Mac này
+更新没有完成，现在的版本没有改动	Cập nhật chưa hoàn tất. Phiên bản hiện tại không thay đổi.
+更新视频引擎	Cập nhật bộ xử lý video
+网站改版后视频下不了时，先更新它。新版从 PyPI 下载，核对并试运行后才启用。	Hãy cập nhật mục này trước nếu video không tải được sau khi trang thay đổi. Phiên bản mới lấy từ PyPI, được kiểm tra và chạy thử trước khi dùng.
+每天自动更新视频引擎	Tự động cập nhật bộ xử lý video mỗi ngày
+只要声音（FLAC）	Chỉ âm thanh (FLAC)
+只要声音（Opus）	Chỉ âm thanh (Opus)
+视频编码	Bộ mã hóa video
+自动	Tự động
+H.264（兼容性最好）	H.264 (tương thích nhất)
+AV1（文件最小）	AV1 (tệp nhỏ nhất)
+没有这种编码时，会选用网站提供的其他编码	Nếu trang không có bộ mã hóa này, bộ khác sẽ được dùng
+用来和同一网络里的设备互传文件，以及从这些设备下载。	Cho phép gửi và nhận tệp với các thiết bị trong mạng của bạn và tải xuống từ chúng.
+更新	Cập nhật

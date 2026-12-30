@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="../images/icon.png" width="112" alt="">
-
-# Download Manager <sub>for macOS</sub>
+<h1><img src="../images/icon.png" width="112" alt=""><br>Download Manager<br><sup><sub>for macOS</sub></sup></h1>
 
 **Pengurus muat turun percuma untuk Mac.**<br>Simpan video web dalam kualiti pilihan anda, dan sambung semula muat turun besar dari tempat ia terhenti.
 

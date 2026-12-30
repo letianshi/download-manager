@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="../images/icon.png" width="112" alt="">
-
-# Download Manager <sub>for macOS</sub>
+<h1><img src="../images/icon.png" width="112" alt=""><br>Download Manager<br><sup><sub>for macOS</sub></sup></h1>
 
 <span dir="rtl">**מנהל הורדות חינמי ל-Mac.**<br>שמרו סרטונים מהרשת באיכות שתבחרו והמשיכו הורדות גדולות מהמקום שבו נעצרו.</span>
 

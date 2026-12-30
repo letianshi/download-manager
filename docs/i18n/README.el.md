@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="../images/icon.png" width="112" alt="">
-
-# Download Manager <sub>for macOS</sub>
+<h1><img src="../images/icon.png" width="112" alt=""><br>Download Manager<br><sup><sub>for macOS</sub></sup></h1>
 
 **Ένας δωρεάν διαχειριστής λήψεων για Mac.**<br>Αποθηκεύετε βίντεο από τον ιστό στην ποιότητα που θέλετε και συνεχίζετε τις μεγάλες λήψεις από εκεί που σταμάτησαν.
 

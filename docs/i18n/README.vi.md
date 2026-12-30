@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="../images/icon.png" width="112" alt="">
-
-# Download Manager <sub>for macOS</sub>
+<h1><img src="../images/icon.png" width="112" alt=""><br>Download Manager<br><sup><sub>for macOS</sub></sup></h1>
 
 **Trình quản lý tải xuống miễn phí cho Mac.**<br>Lưu video trên web với chất lượng bạn chọn, và tải tiếp các tệp lớn từ chỗ đang dở.
 

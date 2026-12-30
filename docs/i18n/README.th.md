@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="../images/icon.png" width="112" alt="">
-
-# Download Manager <sub>for macOS</sub>
+<h1><img src="../images/icon.png" width="112" alt=""><br>Download Manager<br><sup><sub>for macOS</sub></sup></h1>
 
 **โปรแกรมจัดการดาวน์โหลดฟรีสำหรับ Mac**<br>บันทึกวิดีโอจากเว็บด้วยความคมชัดที่คุณเลือก และดาวน์โหลดไฟล์ใหญ่ต่อจากจุดที่ค้างไว้
 

@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="docs/images/icon.png" width="112" alt="">
-
-# Download Manager <sub>for macOS</sub>
+<h1><img src="docs/images/icon.png" width="112" alt=""><br>Download Manager<br><sup><sub>for macOS</sub></sup></h1>
 
 **Mac 上的免费下载管理器。**<br>网页视频选好清晰度就能保存，大文件断了可以接着下。
 

@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="../images/icon.png" width="112" alt="">
-
-# Download Manager <sub>for macOS</sub>
+<h1><img src="../images/icon.png" width="112" alt=""><br>Download Manager<br><sup><sub>for macOS</sub></sup></h1>
 
 **Mac-এর জন্য বিনামূল্যের ডাউনলোড ম্যানেজার।**<br>ওয়েব ভিডিও পছন্দের মানে সংরক্ষণ করুন, আর বড় ডাউনলোড যেখানে থেমেছিল সেখান থেকেই চালিয়ে যান।
 

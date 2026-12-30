@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="../images/icon.png" width="112" alt="">
-
-# Download Manager <sub>for macOS</sub>
+<h1><img src="../images/icon.png" width="112" alt=""><br>Download Manager<br><sup><sub>for macOS</sub></sup></h1>
 
 **Libreng download manager para sa Mac.**<br>I-save ang mga video sa web sa kalidad na gusto mo, at ituloy ang malalaking download kung saan natigil.
 

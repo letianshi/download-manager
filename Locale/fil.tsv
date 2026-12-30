@@ -952,3 +952,6 @@ HDR 视频不能这样处理，颜色会变	Hindi puwedeng iproseso nang ganito 
 超出的已下载内容会移到废纸篓。	Napupunta sa Basurahan ang mga lumang natapos na download.
 支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV、SFTP、FTP 文件夹，网页形式的文件目录（Index of）和网上的 ZIP 文件。	Gumagana sa mga pampublikong link ng GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive at pixeldrain, sa mga folder ng WebDAV, SFTP at FTP, sa mga listahan ng folder sa web (“Index of”), at sa mga ZIP file sa web.
 定于 {}	Nakatakda sa {}
+发布者不允许保存这个视频，Download Manager 不会下载。	Hindi pinapayagan ng naglathala na i-save ang video na ito, kaya hindi ito ida-download ng Download Manager.
+下载完成前，请不要关闭或刷新这个网页。	Panatilihing bukas ang page na ito at huwag i-reload hanggang matapos ang download.
+网页已关闭或刷新，请回到网页重新下载	Isinara o ni-reload ang page. Bumalik dito at mag-download ulit.

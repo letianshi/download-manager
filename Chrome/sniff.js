@@ -4,6 +4,22 @@
 // 2. 边⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠播边存：仅当用户在面板中点击并刷新后启用，保存播放器交给浏览器的媒体数据。
 (()=>{
  const post=(data)=>{try{window.postMessage({flux:1,...data},'*')}catch{}}
+ const pageFetch=window.fetch
+ // 只取本站⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠地址，网页自己本来就能取；结果由 pagefile.js 核对
+ window.addEventListener('message',async e=>{
+  const m=e.data
+  if(e.source!==window||typeof m?.fluxPull!=='string')return
+  let status=0
+  try{
+   const u=new URL(m.url,location.href)
+   if(u.origin!==location.origin||!Number.isSafeInteger(m.from)||!Number.isSafeInteger(m.to))throw 0
+   const r=await pageFetch.call(window,u.href,{headers:{Range:'bytes='+m.from+'-'+m.to}})
+   status=r.status
+   const c=/^bytes (\d+)-\d+\/(\d+)$/.exec(r.headers.get('content-range')||'')
+   if(status!==206||!c){r.body?.cancel();throw 0}
+   post({pulled:m.fluxPull,status,at:+c[1],total:+c[2],type:r.headers.get('content-type')||'',body:await r.blob()})
+  }catch{post({pulled:m.fluxPull,status})}
+ })
  const absolute=u=>{try{return new URL(typeof u==='string'?u:u?.url||String(u),document.baseURI).href}catch{}}
  const ascii=(b,n=b.length)=>{let s='';for(let i=0;i<Math.min(n,b.length);i++)s+=String.fromCharCode(b[i]);return s}
  const isImage=b=>(b[0]===0x89&&b[1]===0x50&&b[2]===0x4e&&b[3]===0x47)||(b[0]===0xff&&b[1]===0xd8&&b[2]===0xff)||(b[0]===0x47&&b[1]===0x49&&b[2]===0x46&&b[3]===0x38)||(b[0]===0x42&&b[1]===0x4d)||(ascii(b,4)==='RIFF')

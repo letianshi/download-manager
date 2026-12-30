@@ -624,7 +624,7 @@ class Worker: @unchecked Sendable {
    while !fm.fileExists(atPath:signal("ready").path){
     try check()
     if fm.fileExists(atPath:item.dir.appendingPathComponent("session.auth").path){throw Failure("登录已失效，请在 Chrome 重新登录后从 Download Manager 扩展继续")}
-    guard !fm.fileExists(atPath:signal("error").path),fm.fileExists(atPath:signal("watch").path),bridgeAlive(signal("lock")) else{throw Failure(fm.fileExists(atPath:item.dir.appendingPathComponent("session.json").path) ? "会话中断，已保存断点":"无法读取会话文件，请登录后重新点击下载")}
+    guard !fm.fileExists(atPath:signal("error").path),fm.fileExists(atPath:signal("watch").path),bridgeAlive(signal("lock")) else{throw Failure(fm.fileExists(atPath:item.dir.appendingPathComponent("session.json").path) ? "会话中断，已保存断点":item.url.fragment?.hasPrefix("flux-file-")==true ? "网页已关闭或刷新，请回到网页重新下载":"无法读取会话文件，请登录后重新点击下载")}
     if let m=try? String(contentsOf:signal("merge"),encoding:.utf8){
      let v=m.split(separator:" ").compactMap{Int64($0)}
      if v.count==2{report(v[1],0,-1-Int(min(99,max(0,v[0]))));Thread.sleep(forTimeInterval:0.3);continue}

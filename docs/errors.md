@@ -52,6 +52,8 @@ What has already arrived is kept in almost every case, so try **Resume** before 
 | --- | --- | --- |
 | “This media is protected and cannot be downloaded.” | The video uses copy protection (DRM), like Netflix or Spotify | There is no way to do this with Download Manager |
 | “Could not merge the video. Check the link, your access or the media format.” | Picture or sound couldn't be fetched or joined | Reload the page and try another quality. If all of them fail, update the video engine under Help → Updates |
+| “The publisher doesn’t allow saving this video, so Download Manager won’t download it.” | On Telegram, a channel, group or person can turn off saving and forwarding | Ask the person who posted it |
+| “The page was closed or reloaded. Go back to it and download again.” | Some pages, such as Telegram in the browser, put the video together themselves. Download Manager can only read it while that page is open | Open the page again, play the video, and keep the page open until the download finishes |
 | No button appears on the player | The page hasn't loaded the video yet, or the extension is off | Play the video and reload the page. See [Common questions](faq.md#no-download-button-on-a-page) |
 
 ## BitTorrent

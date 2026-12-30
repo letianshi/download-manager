@@ -336,7 +336,7 @@ def relay(path,obj):
      if checkpoint and pos!=checkpoint['size']:raise ValueError()
      if pos!=msg['size'] or (obj.get('size',-1)>0 and obj['size']!=pos):raise ValueError()
      f.flush();os.fsync(f.fileno());stats(True);break
-    if msg.get('alive') is True and checkpoint:
+    if msg.get('alive') is True and (checkpoint or re.fullmatch(r'https?://[^/?#]+/#flux-file-[0-9a-f-]{36}',obj.get('url',''))):
      pass  # 扩展仍在等待按序的下一段：不写数据，照常检查暂停和停止
     else:
      data=base64.b64decode(msg['data'],validate=True)

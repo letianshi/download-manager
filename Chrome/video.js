@@ -247,6 +247,22 @@ function makePanel(v){
   const probe=page&&!player.length?pageOptions(page):null
   const detected=await chrome.runtime.sendMessage({videoList:true,url:current,exclude}).catch(()=>[])||[]
   if(stale())return
+  if(!page&&!v.mediaKeys&&typeof pageVideo==='function'&&(telegram||!more)){
+   if(heldBack(v)){menu.replaceChildren();note('发布者不允许保存这个视频，Download Manager 不会下载。');openMenu();return}
+   const file=await pageVideo(current,detected)
+   if(stale())return
+   if(file||telegram)menu.replaceChildren()
+   if(file){
+    const ext=(pageTypes[file.type]||'mp4').toUpperCase()
+    entry((v.videoHeight?height()+'p':'完整视频')+' · '+ext,mb(file.size)||'完整视频',async()=>flash(await sendPageFile(file,current,document.title)?'已发送到 Download Manager':'发送失败，请检查 Download Manager'))
+    note('下载完成前，请不要关闭或刷新这个网页。')
+    if(!telegram)entry('查询更多清晰度','向网站查询',()=>choose(true))
+   }else if(telegram){
+    note('没有检测到可下载的视频地址。请先播放视频，或刷新页面后重试。')
+    if(capturable())capture()
+   }
+   if(file||telegram){openMenu();if(file)pickNow(more);return}
+  }
   const declared=Array.from(v.querySelectorAll('source[src]'),s=>({src:s.src,type:s.type,label:s.getAttribute('label')||s.getAttribute('data-quality')||s.getAttribute('data-res')||s.getAttribute('size')||''}))
   const candidates=mergeSources(detected,declared,current)
   if(page)for(const link of independentSources(document,location.href)){
@@ -554,6 +570,7 @@ window.addEventListener('click',event=>{
 // Only the extension worker can ask this isolated content script for a
 // same⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠-origin object URL that was already submitted as a Chrome download.
 const fluxObjects=new Map()
+const pageTypes={'video/mp4':'mp4','video/webm':'webm','video/quicktime':'mov','video/x-matroska':'mkv','video/x-m4v':'m4v'}
 chrome.runtime.onMessage.addListener((m,sender,reply)=>{
  if(sender.id!==chrome.runtime.id||sender.tab)return
  if(m.fluxOpen){
@@ -568,6 +585,7 @@ chrome.runtime.onMessage.addListener((m,sender,reply)=>{
   return true
  }
  if(m.fluxClose){
+  fluxObjects.get(m.fluxClose)?.close?.()
   fluxObjects.delete(m.fluxClose)
   if(typeof umpState!=='undefined'&&umpState.key===m.fluxClose){
    umpState.key=null;umpState.status='已结束传输，请在 Download Manager 查看结果'
@@ -578,6 +596,15 @@ chrome.runtime.onMessage.addListener((m,sender,reply)=>{
   const file=fluxObjects.get(m.fluxRead)
   if(!file||!Number.isSafeInteger(m.pos)||m.pos<0)return
   // Firefox 的内容脚本读不了 arrayBuffer() 的结果，改由浏览器直接给出 base64
+  if(file.read){
+   file.read(m.pos,262144).then(part=>{
+    const read=new FileReader
+    read.onload=()=>reply({data:read.result.slice(read.result.indexOf(',')+1),n:part.size})
+    read.onerror=()=>reply(null)
+    read.readAsDataURL(part)
+   },()=>reply(null))
+   return true
+  }
   const part=file.slice(m.pos,m.pos+262144),read=new FileReader
   read.onload=()=>reply({data:read.result.slice(read.result.indexOf(',')+1),n:part.size})
   read.onerror=()=>reply(null)

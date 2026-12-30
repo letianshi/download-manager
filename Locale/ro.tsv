@@ -952,3 +952,6 @@ HDR 视频不能这样处理，颜色会变	Videoclipurile HDR nu pot fi procesa
 超出的已下载内容会移到废纸篓。	Descărcările finalizate mai vechi ajung în Coșul de gunoi.
 支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV、SFTP、FTP 文件夹，网页形式的文件目录（Index of）和网上的 ZIP 文件。	Funcționează cu linkuri publice de pe GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive și pixeldrain, cu dosare WebDAV, SFTP și FTP, cu liste de dosare web („Index of”) și cu fișiere ZIP de pe web.
 定于 {}	Programat pentru {}
+发布者不允许保存这个视频，Download Manager 不会下载。	Cel care a publicat acest videoclip nu permite salvarea lui, așa că Download Manager nu îl va descărca.
+下载完成前，请不要关闭或刷新这个网页。	Țineți această pagină deschisă și nu o reîncărcați până la finalul descărcării.
+网页已关闭或刷新，请回到网页重新下载	Pagina a fost închisă sau reîncărcată. Reveniți la ea și descărcați din nou.

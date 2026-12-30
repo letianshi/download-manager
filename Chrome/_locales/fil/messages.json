@@ -33,552 +33,564 @@
 "message": "Mga Download"
 },
 "s1": {
-"message": "Mga Gawain"
+"message": "Tapos na ang download"
 },
 "s2": {
-"message": "Ihinto"
+"message": "Mga Gawain"
 },
 "s3": {
-"message": "Isara"
+"message": "Ihinto"
 },
 "s4": {
-"message": "I-refresh"
+"message": "Isara"
 },
 "s5": {
-"message": "Address"
+"message": "I-refresh"
 },
 "s6": {
-"message": "Kopyahin ang Link"
+"message": "Address"
 },
 "s7": {
-"message": "Laki"
+"message": "Kopyahin ang Link"
 },
 "s8": {
-"message": "Buksan"
+"message": "Laki"
 },
 "s9": {
-"message": "File"
+"message": "Tapos na"
 },
 "s10": {
-"message": "Pinagmulan"
+"message": "Buksan"
 },
 "s11": {
-"message": "Tingnan"
+"message": "File"
 },
 "s12": {
-"message": "Tuwing"
+"message": "Pinagmulan"
 },
 "s13": {
-"message": "Katayuan"
+"message": "Tingnan"
 },
 "s14": {
-"message": "Login"
+"message": "Tuwing"
 },
 "s15": {
-"message": "OK"
+"message": "Katayuan"
 },
 "s16": {
-"message": "Ipagpatuloy"
+"message": "Login"
 },
 "s17": {
-"message": "Ipagpatuloy ang Download"
-},
-"s18": {
-"message": "Kumpirmahin"
-},
-"s19": {
-"message": "Sinusuri"
-},
-"s20": {
-"message": "Mga koneksyon: {}"
-},
-"s21": {
-"message": "Humigit-kumulang {}"
-},
-"s22": {
-"message": "Hindi alam"
-},
-"s23": {
-"message": "Video"
-},
-"s24": {
-"message": "Koneksyon"
-},
-"s25": {
-"message": "Ipakita"
-},
-"s26": {
-"message": "Huwag ipakita"
-},
-"s27": {
-"message": "Oo"
-},
-"s28": {
-"message": "Hindi"
-},
-"s29": {
-"message": "mamaya"
-},
-"s30": {
-"message": "Walang gagawin"
-},
-"s31": {
-"message": "Kopyahin ang Diagnostics"
-},
-"s32": {
-"message": "Kunin ang mga karaniwang file"
-},
-"s33": {
-"message": "Ipakita ang panel ng download sa mga web video"
-},
-"s34": {
-"message": "Magpakita ng button ng download kapag maraming link ang napili"
-},
-"s35": {
-"message": "Maliit na panel ng video"
-},
-"s36": {
-"message": "I-reset ang posisyon"
-},
-"s37": {
-"message": "Gumamit ng isang koneksyon para sa mga session ng browser"
-},
-"s38": {
-"message": "I-customize ang panel ng video"
-},
-"s39": {
-"message": "Mga format na ipapakita"
-},
-"s40": {
-"message": "Ipinapakita ang lahat kapag blangko"
-},
-"s41": {
-"message": "Paghiwalayin ng espasyo, hal. mp4 webm hls dash. Puwede rin ang m3u8 at mpd para sa mga stream."
-},
-"s42": {
-"message": "Itago ang mga karaniwang video na mas maliit sa"
-},
-"s43": {
-"message": "KB"
-},
-"s44": {
-"message": "Ipinapakita pa rin ang mga file na hindi alam ang laki."
-},
-"s45": {
-"message": "Posisyon"
-},
-"s46": {
-"message": "Kanang itaas"
-},
-"s47": {
-"message": "Kaliwang itaas"
-},
-"s48": {
-"message": "I-save at ilapat"
-},
-"s49": {
-"message": "Kumokonekta…"
-},
-"s50": {
-"message": "Mga video sa page na ito"
-},
-"s51": {
-"message": "Suriin ang mga pangalan ng format"
-},
-"s52": {
-"message": "Na-save"
-},
-"s53": {
-"message": "Nakakonekta sa Download Manager · Mag-Option-click sa link para i-download gamit ang Chrome"
-},
-"s54": {
-"message": "Ipakita ulit ang panel ng video sa site na ito"
-},
-"s55": {
-"message": "Naibalik na. I-reload ang page para makita ito."
-},
-"s56": {
-"message": "Iniaalok ng page"
-},
-"s57": {
-"message": "Naipadala sa Download Manager"
-},
-"s58": {
-"message": "Nagbago ang link o hindi naipadala. Buksan ulit ang panel na ito."
-},
-"s59": {
-"message": "Protektado ang media na ito at hindi mada-download."
-},
-"s60": {
-"message": "Hiwalay na download"
-},
-"s61": {
-"message": "Hindi kailangang i-play. Puwede mong isara ang page kapag natanggap na ng Download Manager ang download."
-},
-"s62": {
-"message": "I-reload ang page ng video at subukan ulit."
-},
-"s63": {
-"message": "Maghanap ng mga available na kalidad"
-},
-"s64": {
-"message": "Sinusuri…"
-},
-"s65": {
-"message": "{} I-click para subukan ulit."
-},
-"s66": {
-"message": "Pinakamagandang kalidad"
-},
-"s67": {
-"message": "Ipadala sa Download Manager"
-},
-"s68": {
-"message": "Naipadala"
-},
-"s69": {
-"message": "Hindi naipadala. Subukan ulit."
-},
-"s70": {
-"message": "I-reload ang page, i-play ang video, pagkatapos ay buksan ulit ang panel na ito."
-},
-"s71": {
-"message": "Itanong sa site ang mga kalidad"
-},
-"s72": {
-"message": "pinagsama sa MP4"
-},
-"s73": {
-"message": "Nakopya"
-},
-"s74": {
-"message": "Kalidad ng video"
-},
-"s75": {
-"message": "Hindi naipadala. Subukan ulit."
-},
-"s76": {
-"message": "Browser"
-},
-"s77": {
-"message": "I-download sa Chrome gamit ang kasalukuyang sign-in mo"
-},
-"s78": {
-"message": "Hindi na-save"
-},
-"s79": {
-"message": "Mag-sign in ulit sa {}, pagkatapos ay magpatuloy. Pinananatili ang progreso."
-},
-"s80": {
-"message": "Naka-sign in na ako, magpatuloy"
-},
-"s81": {
-"message": "Sinusuri ang bersyon ng file…"
-},
-"s82": {
-"message": "Buksan ulit ang panel na ito at subukan muli"
-},
-"s83": {
-"message": "Hindi alam ang kalidad"
-},
-"s84": {
-"message": "Humihingi ang site ng sign-in o beripikasyon. Walang nakitang kalidad na mada-download."
-},
-"s85": {
-"message": "Na-redirect ang page ng video. Maaaring nag-expire ang link o kailangang mag-sign in."
-},
-"s86": {
-"message": "Tinanggihan ng site ang access sa video."
-},
-"s87": {
-"message": "Masyadong maraming kahilingan. Subukan ulit mamaya."
-},
-"s88": {
-"message": "Hindi suportado ang page na ito."
-},
-"s89": {
-"message": "Protektado laban sa pagkopya ang video na ito. Hindi ito dina-download ng Download Manager."
-},
-"s90": {
-"message": "Masyadong tumagal ang pagsuri ng mga kalidad. Subukan ulit mamaya."
-},
-"s91": {
-"message": "Walang nakitang mga format ng audio at video na mapagsasama."
-},
-"s92": {
-"message": "Hindi makuha ang mga kalidad ng video. Suriin ang link at ang access mo sa site."
-},
-"s93": {
-"message": "Video stream ng player"
-},
-"s94": {
-"message": "{} stream"
-},
-"s95": {
-"message": "Larawan lang. I-reload ang page para sa buong video."
-},
-"s96": {
-"message": "Haba {}"
-},
-"s97": {
-"message": "Download Manager: I-download ang video na ito"
-},
-"s98": {
-"message": "I-download ang video na ito"
-},
-"s99": {
-"message": "Itago ang panel"
-},
-"s100": {
-"message": "Naipadala sa Download Manager"
-},
-"s101": {
-"message": "Hindi naipadala. Tingnan ang Download Manager."
-},
-"s102": {
-"message": "Hindi masimulan. Subukan ulit."
-},
-"s103": {
-"message": "I-save habang nagpe-play"
-},
-"s104": {
-"message": "Mabilis na nagpe-play nang walang tunog, humihinto kapag na-save na"
-},
-"s105": {
-"message": "Pine-play ngayon {}"
-},
-"s106": {
-"message": "Sinusuri ang player…"
-},
-"s107": {
-"message": "hindi kailangang patuloy na mag-play"
-},
-"s108": {
-"message": "Sinusuri ang mga kalidad…"
-},
-"s109": {
-"message": "Nagbago ang video. Pumili ulit."
-},
-"s110": {
-"message": "Buong video"
-},
-"s111": {
-"message": "Maaaring larawan o tunog lang"
-},
-"s112": {
-"message": "Itinatanong sa site ang mga kalidad…"
-},
-"s113": {
-"message": "Hindi pangunahing video ng page na ito ang pine-play. Maaaring may ad na nagpe-play."
-},
-"s114": {
-"message": "Walang nakitang buong file o listahan ng kalidad ang Download Manager."
-},
-"s115": {
-"message": "Suriin ulit ang mga kalidad"
-},
-"s116": {
-"message": "Itinatago ng mga setting mo sa format o laki ang lahat ng pinagmulan."
-},
-"s117": {
-"message": "Walang nakitang video na mada-download. I-play muna ang video, o i-reload ang page at subukan ulit."
-},
-"s118": {
-"message": "Maghanap ng iba pang kalidad"
-},
-"s119": {
-"message": "Tanungin ang site"
-},
-"s120": {
-"message": "Walang cookies o link"
-},
-"s121": {
-"message": "Hindi nakopya"
-},
-"s122": {
-"message": "Na-save {}"
-},
-"s123": {
-"message": "Kulang ang {} hanggang {}. Awtomatikong babalik ang Download Manager sa bahaging ito."
-},
-"s124": {
-"message": "Kinukuha ang video. Huwag isara o i-reload ang page."
-},
-"s125": {
-"message": "Ihinto ang pag-save"
-},
-"s126": {
-"message": "Itatapon ang mga na-save na"
-},
-"s127": {
-"message": "Sine-save {}"
-},
-"s128": {
-"message": "Lumabas sa full screen"
-},
-"s129": {
-"message": "Full screen"
-},
-"s130": {
-"message": "Pinupuno ang page kung hindi available"
-},
-"s131": {
-"message": "Gamitin ang buong panel"
-},
-"s132": {
-"message": "Gamitin ang maliit na panel"
-},
-"s133": {
-"message": "Lahat ng site"
-},
-"s134": {
-"message": "Itago ang panel na ito"
-},
-"s135": {
-"message": "Sa page na ito lang"
-},
-"s136": {
-"message": "Huwag kailanman ipakita sa site na ito"
-},
-"s137": {
-"message": "I-download ang mga piniling link gamit ang Download Manager ({})"
-},
-"s138": {
-"message": "Protektado laban sa pagkopya ang video. Inihinto, walang na-save."
-},
-"s139": {
-"message": "Lampas 2 GB ang video. Inihinto."
-},
-"s140": {
-"message": "Lumipat ang page sa ibang video. Inihinto."
-},
-"s141": {
-"message": "Inihinto"
-},
-"s142": {
-"message": "Hindi na-save. Subukan ulit."
-},
-"s143": {
-"message": "Ipinapadala sa Download Manager"
-},
-"s144": {
-"message": "Naipadala. Kumpirmahin ang download sa Download Manager."
-},
-"s145": {
-"message": "Hindi nakuha nang bahagi-bahagi. Sinusubukan ulit nang isang buo."
-},
-"s146": {
-"message": "Hindi nakita ang Download Manager app. I-install itong muli."
-},
-"s147": {
-"message": "Hindi nakakonekta sa Download Manager. Buksan nang isang beses ang Download Manager app."
-},
-"s148": {
-"message": "Hindi nakakonekta sa Download Manager. Buksan nang isang beses ang Download Manager app."
-},
-"s149": {
-"message": "Mabilis, bahagi-bahagi"
-},
-"s150": {
-"message": "Maliliit na player: {}"
-},
-"s151": {
-"message": "I-click para baguhin"
-},
-"s152": {
-"message": "Kinukuha sa maliliit na player sa kaliwang ibaba. Kumpirmahin sa Download Manager kapag tapos na."
-},
-"s153": {
-"message": "Humihingi ng sign-in ang YouTube, kaya hindi available ang hiwalay na download. Gamitin ang “I-save habang nagpe-play” sa itaas."
-},
-"s154": {
-"message": "{}"
-},
-"s155": {
-"message": "✓ {}"
-},
-"s156": {
-"message": "Default"
-},
-"s157": {
-"message": "Sa mabilis na koneksyon, karaniwang mas mabilis ang mas maraming player pero mas malaki ang gamit na memory at bandwidth. Bawasan kung bumababa ang kalidad o inuulit ang mga bahagi. Awtomatikong mas kaunti ang ginagamit ng maiikling video."
-},
-"s158": {
-"message": "hinihintay matapos ang ad"
-},
-"s159": {
-"message": "Naputol ang koneksyon sa Download Manager. Tingnan ang listahan ng download at subukan ulit."
-},
-"s160": {
-"message": "Tapos na ang paglilipat. Tingnan ang resulta sa Download Manager."
-},
-"s161": {
-"message": "Kopyahin"
-},
-"s162": {
-"message": "Pinakamataas"
-},
-"s163": {
-"message": "Kalidad"
-},
-"s164": {
-"message": "Kapag na-click ang panel ng video"
-},
-"s165": {
-"message": "Piliin ang kalidad sa bawat pagkakataon"
-},
-"s166": {
-"message": "I-download agad sa pinakamataas na kalidad"
-},
-"s167": {
-"message": "Custom"
-},
-"s168": {
-"message": "Malaki"
-},
-"s169": {
-"message": "Listahan ng mga download"
-},
-"s170": {
-"message": "I-collapse"
-},
-"s171": {
 "message": "OK"
 },
+"s18": {
+"message": "Ipagpatuloy"
+},
+"s19": {
+"message": "Ipagpatuloy ang Download"
+},
+"s20": {
+"message": "Kumpirmahin"
+},
+"s21": {
+"message": "Sinusuri"
+},
+"s22": {
+"message": "Mga koneksyon: {}"
+},
+"s23": {
+"message": "Humigit-kumulang {}"
+},
+"s24": {
+"message": "Hindi alam"
+},
+"s25": {
+"message": "Video"
+},
+"s26": {
+"message": "Koneksyon"
+},
+"s27": {
+"message": "Ipakita"
+},
+"s28": {
+"message": "Huwag ipakita"
+},
+"s29": {
+"message": "Oo"
+},
+"s30": {
+"message": "Hindi"
+},
+"s31": {
+"message": "mamaya"
+},
+"s32": {
+"message": "Walang gagawin"
+},
+"s33": {
+"message": "Kopyahin ang Diagnostics"
+},
+"s34": {
+"message": "Kunin ang mga karaniwang file"
+},
+"s35": {
+"message": "Ipakita ang panel ng download sa mga web video"
+},
+"s36": {
+"message": "Magpakita ng button ng download kapag maraming link ang napili"
+},
+"s37": {
+"message": "Maliit na panel ng video"
+},
+"s38": {
+"message": "I-reset ang posisyon"
+},
+"s39": {
+"message": "Gumamit ng isang koneksyon para sa mga session ng browser"
+},
+"s40": {
+"message": "I-customize ang panel ng video"
+},
+"s41": {
+"message": "Mga format na ipapakita"
+},
+"s42": {
+"message": "Ipinapakita ang lahat kapag blangko"
+},
+"s43": {
+"message": "Paghiwalayin ng espasyo, hal. mp4 webm hls dash. Puwede rin ang m3u8 at mpd para sa mga stream."
+},
+"s44": {
+"message": "Itago ang mga karaniwang video na mas maliit sa"
+},
+"s45": {
+"message": "KB"
+},
+"s46": {
+"message": "Ipinapakita pa rin ang mga file na hindi alam ang laki."
+},
+"s47": {
+"message": "Posisyon"
+},
+"s48": {
+"message": "Kanang itaas"
+},
+"s49": {
+"message": "Kaliwang itaas"
+},
+"s50": {
+"message": "I-save at ilapat"
+},
+"s51": {
+"message": "Kumokonekta…"
+},
+"s52": {
+"message": "Mga video sa page na ito"
+},
+"s53": {
+"message": "Suriin ang mga pangalan ng format"
+},
+"s54": {
+"message": "Na-save"
+},
+"s55": {
+"message": "Nakakonekta sa Download Manager · Mag-Option-click sa link para i-download gamit ang Chrome"
+},
+"s56": {
+"message": "Ipakita ulit ang panel ng video sa site na ito"
+},
+"s57": {
+"message": "Naibalik na. I-reload ang page para makita ito."
+},
+"s58": {
+"message": "Iniaalok ng page"
+},
+"s59": {
+"message": "Naipadala sa Download Manager"
+},
+"s60": {
+"message": "Nagbago ang link o hindi naipadala. Buksan ulit ang panel na ito."
+},
+"s61": {
+"message": "Protektado ang media na ito at hindi mada-download."
+},
+"s62": {
+"message": "Hiwalay na download"
+},
+"s63": {
+"message": "Hindi kailangang i-play. Puwede mong isara ang page kapag natanggap na ng Download Manager ang download."
+},
+"s64": {
+"message": "I-reload ang page ng video at subukan ulit."
+},
+"s65": {
+"message": "Maghanap ng mga available na kalidad"
+},
+"s66": {
+"message": "Sinusuri…"
+},
+"s67": {
+"message": "{} I-click para subukan ulit."
+},
+"s68": {
+"message": "Pinakamagandang kalidad"
+},
+"s69": {
+"message": "Ipadala sa Download Manager"
+},
+"s70": {
+"message": "Naipadala"
+},
+"s71": {
+"message": "Hindi naipadala. Subukan ulit."
+},
+"s72": {
+"message": "I-reload ang page, i-play ang video, pagkatapos ay buksan ulit ang panel na ito."
+},
+"s73": {
+"message": "Itanong sa site ang mga kalidad"
+},
+"s74": {
+"message": "pinagsama sa MP4"
+},
+"s75": {
+"message": "Nakopya"
+},
+"s76": {
+"message": "Kalidad ng video"
+},
+"s77": {
+"message": "Hindi naipadala. Subukan ulit."
+},
+"s78": {
+"message": "Browser"
+},
+"s79": {
+"message": "I-download sa Chrome gamit ang kasalukuyang sign-in mo"
+},
+"s80": {
+"message": "Hindi na-save"
+},
+"s81": {
+"message": "Mag-sign in ulit sa {}, pagkatapos ay magpatuloy. Pinananatili ang progreso."
+},
+"s82": {
+"message": "Naka-sign in na ako, magpatuloy"
+},
+"s83": {
+"message": "Sinusuri ang bersyon ng file…"
+},
+"s84": {
+"message": "Buksan ulit ang panel na ito at subukan muli"
+},
+"s85": {
+"message": "Hindi alam ang kalidad"
+},
+"s86": {
+"message": "Humihingi ang site ng sign-in o beripikasyon. Walang nakitang kalidad na mada-download."
+},
+"s87": {
+"message": "Na-redirect ang page ng video. Maaaring nag-expire ang link o kailangang mag-sign in."
+},
+"s88": {
+"message": "Tinanggihan ng site ang access sa video."
+},
+"s89": {
+"message": "Masyadong maraming kahilingan. Subukan ulit mamaya."
+},
+"s90": {
+"message": "Hindi suportado ang page na ito."
+},
+"s91": {
+"message": "Protektado laban sa pagkopya ang video na ito. Hindi ito dina-download ng Download Manager."
+},
+"s92": {
+"message": "Masyadong tumagal ang pagsuri ng mga kalidad. Subukan ulit mamaya."
+},
+"s93": {
+"message": "Walang nakitang mga format ng audio at video na mapagsasama."
+},
+"s94": {
+"message": "Hindi makuha ang mga kalidad ng video. Suriin ang link at ang access mo sa site."
+},
+"s95": {
+"message": "Video stream ng player"
+},
+"s96": {
+"message": "{} stream"
+},
+"s97": {
+"message": "Larawan lang. I-reload ang page para sa buong video."
+},
+"s98": {
+"message": "Haba {}"
+},
+"s99": {
+"message": "Download Manager: I-download ang video na ito"
+},
+"s100": {
+"message": "I-download ang video na ito"
+},
+"s101": {
+"message": "Itago ang panel"
+},
+"s102": {
+"message": "Naipadala sa Download Manager"
+},
+"s103": {
+"message": "Hindi naipadala. Tingnan ang Download Manager."
+},
+"s104": {
+"message": "Hindi masimulan. Subukan ulit."
+},
+"s105": {
+"message": "I-save habang nagpe-play"
+},
+"s106": {
+"message": "Mabilis na nagpe-play nang walang tunog, humihinto kapag na-save na"
+},
+"s107": {
+"message": "Pine-play ngayon {}"
+},
+"s108": {
+"message": "Sinusuri ang player…"
+},
+"s109": {
+"message": "hindi kailangang patuloy na mag-play"
+},
+"s110": {
+"message": "Sinusuri ang mga kalidad…"
+},
+"s111": {
+"message": "Nagbago ang video. Pumili ulit."
+},
+"s112": {
+"message": "Buong video"
+},
+"s113": {
+"message": "Maaaring larawan o tunog lang"
+},
+"s114": {
+"message": "Itinatanong sa site ang mga kalidad…"
+},
+"s115": {
+"message": "Hindi pangunahing video ng page na ito ang pine-play. Maaaring may ad na nagpe-play."
+},
+"s116": {
+"message": "Walang nakitang buong file o listahan ng kalidad ang Download Manager."
+},
+"s117": {
+"message": "Suriin ulit ang mga kalidad"
+},
+"s118": {
+"message": "Itinatago ng mga setting mo sa format o laki ang lahat ng pinagmulan."
+},
+"s119": {
+"message": "Walang nakitang video na mada-download. I-play muna ang video, o i-reload ang page at subukan ulit."
+},
+"s120": {
+"message": "Maghanap ng iba pang kalidad"
+},
+"s121": {
+"message": "Tanungin ang site"
+},
+"s122": {
+"message": "Walang cookies o link"
+},
+"s123": {
+"message": "Hindi nakopya"
+},
+"s124": {
+"message": "Na-save {}"
+},
+"s125": {
+"message": "Kulang ang {} hanggang {}. Awtomatikong babalik ang Download Manager sa bahaging ito."
+},
+"s126": {
+"message": "Kinukuha ang video. Huwag isara o i-reload ang page."
+},
+"s127": {
+"message": "Ihinto ang pag-save"
+},
+"s128": {
+"message": "Itatapon ang mga na-save na"
+},
+"s129": {
+"message": "Sine-save {}"
+},
+"s130": {
+"message": "Lumabas sa full screen"
+},
+"s131": {
+"message": "Full screen"
+},
+"s132": {
+"message": "Pinupuno ang page kung hindi available"
+},
+"s133": {
+"message": "Gamitin ang buong panel"
+},
+"s134": {
+"message": "Gamitin ang maliit na panel"
+},
+"s135": {
+"message": "Lahat ng site"
+},
+"s136": {
+"message": "Itago ang panel na ito"
+},
+"s137": {
+"message": "Sa page na ito lang"
+},
+"s138": {
+"message": "Huwag kailanman ipakita sa site na ito"
+},
+"s139": {
+"message": "I-download ang mga piniling link gamit ang Download Manager ({})"
+},
+"s140": {
+"message": "Protektado laban sa pagkopya ang video. Inihinto, walang na-save."
+},
+"s141": {
+"message": "Lampas 2 GB ang video. Inihinto."
+},
+"s142": {
+"message": "Lumipat ang page sa ibang video. Inihinto."
+},
+"s143": {
+"message": "Inihinto"
+},
+"s144": {
+"message": "Hindi na-save. Subukan ulit."
+},
+"s145": {
+"message": "Ipinapadala sa Download Manager"
+},
+"s146": {
+"message": "Naipadala. Kumpirmahin ang download sa Download Manager."
+},
+"s147": {
+"message": "Hindi nakuha nang bahagi-bahagi. Sinusubukan ulit nang isang buo."
+},
+"s148": {
+"message": "Hindi nakita ang Download Manager app. I-install itong muli."
+},
+"s149": {
+"message": "Hindi nakakonekta sa Download Manager. Buksan nang isang beses ang Download Manager app."
+},
+"s150": {
+"message": "Hindi nakakonekta sa Download Manager. Buksan nang isang beses ang Download Manager app."
+},
+"s151": {
+"message": "Mabilis, bahagi-bahagi"
+},
+"s152": {
+"message": "Maliliit na player: {}"
+},
+"s153": {
+"message": "I-click para baguhin"
+},
+"s154": {
+"message": "Kinukuha sa maliliit na player sa kaliwang ibaba. Kumpirmahin sa Download Manager kapag tapos na."
+},
+"s155": {
+"message": "Humihingi ng sign-in ang YouTube, kaya hindi available ang hiwalay na download. Gamitin ang “I-save habang nagpe-play” sa itaas."
+},
+"s156": {
+"message": "{}"
+},
+"s157": {
+"message": "✓ {}"
+},
+"s158": {
+"message": "Default"
+},
+"s159": {
+"message": "Sa mabilis na koneksyon, karaniwang mas mabilis ang mas maraming player pero mas malaki ang gamit na memory at bandwidth. Bawasan kung bumababa ang kalidad o inuulit ang mga bahagi. Awtomatikong mas kaunti ang ginagamit ng maiikling video."
+},
+"s160": {
+"message": "hinihintay matapos ang ad"
+},
+"s161": {
+"message": "Naputol ang koneksyon sa Download Manager. Tingnan ang listahan ng download at subukan ulit."
+},
+"s162": {
+"message": "Tapos na ang paglilipat. Tingnan ang resulta sa Download Manager."
+},
+"s163": {
+"message": "Kopyahin"
+},
+"s164": {
+"message": "Pinakamataas"
+},
+"s165": {
+"message": "Kalidad"
+},
+"s166": {
+"message": "Kapag na-click ang panel ng video"
+},
+"s167": {
+"message": "Piliin ang kalidad sa bawat pagkakataon"
+},
+"s168": {
+"message": "I-download agad sa pinakamataas na kalidad"
+},
+"s169": {
+"message": "Custom"
+},
+"s170": {
+"message": "Malaki"
+},
+"s171": {
+"message": "Listahan ng mga download"
+},
 "s172": {
-"message": "Tanggapin"
+"message": "I-collapse"
 },
 "s173": {
-"message": "Tanggihan"
+"message": "OK"
 },
 "s174": {
-"message": "Ipadala"
+"message": "Tanggapin"
 },
 "s175": {
-"message": "Awtomatiko"
+"message": "Tanggihan"
 },
 "s176": {
-"message": "Mga update"
+"message": "Ipadala"
 },
 "s177": {
-"message": "Cover"
+"message": "Awtomatiko"
 },
 "s178": {
-"message": "I-save"
+"message": "Mga update"
 },
 "s179": {
-"message": "Ibalik"
+"message": "Cover"
 },
 "s180": {
-"message": "Mga tag"
+"message": "I-save"
 },
 "s181": {
-"message": "Format"
+"message": "Ibalik"
 },
 "s182": {
-"message": "Simulan"
+"message": "Mga tag"
 },
 "s183": {
+"message": "Format"
+},
+"s184": {
+"message": "Simulan"
+},
+"s185": {
 "message": "Lahat"
+},
+"s186": {
+"message": "Hindi pinapayagan ng naglathala na i-save ang video na ito, kaya hindi ito ida-download ng Download Manager."
+},
+"s187": {
+"message": "Panatilihing bukas ang page na ito at huwag i-reload hanggang matapos ang download."
 }
 }

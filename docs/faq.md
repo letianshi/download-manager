@@ -110,6 +110,12 @@ For DMG, PKG and app files, **Check developer signature** shows who signed the f
 
 ## Video
 
+### Telegram videos
+
+Open [web.telegram.org](https://web.telegram.org), play the video, and click the button on the player. The video goes through that page, so keep it open until the download finishes. If you close it, the download has to start again.
+
+If a channel, group or person has turned off saving, Download Manager doesn't download the video. Download Manager can't see videos in the Telegram app; open the same chat in your browser instead.
+
 ### Live streams
 
 Recording starts from the moment you add it. Choose Stop recording and save when you have enough. HLS and DASH live streams work. For DASH, some sites offer only the last few seconds, so recording may start a little later than what you see.

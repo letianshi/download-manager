@@ -952,3 +952,6 @@ HDR 视频不能这样处理，颜色会变	אי אפשר לעבד כך סרטו
 超出的已下载内容会移到废纸篓。	הורדות ישנות שהושלמו עוברות לפח.
 支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV、SFTP、FTP 文件夹，网页形式的文件目录（Index of）和网上的 ZIP 文件。	פועל עם קישורים ציבוריים של GitHub,‏ Hugging Face,‏ Internet Archive,‏ Dropbox,‏ Google Drive ו‑pixeldrain, עם תיקיות WebDAV,‏ SFTP ו‑FTP, עם רשימות תיקיות ברשת („Index of”) ועם קובצי ZIP ברשת.
 定于 {}	מתוזמן ל‑{}
+发布者不允许保存这个视频，Download Manager 不会下载。	המפרסם אינו מאפשר לשמור את הסרטון הזה, ולכן Download Manager לא יוריד אותו.
+下载完成前，请不要关闭或刷新这个网页。	השאירו את הדף הזה פתוח ואל תטענו אותו מחדש עד שההורדה תסתיים.
+网页已关闭或刷新，请回到网页重新下载	הדף נסגר או נטען מחדש. חזרו אליו והורידו שוב.

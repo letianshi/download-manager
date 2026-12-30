@@ -23,7 +23,10 @@ chrome.contextMenus.onClicked.addListener((info,tab)=>{
   if(tab.incognito)return
   return chrome.tabs.sendMessage(tab.id,{collectLinks:info.menuItemId},{frameId:0}).then(list=>sendBatch(tab.id,list,info.menuItemId==='media'?originOf(tab.url):'')).catch(()=>{})
  }
- if(info.menuItemId!=='single')return handoff(tab.id,info.linkUrl||info.srcUrl)
+ if(info.menuItemId!=='single'){
+  if(info.mediaType==='video'&&!info.linkUrl&&!tab.incognito)return chrome.tabs.sendMessage(tab.id,{pageMedia:info.srcUrl},{frameId:info.frameId||0}).catch(()=>false).then(ok=>ok||handoff(tab.id,info.srcUrl))
+  return handoff(tab.id,info.linkUrl||info.srcUrl)
+ }
  if(tab.incognito||!info.linkUrl)return
  const u=new URL(info.linkUrl)
  if(!/^https?:$/.test(u.protocol)||u.username||u.password)return
@@ -60,8 +63,8 @@ function base64(bytes){
  for(let i=0;i<bytes.length;i+=16384)s+=String.fromCharCode(...bytes.subarray(i,i+16384))
  return btoa(s)
 }
-// 防盗链：⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠部分视频服务器没有来源网站就返回 403。只在被拒后，为本扩展自己发往该主机的请求附上来源网站
-// （只有协议和域名，与浏览器播放时跨站发送的内容一致）。任务结束即撤销，不影响网页自己的请求
+// 防盗链：部分视频服务器没有来源网站就返回 403。只在被拒后，为本扩展自己发往该主机的请求附上来源网站
+// （只有协⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠议和域名，与浏览器播放时跨站发送的内容一致）。任务结束即撤销，不影响网页自己的请求
 const lent=new Map()
 let lending
 function originOf(raw){
@@ -87,7 +90,15 @@ async function* receiveFile(payload,signal,blob,resume){
  let pos=resume?.offset||0
  if(blob){
   while(pos<blob.size){
-   const part=await chrome.tabs.sendMessage(blob.tab,{fluxRead:blob.key,pos},{frameId:blob.frame||0})
+   // 网页取得慢时先报平安，免得桥接以为扩展已经断开
+   const asked=chrome.tabs.sendMessage(blob.tab,{fluxRead:blob.key,pos},{frameId:blob.frame||0});asked.catch(()=>{})
+   let part
+   for(;;){
+    let timer
+    part=await Promise.race([asked,new Promise(r=>{timer=setTimeout(()=>r(0),pulse.beat)})]).finally(()=>clearTimeout(timer))
+    if(part!==0)break
+    if(blob.close)yield {alive:true}
+   }
    if(!part?.data||part.n!==Math.min(blockSize,blob.size-pos))throw Error('blob unavailable')
    yield {pos,data:part.data};pos+=part.n
   }
@@ -115,7 +126,7 @@ async function* receiveFile(payload,signal,blob,resume){
   }
   const validator=res=>{
    const etag=res.headers.get('etag')
-   // 有的服务⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠器返回不带引号的标识，不能用于 If-Range，但每段都返回同一标识时仍可判断版本
+   // 有的服务器返回不带引号的标识，不能用于 If-Range，但每段都返回同一标识时仍可判断版本
    if(etag&&/^[\w.:\/+=-]{8,200}$/.test(etag))return '"flux-raw:'+etag+'"'
    if(etag)return /^"[^"\r\n]*"$/.test(etag)?etag:null
    const lm=res.headers.get('last-modified'),dt=res.headers.get('date')
@@ -142,7 +153,7 @@ async function* receiveFile(payload,signal,blob,resume){
    if(payload.size>0&&payload.size!==size)throw Error('size changed')
    const limit=typeof chrome==='undefined'?4:((await chrome.storage.local.get('sessionSingle')).sessionSingle?1:4)
    const ceiling=size>=536870912?8388608:size>=134217728?4194304:1048576
-   // Scale the next range to the measured throughput. Keep the write order stable.
+   // Scal⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠e the next range to the measured throughput. Keep the write order stable.
    let span=Math.min(ceiling,2097152),parallel=limit,successes=0
    function throttle(){
     parallel=Math.max(1,Math.floor(parallel/2));successes=0
@@ -151,7 +162,7 @@ async function* receiveFile(payload,signal,blob,resume){
    const byDate=!tag.startsWith('"'),raw=tag.startsWith('"flux-raw:')
    async function piece(a,b=Math.min(size,a+span)-1){
     for(let attempt=0;attempt<5;attempt++){
-     // 每次请求⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠单独可中止：连续 pulse.idle 毫秒收不到字节就视为网络停滞，按可重试错误处理
+     // 每次请求单独可中止：连续 pulse.idle 毫秒收不到字节就视为网络停滞，按可重试错误处理
      const ctl=new AbortController(),stop=()=>ctl.abort()
      signal?.addEventListener('abort',stop)
      let stalled=false,timer
@@ -258,12 +269,12 @@ async function readProfile(){
  if(!/^[a-f0-9-]{36}$/.test(profile||'')){profile=crypto.randomUUID();await chrome.storage.local.set({profile})}
  return profile
 }
-// 会话下载⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠带上资料标识，桥接程序据此在 Download Manager 任务目录里保存可续传的断点
+// 会话下载带上资料标识，桥接程序据此在 Download Manager 任务目录里保存可续传的断点
 async function bridge(payload,blob){
  if(!blob&&!payload.single&&!payload.profile)payload={...payload,profile:await profileId()}
  return connect(payload,blob)
 }
-// 浏览器或 Download Manager 重启后，把本资料保存过断点的会话任务重新接上
+// 浏览器或⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ Download Manager 重启后，把本资料保存过断点的会话任务重新接上
 chrome.runtime.onMessage.addListener((m,sender,reply)=>{
  if(!m.authTasks||sender.url!==chrome.runtime.getURL('popup.html'))return
  ;(async()=>{
@@ -277,7 +288,7 @@ chrome.runtime.onMessage.addListener((m,sender,reply)=>{
  return true
 })
 let links=0
-// 应用更新⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠后，扩展文件夹会换成新版本；没有传输时重新载入自己，每个版本只试一次
+// 应用更新后，扩展文件夹会换成新版本；没有传输时重新载入自己，每个版本只试一次
 async function refreshSelf(latest){
  const manifest=chrome.runtime.getManifest?.(),mine=manifest?.version
  // Firefox 不从文件夹更新扩展，重新载入没有用
@@ -305,12 +316,20 @@ function connect(payload,blob){
   const port=chrome.runtime.connectNative(host),controller=new AbortController()
   let over=false;links++;const done=()=>{if(!over){over=true;links--}}
   let stream,endpoint
+  // 网页离开⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠后可能被浏览器冻结保留，读取请求既不返回也不报错，所以要自己看着
+  if(blob?.close){
+   const lost=()=>{controller.abort();stop();try{port.postMessage({error:true,auth:false,status:0})}catch{}}
+   const moved=d=>{if(d.tabId===blob.tab&&(d.frameId===0||d.frameId===blob.frame))lost()},shut=id=>{if(id===blob.tab)lost()}
+   const stop=()=>{chrome.webNavigation.onCommitted.removeListener(moved);chrome.tabs.onRemoved.removeListener(shut)}
+   chrome.webNavigation.onCommitted.addListener(moved);chrome.tabs.onRemoved.addListener(shut)
+   controller.signal.addEventListener('abort',stop,{once:true})
+  }
   port.onMessage.addListener(async m=>{
    if(m.status==='accepted'&&payload.video){resolve('accepted');return}
    if(['read','next','restart','reopen'].includes(m.status)){
     try{
      if(m.status==='restart'||m.status==='reopen'){
-      // reop⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠en：桥接程序从保存的断点重新打开；restart：Download Manager 暂停后继续
+      // reopen：桥接程序从保存的断点重新打开；restart：Download Manager 暂停后继续
       if(m.status==='reopen'){endpoint=m.url;payload={...payload,anon:m.anon!==false,page:originOf(m.page)}}
       await stream?.return()
       stream=receiveFile({...payload,url:endpoint},controller.signal,blob,m)
@@ -324,12 +343,12 @@ function connect(payload,blob){
     return
    }
    controller.abort()
-   if((payload.ump||payload.capture)&&blob)chrome.tabs.sendMessage(blob.tab,{fluxClose:blob.key},{frameId:blob.frame||0}).catch(()=>{})
+   if(blob&&(payload.ump||payload.capture||blob.close))chrome.tabs.sendMessage(blob.tab,{fluxClose:blob.key},{frameId:blob.frame||0}).catch(()=>{})
    done();resolve(m.status);port.disconnect()
   })
   port.onDisconnect.addListener(()=>{
    done();controller.abort()
-   if((payload.ump||payload.capture)&&blob)chrome.tabs.sendMessage(blob.tab,{fluxClose:blob.key},{frameId:blob.frame||0}).catch(()=>{})
+   if(blob&&(payload.ump||payload.capture||blob.close))chrome.tabs.sendMessage(blob.tab,{fluxClose:blob.key},{frameId:blob.frame||0}).catch(()=>{})
    reject(chrome.runtime.lastError)
   })
   port.postMessage(payload)
@@ -415,7 +434,7 @@ chrome.runtime.onMessage.addListener((msg,sender,reply)=>{
    const single=signedLink(u)
    const cross=u.origin!==new URL(sender.url).origin
    if(cross&&!force&&!single)throw Error('let browser navigate')
-   // 网页可以⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠在任意跨站链接上加 token 参数；只有用户强制接管时才带目标站点的登录状态
+   // 网页可以在任意跨站链接上加 token 参数；只有用户强制接管时才带目标站点的登录状态
    const anon=cross&&!force
    try{status=await bridge({url:u.href,name:msg.name,size:-1,direct:true,force,single,anon,session:force||cross||single,page:originOf(sender.url),hosts:[new URL(sender.url).hostname]})}catch{if(single)status='handled'}
   }
@@ -424,8 +443,8 @@ chrome.runtime.onMessage.addListener((msg,sender,reply)=>{
  })().catch(()=>reply(false))
  return true
 })
-// Chrome can announce filename and safety changes after a routing decision.
-// Neve⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠r consume a second shortcut, replay a POST or reopen a bypassed download.
+// Chro⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠me can announce filename and safety changes after a routing decision.
+// Never consume a second shortcut, replay a POST or reopen a bypassed download.
 const busy=new Set(),pending=new Set(),decided=new Set()
 async function take(id){
  if(decided.has(id))return
@@ -438,7 +457,8 @@ async function take(id){
   const url=d.finalUrl||d.url,name=(d.filename||'').split('/').pop()
   if(!/^https?:\/\//i.test(url)||!eligible(name))return
   const u=new URL(url)
-  if(u.username||u.password)return
+  // Telegram 网页版的下载由网页自己生成，只有浏览器能完成
+  if(u.username||u.password||u.hostname==='web.telegram.org')return
   if(decided.size>=1024)decided.delete(decided.values().next().value)
   decided.add(id)
   const route=pick(routes,url)||pick(routes,d.url)
@@ -469,12 +489,13 @@ function clearTab(id){enqueue(async()=>{await chrome.storage.session.remove('v'+
 chrome.tabs.onRemoved.addListener(id=>{clearTab(id);chrome.storage.session.remove('ump:'+id).catch(()=>{})})
 chrome.webNavigation.onBeforeNavigate.addListener(d=>{if(d.frameId===0)clearTab(d.tabId)})
 function recordVideo(d,kind,mime,size){
+ if(d.url.startsWith('https://web.telegram.org/'))return // 只在那个网页里有效
  const key='v'+d.tabId
  enqueue(async()=>{
   const list=(await chrome.storage.session.get(key))[key]||[]
   if(list.some(x=>x.url===d.url&&x.frameId===d.frameId))return
   list.unshift({frameId:d.frameId,url:d.url,kind,mime,size})
-  // Preserve recent playlists even when the player has requested many chunks.
+  // Pres⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠erve recent playlists even when the player has requested many chunks.
   if(list.length>40){
    const keep=new Set(list.filter(x=>x.kind==='HLS'||x.kind==='DASH').slice(0,12))
    let slots=40-keep.size
@@ -487,7 +508,7 @@ function recordVideo(d,kind,mime,size){
 }
 const disguisedList=path=>/\/hls\/(?:[^/]+\/)*(?:index|master|playlist)\.(?:png|jpe?g|gif|webp)$/i.test(path)
 const disguisedHops=new Set()
-// 固定地址⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ /hls/<编号> 跳转到图片形式的清单：登记跳转前的地址，跳转后的地址带时效令牌
+// 固定地址 /hls/<编号> 跳转到图片形式的清单：登记跳转前的地址，跳转后的地址带时效令牌
 function trackDisguised(d){
  if(d.type!=='xmlhttprequest'||d.url.length>16000)return
  const from=new URL(d.url)
@@ -554,7 +575,7 @@ function videoPayload(v,origin,height,title){
  return {url:u.href,name,quality,video:true,stream,force:true,direct:true,session:!stream,anon:origin!==u.origin&&!samePlayer(u,origin),size:-1}
 }
 // 视频页交给引擎：每次下载或续传都重新解析页面，带上站点要求的请求头和新的时效令牌
-// 其他网站⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠的视频页：只接受与当前页面同一主机的 https 地址，不含账号信息和一次性签名
+// 其他网站的视频页：只接受与当前页面同一主机的 https 地址，不含账号信息和一次性签名
 function enginePage(raw,base){
  try{
   const u=new URL(raw)
@@ -569,8 +590,8 @@ function pagePayload(url,height,title){
  payload.name=name?name+(payload.quality?'-'+payload.quality+'p':'')+'.mp4':'video-'+url.split('=').pop()+(payload.quality?'-'+payload.quality+'p':'')+'.mp4'
  return payload
 }
-// phncdn 的视频流有防盗链，没有 Referer 会被拒绝。使用浏览器播放时已取得的地址并附上来源，
-// 不改交视⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠频页：部分视频对不带浏览器状态的请求只返回跳转
+// phnc⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠dn 的视频流有防盗链，没有 Referer 会被拒绝。使用浏览器播放时已取得的地址并附上来源，
+// 不改交视频页：部分视频对不带浏览器状态的请求只返回跳转
 function pageStream(payload,pageURL){
  const page=mediaPage(pageURL),u=new URL(payload.url)
  if(!payload.stream||!page?.startsWith('https://www.pornhub.com/')||u.protocol!=='https:'||!/\.phncdn\.com$/.test(u.hostname))return payload
@@ -625,6 +646,31 @@ chrome.runtime.onMessage.addListener((m,sender,reply)=>{
   try{const u=new URL(m.page);if(u.origin===origin)page=u}catch{}
   page.hash='flux-capture-'+m.key.slice(0,8)
   return await bridge({url:page.href,name:title+'.mp4',video:true,session:true,direct:true,force:true,size:-1,capture:info},{tab:sender.tab.id,frame:sender.frameId,key:m.key,size:m.size})==='accepted'
+ })().then(reply,()=>reply(false))
+ return true
+})
+// 内容只在网页里存在：网页分段读出，经这里交给 Download Manager
+const pageKinds={'video/mp4':'mp4','video/webm':'webm','video/quicktime':'mov','video/x-matroska':'mkv','video/x-m4v':'m4v'}
+function pageFileName(m,now=new Date()){
+ const clean=s=>String(s||'').replace(/[\\/:*?"<>|\x00-\x1f]/g,'_').replace(/^[.\s]+/,'').trim()
+ const own=clean(m.name).slice(0,120)
+ if(eligible(own)&&/\.(mp4|webm|mov|mkv|m4v|avi|ogv)$/i.test(own))return own
+ const two=n=>String(n).padStart(2,'0')
+ return ([...clean(m.title)].slice(0,50).join('').trim()||'Telegram '+now.getFullYear()+'-'+two(now.getMonth()+1)+'-'+two(now.getDate())+' '+two(now.getHours())+'.'+two(now.getMinutes())+'.'+two(now.getSeconds()))+'.'+(pageKinds[m.type]||'mp4')
+}
+chrome.runtime.onMessage.addListener((m,sender,reply)=>{
+ if(!m.pageFile&&typeof m.reachable!=='string'||!sender.tab||sender.tab.incognito)return
+ ;(async()=>{
+  const origin=new URL(sender.url).origin
+  if(m.reachable){
+   const u=new URL(m.reachable)
+   if(u.origin!==origin)return true
+   const r=await fetch(u.href,{credentials:'include',cache:'no-store',referrerPolicy:'no-referrer',headers:{Range:'bytes=0-0'},signal:AbortSignal.timeout(7000)})
+   r.body?.cancel().catch(()=>{})
+   return r.ok&&/^(?:video|audio)\/|octet-stream/i.test(r.headers.get('content-type')||'')
+  }
+  if(!/^[a-f0-9-]{36}$/.test(m.key)||!Number.isSafeInteger(m.size)||m.size<=0)return false
+  return await bridge({url:origin+'/#flux-file-'+m.key,name:pageFileName(m),video:true,session:true,direct:true,force:true,size:m.size},{tab:sender.tab.id,frame:sender.frameId,key:m.key,size:m.size,close:true})==='accepted'
  })().then(reply,()=>reply(false))
  return true
 })

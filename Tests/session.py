@@ -8,13 +8,15 @@ ns={}
 exec(source[source.index('def relay('):source.index('def main(')],ns)
 import os
 ns['os']=os
+import re
+ns['re']=re
 def part(pos,b):return {'pos':pos,'data':base64.b64encode(b).decode()}
-def run(messages,size,expected):
+def run(messages,size,expected,url='https://example.test/sample'):
  with TemporaryDirectory() as d:
   p=Path(d)/'fixture.json'
   events=[]
   ns.update(send=events.append,read_frame=iter(messages).__next__)
-  ns['relay'](p,{'size':size})
+  ns['relay'](p,{'size':size,'url':url})
   assert events[0]=='read' and not p.with_suffix('.partial').exists()
   assert p.with_suffix('.error').exists()==(expected is None)
   if expected is not None:assert p.with_suffix('.ready').read_bytes()==expected
@@ -54,4 +56,8 @@ with TemporaryDirectory() as d:
  ns['relay'](p,dict(profile='test',url='https://example.test/sample',size=4))
  assert p.with_suffix('.ready').read_bytes()==b'abcd' and sent.count('next')==6,sent
 run([{'alive':True},part(0,b'a'),dict(end=True,size=1)],1,None)
+own='https://example.test/#flux-file-01234567-89ab-cdef-0123-456789abcdef'
+run([{'alive':True},part(0,b'a'),{'alive':True},part(1,b'b'),dict(end=True,size=2)],2,b'ab',own)
+run([{'alive':True},part(0,b'a'),dict(end=True,size=1)],2,None,own)
+run([{'alive':True},part(0,b'a'),dict(end=True,size=1)],1,None,own+'/x')
 print('PASS keepalive frames between ordered pieces')

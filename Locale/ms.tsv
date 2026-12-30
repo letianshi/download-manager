@@ -952,3 +952,6 @@ HDR 视频不能这样处理，颜色会变	Video HDR tidak boleh diproses begin
 超出的已下载内容会移到废纸篓。	Muat turun lama yang selesai dipindahkan ke Sampah.
 支持 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive 和 pixeldrain 的公开链接，以及 WebDAV、SFTP、FTP 文件夹，网页形式的文件目录（Index of）和网上的 ZIP 文件。	Berfungsi dengan pautan awam GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive dan pixeldrain, dengan folder WebDAV, SFTP dan FTP, dengan senarai folder web (“Index of”) dan dengan fail ZIP di web.
 定于 {}	Dijadualkan pada {}
+发布者不允许保存这个视频，Download Manager 不会下载。	Penerbit tidak membenarkan video ini disimpan, jadi Download Manager tidak akan memuat turunnya.
+下载完成前，请不要关闭或刷新这个网页。	Biarkan halaman ini terbuka dan jangan muat semula sehingga muat turun selesai.
+网页已关闭或刷新，请回到网页重新下载	Halaman telah ditutup atau dimuat semula. Kembali ke halaman itu dan muat turun semula.

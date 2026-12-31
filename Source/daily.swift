@@ -54,22 +54,6 @@ enum LoginItem{
   return e.paramDescriptor(forKeyword:AEKeyword(keyAEPropData))?.enumCodeValue==OSType(keyAELaunchedAsLogInItem)
  }
 }
-struct DailyOptions:View{
- @ObservedObject var m:Model
- var body:some View{
-  Toggle("网络中断或睡眠后自动继续下载",isOn:Binding(get:{m.prefs.autoResume != false},set:{m.prefs.autoResume=$0}))
-  Toggle("下载时不让 Mac 自动睡眠",isOn:Binding(get:{m.prefs.keepAwake != false},set:{m.prefs.keepAwake=$0}))
-  Toggle("下载完成或失败时发系统通知",isOn:Binding(get:{m.prefs.notify != false},set:{m.prefs.notify=$0}))
-  Toggle("全屏时先不提示，退出全屏后再说",isOn:Binding(get:{m.prefs.quiet != false},set:{m.prefs.quiet=$0}))
-  Toggle("下载完成后检查压缩包有没有损坏",isOn:Binding(get:{m.prefs.testZip != false},set:{m.prefs.testZip=$0}))
-  Toggle("登录 Mac 时自动打开 Download Manager",isOn:Binding(get:{LoginItem.on},set:{LoginItem.set($0);m.objectWillChange.send()}))
-  TextSizePicker(m:m)
-  Toggle("在菜单栏显示下载进度",isOn:Binding(get:{m.prefs.menuProgress != false},set:{m.prefs.menuProgress=$0}))
-  Toggle("只留在菜单栏，不在程序坞显示",isOn:Binding(get:{m.prefs.menuOnly==true},set:{m.prefs.menuOnly=$0 ? true:nil;dockShown()}))
-  if m.prefs.menuOnly==true{Text("点菜单栏的图标，或再打开一次 Download Manager，就能回到主窗口。").font(.caption).foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)}
-  FinishOptions(m:m)
- }
-}
 // 按网站设⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠置：连接数、限速和保存目录，包含子域名，更具体的域名优先
 struct SiteRule:Codable,Hashable{
  var host:String,count:Int?,rate:Int?,folder:String?,proxy:String?,files:Int?
@@ -110,6 +94,8 @@ extension Model{
   if now != planned{planned=now;applyLimiter()}
  }
  func announce(_ x:Item,_ ok:Bool){
+  // 不留记录⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠的下载也不发通知
+  if x.hush==true{return}
   if !ok,Quiet.shared.on,!(x.inQueue && (x.queueRetries ?? 0)<queueRetryLimit && busyQueues.contains(x.queue)){_=Quiet.shared.keep(x,false);Hook.report(x,false,trBrowser(x.state));return}
   if ok,Quiet.shared.on{return}
   // 队列会自⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠动重试的失败先不打扰

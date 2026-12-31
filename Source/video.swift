@@ -13,12 +13,7 @@ extension Model{
   guard let r=VideoOptions.range(from.stringValue,to.stringValue) else{tell("无法截取，请检查时间");return nil}
   return r
  }
- @ViewBuilder func videoMenu(_ x:Item)->some View{
-  Button("截取片段…"){self.cut(x)}
-  convertMenu(x)
-  if let id=FileTools.youtube(x.url){Button(tr("去掉标记的广告片段")+" (SponsorBlock)"){self.process(x){[try FileTools.keep($0,FileTools.rest(try FileTools.sponsors(id)),ffmpegTool)]}}}
- }
- // 播放已下⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠载的部分：克隆一份再打开，不影响正在进行的下载
+ // 不能边下⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠边看的格式：把已下载的部分克隆一份再打开，不影响正在进行的下载
  func partial(_ x:Item)->URL?{
   let playable={(n:String) in ["视频","音乐"].contains(classify(n))}
   if x.torrent==true{
@@ -96,6 +91,8 @@ extension Worker{
   let roll=dash ? nil:plan?.last,slice=roll.map{max(2,min(60,$0/5))}
   var args=["-nostdin","-v","error","-y","-protocol_whitelist","http,https,tls,tcp,crypto","-rw_timeout","30000000"]
   if let r=item.referer{args+=["-referer",r]}
+  // 从头录：⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠从播放列表里最早的一段开始。接着录时不能再从头来
+  if plan?.start==true,!dash,old.isEmpty{args+=["-live_start_index","0"]}
   args+=["-i",url.absoluteString]
   if let left{args+=["-t",String(left)]}
   let p=Process();p.executableURL=ffmpegTool;p.arguments=args+["-c","copy"]+(slice.map{["-f","segment","-segment_time",String($0),"-segment_format","mpegts","-segment_start_number",String(next),d.appendingPathComponent("live-%04d.ts").path]} ?? ["-f","mpegts",out.path]);p.currentDirectoryURL=d
@@ -106,7 +103,7 @@ extension Worker{
   do{try p.run()}catch{lock.unlock();throw error}
   processes.append(p);lock.unlock()
   if dash{
-   var job:[String:Any]=["url":url.absoluteString,"dir":d.path,"ffmpeg":ffmpegTool.path];job["referer"]=item.referer;job["height"]=item.quality ?? item.options?.cap
+   var job:[String:Any]=["url":url.absoluteString,"dir":d.path,"ffmpeg":ffmpegTool.path];job["referer"]=item.referer;job["height"]=item.quality ?? item.options?.cap;if plan?.start==true,old.isEmpty{job["start"]=true}
    try? feed.fileHandleForWriting.write(contentsOf:JSONSerialization.data(withJSONObject:job)+Data("\n".utf8));try? feed.fileHandleForWriting.close()
   }
   // 断流：文⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠件几分钟都不再变大，就把已经录到的保存下来

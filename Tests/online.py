@@ -107,12 +107,13 @@ def mixed(t):
     subprocess.run([FF,'-v','error','-f','lavfi','-i','color=red:s=64x64','-frames:v','1',W/'p.jpg'],check=True)
     # 直播：一边录一边增加分段，最后停止
     d=W/'dash';d.mkdir();subprocess.run([FF,'-v','error','-f','lavfi','-i','testsrc=d=60:r=10:s=320x180','-f','lavfi','-i','sine=d=60','-c:v','libx264','-pix_fmt','yuv420p','-g','10','-sc_threshold','0','-c:a','aac','-f','dash','-seg_duration','1','-use_timeline','0','-use_template','1',d/'all.mpd'],check=True)
-    raw=(d/'all.mpd').read_text();t0=time.time();x=lambda live:re.sub(r'mediaPresentationDuration="[^"]*"','',raw.replace('type="static"','type="dynamic" availabilityStartTime="%s" minimumUpdatePeriod="PT1S"'%datetime.datetime.fromtimestamp(t0-6,datetime.timezone.utc).isoformat())) if live else raw.replace('PT1M','PT14S').replace('PT60.0S','PT14S')
-    EXTRA['/dash/live.mpd']=lambda:re.sub(r'(<Period[^>]*?) duration="[^"]*"',r'\1',x(time.time()<t0+8)).encode()
+    raw=(d/'all.mpd').read_text();t0=time.time();x=lambda live:re.sub(r'mediaPresentationDuration="[^"]*"','',raw.replace('type="static"','type="dynamic" availabilityStartTime="%s" minimumUpdatePeriod="PT1S"'%datetime.datetime.fromtimestamp(t0-6,datetime.timezone.utc).isoformat())) if live else raw.replace('PT1M0.0S','PT14S').replace('PT60.0S','PT14S')
+    seen=[]
+    EXTRA['/dash/live.mpd']=lambda:(seen.append(time.time()),re.sub(r'(<Period[^>]*?) duration="[^"]*"',r'\1',x(time.time()<t0+8)).encode())[1]
     a=App(t/'m',[dict(url=B+'pack.zip',name='a.txt',zip=z['zip']),dict(url=B+'p.jpg',name='图集',gallery=True),dict(url=B+'dash/live.mpd',name='live.mp4',stream=True)])
     try:
         until(lambda:any('直播' in s for _,s in a.state()) or a.file(2),a.state,20);until(lambda:all(a.file(i) for i in range(3)),a.state,60);assert a.file(0).read_text()=='想要的' and [p.name for p in a.file(1).iterdir()]!=[] and a.file(1).is_dir()
-        assert next(a.file(1).iterdir()).read_bytes()==(W/'p.jpg').read_bytes();e=subprocess.run([FF,'-hide_banner','-i',a.file(2)],capture_output=True,text=True).stderr;m=re.search(r'Duration: 00:00:([\d.]+)',e);assert 'Video: h264' in e and 'Audio: aac' in e and float(m[1])>8,e[-900:]
+        assert next(a.file(1).iterdir()).read_bytes()==(W/'p.jpg').read_bytes();e=subprocess.run([FF,'-hide_banner','-i',a.file(2)],capture_output=True,text=True).stderr;m=re.search(r'Duration: 00:00:([\d.]+)',e);assert 'Video: h264' in e and 'Audio: aac' in e and float(m[1])>=14-(int(seen[1]-t0+6)-3)-.1,(float(m[1]),[round(k-t0,1) for k in seen[:5]],e[-900:])
         q=subprocess.run(['xattr','-p','com.apple.quarantine',next(a.file(1).iterdir())],capture_output=True,text=True).stdout;assert q.startswith('0083;'),q
     finally:a.end()
 if not sys.argv[1:]:

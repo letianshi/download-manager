@@ -100,11 +100,13 @@ extension FileTools{
 }
 // 简单剪辑⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠：转向、裁成常用比例、去掉没人说话的地方、降噪。都另存为新文件
 struct Edit:Hashable{
- var turn=0,flip=false,shape="",quiet=false,clean=false
- var picture:Bool{turn != 0 || flip || !shape.isEmpty}
+ var turn=0,flip=false,shape="",quiet=false,clean=false,steady=false
+ var picture:Bool{turn != 0 || flip || steady || !shape.isEmpty}
  var empty:Bool{!picture && !quiet && !clean}
  var filters:[String]{
-  var l=[[90:"transpose=1",180:"hflip,vflip",270:"transpose=2"][turn],flip ? "hflip":nil].compactMap{$0};let p=shape.split(separator:":").compactMap{Double($0)}
+  // 防抖：对⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠齐前后画面，再裁掉四周露出来的一圈，放大回原来的大小
+  let calm=steady ? ["deshake=rx=32:ry=32:edge=mirror","crop='trunc(iw*0.92/2)*2':'trunc(ih*0.92/2)*2'","scale=WIDE:HIGH:flags=bicubic","setsar=1"]:[]
+  var l=calm+[[90:"transpose=1",180:"hflip,vflip",270:"transpose=2"][turn],flip ? "hflip":nil].compactMap{$0};let p=shape.split(separator:":").compactMap{Double($0)}
   if p.count==2{let r=p[0]/p[1];l.append("crop='trunc(min(iw,ih*\(r))/2)*2':'trunc(min(ih,iw/\(r))/2)*2'")};return l
  }
  static func silences(_ log:String,_ long:Double)->[(Double,Double)]{
@@ -129,7 +131,7 @@ extension FileTools{
   let kind=film ? "mp4":["mp3","flac"].contains(ext) ? ext:"m4a",to=f.deletingPathExtension().appendingPathExtension(kind),dir=to.deletingLastPathComponent().appendingPathComponent("."+UUID().uuidString)
   try fm.createDirectory(at:dir,withIntermediateDirectories:true);defer{try? fm.removeItem(at:dir)};let out=dir.appendingPathComponent("out."+kind)
   let calm=e.clean ? ["highpass=f=80","afftdn=nr=14:nf=-32:tn=1"]:[],voice=["mp3":["-c:a","libmp3lame","-q:a","0"],"flac":["-c:a","flac"]][kind] ?? ["-c:a","aac","-b:a","192k"],tail=(kind=="mp4" || kind=="m4a" ? ["-movflags","+faststart"]:[])+[out.path],head=["-nostdin","-v","error","-y"]
-  var shape=film ? e.filters:[]
+  var shape=film ? e.filters.map{$0.replacingOccurrences(of:"WIDE:HIGH",with:"\(i.wide/2*2):\(i.high/2*2)")}:[]
   // 画面不用⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠动时原样保留
   let redo=film && (e.picture || e.quiet);if redo{try flat(i)}
   if e.quiet{

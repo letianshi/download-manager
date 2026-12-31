@@ -61,7 +61,6 @@ extension Model{
    Button("压缩为 720p（HEVC）"){self.process(x){[try FileTools.shrink($0,720,ffmpegTool)]}}
    Menu("压到指定大小"){ForEach([8,10,25,50,100],id:\.self){n in Button{self.fit(x,Double(n))}label:{Text(verbatim:"\(n) MB")}};Button("其他…"){self.fitAsk(x)}}
    Button("做成 GIF…"){self.gif(x)}
-   Button("把字幕放进视频"){self.process(x){[try FileTools.embed($0,ffmpegTool)]}}
   }
  }
  func gif(_ x:Item){if let r=askRange("做成 GIF…","时间写成 1:30 这样。留空表示从头开始，长 10 秒。最长 30 秒，原视频会保留。"){process(x){[try FileTools.gif($0,r.0,r.1,ffmpegTool)]}}}
@@ -154,10 +153,8 @@ struct FinishOptions:View{
  @ObservedObject var m:Model
  @ObservedObject var s=Shortcuts.shared
  var body:some View{
-  Toggle("每天检查一次新版本",isOn:Binding(get:{m.prefs.updates==true},set:{m.prefs.updates=$0}))
   Picker("下载完成后运行快捷指令",selection:Binding(get:{m.prefs.shortcut ?? ""},set:{m.prefs.shortcut=$0.isEmpty ? nil:$0})){
    Text("无").tag("");ForEach(Array(Set(s.names+[m.prefs.shortcut ?? ""])).filter{!$0.isEmpty}.sorted(),id:\.self){Text(verbatim:$0).tag($0)}
   }.fixedSize().onAppear{s.load()}
-  Button("按分类处理…"){m.page="按分类处理"}
  }
 }

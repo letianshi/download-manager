@@ -75,582 +75,597 @@
 "message": "Fájl"
 },
 "s12": {
-"message": "Forrás"
+"message": "Szünet"
 },
 "s13": {
-"message": "Nézet"
+"message": "Forrás"
 },
 "s14": {
-"message": "Minden"
+"message": "Nézet"
 },
 "s15": {
-"message": "Állapot"
+"message": "Minden"
 },
 "s16": {
-"message": "Bejelentkezés"
+"message": "Állapot"
 },
 "s17": {
-"message": "OK"
+"message": "Bejelentkezés"
 },
 "s18": {
-"message": "Folytatás"
+"message": "OK"
 },
 "s19": {
-"message": "Letöltés folytatása"
+"message": "Folytatás"
 },
 "s20": {
-"message": "Befejezve"
+"message": "Letöltés folytatása"
 },
 "s21": {
-"message": "Megerősítés"
+"message": "Befejezve"
 },
 "s22": {
-"message": "Ellenőrzés"
+"message": "Megerősítés"
 },
 "s23": {
-"message": "Kapcsolatok: {}"
+"message": "Ellenőrzés"
 },
 "s24": {
-"message": "Körülbelül {}"
+"message": "Kapcsolatok: {}"
 },
 "s25": {
-"message": "Ismeretlen"
+"message": "Körülbelül {}"
 },
 "s26": {
-"message": "Videó"
+"message": "Ismeretlen"
 },
 "s27": {
-"message": "Kapcsolat"
+"message": "Videó"
 },
 "s28": {
-"message": "Megjelenítés"
+"message": "Kapcsolat"
 },
 "s29": {
-"message": "Ne jelenjen meg"
+"message": "Megjelenítés"
 },
 "s30": {
-"message": "Igen"
+"message": "Ne jelenjen meg"
 },
 "s31": {
-"message": "Nem"
+"message": "Igen"
 },
 "s32": {
-"message": "később"
+"message": "Nem"
 },
 "s33": {
-"message": "Ne tegyen semmit"
+"message": "később"
 },
 "s34": {
-"message": "Diagnosztika másolása"
+"message": "Ne tegyen semmit"
 },
 "s35": {
-"message": "Gyakori fájlok átvétele"
+"message": "Diagnosztika másolása"
 },
 "s36": {
-"message": "Letöltési panel megjelenítése a webes videókon"
+"message": "Gyakori fájlok átvétele"
 },
 "s37": {
-"message": "Letöltésgomb megjelenítése több kijelölt linknél"
+"message": "Letöltési panel megjelenítése a webes videókon"
 },
 "s38": {
-"message": "Kis videópanel"
+"message": "Letöltésgomb megjelenítése több kijelölt linknél"
 },
 "s39": {
-"message": "Pozíció visszaállítása"
+"message": "Kis videópanel"
 },
 "s40": {
-"message": "Egy kapcsolat használata böngésző-munkamenetekhez"
+"message": "Pozíció visszaállítása"
 },
 "s41": {
-"message": "Videópanel testreszabása"
+"message": "Egy kapcsolat használata böngésző-munkamenetekhez"
 },
 "s42": {
-"message": "Megjelenített formátumok"
+"message": "Videópanel testreszabása"
 },
 "s43": {
-"message": "Üresen mindent megjelenít"
+"message": "Megjelenített formátumok"
 },
 "s44": {
-"message": "Szóközzel válassza el, pl. mp4 webm hls dash. Adatfolyamhoz m3u8 és mpd is megadható."
+"message": "Üresen mindent megjelenít"
 },
 "s45": {
-"message": "Normál videók elrejtése ez alatt"
+"message": "Szóközzel válassza el, pl. mp4 webm hls dash. Adatfolyamhoz m3u8 és mpd is megadható."
 },
 "s46": {
-"message": "KB"
+"message": "Normál videók elrejtése ez alatt"
 },
 "s47": {
-"message": "Az ismeretlen méretű fájlok továbbra is megjelennek."
+"message": "KB"
 },
 "s48": {
-"message": "Pozíció"
+"message": "Az ismeretlen méretű fájlok továbbra is megjelennek."
 },
 "s49": {
-"message": "Jobbra fent"
+"message": "Pozíció"
 },
 "s50": {
-"message": "Balra fent"
+"message": "Jobbra fent"
 },
 "s51": {
-"message": "Mentés és alkalmazás"
+"message": "Balra fent"
 },
 "s52": {
-"message": "Csatlakozás…"
+"message": "Mentés és alkalmazás"
 },
 "s53": {
-"message": "Videók ezen az oldalon"
+"message": "Csatlakozás…"
 },
 "s54": {
-"message": "Ellenőrizze a formátumneveket"
+"message": "Videók ezen az oldalon"
 },
 "s55": {
-"message": "Mentve"
+"message": "Ellenőrizze a formátumneveket"
 },
 "s56": {
-"message": "Csatlakoztatva a Download Managerhez · Option-kattintás a linkre: letöltés Chrome-mal"
+"message": "Mentve"
 },
 "s57": {
-"message": "Videópanel ismételt megjelenítése ezen a webhelyen"
+"message": "Csatlakoztatva a Download Managerhez · Option-kattintás a linkre: letöltés Chrome-mal"
 },
 "s58": {
-"message": "Visszaállítva. Töltse újra az oldalt."
+"message": "Videópanel ismételt megjelenítése ezen a webhelyen"
 },
 "s59": {
-"message": "Az oldal által kínált"
+"message": "Visszaállítva. Töltse újra az oldalt."
 },
 "s60": {
-"message": "Elküldve a Download Managernek"
+"message": "Az oldal által kínált"
 },
 "s61": {
-"message": "A link megváltozott, vagy a küldés sikertelen. Nyissa meg újra a panelt."
-},
-"s62": {
-"message": "Ez a tartalom védett, nem tölthető le."
-},
-"s63": {
-"message": "Külön letöltés"
-},
-"s64": {
-"message": "Nem kell lejátszani. Miután a Download Manager megkapta a letöltést, bezárhatja az oldalt."
-},
-"s65": {
-"message": "Töltse újra a videó oldalát, és próbálja újra."
-},
-"s66": {
-"message": "Elérhető minőségek keresése"
-},
-"s67": {
-"message": "Ellenőrzés…"
-},
-"s68": {
-"message": "{} Kattintson az újrapróbáláshoz."
-},
-"s69": {
-"message": "Legjobb minőség"
-},
-"s70": {
-"message": "Küldés a Download Managernek"
-},
-"s71": {
-"message": "Elküldve"
-},
-"s72": {
-"message": "A küldés sikertelen. Próbálja újra."
-},
-"s73": {
-"message": "Töltse újra az oldalt, játssza le a videót, majd nyissa meg újra a panelt."
-},
-"s74": {
-"message": "Minőségek lekérdezése a webhelytől"
-},
-"s75": {
-"message": "MP4-be egyesítve"
-},
-"s76": {
-"message": "Másolva"
-},
-"s77": {
-"message": "Videóminőség"
-},
-"s78": {
-"message": "A küldés sikertelen. Próbálja újra."
-},
-"s79": {
-"message": "Böngésző"
-},
-"s80": {
-"message": "Letöltés Chrome-mal a jelenlegi bejelentkezéssel"
-},
-"s81": {
-"message": "Nincs mentve"
-},
-"s82": {
-"message": "Jelentkezzen be újra itt: {}, majd folytassa. A folyamat megmarad."
-},
-"s83": {
-"message": "Bejelentkeztem, folytatás"
-},
-"s84": {
-"message": "Fájlverzió ellenőrzése…"
-},
-"s85": {
-"message": "Nyissa meg újra a panelt, és próbálja újra"
-},
-"s86": {
-"message": "Ismeretlen minőség"
-},
-"s87": {
-"message": "A webhely bejelentkezést vagy ellenőrzést kér. Nem található letölthető minőség."
-},
-"s88": {
-"message": "A videóoldal átirányított. A link lejárhatott, vagy bejelentkezést igényel."
-},
-"s89": {
-"message": "A webhely megtagadta a hozzáférést a videóhoz."
-},
-"s90": {
-"message": "Túl sok kérés. Próbálja újra később."
-},
-"s91": {
-"message": "Ez az oldal nem támogatott."
-},
-"s92": {
-"message": "Ez a videó másolásvédett. A Download Manager nem tölti le."
-},
-"s93": {
-"message": "A minőségek ellenőrzése túllépte az időkorlátot. Próbálja újra később."
-},
-"s94": {
-"message": "Nem található egyesíthető hang- és videóformátum."
-},
-"s95": {
-"message": "A videóminőségek nem kérhetők le. Ellenőrizze a linket és a hozzáférését a webhelyhez."
-},
-"s96": {
-"message": "A lejátszó videofolyama"
-},
-"s97": {
-"message": "{}-adatfolyam"
-},
-"s98": {
-"message": "Csak kép. A teljes videóhoz töltse újra az oldalt."
-},
-"s99": {
-"message": "Hossz: {}"
-},
-"s100": {
-"message": "Download Manager: Videó letöltése"
-},
-"s101": {
-"message": "Videó letöltése"
-},
-"s102": {
-"message": "Panel elrejtése"
-},
-"s103": {
 "message": "Elküldve a Download Managernek"
 },
+"s62": {
+"message": "A link megváltozott, vagy a küldés sikertelen. Nyissa meg újra a panelt."
+},
+"s63": {
+"message": "Ez a tartalom védett, nem tölthető le."
+},
+"s64": {
+"message": "Külön letöltés"
+},
+"s65": {
+"message": "Nem kell lejátszani. Miután a Download Manager megkapta a letöltést, bezárhatja az oldalt."
+},
+"s66": {
+"message": "Töltse újra a videó oldalát, és próbálja újra."
+},
+"s67": {
+"message": "Elérhető minőségek keresése"
+},
+"s68": {
+"message": "Ellenőrzés…"
+},
+"s69": {
+"message": "{} Kattintson az újrapróbáláshoz."
+},
+"s70": {
+"message": "Legjobb minőség"
+},
+"s71": {
+"message": "Küldés a Download Managernek"
+},
+"s72": {
+"message": "Elküldve"
+},
+"s73": {
+"message": "A küldés sikertelen. Próbálja újra."
+},
+"s74": {
+"message": "Töltse újra az oldalt, játssza le a videót, majd nyissa meg újra a panelt."
+},
+"s75": {
+"message": "Minőségek lekérdezése a webhelytől"
+},
+"s76": {
+"message": "MP4-be egyesítve"
+},
+"s77": {
+"message": "Másolva"
+},
+"s78": {
+"message": "Videóminőség"
+},
+"s79": {
+"message": "A küldés sikertelen. Próbálja újra."
+},
+"s80": {
+"message": "Böngésző"
+},
+"s81": {
+"message": "Letöltés Chrome-mal a jelenlegi bejelentkezéssel"
+},
+"s82": {
+"message": "Nincs mentve"
+},
+"s83": {
+"message": "Jelentkezzen be újra itt: {}, majd folytassa. A folyamat megmarad."
+},
+"s84": {
+"message": "Bejelentkeztem, folytatás"
+},
+"s85": {
+"message": "Fájlverzió ellenőrzése…"
+},
+"s86": {
+"message": "Nyissa meg újra a panelt, és próbálja újra"
+},
+"s87": {
+"message": "Ismeretlen minőség"
+},
+"s88": {
+"message": "A webhely bejelentkezést vagy ellenőrzést kér. Nem található letölthető minőség."
+},
+"s89": {
+"message": "A videóoldal átirányított. A link lejárhatott, vagy bejelentkezést igényel."
+},
+"s90": {
+"message": "A webhely megtagadta a hozzáférést a videóhoz."
+},
+"s91": {
+"message": "Túl sok kérés. Próbálja újra később."
+},
+"s92": {
+"message": "Ez az oldal nem támogatott."
+},
+"s93": {
+"message": "Ez a videó másolásvédett. A Download Manager nem tölti le."
+},
+"s94": {
+"message": "A minőségek ellenőrzése túllépte az időkorlátot. Próbálja újra később."
+},
+"s95": {
+"message": "Nem található egyesíthető hang- és videóformátum."
+},
+"s96": {
+"message": "A videóminőségek nem kérhetők le. Ellenőrizze a linket és a hozzáférését a webhelyhez."
+},
+"s97": {
+"message": "A lejátszó videofolyama"
+},
+"s98": {
+"message": "{}-adatfolyam"
+},
+"s99": {
+"message": "Csak kép. A teljes videóhoz töltse újra az oldalt."
+},
+"s100": {
+"message": "Hossz: {}"
+},
+"s101": {
+"message": "Download Manager: Videó letöltése"
+},
+"s102": {
+"message": "Videó letöltése"
+},
+"s103": {
+"message": "Panel elrejtése"
+},
 "s104": {
-"message": "A küldés sikertelen. Ellenőrizze a Download Managert."
+"message": "Elküldve a Download Managernek"
 },
 "s105": {
-"message": "Nem indítható. Próbálja újra."
+"message": "A küldés sikertelen. Ellenőrizze a Download Managert."
 },
 "s106": {
-"message": "Mentés lejátszás közben"
+"message": "Nem indítható. Próbálja újra."
 },
 "s107": {
-"message": "Gyorsan, hang nélkül játszik le, mentés után leáll"
+"message": "Mentés lejátszás közben"
 },
 "s108": {
-"message": "Most játszott: {}"
+"message": "Gyorsan, hang nélkül játszik le, mentés után leáll"
 },
 "s109": {
-"message": "Lejátszó ellenőrzése…"
+"message": "Most játszott: {}"
 },
 "s110": {
-"message": "nem kell tovább lejátszani"
+"message": "Lejátszó ellenőrzése…"
 },
 "s111": {
-"message": "Minőségek ellenőrzése…"
+"message": "nem kell tovább lejátszani"
 },
 "s112": {
-"message": "A videó megváltozott. Válasszon újra."
+"message": "Minőségek ellenőrzése…"
 },
 "s113": {
-"message": "Teljes videó"
+"message": "A videó megváltozott. Válasszon újra."
 },
 "s114": {
-"message": "Lehet, hogy csak kép vagy hang"
+"message": "Teljes videó"
 },
 "s115": {
-"message": "Minőségek lekérdezése a webhelytől folyamatban…"
+"message": "Lehet, hogy csak kép vagy hang"
 },
 "s116": {
-"message": "Nem az oldal fő videója játszódik le. Lehet, hogy hirdetés megy."
+"message": "Minőségek lekérdezése a webhelytől folyamatban…"
 },
 "s117": {
-"message": "A Download Manager nem talált teljes fájlt vagy minőséglistát."
+"message": "Nem az oldal fő videója játszódik le. Lehet, hogy hirdetés megy."
 },
 "s118": {
-"message": "Minőségek újbóli ellenőrzése"
+"message": "A Download Manager nem talált teljes fájlt vagy minőséglistát."
 },
 "s119": {
-"message": "A formátum- vagy méretbeállítások minden forrást elrejtenek."
+"message": "Minőségek újbóli ellenőrzése"
 },
 "s120": {
-"message": "Nem található letölthető videó. Először játssza le a videót, vagy töltse újra az oldalt, és próbálja újra."
+"message": "A formátum- vagy méretbeállítások minden forrást elrejtenek."
 },
 "s121": {
-"message": "További minőségek keresése"
+"message": "Nem található letölthető videó. Először játssza le a videót, vagy töltse újra az oldalt, és próbálja újra."
 },
 "s122": {
-"message": "Webhely megkérdezése"
+"message": "További minőségek keresése"
 },
 "s123": {
-"message": "Cookie-k és linkek nélkül"
+"message": "Webhely megkérdezése"
 },
 "s124": {
-"message": "A másolás sikertelen"
+"message": "Cookie-k és linkek nélkül"
 },
 "s125": {
-"message": "Mentve: {}"
+"message": "A másolás sikertelen"
 },
 "s126": {
-"message": "Hiányzik: {} – {}. A Download Manager automatikusan visszatér ehhez a részhez."
+"message": "Mentve: {}"
 },
 "s127": {
-"message": "Videó lekérése. Ne zárja be és ne töltse újra az oldalt."
+"message": "Hiányzik: {} – {}. A Download Manager automatikusan visszatér ehhez a részhez."
 },
 "s128": {
-"message": "Mentés leállítása"
+"message": "Videó lekérése. Ne zárja be és ne töltse újra az oldalt."
 },
 "s129": {
-"message": "Az eddig mentett rész elvész"
+"message": "Mentés leállítása"
 },
 "s130": {
-"message": "Mentés: {}"
+"message": "Az eddig mentett rész elvész"
 },
 "s131": {
-"message": "Kilépés a teljes képernyőből"
+"message": "Mentés: {}"
 },
 "s132": {
-"message": "Teljes képernyő"
+"message": "Kilépés a teljes képernyőből"
 },
 "s133": {
-"message": "Ha nem érhető el, kitölti az oldalt"
+"message": "Teljes képernyő"
 },
 "s134": {
-"message": "Teljes panel használata"
+"message": "Ha nem érhető el, kitölti az oldalt"
 },
 "s135": {
-"message": "Kis panel használata"
+"message": "Teljes panel használata"
 },
 "s136": {
-"message": "Minden webhely"
+"message": "Kis panel használata"
 },
 "s137": {
-"message": "Panel elrejtése most"
+"message": "Minden webhely"
 },
 "s138": {
-"message": "Csak ezen az oldalon"
+"message": "Panel elrejtése most"
 },
 "s139": {
-"message": "Soha ne jelenjen meg ezen a webhelyen"
+"message": "Csak ezen az oldalon"
 },
 "s140": {
-"message": "Kijelölt linkek letöltése Download Managerrel ({})"
+"message": "Soha ne jelenjen meg ezen a webhelyen"
 },
 "s141": {
-"message": "A videó másolásvédett. Leállítva, semmi sem lett mentve."
+"message": "Kijelölt linkek letöltése Download Managerrel ({})"
 },
 "s142": {
-"message": "A videó nagyobb 2 GB-nál. Leállítva."
+"message": "A videó másolásvédett. Leállítva, semmi sem lett mentve."
 },
 "s143": {
-"message": "Az oldal másik videóra váltott. Leállítva."
+"message": "A videó nagyobb 2 GB-nál. Leállítva."
 },
 "s144": {
-"message": "Leállítva"
+"message": "Az oldal másik videóra váltott. Leállítva."
 },
 "s145": {
-"message": "A mentés sikertelen. Próbálja újra."
+"message": "Leállítva"
 },
 "s146": {
-"message": "Küldés a Download Managernek folyamatban"
+"message": "A mentés sikertelen. Próbálja újra."
 },
 "s147": {
-"message": "Elküldve. Erősítse meg a letöltést a Download Managerben."
+"message": "Küldés a Download Managernek folyamatban"
 },
 "s148": {
-"message": "A részenkénti lekérés sikertelen. Újrapróbálás egyben."
+"message": "Elküldve. Erősítse meg a letöltést a Download Managerben."
 },
 "s149": {
-"message": "A Download Manager alkalmazás nem található. Telepítse újra."
+"message": "A részenkénti lekérés sikertelen. Újrapróbálás egyben."
 },
 "s150": {
-"message": "Nincs kapcsolat a Download Managerrel. Nyissa meg egyszer a Download Manager alkalmazást."
+"message": "A Download Manager alkalmazás nem található. Telepítse újra."
 },
 "s151": {
 "message": "Nincs kapcsolat a Download Managerrel. Nyissa meg egyszer a Download Manager alkalmazást."
 },
 "s152": {
-"message": "Gyors, részenként"
+"message": "Nincs kapcsolat a Download Managerrel. Nyissa meg egyszer a Download Manager alkalmazást."
 },
 "s153": {
-"message": "Kis lejátszók: {}"
+"message": "Gyors, részenként"
 },
 "s154": {
-"message": "Kattintson a módosításhoz"
+"message": "Kis lejátszók: {}"
 },
 "s155": {
-"message": "Kis lejátszókban töltődik a bal alsó sarokban. A végén erősítse meg a Download Managerben."
+"message": "Kattintson a módosításhoz"
 },
 "s156": {
-"message": "A YouTube bejelentkezést kér, ezért a külön letöltés nem érhető el. Használja a fenti „Mentés lejátszás közben” lehetőséget."
+"message": "Kis lejátszókban töltődik a bal alsó sarokban. A végén erősítse meg a Download Managerben."
 },
 "s157": {
-"message": "{}"
+"message": "A YouTube bejelentkezést kér, ezért a külön letöltés nem érhető el. Használja a fenti „Mentés lejátszás közben” lehetőséget."
 },
 "s158": {
-"message": "✓ {}"
+"message": "{}"
 },
 "s159": {
-"message": "Alapértelmezett"
+"message": "✓ {}"
 },
 "s160": {
-"message": "Gyors kapcsolatnál több lejátszó általában gyorsabb, de több memóriát és sávszélességet használ. Csökkentse, ha romlik a minőség vagy ismétlődik a lekérés. A rövid videók automatikusan kevesebbet használnak."
+"message": "Alapértelmezett"
 },
 "s161": {
-"message": "várakozás a hirdetés végére"
+"message": "Gyors kapcsolatnál több lejátszó általában gyorsabb, de több memóriát és sávszélességet használ. Csökkentse, ha romlik a minőség vagy ismétlődik a lekérés. A rövid videók automatikusan kevesebbet használnak."
 },
 "s162": {
-"message": "Megszakadt a kapcsolat a Download Managerrel. Ellenőrizze a letöltési listát, és próbálja újra."
+"message": "várakozás a hirdetés végére"
 },
 "s163": {
-"message": "Az átvitel kész. Az eredmény a Download Managerben látható."
+"message": "Megszakadt a kapcsolat a Download Managerrel. Ellenőrizze a letöltési listát, és próbálja újra."
 },
 "s164": {
-"message": "Másolás"
+"message": "Az átvitel kész. Az eredmény a Download Managerben látható."
 },
 "s165": {
-"message": "Legjobb"
+"message": "Másolás"
 },
 "s166": {
-"message": "Minőség"
+"message": "Legjobb"
 },
 "s167": {
-"message": "A videópanelre kattintáskor"
+"message": "Minőség"
 },
 "s168": {
-"message": "Minőség választása minden alkalommal"
+"message": "A videópanelre kattintáskor"
 },
 "s169": {
-"message": "Azonnali letöltés a legjobb minőségben"
+"message": "Minőség választása minden alkalommal"
 },
 "s170": {
-"message": "Egyéni"
+"message": "Azonnali letöltés a legjobb minőségben"
 },
 "s171": {
-"message": "Nagy"
+"message": "Egyéni"
 },
 "s172": {
-"message": "Letöltési lista"
+"message": "Nagy"
 },
 "s173": {
-"message": "Összecsukás"
+"message": "Letöltési lista"
 },
 "s174": {
-"message": "OK"
+"message": "Összecsukás"
 },
 "s175": {
-"message": "Elfogadás"
+"message": "OK"
 },
 "s176": {
-"message": "Elutasítás"
+"message": "Elfogadás"
 },
 "s177": {
-"message": "Küldés"
+"message": "Elutasítás"
 },
 "s178": {
-"message": "Automatikus"
+"message": "Küldés"
 },
 "s179": {
-"message": "Frissítések"
+"message": "Automatikus"
 },
 "s180": {
-"message": "Borító"
+"message": "Frissítések"
 },
 "s181": {
-"message": "Mentés"
+"message": "Borító"
 },
 "s182": {
-"message": "Visszaállítás"
+"message": "Mentés"
 },
 "s183": {
-"message": "Címkék"
+"message": "Visszaállítás"
 },
 "s184": {
-"message": "Formátum"
+"message": "Címkék"
 },
 "s185": {
-"message": "Indítás"
+"message": "Formátum"
 },
 "s186": {
-"message": "Összes"
+"message": "Indítás"
 },
 "s187": {
-"message": "A közzétevő nem engedélyezi a videó mentését, ezért a Download Manager nem tölti le."
+"message": "Összes"
 },
 "s188": {
-"message": "Hagyja nyitva ezt az oldalt, és ne töltse be újra, amíg a letöltés be nem fejeződik."
+"message": "A közzétevő nem engedélyezi a videó mentését, ezért a Download Manager nem tölti le."
 },
 "s189": {
-"message": "Mentés PDF-ként"
+"message": "Hagyja nyitva ezt az oldalt, és ne töltse be újra, amíg a letöltés be nem fejeződik."
 },
 "s190": {
-"message": "Oldal mentése"
+"message": "Mentés PDF-ként"
 },
 "s191": {
-"message": "Az oldal mentése folyamatban…"
+"message": "Oldal mentése"
 },
 "s192": {
-"message": "Ez az oldal nem menthető. Töltse be újra, és próbálkozzon ismét."
+"message": "Az oldal mentése folyamatban…"
 },
 "s193": {
-"message": "Mentés szövegként"
+"message": "Ez az oldal nem menthető. Töltse be újra, és próbálkozzon ismét."
 },
 "s194": {
-"message": "Hossz"
+"message": "Mentés szövegként"
 },
 "s195": {
-"message": "Lapok"
+"message": "Hossz"
 },
 "s196": {
-"message": "Több lap mentése"
+"message": "Még {}"
 },
 "s197": {
-"message": "Kijelölt lapok mentése"
+"message": "Lapok"
 },
 "s198": {
-"message": "Az ablak összes lapjának mentése"
+"message": "Több lap mentése"
 },
 "s199": {
-"message": "Mentés. Kész: {}"
+"message": "Kijelölt lapok mentése"
 },
 "s200": {
-"message": "Mentett lapok: {}"
+"message": "Az ablak összes lapjának mentése"
 },
 "s201": {
-"message": "Mentve: {}. Nincs mentve: {}. Előbb nyissa meg vagy töltse újra ezeket a lapokat."
+"message": "Mentés. Kész: {}"
 },
 "s202": {
-"message": "Nincs menthető lap"
+"message": "Mentett lapok: {}"
 },
 "s203": {
-"message": "A mentés már folyik. Próbálja meg kicsit később."
+"message": "Mentve: {}. Nincs mentve: {}. Előbb nyissa meg vagy töltse újra ezeket a lapokat."
 },
 "s204": {
+"message": "Nincs menthető lap"
+},
+"s205": {
+"message": "A mentés már folyik. Próbálja meg kicsit később."
+},
+"s206": {
 "message": "Cím lekérése a videó oldaláról…"
+},
+"s207": {
+"message": "Küldés ide"
+},
+"s208": {
+"message": "Ellenőrzés"
+},
+"s209": {
+"message": "Újra"
 }
 }

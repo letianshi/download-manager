@@ -40,7 +40,7 @@ To keep it running after a restart, start it from your NAS's task scheduler or f
 
 The program prints an address like `http://NAS-ADDRESS:47822/#…`. Replace `NAS-ADDRESS` with the IP address of the NAS.
 
-- **Mac:** choose Downloads → Download on a NAS…, paste the address and click OK. To hand over a download you already have, right-click it and choose Send to NAS.
+- **Mac:** choose Downloads → Phone and other devices → Download on a NAS…, paste the address and click OK. To hand over a download you already have, right-click it and choose Send to NAS.
 - **Phone:** open the address in the browser. The page appears in the browser's language.
 
 The part after `#` is the key. Whoever has it can see, add and remove downloads. Removing one deletes its unfinished parts, never a finished file. To change the key, stop the program, delete `key` in the data folder and start it again.

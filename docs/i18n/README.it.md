@@ -6,40 +6,9 @@
 
 Salva i video del web nella qualità che preferisci e riprendi i download grandi da dove si erano fermati.
 
-<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-it.webp" height="54" alt="Scarica per Mac"></a>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-it.webp" height="54" alt="Scarica per Mac"></a>&nbsp;&nbsp;<a href="../languages.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/langs/it-dark.webp"><img src="../images/langs/it-light.webp" height="54" alt="Italiano · 32 lingue"></picture></a>
 
 <sub>macOS 14+ · Apple silicon · Intel · Gratis per uso non commerciale</sub>
-
-<p align="center" dir="ltr"><a href="../../README.md">English</a> ·
-<b>Italiano</b> ·
-<a href="../../README.zh-CN.md">简&NoBreak;体&NoBreak;中&NoBreak;文</a> ·
-<a href="README.es.md">Español</a> ·
-<a href="README.fr.md">Français</a> ·
-<a href="README.de.md">Deutsch</a> ·
-<a href="README.ja.md">日&NoBreak;本&NoBreak;語</a> ·
-<a href="README.pt.md">Português</a> ·
-<a href="README.ru.md">Русский</a></p>
-
-<details>
-<summary>🌐 32 lingue</summary>
-
-<br>
-
-<table dir="ltr">
-<tr><td align="center" width="33%"><a href="../../README.md">English</a></td><td align="center" width="33%"><a href="../../README.zh-CN.md">简&NoBreak;体&NoBreak;中&NoBreak;文</a></td><td align="center" width="33%"><a href="README.zh-Hant.md">繁&NoBreak;體&NoBreak;中&NoBreak;文</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.es.md">Español</a></td><td align="center" width="33%"><a href="README.fr.md">Français</a></td><td align="center" width="33%"><a href="README.de.md">Deutsch</a></td></tr>
-<tr><td align="center" width="33%"><b>Italiano</b></td><td align="center" width="33%"><a href="README.pt.md">Português</a></td><td align="center" width="33%"><a href="README.nl.md">Nederlands</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.sv.md">Svenska</a></td><td align="center" width="33%"><a href="README.pl.md">Polski</a></td><td align="center" width="33%"><a href="README.cs.md">Čeština</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.hu.md">Magyar</a></td><td align="center" width="33%"><a href="README.ro.md">Română</a></td><td align="center" width="33%"><a href="README.el.md">Ελληνικά</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ru.md">Русский</a></td><td align="center" width="33%"><a href="README.uk.md">Українська</a></td><td align="center" width="33%"><a href="README.tr.md">Türkçe</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ar.md">العربية</a></td><td align="center" width="33%"><a href="README.fa.md">فارسی</a></td><td align="center" width="33%"><a href="README.he.md">עברית</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ur.md">اردو</a></td><td align="center" width="33%"><a href="README.hi.md">हिन्दी</a></td><td align="center" width="33%"><a href="README.bn.md">বাংলা</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ta.md">தமிழ்</a></td><td align="center" width="33%"><a href="README.th.md">ไทย</a></td><td align="center" width="33%"><a href="README.vi.md">Tiếng Việt</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.id.md">Bahasa Indonesia</a></td><td align="center" width="33%"><a href="README.ms.md">Bahasa Melayu</a></td><td align="center" width="33%"><a href="README.fil.md">Filipino</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ja.md">日&NoBreak;本&NoBreak;語</a></td><td align="center" width="33%"><a href="README.ko.md">한&NoBreak;국&NoBreak;어</a></td><td align="center" width="33%"></td></tr>
-</table>
-
-</details>
 
 <br>
 
@@ -116,6 +85,8 @@ Nessun limite per connessione, 20 MB/s in totale
 - Rallenta quando altre app usano la rete, raggruppa i download, rinomina più file e controlla gli archivi.
 - Carica i file completati sul tuo NAS o server, conserva più tracce audio e limita le registrazioni dal vivo.
 - Crea audiolibri, fumetti e playlist, converte immagini e salva il testo delle pagine web.
+- Riproduce i video mentre si scaricano, li mostra su TV o tablet e trasforma un video in un foglio di anteprima.
+- Scarica i programmi di installazione di macOS e i file di sistema dell’iPhone, e legge articoli ad alta voce in un file audio.
 - **Riservato.** Nessun account, nessuna pubblicità, nessuna analisi d’uso. L’estensione non legge i cookie.
 
 </details>

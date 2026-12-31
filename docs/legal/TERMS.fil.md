@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Petsa ng bisa: 2027-01-08
+Petsa ng bisa: 2027-01-15
 
 ## Sa madaling salita
 

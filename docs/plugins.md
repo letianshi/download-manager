@@ -1,8 +1,8 @@
 # Download Manager plug-ins / Download Manager 插件
 
-A plug-in turns a page address into a list of files. It is one `.js` file. Add it under Downloads → Plug-ins.
+A plug-in turns a page address into a list of files. It is one `.js` file. Add it under Downloads → Automation → Plug-ins.
 
-插件把一个网页地址变成文件列表。它是一个 `.js` 文件，在“下载 → 插件”里添加。
+插件把一个网页地址变成文件列表。它是一个 `.js` 文件，在“下载 → 自动处理 → 插件”里添加。
 
 ```js
 // @name Example gallery

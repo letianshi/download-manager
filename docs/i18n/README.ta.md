@@ -6,40 +6,9 @@
 
 இணைய வீடியோக்களை விரும்பிய தரத்தில் சேமியுங்கள்; பெரிய பதிவிறக்கங்களை நின்ற இடத்திலிருந்தே தொடருங்கள்.
 
-<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-ta.webp" height="54" alt="Mac பதிப்பைப் பதிவிறக்கு"></a>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-ta.webp" height="54" alt="Mac பதிப்பைப் பதிவிறக்கு"></a>&nbsp;&nbsp;<a href="../languages.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/langs/ta-dark.webp"><img src="../images/langs/ta-light.webp" height="54" alt="தமிழ் · 32 மொழிகள்"></picture></a>
 
 <sub>macOS 14+ · Apple silicon · Intel · இலவசம் வணிகமற்ற பயன்பாட்டிற்கு</sub>
-
-<p align="center" dir="ltr"><a href="../../README.md">English</a> ·
-<b>தமிழ்</b> ·
-<a href="../../README.zh-CN.md">简&NoBreak;体&NoBreak;中&NoBreak;文</a> ·
-<a href="README.es.md">Español</a> ·
-<a href="README.fr.md">Français</a> ·
-<a href="README.de.md">Deutsch</a> ·
-<a href="README.ja.md">日&NoBreak;本&NoBreak;語</a> ·
-<a href="README.pt.md">Português</a> ·
-<a href="README.ru.md">Русский</a></p>
-
-<details>
-<summary>🌐 32 மொழிகள்</summary>
-
-<br>
-
-<table dir="ltr">
-<tr><td align="center" width="33%"><a href="../../README.md">English</a></td><td align="center" width="33%"><a href="../../README.zh-CN.md">简&NoBreak;体&NoBreak;中&NoBreak;文</a></td><td align="center" width="33%"><a href="README.zh-Hant.md">繁&NoBreak;體&NoBreak;中&NoBreak;文</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.es.md">Español</a></td><td align="center" width="33%"><a href="README.fr.md">Français</a></td><td align="center" width="33%"><a href="README.de.md">Deutsch</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.it.md">Italiano</a></td><td align="center" width="33%"><a href="README.pt.md">Português</a></td><td align="center" width="33%"><a href="README.nl.md">Nederlands</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.sv.md">Svenska</a></td><td align="center" width="33%"><a href="README.pl.md">Polski</a></td><td align="center" width="33%"><a href="README.cs.md">Čeština</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.hu.md">Magyar</a></td><td align="center" width="33%"><a href="README.ro.md">Română</a></td><td align="center" width="33%"><a href="README.el.md">Ελληνικά</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ru.md">Русский</a></td><td align="center" width="33%"><a href="README.uk.md">Українська</a></td><td align="center" width="33%"><a href="README.tr.md">Türkçe</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ar.md">العربية</a></td><td align="center" width="33%"><a href="README.fa.md">فارسی</a></td><td align="center" width="33%"><a href="README.he.md">עברית</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ur.md">اردو</a></td><td align="center" width="33%"><a href="README.hi.md">हिन्दी</a></td><td align="center" width="33%"><a href="README.bn.md">বাংলা</a></td></tr>
-<tr><td align="center" width="33%"><b>தமிழ்</b></td><td align="center" width="33%"><a href="README.th.md">ไทย</a></td><td align="center" width="33%"><a href="README.vi.md">Tiếng Việt</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.id.md">Bahasa Indonesia</a></td><td align="center" width="33%"><a href="README.ms.md">Bahasa Melayu</a></td><td align="center" width="33%"><a href="README.fil.md">Filipino</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ja.md">日&NoBreak;本&NoBreak;語</a></td><td align="center" width="33%"><a href="README.ko.md">한&NoBreak;국&NoBreak;어</a></td><td align="center" width="33%"></td></tr>
-</table>
-
-</details>
 
 <br>
 
@@ -116,6 +85,8 @@ Wi-Fi துண்டிக்கப்பட்டதா, அல்லது Ma
 - பிற ஆப்ஸ் பிணையத்தைப் பயன்படுத்தும்போது வேகத்தைக் குறைக்கும், பதிவிறக்கங்களைக் குழுவாக்கும், பல கோப்புகளின் பெயரை மாற்றும், காப்பகங்களைச் சரிபார்க்கும்.
 - முடிந்த கோப்புகளை உங்கள் NAS அல்லது சேவையகத்திற்குப் பதிவேற்றும், பல ஒலித் தடங்களை வைத்திருக்கும், நேரலைப் பதிவுகளை வரம்பிடும்.
 - ஒலிப்புத்தகம், காமிக்ஸ், பிளேலிஸ்ட் உருவாக்கும், படங்களை மாற்றும், இணையப் பக்கங்களின் உரையைச் சேமிக்கும்.
+- வீடியோக்களைப் பதிவிறக்கும்போதே இயக்கும், டிவி அல்லது டேப்லெட்டில் காட்டும், வீடியோவை முன்னோட்டத் தாளாக்கும்.
+- macOS நிறுவிகளையும் iPhone கணினிக் கோப்புகளையும் பதிவிறக்கும், கட்டுரைகளை உரக்கப் படித்து ஆடியோ கோப்பாக்கும்.
 - **தனியுரிமை.** கணக்கு, விளம்பரம், பயன்பாட்டுப் பகுப்பாய்வு எதுவும் இல்லை. நீட்டிப்பு குக்கீகளைப் படிக்காது.
 
 </details>

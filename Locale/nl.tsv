@@ -1110,3 +1110,68 @@ http 不加密，只能用在自己家里的网络。	http is niet versleuteld e
 正在保存，请稍后再试	Er wordt al bewaard. Probeer het zo opnieuw.
 正在从视频页取下载地址…	Downloadadres ophalen van de videopagina…
 @menuText	Bewaar de tekst van deze pagina met Download Manager
+修改筛选词…	Trefwoorden bewerken…
+筛选	Filteren
+不连接的 IP	Geblokkeerde IP-adressen
+不连接的 IP…	Geblokkeerde IP-adressen…
+需要登录或已过期	Inloggen nodig of link verlopen
+服务器返回 {}	Antwoord van de server: {}
+没有可以朗读的文字	Er is geen tekst om voor te lezen
+YouTube 视频换成网友投票选出的标题（DeArrow）	Titels van de gemeenschap gebruiken voor YouTube-video’s (DeArrow)
+用来去掉夸张的标题。会把视频编号的加密摘要前四位发给 sponsor.ajay.app，自己改过名字的不会换。	Vervangt clickbaittitels. De eerste vier tekens van een hash van de video-ID gaan naar sponsor.ajay.app. Namen die je zelf typte blijven staan.
+没有在这个网页里找到视频	Geen video gevonden op deze pagina
+边下边看	Afspelen tijdens downloaden
+打开原网页重新获取地址	Bronpagina openen voor een nieuwe link
+下载网页里的视频，或 m3u8、mpd 链接	De video op deze pagina downloaden, of een m3u8- of mpd-link
+下载系统文件	Systeembestanden downloaden
+下载系统文件…	Systeembestanden downloaden…
+在电视和平板上看	Kijken op tv en tablet
+在电视和平板上看…	Kijken op tv en tablet…
+从网站获取	Ophalen van een website
+备份与搬家	Back-up en verhuizen
+自动处理	Automatisering
+手机和其他设备	Telefoon en andere apparaten
+工具	Gereedschap
+链接和网络	Link en netwerk
+手动添加连接对象…	Peers handmatig toevoegen…
+转换和编辑	Omzetten en bewerken
+做成预览图	Voorbeeldvel maken
+读成音频	Voorlezen naar een audiobestand
+把所有选项恢复成默认？	Alle opties terugzetten naar standaard?
+网站规则、代理、自动命名等设置也会清掉。站点登录、下载列表和文件不受影响。	Siteregels, proxy’s, naamregels en vergelijkbare instellingen worden ook gewist. Site-logins, de downloadlijst en je bestanden blijven zoals ze zijn.
+粘贴链接，把链接拖进来，或者在浏览器里点下载。	Plak een link, sleep er een hierheen of klik op een download in je browser.
+发送到	Sturen naar
+检查	Controleren
+还没有下载	Nog geen downloads
+从头开始录	Vanaf het begin opnemen
+网站保留了回看内容时才有用，否则从现在开始录。	Werkt alleen als de site eerdere delen van de stream bewaart. Anders begint de opname nu.
+让同一 Wi-Fi 里的设备播放下载好的视频和音乐	Apparaten op dezelfde wifi je gedownloade video’s en muziek laten afspelen
+在电视、平板或手机的播放器里（例如 VLC、Infuse、Kodi）添加 WebDAV 服务器，填下面的地址、用户名和密码。只能看，不能改或删。	Voeg in een speler op je tv, tablet of telefoon (zoals VLC, Infuse of Kodi) een WebDAV-server toe met het adres, de gebruikersnaam en het wachtwoord hieronder. Bestanden kunnen worden afgespeeld, niet gewijzigd of verwijderd.
+换一个密码	Nieuw wachtwoord
+内容没有加密传送，请只在信任的网络使用。Mac 睡眠时看不了。	Bestanden worden zonder versleuteling verstuurd, dus gebruik dit alleen op netwerken die je vertrouwt. Het werkt niet als de Mac slaapt.
+减轻画面抖动	Trillend beeld verminderen
+四周会裁掉一小圈	De randen worden iets bijgesneden
+没有连上，请检查网络后重试	Geen verbinding. Controleer het netwerk en probeer het opnieuw.
+没有可以下载的版本	Geen versies beschikbaar om te downloaden
+机型	Model
+苹果还允许安装	Apple staat installatie nog toe
+苹果已不允许安装	Apple staat installatie niet meer toe
+下载后打开，会在“应用程序”里放一个 macOS 安装器，可以用来升级、重装或做成启动 U 盘。	Open het bestand na het downloaden om een macOS-installatieprogramma in Programma’s te zetten. Gebruik het om bij te werken, opnieuw te installeren of een opstartbare usb-stick te maken.
+用访达或“Apple 配置器”安装。型号和版本来自 ipsw.me，文件从苹果的服务器下载，下完会核对校验值。	Installeer het met de Finder of Apple Configurator. Modellen en versies komen van ipsw.me. Het bestand komt van de servers van Apple en de controlesom wordt gecontroleerd.
+系统	Systeem
+重试	Opnieuw proberen
+这个文件不能边下边看，请等下载完成后打开	Dit bestand kan niet tijdens het downloaden worden afgespeeld. Open het als de download klaar is.
+写成 地址:端口，用空格分隔，例如 203.0.113.5:6881	Schrijf adres:poort, gescheiden door spaties, bijvoorbeeld 203.0.113.5:6881
+没有看懂这些地址，请写成 地址:端口	Deze adressen zijn niet begrepen. Schrijf ze als adres:poort.
+请在打开的网页里重新点一次下载	Klik opnieuw op de download op de geopende pagina
+下完后不留下记录	Geen spoor achterlaten als het klaar is
+下完后从列表里移除，也不计入统计。文件会留着。	De download verdwijnt uit de lijst en telt niet mee in de statistieken. Het bestand blijft.
+网页，会找里面的视频	Webpagina. De video erop wordt gedownload.
+查看大小	Groottes controleren
+BT 下载不和这些地址连接。每行一个，可以写成 1.2.3.4、1.2.3.0/24 或 1.2.3.4-1.2.3.9，也可以读取常见的屏蔽名单文件。	Torrents maken nooit verbinding met deze adressen. Eén per regel, als 1.2.3.4, 1.2.3.0/24 of 1.2.3.4-1.2.3.9. Gangbare blokkeerlijsten kunnen ook worden geladen.
+名单很长，这里不显示内容。	De lijst is lang en wordt hier niet getoond.
+从文件读取…	Laden uit een bestand…
+没有找到可用的地址	Geen bruikbare adressen gevonden
+{} 段地址	Adresreeksen: {}
+改动从下一次开始的 BT 下载生效。	Wijzigingen gelden voor torrents die je vanaf nu start.
+有 {} 行没有看懂，请检查	Niet begrepen regels: {}. Controleer ze.

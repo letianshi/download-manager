@@ -75,582 +75,597 @@
 "message": "Fil"
 },
 "s12": {
-"message": "Källa"
+"message": "Pausa"
 },
 "s13": {
-"message": "Innehåll"
+"message": "Källa"
 },
 "s14": {
-"message": "Var"
+"message": "Innehåll"
 },
 "s15": {
-"message": "Status"
+"message": "Var"
 },
 "s16": {
-"message": "Inloggning"
+"message": "Status"
 },
 "s17": {
-"message": "OK"
+"message": "Inloggning"
 },
 "s18": {
-"message": "Återuppta"
+"message": "OK"
 },
 "s19": {
-"message": "Återuppta hämtning"
+"message": "Återuppta"
 },
 "s20": {
-"message": "Klart"
+"message": "Återuppta hämtning"
 },
 "s21": {
-"message": "Bekräfta"
+"message": "Klart"
 },
 "s22": {
-"message": "Kontrollerar"
+"message": "Bekräfta"
 },
 "s23": {
-"message": "Anslutningar: {}"
+"message": "Kontrollerar"
 },
 "s24": {
-"message": "Cirka {}"
+"message": "Anslutningar: {}"
 },
 "s25": {
-"message": "Okänt"
+"message": "Cirka {}"
 },
 "s26": {
-"message": "Video"
+"message": "Okänt"
 },
 "s27": {
-"message": "Anslutning"
+"message": "Video"
 },
 "s28": {
-"message": "Visa"
+"message": "Anslutning"
 },
 "s29": {
-"message": "Visa inte"
+"message": "Visa"
 },
 "s30": {
-"message": "Ja"
+"message": "Visa inte"
 },
 "s31": {
-"message": "Nej"
+"message": "Ja"
 },
 "s32": {
-"message": "senare"
+"message": "Nej"
 },
 "s33": {
-"message": "Gör ingenting"
+"message": "senare"
 },
 "s34": {
-"message": "Kopiera diagnostik"
+"message": "Gör ingenting"
 },
 "s35": {
-"message": "Ta över vanliga filer"
+"message": "Kopiera diagnostik"
 },
 "s36": {
-"message": "Visa hämtningspanelen på webbvideor"
+"message": "Ta över vanliga filer"
 },
 "s37": {
-"message": "Visa en hämtningsknapp när flera länkar är markerade"
+"message": "Visa hämtningspanelen på webbvideor"
 },
 "s38": {
-"message": "Minipanel för video"
+"message": "Visa en hämtningsknapp när flera länkar är markerade"
 },
 "s39": {
-"message": "Återställ position"
+"message": "Minipanel för video"
 },
 "s40": {
-"message": "Använd en anslutning för webbläsarsessioner"
+"message": "Återställ position"
 },
 "s41": {
-"message": "Anpassa videopanelen"
+"message": "Använd en anslutning för webbläsarsessioner"
 },
 "s42": {
-"message": "Format som visas"
+"message": "Anpassa videopanelen"
 },
 "s43": {
-"message": "Tomt visar alla"
+"message": "Format som visas"
 },
 "s44": {
-"message": "Åtskilj med blanksteg, t.ex. mp4 webm hls dash. För strömmar fungerar även m3u8 och mpd."
+"message": "Tomt visar alla"
 },
 "s45": {
-"message": "Dölj vanliga videor under"
+"message": "Åtskilj med blanksteg, t.ex. mp4 webm hls dash. För strömmar fungerar även m3u8 och mpd."
 },
 "s46": {
-"message": "KB"
+"message": "Dölj vanliga videor under"
 },
 "s47": {
-"message": "Filer med okänd storlek visas ändå."
+"message": "KB"
 },
 "s48": {
-"message": "Position"
+"message": "Filer med okänd storlek visas ändå."
 },
 "s49": {
-"message": "Uppe till höger"
+"message": "Position"
 },
 "s50": {
-"message": "Uppe till vänster"
+"message": "Uppe till höger"
 },
 "s51": {
-"message": "Spara och använd"
+"message": "Uppe till vänster"
 },
 "s52": {
-"message": "Ansluter…"
+"message": "Spara och använd"
 },
 "s53": {
-"message": "Videor på den här sidan"
+"message": "Ansluter…"
 },
 "s54": {
-"message": "Kontrollera formatnamnen"
+"message": "Videor på den här sidan"
 },
 "s55": {
-"message": "Sparat"
+"message": "Kontrollera formatnamnen"
 },
 "s56": {
-"message": "Ansluten till Download Manager · Option-klicka på en länk för att hämta med Chrome"
+"message": "Sparat"
 },
 "s57": {
-"message": "Visa videopanelen på den här webbplatsen igen"
+"message": "Ansluten till Download Manager · Option-klicka på en länk för att hämta med Chrome"
 },
 "s58": {
-"message": "Återställt. Ladda om sidan för att se den."
+"message": "Visa videopanelen på den här webbplatsen igen"
 },
 "s59": {
-"message": "Erbjuds av sidan"
+"message": "Återställt. Ladda om sidan för att se den."
 },
 "s60": {
-"message": "Skickat till Download Manager"
+"message": "Erbjuds av sidan"
 },
 "s61": {
-"message": "Länken ändrades eller så misslyckades sändningen. Öppna panelen igen."
-},
-"s62": {
-"message": "Det här mediet är skyddat och kan inte hämtas."
-},
-"s63": {
-"message": "Separat hämtning"
-},
-"s64": {
-"message": "Ingen uppspelning behövs. Du kan stänga sidan när Download Manager har tagit emot hämtningen."
-},
-"s65": {
-"message": "Ladda om videosidan och försök igen."
-},
-"s66": {
-"message": "Hitta tillgängliga kvaliteter"
-},
-"s67": {
-"message": "Kontrollerar…"
-},
-"s68": {
-"message": "{} Klicka för att försöka igen."
-},
-"s69": {
-"message": "Bästa kvalitet"
-},
-"s70": {
-"message": "Skicka till Download Manager"
-},
-"s71": {
-"message": "Skickat"
-},
-"s72": {
-"message": "Sändningen misslyckades. Försök igen."
-},
-"s73": {
-"message": "Ladda om sidan, spela videon och öppna sedan panelen igen."
-},
-"s74": {
-"message": "Fråga webbplatsen om kvaliteter"
-},
-"s75": {
-"message": "sammanslaget till MP4"
-},
-"s76": {
-"message": "Kopierat"
-},
-"s77": {
-"message": "Videokvalitet"
-},
-"s78": {
-"message": "Sändningen misslyckades. Försök igen."
-},
-"s79": {
-"message": "Webbläsare"
-},
-"s80": {
-"message": "Hämta med Chrome med din nuvarande inloggning"
-},
-"s81": {
-"message": "Inte sparat"
-},
-"s82": {
-"message": "Logga in igen på {} och fortsätt sedan. Förloppet behålls."
-},
-"s83": {
-"message": "Jag har loggat in, fortsätt"
-},
-"s84": {
-"message": "Kontrollerar filversionen…"
-},
-"s85": {
-"message": "Öppna panelen igen och försök på nytt"
-},
-"s86": {
-"message": "Okänd kvalitet"
-},
-"s87": {
-"message": "Webbplatsen kräver inloggning eller verifiering. Ingen hämtningsbar kvalitet hittades."
-},
-"s88": {
-"message": "Videosidan omdirigerades. Länken kan ha gått ut eller kräva inloggning."
-},
-"s89": {
-"message": "Webbplatsen nekade åtkomst till videon."
-},
-"s90": {
-"message": "För många förfrågningar. Försök igen senare."
-},
-"s91": {
-"message": "Den här sidan stöds inte."
-},
-"s92": {
-"message": "Videon är kopieringsskyddad. Download Manager hämtar den inte."
-},
-"s93": {
-"message": "Kvalitetskontrollen tog för lång tid. Försök igen senare."
-},
-"s94": {
-"message": "Inga ljud- och videoformat som kan slås samman hittades."
-},
-"s95": {
-"message": "Videokvaliteterna kunde inte hämtas. Kontrollera länken och din åtkomst till webbplatsen."
-},
-"s96": {
-"message": "Spelarens videoström"
-},
-"s97": {
-"message": "{}-ström"
-},
-"s98": {
-"message": "Endast bild. Ladda om sidan för hela videon."
-},
-"s99": {
-"message": "Längd {}"
-},
-"s100": {
-"message": "Download Manager: Hämta den här videon"
-},
-"s101": {
-"message": "Hämta den här videon"
-},
-"s102": {
-"message": "Dölj panelen"
-},
-"s103": {
 "message": "Skickat till Download Manager"
 },
+"s62": {
+"message": "Länken ändrades eller så misslyckades sändningen. Öppna panelen igen."
+},
+"s63": {
+"message": "Det här mediet är skyddat och kan inte hämtas."
+},
+"s64": {
+"message": "Separat hämtning"
+},
+"s65": {
+"message": "Ingen uppspelning behövs. Du kan stänga sidan när Download Manager har tagit emot hämtningen."
+},
+"s66": {
+"message": "Ladda om videosidan och försök igen."
+},
+"s67": {
+"message": "Hitta tillgängliga kvaliteter"
+},
+"s68": {
+"message": "Kontrollerar…"
+},
+"s69": {
+"message": "{} Klicka för att försöka igen."
+},
+"s70": {
+"message": "Bästa kvalitet"
+},
+"s71": {
+"message": "Skicka till Download Manager"
+},
+"s72": {
+"message": "Skickat"
+},
+"s73": {
+"message": "Sändningen misslyckades. Försök igen."
+},
+"s74": {
+"message": "Ladda om sidan, spela videon och öppna sedan panelen igen."
+},
+"s75": {
+"message": "Fråga webbplatsen om kvaliteter"
+},
+"s76": {
+"message": "sammanslaget till MP4"
+},
+"s77": {
+"message": "Kopierat"
+},
+"s78": {
+"message": "Videokvalitet"
+},
+"s79": {
+"message": "Sändningen misslyckades. Försök igen."
+},
+"s80": {
+"message": "Webbläsare"
+},
+"s81": {
+"message": "Hämta med Chrome med din nuvarande inloggning"
+},
+"s82": {
+"message": "Inte sparat"
+},
+"s83": {
+"message": "Logga in igen på {} och fortsätt sedan. Förloppet behålls."
+},
+"s84": {
+"message": "Jag har loggat in, fortsätt"
+},
+"s85": {
+"message": "Kontrollerar filversionen…"
+},
+"s86": {
+"message": "Öppna panelen igen och försök på nytt"
+},
+"s87": {
+"message": "Okänd kvalitet"
+},
+"s88": {
+"message": "Webbplatsen kräver inloggning eller verifiering. Ingen hämtningsbar kvalitet hittades."
+},
+"s89": {
+"message": "Videosidan omdirigerades. Länken kan ha gått ut eller kräva inloggning."
+},
+"s90": {
+"message": "Webbplatsen nekade åtkomst till videon."
+},
+"s91": {
+"message": "För många förfrågningar. Försök igen senare."
+},
+"s92": {
+"message": "Den här sidan stöds inte."
+},
+"s93": {
+"message": "Videon är kopieringsskyddad. Download Manager hämtar den inte."
+},
+"s94": {
+"message": "Kvalitetskontrollen tog för lång tid. Försök igen senare."
+},
+"s95": {
+"message": "Inga ljud- och videoformat som kan slås samman hittades."
+},
+"s96": {
+"message": "Videokvaliteterna kunde inte hämtas. Kontrollera länken och din åtkomst till webbplatsen."
+},
+"s97": {
+"message": "Spelarens videoström"
+},
+"s98": {
+"message": "{}-ström"
+},
+"s99": {
+"message": "Endast bild. Ladda om sidan för hela videon."
+},
+"s100": {
+"message": "Längd {}"
+},
+"s101": {
+"message": "Download Manager: Hämta den här videon"
+},
+"s102": {
+"message": "Hämta den här videon"
+},
+"s103": {
+"message": "Dölj panelen"
+},
 "s104": {
-"message": "Sändningen misslyckades. Kontrollera Download Manager."
+"message": "Skickat till Download Manager"
 },
 "s105": {
-"message": "Kunde inte starta. Försök igen."
+"message": "Sändningen misslyckades. Kontrollera Download Manager."
 },
 "s106": {
-"message": "Spara under uppspelning"
+"message": "Kunde inte starta. Försök igen."
 },
 "s107": {
-"message": "Spelas snabbt utan ljud och stoppar när det är sparat"
+"message": "Spara under uppspelning"
 },
 "s108": {
-"message": "Spelas nu {}"
+"message": "Spelas snabbt utan ljud och stoppar när det är sparat"
 },
 "s109": {
-"message": "Kontrollerar spelaren…"
+"message": "Spelas nu {}"
 },
 "s110": {
-"message": "behöver inte fortsätta spelas"
+"message": "Kontrollerar spelaren…"
 },
 "s111": {
-"message": "Kontrollerar kvaliteter…"
+"message": "behöver inte fortsätta spelas"
 },
 "s112": {
-"message": "Videon ändrades. Välj igen."
+"message": "Kontrollerar kvaliteter…"
 },
 "s113": {
-"message": "Hela videon"
+"message": "Videon ändrades. Välj igen."
 },
 "s114": {
-"message": "Kan vara endast bild eller ljud"
+"message": "Hela videon"
 },
 "s115": {
-"message": "Frågar webbplatsen om kvaliteter…"
+"message": "Kan vara endast bild eller ljud"
 },
 "s116": {
-"message": "Det som spelas är inte sidans huvudvideo. En annons kanske spelas."
+"message": "Frågar webbplatsen om kvaliteter…"
 },
 "s117": {
-"message": "Download Manager hittade ingen komplett fil eller kvalitetslista."
+"message": "Det som spelas är inte sidans huvudvideo. En annons kanske spelas."
 },
 "s118": {
-"message": "Kontrollera kvaliteter igen"
+"message": "Download Manager hittade ingen komplett fil eller kvalitetslista."
 },
 "s119": {
-"message": "Dina format- eller storleksinställningar döljer alla källor."
+"message": "Kontrollera kvaliteter igen"
 },
 "s120": {
-"message": "Ingen hämtningsbar video hittades. Spela videon först, eller ladda om sidan och försök igen."
+"message": "Dina format- eller storleksinställningar döljer alla källor."
 },
 "s121": {
-"message": "Hitta fler kvaliteter"
+"message": "Ingen hämtningsbar video hittades. Spela videon först, eller ladda om sidan och försök igen."
 },
 "s122": {
-"message": "Fråga webbplatsen"
+"message": "Hitta fler kvaliteter"
 },
 "s123": {
-"message": "Utan cookies och länkar"
+"message": "Fråga webbplatsen"
 },
 "s124": {
-"message": "Kopieringen misslyckades"
+"message": "Utan cookies och länkar"
 },
 "s125": {
-"message": "Sparat {}"
+"message": "Kopieringen misslyckades"
 },
 "s126": {
-"message": "Saknar {} till {}. Download Manager återvänder till den här delen automatiskt."
+"message": "Sparat {}"
 },
 "s127": {
-"message": "Hämtar videon. Stäng inte sidan och ladda inte om den."
+"message": "Saknar {} till {}. Download Manager återvänder till den här delen automatiskt."
 },
 "s128": {
-"message": "Sluta spara"
+"message": "Hämtar videon. Stäng inte sidan och ladda inte om den."
 },
 "s129": {
-"message": "Kastar det som har sparats"
+"message": "Sluta spara"
 },
 "s130": {
-"message": "Sparar {}"
+"message": "Kastar det som har sparats"
 },
 "s131": {
-"message": "Lämna helskärm"
+"message": "Sparar {}"
 },
 "s132": {
-"message": "Helskärm"
+"message": "Lämna helskärm"
 },
 "s133": {
-"message": "Fyller sidan om det inte är tillgängligt"
+"message": "Helskärm"
 },
 "s134": {
-"message": "Använd hela panelen"
+"message": "Fyller sidan om det inte är tillgängligt"
 },
 "s135": {
-"message": "Använd minipanelen"
+"message": "Använd hela panelen"
 },
 "s136": {
-"message": "Alla webbplatser"
+"message": "Använd minipanelen"
 },
 "s137": {
-"message": "Dölj den här panelen"
+"message": "Alla webbplatser"
 },
 "s138": {
-"message": "Endast den här sidan"
+"message": "Dölj den här panelen"
 },
 "s139": {
-"message": "Visa aldrig på den här webbplatsen"
+"message": "Endast den här sidan"
 },
 "s140": {
-"message": "Hämta markerade länkar med Download Manager ({})"
+"message": "Visa aldrig på den här webbplatsen"
 },
 "s141": {
-"message": "Videon är kopieringsskyddad. Stoppat, inget sparades."
+"message": "Hämta markerade länkar med Download Manager ({})"
 },
 "s142": {
-"message": "Videon är större än 2 GB. Stoppat."
+"message": "Videon är kopieringsskyddad. Stoppat, inget sparades."
 },
 "s143": {
-"message": "Sidan bytte till en annan video. Stoppat."
+"message": "Videon är större än 2 GB. Stoppat."
 },
 "s144": {
-"message": "Stoppat"
+"message": "Sidan bytte till en annan video. Stoppat."
 },
 "s145": {
-"message": "Det gick inte att spara. Försök igen."
+"message": "Stoppat"
 },
 "s146": {
-"message": "Skickar till Download Manager"
+"message": "Det gick inte att spara. Försök igen."
 },
 "s147": {
-"message": "Skickat. Bekräfta hämtningen i Download Manager."
+"message": "Skickar till Download Manager"
 },
 "s148": {
-"message": "Hämtning i delar misslyckades. Försöker igen i ett stycke."
+"message": "Skickat. Bekräfta hämtningen i Download Manager."
 },
 "s149": {
-"message": "Download Manager-appen hittades inte. Installera om den."
+"message": "Hämtning i delar misslyckades. Försöker igen i ett stycke."
 },
 "s150": {
-"message": "Inte ansluten till Download Manager. Öppna Download Manager-appen en gång."
+"message": "Download Manager-appen hittades inte. Installera om den."
 },
 "s151": {
 "message": "Inte ansluten till Download Manager. Öppna Download Manager-appen en gång."
 },
 "s152": {
-"message": "Snabbt, i delar"
+"message": "Inte ansluten till Download Manager. Öppna Download Manager-appen en gång."
 },
 "s153": {
-"message": "Små spelare: {}"
+"message": "Snabbt, i delar"
 },
 "s154": {
-"message": "Klicka för att ändra"
+"message": "Små spelare: {}"
 },
 "s155": {
-"message": "Hämtas i små spelare nere till vänster. Bekräfta i Download Manager när det är klart."
+"message": "Klicka för att ändra"
 },
 "s156": {
-"message": "YouTube kräver inloggning, så separat hämtning är inte tillgänglig. Använd ”Spara under uppspelning” ovan."
+"message": "Hämtas i små spelare nere till vänster. Bekräfta i Download Manager när det är klart."
 },
 "s157": {
-"message": "{}"
+"message": "YouTube kräver inloggning, så separat hämtning är inte tillgänglig. Använd ”Spara under uppspelning” ovan."
 },
 "s158": {
-"message": "✓ {}"
+"message": "{}"
 },
 "s159": {
-"message": "Standard"
+"message": "✓ {}"
 },
 "s160": {
-"message": "Med en snabb anslutning går det oftast fortare med fler spelare, men de använder mer minne och bandbredd. Minska antalet om kvaliteten sjunker eller delar hämtas om. Korta videor använder automatiskt färre."
+"message": "Standard"
 },
 "s161": {
-"message": "väntar på att annonsen ska ta slut"
+"message": "Med en snabb anslutning går det oftast fortare med fler spelare, men de använder mer minne och bandbredd. Minska antalet om kvaliteten sjunker eller delar hämtas om. Korta videor använder automatiskt färre."
 },
 "s162": {
-"message": "Anslutningen till Download Manager bröts. Kontrollera hämtningslistan och försök igen."
+"message": "väntar på att annonsen ska ta slut"
 },
 "s163": {
-"message": "Överföringen är klar. Se resultatet i Download Manager."
+"message": "Anslutningen till Download Manager bröts. Kontrollera hämtningslistan och försök igen."
 },
 "s164": {
-"message": "Kopiera"
+"message": "Överföringen är klar. Se resultatet i Download Manager."
 },
 "s165": {
-"message": "Högsta"
+"message": "Kopiera"
 },
 "s166": {
-"message": "Kvalitet"
+"message": "Högsta"
 },
 "s167": {
-"message": "När jag klickar på videopanelen"
+"message": "Kvalitet"
 },
 "s168": {
-"message": "Välj kvalitet varje gång"
+"message": "När jag klickar på videopanelen"
 },
 "s169": {
-"message": "Hämta direkt i högsta kvalitet"
+"message": "Välj kvalitet varje gång"
 },
 "s170": {
-"message": "Anpassad"
+"message": "Hämta direkt i högsta kvalitet"
 },
 "s171": {
-"message": "Stor"
+"message": "Anpassad"
 },
 "s172": {
-"message": "Hämtningslista"
+"message": "Stor"
 },
 "s173": {
-"message": "Fäll ihop"
+"message": "Hämtningslista"
 },
 "s174": {
-"message": "OK"
+"message": "Fäll ihop"
 },
 "s175": {
-"message": "Ta emot"
+"message": "OK"
 },
 "s176": {
-"message": "Avvisa"
+"message": "Ta emot"
 },
 "s177": {
-"message": "Skicka"
+"message": "Avvisa"
 },
 "s178": {
-"message": "Automatiskt"
+"message": "Skicka"
 },
 "s179": {
-"message": "Uppdateringar"
+"message": "Automatiskt"
 },
 "s180": {
-"message": "Omslag"
+"message": "Uppdateringar"
 },
 "s181": {
-"message": "Spara"
+"message": "Omslag"
 },
 "s182": {
-"message": "Återställ"
+"message": "Spara"
 },
 "s183": {
-"message": "Taggar"
+"message": "Återställ"
 },
 "s184": {
-"message": "Format"
+"message": "Taggar"
 },
 "s185": {
-"message": "Starta"
+"message": "Format"
 },
 "s186": {
-"message": "Alla"
+"message": "Starta"
 },
 "s187": {
-"message": "Utgivaren tillåter inte att videon sparas, så Download Manager hämtar den inte."
+"message": "Alla"
 },
 "s188": {
-"message": "Håll den här sidan öppen och ladda inte om den förrän hämtningen är klar."
+"message": "Utgivaren tillåter inte att videon sparas, så Download Manager hämtar den inte."
 },
 "s189": {
-"message": "Spara som PDF"
+"message": "Håll den här sidan öppen och ladda inte om den förrän hämtningen är klar."
 },
 "s190": {
-"message": "Spara den här sidan"
+"message": "Spara som PDF"
 },
 "s191": {
-"message": "Sparar sidan…"
+"message": "Spara den här sidan"
 },
 "s192": {
-"message": "Det går inte att spara den här sidan. Läs in den igen och försök på nytt."
+"message": "Sparar sidan…"
 },
 "s193": {
-"message": "Spara som text"
+"message": "Det går inte att spara den här sidan. Läs in den igen och försök på nytt."
 },
 "s194": {
-"message": "Längd"
+"message": "Spara som text"
 },
 "s195": {
-"message": "Flikar"
+"message": "Längd"
 },
 "s196": {
-"message": "Spara flera flikar"
+"message": "{} till"
 },
 "s197": {
-"message": "Spara markerade flikar"
+"message": "Flikar"
 },
 "s198": {
-"message": "Spara alla flikar i fönstret"
+"message": "Spara flera flikar"
 },
 "s199": {
-"message": "Sparar. Klara: {}"
+"message": "Spara markerade flikar"
 },
 "s200": {
-"message": "Sparade flikar: {}"
+"message": "Spara alla flikar i fönstret"
 },
 "s201": {
-"message": "Sparade: {}. Ej sparade: {}. Öppna eller ladda om de flikarna först."
+"message": "Sparar. Klara: {}"
 },
 "s202": {
-"message": "Det finns inga flikar som kan sparas"
+"message": "Sparade flikar: {}"
 },
 "s203": {
-"message": "Sparar redan. Försök igen om en stund."
+"message": "Sparade: {}. Ej sparade: {}. Öppna eller ladda om de flikarna först."
 },
 "s204": {
+"message": "Det finns inga flikar som kan sparas"
+},
+"s205": {
+"message": "Sparar redan. Försök igen om en stund."
+},
+"s206": {
 "message": "Hämtar adressen från videons sida…"
+},
+"s207": {
+"message": "Skicka till"
+},
+"s208": {
+"message": "Kontrollera"
+},
+"s209": {
+"message": "Försök igen"
 }
 }

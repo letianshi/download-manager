@@ -55,6 +55,7 @@ struct EditPage:View{
     Picker("旋转",selection:$s.edit.turn){Text("不改动").tag(0);Text(verbatim:"90° ↻").tag(90);Text(verbatim:"180°").tag(180);Text(verbatim:"90° ↺").tag(270)}.fixedSize()
     Picker("裁剪画面",selection:$s.edit.shape){Text("不改动").tag("");ForEach(["16:9","9:16","1:1","4:3","4:5","21:9"],id:\.self){Text(verbatim:$0).tag($0)}}.fixedSize()
     Toggle("左右翻转",isOn:$s.edit.flip)
+    Toggle("减轻画面抖动",isOn:$s.edit.steady).help("四周会裁掉一小圈")
    }
    Toggle("去掉没人说话的停顿",isOn:$s.edit.quiet)
    Toggle("减少背景噪音",isOn:$s.edit.clean)
@@ -103,7 +104,7 @@ final class Talk:ObservableObject{
  // 很快重开⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠同一页时，旧页面的消失事件可能晚到，不能清掉新页面的内容
  func close(_ mine:Int){guard mine==turn else{return};turn+=1;player?.pause();player=nil;all=[];hits=[]}
 }
-private struct Screen:NSViewRepresentable{
+struct Screen:NSViewRepresentable{
  let player:AVPlayer
  func makeNSView(context:Context)->AVPlayerView{let v=AVPlayerView();v.controlsStyle = .inline;v.player=player;return v}
  func updateNSView(_ v:AVPlayerView,context:Context){if v.player !== player{v.player=player}}
@@ -129,10 +130,3 @@ struct TalkPage:View{
  }
 }
 enum VideoTime{static func text(_ t:Double)->String{let s=Int(t);return s>=3600 ? String(format:"%d:%02d:%02d",s/3600,s/60%60,s%60):String(format:"%d:%02d",s/60,s%60)}}
-extension Model{
- @ViewBuilder func studioMenu(_ x:Item)->some View{
-  Button("字幕工具…"){Studio.shared.open(x,"字幕工具")}
-  Button("剪辑…"){Studio.shared.open(x,"剪辑")}
-  Button("搜索字幕…"){Talk.shared.open(x)}
- }
-}

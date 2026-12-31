@@ -16,7 +16,7 @@ Sites change often, so not every site will work. DRM-protected media, such as Ne
 
 ### The extension is gone from Firefox
 
-Firefox keeps an extension only if Mozilla has signed it, and this one isn't signed. Each time you reopen Firefox, choose Download Manager → Connect a Browser → Firefox and repeat the steps. Downloads that Download Manager already has aren't affected.
+Firefox keeps an extension only if Mozilla has signed it, and this one isn't signed. Each time you reopen Firefox, choose Downloads → Connect a Browser → Firefox and repeat the steps. Downloads that Download Manager already has aren't affected.
 
 ### Saving a web page
 
@@ -36,11 +36,23 @@ They are compared by size and by samples of the contents, not byte by byte. For 
 
 ### The download list and its backups
 
-Download Manager keeps copies of the list in `Library/Application Support/FluxLocal/Backups`: the six latest and the last one of each of the past seven days. If the list is damaged, it uses the newest good copy and tells you. File → Restore download list adds back downloads that are missing. The copies can still name downloads that you have deleted; you can delete all copies in the same window.
+Download Manager keeps copies of the list in `Library/Application Support/FluxLocal/Backups`: the six latest and the last one of each of the past seven days. If the list is damaged, it uses the newest good copy and tells you. Tasks → Backup and transfer → Restore download list adds back downloads that are missing. The copies can still name downloads that you have deleted; you can delete all copies in the same window.
 
 ### Full disks and unplugged drives
 
 The download waits and continues by itself when there is space again or the drive is back. A drive is recognised by its name.
+
+### The link has expired
+
+Right-click the download, choose “Open the source page to get a new link”, then click the download on that page again. Download Manager uses the new address for the same download and keeps the parts it already has. If the content changed, it starts over.
+
+### Downloads that leave no record
+
+Check “Leave no record when finished” when you add a download. When it finishes, it disappears from the list, the statistics and the copies of the list. The file stays. A download that is unfinished or failed stays in the list. Records kept by the site, your browser or macOS aren't affected.
+
+### Moving from another download manager
+
+Choose Tasks → Import links from text. It opens plain text and `.ef2` lists. Links, file names and source pages come over, but not passwords or sign-ins.
 
 ### Tags
 
@@ -72,7 +84,7 @@ Right-click a finished download and choose “Tell me when the file changes”. 
 
 ### Actions by category
 
-Under Downloads → Actions by category, choose what happens to finished files of each category: unpack, add to the Music app, open, show in Finder, or run a shortcut.
+Under Downloads → Automation → Actions by category, choose what happens to finished files of each category: unpack, add to the Music app, open, show in Finder, or run a shortcut.
 
 The Music app adds a copy to its library. Download Manager needs you to have opened Music once. It takes MP3, M4A, AIFF and WAV.
 
@@ -86,7 +98,7 @@ Enter its address under Options → Proxy. It is used only when no fixed proxy i
 
 ### Click’n’Load
 
-Some sites have a button that sends many links at once to a download manager. Turn it on under Downloads → Phone and command line. Download Manager then listens on port 9666, only on this Mac. The links are shown first and nothing downloads until you confirm. JDownloader uses the same port, so only one of them can run. Chrome may ask whether the site may reach apps on your device.
+Some sites have a button that sends many links at once to a download manager. Turn it on under Downloads → Phone and other devices → Phone and command line. Download Manager then listens on port 9666, only on this Mac. The links are shown first and nothing downloads until you confirm. JDownloader uses the same port, so only one of them can run. Chrome may ask whether the site may reach apps on your device.
 
 ### Whole web and FTP folders
 
@@ -99,6 +111,14 @@ Only ZIP is supported. Encrypted 7z and RAR files are not.
 ### SFTP
 
 Download Manager uses your SSH keys, or the user name and password you enter. If a server's identity changes, Download Manager refuses to connect.
+
+### Watching on a TV or tablet
+
+Turn it on under Downloads → Phone and other devices → Watch on TV and tablet. Then add a WebDAV server in a player on your TV, tablet or phone, with the address, user name and password shown there. It offers only the finished videos and music in your list, to play and not to change or delete. Your Mac must be awake with Download Manager open. The connection isn't encrypted, so use it only on networks you trust. It hasn't been tried on a real TV or with VLC, Infuse or Kodi yet.
+
+### macOS installers and iPhone system files
+
+Choose Tasks → Download system files. macOS installers come from Apple's servers. Open the file afterwards and the installer goes to Applications. Models and versions for iPhone and iPad come from ipsw.me, the files come from Apple, and the checksum is verified. Versions that Apple no longer allows are marked and can't be installed.
 
 ### Checking why a site can't be reached
 
@@ -118,7 +138,7 @@ Both options are under Options → Connection and are off at first. “Download 
 
 ### Moving downloads to another Mac
 
-Pause them, choose File → Move downloads to another Mac, copy the file over and open it there. Downloads that came from the browser can't be moved, because they depend on its sign-in.
+Pause them, choose Tasks → Backup and transfer → Move downloads to another Mac, copy the file over and open it there. Downloads that came from the browser can't be moved, because they depend on its sign-in.
 
 ### Image galleries
 
@@ -136,7 +156,7 @@ If you keep only the latest episodes, older finished ones move to the Trash. Thi
 
 ### Podcast for your phone
 
-Turn it on under Downloads → Podcast for phone and scan the code. Nothing is shared until you add files. The Mac must be awake and Download Manager open. Podcast apps that fetch feeds through their own servers can't reach your Mac, and we haven't tested which apps work; the page opened by the code plays files in any browser. Anyone on your network who has the address can play the files.
+Turn it on under Downloads → Phone and other devices → Podcast for phone and scan the code. Nothing is shared until you add files. The Mac must be awake and Download Manager open. Podcast apps that fetch feeds through their own servers can't reach your Mac, and we haven't tested which apps work; the page opened by the code plays files in any browser. Anyone on your network who has the address can play the files.
 
 ### Verify a download
 
@@ -150,7 +170,7 @@ For DMG, PKG and app files, **Check developer signature** shows who signed the f
 
 ### Uploading to your own server
 
-Under Downloads → Automatic upload, enter a WebDAV address (`https://…`) or an SFTP address (`sftp://host/folder`). Click Test first: it sends one small text file. Files on your Mac are kept, and nothing on the server is overwritten. If a file with the same name exists there, the new one gets a number. If the server can't be reached, Download Manager tries again a few times. `http` addresses work only on your home network, because the connection isn't encrypted.
+Under Downloads → Automation → Automatic upload, enter a WebDAV address (`https://…`) or an SFTP address (`sftp://host/folder`). Click Test first: it sends one small text file. Files on your Mac are kept, and nothing on the server is overwritten. If a file with the same name exists there, the new one gets a number. If the server can't be reached, Download Manager tries again a few times. `http` addresses work only on your home network, because the connection isn't encrypted.
 
 ### Looking for an old copy
 
@@ -172,9 +192,25 @@ Open [web.telegram.org](https://web.telegram.org), play the video, and click the
 
 If a channel, group or person has turned off saving, Download Manager doesn't download the video. Download Manager can't see videos in the Telegram app; open the same chat in your browser instead.
 
+### Playing while downloading
+
+Right-click a video or song that is downloading and choose “Play while downloading”, or click it in the progress window. When you jump ahead, Download Manager downloads that part first. It works with formats macOS can play, such as MP4, MOV, M4A and MP3, if the file is larger than 4 MB and the server supports partial downloads. It pauses when your connection is slower than the video.
+
+### Pasting the address of a video page
+
+Just paste it. Download Manager knows the common video sites and looks for a video on other pages too. The file is named after the video's title. A name you typed yourself stays.
+
+### Recording a live stream from the beginning
+
+Check “Record from the beginning” under Live recording when you add the stream. It works only if the site keeps the earlier part. Otherwise recording starts now. It hasn't been tried with a real YouTube stream yet.
+
+### Reading an article aloud
+
+Save the text of a web page first. Then right-click the file and choose “Read aloud to an audio file”. It uses the voices built into macOS and works on your Mac. TXT, Markdown and HTML files can be read.
+
 ### Joining numbered parts
 
-Some videos are split into files such as `part001.ts`, `part002.ts`. Under Tasks → Join numbered parts, write the number as `[001-120]`. Download Manager downloads the parts and joins them into one MP4 without re-encoding. If you don't know how many there are, use a higher number; Download Manager stops at the end. Parts with the ending `.m4s` also need the address of their opening file. Protected parts can't be joined.
+Some videos are split into files such as `part001.ts`, `part002.ts`. Under File → Tools → Join numbered parts, write the number as `[001-120]`. Download Manager downloads the parts and joins them into one MP4 without re-encoding. If you don't know how many there are, use a higher number; Download Manager stops at the end. Parts with the ending `.m4s` also need the address of their opening file. Protected parts can't be joined.
 
 ### Live streams
 
@@ -236,6 +272,14 @@ The video must contain chapters. It is cut without re-encoding, so a part may be
 
 The times come from [SponsorBlock](https://sponsor.ajay.app/) and only cover YouTube videos that someone has marked.
 
+### Replacing clickbait titles
+
+Turn it on under Options → When done. YouTube videos then use titles chosen by viewers ([DeArrow](https://dearrow.ajay.app/)). A video without votes keeps its own title.
+
+### Reducing camera shake
+
+Check it in the Edit window. The video is encoded again and its edges are cropped slightly. The original stays.
+
 ## BitTorrent
 
 ### BitTorrent is slow or stuck
@@ -249,6 +293,10 @@ Download Manager can fetch the beginning and end first, but it can't download st
 ### Refusing clients that only take
 
 Download Manager recognises them by the name they report, so a client that hides its name still connects.
+
+### Blocking addresses, or adding peers yourself
+
+Choose Options → Connection → Blocked IP addresses and enter one address or range per line, or load a common blocklist file. It applies to torrents you start afterwards. To connect to a certain address, right-click the torrent and choose Link and network → Add peers by hand.
 
 ## The app
 

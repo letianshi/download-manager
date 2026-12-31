@@ -52,6 +52,8 @@ bash test.sh
 | Source/aria.swift | 供 aria2 脚本使用的接口 |
 | Source/intents.swift、share.swift | 快捷指令和共享菜单 |
 | Source/make.swift, more.swift | 图片、CBZ、PDF、有声书、播放列表文件和上传地址（单独测试）；对应的窗口、常用设置、下载小窗口、上传、存成文字 |
+| Source/formats.swift、watch.swift、shelf.swift、systems.swift | 列表文件、IP 范围和标题（单独测试）；边下边看；给电视用的 WebDAV 服务；系统文件 |
+| Source/menus.swift | 右键菜单，以及选项里的“常规”和“浏览器”页 |
 | Chrome/readable.js | 把网页变成 Markdown，应用也用它 |
 | aria2.patch | 对 aria2 的唯一一处改动 |
 | Source/transfer.py | 分段下载 |

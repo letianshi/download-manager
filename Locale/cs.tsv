@@ -1110,3 +1110,68 @@ http 不加密，只能用在自己家里的网络。	http není šifrované, pr
 正在保存，请稍后再试	Ukládání už probíhá. Zkuste to za chvíli.
 正在从视频页取下载地址…	Získává se adresa ze stránky videa…
 @menuText	Uložit text této stránky pomocí Download Manager
+修改筛选词…	Upravit klíčová slova…
+筛选	Filtrovat
+不连接的 IP	Blokované IP adresy
+不连接的 IP…	Blokované IP adresy…
+需要登录或已过期	Je nutné přihlášení nebo odkaz vypršel
+服务器返回 {}	Odpověď serveru: {}
+没有可以朗读的文字	Není tu žádný text k předčítání
+YouTube 视频换成网友投票选出的标题（DeArrow）	Používat pro videa z YouTube názvy zvolené komunitou (DeArrow)
+用来去掉夸张的标题。会把视频编号的加密摘要前四位发给 sponsor.ajay.app，自己改过名字的不会换。	Nahrazuje senzační názvy. První čtyři znaky otisku ID videa se odesílají na sponsor.ajay.app. Názvy, které jste zadali sami, zůstanou.
+没有在这个网页里找到视频	Na této stránce nebylo nalezeno žádné video
+边下边看	Přehrávat během stahování
+打开原网页重新获取地址	Otevřít zdrojovou stránku a získat nový odkaz
+下载网页里的视频，或 m3u8、mpd 链接	Stáhnout video z této stránky nebo odkaz m3u8 či mpd
+下载系统文件	Stáhnout systémové soubory
+下载系统文件…	Stáhnout systémové soubory…
+在电视和平板上看	Sledovat na televizi a tabletu
+在电视和平板上看…	Sledovat na televizi a tabletu…
+从网站获取	Získat z webu
+备份与搬家	Záloha a přesun
+自动处理	Automatizace
+手机和其他设备	Telefon a další zařízení
+工具	Nástroje
+链接和网络	Odkaz a síť
+手动添加连接对象…	Přidat peery ručně…
+转换和编辑	Převést a upravit
+做成预览图	Vytvořit přehled snímků
+读成音频	Předčítat do zvukového souboru
+把所有选项恢复成默认？	Obnovit výchozí nastavení všech voleb?
+网站规则、代理、自动命名等设置也会清掉。站点登录、下载列表和文件不受影响。	Smažou se i pravidla webů, proxy, pravidla názvů a podobná nastavení. Přihlášení k webům, seznam stahování a vaše soubory zůstanou beze změny.
+粘贴链接，把链接拖进来，或者在浏览器里点下载。	Vložte odkaz, přetáhněte ho sem nebo klikněte na stahování v prohlížeči.
+发送到	Odeslat do
+检查	Zkontrolovat
+还没有下载	Zatím žádná stahování
+从头开始录	Nahrávat od začátku
+网站保留了回看内容时才有用，否则从现在开始录。	Funguje jen tehdy, když web uchovává dřívější části přenosu. Jinak nahrávání začne teď.
+让同一 Wi-Fi 里的设备播放下载好的视频和音乐	Povolit zařízením ve stejné Wi-Fi přehrávat stažená videa a hudbu
+在电视、平板或手机的播放器里（例如 VLC、Infuse、Kodi）添加 WebDAV 服务器，填下面的地址、用户名和密码。只能看，不能改或删。	V přehrávači na televizi, tabletu nebo telefonu (např. VLC, Infuse nebo Kodi) přidejte server WebDAV s adresou, uživatelským jménem a heslem níže. Soubory lze přehrávat, ne měnit ani mazat.
+换一个密码	Nové heslo
+内容没有加密传送，请只在信任的网络使用。Mac 睡眠时看不了。	Soubory se posílají nešifrovaně, používejte to proto jen v důvěryhodných sítích. Když Mac spí, nefunguje to.
+减轻画面抖动	Zmírnit třes obrazu
+四周会裁掉一小圈	Okraje se mírně oříznou
+没有连上，请检查网络后重试	Nelze se připojit. Zkontrolujte síť a zkuste to znovu.
+没有可以下载的版本	Žádné verze ke stažení
+机型	Model
+苹果还允许安装	Apple instalaci stále povoluje
+苹果已不允许安装	Apple už instalaci nepovoluje
+下载后打开，会在“应用程序”里放一个 macOS 安装器，可以用来升级、重装或做成启动 U 盘。	Po stažení soubor otevřete a do složky Aplikace se uloží instalátor macOS. Slouží k upgradu, přeinstalaci nebo vytvoření spouštěcího USB disku.
+用访达或“Apple 配置器”安装。型号和版本来自 ipsw.me，文件从苹果的服务器下载，下完会核对校验值。	Nainstalujte ho pomocí Finderu nebo Apple Configuratoru. Modely a verze pocházejí z ipsw.me. Soubor pochází ze serverů Applu a jeho kontrolní součet se ověřuje.
+系统	Systém
+重试	Zkusit znovu
+这个文件不能边下边看，请等下载完成后打开	Tento soubor nelze přehrávat během stahování. Otevřete ho po dokončení.
+写成 地址:端口，用空格分隔，例如 203.0.113.5:6881	Napište adresa:port, oddělené mezerami, například 203.0.113.5:6881
+没有看懂这些地址，请写成 地址:端口	Těmto adresám nebylo rozumět. Napište je jako adresa:port.
+请在打开的网页里重新点一次下载	Na otevřené stránce klikněte na stahování znovu
+下完后不留下记录	Po dokončení nezanechat záznam
+下完后从列表里移除，也不计入统计。文件会留着。	Stahování se odebere ze seznamu a nezapočítá se do statistik. Soubor zůstane.
+网页，会找里面的视频	Webová stránka. Stáhne se video na ní.
+查看大小	Zjistit velikosti
+BT 下载不和这些地址连接。每行一个，可以写成 1.2.3.4、1.2.3.0/24 或 1.2.3.4-1.2.3.9，也可以读取常见的屏蔽名单文件。	Torrenty se k těmto adresám nikdy nepřipojí. Na každý řádek jedna: 1.2.3.4, 1.2.3.0/24 nebo 1.2.3.4-1.2.3.9. Lze načíst i běžné seznamy blokovaných adres.
+名单很长，这里不显示内容。	Seznam je dlouhý, proto se zde nezobrazuje.
+从文件读取…	Načíst ze souboru…
+没有找到可用的地址	Nebyly nalezeny žádné použitelné adresy
+{} 段地址	Rozsahy adres: {}
+改动从下一次开始的 BT 下载生效。	Změny platí pro torrenty spuštěné od této chvíle.
+有 {} 行没有看懂，请检查	Nerozpoznané řádky: {}. Zkontrolujte je.

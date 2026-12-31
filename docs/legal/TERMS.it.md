@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-In vigore dal: 2027-01-08
+In vigore dal: 2027-01-15
 
 ## In breve
 

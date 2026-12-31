@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Tanggal berlaku: 2027-01-08
+Tanggal berlaku: 2027-01-15
 
 ## Ringkasnya
 
@@ -34,11 +34,12 @@ Kebijakan ini mencakup Download Manager (“aplikasi”) dan ekstensi perambanny
 - Akun yang Anda simpan di Opsi → Login situs. Kata sandinya ada di rantai kunci macOS dan hanya digunakan untuk situs yang Anda pilih. Nama pengguna dan kata sandi yang dimasukkan untuk satu unduhan hanya ada di memori, sampai Anda keluar dari aplikasi.
 - Kata sandi arsip yang Anda simpan. Hanya akun Mac Anda yang dapat membaca file itu, tetapi file itu tidak dienkripsi.
 - Statistik: berapa banyak yang selesai setiap hari dari setiap situs, hingga 400 hari. Anda dapat menghapusnya di halamannya.
+- Jika Anda memilih tidak meninggalkan catatan sebuah unduhan, aplikasi menghapusnya dari daftar, statistik, dan salinan daftar setelah selesai. File tetap ada, dan situs, browser, atau macOS mungkin masih punya catatan.
 - Ucapan untuk takarir. Ucapan dikenali di Mac Anda dan tidak pernah diunggah. macOS mungkin mengunduh model ucapan dari Apple.
 - Subtitel diterjemahkan oleh macOS di Mac Anda, dan aplikasi tidak mengunggah apa pun. macOS mungkin mengunduh bahasa dari Apple.
 - Jika Anda mengizinkan Spotlight menemukan unduhan, aplikasi memberikan nama, lokasi, situs, dan catatannya kepada macOS untuk pencarian di Mac ini. Jika dimatikan, aplikasi menghapusnya lagi.
 - Cadangan pengaturan, yang hanya disimpan di tempat pilihan Anda. Isinya langganan, aturan situs, dan folder Anda, jadi perlakukan sebagai pribadi.
-- Aplikasi menyimpan beberapa salinan terbaru daftar unduhan di folder FluxLocal agar dapat memperbaiki daftar yang rusak. Salinan itu mungkin masih memuat unduhan yang sudah Anda hapus dari daftar. Anda dapat menghapus semua salinan di File → Pulihkan daftar unduhan….
+- Aplikasi menyimpan beberapa salinan terbaru daftar unduhan di folder FluxLocal agar dapat memperbaiki daftar yang rusak. Salinan itu mungkin masih memuat unduhan yang sudah Anda hapus dari daftar. Anda dapat menghapus semua salinan di Tugas → Pencadangan dan pemindahan → Pulihkan daftar unduhan….
 - Komentar dan deskripsi yang Anda simpan berisi tulisan orang lain, sering kali beserta nama mereka. Hormati privasi mereka jika Anda membagikan file ini.
 - Obrolan langsung yang disimpan berasal dari situs siaran dan berisi tulisan penonton beserta nama mereka. Hormati privasi mereka jika Anda memberikannya kepada orang lain.
 - File untuk memindahkan unduhan ke Mac lain berisi tautan dan bagian yang sudah diunduh. Berikan hanya kepada orang yang Anda percaya.
@@ -65,6 +66,7 @@ Untuk menemukan video dan mengambil alih unduhan, ekstensi memerlukan akses ke h
 - Saat Anda menyimpan video selagi diputar, ekstensi membaca data video dan suara tak terenkripsi yang diterima halaman dan meneruskannya ke aplikasi. Ini hanya dilakukan untuk video yang Anda pilih, dan berhenti saat Anda menghentikannya atau menutup halaman.
 - Jika Anda memilih menyimpan halaman web, ekstensi membaca apa yang ditampilkan halaman saat itu, termasuk konten yang hanya terlihat setelah masuk, dan meneruskannya ke aplikasi. Gambar dan font yang kurang diambil tanpa sesi masuk Anda. Periksa file sebelum memberikannya kepada orang lain.
 - Jika Douyin memberi ekstensi alamat yang hanya berfungsi di pemutarnya sendiri, ekstensi membuka halaman video itu di tab latar belakang tanpa suara, membaca alamat biasa di sana, lalu menutup tab.
+- Jika Anda membuka jendela ekstensi saat aplikasi berjalan, jendela itu menampilkan nama dan kemajuan unduhan yang belum selesai. Ekstensi tidak menyimpannya.
 
 Kegunaan setiap izin:
 
@@ -99,6 +101,7 @@ Ekstensi tidak berjalan di jendela pribadi kecuali Anda mengizinkannya di pengat
 
 - Saat memilih file dari tautan, daftar file diminta dari GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain, atau server yang Anda masukkan.
 - Saat membuang segmen sponsor, empat karakter pertama dari sidik jari (SHA-256) ID video YouTube dikirim ke sponsor.ajay.app. Aplikasi mencari video Anda di Mac Anda.
+- Judul pilihan komunitas nonaktif sampai Anda mengaktifkannya. Fitur ini mengirim empat karakter pertama dari sidik jari (SHA-256) ID video YouTube ke sponsor.ajay.app dan menanyakan judul asli ke YouTube.
 - Langganan menghubungi setiap alamat yang Anda ikuti sekali per jam selama aplikasi terbuka.
 - Jika Anda meminta diberi tahu saat file berubah, aplikasi menanyakan situsnya sekali sehari selama aplikasi terbuka.
 - Pencarian lirik mengirim judul lagu dan, jika diketahui, artisnya ke lrclib.net. Deskripsi, komentar, dan komentar melayang berasal dari situs videonya.
@@ -109,6 +112,7 @@ Ekstensi tidak berjalan di jendela pribadi kecuali Anda mengizinkannya di pengat
 - Jika Anda mengaktifkan daftar tracker publik, daftar itu diunduh dari GitHub sekali sehari. Torrent pribadi tidak menggunakannya.
 - Jika Anda mengaktifkan pemeriksaan versi, aplikasi menanyakan nomor versi terbaru ke GitHub sekali sehari.
 - Saat Anda memperbarui aplikasi, aplikasi diunduh dari GitHub. Mesin video diunduh dari PyPI saat Anda mengeklik, atau sekali sehari jika Anda mengaktifkannya.
+- Halaman file sistem menanyakan model dan versi iPhone dan iPad ke ipsw.me, dan versi macOS ke Apple. Filenya berasal dari Apple.
 - “Periksa koneksi” menghubungi situs unduhan. Jika gagal, aplikasi juga membuka halaman uji di captive.apple.com untuk mengetahui apakah masalahnya ada di jaringan Anda. Mengunduh galeri akan menghubungi situsnya dan server yang menyimpan gambar.
 - Plugin dapat menghubungi situs yang dinyatakannya. Aplikasi menampilkan situs-situs ini sebelum Anda menambahkan plugin.
 - Setiap layanan ini melihat alamat IP Anda dan waktu permintaan. Aplikasi tidak menyertakan nama, alamat email, atau nomor perangkat. Jika Anda tidak memakai suatu fitur, layanannya tidak dihubungi.
@@ -123,6 +127,7 @@ Ekstensi tidak berjalan di jendela pribadi kecuali Anda mengizinkannya di pengat
 - Transfer antara dua aplikasi dienkripsi, kecuali perangkat lain menonaktifkannya. Halaman untuk browser tidak dienkripsi, jadi gunakan hanya di jaringan tepercaya.
 - Jika Anda menghubungkan NAS, tautan yang Anda kirim dan daftar unduhan disimpan di sana, dan NAS sendiri yang menghubungi situs. Kunci tetap ada di folder FluxLocal sampai Anda memutuskan NAS. Permintaan ditandatangani tetapi tidak dienkripsi. Server tidak mengirim apa pun kepada pembuatnya.
 - Jika Anda mengaktifkan podcast untuk ponsel, Mac menyediakan file yang Anda tambahkan di jaringan lokal. Siapa pun di jaringan itu yang memiliki alamatnya dapat memutar dan menyalinnya, dan koneksinya tidak dienkripsi. Ini berakhir saat Anda mematikannya, mengeluarkan file, mencabut akses, atau menutup aplikasi.
+- Jika Anda mengizinkan TV atau tablet memutar unduhan, Mac menawarkan video dan musik yang selesai ke jaringan lokal Anda. Nama pengguna dan kata sandi diperlukan, tetapi koneksinya tidak dienkripsi. Perangkat tidak bisa mengubah atau menghapus apa pun. Ini berakhir saat Anda mematikannya atau keluar dari aplikasi.
 - Asisten AI yang Anda hubungkan dapat melihat daftar unduhan Anda. Kebijakan privasi penyedianya berlaku untuk apa yang dilakukannya dengan daftar itu.
 
 ## 9. Yang tidak dilakukan aplikasi

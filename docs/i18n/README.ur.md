@@ -6,40 +6,9 @@
 
 <span dir="rtl">ویب ویڈیوز اپنی پسند کی کوالٹی میں محفوظ کریں، اور بڑے ڈاؤن لوڈ وہیں سے جاری رکھیں جہاں وہ رکے تھے۔</span>
 
-<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-ur.webp" height="54" alt="ڈاؤن لوڈ برائے Mac"></a>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-ur.webp" height="54" alt="ڈاؤن لوڈ برائے Mac"></a>&nbsp;&nbsp;<a href="../languages.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/langs/ur-dark.webp"><img src="../images/langs/ur-light.webp" height="54" alt="اردو · 32 زبانیں"></picture></a>
 
 <sub>macOS 14+ · Apple silicon · Intel · <span dir="rtl">مفت غیر تجارتی استعمال کے لیے</span></sub>
-
-<p align="center" dir="ltr"><a href="../../README.md">English</a> ·
-<b>اردو</b> ·
-<a href="../../README.zh-CN.md">简&NoBreak;体&NoBreak;中&NoBreak;文</a> ·
-<a href="README.es.md">Español</a> ·
-<a href="README.fr.md">Français</a> ·
-<a href="README.de.md">Deutsch</a> ·
-<a href="README.ja.md">日&NoBreak;本&NoBreak;語</a> ·
-<a href="README.pt.md">Português</a> ·
-<a href="README.ru.md">Русский</a></p>
-
-<details>
-<summary>🌐 32 زبانیں</summary>
-
-<br>
-
-<table dir="ltr">
-<tr><td align="center" width="33%"><a href="../../README.md">English</a></td><td align="center" width="33%"><a href="../../README.zh-CN.md">简&NoBreak;体&NoBreak;中&NoBreak;文</a></td><td align="center" width="33%"><a href="README.zh-Hant.md">繁&NoBreak;體&NoBreak;中&NoBreak;文</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.es.md">Español</a></td><td align="center" width="33%"><a href="README.fr.md">Français</a></td><td align="center" width="33%"><a href="README.de.md">Deutsch</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.it.md">Italiano</a></td><td align="center" width="33%"><a href="README.pt.md">Português</a></td><td align="center" width="33%"><a href="README.nl.md">Nederlands</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.sv.md">Svenska</a></td><td align="center" width="33%"><a href="README.pl.md">Polski</a></td><td align="center" width="33%"><a href="README.cs.md">Čeština</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.hu.md">Magyar</a></td><td align="center" width="33%"><a href="README.ro.md">Română</a></td><td align="center" width="33%"><a href="README.el.md">Ελληνικά</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ru.md">Русский</a></td><td align="center" width="33%"><a href="README.uk.md">Українська</a></td><td align="center" width="33%"><a href="README.tr.md">Türkçe</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ar.md">العربية</a></td><td align="center" width="33%"><a href="README.fa.md">فارسی</a></td><td align="center" width="33%"><a href="README.he.md">עברית</a></td></tr>
-<tr><td align="center" width="33%"><b>اردو</b></td><td align="center" width="33%"><a href="README.hi.md">हिन्दी</a></td><td align="center" width="33%"><a href="README.bn.md">বাংলা</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ta.md">தமிழ்</a></td><td align="center" width="33%"><a href="README.th.md">ไทย</a></td><td align="center" width="33%"><a href="README.vi.md">Tiếng Việt</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.id.md">Bahasa Indonesia</a></td><td align="center" width="33%"><a href="README.ms.md">Bahasa Melayu</a></td><td align="center" width="33%"><a href="README.fil.md">Filipino</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ja.md">日&NoBreak;本&NoBreak;語</a></td><td align="center" width="33%"><a href="README.ko.md">한&NoBreak;국&NoBreak;어</a></td><td align="center" width="33%"></td></tr>
-</table>
-
-</details>
 
 <br>
 
@@ -118,6 +87,8 @@
 - جب دوسری ایپس نیٹ ورک استعمال کریں تو رفتار کم کرتا ہے، ڈاؤن لوڈز کے گروپ بناتا ہے، کئی فائلوں کے نام بدلتا ہے اور آرکائیو جانچتا ہے۔
 - مکمل فائلیں آپ کے NAS یا سرور پر اپ لوڈ کرتا ہے، کئی آڈیو ٹریک رکھتا ہے اور لائیو ریکارڈنگ کی حد مقرر کرتا ہے۔
 - آڈیو بکس، کامکس اور پلے لسٹس بناتا ہے، تصویریں بدلتا ہے اور ویب صفحات کا متن محفوظ کرتا ہے۔
+- ویڈیوز کو ڈاؤن لوڈ کے دوران چلاتا ہے، ٹی وی یا ٹیبلٹ پر دکھاتا ہے اور ویڈیو سے پیش منظر شیٹ بناتا ہے۔
+- مکمل macOS انسٹالر اور iPhone کی سسٹم فائلیں ڈاؤن لوڈ کرتا ہے، اور مضامین پڑھ کر آڈیو فائل بناتا ہے۔
 - **نجی۔** نہ اکاؤنٹ، نہ اشتہار، نہ استعمال کا تجزیہ۔ ایکسٹینشن کوکیز نہیں پڑھتی۔
 
 </details>

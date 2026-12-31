@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Data wejścia w życie: 2027-01-08
+Data wejścia w życie: 2027-01-15
 
 ## W skrócie
 
@@ -34,11 +34,12 @@ Ta polityka dotyczy programu Download Manager („aplikacja”) i jego rozszerze
 - Konta zapisane w Opcje → Loginy do witryn. Hasła są w pęku kluczy macOS i służą tylko do wybranych przez ciebie witryn. Nazwa użytkownika i hasło podane dla jednego pobierania pozostają tylko w pamięci do zamknięcia aplikacji.
 - Zapisane hasła do archiwów. Ten plik może odczytać tylko twoje konto na Macu, ale nie jest on zaszyfrowany.
 - Statystyki: ile ukończono każdego dnia z każdej witryny, przez maksymalnie 400 dni. Możesz je wyczyścić na ich stronie.
+- Jeśli nie chcesz zostawiać śladu po pobieraniu, aplikacja po zakończeniu usuwa je z listy, statystyk i kopii listy. Plik pozostaje, a witryna, przeglądarka lub macOS mogą nadal mieć zapis.
 - Mowa do napisów. Jest rozpoznawana na twoim Macu i nigdy nie jest wysyłana. macOS może pobrać model mowy od Apple.
 - Napisy tłumaczy macOS na twoim Macu, a aplikacja niczego nie wysyła. macOS może pobierać języki od Apple.
 - Jeśli pozwolisz Spotlight znajdować pobrane pliki, aplikacja przekaże macOS ich nazwy, położenie, witryny i notatki do wyszukiwania na tym Macu. Po wyłączeniu tej opcji aplikacja je usunie.
 - Kopie zapasowe ustawień, zapisywane tylko tam, gdzie wybierzesz. Zawierają subskrypcje, reguły witryn i foldery, więc traktuj je jako prywatne.
-- Aplikacja przechowuje w folderze FluxLocal kilka ostatnich kopii listy pobrań, aby móc naprawić uszkodzoną listę. Mogą one nadal zawierać pobrania usunięte z listy. Wszystkie kopie możesz usunąć w Plik → Przywróć listę pobierania….
+- Aplikacja przechowuje w folderze FluxLocal kilka ostatnich kopii listy pobrań, aby móc naprawić uszkodzoną listę. Mogą one nadal zawierać pobrania usunięte z listy. Wszystkie kopie możesz usunąć w Zadania → Kopia zapasowa i przenoszenie → Przywróć listę pobierania….
 - Zapisywane komentarze i opisy zawierają teksty innych osób, często z ich nazwami. Szanuj ich prywatność, gdy przekazujesz te pliki dalej.
 - Zapisany czat na żywo pochodzi z witryny transmisji i zawiera wypowiedzi widzów wraz z ich nazwami. Szanuj ich prywatność, jeśli go komuś przekazujesz.
 - Plik do przenoszenia pobrań na innego Maca zawiera linki i pobrane już części. Przekazuj go tylko zaufanym osobom.
@@ -65,6 +66,7 @@ Aby znajdować filmy i przejmować pobieranie, rozszerzenie potrzebuje dostępu 
 - Gdy zapisujesz film podczas odtwarzania, rozszerzenie odczytuje niezaszyfrowane dane obrazu i dźwięku, które odbiera strona, i przekazuje je aplikacji. Robi to tylko dla wybranego filmu i kończy, gdy to zatrzymasz lub zamkniesz stronę.
 - Jeśli zdecydujesz się zapisać stronę internetową, rozszerzenie odczyta to, co strona w tej chwili pokazuje, także treści widoczne tylko po zalogowaniu, i przekaże je aplikacji. Brakujące obrazy i czcionki są pobierane bez Twojego logowania. Sprawdź plik, zanim przekażesz go dalej.
 - Jeśli Douyin poda rozszerzeniu adres działający tylko we własnym odtwarzaczu, rozszerzenie otwiera stronę tego filmu w wyciszonej karcie w tle, odczytuje tam zwykły adres i zamyka kartę.
+- Jeśli otworzysz okno rozszerzenia, gdy aplikacja działa, pokaże ono nazwy i postęp niedokończonych pobierań. Rozszerzenie ich nie zapisuje.
 
 Do czego służy każde uprawnienie:
 
@@ -99,6 +101,7 @@ Rozszerzenie nie działa w oknach prywatnych, chyba że pozwolisz na to w ustawi
 
 - Przy wybieraniu plików z linku lista plików jest pobierana z GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain lub z podanego przez ciebie serwera.
 - Przy usuwaniu fragmentów sponsorowanych pierwsze cztery znaki odcisku (SHA-256) identyfikatora filmu z YouTube są wysyłane do sponsor.ajay.app. Aplikacja odnajduje twój film na twoim Macu.
+- Tytuły wybrane przez społeczność są wyłączone, dopóki ich nie włączysz. Wysyłają do sponsor.ajay.app pierwsze cztery znaki odcisku (SHA-256) identyfikatora filmu z YouTube i pytają YouTube o oryginalny tytuł.
 - Subskrypcje sprawdzają każdy subskrybowany adres raz na godzinę, gdy aplikacja jest otwarta.
 - Jeśli poprosisz o powiadomienie, gdy plik się zmieni, aplikacja sprawdza jego witrynę raz dziennie, dopóki jest otwarta.
 - Wyszukiwanie tekstu utworu wysyła do lrclib.net tytuł i wykonawcę, jeśli jest znany. Opisy, komentarze i pływające komentarze pochodzą z witryny filmu.
@@ -109,6 +112,7 @@ Rozszerzenie nie działa w oknach prywatnych, chyba że pozwolisz na to w ustawi
 - Jeśli włączysz publiczną listę trackerów, jest ona pobierana z GitHub raz dziennie. Prywatne torrenty jej nie używają.
 - Jeśli włączysz sprawdzanie wersji, aplikacja raz dziennie pyta GitHub o numer najnowszej wersji.
 - Podczas aktualizacji aplikacja jest pobierana z GitHub. Silnik wideo jest pobierany z PyPI po kliknięciu albo raz dziennie, jeśli to włączysz.
+- Strona plików systemowych pyta ipsw.me o modele i wersje iPhone’a i iPada, a Apple o wersje macOS. Pliki pochodzą od Apple.
 - „Sprawdź połączenie” łączy się z witryną pobierania. Jeśli to się nie uda, otwiera też stronę testową captive.apple.com, aby ustalić, czy problem leży w twojej sieci. Pobieranie galerii łączy z jej witryną i serwerami przechowującymi obrazy.
 - Wtyczki mogą łączyć się z witrynami, które deklarują. Aplikacja pokazuje te witryny przed dodaniem wtyczki.
 - Każda z tych usług widzi twój adres IP i czas żądania. Aplikacja nie dołącza imienia, adresu e-mail ani numeru urządzenia. Jeśli nie używasz danej funkcji, jej usługa nie jest kontaktowana.
@@ -123,6 +127,7 @@ Rozszerzenie nie działa w oknach prywatnych, chyba że pozwolisz na to w ustawi
 - Transfery między dwiema aplikacjami są szyfrowane, chyba że drugie urządzenie to wyłączyło. Strona dla przeglądarek nie jest szyfrowana, więc używaj jej tylko w zaufanych sieciach.
 - Jeśli połączysz NAS, wysłane do niego linki i lista pobrań są przechowywane na nim, a NAS sam łączy się z witrynami. Klucz pozostaje w folderze FluxLocal, dopóki nie odłączysz NAS. Żądania są podpisane, ale nie szyfrowane. Serwer nic nie wysyła autorowi.
 - Jeśli włączysz podcast na telefon, Mac udostępnia dodane pliki w sieci lokalnej. Każdy w tej sieci, kto ma adres, może je odtwarzać i kopiować, a połączenie nie jest szyfrowane. Udostępnianie kończy się, gdy wyłączysz tę funkcję, usuniesz pliki, cofniesz dostęp lub zamkniesz aplikację.
+- Jeśli pozwolisz telewizorowi lub tabletowi odtwarzać pobrane pliki, Mac udostępni ukończone filmy i muzykę w sieci lokalnej. Wymagane są nazwa użytkownika i hasło, ale połączenie nie jest szyfrowane. Urządzenia nie mogą niczego zmienić ani usunąć. Kończy się to, gdy wyłączysz tę funkcję lub zamkniesz aplikację.
 - Podłączony asystent AI widzi twoją listę pobierania. Do tego, co z nią zrobi, stosuje się polityka prywatności jego dostawcy.
 
 ## 9. Czego aplikacja nie robi

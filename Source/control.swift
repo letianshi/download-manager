@@ -139,7 +139,7 @@ extension Model{
   if let g=Magnet(t){addMagnet(g);return items.first{$0.btHash==g.hash}?.id.uuidString}
   guard let u=URL(string:t),["http","https","ftp"].contains(u.scheme?.lowercased() ?? ""),u.host != nil,u.user==nil,u.password==nil else{return nil}
   if let old=items.first(where:{$0.url==u && $0.file==nil}){return old.id.uuidString}
-  let raw=u.lastPathComponent.replacingOccurrences(of:"/",with:"_").replacingOccurrences(of:":",with:"_"),stream=video || ["m3u8","mpd"].contains(u.pathExtension.lowercased())
+  let raw=u.lastPathComponent.replacingOccurrences(of:"/",with:"_").replacingOccurrences(of:":",with:"_"),stream=video || ["m3u8","mpd"].contains(u.pathExtension.lowercased()) || FileTools.tube(u)
   let given=name.map{Torrent.fileName(($0 as NSString).lastPathComponent)}
   let base=given ?? (raw.isEmpty || raw.hasPrefix(".") || raw.utf8.count>200 ? "download":raw)
   var x=Item(url:u,name:stream ? (base as NSString).deletingPathExtension+".mp4":base,count:conn(u),speedLimit:rate,stream:stream)

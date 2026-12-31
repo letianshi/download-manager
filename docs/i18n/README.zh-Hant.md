@@ -6,40 +6,9 @@
 
 用想要的畫質存下網頁影片，大檔案中斷了也能接著下載。
 
-<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-zh-Hant.webp" height="54" alt="下載 Mac 版"></a>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-zh-Hant.webp" height="54" alt="下載 Mac 版"></a>&nbsp;&nbsp;<a href="../languages.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/langs/zh-Hant-dark.webp"><img src="../images/langs/zh-Hant-light.webp" height="54" alt="繁體中文 · 32 種語言"></picture></a>
 
 <sub>macOS 14+ · Apple silicon · Intel · 免費 僅限非商業用途</sub>
-
-<p align="center" dir="ltr"><a href="../../README.md">English</a> ·
-<b>繁&NoBreak;體&NoBreak;中&NoBreak;文</b> ·
-<a href="../../README.zh-CN.md">简&NoBreak;体&NoBreak;中&NoBreak;文</a> ·
-<a href="README.es.md">Español</a> ·
-<a href="README.fr.md">Français</a> ·
-<a href="README.de.md">Deutsch</a> ·
-<a href="README.ja.md">日&NoBreak;本&NoBreak;語</a> ·
-<a href="README.pt.md">Português</a> ·
-<a href="README.ru.md">Русский</a></p>
-
-<details>
-<summary>🌐 32 種語言</summary>
-
-<br>
-
-<table dir="ltr">
-<tr><td align="center" width="33%"><a href="../../README.md">English</a></td><td align="center" width="33%"><a href="../../README.zh-CN.md">简&NoBreak;体&NoBreak;中&NoBreak;文</a></td><td align="center" width="33%"><b>繁&NoBreak;體&NoBreak;中&NoBreak;文</b></td></tr>
-<tr><td align="center" width="33%"><a href="README.es.md">Español</a></td><td align="center" width="33%"><a href="README.fr.md">Français</a></td><td align="center" width="33%"><a href="README.de.md">Deutsch</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.it.md">Italiano</a></td><td align="center" width="33%"><a href="README.pt.md">Português</a></td><td align="center" width="33%"><a href="README.nl.md">Nederlands</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.sv.md">Svenska</a></td><td align="center" width="33%"><a href="README.pl.md">Polski</a></td><td align="center" width="33%"><a href="README.cs.md">Čeština</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.hu.md">Magyar</a></td><td align="center" width="33%"><a href="README.ro.md">Română</a></td><td align="center" width="33%"><a href="README.el.md">Ελληνικά</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ru.md">Русский</a></td><td align="center" width="33%"><a href="README.uk.md">Українська</a></td><td align="center" width="33%"><a href="README.tr.md">Türkçe</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ar.md">العربية</a></td><td align="center" width="33%"><a href="README.fa.md">فارسی</a></td><td align="center" width="33%"><a href="README.he.md">עברית</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ur.md">اردو</a></td><td align="center" width="33%"><a href="README.hi.md">हिन्दी</a></td><td align="center" width="33%"><a href="README.bn.md">বাংলা</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ta.md">தமிழ்</a></td><td align="center" width="33%"><a href="README.th.md">ไทย</a></td><td align="center" width="33%"><a href="README.vi.md">Tiếng Việt</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.id.md">Bahasa Indonesia</a></td><td align="center" width="33%"><a href="README.ms.md">Bahasa Melayu</a></td><td align="center" width="33%"><a href="README.fil.md">Filipino</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ja.md">日&NoBreak;本&NoBreak;語</a></td><td align="center" width="33%"><a href="README.ko.md">한&NoBreak;국&NoBreak;어</a></td><td align="center" width="33%"></td></tr>
-</table>
-
-</details>
 
 <br>
 
@@ -116,6 +85,8 @@ Wi-Fi 斷了，或 Mac 睡眠了？App 會自己接著下載。你也可以先�
 - 其他 App 使用網路時自動放慢，還能替下載分組、批次改名和檢查壓縮檔。
 - 下載好的檔案可以自動傳到自己的 NAS 或伺服器；一部影片可以保留幾條音軌；直播可以限制錄製時間。
 - 合成有聲書、漫畫檔案和播放列表，轉換圖片，把網頁正文存成文字。
+- 影片可以邊下載邊看，也能在電視或平板上看，還能把一部影片做成預覽圖。
+- 下載 macOS 安裝器和 iPhone 系統檔案，把文章讀成音訊。
 - **保護隱私。** 不用註冊，沒有廣告，不收集使用資料。擴充功能不讀取 Cookie。
 
 </details>

@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-În vigoare de la: 2027-01-08
+În vigoare de la: 2027-01-15
 
 ## Pe scurt
 
@@ -34,11 +34,12 @@ Această politică se aplică pentru Download Manager („aplicația”) și pen
 - Conturile pe care le salvezi în Opțiuni → Autentificări pe site-uri. Parolele sunt în portcheiul macOS și se folosesc doar pentru site-urile alese de tine. Numele de utilizator și parola introduse pentru o singură descărcare rămân doar în memorie, până când închizi aplicația.
 - Parolele de arhive pe care le salvezi. Doar contul tău de Mac poate citi fișierul, dar acesta nu este criptat.
 - Statistici: cât s-a terminat în fiecare zi de pe fiecare site, timp de cel mult 400 de zile. Le poți șterge pe pagina lor.
+- Dacă alegeți să nu păstrați nicio urmă a unei descărcări, aplicația o elimină din listă, din statistici și din copiile listei când se termină. Fișierul rămâne, iar site-ul, browserul sau macOS pot avea în continuare o înregistrare.
 - Vorbirea pentru subtitrări. Este recunoscută pe Mac-ul tău și nu este încărcată niciodată. macOS poate descărca un model de vorbire de la Apple.
 - Subtitrările sunt traduse de macOS pe Mac-ul dvs., iar aplicația nu încarcă nimic. macOS poate descărca limbi de la Apple.
 - Dacă permiteți ca Spotlight să găsească descărcările, aplicația transmite către macOS numele, locațiile, site-urile și notele lor pentru căutarea pe acest Mac. Când dezactivați opțiunea, aplicația le elimină.
 - Copiile de rezervă ale setărilor, salvate doar unde alegi tu. Ele conțin abonamentele, regulile pentru site-uri și dosarele tale, așa că tratează-le ca private.
-- Aplicația păstrează în dosarul FluxLocal câteva copii recente ale listei de descărcări, pentru a putea repara o listă deteriorată. Ele pot conține încă descărcări pe care le-ați șters din listă. Puteți șterge toate copiile din Fișier → Restaurează lista de descărcări….
+- Aplicația păstrează în dosarul FluxLocal câteva copii recente ale listei de descărcări, pentru a putea repara o listă deteriorată. Ele pot conține încă descărcări pe care le-ați șters din listă. Puteți șterge toate copiile din Sarcini → Copie de rezervă și mutare → Restaurează lista de descărcări….
 - Comentariile și descrierile pe care le salvați conțin textele altor persoane, adesea cu numele lor. Respectați-le intimitatea dacă dați mai departe aceste fișiere.
 - Un chat live salvat provine de pe site-ul transmisiunii și conține ce au scris spectatorii, cu numele lor. Respectați-le viața privată dacă îl transmiteți altcuiva.
 - Fișierul pentru mutarea descărcărilor pe alt Mac conține linkurile și părțile descărcate până acum. Dați-l doar persoanelor de încredere.
@@ -65,6 +66,7 @@ Pentru a găsi videoclipuri și a prelua descărcări, extensia are nevoie de ac
 - Când salvezi un videoclip în timpul redării, extensia citește datele video și audio necriptate pe care le primește pagina și le transmite aplicației. Face asta doar pentru videoclipul ales și se oprește când o oprești sau închizi pagina.
 - Dacă alegeți să salvați o pagină web, extensia citește ce arată pagina în acel moment, inclusiv conținutul vizibil doar după autentificare, și îl transmite aplicației. Imaginile și fonturile care lipsesc sunt preluate fără autentificarea dvs. Verificați fișierul înainte de a-l da mai departe.
 - Dacă Douyin îi dă extensiei o adresă care merge doar în playerul propriu, extensia deschide pagina videoclipului într-o filă fără sunet în fundal, citește acolo adresa obișnuită și închide fila.
+- Dacă deschideți fereastra extensiei în timp ce aplicația rulează, aceasta arată numele și progresul descărcărilor neterminate. Extensia nu le păstrează.
 
 La ce folosește fiecare permisiune:
 
@@ -99,6 +101,7 @@ Extensia nu funcționează în ferestre private decât dacă permiți asta în s
 
 - Când alegi fișiere dintr-un link, lista de fișiere este cerută de la GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain sau de la serverul introdus de tine.
 - Când elimini segmentele sponsorizate, primele patru caractere ale unei amprente (SHA-256) a ID-ului videoclipului YouTube sunt trimise la sponsor.ajay.app. Aplicația îți găsește videoclipul pe Mac-ul tău.
+- Titlurile alese de comunitate sunt dezactivate până când le activați. Ele trimit la sponsor.ajay.app primele patru caractere ale unei amprente (SHA-256) a ID-ului videoclipului YouTube și cer de la YouTube titlul original.
 - Abonamentele contactează fiecare adresă la care te-ai abonat o dată pe oră, cât timp aplicația este deschisă.
 - Dacă cereți să fiți anunțat când se schimbă un fișier, aplicația verifică site-ul acestuia o dată pe zi cât timp este deschisă.
 - Căutarea versurilor trimite la lrclib.net titlul și, dacă este cunoscut, artistul. Descrierile, comentariile și comentariile plutitoare provin de pe site-ul videoclipului.
@@ -109,6 +112,7 @@ Extensia nu funcționează în ferestre private decât dacă permiți asta în s
 - Dacă activezi lista publică de trackere, ea se descarcă de pe GitHub o dată pe zi. Torrentele private nu o folosesc.
 - Dacă activezi verificarea versiunii, aplicația întreabă GitHub o dată pe zi care este cel mai nou număr de versiune.
 - Când actualizați aplicația, aceasta se descarcă de pe GitHub. Motorul video se descarcă de pe PyPI când faceți clic sau o dată pe zi, dacă activați opțiunea.
+- Pagina pentru fișiere de sistem întreabă ipsw.me despre modelele și versiunile de iPhone și iPad, iar compania Apple despre versiunile macOS. Fișierele vin de la Apple.
 - „Verifică conexiunea” contactează site-ul descărcării. Dacă nu reușește, deschide și o pagină de test la captive.apple.com, pentru a afla dacă problema este în rețeaua dvs. Descărcarea unei galerii contactează site-ul ei și serverele care păstrează imaginile.
 - Pluginurile pot contacta site-urile pe care le declară. Aplicația arată aceste site-uri înainte să adaugi un plugin.
 - Fiecare dintre aceste servicii vede adresa ta IP și ora cererii. Aplicația nu trimite odată cu ea nume, adresă de e-mail sau număr de dispozitiv. Dacă nu folosești o funcție, serviciul ei nu este contactat.
@@ -123,6 +127,7 @@ Extensia nu funcționează în ferestre private decât dacă permiți asta în s
 - Transferurile între două aplicații sunt criptate, dacă celălalt dispozitiv nu a dezactivat acest lucru. Pagina pentru browsere nu este criptată, deci folosiți-o doar în rețele de încredere.
 - Dacă conectați un NAS, linkurile trimise și lista de descărcări se păstrează acolo, iar NAS-ul contactează singur site-urile. Cheia rămâne în dosarul FluxLocal până când deconectați NAS-ul. Cererile sunt semnate, dar nu criptate. Serverul nu trimite nimic autorului.
 - Dacă activați podcastul pentru telefon, Mac-ul oferă în rețeaua locală fișierele adăugate. Oricine din acea rețea are adresa le poate reda și copia, iar conexiunea nu este criptată. Acest lucru încetează când dezactivați funcția, eliminați fișierele, revocați accesul sau închideți aplicația.
+- Dacă permiteți unui televizor sau unei tablete să redea descărcările, Mac-ul oferă videoclipurile și muzica finalizate în rețeaua locală. Sunt necesare un nume de utilizator și o parolă, dar conexiunea nu este criptată. Dispozitivele nu pot modifica sau șterge nimic. Aceasta se încheie când dezactivați funcția sau închideți aplicația.
 - Un asistent AI pe care îl conectezi poate vedea lista ta de descărcări. Pentru ce face cu ea se aplică politica de confidențialitate a furnizorului său.
 
 ## 9. Ce nu face aplicația

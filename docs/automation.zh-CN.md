@@ -2,7 +2,7 @@
 
 [English](automation.md) | 简体中文 | [返回 README](../README.zh-CN.md)
 
-在“下载 → 手机和命令行”里打开。它们可以查看、添加、暂停和继续下载，不能删除任务、读取文件或修改设置。
+在“下载 → 手机和其他设备 → 手机和命令行”里打开。它们可以查看、添加、暂停和继续下载，不能删除任务、读取文件或修改设置。
 
 ```bash
 "/Applications/Download Manager.app/Contents/Resources/dm" add https://example.org/file.zip

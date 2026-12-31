@@ -6,40 +6,9 @@
 
 Αποθηκεύετε βίντεο από τον ιστό στην ποιότητα που θέλετε και συνεχίζετε τις μεγάλες λήψεις από εκεί που σταμάτησαν.
 
-<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-el.webp" height="54" alt="Λήψη για Mac"></a>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-el.webp" height="54" alt="Λήψη για Mac"></a>&nbsp;&nbsp;<a href="../languages.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/langs/el-dark.webp"><img src="../images/langs/el-light.webp" height="54" alt="Ελληνικά · 32 γλώσσες"></picture></a>
 
 <sub>macOS 14+ · Apple silicon · Intel · Δωρεάν για μη εμπορική χρήση</sub>
-
-<p align="center" dir="ltr"><a href="../../README.md">English</a> ·
-<b>Ελληνικά</b> ·
-<a href="../../README.zh-CN.md">简&NoBreak;体&NoBreak;中&NoBreak;文</a> ·
-<a href="README.es.md">Español</a> ·
-<a href="README.fr.md">Français</a> ·
-<a href="README.de.md">Deutsch</a> ·
-<a href="README.ja.md">日&NoBreak;本&NoBreak;語</a> ·
-<a href="README.pt.md">Português</a> ·
-<a href="README.ru.md">Русский</a></p>
-
-<details>
-<summary>🌐 32 γλώσσες</summary>
-
-<br>
-
-<table dir="ltr">
-<tr><td align="center" width="33%"><a href="../../README.md">English</a></td><td align="center" width="33%"><a href="../../README.zh-CN.md">简&NoBreak;体&NoBreak;中&NoBreak;文</a></td><td align="center" width="33%"><a href="README.zh-Hant.md">繁&NoBreak;體&NoBreak;中&NoBreak;文</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.es.md">Español</a></td><td align="center" width="33%"><a href="README.fr.md">Français</a></td><td align="center" width="33%"><a href="README.de.md">Deutsch</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.it.md">Italiano</a></td><td align="center" width="33%"><a href="README.pt.md">Português</a></td><td align="center" width="33%"><a href="README.nl.md">Nederlands</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.sv.md">Svenska</a></td><td align="center" width="33%"><a href="README.pl.md">Polski</a></td><td align="center" width="33%"><a href="README.cs.md">Čeština</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.hu.md">Magyar</a></td><td align="center" width="33%"><a href="README.ro.md">Română</a></td><td align="center" width="33%"><b>Ελληνικά</b></td></tr>
-<tr><td align="center" width="33%"><a href="README.ru.md">Русский</a></td><td align="center" width="33%"><a href="README.uk.md">Українська</a></td><td align="center" width="33%"><a href="README.tr.md">Türkçe</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ar.md">العربية</a></td><td align="center" width="33%"><a href="README.fa.md">فارسی</a></td><td align="center" width="33%"><a href="README.he.md">עברית</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ur.md">اردو</a></td><td align="center" width="33%"><a href="README.hi.md">हिन्दी</a></td><td align="center" width="33%"><a href="README.bn.md">বাংলা</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ta.md">தமிழ்</a></td><td align="center" width="33%"><a href="README.th.md">ไทย</a></td><td align="center" width="33%"><a href="README.vi.md">Tiếng Việt</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.id.md">Bahasa Indonesia</a></td><td align="center" width="33%"><a href="README.ms.md">Bahasa Melayu</a></td><td align="center" width="33%"><a href="README.fil.md">Filipino</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ja.md">日&NoBreak;本&NoBreak;語</a></td><td align="center" width="33%"><a href="README.ko.md">한&NoBreak;국&NoBreak;어</a></td><td align="center" width="33%"></td></tr>
-</table>
-
-</details>
 
 <br>
 
@@ -116,6 +85,8 @@
 - Επιβραδύνει όταν άλλες εφαρμογές χρησιμοποιούν το δίκτυο, ομαδοποιεί λήψεις, μετονομάζει πολλά αρχεία και ελέγχει αρχεία συμπίεσης.
 - Μεταφορτώνει ολοκληρωμένα αρχεία στο NAS ή στον διακομιστή σας, κρατά πολλά κανάλια ήχου και περιορίζει τις ζωντανές εγγραφές.
 - Δημιουργεί ηχητικά βιβλία, κόμικ και λίστες αναπαραγωγής, μετατρέπει εικόνες και αποθηκεύει το κείμενο ιστοσελίδων.
+- Αναπαράγει βίντεο ενώ κατεβαίνουν, τα δείχνει στην τηλεόραση ή το tablet και κάνει ένα βίντεο φύλλο προεπισκόπησης.
+- Κατεβάζει προγράμματα εγκατάστασης macOS και αρχεία συστήματος iPhone, και διαβάζει άρθρα σε αρχείο ήχου.
 - **Ιδιωτικό.** Χωρίς λογαριασμό, διαφημίσεις ή ανάλυση χρήσης. Η επέκταση δεν διαβάζει cookies.
 
 </details>

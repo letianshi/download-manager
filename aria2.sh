@@ -1,7 +1,7 @@
 #!/bin/bash
 # Copyright ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠(c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
 # 下载官方源代码并编译 BT 下载用的 aria2，结果是 vendor/aria2c；ARCH=x86_64 bash aria2.sh 编译 Intel 版，结果在 vendor-x86_64
-# 只加了一处改动，见 aria2.patch（GPL 2.0 或更高版本），只用 macOS 系统库；作为独立程序运行
+# 只加了几处改动（拒绝指定的客户端和 IP、手动添加连接对象），见 aria2.patch（GPL 2.0 或更高版本），只用 macOS 系统库；作为独立程序运行
 set -euo pipefail
 cd "$(dirname "$0")";export DEVELOPER_DIR=/Library/Developer/CommandLineTools MACOSX_DEPLOYMENT_TARGET=14.0
 A=${ARCH:-arm64};D=vendor;H=;[ $A = arm64 ] || { D=vendor-$A;H=--host=$A-apple-darwin; };mkdir -p $D

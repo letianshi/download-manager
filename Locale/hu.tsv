@@ -1110,3 +1110,68 @@ http 不加密，只能用在自己家里的网络。	A http nem titkosított, e
 正在保存，请稍后再试	A mentés már folyik. Próbálja meg kicsit később.
 正在从视频页取下载地址…	Cím lekérése a videó oldaláról…
 @menuText	Az oldal szövegének mentése a Download Manager segítségével
+修改筛选词…	Kulcsszavak szerkesztése…
+筛选	Szűrés
+不连接的 IP	Letiltott IP-címek
+不连接的 IP…	Letiltott IP-címek…
+需要登录或已过期	Bejelentkezés szükséges, vagy a link lejárt
+服务器返回 {}	A kiszolgáló válasza: {}
+没有可以朗读的文字	Nincs felolvasható szöveg
+YouTube 视频换成网友投票选出的标题（DeArrow）	Közösség által választott címek használata a YouTube-videókhoz (DeArrow)
+用来去掉夸张的标题。会把视频编号的加密摘要前四位发给 sponsor.ajay.app，自己改过名字的不会换。	Lecseréli a kattintásvadász címeket. A videó azonosítójából készült ujjlenyomat első négy karaktere a sponsor.ajay.app címre kerül. Az Ön által beírt nevek megmaradnak.
+没有在这个网页里找到视频	Ezen az oldalon nem található videó
+边下边看	Lejátszás letöltés közben
+打开原网页重新获取地址	Forrásoldal megnyitása új linkért
+下载网页里的视频，或 m3u8、mpd 链接	Az oldalon lévő videó, illetve m3u8 vagy mpd link letöltése
+下载系统文件	Rendszerfájlok letöltése
+下载系统文件…	Rendszerfájlok letöltése…
+在电视和平板上看	Nézés tévén és táblagépen
+在电视和平板上看…	Nézés tévén és táblagépen…
+从网站获取	Letöltés webhelyről
+备份与搬家	Mentés és átköltöztetés
+自动处理	Automatizálás
+手机和其他设备	Telefon és más eszközök
+工具	Eszközök
+链接和网络	Link és hálózat
+手动添加连接对象…	Partnerek kézi hozzáadása…
+转换和编辑	Átalakítás és szerkesztés
+做成预览图	Előnézeti lap készítése
+读成音频	Felolvasás hangfájlba
+把所有选项恢复成默认？	Visszaállítja az összes beállítást?
+网站规则、代理、自动命名等设置也会清掉。站点登录、下载列表和文件不受影响。	A webhelyszabályok, proxyk, elnevezési szabályok és hasonló beállítások is törlődnek. A webhelyek bejelentkezései, a letöltési lista és a fájljai nem változnak.
+粘贴链接，把链接拖进来，或者在浏览器里点下载。	Illesszen be egy linket, húzza ide, vagy kattintson egy letöltésre a böngészőben.
+发送到	Küldés ide
+检查	Ellenőrzés
+还没有下载	Még nincsenek letöltések
+从头开始录	Felvétel az elejétől
+网站保留了回看内容时才有用，否则从现在开始录。	Csak akkor működik, ha a webhely megőrzi az adás korábbi részeit. Egyébként a felvétel most kezdődik.
+让同一 Wi-Fi 里的设备播放下载好的视频和音乐	Az azonos Wi-Fi-n lévő eszközök lejátszhatják a letöltött videókat és zenéket
+在电视、平板或手机的播放器里（例如 VLC、Infuse、Kodi）添加 WebDAV 服务器，填下面的地址、用户名和密码。只能看，不能改或删。	A tévén, táblagépen vagy telefonon lévő lejátszóban (például VLC, Infuse vagy Kodi) adjon hozzá egy WebDAV-kiszolgálót az alábbi címmel, felhasználónévvel és jelszóval. A fájlok lejátszhatók, de nem módosíthatók és nem törölhetők.
+换一个密码	Új jelszó
+内容没有加密传送，请只在信任的网络使用。Mac 睡眠时看不了。	A fájlok titkosítás nélkül kerülnek átvitelre, ezért csak megbízható hálózaton használja. Nem működik, amíg a Mac alszik.
+减轻画面抖动	Képremegés csökkentése
+四周会裁掉一小圈	A széleket kissé levágja
+没有连上，请检查网络后重试	Nem sikerült csatlakozni. Ellenőrizze a hálózatot, és próbálja újra.
+没有可以下载的版本	Nincs letölthető verzió
+机型	Modell
+苹果还允许安装	Az Apple még engedélyezi a telepítését
+苹果已不允许安装	Az Apple már nem engedélyezi a telepítését
+下载后打开，会在“应用程序”里放一个 macOS 安装器，可以用来升级、重装或做成启动 U 盘。	Letöltés után nyissa meg a fájlt, hogy a macOS telepítője az Alkalmazások mappába kerüljön. Frissítéshez, újratelepítéshez vagy indítható USB-meghajtó készítéséhez használható.
+用访达或“Apple 配置器”安装。型号和版本来自 ipsw.me，文件从苹果的服务器下载，下完会核对校验值。	Telepítse a Finderrel vagy az Apple Configuratorral. A modellek és verziók forrása az ipsw.me. A fájl az Apple kiszolgálóiról érkezik, és az ellenőrzőösszegét is megvizsgáljuk.
+系统	Rendszer
+重试	Újra
+这个文件不能边下边看，请等下载完成后打开	Ez a fájl nem játszható le letöltés közben. Nyissa meg, amikor a letöltés befejeződött.
+写成 地址:端口，用空格分隔，例如 203.0.113.5:6881	Írja cím:port formában, szóközzel elválasztva, például 203.0.113.5:6881
+没有看懂这些地址，请写成 地址:端口	Ezek a címek nem értelmezhetők. Írja őket cím:port formában.
+请在打开的网页里重新点一次下载	A megnyílt oldalon kattintson újra a letöltésre
+下完后不留下记录	Ne maradjon nyoma a befejezés után
+下完后从列表里移除，也不计入统计。文件会留着。	A letöltés lekerül a listáról, és nem számít bele a statisztikába. A fájl megmarad.
+网页，会找里面的视频	Weboldal. A rajta lévő videó lesz letöltve.
+查看大小	Méretek lekérdezése
+BT 下载不和这些地址连接。每行一个，可以写成 1.2.3.4、1.2.3.0/24 或 1.2.3.4-1.2.3.9，也可以读取常见的屏蔽名单文件。	A torrentek soha nem kapcsolódnak ezekhez a címekhez. Soronként egy: 1.2.3.4, 1.2.3.0/24 vagy 1.2.3.4-1.2.3.9. A szokásos tiltólistafájlok is betölthetők.
+名单很长，这里不显示内容。	A lista hosszú, ezért itt nem jelenik meg.
+从文件读取…	Betöltés fájlból…
+没有找到可用的地址	Nem található használható cím
+{} 段地址	Címtartományok: {}
+改动从下一次开始的 BT 下载生效。	A módosítások az ezután indított torrentekre érvényesek.
+有 {} 行没有看懂，请检查	Nem értelmezhető sorok: {}. Ellenőrizze őket.

@@ -113,12 +113,6 @@ extension Model{
   guard p.runModal() == .OK,let f=p.url,let i=items.firstIndex(where:{$0.id==x.id}) else{return}
   items[i].file=f;items[i].folder=f.deletingLastPathComponent();items[i].name=f.lastPathComponent;save();Lost.shared.look()
  }
- @ViewBuilder func lostMenu(_ x:Item)->some View{
-  if x.file != nil{
-   if Lost.gone.contains(x.id){Button("文件移到了别处…"){self.relocate(x)}}
-   if again(x){Button("重新下载"){self.refetch(self.selected.contains(x.id) ? self.chosen:[x])}}
-  }
- }
 }
 // 分组：把⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠一批下载放在一起，整组停止或继续。没有任务的分组自然消失
 extension Model{

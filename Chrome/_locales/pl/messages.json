@@ -75,582 +75,597 @@
 "message": "Plik"
 },
 "s12": {
-"message": "Źródło"
+"message": "Wstrzymaj"
 },
 "s13": {
-"message": "Widok"
+"message": "Źródło"
 },
 "s14": {
-"message": "Co"
+"message": "Widok"
 },
 "s15": {
-"message": "Stan"
+"message": "Co"
 },
 "s16": {
-"message": "Logowanie"
+"message": "Stan"
 },
 "s17": {
-"message": "OK"
+"message": "Logowanie"
 },
 "s18": {
-"message": "Wznów"
+"message": "OK"
 },
 "s19": {
-"message": "Wznów pobieranie"
+"message": "Wznów"
 },
 "s20": {
-"message": "Ukończone"
+"message": "Wznów pobieranie"
 },
 "s21": {
-"message": "Potwierdź"
+"message": "Ukończone"
 },
 "s22": {
-"message": "Sprawdzanie"
+"message": "Potwierdź"
 },
 "s23": {
-"message": "Połączenia: {}"
+"message": "Sprawdzanie"
 },
 "s24": {
-"message": "Około {}"
+"message": "Połączenia: {}"
 },
 "s25": {
-"message": "Nieznany"
+"message": "Około {}"
 },
 "s26": {
-"message": "Wideo"
+"message": "Nieznany"
 },
 "s27": {
-"message": "Połączenie"
+"message": "Wideo"
 },
 "s28": {
-"message": "Pokaż"
+"message": "Połączenie"
 },
 "s29": {
-"message": "Nie pokazuj"
+"message": "Pokaż"
 },
 "s30": {
-"message": "Tak"
+"message": "Nie pokazuj"
 },
 "s31": {
-"message": "Nie"
+"message": "Tak"
 },
 "s32": {
-"message": "później"
+"message": "Nie"
 },
 "s33": {
-"message": "Nic nie rób"
+"message": "później"
 },
 "s34": {
-"message": "Kopiuj diagnostykę"
+"message": "Nic nie rób"
 },
 "s35": {
-"message": "Przejmuj popularne pliki"
+"message": "Kopiuj diagnostykę"
 },
 "s36": {
-"message": "Pokazuj panel pobierania na filmach"
+"message": "Przejmuj popularne pliki"
 },
 "s37": {
-"message": "Pokazuj przycisk pobierania po zaznaczeniu kilku odnośników"
+"message": "Pokazuj panel pobierania na filmach"
 },
 "s38": {
-"message": "Mini panel wideo"
+"message": "Pokazuj przycisk pobierania po zaznaczeniu kilku odnośników"
 },
 "s39": {
-"message": "Resetuj pozycję"
+"message": "Mini panel wideo"
 },
 "s40": {
-"message": "Jedno połączenie dla sesji przeglądarki"
+"message": "Resetuj pozycję"
 },
 "s41": {
-"message": "Dostosuj panel wideo"
+"message": "Jedno połączenie dla sesji przeglądarki"
 },
 "s42": {
-"message": "Pokazywane formaty"
+"message": "Dostosuj panel wideo"
 },
 "s43": {
-"message": "Puste = wszystkie"
+"message": "Pokazywane formaty"
 },
 "s44": {
-"message": "Rozdziel spacjami, np. mp4 webm hls dash. Dla strumieni także m3u8 i mpd."
+"message": "Puste = wszystkie"
 },
 "s45": {
-"message": "Ukryj zwykłe filmy mniejsze niż"
+"message": "Rozdziel spacjami, np. mp4 webm hls dash. Dla strumieni także m3u8 i mpd."
 },
 "s46": {
-"message": "KB"
+"message": "Ukryj zwykłe filmy mniejsze niż"
 },
 "s47": {
-"message": "Pliki o nieznanym rozmiarze są nadal pokazywane."
+"message": "KB"
 },
 "s48": {
-"message": "Pozycja"
+"message": "Pliki o nieznanym rozmiarze są nadal pokazywane."
 },
 "s49": {
-"message": "Prawy górny róg"
+"message": "Pozycja"
 },
 "s50": {
-"message": "Lewy górny róg"
+"message": "Prawy górny róg"
 },
 "s51": {
-"message": "Zapisz i zastosuj"
+"message": "Lewy górny róg"
 },
 "s52": {
-"message": "Łączenie…"
+"message": "Zapisz i zastosuj"
 },
 "s53": {
-"message": "Filmy na tej stronie"
+"message": "Łączenie…"
 },
 "s54": {
-"message": "Sprawdź nazwy formatów"
+"message": "Filmy na tej stronie"
 },
 "s55": {
-"message": "Zapisano"
+"message": "Sprawdź nazwy formatów"
 },
 "s56": {
-"message": "Połączono z Download Manager · Kliknij odnośnik z klawiszem Option, aby pobrać w Chrome"
+"message": "Zapisano"
 },
 "s57": {
-"message": "Pokazuj znów panel wideo w tej witrynie"
+"message": "Połączono z Download Manager · Kliknij odnośnik z klawiszem Option, aby pobrać w Chrome"
 },
 "s58": {
-"message": "Przywrócono. Odśwież stronę, aby zobaczyć."
+"message": "Pokazuj znów panel wideo w tej witrynie"
 },
 "s59": {
-"message": "Oferowane przez stronę"
+"message": "Przywrócono. Odśwież stronę, aby zobaczyć."
 },
 "s60": {
-"message": "Wysłano do Download Manager"
+"message": "Oferowane przez stronę"
 },
 "s61": {
-"message": "Odnośnik się zmienił lub wysyłanie nie powiodło się. Otwórz panel ponownie."
-},
-"s62": {
-"message": "Ta treść jest chroniona i nie można jej pobrać."
-},
-"s63": {
-"message": "Osobne pobieranie"
-},
-"s64": {
-"message": "Nie trzeba odtwarzać. Stronę można zamknąć, gdy Download Manager otrzyma pobieranie."
-},
-"s65": {
-"message": "Odśwież stronę filmu i spróbuj ponownie."
-},
-"s66": {
-"message": "Znajdź dostępne jakości"
-},
-"s67": {
-"message": "Sprawdzanie…"
-},
-"s68": {
-"message": "{} Kliknij, aby ponowić."
-},
-"s69": {
-"message": "Najlepsza jakość"
-},
-"s70": {
-"message": "Wyślij do Download Manager"
-},
-"s71": {
-"message": "Wysłano"
-},
-"s72": {
-"message": "Wysyłanie nie powiodło się. Spróbuj ponownie."
-},
-"s73": {
-"message": "Odśwież stronę, odtwórz film i otwórz panel ponownie."
-},
-"s74": {
-"message": "Zapytaj witrynę o jakości"
-},
-"s75": {
-"message": "połączone w MP4"
-},
-"s76": {
-"message": "Skopiowano"
-},
-"s77": {
-"message": "Jakość wideo"
-},
-"s78": {
-"message": "Wysyłanie nie powiodło się. Spróbuj ponownie."
-},
-"s79": {
-"message": "Przeglądarka"
-},
-"s80": {
-"message": "Pobierz w Chrome z bieżącym logowaniem"
-},
-"s81": {
-"message": "Nie zapisano"
-},
-"s82": {
-"message": "Zaloguj się ponownie w {} i kontynuuj. Postęp jest zachowany."
-},
-"s83": {
-"message": "Zalogowano, kontynuuj"
-},
-"s84": {
-"message": "Sprawdzanie wersji pliku…"
-},
-"s85": {
-"message": "Otwórz panel ponownie i spróbuj jeszcze raz"
-},
-"s86": {
-"message": "Nieznana jakość"
-},
-"s87": {
-"message": "Witryna wymaga logowania lub weryfikacji. Nie znaleziono jakości do pobrania."
-},
-"s88": {
-"message": "Strona filmu została przekierowana. Odnośnik mógł wygasnąć lub wymaga logowania."
-},
-"s89": {
-"message": "Witryna odmówiła dostępu do filmu."
-},
-"s90": {
-"message": "Zbyt wiele żądań. Spróbuj później."
-},
-"s91": {
-"message": "Ta strona nie jest obsługiwana."
-},
-"s92": {
-"message": "Ten film jest chroniony przed kopiowaniem. Download Manager go nie pobiera."
-},
-"s93": {
-"message": "Przekroczono czas sprawdzania jakości. Spróbuj później."
-},
-"s94": {
-"message": "Nie znaleziono formatów audio i wideo, które można połączyć."
-},
-"s95": {
-"message": "Nie udało się pobrać listy jakości. Sprawdź odnośnik i dostęp do witryny."
-},
-"s96": {
-"message": "Strumień wideo odtwarzacza"
-},
-"s97": {
-"message": "Strumień {}"
-},
-"s98": {
-"message": "Tylko obraz. Odśwież stronę, aby uzyskać pełny film."
-},
-"s99": {
-"message": "Długość {}"
-},
-"s100": {
-"message": "Download Manager: Pobierz ten film"
-},
-"s101": {
-"message": "Pobierz ten film"
-},
-"s102": {
-"message": "Ukryj panel"
-},
-"s103": {
 "message": "Wysłano do Download Manager"
 },
+"s62": {
+"message": "Odnośnik się zmienił lub wysyłanie nie powiodło się. Otwórz panel ponownie."
+},
+"s63": {
+"message": "Ta treść jest chroniona i nie można jej pobrać."
+},
+"s64": {
+"message": "Osobne pobieranie"
+},
+"s65": {
+"message": "Nie trzeba odtwarzać. Stronę można zamknąć, gdy Download Manager otrzyma pobieranie."
+},
+"s66": {
+"message": "Odśwież stronę filmu i spróbuj ponownie."
+},
+"s67": {
+"message": "Znajdź dostępne jakości"
+},
+"s68": {
+"message": "Sprawdzanie…"
+},
+"s69": {
+"message": "{} Kliknij, aby ponowić."
+},
+"s70": {
+"message": "Najlepsza jakość"
+},
+"s71": {
+"message": "Wyślij do Download Manager"
+},
+"s72": {
+"message": "Wysłano"
+},
+"s73": {
+"message": "Wysyłanie nie powiodło się. Spróbuj ponownie."
+},
+"s74": {
+"message": "Odśwież stronę, odtwórz film i otwórz panel ponownie."
+},
+"s75": {
+"message": "Zapytaj witrynę o jakości"
+},
+"s76": {
+"message": "połączone w MP4"
+},
+"s77": {
+"message": "Skopiowano"
+},
+"s78": {
+"message": "Jakość wideo"
+},
+"s79": {
+"message": "Wysyłanie nie powiodło się. Spróbuj ponownie."
+},
+"s80": {
+"message": "Przeglądarka"
+},
+"s81": {
+"message": "Pobierz w Chrome z bieżącym logowaniem"
+},
+"s82": {
+"message": "Nie zapisano"
+},
+"s83": {
+"message": "Zaloguj się ponownie w {} i kontynuuj. Postęp jest zachowany."
+},
+"s84": {
+"message": "Zalogowano, kontynuuj"
+},
+"s85": {
+"message": "Sprawdzanie wersji pliku…"
+},
+"s86": {
+"message": "Otwórz panel ponownie i spróbuj jeszcze raz"
+},
+"s87": {
+"message": "Nieznana jakość"
+},
+"s88": {
+"message": "Witryna wymaga logowania lub weryfikacji. Nie znaleziono jakości do pobrania."
+},
+"s89": {
+"message": "Strona filmu została przekierowana. Odnośnik mógł wygasnąć lub wymaga logowania."
+},
+"s90": {
+"message": "Witryna odmówiła dostępu do filmu."
+},
+"s91": {
+"message": "Zbyt wiele żądań. Spróbuj później."
+},
+"s92": {
+"message": "Ta strona nie jest obsługiwana."
+},
+"s93": {
+"message": "Ten film jest chroniony przed kopiowaniem. Download Manager go nie pobiera."
+},
+"s94": {
+"message": "Przekroczono czas sprawdzania jakości. Spróbuj później."
+},
+"s95": {
+"message": "Nie znaleziono formatów audio i wideo, które można połączyć."
+},
+"s96": {
+"message": "Nie udało się pobrać listy jakości. Sprawdź odnośnik i dostęp do witryny."
+},
+"s97": {
+"message": "Strumień wideo odtwarzacza"
+},
+"s98": {
+"message": "Strumień {}"
+},
+"s99": {
+"message": "Tylko obraz. Odśwież stronę, aby uzyskać pełny film."
+},
+"s100": {
+"message": "Długość {}"
+},
+"s101": {
+"message": "Download Manager: Pobierz ten film"
+},
+"s102": {
+"message": "Pobierz ten film"
+},
+"s103": {
+"message": "Ukryj panel"
+},
 "s104": {
-"message": "Wysyłanie nie powiodło się. Sprawdź Download Manager."
+"message": "Wysłano do Download Manager"
 },
 "s105": {
-"message": "Nie udało się uruchomić. Spróbuj ponownie."
+"message": "Wysyłanie nie powiodło się. Sprawdź Download Manager."
 },
 "s106": {
-"message": "Zapisuj podczas odtwarzania"
+"message": "Nie udało się uruchomić. Spróbuj ponownie."
 },
 "s107": {
-"message": "Odtwarza szybko i bez dźwięku, kończy po zapisaniu"
+"message": "Zapisuj podczas odtwarzania"
 },
 "s108": {
-"message": "Teraz odtwarzane {}"
+"message": "Odtwarza szybko i bez dźwięku, kończy po zapisaniu"
 },
 "s109": {
-"message": "Sprawdzanie odtwarzacza…"
+"message": "Teraz odtwarzane {}"
 },
 "s110": {
-"message": "nie trzeba dalej odtwarzać"
+"message": "Sprawdzanie odtwarzacza…"
 },
 "s111": {
-"message": "Sprawdzanie jakości…"
+"message": "nie trzeba dalej odtwarzać"
 },
 "s112": {
-"message": "Film się zmienił. Wybierz ponownie."
+"message": "Sprawdzanie jakości…"
 },
 "s113": {
-"message": "Pełny film"
+"message": "Film się zmienił. Wybierz ponownie."
 },
 "s114": {
-"message": "Może zawierać tylko obraz lub dźwięk"
+"message": "Pełny film"
 },
 "s115": {
-"message": "Pytanie witryny o jakości…"
+"message": "Może zawierać tylko obraz lub dźwięk"
 },
 "s116": {
-"message": "Odtwarzany film nie jest głównym filmem strony. Może to być reklama."
+"message": "Pytanie witryny o jakości…"
 },
 "s117": {
-"message": "Download Manager nie znalazł pełnego pliku ani listy jakości."
+"message": "Odtwarzany film nie jest głównym filmem strony. Może to być reklama."
 },
 "s118": {
-"message": "Sprawdź jakości ponownie"
+"message": "Download Manager nie znalazł pełnego pliku ani listy jakości."
 },
 "s119": {
-"message": "Ustawienia formatu lub rozmiaru ukrywają wszystkie źródła."
+"message": "Sprawdź jakości ponownie"
 },
 "s120": {
-"message": "Nie znaleziono filmu do pobrania. Najpierw odtwórz film albo odśwież stronę i spróbuj ponownie."
+"message": "Ustawienia formatu lub rozmiaru ukrywają wszystkie źródła."
 },
 "s121": {
-"message": "Znajdź więcej jakości"
+"message": "Nie znaleziono filmu do pobrania. Najpierw odtwórz film albo odśwież stronę i spróbuj ponownie."
 },
 "s122": {
-"message": "Zapytaj witrynę"
+"message": "Znajdź więcej jakości"
 },
 "s123": {
-"message": "Bez plików cookie i odnośników"
+"message": "Zapytaj witrynę"
 },
 "s124": {
-"message": "Kopiowanie nie powiodło się"
+"message": "Bez plików cookie i odnośników"
 },
 "s125": {
-"message": "Zapisano {}"
+"message": "Kopiowanie nie powiodło się"
 },
 "s126": {
-"message": "Brakuje od {} do {}. Download Manager automatycznie wróci do tej części."
+"message": "Zapisano {}"
 },
 "s127": {
-"message": "Pobieranie filmu. Nie zamykaj ani nie odświeżaj strony."
+"message": "Brakuje od {} do {}. Download Manager automatycznie wróci do tej części."
 },
 "s128": {
-"message": "Zatrzymaj zapisywanie"
+"message": "Pobieranie filmu. Nie zamykaj ani nie odświeżaj strony."
 },
 "s129": {
-"message": "Odrzuca zapisaną część"
+"message": "Zatrzymaj zapisywanie"
 },
 "s130": {
-"message": "Zapisywanie {}"
+"message": "Odrzuca zapisaną część"
 },
 "s131": {
-"message": "Zamknij pełny ekran"
+"message": "Zapisywanie {}"
 },
 "s132": {
-"message": "Pełny ekran"
+"message": "Zamknij pełny ekran"
 },
 "s133": {
-"message": "Wypełnia stronę, jeśli niedostępne"
+"message": "Pełny ekran"
 },
 "s134": {
-"message": "Użyj pełnego panelu"
+"message": "Wypełnia stronę, jeśli niedostępne"
 },
 "s135": {
-"message": "Użyj mini panelu"
+"message": "Użyj pełnego panelu"
 },
 "s136": {
-"message": "Wszystkie witryny"
+"message": "Użyj mini panelu"
 },
 "s137": {
-"message": "Ukryj ten panel"
+"message": "Wszystkie witryny"
 },
 "s138": {
-"message": "Tylko ta strona"
+"message": "Ukryj ten panel"
 },
 "s139": {
-"message": "Nigdy w tej witrynie"
+"message": "Tylko ta strona"
 },
 "s140": {
-"message": "Pobierz zaznaczone odnośniki w Download Manager ({})"
+"message": "Nigdy w tej witrynie"
 },
 "s141": {
-"message": "Film jest chroniony przed kopiowaniem. Zatrzymano, nic nie zapisano."
+"message": "Pobierz zaznaczone odnośniki w Download Manager ({})"
 },
 "s142": {
-"message": "Film ma ponad 2 GB. Zatrzymano."
+"message": "Film jest chroniony przed kopiowaniem. Zatrzymano, nic nie zapisano."
 },
 "s143": {
-"message": "Strona przełączyła się na inny film. Zatrzymano."
+"message": "Film ma ponad 2 GB. Zatrzymano."
 },
 "s144": {
-"message": "Zatrzymano"
+"message": "Strona przełączyła się na inny film. Zatrzymano."
 },
 "s145": {
-"message": "Zapisywanie nie powiodło się. Spróbuj ponownie."
+"message": "Zatrzymano"
 },
 "s146": {
-"message": "Wysyłanie do Download Manager"
+"message": "Zapisywanie nie powiodło się. Spróbuj ponownie."
 },
 "s147": {
-"message": "Wysłano. Potwierdź pobieranie w Download Manager."
+"message": "Wysyłanie do Download Manager"
 },
 "s148": {
-"message": "Pobieranie w częściach nie powiodło się. Ponawianie w całości."
+"message": "Wysłano. Potwierdź pobieranie w Download Manager."
 },
 "s149": {
-"message": "Nie znaleziono aplikacji Download Manager. Zainstaluj ją ponownie."
+"message": "Pobieranie w częściach nie powiodło się. Ponawianie w całości."
 },
 "s150": {
-"message": "Brak połączenia z Download Manager. Otwórz raz aplikację Download Manager."
+"message": "Nie znaleziono aplikacji Download Manager. Zainstaluj ją ponownie."
 },
 "s151": {
 "message": "Brak połączenia z Download Manager. Otwórz raz aplikację Download Manager."
 },
 "s152": {
-"message": "Szybko, w częściach"
+"message": "Brak połączenia z Download Manager. Otwórz raz aplikację Download Manager."
 },
 "s153": {
-"message": "Małe odtwarzacze: {}"
+"message": "Szybko, w częściach"
 },
 "s154": {
-"message": "Kliknij, aby zmienić"
+"message": "Małe odtwarzacze: {}"
 },
 "s155": {
-"message": "Pobiera w małych odtwarzaczach w lewym dolnym rogu. Na koniec potwierdź w Download Manager."
+"message": "Kliknij, aby zmienić"
 },
 "s156": {
-"message": "YouTube wymaga logowania, więc osobne pobieranie jest niedostępne. Użyj powyżej „Zapisuj podczas odtwarzania”."
+"message": "Pobiera w małych odtwarzaczach w lewym dolnym rogu. Na koniec potwierdź w Download Manager."
 },
 "s157": {
-"message": "{}"
+"message": "YouTube wymaga logowania, więc osobne pobieranie jest niedostępne. Użyj powyżej „Zapisuj podczas odtwarzania”."
 },
 "s158": {
-"message": "✓ {}"
+"message": "{}"
 },
 "s159": {
-"message": "Domyślne"
+"message": "✓ {}"
 },
 "s160": {
-"message": "Przy szybkim łączu więcej odtwarzaczy zwykle działa szybciej, ale zużywa więcej pamięci i transferu. Zmniejsz liczbę, gdy jakość spada lub części są pobierane ponownie. Krótkie filmy automatycznie używają mniej."
+"message": "Domyślne"
 },
 "s161": {
-"message": "oczekiwanie na koniec reklamy"
+"message": "Przy szybkim łączu więcej odtwarzaczy zwykle działa szybciej, ale zużywa więcej pamięci i transferu. Zmniejsz liczbę, gdy jakość spada lub części są pobierane ponownie. Krótkie filmy automatycznie używają mniej."
 },
 "s162": {
-"message": "Utracono połączenie z Download Manager. Sprawdź listę pobierania i spróbuj ponownie."
+"message": "oczekiwanie na koniec reklamy"
 },
 "s163": {
-"message": "Transfer zakończony. Wynik zobaczysz w Download Manager."
+"message": "Utracono połączenie z Download Manager. Sprawdź listę pobierania i spróbuj ponownie."
 },
 "s164": {
-"message": "Kopiuj"
+"message": "Transfer zakończony. Wynik zobaczysz w Download Manager."
 },
 "s165": {
-"message": "Najwyższa"
+"message": "Kopiuj"
 },
 "s166": {
-"message": "Jakość"
+"message": "Najwyższa"
 },
 "s167": {
-"message": "Po kliknięciu panelu wideo"
+"message": "Jakość"
 },
 "s168": {
-"message": "Wybieraj jakość za każdym razem"
+"message": "Po kliknięciu panelu wideo"
 },
 "s169": {
-"message": "Pobieraj od razu w najwyższej jakości"
+"message": "Wybieraj jakość za każdym razem"
 },
 "s170": {
-"message": "Własne"
+"message": "Pobieraj od razu w najwyższej jakości"
 },
 "s171": {
-"message": "Duży"
+"message": "Własne"
 },
 "s172": {
-"message": "Lista pobierania"
+"message": "Duży"
 },
 "s173": {
-"message": "Zwiń"
+"message": "Lista pobierania"
 },
 "s174": {
-"message": "OK"
+"message": "Zwiń"
 },
 "s175": {
-"message": "Przyjmij"
+"message": "OK"
 },
 "s176": {
-"message": "Odrzuć"
+"message": "Przyjmij"
 },
 "s177": {
-"message": "Wyślij"
+"message": "Odrzuć"
 },
 "s178": {
-"message": "Automatycznie"
+"message": "Wyślij"
 },
 "s179": {
-"message": "Aktualizacje"
+"message": "Automatycznie"
 },
 "s180": {
-"message": "Okładka"
+"message": "Aktualizacje"
 },
 "s181": {
-"message": "Zapisz"
+"message": "Okładka"
 },
 "s182": {
-"message": "Przywróć"
+"message": "Zapisz"
 },
 "s183": {
-"message": "Tagi"
+"message": "Przywróć"
 },
 "s184": {
-"message": "Format"
+"message": "Tagi"
 },
 "s185": {
-"message": "Rozpocznij"
+"message": "Format"
 },
 "s186": {
-"message": "Wszystkie"
+"message": "Rozpocznij"
 },
 "s187": {
-"message": "Wydawca nie zezwala na zapisanie tego filmu, więc Download Manager go nie pobierze."
+"message": "Wszystkie"
 },
 "s188": {
-"message": "Nie zamykaj ani nie odświeżaj tej strony, dopóki pobieranie się nie zakończy."
+"message": "Wydawca nie zezwala na zapisanie tego filmu, więc Download Manager go nie pobierze."
 },
 "s189": {
-"message": "Zapisz jako PDF"
+"message": "Nie zamykaj ani nie odświeżaj tej strony, dopóki pobieranie się nie zakończy."
 },
 "s190": {
-"message": "Zapisz tę stronę"
+"message": "Zapisz jako PDF"
 },
 "s191": {
-"message": "Zapisywanie strony…"
+"message": "Zapisz tę stronę"
 },
 "s192": {
-"message": "Nie można zapisać tej strony. Odśwież ją i spróbuj ponownie."
+"message": "Zapisywanie strony…"
 },
 "s193": {
-"message": "Zapisz jako tekst"
+"message": "Nie można zapisać tej strony. Odśwież ją i spróbuj ponownie."
 },
 "s194": {
-"message": "Długość"
+"message": "Zapisz jako tekst"
 },
 "s195": {
-"message": "Karty"
+"message": "Długość"
 },
 "s196": {
-"message": "Zapisz kilka kart"
+"message": "Jeszcze {}"
 },
 "s197": {
-"message": "Zapisz zaznaczone karty"
+"message": "Karty"
 },
 "s198": {
-"message": "Zapisz wszystkie karty w tym oknie"
+"message": "Zapisz kilka kart"
 },
 "s199": {
-"message": "Zapisywanie. Gotowe: {}"
+"message": "Zapisz zaznaczone karty"
 },
 "s200": {
-"message": "Zapisane karty: {}"
+"message": "Zapisz wszystkie karty w tym oknie"
 },
 "s201": {
-"message": "Zapisane: {}. Niezapisane: {}. Najpierw otwórz lub odśwież te karty."
+"message": "Zapisywanie. Gotowe: {}"
 },
 "s202": {
-"message": "Nie ma kart, które można zapisać"
+"message": "Zapisane karty: {}"
 },
 "s203": {
-"message": "Zapisywanie już trwa. Spróbuj za chwilę."
+"message": "Zapisane: {}. Niezapisane: {}. Najpierw otwórz lub odśwież te karty."
 },
 "s204": {
+"message": "Nie ma kart, które można zapisać"
+},
+"s205": {
+"message": "Zapisywanie już trwa. Spróbuj za chwilę."
+},
+"s206": {
 "message": "Pobieranie adresu ze strony filmu…"
+},
+"s207": {
+"message": "Wyślij do"
+},
+"s208": {
+"message": "Sprawdź"
+},
+"s209": {
+"message": "Spróbuj ponownie"
 }
 }

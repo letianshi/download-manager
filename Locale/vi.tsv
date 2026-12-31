@@ -1110,3 +1110,68 @@ http 不加密，只能用在自己家里的网络。	http không được mã h
 正在保存，请稍后再试	Đang lưu rồi. Hãy thử lại sau giây lát.
 正在从视频页取下载地址…	Đang lấy địa chỉ từ trang của video…
 @menuText	Lưu nội dung chữ của trang này bằng Download Manager
+修改筛选词…	Sửa từ khóa…
+筛选	Lọc
+不连接的 IP	Địa chỉ IP bị chặn
+不连接的 IP…	Địa chỉ IP bị chặn…
+需要登录或已过期	Cần đăng nhập hoặc liên kết đã hết hạn
+服务器返回 {}	Máy chủ trả về {}
+没有可以朗读的文字	Không có văn bản để đọc
+YouTube 视频换成网友投票选出的标题（DeArrow）	Dùng tiêu đề do cộng đồng chọn cho video YouTube (DeArrow)
+用来去掉夸张的标题。会把视频编号的加密摘要前四位发给 sponsor.ajay.app，自己改过名字的不会换。	Thay các tiêu đề giật gân. Bốn ký tự đầu của mã băm ID video được gửi tới sponsor.ajay.app. Tên bạn tự nhập được giữ nguyên.
+没有在这个网页里找到视频	Không tìm thấy video trên trang này
+边下边看	Phát trong khi tải
+打开原网页重新获取地址	Mở trang nguồn để lấy liên kết mới
+下载网页里的视频，或 m3u8、mpd 链接	Tải video trên trang này, hoặc liên kết m3u8 hay mpd
+下载系统文件	Tải tệp hệ thống
+下载系统文件…	Tải tệp hệ thống…
+在电视和平板上看	Xem trên TV và máy tính bảng
+在电视和平板上看…	Xem trên TV và máy tính bảng…
+从网站获取	Lấy từ trang web
+备份与搬家	Sao lưu và chuyển máy
+自动处理	Tự động hóa
+手机和其他设备	Điện thoại và thiết bị khác
+工具	Công cụ
+链接和网络	Liên kết và mạng
+手动添加连接对象…	Thêm máy ngang hàng thủ công…
+转换和编辑	Chuyển đổi và chỉnh sửa
+做成预览图	Tạo ảnh xem trước
+读成音频	Đọc thành tệp âm thanh
+把所有选项恢复成默认？	Đặt lại mọi tùy chọn về mặc định?
+网站规则、代理、自动命名等设置也会清掉。站点登录、下载列表和文件不受影响。	Quy tắc trang web, proxy, quy tắc đặt tên và các cài đặt tương tự cũng bị xóa. Đăng nhập trang web, danh sách tải xuống và tệp của bạn không bị ảnh hưởng.
+粘贴链接，把链接拖进来，或者在浏览器里点下载。	Dán liên kết, kéo liên kết vào đây hoặc nhấp vào mục tải xuống trong trình duyệt.
+发送到	Gửi tới
+检查	Kiểm tra
+还没有下载	Chưa có mục tải xuống nào
+从头开始录	Ghi từ đầu
+网站保留了回看内容时才有用，否则从现在开始录。	Chỉ dùng được nếu trang web giữ lại các phần trước của buổi phát. Nếu không, việc ghi bắt đầu từ bây giờ.
+让同一 Wi-Fi 里的设备播放下载好的视频和音乐	Cho phép thiết bị cùng Wi-Fi phát video và nhạc đã tải
+在电视、平板或手机的播放器里（例如 VLC、Infuse、Kodi）添加 WebDAV 服务器，填下面的地址、用户名和密码。只能看，不能改或删。	Trong trình phát trên TV, máy tính bảng hoặc điện thoại (như VLC, Infuse hoặc Kodi), hãy thêm máy chủ WebDAV với địa chỉ, tên người dùng và mật khẩu bên dưới. Chỉ có thể phát tệp, không thể sửa hoặc xóa.
+换一个密码	Mật khẩu mới
+内容没有加密传送，请只在信任的网络使用。Mac 睡眠时看不了。	Tệp được gửi không mã hóa, vì vậy chỉ dùng trên mạng bạn tin cậy. Tính năng không hoạt động khi máy Mac đang ngủ.
+减轻画面抖动	Giảm rung hình
+四周会裁掉一小圈	Các cạnh bị cắt bớt một chút
+没有连上，请检查网络后重试	Không thể kết nối. Hãy kiểm tra mạng rồi thử lại.
+没有可以下载的版本	Không có phiên bản nào để tải
+机型	Kiểu máy
+苹果还允许安装	Apple vẫn cho phép cài đặt
+苹果已不允许安装	Apple không còn cho phép cài đặt
+下载后打开，会在“应用程序”里放一个 macOS 安装器，可以用来升级、重装或做成启动 U 盘。	Mở tệp sau khi tải để đưa bộ cài macOS vào thư mục Ứng dụng. Dùng để nâng cấp, cài lại hoặc tạo ổ USB khởi động.
+用访达或“Apple 配置器”安装。型号和版本来自 ipsw.me，文件从苹果的服务器下载，下完会核对校验值。	Cài bằng Finder hoặc Apple Configurator. Kiểu máy và phiên bản lấy từ ipsw.me. Tệp được tải từ máy chủ của Apple và được kiểm tra mã xác thực.
+系统	Hệ thống
+重试	Thử lại
+这个文件不能边下边看，请等下载完成后打开	Tệp này không thể phát trong khi tải. Hãy mở khi tải xong.
+写成 地址:端口，用空格分隔，例如 203.0.113.5:6881	Viết địa chỉ:cổng, cách nhau bằng dấu cách, ví dụ 203.0.113.5:6881
+没有看懂这些地址，请写成 地址:端口	Không hiểu các địa chỉ này. Hãy viết theo dạng địa chỉ:cổng.
+请在打开的网页里重新点一次下载	Nhấp lại vào mục tải xuống trên trang vừa mở
+下完后不留下记录	Không để lại dấu vết khi xong
+下完后从列表里移除，也不计入统计。文件会留着。	Mục tải xuống bị xóa khỏi danh sách và không tính vào thống kê. Tệp vẫn còn.
+网页，会找里面的视频	Trang web. Video trên đó sẽ được tải.
+查看大小	Kiểm tra kích thước
+BT 下载不和这些地址连接。每行一个，可以写成 1.2.3.4、1.2.3.0/24 或 1.2.3.4-1.2.3.9，也可以读取常见的屏蔽名单文件。	Torrent không bao giờ kết nối tới các địa chỉ này. Mỗi dòng một địa chỉ, như 1.2.3.4, 1.2.3.0/24 hoặc 1.2.3.4-1.2.3.9. Cũng có thể nạp các tệp danh sách chặn phổ biến.
+名单很长，这里不显示内容。	Danh sách dài nên không hiển thị ở đây.
+从文件读取…	Nạp từ tệp…
+没有找到可用的地址	Không tìm thấy địa chỉ dùng được
+{} 段地址	Dải địa chỉ: {}
+改动从下一次开始的 BT 下载生效。	Thay đổi áp dụng cho các torrent bắt đầu từ bây giờ.
+有 {} 行没有看懂，请检查	Số dòng không hiểu: {}. Hãy kiểm tra lại.

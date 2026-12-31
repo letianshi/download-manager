@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Gäller från: 2027-01-08
+Gäller från: 2027-01-15
 
 ## I korthet
 
@@ -34,11 +34,12 @@ Den här policyn gäller Download Manager (”appen”) och dess webbläsartill�
 - Konton som du sparar under Alternativ → Inloggningar. Lösenorden finns i nyckelringen i macOS och används bara för de webbplatser du har valt. Användarnamn och lösenord som anges för en enda hämtning finns bara i minnet tills du avslutar appen.
 - Lösenord till arkiv som du sparar. Bara ditt Mac-konto kan läsa filen, men den är inte krypterad.
 - Statistik: hur mycket som blev klart varje dag från varje webbplats, i högst 400 dagar. Du kan rensa den på dess sida.
+- Om du väljer att inte lämna spår av en hämtning tar appen bort den ur listan, statistiken och kopiorna av listan när den är klar. Filen finns kvar, och webbplatsen, webbläsaren eller macOS kan fortfarande ha spår.
 - Tal för undertexter. Det tolkas på din Mac och laddas aldrig upp. macOS kan hämta en talmodell från Apple.
 - Undertexter översätts av macOS på din Mac, och appen laddar inte upp något. macOS kan hämta språk från Apple.
 - Om du låter Spotlight hitta dina hämtningar ger appen macOS deras namn, platser, webbplatser och anteckningar för sökning på den här datorn. Stänger du av det tar appen bort dem igen.
 - Säkerhetskopior av inställningarna, som bara sparas där du väljer. De innehåller dina prenumerationer, webbplatsregler och mappar, så behandla dem som privata.
-- Appen sparar några nya kopior av hämtningslistan i mappen FluxLocal för att kunna reparera en skadad lista. De kan fortfarande innehålla hämtningar som du har raderat ur listan. Du kan radera alla kopior under Fil → Återställ hämtningslistan….
+- Appen sparar några nya kopior av hämtningslistan i mappen FluxLocal för att kunna reparera en skadad lista. De kan fortfarande innehålla hämtningar som du har raderat ur listan. Du kan radera alla kopior under Uppgifter → Säkerhetskopia och flytt → Återställ hämtningslistan….
 - Kommentarer och beskrivningar som du sparar innehåller det andra har skrivit, ofta med deras namn. Respektera deras integritet om du delar filerna vidare.
 - En sparad livechatt kommer från sändningens webbplats och innehåller det tittarna skrev, med deras namn. Respektera deras integritet om du lämnar den vidare.
 - Filen för att flytta hämtningar till en annan Mac innehåller länkarna och de delar som redan hämtats. Ge den bara till personer du litar på.
@@ -65,6 +66,7 @@ För att hitta videor och ta över hämtningar behöver tillägget åtkomst till
 - När du sparar en video medan den spelas läser webbläsartillägget de okrypterade video- och ljuddata som sidan tar emot och skickar dem till appen. Det sker bara för videon du har valt och slutar när du stoppar det eller stänger sidan.
 - Om du väljer att spara en webbsida läser tillägget det som sidan visar just då, även innehåll som bara syns efter inloggning, och skickar det till appen. Bilder och typsnitt som saknas hämtas utan din inloggning. Kontrollera filen innan du delar den.
 - Om Douyin ger tillägget en adress som bara fungerar i den egna spelaren öppnar tillägget videons sida i en tystad flik i bakgrunden, läser den vanliga adressen där och stänger fliken.
+- Om du öppnar tilläggets fönster medan appen är igång visar det namn och förlopp för oavslutade hämtningar. Tillägget sparar dem inte.
 
 Vad varje behörighet används till:
 
@@ -99,6 +101,7 @@ Webbläsartillägget fungerar inte i privata fönster om du inte tillåter det i
 
 - När du väljer filer från en länk hämtas fillistan från GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain eller servern du angav.
 - När sponsrade avsnitt tas bort skickas de fyra första tecknen i ett fingeravtryck (SHA-256) av YouTube-videons ID till sponsor.ajay.app. Appen letar fram din video på din Mac.
+- Titlar som användare valt är avstängda tills du slår på dem. Då skickas de fyra första tecknen i ett fingeravtryck (SHA-256) av YouTube-videons ID till sponsor.ajay.app, och YouTube tillfrågas om originaltiteln.
 - Prenumerationer kontaktar varje adress du prenumererar på en gång i timmen medan appen är öppen.
 - Om du vill få veta när en fil ändras frågar appen filens webbplats en gång om dagen så länge den är öppen.
 - När låttext söks skickas titeln och, om den är känd, artisten till lrclib.net. Beskrivningar, kommentarer och svävande kommentarer kommer från videons webbplats.
@@ -109,6 +112,7 @@ Webbläsartillägget fungerar inte i privata fönster om du inte tillåter det i
 - Om du slår på den offentliga trackerlistan hämtas den från GitHub en gång om dagen. Privata torrenter använder den inte.
 - Om du slår på versionskontrollen frågar appen GitHub efter det senaste versionsnumret en gång om dagen.
 - När du uppdaterar appen hämtas den från GitHub. Videomotorn hämtas från PyPI när du klickar, eller en gång om dagen om du slår på det.
+- Sidan för systemfiler frågar ipsw.me om modeller och versioner för iPhone och iPad, och Apple om versioner av macOS. Filerna kommer från Apple.
 - ”Kontrollera anslutning” kontaktar webbplatsen för hämtningen. Om det misslyckas öppnas även en testsida på captive.apple.com för att ta reda på om problemet finns i ditt nätverk. När du hämtar ett galleri kontaktas dess webbplats och servrarna som lagrar bilderna.
 - Tillägg kan kontakta de webbplatser de uppger. Appen visar dessa webbplatser innan du lägger till ett tillägg.
 - Var och en av de här tjänsterna ser din IP-adress och tidpunkten för förfrågan. Appen skickar inte med namn, e-postadress eller enhetsnummer. Använder du inte en funktion kontaktas inte dess tjänst.
@@ -123,6 +127,7 @@ Webbläsartillägget fungerar inte i privata fönster om du inte tillåter det i
 - Överföringar mellan två appar är krypterade om inte den andra enheten har stängt av det. Sidan för webbläsare är inte krypterad, så använd den bara i nätverk du litar på.
 - Om du ansluter en NAS sparas länkarna du skickar och hämtningslistan där, och den kontaktar själv webbplatserna. Nyckeln ligger kvar i mappen FluxLocal tills du kopplar från din NAS. Förfrågningar är signerade men inte krypterade. Servern skickar inget till upphovspersonen.
 - Om du slår på podden för mobilen erbjuder din Mac filerna du lagt till i ditt lokala nätverk. Alla där som har adressen kan spela upp och kopiera dem, och anslutningen är inte krypterad. Det upphör när du stänger av funktionen, tar bort filerna, återkallar åtkomsten eller avslutar appen.
+- Om du låter en tv eller surfplatta spela upp dina hämtningar erbjuder din Mac färdiga videor och musik i ditt lokala nätverk. Användarnamn och lösenord krävs, men anslutningen är inte krypterad. Enheterna kan inte ändra eller radera något. Det upphör när du stänger av funktionen eller avslutar appen.
 - En AI-assistent som du ansluter kan se din hämtningslista. Leverantörens integritetspolicy gäller för vad den gör med listan.
 
 ## 9. Vad appen inte gör

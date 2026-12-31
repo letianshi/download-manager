@@ -172,9 +172,10 @@ struct FeedsPage:View{
      if let p=x.problem{Text(tr(p)).font(.caption).foregroundStyle(.red).lineLimit(1)}else if !x.rules.isEmpty{Text(verbatim:x.rules).font(.caption).foregroundStyle(.secondary).lineLimit(1)}
      Spacer();Picker("只保留最近",selection:Binding(get:{x.keep ?? 0},set:{v in f.change(x.id){$0.keep=v>0 ? v:nil};m.pruneFeed(x.id)})){Text("全部").tag(0);ForEach([1,3,5,10,20,50],id:\.self){Text(verbatim:"\($0)").tag($0)}}.labelsHidden().fixedSize().help("只保留最近")
      Menu{
+      Button("修改筛选词…"){m.editWords(x)}
       Toggle("不要 Shorts",isOn:Binding(get:{x.noShorts==true},set:{v in f.change(x.id){$0.noShorts=v ? true:nil}}))
       LengthPicks(least:Binding(get:{x.least ?? 0},set:{v in f.change(x.id){$0.least=v>0 ? v:nil}}),most:Binding(get:{x.most ?? 0},set:{v in f.change(x.id){$0.most=v>0 ? v:nil}}))
-     }label:{Image(systemName:"line.3.horizontal.decrease.circle").accessibilityLabel(tr("时长"))}.menuStyle(.borderlessButton).menuIndicator(.hidden).fixedSize().help("时长")
+     }label:{Image(systemName:"line.3.horizontal.decrease.circle").accessibilityLabel(tr("筛选"))}.menuStyle(.borderlessButton).menuIndicator(.hidden).fixedSize().help("筛选")
      if f.busy.contains(x.id){ProgressView().controlSize(.small)}else{Button("刷新"){f.check(x)}}
      Button("删除"){f.remove(x.id)}
     }
@@ -283,8 +284,8 @@ extension Model{
  func wrapUp(_ id:UUID,_ f:URL){
   Link.shared.forget(id);defer{after33(id)}
   guard let i=items.firstIndex(where:{$0.id==id}) else{return}
-  if items[i].options?.sound != nil{items[i].name=f.lastPathComponent}
-  Tally.shared.add(items[i]);finderInfo(items[i],f);Shortcuts.shared.run(f);Hook.report(items[i],true,tr("下载完成"));if items[i].feed != nil,prefs.castFeeds==true,Cast.fits(items[i]){items[i].cast=true};pruneFeed(items[i].feed);gather(items[i])
+  if items[i].options?.sound != nil || items[i].stream==true && items[i].tracks==nil && f.isFileURL && !f.hasDirectoryPath{items[i].name=f.lastPathComponent}
+  if items[i].hush != true{Tally.shared.add(items[i]);finderInfo(items[i],f)};Shortcuts.shared.run(f);Hook.report(items[i],true,tr("下载完成"));if items[i].feed != nil,prefs.castFeeds==true,Cast.fits(items[i]){items[i].cast=true};pruneFeed(items[i].feed);gather(items[i])
   let n=items[i].total,others=items.filter{$0.id != id && $0.total==n}.compactMap(\.file)
   guard n>0,n<8<<30,!others.isEmpty else{return}
   DispatchQueue.global(qos:.utility).async{

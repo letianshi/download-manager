@@ -6,40 +6,9 @@
 
 Save web ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠videos in the quality you choose, and pick up big downloads where they stopped.
 
-<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="docs/images/buttons/download-en.webp" height="54" alt="Download for Mac"></a>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="docs/images/buttons/download-en.webp" height="54" alt="Download for Mac"></a>&nbsp;&nbsp;<a href="docs/languages.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/langs/en-dark.webp"><img src="docs/images/langs/en-light.webp" height="54" alt="English · All 32 languages"></picture></a>
 
 <sub>macOS 14 or later · Apple silicon and Intel · Free for noncommercial use · <a href="#install">Install from Terminal</a></sub>
-
-<p align="center" dir="ltr"><b>English</b> ·
-<a href="README.zh-CN.md">简&NoBreak;体&NoBreak;中&NoBreak;文</a> ·
-<a href="docs/i18n/README.es.md">Español</a> ·
-<a href="docs/i18n/README.fr.md">Français</a> ·
-<a href="docs/i18n/README.de.md">Deutsch</a> ·
-<a href="docs/i18n/README.ja.md">日&NoBreak;本&NoBreak;語</a> ·
-<a href="docs/i18n/README.pt.md">Português</a> ·
-<a href="docs/i18n/README.ru.md">Русский</a> ·
-<a href="docs/i18n/README.ar.md">العربية</a></p>
-
-<details>
-<summary>🌐 All 32 languages</summary>
-
-<br>
-
-<table dir="ltr">
-<tr><td align="center" width="33%"><b>English</b></td><td align="center" width="33%"><a href="README.zh-CN.md">简&NoBreak;体&NoBreak;中&NoBreak;文</a></td><td align="center" width="33%"><a href="docs/i18n/README.zh-Hant.md">繁&NoBreak;體&NoBreak;中&NoBreak;文</a></td></tr>
-<tr><td align="center" width="33%"><a href="docs/i18n/README.es.md">Español</a></td><td align="center" width="33%"><a href="docs/i18n/README.fr.md">Français</a></td><td align="center" width="33%"><a href="docs/i18n/README.de.md">Deutsch</a></td></tr>
-<tr><td align="center" width="33%"><a href="docs/i18n/README.it.md">Italiano</a></td><td align="center" width="33%"><a href="docs/i18n/README.pt.md">Português</a></td><td align="center" width="33%"><a href="docs/i18n/README.nl.md">Nederlands</a></td></tr>
-<tr><td align="center" width="33%"><a href="docs/i18n/README.sv.md">Svenska</a></td><td align="center" width="33%"><a href="docs/i18n/README.pl.md">Polski</a></td><td align="center" width="33%"><a href="docs/i18n/README.cs.md">Čeština</a></td></tr>
-<tr><td align="center" width="33%"><a href="docs/i18n/README.hu.md">Magyar</a></td><td align="center" width="33%"><a href="docs/i18n/README.ro.md">Română</a></td><td align="center" width="33%"><a href="docs/i18n/README.el.md">Ελληνικά</a></td></tr>
-<tr><td align="center" width="33%"><a href="docs/i18n/README.ru.md">Русский</a></td><td align="center" width="33%"><a href="docs/i18n/README.uk.md">Українська</a></td><td align="center" width="33%"><a href="docs/i18n/README.tr.md">Türkçe</a></td></tr>
-<tr><td align="center" width="33%"><a href="docs/i18n/README.ar.md">العربية</a></td><td align="center" width="33%"><a href="docs/i18n/README.fa.md">فارسی</a></td><td align="center" width="33%"><a href="docs/i18n/README.he.md">עברית</a></td></tr>
-<tr><td align="center" width="33%"><a href="docs/i18n/README.ur.md">اردو</a></td><td align="center" width="33%"><a href="docs/i18n/README.hi.md">हिन्दी</a></td><td align="center" width="33%"><a href="docs/i18n/README.bn.md">বাংলা</a></td></tr>
-<tr><td align="center" width="33%"><a href="docs/i18n/README.ta.md">தமிழ்</a></td><td align="center" width="33%"><a href="docs/i18n/README.th.md">ไทย</a></td><td align="center" width="33%"><a href="docs/i18n/README.vi.md">Tiếng Việt</a></td></tr>
-<tr><td align="center" width="33%"><a href="docs/i18n/README.id.md">Bahasa Indonesia</a></td><td align="center" width="33%"><a href="docs/i18n/README.ms.md">Bahasa Melayu</a></td><td align="center" width="33%"><a href="docs/i18n/README.fil.md">Filipino</a></td></tr>
-<tr><td align="center" width="33%"><a href="docs/i18n/README.ja.md">日&NoBreak;本&NoBreak;語</a></td><td align="center" width="33%"><a href="docs/i18n/README.ko.md">한&NoBreak;국&NoBreak;어</a></td><td align="center" width="33%"></td></tr>
-</table>
-
-</details>
 
 <br>
 
@@ -120,6 +89,8 @@ You can also see how much you’ve downloaded. The data stays on your Mac.
 | **Have finished files on your NAS** | Uploads them to your own server over WebDAV or SFTP |
 | **Listen to a folder of chapters as one book** | Makes an M4B audiobook with chapters |
 | **Keep a long read** | Saves the main text of a web page as a Markdown file |
+| **Start watching before it finishes** | Plays while it downloads, and fetches the part you jump to first |
+| **Watch on the TV or a tablet** | Your Mac offers finished videos and music to players on your own network |
 | **Work or watch while it downloads** | Slows down when other apps use the network, and speeds up again afterwards |
 | **Let an AI assistant do it** | Connect one through MCP, or use the `dm` command |
 
@@ -132,12 +103,12 @@ You can also see how much you’ve downloaded. The data stays on your Mac.
 
 | Area | What you get |
 | --- | --- |
-| **Downloading** | Splits a file into segments, with up to 32 connections · checks that the file hasn't changed before continuing · several addresses for one file · speed limits you can change while downloading · queues and scheduler · batch and numbered links such as `photo[001-100].jpg` · Metalink · BitTorrent and magnet links · making torrents · MD5 and SHA checksums, including those a site publishes · speed graph · Wi‑Fi, Ethernet and a phone together for one file · a limit for each site · links copied as Thunder, FlashGet, `curl` or `wget` · pausing on a phone hotspot · downloading only through a VPN · slowing down while other apps use the network · automatic proxy configuration (PAC) · a check that explains why a site can't be reached · pausing when the disk is full or a drive is unplugged, and continuing by itself |
-| **Sources** | Choose files from GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP and FTP · whole web and FTP folders · single files from an online ZIP · image galleries · site grabber · all images and videos on a page · a web page as one file or PDF · several open tabs at once · the text of a page as Markdown · an old copy from the Internet Archive when a link is dead · updating a saved site with only what changed · galleries by date · [plug-ins](docs/plugins.md) |
-| **Video and audio** | HLS and DASH live recording, also of streams that start later · H.264 or AV1 · one or several clips, joined if you like · fitting a video into a size limit · splitting by chapter · subtitles and playlists · M4A, MP3, FLAC and Opus · HEVC compression · GIF · MKV and TS to MP4 without re-encoding · embedded subtitles, covers and chapters · speech to subtitles on your Mac (macOS 26 or later) · subtitle translation on your Mac (macOS 15 or later) · Bilibili bullet comments as subtitles · lyrics · even volume · subtitle timing, conversion and burning in · cropping, rotating, removing silent pauses and reducing noise · live chat · saving what was recorded when a stream breaks off · joining numbered parts · several sound tracks and subtitles in one file · presets · stopping, splitting or trimming a live recording by time |
-| **Organizing** | Categories · groups you can pause together · renaming many files with a preview · marks for moved or deleted files · a check for damaged ZIP files · tags with their own folders · quick actions with ⌘K · subtitle search · naming patterns · site rules for speed, connections, proxy and folder · move and rename from the list · ZIP extraction with saved passwords · duplicate finder · reminder when you already have a file · statistics · song title, artist, album, year, track, genre and cover · descriptions, comments and media library info (NFO) · Spotlight search · converting WebP, AVIF and HEIC pictures · galleries as CBZ or PDF · audiobooks with chapters (M4B) · playlist files (M3U) |
+| **Downloading** | Splits a file into segments, with up to 32 connections · checks that the file hasn't changed before continuing · several addresses for one file · speed limits you can change while downloading · queues and scheduler · batch and numbered links such as `photo[001-100].jpg` · Metalink · BitTorrent and magnet links · making torrents · MD5 and SHA checksums, including those a site publishes · speed graph · a new link for an expired download without starting over · downloads that leave no record · sizes shown before you add a batch · blocked IP addresses and peers added by hand for torrents · Wi‑Fi, Ethernet and a phone together for one file · a limit for each site · links copied as Thunder, FlashGet, `curl` or `wget` · pausing on a phone hotspot · downloading only through a VPN · slowing down while other apps use the network · automatic proxy configuration (PAC) · a check that explains why a site can't be reached · pausing when the disk is full or a drive is unplugged, and continuing by itself |
+| **Sources** | Choose files from GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP and FTP · whole web and FTP folders · single files from an online ZIP · image galleries · site grabber · all images and videos on a page · a web page as one file or PDF · several open tabs at once · the text of a page as Markdown · an old copy from the Internet Archive when a link is dead · updating a saved site with only what changed · galleries by date · macOS installers and iPhone system files · lists from other download managers (`.ef2`) · [plug-ins](docs/plugins.md) |
+| **Video and audio** | HLS and DASH live recording, also of streams that start later · H.264 or AV1 · one or several clips, joined if you like · fitting a video into a size limit · splitting by chapter · subtitles and playlists · M4A, MP3, FLAC and Opus · HEVC compression · GIF · MKV and TS to MP4 without re-encoding · embedded subtitles, covers and chapters · speech to subtitles on your Mac (macOS 26 or later) · subtitle translation on your Mac (macOS 15 or later) · Bilibili bullet comments as subtitles · lyrics · even volume · subtitle timing, conversion and burning in · cropping, rotating, removing silent pauses and reducing noise · live chat · saving what was recorded when a stream breaks off · joining numbered parts · several sound tracks and subtitles in one file · presets · stopping, splitting or trimming a live recording by time · recording a stream from its beginning · playing while downloading · preview sheets · reducing camera shake · viewer-chosen titles instead of clickbait (DeArrow) |
+| **Organizing** | Categories · groups you can pause together · renaming many files with a preview · marks for moved or deleted files · a check for damaged ZIP files · tags with their own folders · quick actions with ⌘K · subtitle search · naming patterns · site rules for speed, connections, proxy and folder · move and rename from the list · ZIP extraction with saved passwords · duplicate finder · reminder when you already have a file · statistics · song title, artist, album, year, track, genre and cover · descriptions, comments and media library info (NFO) · Spotlight search · converting WebP, AVIF and HEIC pictures · galleries as CBZ or PDF · audiobooks with chapters (M4B) · playlist files (M3U) · articles read aloud to an audio file |
 | **Automation** | Subscriptions to podcasts, RSS, channels and playlists, keeping only the latest episodes if you like, or only those of a certain length · a start time for a single download · one download first, the others wait · slow mode · backups of the download list · speed limits by hour and weekday · queues that start and stop by weekday · messages to Discord, Slack, Telegram, ntfy and others when a download ends · a different action for each category · adding music to the Music app · a notice when a file on a site changes · shortcuts after each download · watched folder for torrents · automatic upload to your own WebDAV or SFTP server · settings backup · moving unfinished downloads to another Mac |
-| **Control** | [Phone, command line, AI assistants (MCP) and aria2 scripts](docs/automation.md) · [a NAS or always-on computer](docs/server.md) · exchanging files with nearby devices (LocalSend) · a podcast feed for your phone · shortcuts that work in any app · Click’n’Load buttons · Share menu · Services · Shortcuts |
+| **Control** | [Phone, command line, AI assistants (MCP) and aria2 scripts](docs/automation.md) · [a NAS or always-on computer](docs/server.md) · exchanging files with nearby devices (LocalSend) · a podcast feed for your phone · playing downloads on a TV or tablet (WebDAV) · progress, pause and resume in the browser extension · shortcuts that work in any app · Click’n’Load buttons · Share menu · Services · Shortcuts |
 | **Mac** | Light and dark appearance · Dock and menu bar progress · an app that lives only in the menu bar if you like · a small window for running downloads · pausing on battery · notifications with buttons, which wait while you are in full screen · Quick Look · drag files out of the list · developer signature check · Finder tags · [VoiceOver, full keyboard control, larger text and higher contrast](docs/accessibility.md) · keeps the Mac awake while downloading · 32 languages |
 
 </details>

@@ -45,6 +45,32 @@ for(const [id,pdf,text] of [['#savePage',false],['#savePdf',true],['#saveText',f
   buttons.forEach(x=>x.disabled=false);if(r)show(r.saved,r.failed,true);else note.textContent='正在保存，请稍后再试'
  })
 }
+// 正在下载⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠的任务：看进度、暂停、继续。小窗口关掉就断开
+{
+ const box=document.querySelector('#tasks'),rows=new Map(),more=document.createElement('p')
+ const size=n=>{const u=['B','KB','MB','GB','TB'];let i=0;while(n>=1000&&i<4){n/=1000;i++}return (i?n.toFixed(n<10?2:n<100?1:0):n)+' '+u[i]}
+ let port;try{port=chrome.runtime.connectNative('local.flux.bridge')}catch{}
+ port?.onDisconnect.addListener(()=>{void chrome.runtime.lastError;box.hidden=true})
+ port?.onMessage.addListener(m=>{
+  const list=m.status==='now'&&Array.isArray(m.tasks)?m.tasks:[];box.hidden=!list.length
+  for(const [id,r] of rows)if(!list.some(t=>t.id===id)){r.row.remove();rows.delete(id)}
+  for(const t of list){
+   let r=rows.get(t.id)
+   if(!r){
+    const row=document.createElement('article'),name=document.createElement('b'),button=document.createElement('button'),bar=document.createElement('progress'),text=document.createElement('small')
+    row.append(name,button,bar,text);r={row,name,button,bar,text};rows.set(t.id,r)
+    button.onclick=()=>{button.disabled=true;port.postMessage({act:r.busy?'pause':'resume',id:t.id});setTimeout(()=>button.disabled=false,1500)}
+   }
+   if(r.busy!==t.busy){r.busy=t.busy;r.button.textContent=t.busy?'暂停':'继续';r.button.disabled=false}
+   r.name.textContent=r.name.title=t.name;r.bar.setAttribute('aria-label',t.name)
+   if(t.total>0){r.bar.max=t.total;r.bar.value=Math.min(t.done,t.total)}else if(t.busy)r.bar.removeAttribute('value');else{r.bar.max=1;r.bar.value=0}
+   r.text.textContent=[t.state,t.total>0?size(t.done)+' / '+size(t.total):t.done>0?size(t.done):'',t.busy&&t.speed>0?size(t.speed)+'/s':''].filter(Boolean).join(' · ');r.text.title=r.text.textContent
+   box.append(r.row)
+  }
+  if(m.more>0){more.textContent=`还有 ${m.more} 个`;box.append(more)}else more.remove()
+ })
+ port?.postMessage({watch:true})
+}
 const auto=document.querySelector('#auto')
 chrome.storage.local.get('auto').then(x=>auto.checked=x.auto!==false)
 auto.onchange=()=>chrome.storage.local.set({auto:auto.checked})

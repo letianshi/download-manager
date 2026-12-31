@@ -1110,3 +1110,68 @@ http 不加密，只能用在自己家里的网络。	http tidak disulitkan, jad
 正在保存，请稍后再试	Sedang menyimpan. Cuba lagi sebentar lagi.
 正在从视频页取下载地址…	Mendapatkan alamat daripada halaman video…
 @menuText	Simpan teks halaman ini dengan Download Manager
+修改筛选词…	Edit kata kunci…
+筛选	Tapis
+不连接的 IP	Alamat IP yang disekat
+不连接的 IP…	Alamat IP yang disekat…
+需要登录或已过期	Perlu log masuk atau pautan telah tamat tempoh
+服务器返回 {}	Jawapan pelayan: {}
+没有可以朗读的文字	Tiada teks untuk dibaca
+YouTube 视频换成网友投票选出的标题（DeArrow）	Gunakan tajuk pilihan komuniti untuk video YouTube (DeArrow)
+用来去掉夸张的标题。会把视频编号的加密摘要前四位发给 sponsor.ajay.app，自己改过名字的不会换。	Menggantikan tajuk umpan klik. Empat aksara pertama cincangan ID video dihantar ke sponsor.ajay.app. Nama yang anda taip sendiri dikekalkan.
+没有在这个网页里找到视频	Tiada video ditemui di halaman ini
+边下边看	Main semasa memuat turun
+打开原网页重新获取地址	Buka halaman sumber untuk mendapatkan pautan baharu
+下载网页里的视频，或 m3u8、mpd 链接	Muat turun video di halaman ini, atau pautan m3u8 atau mpd
+下载系统文件	Muat turun fail sistem
+下载系统文件…	Muat turun fail sistem…
+在电视和平板上看	Tonton di TV dan tablet
+在电视和平板上看…	Tonton di TV dan tablet…
+从网站获取	Dapatkan dari laman web
+备份与搬家	Sandaran dan pemindahan
+自动处理	Automasi
+手机和其他设备	Telefon dan peranti lain
+工具	Alatan
+链接和网络	Pautan dan rangkaian
+手动添加连接对象…	Tambah rakan secara manual…
+转换和编辑	Tukar dan edit
+做成预览图	Buat helaian pratonton
+读成音频	Baca ke fail audio
+把所有选项恢复成默认？	Set semula semua pilihan kepada lalai?
+网站规则、代理、自动命名等设置也会清掉。站点登录、下载列表和文件不受影响。	Peraturan laman, proksi, peraturan penamaan dan tetapan serupa turut dikosongkan. Log masuk laman, senarai muat turun dan fail anda tidak terjejas.
+粘贴链接，把链接拖进来，或者在浏览器里点下载。	Tampal pautan, seret ke sini, atau klik muat turun dalam pelayar anda.
+发送到	Hantar ke
+检查	Semak
+还没有下载	Belum ada muat turun
+从头开始录	Rakam dari mula
+网站保留了回看内容时才有用，否则从现在开始录。	Hanya berfungsi jika laman menyimpan bahagian siaran yang terdahulu. Jika tidak, rakaman bermula sekarang.
+让同一 Wi-Fi 里的设备播放下载好的视频和音乐	Benarkan peranti di Wi-Fi yang sama memainkan video dan muzik yang dimuat turun
+在电视、平板或手机的播放器里（例如 VLC、Infuse、Kodi）添加 WebDAV 服务器，填下面的地址、用户名和密码。只能看，不能改或删。	Dalam pemain di TV, tablet atau telefon (seperti VLC, Infuse atau Kodi), tambah pelayan WebDAV dengan alamat, nama pengguna dan kata laluan di bawah. Fail boleh dimainkan, tetapi tidak boleh diubah atau dipadam.
+换一个密码	Kata laluan baharu
+内容没有加密传送，请只在信任的网络使用。Mac 睡眠时看不了。	Fail dihantar tanpa penyulitan, jadi gunakan hanya pada rangkaian yang anda percayai. Ia tidak berfungsi semasa Mac tidur.
+减轻画面抖动	Kurangkan gegaran gambar
+四周会裁掉一小圈	Tepi gambar dipotong sedikit
+没有连上，请检查网络后重试	Tidak dapat menyambung. Semak rangkaian dan cuba lagi.
+没有可以下载的版本	Tiada versi untuk dimuat turun
+机型	Model
+苹果还允许安装	Apple masih membenarkan pemasangan
+苹果已不允许安装	Apple tidak lagi membenarkan pemasangan
+下载后打开，会在“应用程序”里放一个 macOS 安装器，可以用来升级、重装或做成启动 U 盘。	Buka fail selepas dimuat turun untuk meletakkan pemasang macOS dalam Aplikasi. Gunakannya untuk naik taraf, pasang semula atau membuat pemacu USB boleh but.
+用访达或“Apple 配置器”安装。型号和版本来自 ipsw.me，文件从苹果的服务器下载，下完会核对校验值。	Pasang dengan Finder atau Apple Configurator. Model dan versi datang dari ipsw.me. Fail datang dari pelayan Apple dan hasil semaknya disahkan.
+系统	Sistem
+重试	Cuba lagi
+这个文件不能边下边看，请等下载完成后打开	Fail ini tidak boleh dimainkan semasa dimuat turun. Buka selepas muat turun selesai.
+写成 地址:端口，用空格分隔，例如 203.0.113.5:6881	Tulis alamat:port, dipisahkan dengan ruang, contohnya 203.0.113.5:6881
+没有看懂这些地址，请写成 地址:端口	Alamat ini tidak difahami. Tulis sebagai alamat:port.
+请在打开的网页里重新点一次下载	Klik muat turun sekali lagi di halaman yang dibuka
+下完后不留下记录	Jangan tinggalkan rekod selepas selesai
+下完后从列表里移除，也不计入统计。文件会留着。	Muat turun dibuang daripada senarai dan tidak dikira dalam statistik. Fail kekal.
+网页，会找里面的视频	Halaman web. Video di dalamnya akan dimuat turun.
+查看大小	Semak saiz
+BT 下载不和这些地址连接。每行一个，可以写成 1.2.3.4、1.2.3.0/24 或 1.2.3.4-1.2.3.9，也可以读取常见的屏蔽名单文件。	Torrent tidak akan menyambung ke alamat ini. Satu setiap baris, seperti 1.2.3.4, 1.2.3.0/24 atau 1.2.3.4-1.2.3.9. Fail senarai sekatan biasa juga boleh dimuatkan.
+名单很长，这里不显示内容。	Senarai ini panjang, jadi tidak dipaparkan di sini.
+从文件读取…	Muatkan dari fail…
+没有找到可用的地址	Tiada alamat yang boleh digunakan
+{} 段地址	Julat alamat: {}
+改动从下一次开始的 BT 下载生效。	Perubahan terpakai pada torrent yang dimulakan dari sekarang.
+有 {} 行没有看懂，请检查	Baris yang tidak difahami: {}. Sila semak.

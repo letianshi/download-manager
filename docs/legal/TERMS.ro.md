@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-În vigoare de la: 2027-01-08
+În vigoare de la: 2027-01-15
 
 ## Pe scurt
 

@@ -1110,3 +1110,68 @@ http 不加密，只能用在自己家里的网络。	http non è cifrato, quind
 正在保存，请稍后再试	Salvataggio già in corso. Riprova tra poco.
 正在从视频页取下载地址…	Recupero dell’indirizzo dalla pagina del video…
 @menuText	Salva il testo di questa pagina con Download Manager
+修改筛选词…	Modifica parole chiave…
+筛选	Filtra
+不连接的 IP	Indirizzi IP bloccati
+不连接的 IP…	Indirizzi IP bloccati…
+需要登录或已过期	Accesso richiesto o link scaduto
+服务器返回 {}	Risposta del server: {}
+没有可以朗读的文字	Non c’è testo da leggere ad alta voce
+YouTube 视频换成网友投票选出的标题（DeArrow）	Usa i titoli scelti dalla comunità per i video di YouTube (DeArrow)
+用来去掉夸张的标题。会把视频编号的加密摘要前四位发给 sponsor.ajay.app，自己改过名字的不会换。	Sostituisce i titoli acchiappaclic. I primi quattro caratteri di un hash dell’ID del video vengono inviati a sponsor.ajay.app. I nomi scritti da te restano invariati.
+没有在这个网页里找到视频	Nessun video trovato in questa pagina
+边下边看	Riproduci durante il download
+打开原网页重新获取地址	Apri la pagina di origine per ottenere un nuovo link
+下载网页里的视频，或 m3u8、mpd 链接	Scarica il video di questa pagina o un link m3u8 o mpd
+下载系统文件	Scarica file di sistema
+下载系统文件…	Scarica file di sistema…
+在电视和平板上看	Guarda su TV e tablet
+在电视和平板上看…	Guarda su TV e tablet…
+从网站获取	Prendi da un sito web
+备份与搬家	Backup e trasferimento
+自动处理	Automazione
+手机和其他设备	Telefono e altri dispositivi
+工具	Strumenti
+链接和网络	Link e rete
+手动添加连接对象…	Aggiungi peer a mano…
+转换和编辑	Converti e modifica
+做成预览图	Crea foglio di anteprima
+读成音频	Leggi ad alta voce in un file audio
+把所有选项恢复成默认？	Ripristinare tutte le opzioni predefinite?
+网站规则、代理、自动命名等设置也会清掉。站点登录、下载列表和文件不受影响。	Vengono cancellate anche le regole dei siti, i proxy, le regole dei nomi e impostazioni simili. Gli accessi ai siti, l’elenco dei download e i tuoi file non cambiano.
+粘贴链接，把链接拖进来，或者在浏览器里点下载。	Incolla un link, trascinalo qui o fai clic su un download nel browser.
+发送到	Invia a
+检查	Controlla
+还没有下载	Ancora nessun download
+从头开始录	Registra dall’inizio
+网站保留了回看内容时才有用，否则从现在开始录。	Funziona solo se il sito conserva le parti precedenti della diretta. Altrimenti la registrazione inizia ora.
+让同一 Wi-Fi 里的设备播放下载好的视频和音乐	Consenti ai dispositivi sulla stessa rete Wi-Fi di riprodurre video e musica scaricati
+在电视、平板或手机的播放器里（例如 VLC、Infuse、Kodi）添加 WebDAV 服务器，填下面的地址、用户名和密码。只能看，不能改或删。	In un lettore su TV, tablet o telefono (come VLC, Infuse o Kodi) aggiungi un server WebDAV con l’indirizzo, il nome utente e la password qui sotto. I file si possono riprodurre, ma non modificare o eliminare.
+换一个密码	Nuova password
+内容没有加密传送，请只在信任的网络使用。Mac 睡眠时看不了。	I file vengono inviati senza cifratura, quindi usa questa funzione solo su reti fidate. Non funziona quando il Mac è in stop.
+减轻画面抖动	Riduci il tremolio dell’immagine
+四周会裁掉一小圈	I bordi vengono leggermente ritagliati
+没有连上，请检查网络后重试	Connessione non riuscita. Controlla la rete e riprova.
+没有可以下载的版本	Nessuna versione disponibile da scaricare
+机型	Modello
+苹果还允许安装	Apple ne consente ancora l’installazione
+苹果已不允许安装	Apple non ne consente più l’installazione
+下载后打开，会在“应用程序”里放一个 macOS 安装器，可以用来升级、重装或做成启动 U 盘。	Apri il file dopo il download per mettere un programma di installazione di macOS in Applicazioni. Serve ad aggiornare, reinstallare o creare una chiavetta USB avviabile.
+用访达或“Apple 配置器”安装。型号和版本来自 ipsw.me，文件从苹果的服务器下载，下完会核对校验值。	Installalo con il Finder o Apple Configurator. Modelli e versioni provengono da ipsw.me. Il file arriva dai server Apple e il suo checksum viene verificato.
+系统	Sistema
+重试	Riprova
+这个文件不能边下边看，请等下载完成后打开	Questo file non può essere riprodotto durante il download. Aprilo al termine del download.
+写成 地址:端口，用空格分隔，例如 203.0.113.5:6881	Scrivi indirizzo:porta, separati da spazi, per esempio 203.0.113.5:6881
+没有看懂这些地址，请写成 地址:端口	Questi indirizzi non sono stati capiti. Scrivili come indirizzo:porta.
+请在打开的网页里重新点一次下载	Fai di nuovo clic sul download nella pagina aperta
+下完后不留下记录	Non lasciare traccia al termine
+下完后从列表里移除，也不计入统计。文件会留着。	Il download viene rimosso dall’elenco e non conta nelle statistiche. Il file resta.
+网页，会找里面的视频	Pagina web. Verrà scaricato il video che contiene.
+查看大小	Controlla dimensioni
+BT 下载不和这些地址连接。每行一个，可以写成 1.2.3.4、1.2.3.0/24 或 1.2.3.4-1.2.3.9，也可以读取常见的屏蔽名单文件。	I torrent non si collegano mai a questi indirizzi. Uno per riga: 1.2.3.4, 1.2.3.0/24 o 1.2.3.4-1.2.3.9. Si possono caricare anche i comuni elenchi di blocco.
+名单很长，这里不显示内容。	L’elenco è lungo, quindi non viene mostrato qui.
+从文件读取…	Carica da un file…
+没有找到可用的地址	Nessun indirizzo utilizzabile trovato
+{} 段地址	Intervalli di indirizzi: {}
+改动从下一次开始的 BT 下载生效。	Le modifiche valgono per i torrent avviati da ora in poi.
+有 {} 行没有看懂，请检查	Righe non capite: {}. Controllale.

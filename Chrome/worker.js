@@ -71,6 +71,15 @@ function base64(bytes){
 // （只有协⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠议和域名，与浏览器播放时跨站发送的内容一致）。任务结束即撤销，不影响网页自己的请求
 const lent=new Map()
 let lending
+// 从哪个网页点的下载。链接过期时，应用可以打开它让用户重新点一次。只记网址，不带 # 后面的部分
+function cleanPage(raw){
+ try{const u=new URL(raw);u.hash='';return /^https?:$/.test(u.protocol)&&!u.username&&!u.password&&u.href.length<=2000?u.href:''}catch{return ''}
+}
+async function pageFrom(referrer){
+ // 网站常常只给出域名；当前标签页是同一个网站时，用它的完整网址
+ try{const [tab]=await chrome.tabs.query({active:true,lastFocusedWindow:true});if(tab&&!tab.incognito&&originOf(tab.url)===originOf(referrer))return cleanPage(tab.url)}catch{}
+ return cleanPage(referrer)
+}
 function originOf(raw){
  try{const u=new URL(raw);return /^https?:$/.test(u.protocol)&&u.origin.length<300?u.origin+'/':undefined}catch{}
 }
@@ -94,7 +103,7 @@ async function* receiveFile(payload,signal,blob,resume){
  let pos=resume?.offset||0
  if(blob){
   while(pos<blob.size){
-   // 网页取得慢时先报平安，免得桥接以为扩展已经断开
+   // 网页取得⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠慢时先报平安，免得桥接以为扩展已经断开
    const asked=chrome.tabs.sendMessage(blob.tab,{fluxRead:blob.key,pos},{frameId:blob.frame||0});asked.catch(()=>{})
    let part
    for(;;){
@@ -157,7 +166,7 @@ async function* receiveFile(payload,signal,blob,resume){
    if(payload.size>0&&payload.size!==size)throw Error('size changed')
    const limit=typeof chrome==='undefined'?4:((await chrome.storage.local.get('sessionSingle')).sessionSingle?1:4)
    const ceiling=size>=536870912?8388608:size>=134217728?4194304:1048576
-   // Scal⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠e the next range to the measured throughput. Keep the write order stable.
+   // Scale the next range to the measured throughput. Keep the write order stable.
    let span=Math.min(ceiling,2097152),parallel=limit,successes=0
    function throttle(){
     parallel=Math.max(1,Math.floor(parallel/2));successes=0
@@ -166,7 +175,7 @@ async function* receiveFile(payload,signal,blob,resume){
    const byDate=!tag.startsWith('"'),raw=tag.startsWith('"flux-raw:')
    async function piece(a,b=Math.min(size,a+span)-1){
     for(let attempt=0;attempt<5;attempt++){
-     // 每次请求单独可中止：连续 pulse.idle 毫秒收不到字节就视为网络停滞，按可重试错误处理
+     // 每次请求⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠单独可中止：连续 pulse.idle 毫秒收不到字节就视为网络停滞，按可重试错误处理
      const ctl=new AbortController(),stop=()=>ctl.abort()
      signal?.addEventListener('abort',stop)
      let stalled=false,timer
@@ -201,7 +210,7 @@ async function* receiveFile(payload,signal,blob,resume){
     }
    }
    // 滑动窗口：任意一段完成就补发下一段，最多 4 个请求在途；
-   // 已完成但⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠还没按顺序写出的数据最多 8 段，大文件最多 4 段，按顺序交付
+   // 已完成但还没按顺序写出的数据最多 8 段，大文件最多 4 段，按顺序交付
    let stopped=false
    if(resume&&byDate&&pos>0){
     const from=Math.max(0,pos-65536)
@@ -230,7 +239,7 @@ async function* receiveFile(payload,signal,blob,resume){
    try{
     fill()
     while(inflight.length){
-     // 按序的下一段还没完成时，每 pulse.beat 毫秒发一次保活帧；桥接的 60 秒无消息超时只用于发现扩展已失联
+     // 按序的下⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠一段还没完成时，每 pulse.beat 毫秒发一次保活帧；桥接的 60 秒无消息超时只用于发现扩展已失联
      let timer
      const beat=new Promise(resolve=>{timer=setTimeout(()=>resolve(null),pulse.beat)})
      const bytes=await Promise.race([inflight[0],beat]).finally(()=>clearTimeout(timer))
@@ -278,7 +287,7 @@ async function bridge(payload,blob){
  if(!blob&&!payload.single&&!payload.profile)payload={...payload,profile:await profileId()}
  return connect(payload,blob)
 }
-// 浏览器或⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ Download Manager 重启后，把本资料保存过断点的会话任务重新接上
+// 浏览器或 Download Manager 重启后，把本资料保存过断点的会话任务重新接上
 chrome.runtime.onMessage.addListener((m,sender,reply)=>{
  if(!m.authTasks||sender.url!==chrome.runtime.getURL('popup.html'))return
  ;(async()=>{
@@ -292,7 +301,7 @@ chrome.runtime.onMessage.addListener((m,sender,reply)=>{
  return true
 })
 let links=0
-// 应用更新后，扩展文件夹会换成新版本；没有传输时重新载入自己，每个版本只试一次
+// 应用更新⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠后，扩展文件夹会换成新版本；没有传输时重新载入自己，每个版本只试一次
 async function refreshSelf(latest){
  const manifest=chrome.runtime.getManifest?.(),mine=manifest?.version
  // Firefox 不从文件夹更新扩展，重新载入没有用
@@ -320,7 +329,7 @@ function connect(payload,blob){
   const port=chrome.runtime.connectNative(host),controller=new AbortController()
   let over=false;links++;const done=()=>{if(!over){over=true;links--}}
   let stream,endpoint
-  // 网页离开⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠后可能被浏览器冻结保留，读取请求既不返回也不报错，所以要自己看着
+  // 网页离开后可能被浏览器冻结保留，读取请求既不返回也不报错，所以要自己看着
   if(blob?.close){
    const lost=()=>{controller.abort();stop();try{port.postMessage({error:true,auth:false,status:0})}catch{}}
    const moved=d=>{if(d.tabId===blob.tab&&(d.frameId===0||d.frameId===blob.frame))lost()},shut=id=>{if(id===blob.tab)lost()}
@@ -333,7 +342,7 @@ function connect(payload,blob){
    if(['read','next','restart','reopen'].includes(m.status)){
     try{
      if(m.status==='restart'||m.status==='reopen'){
-      // reopen：桥接程序从保存的断点重新打开；restart：Download Manager 暂停后继续
+      // reop⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠en：桥接程序从保存的断点重新打开；restart：Download Manager 暂停后继续
       if(m.status==='reopen'){endpoint=m.url;payload={...payload,anon:m.anon!==false,page:originOf(m.page)}}
       await stream?.return()
       stream=receiveFile({...payload,url:endpoint},controller.signal,blob,m)
@@ -423,8 +432,8 @@ chrome.runtime.onMessage.addListener((msg,sender)=>{
  }
 })
 
-// A tr⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠usted, ordinary same-origin file click can be handled before Chrome
-// creates a download. Browser fallback is extension-owned, so take skips it.
+// A trusted, ordinary same-origin file click can be handled before Chrome
+// crea⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠tes a download. Browser fallback is extension-owned, so take skips it.
 chrome.runtime.onMessage.addListener((msg,sender,reply)=>{
  if(!msg.direct||!sender.tab||sender.tab.incognito)return
  ;(async()=>{
@@ -440,15 +449,15 @@ chrome.runtime.onMessage.addListener((msg,sender,reply)=>{
    if(cross&&!force&&!single)throw Error('let browser navigate')
    // 网页可以在任意跨站链接上加 token 参数；只有用户强制接管时才带目标站点的登录状态
    const anon=cross&&!force
-   try{status=await bridge({url:u.href,name:msg.name,size:-1,direct:true,force,single,anon,session:force||cross||single,page:originOf(sender.url),hosts:[new URL(sender.url).hostname]})}catch{if(single)status='handled'}
+   try{status=await bridge({url:u.href,name:msg.name,size:-1,direct:true,force,single,anon,session:force||cross||single,page:originOf(sender.url),from:sender.tab?.incognito?'':cleanPage(sender.tab?.url),hosts:[new URL(sender.url).hostname]})}catch{if(single)status='handled'}
   }
   if(!['complete','handled'].includes(status))await chrome.downloads.download({url:u.href})
   reply(true)
  })().catch(()=>reply(false))
  return true
 })
-// Chro⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠me can announce filename and safety changes after a routing decision.
-// Never consume a second shortcut, replay a POST or reopen a bypassed download.
+// Chrome can announce filename and safety changes after a routing decision.
+// Neve⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠r consume a second shortcut, replay a POST or reopen a bypassed download.
 const busy=new Set(),pending=new Set(),decided=new Set()
 async function take(id){
  if(decided.has(id))return
@@ -477,7 +486,7 @@ async function take(id){
   attempted=true
   await chrome.downloads.pause(id)
   paused=true
-  const status=await bridge({url,name,size:d.totalBytes,force,session:force,page:originOf(d.referrer),hosts})
+  const status=await bridge({url,name,size:d.totalBytes,force,session:force,page:originOf(d.referrer),from:d.incognito?'':await pageFrom(d.referrer),hosts})
   if(['complete','handled'].includes(status)){
    paused=false
    await chrome.downloads.cancel(id)
@@ -499,7 +508,7 @@ function recordVideo(d,kind,mime,size){
   const list=(await chrome.storage.session.get(key))[key]||[]
   if(list.some(x=>x.url===d.url&&x.frameId===d.frameId))return
   list.unshift({frameId:d.frameId,url:d.url,kind,mime,size})
-  // Pres⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠erve recent playlists even when the player has requested many chunks.
+  // Preserve recent playlists even when the player has requested many chunks.
   if(list.length>40){
    const keep=new Set(list.filter(x=>x.kind==='HLS'||x.kind==='DASH').slice(0,12))
    let slots=40-keep.size
@@ -512,7 +521,7 @@ function recordVideo(d,kind,mime,size){
 }
 const disguisedList=path=>/\/hls\/(?:[^/]+\/)*(?:index|master|playlist)\.(?:png|jpe?g|gif|webp)$/i.test(path)
 const disguisedHops=new Set()
-// 固定地址 /hls/<编号> 跳转到图片形式的清单：登记跳转前的地址，跳转后的地址带时效令牌
+// 固定地址⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ /hls/<编号> 跳转到图片形式的清单：登记跳转前的地址，跳转后的地址带时效令牌
 function trackDisguised(d){
  if(d.type!=='xmlhttprequest'||d.url.length>16000)return
  const from=new URL(d.url)
@@ -536,7 +545,7 @@ chrome.webRequest.onHeadersReceived.addListener(d=>{
  if(!kind)return
  recordVideo(d,kind,mime,Number(header('content-range').split('/')[1]||header('content-length')))
 },{urls:['http://*/*','https://*/*']},['responseHeaders'])
-// 视频面板⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠：只有一个候选时直接发送，多个时由面板列出供选择
+// 视频面板：只有一个候选时直接发送，多个时由面板列出供选择
 function videoChoices(list,current){
  const cur=typeof current==='string'&&/^https?:\/\//i.test(current)?current:null
  const out=list.filter(x=>/^https?:\/\//i.test(x.url))
@@ -550,7 +559,7 @@ chrome.runtime.onMessage.addListener((msg,sender,reply)=>{
  chrome.storage.session.get('v'+sender.tab.id).then(v=>reply(videoChoices((v['v'+sender.tab.id]||[]).filter(x=>x.frameId===sender.frameId&&!exclude.has(x.url)),msg.url)),()=>reply([]))
  return true
 })
-// 网址里的文件名是随机编号或通用名时，改用网页标题
+// 网址里的⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠文件名是随机编号或通用名时，改用网页标题
 function titleName(name,title){
  const dot=name.lastIndexOf('.'),stem=dot>0?name.slice(0,dot):name,ext=dot>0?name.slice(dot):''
  const odd=/^(?:index|master|playlist|manifest|chunklist|prog_index|video|media|stream|play|movie|file|main|hls|output|source|default)$/i.test(stem)||/^[\d_-]+$/.test(stem)||/[\da-f]{8}-[\da-f]{4}-/i.test(stem)||(stem.match(/[a-z\d]{12,}/gi)||[]).some(x=>/\d/.test(x)&&/[a-z]/i.test(x))
@@ -594,8 +603,8 @@ function pagePayload(url,height,title){
  payload.name=name?name+(payload.quality?'-'+payload.quality+'p':'')+'.mp4':'video-'+url.split('=').pop()+(payload.quality?'-'+payload.quality+'p':'')+'.mp4'
  return payload
 }
-// phnc⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠dn 的视频流有防盗链，没有 Referer 会被拒绝。使用浏览器播放时已取得的地址并附上来源，
-// 不改交视频页：部分视频对不带浏览器状态的请求只返回跳转
+// phncdn 的视频流有防盗链，没有 Referer 会被拒绝。使用浏览器播放时已取得的地址并附上来源，
+// 不改交视⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠频页：部分视频对不带浏览器状态的请求只返回跳转
 function pageStream(payload,pageURL){
  const page=mediaPage(pageURL),u=new URL(payload.url)
  if(!payload.stream||!page?.startsWith('https://www.pornhub.com/')||u.protocol!=='https:'||!/\.phncdn\.com$/.test(u.hostname))return payload
@@ -628,7 +637,7 @@ chrome.runtime.onMessage.addListener((msg,sender,reply)=>{
  })().then(reply,()=>reply(false))
  return true
 })
-// 边播边存⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠：一次点击只对应一个标签、一个框架和刷新后的一个文档
+// 边播边存：一次点击只对应一个标签、一个框架和刷新后的一个文档
 chrome.runtime.onMessage.addListener((m,sender,reply)=>{
  if(!m.capArm&&!m.capStart&&!m.capExport)return
  if(!sender.tab||sender.tab.incognito||!sender.documentId)return
@@ -710,7 +719,7 @@ chrome.runtime.onMessage.addListener((m,sender,reply)=>{
    return r.ok&&/^(?:video|audio)\/|octet-stream/i.test(r.headers.get('content-type')||'')
   }
   if(typeof m.asset==='string'){
-   // 保存网页时，网页自己读不到的图片、字体和样式由这里取，不带登录信息
+   // 保存网页⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠时，网页自己读不到的图片、字体和样式由这里取，不带登录信息
    const u=new URL(m.asset);if(!/^https?:$/.test(u.protocol))return null
    const r=await fetch(u.href,{credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(20000)}),type=(r.headers.get('content-type')||'').split(';')[0].trim().toLowerCase()
    if(!r.ok||!/^(?:image|font)\/|^text\/css$|^application\/(?:x-)?font|^application\/octet-stream$/.test(type)||Number(r.headers.get('content-length'))>8388608)return null
@@ -807,7 +816,7 @@ chrome.runtime.onMessage.addListener((m,sender,reply)=>{
  return true
 })
 
-// B 站：⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠画面和声音地址由网页里的播放器取得，Download Manager 不需要登录信息。只接受 B 站页面和它的媒体服务器
+// B 站：画面和声音地址由网页里的播放器取得，Download Manager 不需要登录信息。只接受 B 站页面和它的媒体服务器
 function trackPayload(m,page){
  const base=new URL(page),good=raw=>{
   const u=new URL(raw)

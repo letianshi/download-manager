@@ -8,14 +8,14 @@ extension Item{
  var btHash:String?{torrent==true ? Magnet(url.absoluteString)?.hash:nil}
 }
 extension Worker{
- private func aria(_ args:[String],_ dir:URL,_ report:@escaping(Int64,Int64,Int)->Void)throws->Int32{
+ private func aria(_ args:[String],_ dir:URL,_ peers:[String]?=nil,_ report:@escaping(Int64,Int64,Int)->Void)throws->Int32{
   // aria⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠2 写到管道时会攒着输出，接到伪终端才会实时报告进度
   var master:Int32 = -1,slave:Int32 = -1,wide=winsize(ws_row:24,ws_col:240,ws_xpixel:0,ws_ypixel:0)
   guard openpty(&master,&slave,nil,nil,&wide)==0 else{throw Failure("BT 下载失败，请稍后再试")}
   _=fcntl(master,F_SETFD,FD_CLOEXEC)
   let end=FileHandle(fileDescriptor:slave,closeOnDealloc:true);defer{Darwin.close(master)}
   let p=Process();p.executableURL=ariaTool;p.arguments=Gate.aria+args;p.currentDirectoryURL=dir
-  p.environment=["HOME":dir.path,"PATH":"/usr/bin:/bin","LC_ALL":"en_US.UTF-8"].merging(Aria.block(prefs.btBlock)){a,_ in a}
+  p.environment=["HOME":dir.path,"PATH":"/usr/bin:/bin","LC_ALL":"en_US.UTF-8"].merging(Aria.block(prefs.btBlock)){a,_ in a}.merging(Deny.env(peers)){a,_ in a}
   p.standardInput=FileHandle.nullDevice;p.standardOutput=end;p.standardError=FileHandle.nullDevice
   lock.lock()
   if stopped{lock.unlock();throw CancellationError()}
@@ -63,7 +63,7 @@ extension Worker{
   let chosen=item.select ?? t.files.filter{!$0.pad}.map(\.id),total=t.size(Set(chosen))
   try "是".write(to:d.appendingPathComponent("resume"),atomically:true,encoding:.utf8)
   report(item.done,total,1)
-  let code=try aria(Aria.options(out,t.secret ? nil:dhtFile,upload:prefs.btUpload ?? 100,download:item.speedLimit ?? 0)+(t.secret ? []:Aria.extra(Trackers.list))+(item.head==true ? Aria.ends:[])+Aria.files(meta,chosen.count==t.files.count ? nil:chosen),out){done,n,peers in report(done,n,max(1,peers))}
+  let code=try aria(Aria.options(out,t.secret ? nil:dhtFile,upload:prefs.btUpload ?? 100,download:item.speedLimit ?? 0)+(t.secret ? []:Aria.extra(Trackers.list))+(item.head==true ? Aria.ends:[])+Aria.files(meta,chosen.count==t.files.count ? nil:chosen),out,item.peers){done,n,peers in report(done,n,max(1,peers))}
   guard code==0 else{throw explain(code)}
   for n in try fm.contentsOfDirectory(atPath:out.path) where n.hasSuffix(".aria2"){try fm.removeItem(at:out.appendingPathComponent(n))}
   let made=try fm.contentsOfDirectory(at:out,includingPropertiesForKeys:nil)
@@ -113,7 +113,7 @@ final class Seeds:ObservableObject{
   lock.lock();let args=ready.removeValue(forKey:id);lock.unlock()
   guard let args else{return}
   let d=base.appendingPathComponent(id.uuidString),p=Process();p.executableURL=ariaTool;p.arguments=Gate.aria+args;p.currentDirectoryURL=d
-  p.environment=["HOME":d.path,"PATH":"/usr/bin:/bin","LC_ALL":"en_US.UTF-8"].merging(Aria.block(Preferences.current.btBlock)){a,_ in a}
+  p.environment=["HOME":d.path,"PATH":"/usr/bin:/bin","LC_ALL":"en_US.UTF-8"].merging(Aria.block(Preferences.current.btBlock)){a,_ in a}.merging(Deny.env()){a,_ in a}
   p.standardInput=FileHandle.nullDevice;p.standardOutput=FileHandle.nullDevice;p.standardError=FileHandle.nullDevice
   p.terminationHandler={_ in DispatchQueue.main.async{
    self.running[id]=nil;try? fm.removeItem(at:d)
@@ -230,6 +230,7 @@ struct UploadLimit:View{
    Picker("BT 上传上限",selection:Binding(get:{m.prefs.btUpload ?? 100},set:{m.prefs.btUpload=$0})){ForEach([20,50,100,500,1000],id:\.self){Text(verbatim:"\($0) KB/s").tag($0)};Text("不限速").tag(0)}
    Picker("BT 下载完成后做种",selection:Binding(get:{m.prefs.btSeed ?? 0},set:{m.prefs.btSeed=$0>0 ? $0:nil})){Text("不做种").tag(0.0);ForEach([0.5,1,2],id:\.self){Text("到分享率 \(String(format:"%.1f",$0))").tag($0)}}
    Toggle("不和迅雷等只下载不上传的客户端连接",isOn:Binding(get:{m.prefs.btBlock ?? false},set:{m.prefs.btBlock=$0}))
+   Button("不连接的 IP…"){m.visit("不连接的 IP")}
    Toggle("每天更新公共 Tracker 列表",isOn:Binding(get:{m.prefs.btTrackers ?? false},set:{m.prefs.btTrackers=$0}))
    Text(torrentNote).font(.caption).foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
   }

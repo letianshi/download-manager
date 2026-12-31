@@ -17,7 +17,7 @@ for f,s in src.items():
         if re.search(r'Button\("[↑↓×+✕]"\)',l) and 'accessibilityLabel' not in l:bad.append(f'{f}.swift:{n} 符号按钮没有名称')
 m=src['main'];a=src['access']
 for k in('RowVoice(','ListKeys(','LanguageButton()','FriendPage(','TextSizePicker('):
-    if k not in m+src['daily']:bad.append('没有用上 '+k)
+    if k not in m+src['daily']+src['menus']:bad.append('没有用上 '+k)
 for k in('.upArrow','.downArrow','.pageUp','.pageDown','.home','.end','.return','.space'):
     if k not in a:bad.append('缺少按键 '+k)
 for k in 'nfa+-':

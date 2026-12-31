@@ -67,7 +67,7 @@ final class Holds:ObservableObject{
  }
  private var saved=Date.distantPast
  func tick(){
-  if Date().timeIntervalSince(saved)>300{saved=Date();DispatchQueue.global(qos:.utility).async{ListStore.keep(model.db)}}
+  if Date().timeIntervalSince(saved)>300{saved=Date();let hidden=Set(model.items.filter{$0.hush==true}.map{$0.id.uuidString});DispatchQueue.global(qos:.utility).async{ListStore.keep(model.db,drop:hidden)}}
   if let s=slowUntil,s<=Date(){setSlow(nil)}
   if let r=rush,model.active[r]==nil,!model.items.contains(where:{$0.id==r && $0.file==nil && ($0.waiting || $0.state=="连接中")}){calm()}
   guard Date().timeIntervalSince(look)>=(isolated ? 1:3) else{return};look=Date()
@@ -119,12 +119,6 @@ extension Model{
  }
  func book(_ l:[Item],_ at:Date){
   for x in l{if let i=items.firstIndex(where:{$0.id==x.id}){items[i].scheduled=at;items[i].queued=true;items[i].queueRetries=nil;items[i].state="等待中"}};save()
- }
- @ViewBuilder func holdMenu(_ x:Item)->some View{
-  if x.file==nil{
-   Button("马上下载，其他的先停"){Holds.shared.urgent(x)}.disabled(Holds.shared.rush==x.id)
-   Button("定时下载…"){self.book(self.selected.contains(x.id) ? self.chosen:[x])}.disabled(active[x.id] != nil)
-  }
  }
 }
 struct SlowMenu:View{

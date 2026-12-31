@@ -126,15 +126,6 @@ extension Model{
   guard let f=x.file,let s=ask("重命名…","",f.lastPathComponent) else{return}
   relocate(x){try FileTools.rename($0,s)}
  }
- @ViewBuilder func macMenu(_ x:Item)->some View{
-  if let f=x.file{
-   if !f.hasDirectoryPath,x.torrent != true,x.stream != true,!SiteSums.places(x.url).isEmpty{Button("核对网站公布的校验值"){self.published(x)}}
-   if Signature.kinds.contains(f.pathExtension.lowercased()){Button("检查开发者签名"){self.signature(x)}}
-   Button("发送到附近的设备…"){Nearby.shared.open((self.selected.contains(x.id) ? self.chosen:[x]).compactMap(\.file))}
-   Button("移动到文件夹…"){self.moveFiles(self.selected.contains(x.id) ? self.chosen:[x])}
-   Button("重命名…"){self.renameFile(x)}.disabled(Seeds.shared.active(x.id))
-  }
- }
  // 监视的文⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠件夹里新出现的种子和 Metalink。选定时已有的不处理，写完（大小不再变化）才读取
  private func stamp(_ f:URL)->(key:String,size:Int64)?{
   guard let a=try? fm.attributesOfItem(atPath:f.path),a[.type] as? FileAttributeType == .typeRegular else{return nil}

@@ -102,8 +102,9 @@ extension Model{
  // 链接里的⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠文件名，只用来预览
  static func guess(_ s:String)->String{let u=URL(string:Links.read(s).url),n=u?.lastPathComponent ?? "";return n.isEmpty || n=="/" ? "download":n}
  func addBatch(){
-  let n=Naming.shared,l=Series.lines(batch),set=Tags.clean(n.group);media=false
-  for (i,u) in l.enumerated(){link=u;add{x in x.name=Batch.name(n.rule,x.name,i,l.count,from:n.from);if !set.isEmpty{x.set=set}}}
+  let n=Naming.shared,l=Sizes.shared.kept(Series.lines(batch),batch),set=Tags.clean(n.group);media=false
+  let pages=Sizes.shared.pages
+  for (i,u) in l.enumerated(){link=u;media=pages.contains(u);add{x in x.name=Batch.name(n.rule,x.name,i,l.count,from:n.from);if !set.isEmpty{x.set=set}}}
   if batchPasswords.count>0{for p in batchPasswords.reversed(){Passwords.use(p)};batchPasswords=[]}
   link="";batchFrom=nil;page="";n.clear()
  }
@@ -161,13 +162,6 @@ final class Fresh{
  }
 }
 extension Mark{init(size:Int64){self.size=size>0 ? size:nil}}
-extension Model{
- @ViewBuilder func freshMenu(_ x:Item)->some View{
-  if Fresh.fits(x){Toggle("有新版本时提醒我",isOn:Binding(get:{x.watch==true},set:{v in for y in self.selected.contains(x.id) ? self.chosen:[x] where Fresh.fits(y){if let i=self.items.firstIndex(where:{$0.id==y.id}){self.items[i].watch=v ? true:nil;self.items[i].looked=nil}};self.save()}))}
-  if let f=x.file,!f.hasDirectoryPath,["html","htm"].contains(f.pathExtension.lowercased()),x.note != tr("离线网站"){Button("存成 PDF"){self.process(x){[try FileTools.paper($0)]}};Button("存成文字"){self.process(x){[try FileTools.plainPage($0)]}}}
-  if x.file.map({classify($0.lastPathComponent)=="音乐"})==true{Button("加入“音乐”应用"){for y in self.selected.contains(x.id) ? self.chosen:[x] where y.file.map({classify($0.lastPathComponent)=="音乐"})==true{self.toMusic(y)}}}
- }
-}
 struct GroupField:View{@ObservedObject var n=Naming.shared;var body:some View{TextField(tr("可以不填"),text:$n.group).accessibilityLabel(tr("分组"))}}
 // 站点抓取⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠器：上次保存的同一个网站
 extension Model{

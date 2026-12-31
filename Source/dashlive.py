@@ -1,5 +1,5 @@
 # Copyright ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠(c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
-"""录制 DASH 直播。标准输入读 JSON {url,referer,height,dir,ffmpeg}，从最新位置开始存，收到停止信号后把画面和声音合成 live-NNNN.mkv。
+"""录制 DASH 直播。标准输入读 JSON {url,referer,height,start,dir,ffmpeg}，从最新位置开始存（start 为真时从网站还留着的最早位置），收到停止信号后把画面和声音合成 live-NNNN.mkv。
 只录没有加密的直播。退出码：0 正常，4 没有录到，5 有版权保护，6 不支持的写法。"""
 import datetime,email.utils,json,os,re,signal,subprocess,sys,time,urllib.error,urllib.parse as U,urllib.request as R
 import xml.etree.ElementTree as X
@@ -20,7 +20,7 @@ def name(e):return e.tag.rsplit('}',1)[-1]
 def kids(e,n):return [x for x in e if name(x)==n]
 class Live:
     def __init__(s,job):
-        s.job=job;s.dir=Path(job['dir']);s.url=job['url'];s.skew=0.0;s.init={};s.last={};s.files={};s.got=0
+        s.job=job;s.dir=Path(job['dir']);s.url=job['url'];s.skew=0.0;s.init={};s.last={'video':set(),'audio':set()};s.files={};s.got=0
     def get(s,url,cap=200<<20):
         head={'User-Agent':'Mozilla/5.0'}
         if s.job.get('referer'):head['Referer']=s.job['referer']
@@ -69,6 +69,9 @@ class Live:
                         if not g[1]:return '$'
                         x=v.get(g[1]);return x if x is not None and not g[2] and isinstance(x,str) else format(int(x),(g[2] or '%d')[1:])
                     return U.urljoin(b,re.sub(r'\$(RepresentationID|Bandwidth|Number|Time|)(%0\d+d)?\$',one,m))
+                # 从头录时，⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠取网站还留着的全部分段
+                depth=seconds(root.get('timeShiftBufferDepth'),None)
+                back=lambda d:400 if not s.job.get('start') else 100000 if depth is None else max(3,int(depth/d)-1)
                 rows=[];offset=int(t.get('presentationTimeOffset') or 0)
                 edge=now-begin-at if live else (long or seconds(root.get('mediaPresentationDuration')))
                 if long:edge=min(edge,long)
@@ -82,7 +85,7 @@ class Live:
                 elif t.get('duration'):
                     d=int(t['duration'])/scale;top=int(edge/d) if live else -(-edge//d)
                     if d<=0:raise Stop(6)
-                    rows=[(first+k,int(k*d*scale)+offset) for k in range(max(0,int(top)-400),int(top))]
+                    rows=[(first+k,int(k*d*scale)+offset) for k in range(max(0,int(top)-back(d)),int(top))]
                 else:raise Stop(6)
                 out.append(dict(kind=kind,order=(i,p.get('id') or str(at)),init=fill(t['initialization']) if t.get('initialization') else '',rows=[((i,p.get('id') or str(at)),n,fill(t['media'],n,z)) for n,z in rows]))
         return out,live
@@ -113,9 +116,9 @@ class Live:
                 time.sleep(2);continue
             if not list_:raise Stop(6)
             if fresh:
-                # 从最新位置⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠往前三段开始，两个轨道都从同一时段开始
+                # 从最新位置⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠往前三段开始，两个轨道都从同一时段开始；从头录就都要
                 last=max(t['order'][0] for t in list_)
-                for t in list_:
+                for t in list_ if not s.job.get('start') else []:
                     keep=t['rows'][-3:] if t['order'][0]==last and live else [] if live else t['rows']
                     s.last.setdefault(t['kind'],set()).update(r[:2] for r in t['rows'] if r not in keep)
                 fresh=False

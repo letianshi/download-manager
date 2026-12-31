@@ -1110,3 +1110,68 @@ http 不加密，只能用在自己家里的网络。	http n’est pas chiffré,
 正在保存，请稍后再试	Enregistrement déjà en cours. Réessayez dans un instant.
 正在从视频页取下载地址…	Récupération de l’adresse sur la page de la vidéo…
 @menuText	Enregistrer le texte de cette page avec Download Manager
+修改筛选词…	Modifier les mots-clés…
+筛选	Filtrer
+不连接的 IP	Adresses IP bloquées
+不连接的 IP…	Adresses IP bloquées…
+需要登录或已过期	Connexion requise ou lien expiré
+服务器返回 {}	Réponse du serveur : {}
+没有可以朗读的文字	Il n’y a aucun texte à lire
+YouTube 视频换成网友投票选出的标题（DeArrow）	Utiliser les titres choisis par la communauté pour les vidéos YouTube (DeArrow)
+用来去掉夸张的标题。会把视频编号的加密摘要前四位发给 sponsor.ajay.app，自己改过名字的不会换。	Remplace les titres racoleurs. Les quatre premiers caractères d’une empreinte de l’identifiant de la vidéo sont envoyés à sponsor.ajay.app. Les noms que vous avez saisis sont conservés.
+没有在这个网页里找到视频	Aucune vidéo trouvée sur cette page
+边下边看	Lire pendant le téléchargement
+打开原网页重新获取地址	Ouvrir la page source pour obtenir un nouveau lien
+下载网页里的视频，或 m3u8、mpd 链接	Télécharger la vidéo de cette page, ou un lien m3u8 ou mpd
+下载系统文件	Télécharger des fichiers système
+下载系统文件…	Télécharger des fichiers système…
+在电视和平板上看	Regarder sur la télé et la tablette
+在电视和平板上看…	Regarder sur la télé et la tablette…
+从网站获取	Récupérer depuis un site
+备份与搬家	Sauvegarde et transfert
+自动处理	Automatisation
+手机和其他设备	Téléphone et autres appareils
+工具	Outils
+链接和网络	Lien et réseau
+手动添加连接对象…	Ajouter des pairs à la main…
+转换和编辑	Convertir et modifier
+做成预览图	Créer une planche d’aperçu
+读成音频	Lire le texte dans un fichier audio
+把所有选项恢复成默认？	Rétablir toutes les options par défaut ?
+网站规则、代理、自动命名等设置也会清掉。站点登录、下载列表和文件不受影响。	Les règles de sites, les proxys, les règles de nommage et les réglages similaires sont aussi effacés. Les connexions aux sites, la liste des téléchargements et vos fichiers ne sont pas touchés.
+粘贴链接，把链接拖进来，或者在浏览器里点下载。	Collez un lien, faites-le glisser ici ou cliquez sur un téléchargement dans votre navigateur.
+发送到	Envoyer vers
+检查	Vérifier
+还没有下载	Aucun téléchargement pour l’instant
+从头开始录	Enregistrer depuis le début
+网站保留了回看内容时才有用，否则从现在开始录。	Fonctionne seulement si le site conserve le début du direct. Sinon, l’enregistrement commence maintenant.
+让同一 Wi-Fi 里的设备播放下载好的视频和音乐	Laisser les appareils du même Wi-Fi lire vos vidéos et musiques téléchargées
+在电视、平板或手机的播放器里（例如 VLC、Infuse、Kodi）添加 WebDAV 服务器，填下面的地址、用户名和密码。只能看，不能改或删。	Dans un lecteur sur votre télé, tablette ou téléphone (VLC, Infuse ou Kodi par exemple), ajoutez un serveur WebDAV avec l’adresse, le nom d’utilisateur et le mot de passe ci-dessous. Les fichiers peuvent être lus, mais ni modifiés ni supprimés.
+换一个密码	Nouveau mot de passe
+内容没有加密传送，请只在信任的网络使用。Mac 睡眠时看不了。	Les fichiers sont envoyés sans chiffrement : utilisez cette fonction uniquement sur des réseaux de confiance. Elle ne marche pas quand le Mac est en veille.
+减轻画面抖动	Réduire les tremblements de l’image
+四周会裁掉一小圈	Les bords sont légèrement rognés
+没有连上，请检查网络后重试	Connexion impossible. Vérifiez le réseau et réessayez.
+没有可以下载的版本	Aucune version disponible au téléchargement
+机型	Modèle
+苹果还允许安装	Apple autorise encore l’installation
+苹果已不允许安装	Apple n’autorise plus l’installation
+下载后打开，会在“应用程序”里放一个 macOS 安装器，可以用来升级、重装或做成启动 U 盘。	Ouvrez le fichier après le téléchargement pour placer un programme d’installation de macOS dans Applications. Il sert à mettre à niveau, réinstaller ou créer une clé USB de démarrage.
+用访达或“Apple 配置器”安装。型号和版本来自 ipsw.me，文件从苹果的服务器下载，下完会核对校验值。	Installez-le avec le Finder ou Apple Configurator. Les modèles et versions viennent d’ipsw.me. Le fichier vient des serveurs d’Apple et sa somme de contrôle est vérifiée.
+系统	Système
+重试	Réessayer
+这个文件不能边下边看，请等下载完成后打开	Ce fichier ne peut pas être lu pendant le téléchargement. Ouvrez-le une fois le téléchargement terminé.
+写成 地址:端口，用空格分隔，例如 203.0.113.5:6881	Écrivez adresse:port, séparés par des espaces, par exemple 203.0.113.5:6881
+没有看懂这些地址，请写成 地址:端口	Ces adresses n’ont pas été comprises. Écrivez-les sous la forme adresse:port.
+请在打开的网页里重新点一次下载	Cliquez de nouveau sur le téléchargement dans la page ouverte
+下完后不留下记录	Ne garder aucune trace une fois terminé
+下完后从列表里移除，也不计入统计。文件会留着。	Le téléchargement est retiré de la liste et n’est pas compté dans les statistiques. Le fichier reste.
+网页，会找里面的视频	Page web. La vidéo qu’elle contient sera téléchargée.
+查看大小	Vérifier les tailles
+BT 下载不和这些地址连接。每行一个，可以写成 1.2.3.4、1.2.3.0/24 或 1.2.3.4-1.2.3.9，也可以读取常见的屏蔽名单文件。	Les torrents ne se connectent jamais à ces adresses. Une par ligne : 1.2.3.4, 1.2.3.0/24 ou 1.2.3.4-1.2.3.9. Les listes de blocage courantes peuvent aussi être chargées.
+名单很长，这里不显示内容。	La liste est longue, elle n’est donc pas affichée ici.
+从文件读取…	Charger depuis un fichier…
+没有找到可用的地址	Aucune adresse utilisable trouvée
+{} 段地址	Plages d’adresses : {}
+改动从下一次开始的 BT 下载生效。	Les changements s’appliquent aux torrents lancés à partir de maintenant.
+有 {} 行没有看懂，请检查	Lignes non comprises : {}. Veuillez les vérifier.

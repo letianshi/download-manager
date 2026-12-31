@@ -6,40 +6,9 @@
 
 Speichern Sie Videos aus dem Web in der gewünschten Qualität und setzen Sie große Downloads dort fort, wo sie aufgehört haben.
 
-<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-de.webp" height="54" alt="Für den Mac laden"></a>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-de.webp" height="54" alt="Für den Mac laden"></a>&nbsp;&nbsp;<a href="../languages.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/langs/de-dark.webp"><img src="../images/langs/de-light.webp" height="54" alt="Deutsch · 32 Sprachen"></picture></a>
 
 <sub>macOS 14+ · Apple silicon · Intel · Kostenlos für nicht kommerzielle Nutzung</sub>
-
-<p align="center" dir="ltr"><a href="../../README.md">English</a> ·
-<a href="../../README.zh-CN.md">简&NoBreak;体&NoBreak;中&NoBreak;文</a> ·
-<a href="README.es.md">Español</a> ·
-<a href="README.fr.md">Français</a> ·
-<b>Deutsch</b> ·
-<a href="README.ja.md">日&NoBreak;本&NoBreak;語</a> ·
-<a href="README.pt.md">Português</a> ·
-<a href="README.ru.md">Русский</a> ·
-<a href="README.ar.md">العربية</a></p>
-
-<details>
-<summary>🌐 32 Sprachen</summary>
-
-<br>
-
-<table dir="ltr">
-<tr><td align="center" width="33%"><a href="../../README.md">English</a></td><td align="center" width="33%"><a href="../../README.zh-CN.md">简&NoBreak;体&NoBreak;中&NoBreak;文</a></td><td align="center" width="33%"><a href="README.zh-Hant.md">繁&NoBreak;體&NoBreak;中&NoBreak;文</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.es.md">Español</a></td><td align="center" width="33%"><a href="README.fr.md">Français</a></td><td align="center" width="33%"><b>Deutsch</b></td></tr>
-<tr><td align="center" width="33%"><a href="README.it.md">Italiano</a></td><td align="center" width="33%"><a href="README.pt.md">Português</a></td><td align="center" width="33%"><a href="README.nl.md">Nederlands</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.sv.md">Svenska</a></td><td align="center" width="33%"><a href="README.pl.md">Polski</a></td><td align="center" width="33%"><a href="README.cs.md">Čeština</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.hu.md">Magyar</a></td><td align="center" width="33%"><a href="README.ro.md">Română</a></td><td align="center" width="33%"><a href="README.el.md">Ελληνικά</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ru.md">Русский</a></td><td align="center" width="33%"><a href="README.uk.md">Українська</a></td><td align="center" width="33%"><a href="README.tr.md">Türkçe</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ar.md">العربية</a></td><td align="center" width="33%"><a href="README.fa.md">فارسی</a></td><td align="center" width="33%"><a href="README.he.md">עברית</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ur.md">اردو</a></td><td align="center" width="33%"><a href="README.hi.md">हिन्दी</a></td><td align="center" width="33%"><a href="README.bn.md">বাংলা</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ta.md">தமிழ்</a></td><td align="center" width="33%"><a href="README.th.md">ไทย</a></td><td align="center" width="33%"><a href="README.vi.md">Tiếng Việt</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.id.md">Bahasa Indonesia</a></td><td align="center" width="33%"><a href="README.ms.md">Bahasa Melayu</a></td><td align="center" width="33%"><a href="README.fil.md">Filipino</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ja.md">日&NoBreak;本&NoBreak;語</a></td><td align="center" width="33%"><a href="README.ko.md">한&NoBreak;국&NoBreak;어</a></td><td align="center" width="33%"></td></tr>
-</table>
-
-</details>
 
 <br>
 
@@ -116,6 +85,8 @@ Kein Limit pro Verbindung, insgesamt 20 MB/s
 - Wird langsamer, wenn andere Apps das Netzwerk nutzen, gruppiert Downloads, benennt mehrere Dateien um und prüft Archive.
 - Lädt fertige Dateien auf Ihr NAS oder Ihren Server, behält mehrere Tonspuren und begrenzt Live-Aufnahmen.
 - Erstellt Hörbücher, Comics und Playlists, wandelt Bilder um und sichert den Text von Webseiten.
+- Spielt Videos schon beim Laden ab, zeigt sie auf Fernseher oder Tablet und macht aus einem Video ein Vorschaubild.
+- Lädt macOS-Installationsprogramme und iPhone-Systemdateien und liest Artikel als Audiodatei vor.
 - **Privat.** Kein Konto, keine Werbung, keine Nutzungsanalyse. Die Erweiterung liest keine Cookies.
 
 </details>

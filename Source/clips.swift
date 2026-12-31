@@ -7,6 +7,8 @@ struct VideoOptions:Codable,Hashable{
  var from="",to="",lang="",cover=false,cap:Int?,sound:String?,codec:String?,wait:Bool?
  // 字幕语言⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠；直播：录够多久停、多久分一个文件、只留最近多久（秒）
  var subs:String?,stop:Int?,split:Int?,last:Int?
+ // 正在直播⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠时从头录起（网站保留了回看时）
+ var start:Bool?
  static func codes(_ s:String)->[String]{s.split(whereSeparator:{", ，、".contains($0)}).map(String.init)}
  static func fits(_ s:String)->Bool{codes(s).count<=8 && codes(s).allSatisfy{$0.range(of:"^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$",options:.regularExpression) != nil}}
  // 填了几种⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠语言，或填 all，就保留几条音轨
@@ -44,6 +46,7 @@ struct VideoOptions:Codable,Hashable{
   let sort=(sound==nil ? codec.flatMap{["h264":"vcodec:h264","hevc":"vcodec:h265","av1":"vcodec:av01"][$0]}.map{[$0]} ?? []:[])+(height==nil ? cap.map{["res:\($0)"]} ?? []:[])
   if !sort.isEmpty{out+=["-S",sort.joined(separator:",")]}
   if sound==nil,let s=subs.map(Self.codes),!s.isEmpty{out+=["--write-subs","--embed-subs","--sub-langs",(s.map{$0.lowercased()=="all" ? "all":$0+".*"}+["-live_chat","-danmaku"]).joined(separator:",")]}
+  if start==true{out+=["--live-from-start","--skip-unavailable-fragments"]}
   if cover{out+=["--embed-chapters","--embed-metadata","--write-thumbnail","--convert-thumbnails","jpg"]}
   return out
  }

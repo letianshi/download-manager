@@ -75,582 +75,597 @@
 "message": "Fișier"
 },
 "s12": {
-"message": "Sursă"
+"message": "Pauză"
 },
 "s13": {
-"message": "Vizualizare"
+"message": "Sursă"
 },
 "s14": {
-"message": "La fiecare"
+"message": "Vizualizare"
 },
 "s15": {
-"message": "Stare"
+"message": "La fiecare"
 },
 "s16": {
-"message": "Autentificare"
+"message": "Stare"
 },
 "s17": {
-"message": "OK"
+"message": "Autentificare"
 },
 "s18": {
-"message": "Reia"
+"message": "OK"
 },
 "s19": {
-"message": "Reia descărcarea"
+"message": "Reia"
 },
 "s20": {
-"message": "Finalizat"
+"message": "Reia descărcarea"
 },
 "s21": {
-"message": "Confirmă"
+"message": "Finalizat"
 },
 "s22": {
-"message": "Se verifică"
+"message": "Confirmă"
 },
 "s23": {
-"message": "Conexiuni: {}"
+"message": "Se verifică"
 },
 "s24": {
-"message": "Aproximativ {}"
+"message": "Conexiuni: {}"
 },
 "s25": {
-"message": "Necunoscut"
+"message": "Aproximativ {}"
 },
 "s26": {
-"message": "Video"
+"message": "Necunoscut"
 },
 "s27": {
-"message": "Conexiune"
+"message": "Video"
 },
 "s28": {
-"message": "Afișează"
+"message": "Conexiune"
 },
 "s29": {
-"message": "Nu afișa"
+"message": "Afișează"
 },
 "s30": {
-"message": "Da"
+"message": "Nu afișa"
 },
 "s31": {
-"message": "Nu"
+"message": "Da"
 },
 "s32": {
-"message": "mai târziu"
+"message": "Nu"
 },
 "s33": {
-"message": "Nu face nimic"
+"message": "mai târziu"
 },
 "s34": {
-"message": "Copiază diagnosticul"
+"message": "Nu face nimic"
 },
 "s35": {
-"message": "Preia fișierele obișnuite"
+"message": "Copiază diagnosticul"
 },
 "s36": {
-"message": "Afișează panoul de descărcare pe videoclipurile web"
+"message": "Preia fișierele obișnuite"
 },
 "s37": {
-"message": "Afișează un buton de descărcare când sunt selectate mai multe linkuri"
+"message": "Afișează panoul de descărcare pe videoclipurile web"
 },
 "s38": {
-"message": "Panou video mic"
+"message": "Afișează un buton de descărcare când sunt selectate mai multe linkuri"
 },
 "s39": {
-"message": "Resetează poziția"
+"message": "Panou video mic"
 },
 "s40": {
-"message": "Folosește o singură conexiune pentru sesiunile browserului"
+"message": "Resetează poziția"
 },
 "s41": {
-"message": "Personalizează panoul video"
+"message": "Folosește o singură conexiune pentru sesiunile browserului"
 },
 "s42": {
-"message": "Formate afișate"
+"message": "Personalizează panoul video"
 },
 "s43": {
-"message": "Gol le afișează pe toate"
+"message": "Formate afișate"
 },
 "s44": {
-"message": "Separați prin spații, de ex. mp4 webm hls dash. Pentru fluxuri merg și m3u8 și mpd."
+"message": "Gol le afișează pe toate"
 },
 "s45": {
-"message": "Ascunde videoclipurile obișnuite sub"
+"message": "Separați prin spații, de ex. mp4 webm hls dash. Pentru fluxuri merg și m3u8 și mpd."
 },
 "s46": {
-"message": "KB"
+"message": "Ascunde videoclipurile obișnuite sub"
 },
 "s47": {
-"message": "Fișierele cu dimensiune necunoscută se afișează în continuare."
+"message": "KB"
 },
 "s48": {
-"message": "Poziție"
+"message": "Fișierele cu dimensiune necunoscută se afișează în continuare."
 },
 "s49": {
-"message": "Dreapta sus"
+"message": "Poziție"
 },
 "s50": {
-"message": "Stânga sus"
+"message": "Dreapta sus"
 },
 "s51": {
-"message": "Salvează și aplică"
+"message": "Stânga sus"
 },
 "s52": {
-"message": "Se conectează…"
+"message": "Salvează și aplică"
 },
 "s53": {
-"message": "Videoclipuri pe această pagină"
+"message": "Se conectează…"
 },
 "s54": {
-"message": "Verificați numele formatelor"
+"message": "Videoclipuri pe această pagină"
 },
 "s55": {
-"message": "Salvat"
+"message": "Verificați numele formatelor"
 },
 "s56": {
-"message": "Conectat la Download Manager · Option-clic pe un link pentru a descărca cu Chrome"
+"message": "Salvat"
 },
 "s57": {
-"message": "Afișează din nou panoul video pe acest site"
+"message": "Conectat la Download Manager · Option-clic pe un link pentru a descărca cu Chrome"
 },
 "s58": {
-"message": "Restabilit. Reîncărcați pagina pentru a-l vedea."
+"message": "Afișează din nou panoul video pe acest site"
 },
 "s59": {
-"message": "Oferit de pagină"
+"message": "Restabilit. Reîncărcați pagina pentru a-l vedea."
 },
 "s60": {
-"message": "Trimis la Download Manager"
+"message": "Oferit de pagină"
 },
 "s61": {
-"message": "Linkul s-a schimbat sau trimiterea a eșuat. Deschideți din nou panoul."
-},
-"s62": {
-"message": "Acest conținut este protejat și nu poate fi descărcat."
-},
-"s63": {
-"message": "Descărcare separată"
-},
-"s64": {
-"message": "Nu este nevoie de redare. Puteți închide pagina după ce Download Manager primește descărcarea."
-},
-"s65": {
-"message": "Reîncărcați pagina video și încercați din nou."
-},
-"s66": {
-"message": "Caută calitățile disponibile"
-},
-"s67": {
-"message": "Se verifică…"
-},
-"s68": {
-"message": "{} Apăsați pentru a reîncerca."
-},
-"s69": {
-"message": "Cea mai bună calitate"
-},
-"s70": {
-"message": "Trimite la Download Manager"
-},
-"s71": {
-"message": "Trimis"
-},
-"s72": {
-"message": "Trimiterea a eșuat. Reîncercați."
-},
-"s73": {
-"message": "Reîncărcați pagina, redați videoclipul, apoi deschideți din nou panoul."
-},
-"s74": {
-"message": "Întreabă site-ul despre calități"
-},
-"s75": {
-"message": "îmbinat în MP4"
-},
-"s76": {
-"message": "Copiat"
-},
-"s77": {
-"message": "Calitate video"
-},
-"s78": {
-"message": "Trimiterea a eșuat. Reîncercați."
-},
-"s79": {
-"message": "Browser"
-},
-"s80": {
-"message": "Descarcă prin Chrome cu autentificarea curentă"
-},
-"s81": {
-"message": "Nesalvat"
-},
-"s82": {
-"message": "Autentificați-vă din nou pe {}, apoi continuați. Progresul se păstrează."
-},
-"s83": {
-"message": "M-am autentificat, continuă"
-},
-"s84": {
-"message": "Se verifică versiunea fișierului…"
-},
-"s85": {
-"message": "Deschideți din nou panoul și reîncercați"
-},
-"s86": {
-"message": "Calitate necunoscută"
-},
-"s87": {
-"message": "Site-ul cere autentificare sau verificare. Nu s-a găsit nicio calitate descărcabilă."
-},
-"s88": {
-"message": "Pagina video a fost redirecționată. Linkul poate fi expirat sau necesită autentificare."
-},
-"s89": {
-"message": "Site-ul a refuzat accesul la videoclip."
-},
-"s90": {
-"message": "Prea multe cereri. Reîncercați mai târziu."
-},
-"s91": {
-"message": "Această pagină nu este acceptată."
-},
-"s92": {
-"message": "Acest videoclip este protejat la copiere. Download Manager nu îl descarcă."
-},
-"s93": {
-"message": "Verificarea calităților a durat prea mult. Reîncercați mai târziu."
-},
-"s94": {
-"message": "Nu s-au găsit formate audio și video care pot fi îmbinate."
-},
-"s95": {
-"message": "Calitățile video nu au putut fi obținute. Verificați linkul și accesul la site."
-},
-"s96": {
-"message": "Download Manager video al playerului"
-},
-"s97": {
-"message": "Download Manager video {}"
-},
-"s98": {
-"message": "Doar imagine. Reîncărcați pagina pentru videoclipul complet."
-},
-"s99": {
-"message": "Durată {}"
-},
-"s100": {
-"message": "Download Manager: Descarcă acest videoclip"
-},
-"s101": {
-"message": "Descarcă acest videoclip"
-},
-"s102": {
-"message": "Ascunde panoul"
-},
-"s103": {
 "message": "Trimis la Download Manager"
 },
+"s62": {
+"message": "Linkul s-a schimbat sau trimiterea a eșuat. Deschideți din nou panoul."
+},
+"s63": {
+"message": "Acest conținut este protejat și nu poate fi descărcat."
+},
+"s64": {
+"message": "Descărcare separată"
+},
+"s65": {
+"message": "Nu este nevoie de redare. Puteți închide pagina după ce Download Manager primește descărcarea."
+},
+"s66": {
+"message": "Reîncărcați pagina video și încercați din nou."
+},
+"s67": {
+"message": "Caută calitățile disponibile"
+},
+"s68": {
+"message": "Se verifică…"
+},
+"s69": {
+"message": "{} Apăsați pentru a reîncerca."
+},
+"s70": {
+"message": "Cea mai bună calitate"
+},
+"s71": {
+"message": "Trimite la Download Manager"
+},
+"s72": {
+"message": "Trimis"
+},
+"s73": {
+"message": "Trimiterea a eșuat. Reîncercați."
+},
+"s74": {
+"message": "Reîncărcați pagina, redați videoclipul, apoi deschideți din nou panoul."
+},
+"s75": {
+"message": "Întreabă site-ul despre calități"
+},
+"s76": {
+"message": "îmbinat în MP4"
+},
+"s77": {
+"message": "Copiat"
+},
+"s78": {
+"message": "Calitate video"
+},
+"s79": {
+"message": "Trimiterea a eșuat. Reîncercați."
+},
+"s80": {
+"message": "Browser"
+},
+"s81": {
+"message": "Descarcă prin Chrome cu autentificarea curentă"
+},
+"s82": {
+"message": "Nesalvat"
+},
+"s83": {
+"message": "Autentificați-vă din nou pe {}, apoi continuați. Progresul se păstrează."
+},
+"s84": {
+"message": "M-am autentificat, continuă"
+},
+"s85": {
+"message": "Se verifică versiunea fișierului…"
+},
+"s86": {
+"message": "Deschideți din nou panoul și reîncercați"
+},
+"s87": {
+"message": "Calitate necunoscută"
+},
+"s88": {
+"message": "Site-ul cere autentificare sau verificare. Nu s-a găsit nicio calitate descărcabilă."
+},
+"s89": {
+"message": "Pagina video a fost redirecționată. Linkul poate fi expirat sau necesită autentificare."
+},
+"s90": {
+"message": "Site-ul a refuzat accesul la videoclip."
+},
+"s91": {
+"message": "Prea multe cereri. Reîncercați mai târziu."
+},
+"s92": {
+"message": "Această pagină nu este acceptată."
+},
+"s93": {
+"message": "Acest videoclip este protejat la copiere. Download Manager nu îl descarcă."
+},
+"s94": {
+"message": "Verificarea calităților a durat prea mult. Reîncercați mai târziu."
+},
+"s95": {
+"message": "Nu s-au găsit formate audio și video care pot fi îmbinate."
+},
+"s96": {
+"message": "Calitățile video nu au putut fi obținute. Verificați linkul și accesul la site."
+},
+"s97": {
+"message": "Download Manager video al playerului"
+},
+"s98": {
+"message": "Download Manager video {}"
+},
+"s99": {
+"message": "Doar imagine. Reîncărcați pagina pentru videoclipul complet."
+},
+"s100": {
+"message": "Durată {}"
+},
+"s101": {
+"message": "Download Manager: Descarcă acest videoclip"
+},
+"s102": {
+"message": "Descarcă acest videoclip"
+},
+"s103": {
+"message": "Ascunde panoul"
+},
 "s104": {
-"message": "Trimiterea a eșuat. Verificați Download Manager."
+"message": "Trimis la Download Manager"
 },
 "s105": {
-"message": "Nu s-a putut porni. Reîncercați."
+"message": "Trimiterea a eșuat. Verificați Download Manager."
 },
 "s106": {
-"message": "Salvează în timpul redării"
+"message": "Nu s-a putut porni. Reîncercați."
 },
 "s107": {
-"message": "Se redă rapid, fără sunet, și se oprește după salvare"
+"message": "Salvează în timpul redării"
 },
 "s108": {
-"message": "Se redă acum {}"
+"message": "Se redă rapid, fără sunet, și se oprește după salvare"
 },
 "s109": {
-"message": "Se verifică playerul…"
+"message": "Se redă acum {}"
 },
 "s110": {
-"message": "nu trebuie să continue redarea"
+"message": "Se verifică playerul…"
 },
 "s111": {
-"message": "Se verifică calitățile…"
+"message": "nu trebuie să continue redarea"
 },
 "s112": {
-"message": "Videoclipul s-a schimbat. Alegeți din nou."
+"message": "Se verifică calitățile…"
 },
 "s113": {
-"message": "Videoclip complet"
+"message": "Videoclipul s-a schimbat. Alegeți din nou."
 },
 "s114": {
-"message": "Poate fi doar imagine sau sunet"
+"message": "Videoclip complet"
 },
 "s115": {
-"message": "Se întreabă site-ul despre calități…"
+"message": "Poate fi doar imagine sau sunet"
 },
 "s116": {
-"message": "Ce se redă nu este videoclipul principal al paginii. Poate rulează o reclamă."
+"message": "Se întreabă site-ul despre calități…"
 },
 "s117": {
-"message": "Download Manager nu a găsit un fișier complet sau o listă de calități."
+"message": "Ce se redă nu este videoclipul principal al paginii. Poate rulează o reclamă."
 },
 "s118": {
-"message": "Verifică din nou calitățile"
+"message": "Download Manager nu a găsit un fișier complet sau o listă de calități."
 },
 "s119": {
-"message": "Setările de format sau dimensiune ascund toate sursele."
+"message": "Verifică din nou calitățile"
 },
 "s120": {
-"message": "Nu s-a găsit niciun videoclip descărcabil. Redați mai întâi videoclipul sau reîncărcați pagina și reîncercați."
+"message": "Setările de format sau dimensiune ascund toate sursele."
 },
 "s121": {
-"message": "Caută mai multe calități"
+"message": "Nu s-a găsit niciun videoclip descărcabil. Redați mai întâi videoclipul sau reîncărcați pagina și reîncercați."
 },
 "s122": {
-"message": "Întreabă site-ul"
+"message": "Caută mai multe calități"
 },
 "s123": {
-"message": "Fără cookie-uri și linkuri"
+"message": "Întreabă site-ul"
 },
 "s124": {
-"message": "Copierea a eșuat"
+"message": "Fără cookie-uri și linkuri"
 },
 "s125": {
-"message": "Salvat {}"
+"message": "Copierea a eșuat"
 },
 "s126": {
-"message": "Lipsește de la {} la {}. Download Manager revine automat la această parte."
+"message": "Salvat {}"
 },
 "s127": {
-"message": "Se obține videoclipul. Nu închideți și nu reîncărcați pagina."
+"message": "Lipsește de la {} la {}. Download Manager revine automat la această parte."
 },
 "s128": {
-"message": "Oprește salvarea"
+"message": "Se obține videoclipul. Nu închideți și nu reîncărcați pagina."
 },
 "s129": {
-"message": "Renunță la ce s-a salvat"
+"message": "Oprește salvarea"
 },
 "s130": {
-"message": "Se salvează {}"
+"message": "Renunță la ce s-a salvat"
 },
 "s131": {
-"message": "Ieși din ecranul complet"
+"message": "Se salvează {}"
 },
 "s132": {
-"message": "Ecran complet"
+"message": "Ieși din ecranul complet"
 },
 "s133": {
-"message": "Umple pagina dacă nu este disponibil"
+"message": "Ecran complet"
 },
 "s134": {
-"message": "Folosește panoul complet"
+"message": "Umple pagina dacă nu este disponibil"
 },
 "s135": {
-"message": "Folosește panoul mic"
+"message": "Folosește panoul complet"
 },
 "s136": {
-"message": "Toate site-urile"
+"message": "Folosește panoul mic"
 },
 "s137": {
-"message": "Ascunde acest panou"
+"message": "Toate site-urile"
 },
 "s138": {
-"message": "Doar pe această pagină"
+"message": "Ascunde acest panou"
 },
 "s139": {
-"message": "Nu afișa niciodată pe acest site"
+"message": "Doar pe această pagină"
 },
 "s140": {
-"message": "Descarcă linkurile selectate cu Download Manager ({})"
+"message": "Nu afișa niciodată pe acest site"
 },
 "s141": {
-"message": "Videoclipul este protejat la copiere. Oprit, nu s-a salvat nimic."
+"message": "Descarcă linkurile selectate cu Download Manager ({})"
 },
 "s142": {
-"message": "Videoclipul depășește 2 GB. Oprit."
+"message": "Videoclipul este protejat la copiere. Oprit, nu s-a salvat nimic."
 },
 "s143": {
-"message": "Pagina a trecut la alt videoclip. Oprit."
+"message": "Videoclipul depășește 2 GB. Oprit."
 },
 "s144": {
-"message": "Oprit"
+"message": "Pagina a trecut la alt videoclip. Oprit."
 },
 "s145": {
-"message": "Salvarea a eșuat. Reîncercați."
+"message": "Oprit"
 },
 "s146": {
-"message": "Se trimite la Download Manager"
+"message": "Salvarea a eșuat. Reîncercați."
 },
 "s147": {
-"message": "Trimis. Confirmați descărcarea în Download Manager."
+"message": "Se trimite la Download Manager"
 },
 "s148": {
-"message": "Preluarea pe părți a eșuat. Se reîncearcă dintr-o bucată."
+"message": "Trimis. Confirmați descărcarea în Download Manager."
 },
 "s149": {
-"message": "Aplicația Download Manager nu a fost găsită. Reinstalați-o."
+"message": "Preluarea pe părți a eșuat. Se reîncearcă dintr-o bucată."
 },
 "s150": {
-"message": "Neconectat la Download Manager. Deschideți o dată aplicația Download Manager."
+"message": "Aplicația Download Manager nu a fost găsită. Reinstalați-o."
 },
 "s151": {
 "message": "Neconectat la Download Manager. Deschideți o dată aplicația Download Manager."
 },
 "s152": {
-"message": "Rapid, pe părți"
+"message": "Neconectat la Download Manager. Deschideți o dată aplicația Download Manager."
 },
 "s153": {
-"message": "Playere mici: {}"
+"message": "Rapid, pe părți"
 },
 "s154": {
-"message": "Apăsați pentru a schimba"
+"message": "Playere mici: {}"
 },
 "s155": {
-"message": "Se preia în playere mici, în stânga jos. Confirmați în Download Manager la final."
+"message": "Apăsați pentru a schimba"
 },
 "s156": {
-"message": "YouTube cere autentificare, așa că descărcarea separată nu este disponibilă. Folosiți „Salvează în timpul redării” de mai sus."
+"message": "Se preia în playere mici, în stânga jos. Confirmați în Download Manager la final."
 },
 "s157": {
-"message": "{}"
+"message": "YouTube cere autentificare, așa că descărcarea separată nu este disponibilă. Folosiți „Salvează în timpul redării” de mai sus."
 },
 "s158": {
-"message": "✓ {}"
+"message": "{}"
 },
 "s159": {
-"message": "Implicit"
+"message": "✓ {}"
 },
 "s160": {
-"message": "Cu o conexiune rapidă, mai multe playere sunt de obicei mai rapide, dar folosesc mai multă memorie și lățime de bandă. Reduceți numărul dacă scade calitatea sau se repetă părți. Videoclipurile scurte folosesc automat mai puține."
+"message": "Implicit"
 },
 "s161": {
-"message": "se așteaptă sfârșitul reclamei"
+"message": "Cu o conexiune rapidă, mai multe playere sunt de obicei mai rapide, dar folosesc mai multă memorie și lățime de bandă. Reduceți numărul dacă scade calitatea sau se repetă părți. Videoclipurile scurte folosesc automat mai puține."
 },
 "s162": {
-"message": "Conexiunea cu Download Manager s-a pierdut. Verificați lista de descărcări și reîncercați."
+"message": "se așteaptă sfârșitul reclamei"
 },
 "s163": {
-"message": "Transfer finalizat. Vedeți rezultatul în Download Manager."
+"message": "Conexiunea cu Download Manager s-a pierdut. Verificați lista de descărcări și reîncercați."
 },
 "s164": {
-"message": "Copiază"
+"message": "Transfer finalizat. Vedeți rezultatul în Download Manager."
 },
 "s165": {
-"message": "Maximă"
+"message": "Copiază"
 },
 "s166": {
-"message": "Calitate"
+"message": "Maximă"
 },
 "s167": {
-"message": "La clic pe panoul video"
+"message": "Calitate"
 },
 "s168": {
-"message": "Alege calitatea de fiecare dată"
+"message": "La clic pe panoul video"
 },
 "s169": {
-"message": "Descarcă direct la calitate maximă"
+"message": "Alege calitatea de fiecare dată"
 },
 "s170": {
-"message": "Personalizat"
+"message": "Descarcă direct la calitate maximă"
 },
 "s171": {
-"message": "Mare"
+"message": "Personalizat"
 },
 "s172": {
-"message": "Lista descărcărilor"
+"message": "Mare"
 },
 "s173": {
-"message": "Restrânge"
+"message": "Lista descărcărilor"
 },
 "s174": {
-"message": "OK"
+"message": "Restrânge"
 },
 "s175": {
-"message": "Acceptă"
+"message": "OK"
 },
 "s176": {
-"message": "Refuză"
+"message": "Acceptă"
 },
 "s177": {
-"message": "Trimite"
+"message": "Refuză"
 },
 "s178": {
-"message": "Automat"
+"message": "Trimite"
 },
 "s179": {
-"message": "Actualizări"
+"message": "Automat"
 },
 "s180": {
-"message": "Copertă"
+"message": "Actualizări"
 },
 "s181": {
-"message": "Salvează"
+"message": "Copertă"
 },
 "s182": {
-"message": "Restaurează"
+"message": "Salvează"
 },
 "s183": {
-"message": "Etichete"
+"message": "Restaurează"
 },
 "s184": {
-"message": "Format"
+"message": "Etichete"
 },
 "s185": {
-"message": "Pornește"
+"message": "Format"
 },
 "s186": {
-"message": "Toate"
+"message": "Pornește"
 },
 "s187": {
-"message": "Cel care a publicat acest videoclip nu permite salvarea lui, așa că Download Manager nu îl va descărca."
+"message": "Toate"
 },
 "s188": {
-"message": "Țineți această pagină deschisă și nu o reîncărcați până la finalul descărcării."
+"message": "Cel care a publicat acest videoclip nu permite salvarea lui, așa că Download Manager nu îl va descărca."
 },
 "s189": {
-"message": "Salvează ca PDF"
+"message": "Țineți această pagină deschisă și nu o reîncărcați până la finalul descărcării."
 },
 "s190": {
-"message": "Salvează această pagină"
+"message": "Salvează ca PDF"
 },
 "s191": {
-"message": "Se salvează pagina…"
+"message": "Salvează această pagină"
 },
 "s192": {
-"message": "Această pagină nu poate fi salvată. Reîncărcați-o și încercați din nou."
+"message": "Se salvează pagina…"
 },
 "s193": {
-"message": "Salvează ca text"
+"message": "Această pagină nu poate fi salvată. Reîncărcați-o și încercați din nou."
 },
 "s194": {
-"message": "Durată"
+"message": "Salvează ca text"
 },
 "s195": {
-"message": "File"
+"message": "Durată"
 },
 "s196": {
-"message": "Salvează mai multe file"
+"message": "Încă {}"
 },
 "s197": {
-"message": "Salvează filele selectate"
+"message": "File"
 },
 "s198": {
-"message": "Salvează toate filele din fereastră"
+"message": "Salvează mai multe file"
 },
 "s199": {
-"message": "Se salvează. Gata: {}"
+"message": "Salvează filele selectate"
 },
 "s200": {
-"message": "File salvate: {}"
+"message": "Salvează toate filele din fereastră"
 },
 "s201": {
-"message": "Salvate: {}. Nesalvate: {}. Deschide sau reîncarcă întâi acele file."
+"message": "Se salvează. Gata: {}"
 },
 "s202": {
-"message": "Nu există file care pot fi salvate"
+"message": "File salvate: {}"
 },
 "s203": {
-"message": "Se salvează deja. Încearcă peste puțin timp."
+"message": "Salvate: {}. Nesalvate: {}. Deschide sau reîncarcă întâi acele file."
 },
 "s204": {
+"message": "Nu există file care pot fi salvate"
+},
+"s205": {
+"message": "Se salvează deja. Încearcă peste puțin timp."
+},
+"s206": {
 "message": "Se obține adresa din pagina videoclipului…"
+},
+"s207": {
+"message": "Trimitere către"
+},
+"s208": {
+"message": "Verificare"
+},
+"s209": {
+"message": "Reîncercare"
 }
 }

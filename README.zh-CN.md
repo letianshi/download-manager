@@ -6,40 +6,9 @@
 
 网页视频选好清晰度就能保存，大文件断了可以接着下。
 
-<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="docs/images/buttons/download-zh-Hans.webp" height="54" alt="下载 Mac 版"></a>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="docs/images/buttons/download-zh-Hans.webp" height="54" alt="下载 Mac 版"></a>&nbsp;&nbsp;<a href="docs/languages.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/langs/zh-Hans-dark.webp"><img src="docs/images/langs/zh-Hans-light.webp" height="54" alt="简体中文 · 全部 32 种语言"></picture></a>
 
 <sub>macOS 14 或更高版本 · Apple 芯片和 Intel · 非商业用途免费 · <a href="#安装">用终端安装</a></sub>
-
-<p align="center" dir="ltr"><a href="README.md">English</a> ·
-<b>简&NoBreak;体&NoBreak;中&NoBreak;文</b> ·
-<a href="docs/i18n/README.es.md">Español</a> ·
-<a href="docs/i18n/README.fr.md">Français</a> ·
-<a href="docs/i18n/README.de.md">Deutsch</a> ·
-<a href="docs/i18n/README.ja.md">日&NoBreak;本&NoBreak;語</a> ·
-<a href="docs/i18n/README.pt.md">Português</a> ·
-<a href="docs/i18n/README.ru.md">Русский</a> ·
-<a href="docs/i18n/README.ar.md">العربية</a></p>
-
-<details>
-<summary>🌐 全部 32 种语言</summary>
-
-<br>
-
-<table dir="ltr">
-<tr><td align="center" width="33%"><a href="README.md">English</a></td><td align="center" width="33%"><b>简&NoBreak;体&NoBreak;中&NoBreak;文</b></td><td align="center" width="33%"><a href="docs/i18n/README.zh-Hant.md">繁&NoBreak;體&NoBreak;中&NoBreak;文</a></td></tr>
-<tr><td align="center" width="33%"><a href="docs/i18n/README.es.md">Español</a></td><td align="center" width="33%"><a href="docs/i18n/README.fr.md">Français</a></td><td align="center" width="33%"><a href="docs/i18n/README.de.md">Deutsch</a></td></tr>
-<tr><td align="center" width="33%"><a href="docs/i18n/README.it.md">Italiano</a></td><td align="center" width="33%"><a href="docs/i18n/README.pt.md">Português</a></td><td align="center" width="33%"><a href="docs/i18n/README.nl.md">Nederlands</a></td></tr>
-<tr><td align="center" width="33%"><a href="docs/i18n/README.sv.md">Svenska</a></td><td align="center" width="33%"><a href="docs/i18n/README.pl.md">Polski</a></td><td align="center" width="33%"><a href="docs/i18n/README.cs.md">Čeština</a></td></tr>
-<tr><td align="center" width="33%"><a href="docs/i18n/README.hu.md">Magyar</a></td><td align="center" width="33%"><a href="docs/i18n/README.ro.md">Română</a></td><td align="center" width="33%"><a href="docs/i18n/README.el.md">Ελληνικά</a></td></tr>
-<tr><td align="center" width="33%"><a href="docs/i18n/README.ru.md">Русский</a></td><td align="center" width="33%"><a href="docs/i18n/README.uk.md">Українська</a></td><td align="center" width="33%"><a href="docs/i18n/README.tr.md">Türkçe</a></td></tr>
-<tr><td align="center" width="33%"><a href="docs/i18n/README.ar.md">العربية</a></td><td align="center" width="33%"><a href="docs/i18n/README.fa.md">فارسی</a></td><td align="center" width="33%"><a href="docs/i18n/README.he.md">עברית</a></td></tr>
-<tr><td align="center" width="33%"><a href="docs/i18n/README.ur.md">اردو</a></td><td align="center" width="33%"><a href="docs/i18n/README.hi.md">हिन्दी</a></td><td align="center" width="33%"><a href="docs/i18n/README.bn.md">বাংলা</a></td></tr>
-<tr><td align="center" width="33%"><a href="docs/i18n/README.ta.md">தமிழ்</a></td><td align="center" width="33%"><a href="docs/i18n/README.th.md">ไทย</a></td><td align="center" width="33%"><a href="docs/i18n/README.vi.md">Tiếng Việt</a></td></tr>
-<tr><td align="center" width="33%"><a href="docs/i18n/README.id.md">Bahasa Indonesia</a></td><td align="center" width="33%"><a href="docs/i18n/README.ms.md">Bahasa Melayu</a></td><td align="center" width="33%"><a href="docs/i18n/README.fil.md">Filipino</a></td></tr>
-<tr><td align="center" width="33%"><a href="docs/i18n/README.ja.md">日&NoBreak;本&NoBreak;語</a></td><td align="center" width="33%"><a href="docs/i18n/README.ko.md">한&NoBreak;국&NoBreak;어</a></td><td align="center" width="33%"></td></tr>
-</table>
-
-</details>
 
 <br>
 
@@ -120,6 +89,8 @@
 | **下载好的文件直接放进 NAS** | 通过 WebDAV 或 SFTP 自动传到自己的服务器 |
 | **把一堆章节音频当一本书听** | 合成带章节的 M4B 有声书 |
 | **留下一篇长文章** | 把网页正文存成 Markdown 文件 |
+| **没下完就想先看** | 边下边看，跳到哪里就先下载哪里 |
+| **在电视或平板上看** | Mac 把下好的视频和音乐提供给自己网络里的播放器 |
 | **边下载边工作或看视频** | 其他应用用网时自动放慢，空下来再恢复 |
 | **让 AI 助手来做** | 用 MCP 连接助手，或者用 `dm` 命令 |
 
@@ -132,12 +103,12 @@
 
 | 方面 | 内容 |
 | --- | --- |
-| **下载** | 文件分段下载，最多 32 个连接 · 接着下之前确认文件没有变过 · 多个地址同时下载一个文件 · 下载中随时改限速 · 队列和计划任务 · 批量链接和 `photo[001-100].jpg` 这样的编号链接 · Metalink · BT 和磁力链接 · MD5 和 SHA 校验，也能自动查网站公布的校验值 · 制作种子 · 速度曲线 · Wi‑Fi、网线和手机一起下载一个文件 · 限制每个网站的同时下载数 · 识别迅雷、快车、`curl` 和 `wget` 链接 · 连手机热点时自动暂停 · 只通过 VPN 下载 · 其他应用用网时放慢 · 自动代理配置（PAC） · 检查为什么连不上网站 · 磁盘满了或硬盘拔掉时暂停，恢复后自动继续 |
-| **来源** | 从 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive、pixeldrain、WebDAV、SFTP 和 FTP 选择文件 · 下载整个网页或 FTP 文件夹 · 只取网上 ZIP 里的几个文件 · 下载图集 · 站点抓取 · 网页上的全部图片和视频 · 把网页存成一个文件或 PDF · 一次保存多个标签页 · 把网页正文存成 Markdown · 链接失效时去互联网档案馆找旧副本 · 更新保存过的网站，只下载有变化的 · 按日期下载图集 · [插件](docs/plugins.md) |
-| **视频和声音** | 录制 HLS 和 DASH 直播，没开播的可以预约 · 选择 H.264 或 AV1 · 截取一段或多段，可以合成一个 · 压到指定大小 · 按章节拆分 · 字幕和播放列表 · M4A、MP3、FLAC 和 Opus · HEVC 压缩 · GIF · MKV 和 TS 不重新编码转成 MP4 · 把字幕、封面和章节放进视频 · 在本机把语音转成字幕（macOS 26 或更高版本） · 在本机翻译字幕（macOS 15 或更高版本） · B 站弹幕存成字幕 · 歌词 · 统一音量 · 调整字幕时间、转换格式、印进画面 · 裁剪、旋转、去掉静音段、降噪 · 直播聊天记录 · 直播断流时保存已录部分 · 拼接编号分段 · 一个文件里放几条音轨和字幕 · 保存常用设置 · 直播录够时间自动停、分成几个文件或只留最近一段 |
-| **整理** | 分类 · 可以整组暂停的分组 · 批量改名并先预览 · 标出移走或删除的文件 · 检查 ZIP 有没有损坏 · 可以带保存位置的标签 · 用 ⌘K 快速操作 · 搜索字幕 · 自动命名 · 按网站设置速度、连接数、代理和文件夹 · 在列表里移动和改名 · 用保存的密码解压 ZIP · 查找重复文件 · 提醒已经下载过 · 下载统计 · 编辑歌名、歌手、专辑、年份、曲号、流派和封面 · 保存简介、评论和影音库信息（NFO） · 聚焦搜索 · 转换 WebP、AVIF 和 HEIC 图片 · 图集打包成 CBZ 或 PDF · 合成带章节的有声书（M4B） · 播放列表文件（M3U） |
+| **下载** | 文件分段下载，最多 32 个连接 · 接着下之前确认文件没有变过 · 多个地址同时下载一个文件 · 下载中随时改限速 · 队列和计划任务 · 批量链接和 `photo[001-100].jpg` 这样的编号链接 · Metalink · BT 和磁力链接 · MD5 和 SHA 校验，也能自动查网站公布的校验值 · 制作种子 · 速度曲线 · 链接过期后换新地址，接着原来的进度下 · 不留下记录的下载 · 批量添加前先看大小 · BT 可以屏蔽指定 IP、手动添加连接对象 · Wi‑Fi、网线和手机一起下载一个文件 · 限制每个网站的同时下载数 · 识别迅雷、快车、`curl` 和 `wget` 链接 · 连手机热点时自动暂停 · 只通过 VPN 下载 · 其他应用用网时放慢 · 自动代理配置（PAC） · 检查为什么连不上网站 · 磁盘满了或硬盘拔掉时暂停，恢复后自动继续 |
+| **来源** | 从 GitHub、Hugging Face、Internet Archive、Dropbox、Google Drive、pixeldrain、WebDAV、SFTP 和 FTP 选择文件 · 下载整个网页或 FTP 文件夹 · 只取网上 ZIP 里的几个文件 · 下载图集 · 站点抓取 · 网页上的全部图片和视频 · 把网页存成一个文件或 PDF · 一次保存多个标签页 · 把网页正文存成 Markdown · 链接失效时去互联网档案馆找旧副本 · 更新保存过的网站，只下载有变化的 · 按日期下载图集 · macOS 安装器和 iPhone 系统文件 · 导入其他下载工具的列表（`.ef2`） · [插件](docs/plugins.md) |
+| **视频和声音** | 录制 HLS 和 DASH 直播，没开播的可以预约 · 选择 H.264 或 AV1 · 截取一段或多段，可以合成一个 · 压到指定大小 · 按章节拆分 · 字幕和播放列表 · M4A、MP3、FLAC 和 Opus · HEVC 压缩 · GIF · MKV 和 TS 不重新编码转成 MP4 · 把字幕、封面和章节放进视频 · 在本机把语音转成字幕（macOS 26 或更高版本） · 在本机翻译字幕（macOS 15 或更高版本） · B 站弹幕存成字幕 · 歌词 · 统一音量 · 调整字幕时间、转换格式、印进画面 · 裁剪、旋转、去掉静音段、降噪 · 直播聊天记录 · 直播断流时保存已录部分 · 拼接编号分段 · 一个文件里放几条音轨和字幕 · 保存常用设置 · 直播录够时间自动停、分成几个文件或只留最近一段 · 直播从头录 · 边下边看 · 预览图 · 减轻画面抖动 · 用网友投票的标题换掉夸张标题（DeArrow） |
+| **整理** | 分类 · 可以整组暂停的分组 · 批量改名并先预览 · 标出移走或删除的文件 · 检查 ZIP 有没有损坏 · 可以带保存位置的标签 · 用 ⌘K 快速操作 · 搜索字幕 · 自动命名 · 按网站设置速度、连接数、代理和文件夹 · 在列表里移动和改名 · 用保存的密码解压 ZIP · 查找重复文件 · 提醒已经下载过 · 下载统计 · 编辑歌名、歌手、专辑、年份、曲号、流派和封面 · 保存简介、评论和影音库信息（NFO） · 聚焦搜索 · 转换 WebP、AVIF 和 HEIC 图片 · 图集打包成 CBZ 或 PDF · 合成带章节的有声书（M4B） · 播放列表文件（M3U） · 把文章读成音频 |
 | **自动化** | 订阅播客、RSS、频道和播放列表，可以只留最近几期，或只要合适长度的 · 给单个下载定开始时间 · 先下一个，其他的等着 · 慢速模式 · 自动备份下载列表 · 按时段和星期限速 · 队列按星期自动开始和停止 · 完成后发消息到 Discord、Slack、Telegram、ntfy 等 · 每个分类下载完做不同的事 · 加入“音乐”应用 · 网站上的文件有新版本时提醒 · 下载完成后运行快捷指令 · 监视文件夹自动添加种子 · 自动上传到自己的 WebDAV 或 SFTP 服务器 · 备份设置 · 把没下完的任务搬到另一台 Mac |
-| **控制** | [手机、命令行、AI 助手（MCP）和 aria2 脚本](docs/automation.zh-CN.md) · [NAS 或一直开着的电脑](docs/server.zh-CN.md) · 与附近的设备互传文件（LocalSend） · 手机播客 · 接收 Click'n'Load 按钮 · 在任何应用里都能用的快捷键 · 共享菜单 · 服务菜单 · 快捷指令 |
+| **控制** | [手机、命令行、AI 助手（MCP）和 aria2 脚本](docs/automation.zh-CN.md) · [NAS 或一直开着的电脑](docs/server.zh-CN.md) · 与附近的设备互传文件（LocalSend） · 手机播客 · 在电视和平板上播放（WebDAV） · 在浏览器扩展里看进度、暂停和继续 · 接收 Click'n'Load 按钮 · 在任何应用里都能用的快捷键 · 共享菜单 · 服务菜单 · 快捷指令 |
 | **系统** | 浅色和深色外观 · 程序坞和菜单栏进度 · 可以只留在菜单栏 · 下载小窗口 · 用电池时暂停 · 带按钮的系统通知，全屏时先不打扰 · 快速查看 · 把文件从列表拖出去 · 检查开发者签名 · 访达标签 · [旁白、全键盘操作、放大文字和增强对比度](docs/accessibility.zh-CN.md) · 下载时不让 Mac 睡眠 · 32 种语言 |
 
 </details>

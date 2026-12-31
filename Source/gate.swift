@@ -119,6 +119,15 @@ final class Speeds{
   for id in list.keys where !model.items.contains(where:{$0.id==id && $0.file==nil}){list[id]=nil}
  }
 }
+struct CurveLine:Shape{
+ let list:[Int64],high:Double,area:Bool;var wide=false
+ func path(in r:CGRect)->Path{
+  let step=r.width/(wide ? 1:179),from=r.width-Double(list.count-1)*step;var p=Path()
+  for (i,v) in list.enumerated(){let q=CGPoint(x:from+Double(i)*step,y:r.height*(1-Double(v)/high));if i==0{p.move(to:q)}else{p.addLine(to:q)}}
+  if area{p.addLine(to:CGPoint(x:r.width,y:r.height));p.addLine(to:CGPoint(x:from,y:r.height));p.closeSubpath()}
+  return p
+ }
+}
 struct SpeedCurve:View{
  @ObservedObject var m:Model
  let id:UUID
@@ -128,12 +137,10 @@ struct SpeedCurve:View{
    if l.count>2,let top=l.max(),top>0,let x=m.items.first(where:{$0.id==id}){
     let cap=x.stream==true ? nil:m.cap(x).map{Int64($0)<<20},high=Double(max(top,cap ?? 0))*1.1
     VStack(alignment:.leading,spacing:3){
-     Canvas{c,s in
-      let step=s.width/179,y={(v:Int64) in s.height*(1-Double(v)/high)},from=s.width-Double(l.count-1)*step
-      var line=Path();for (i,v) in l.enumerated(){let p=CGPoint(x:from+Double(i)*step,y:y(v));if i==0{line.move(to:p)}else{line.addLine(to:p)}}
-      var area=line;area.addLine(to:CGPoint(x:s.width,y:s.height));area.addLine(to:CGPoint(x:from,y:s.height));area.closeSubpath()
-      c.fill(area,with:.color(.blue.opacity(0.15)));c.stroke(line,with:.color(.blue),lineWidth:1.5)
-      if let cap{var d=Path();d.move(to:CGPoint(x:0,y:y(cap)));d.addLine(to:CGPoint(x:s.width,y:y(cap)));c.stroke(d,with:.color(.orange),style:StrokeStyle(lineWidth:1,dash:[4,3]))}
+     // 用普通图⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠形画：Canvas 会启动显卡渲染，多占约 180 MB 内存
+     ZStack{
+      CurveLine(list:l,high:high,area:true).fill(Color.blue.opacity(0.15));CurveLine(list:l,high:high,area:false).stroke(Color.blue,lineWidth:1.5)
+      if let cap{CurveLine(list:[cap,cap],high:high,area:false,wide:true).stroke(Color.orange,style:StrokeStyle(lineWidth:1,dash:[4,3]))}
      }.frame(height:54).background(Color.paper).border(Color.track).environment(\.layoutDirection,.leftToRight)
      HStack{Text("最近 3 分钟");Spacer();Text("最高");Text(verbatim:tr(bytes(top)+"/秒"))}.font(.caption).foregroundStyle(.secondary)
     }.accessibilityElement(children:.ignore).accessibilityLabel(tr("传输速度")).accessibilityValue(tr(bytes(l.last ?? 0)+"/秒"))

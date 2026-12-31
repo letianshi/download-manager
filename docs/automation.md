@@ -2,7 +2,7 @@
 
 English | [简体中文](automation.zh-CN.md) | [Back to README](../README.md)
 
-Turn these on under Downloads → Phone and command line. They can view, add, pause and resume downloads. They can't delete anything, read your files or change settings.
+Turn these on under Downloads → Phone and other devices → Phone and command line. They can view, add, pause and resume downloads. They can't delete anything, read your files or change settings.
 
 ```bash
 "/Applications/Download Manager.app/Contents/Resources/dm" add https://example.org/file.zip

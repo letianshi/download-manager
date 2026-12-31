@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-In vigore dal: 2027-01-08
+In vigore dal: 2027-01-15
 
 ## In breve
 
@@ -34,11 +34,12 @@ Questa informativa riguarda Download Manager (“l’app”) e la sua estensione
 - Gli account che salvi in Opzioni → Accessi ai siti. Le password sono nel portachiavi di macOS e si usano solo per i siti che hai scelto. Nome utente e password inseriti per un singolo download restano solo in memoria, finché non esci dall’app.
 - Le password degli archivi che salvi. Solo il tuo account del Mac può leggere quel file, ma non è cifrato.
 - Statistiche: quanto è stato completato ogni giorno da ogni sito, per un massimo di 400 giorni. Puoi cancellarle nella loro pagina.
+- Se scegli di non lasciare traccia di un download, l’app lo toglie dall’elenco, dalle statistiche e dalle copie dell’elenco quando è completato. Il file resta, e il sito, il browser o macOS possono ancora averne traccia.
 - La voce per i sottotitoli. Viene riconosciuta sul tuo Mac e mai caricata. macOS può scaricare un modello vocale da Apple.
 - I sottotitoli sono tradotti da macOS sul tuo Mac e l’app non carica nulla. macOS può scaricare le lingue da Apple.
 - Se permetti a Spotlight di trovare i tuoi download, l’app passa a macOS nomi, posizioni, siti e note per la ricerca su questo Mac. Se disattivi l’opzione, l’app li rimuove.
 - Le copie delle impostazioni, salvate solo dove scegli tu. Contengono abbonamenti, regole dei siti e cartelle, quindi trattale come private.
-- L’app conserva nella cartella FluxLocal alcune copie recenti dell’elenco dei download, per poter riparare un elenco danneggiato. Possono ancora contenere download che hai eliminato dall’elenco. Puoi eliminare tutte le copie in File → Ripristina elenco download….
+- L’app conserva nella cartella FluxLocal alcune copie recenti dell’elenco dei download, per poter riparare un elenco danneggiato. Possono ancora contenere download che hai eliminato dall’elenco. Puoi eliminare tutte le copie in Attività → Backup e trasferimento → Ripristina elenco download….
 - I commenti e le descrizioni che salvi contengono testi scritti da altre persone, spesso con il loro nome. Rispetta la loro privacy se passi questi file ad altri.
 - Una chat dal vivo salvata proviene dal sito della diretta e contiene ciò che hanno scritto gli spettatori, con i loro nomi. Rispetta la loro privacy se la condividi.
 - Il file per spostare i download su un altro Mac contiene i link e le parti già scaricate. Dallo solo a persone di cui ti fidi.
@@ -65,6 +66,7 @@ Per trovare i video e gestire i download, l’estensione deve accedere alle pagi
 - Quando salvi un video durante la riproduzione, l'estensione legge i dati video e audio non cifrati che la pagina riceve e li passa all'app. Lo fa solo per il video che hai scelto e si ferma quando la interrompi o chiudi la pagina.
 - Se scegli di salvare una pagina web, l’estensione legge ciò che la pagina mostra in quel momento, compresi i contenuti visibili solo dopo l’accesso, e lo passa all’app. Le immagini e i font mancanti vengono recuperati senza la tua sessione. Controlla il file prima di condividerlo.
 - Se Douyin fornisce all’estensione un indirizzo che funziona solo nel suo lettore, l’estensione apre la pagina di quel video in una scheda in background senza audio, vi legge l’indirizzo normale e chiude la scheda.
+- Se apri la finestra dell’estensione mentre l’app è in funzione, mostra i nomi e l’avanzamento dei download non finiti. L’estensione non li conserva.
 
 A che cosa serve ogni autorizzazione:
 
@@ -99,6 +101,7 @@ L'estensione non funziona nelle finestre private, a meno che tu non lo permetta 
 
 - Quando scegli file da un link, l’elenco viene chiesto a GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain o al server che hai inserito.
 - Quando togli i segmenti sponsorizzati, i primi quattro caratteri di un’impronta (SHA-256) dell’ID del video di YouTube vengono inviati a sponsor.ajay.app. L’app individua il tuo video sul tuo Mac.
+- I titoli scelti dalla comunità sono disattivati finché non li attivi. Inviano a sponsor.ajay.app i primi quattro caratteri di un’impronta (SHA-256) dell’ID del video di YouTube e chiedono a YouTube il titolo originale.
 - Gli abbonamenti contattano ogni indirizzo a cui ti sei abbonato una volta all’ora mentre l’app è aperta.
 - Se chiedi di essere avvisato quando un file cambia, l’app consulta il suo sito una volta al giorno finché è aperta.
 - La ricerca dei testi invia a lrclib.net il titolo e, se noto, l’artista. Descrizioni, commenti e commenti scorrevoli provengono dal sito del video.
@@ -109,6 +112,7 @@ L'estensione non funziona nelle finestre private, a meno che tu non lo permetta 
 - Se attivi l’elenco pubblico dei tracker, viene scaricato da GitHub una volta al giorno. I torrent privati non lo usano.
 - Se attivi il controllo della versione, l’app chiede a GitHub il numero dell’ultima versione una volta al giorno.
 - Quando aggiorni l’app, viene scaricata da GitHub. Il motore video viene scaricato da PyPI quando fai clic, o una volta al giorno se lo attivi.
+- La pagina dei file di sistema chiede a ipsw.me i modelli e le versioni di iPhone e iPad, e ad Apple le versioni di macOS. I file arrivano da Apple.
 - “Controlla connessione” contatta il sito del download. Se non riesce, apre anche una pagina di prova su captive.apple.com per capire se il problema è nella tua rete. Scaricando una galleria si contattano il suo sito e i server che ospitano le immagini.
 - I plug-in possono contattare i siti che dichiarano. L’app mostra questi siti prima che tu aggiunga un plug-in.
 - Ognuno di questi servizi vede il tuo indirizzo IP e l'ora della richiesta. L'app non vi aggiunge nome, indirizzo email o numero del dispositivo. Se non usi una funzione, il suo servizio non viene contattato.
@@ -123,6 +127,7 @@ L'estensione non funziona nelle finestre private, a meno che tu non lo permetta 
 - I trasferimenti tra due app sono cifrati, a meno che l’altro dispositivo non lo abbia disattivato. La pagina per i browser non è cifrata, quindi usala solo su reti di cui ti fidi.
 - Se colleghi un NAS, i link che gli invii e l’elenco dei download restano salvati lì, ed è il NAS a contattare i siti. La chiave resta nella cartella FluxLocal finché non scolleghi il NAS. Le richieste sono firmate ma non cifrate. Il server non invia nulla all’autore.
 - Se attivi il podcast per telefono, il Mac offre i file aggiunti nella tua rete locale. Chiunque in quella rete abbia l’indirizzo può riprodurli e copiarli, e la connessione non è cifrata. Tutto termina quando disattivi la funzione, rimuovi i file, revochi l’accesso o chiudi l’app.
+- Se consenti a una TV o a un tablet di riprodurre i tuoi download, il Mac offre i video e la musica completati alla tua rete locale. Servono un nome utente e una password, ma la connessione non è cifrata. I dispositivi non possono modificare o eliminare nulla. Finisce quando disattivi la funzione o chiudi l’app.
 - Un assistente IA che colleghi può vedere il tuo elenco di download. A ciò che ne fa si applica l’informativa sulla privacy del suo fornitore.
 
 ## 9. Che cosa l'app non fa

@@ -121,7 +121,7 @@ final class Spot{
   let index=CSSearchableIndex.default()
   guard model.prefs.spotlight==true else{if store.object(forKey:"spotted") as? Bool==true{store.set(false,forKey:"spotted");kept=[:];fresh=false;index.deleteAllSearchableItems()};return}
   if !fresh{fresh=true;store.set(true,forKey:"spotted");kept=[:];index.deleteAllSearchableItems()}
-  let now=Dictionary(model.items.filter{$0.file != nil}.map{($0.id.uuidString,[$0.name,$0.file!.path,$0.note ?? ""].hashValue)},uniquingKeysWith:{a,_ in a})
+  let now=Dictionary(model.items.filter{$0.file != nil && $0.hush != true}.map{($0.id.uuidString,[$0.name,$0.file!.path,$0.note ?? ""].hashValue)},uniquingKeysWith:{a,_ in a})
   if now==kept{return}
   let gone=kept.keys.filter{now[$0]==nil},made=model.items.filter{$0.file != nil && now[$0.id.uuidString] != kept[$0.id.uuidString]};kept=now
   if !gone.isEmpty{index.deleteSearchableItems(withIdentifiers:Array(gone))}
@@ -145,6 +145,9 @@ struct LibraryOptions:View{
   Text("下载完成后一起保存").font(.headline)
   ForEach(sideKinds,id:\.0){k in Toggle(tr(k.1),isOn:Binding(get:{m.prefs.beside?.contains(k.0)==true},set:{v in var s=(m.prefs.beside ?? []).filter{$0 != k.0};if v{s.append(k.0)};m.prefs.beside=s.isEmpty ? nil:s}))}
   Text("查歌词时，会把歌名、歌手发给 lrclib.net。").font(.caption).foregroundStyle(.secondary)
+  Divider()
+  Toggle("YouTube 视频换成网友投票选出的标题（DeArrow）",isOn:Binding(get:{m.prefs.honest==true},set:{m.prefs.honest=$0 ? true:nil}))
+  Text("用来去掉夸张的标题。会把视频编号的加密摘要前四位发给 sponsor.ajay.app，自己改过名字的不会换。").font(.caption).foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
   Divider()
   Toggle("让聚焦搜索能找到下载过的文件",isOn:Binding(get:{m.prefs.spotlight==true},set:{m.prefs.spotlight=$0}))
   HStack{

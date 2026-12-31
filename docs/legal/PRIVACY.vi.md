@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Ngày có hiệu lực: 2027-01-08
+Ngày có hiệu lực: 2027-01-15
 
 ## Tóm tắt
 
@@ -34,11 +34,12 @@ Chính sách này áp dụng cho Download Manager (“ứng dụng”) và tiệ
 - Các tài khoản bạn lưu trong Tùy chọn → Đăng nhập trang. Mật khẩu nằm trong chuỗi khóa của macOS và chỉ được dùng cho các trang web bạn đã chọn. Tên người dùng và mật khẩu nhập cho một lần tải chỉ nằm trong bộ nhớ, cho đến khi bạn thoát ứng dụng.
 - Mật khẩu tệp nén bạn lưu. Chỉ tài khoản Mac của bạn đọc được tệp này, nhưng tệp không được mã hóa.
 - Thống kê: mỗi ngày tải xong bao nhiêu từ từng trang web, tối đa 400 ngày. Bạn có thể xóa trên trang thống kê.
+- Nếu bạn chọn không để lại dấu vết của một mục tải, ứng dụng sẽ xóa mục đó khỏi danh sách, thống kê và các bản sao danh sách khi tải xong. Tệp vẫn còn, và trang web, trình duyệt hoặc macOS vẫn có thể lưu dấu vết.
 - Giọng nói dùng cho phụ đề. Giọng nói được nhận dạng trên máy Mac của bạn và không bao giờ được tải lên. macOS có thể tải một mô hình giọng nói từ Apple.
 - macOS dịch phụ đề ngay trên máy Mac của bạn và ứng dụng không tải gì lên. macOS có thể tải ngôn ngữ từ Apple.
 - Nếu bạn cho Spotlight tìm các tệp đã tải, ứng dụng sẽ đưa tên, vị trí, trang web và ghi chú của chúng cho macOS để tìm kiếm trên máy Mac này. Khi bạn tắt, ứng dụng sẽ gỡ chúng đi.
 - Bản sao lưu cài đặt, chỉ được lưu ở nơi bạn chọn. Chúng chứa các mục đăng ký theo dõi, quy tắc trang web và thư mục của bạn, vì vậy hãy giữ riêng tư.
-- Ứng dụng giữ một số bản sao gần đây của danh sách tải xuống trong thư mục FluxLocal để có thể sửa danh sách bị hỏng. Trong đó có thể vẫn còn các mục bạn đã xóa khỏi danh sách. Bạn có thể xóa mọi bản sao trong Tệp → Khôi phục danh sách tải xuống….
+- Ứng dụng giữ một số bản sao gần đây của danh sách tải xuống trong thư mục FluxLocal để có thể sửa danh sách bị hỏng. Trong đó có thể vẫn còn các mục bạn đã xóa khỏi danh sách. Bạn có thể xóa mọi bản sao trong Tác vụ → Sao lưu và chuyển máy → Khôi phục danh sách tải xuống….
 - Bình luận và mô tả bạn lưu có nội dung do người khác viết, thường kèm tên của họ. Hãy tôn trọng quyền riêng tư của họ nếu bạn chuyển các tệp này cho người khác.
 - Trò chuyện trực tiếp đã lưu đến từ trang phát trực tiếp và chứa những gì người xem đã viết, kèm theo tên của họ. Hãy tôn trọng sự riêng tư của họ nếu bạn đưa nó cho người khác.
 - Tệp dùng để chuyển tải xuống sang máy Mac khác chứa liên kết và các phần đã tải. Chỉ đưa cho người bạn tin tưởng.
@@ -65,6 +66,7 @@ Chính sách này áp dụng cho Download Manager (“ứng dụng”) và tiệ
 - Khi bạn lưu video trong lúc phát, tiện ích đọc dữ liệu hình và tiếng không mã hóa mà trang nhận được rồi chuyển cho ứng dụng. Nó chỉ làm vậy với video bạn đã chọn, và dừng khi bạn dừng hoặc đóng trang.
 - Nếu bạn chọn lưu một trang web, tiện ích đọc những gì trang đang hiển thị lúc đó, kể cả nội dung chỉ thấy được sau khi đăng nhập, rồi chuyển cho ứng dụng. Hình ảnh và phông chữ còn thiếu được lấy mà không dùng phiên đăng nhập của bạn. Hãy kiểm tra tệp trước khi đưa cho người khác.
 - Nếu Douyin đưa cho tiện ích một địa chỉ chỉ dùng được trong trình phát của họ, tiện ích mở trang của video đó trong một thẻ nền đã tắt tiếng, đọc địa chỉ thông thường ở đó rồi đóng thẻ.
+- Nếu bạn mở cửa sổ của tiện ích khi ứng dụng đang chạy, cửa sổ sẽ hiện tên và tiến độ của các mục tải chưa xong. Tiện ích không lưu lại chúng.
 
 Mỗi quyền dùng để làm gì:
 
@@ -99,6 +101,7 @@ Tiện ích không chạy trong cửa sổ riêng tư, trừ khi bạn cho phép
 
 - Khi bạn chọn tệp từ một liên kết, danh sách tệp được yêu cầu từ GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain hoặc máy chủ bạn đã nhập.
 - Khi bỏ các đoạn tài trợ, bốn ký tự đầu của dấu vân tay (SHA-256) tạo từ ID video YouTube được gửi đến sponsor.ajay.app. Ứng dụng tìm video của bạn ngay trên máy Mac của bạn.
+- Tiêu đề do cộng đồng chọn bị tắt cho đến khi bạn bật. Khi bật, bốn ký tự đầu của dấu vân tay (SHA-256) của ID video YouTube được gửi tới sponsor.ajay.app, và tiêu đề gốc được hỏi từ YouTube.
 - Các mục đăng ký theo dõi liên hệ từng địa chỉ bạn đã đăng ký mỗi giờ một lần khi ứng dụng đang mở.
 - Nếu bạn yêu cầu báo khi một tệp thay đổi, ứng dụng hỏi trang web của tệp đó mỗi ngày một lần trong khi đang mở.
 - Khi tra lời bài hát, tên bài và nghệ sĩ (nếu biết) được gửi tới lrclib.net. Mô tả, bình luận và bình luận chạy lấy từ trang web của video.
@@ -109,6 +112,7 @@ Tiện ích không chạy trong cửa sổ riêng tư, trừ khi bạn cho phép
 - Nếu bạn bật danh sách tracker công khai, danh sách được tải từ GitHub mỗi ngày một lần. Torrent riêng tư không dùng danh sách này.
 - Nếu bạn bật kiểm tra phiên bản, ứng dụng hỏi GitHub số phiên bản mới nhất mỗi ngày một lần.
 - Khi bạn cập nhật, ứng dụng được tải từ GitHub. Bộ xử lý video được tải từ PyPI khi bạn bấm, hoặc mỗi ngày một lần nếu bạn bật tùy chọn đó.
+- Trang tệp hệ thống hỏi ipsw.me về kiểu máy và phiên bản iPhone, iPad, và hỏi Apple về phiên bản macOS. Các tệp đến từ Apple.
 - “Kiểm tra kết nối” kết nối tới trang của tải xuống. Nếu không được, ứng dụng còn mở một trang thử tại captive.apple.com để xem vấn đề có nằm ở mạng của bạn không. Khi tải bộ sưu tập ảnh, ứng dụng kết nối tới trang đó và các máy chủ chứa ảnh.
 - Phần bổ trợ có thể kết nối với các trang web mà chúng khai báo. Ứng dụng hiển thị các trang web này trước khi bạn thêm phần bổ trợ.
 - Mỗi dịch vụ này thấy địa chỉ IP của bạn và thời điểm yêu cầu. Ứng dụng không gửi kèm tên, địa chỉ email hay số hiệu thiết bị. Nếu bạn không dùng một tính năng, dịch vụ của nó không được liên hệ.
@@ -123,6 +127,7 @@ Tiện ích không chạy trong cửa sổ riêng tư, trừ khi bạn cho phép
 - Việc truyền giữa hai ứng dụng được mã hóa, trừ khi thiết bị kia đã tắt. Trang dành cho trình duyệt không được mã hóa, nên chỉ dùng trên mạng bạn tin tưởng.
 - Nếu bạn kết nối NAS, các liên kết bạn gửi và danh sách tải được lưu ở đó, và NAS tự kết nối tới các trang web. Khóa nằm trong thư mục FluxLocal cho đến khi bạn ngắt kết nối NAS. Yêu cầu có chữ ký nhưng không được mã hóa. Máy chủ không gửi gì cho tác giả.
 - Nếu bạn bật podcast cho điện thoại, máy Mac cung cấp các tệp bạn đã thêm trong mạng nội bộ. Bất kỳ ai ở đó có địa chỉ đều có thể phát và sao chép, và kết nối không được mã hóa. Việc này dừng lại khi bạn tắt tính năng, gỡ tệp, thu hồi quyền truy cập hoặc thoát ứng dụng.
+- Nếu bạn cho phép TV hoặc máy tính bảng phát các mục đã tải, máy Mac sẽ cung cấp video và nhạc đã tải xong trong mạng nội bộ. Cần có tên người dùng và mật khẩu, nhưng kết nối không được mã hóa. Thiết bị không thể sửa hay xóa gì. Việc này kết thúc khi bạn tắt tính năng hoặc thoát ứng dụng.
 - Trợ lý AI bạn kết nối có thể thấy danh sách tải xuống của bạn. Chính sách quyền riêng tư của nhà cung cấp trợ lý áp dụng cho những gì trợ lý làm với danh sách đó.
 
 ## 9. Những gì ứng dụng không làm

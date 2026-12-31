@@ -1110,3 +1110,68 @@ http 不加密，只能用在自己家里的网络。	http is not encrypted, so 
 正在保存，请稍后再试	Already saving. Try again in a moment.
 正在从视频页取下载地址…	Getting the download address from the video’s page…
 @menuText	Save the text of this page with Download Manager
+修改筛选词…	Edit keywords…
+筛选	Filter
+不连接的 IP	Blocked IP addresses
+不连接的 IP…	Blocked IP addresses…
+需要登录或已过期	Sign-in needed or link expired
+服务器返回 {}	The server returned {}
+没有可以朗读的文字	There is no text to read aloud
+YouTube 视频换成网友投票选出的标题（DeArrow）	Use crowd-sourced titles for YouTube videos (DeArrow)
+用来去掉夸张的标题。会把视频编号的加密摘要前四位发给 sponsor.ajay.app，自己改过名字的不会换。	Replaces clickbait titles. The first four characters of a hash of the video ID are sent to sponsor.ajay.app. Names you typed yourself are kept.
+没有在这个网页里找到视频	No video was found on this page
+边下边看	Play while downloading
+打开原网页重新获取地址	Open the source page to get a new link
+下载网页里的视频，或 m3u8、mpd 链接	Download the video on this page, or an m3u8 or mpd link
+下载系统文件	Download system files
+下载系统文件…	Download system files…
+在电视和平板上看	Watch on TV and tablet
+在电视和平板上看…	Watch on TV and tablet…
+从网站获取	Get from a website
+备份与搬家	Backup and transfer
+自动处理	Automation
+手机和其他设备	Phone and other devices
+工具	Tools
+链接和网络	Link and network
+手动添加连接对象…	Add peers by hand…
+转换和编辑	Convert and edit
+做成预览图	Make a preview sheet
+读成音频	Read aloud to an audio file
+把所有选项恢复成默认？	Reset all options to their defaults?
+网站规则、代理、自动命名等设置也会清掉。站点登录、下载列表和文件不受影响。	Site rules, proxies, naming rules and similar settings are cleared too. Site logins, the download list and your files are not affected.
+粘贴链接，把链接拖进来，或者在浏览器里点下载。	Paste a link, drag one here, or click a download in your browser.
+发送到	Send to
+检查	Check
+还没有下载	No downloads yet
+从头开始录	Record from the beginning
+网站保留了回看内容时才有用，否则从现在开始录。	Works only if the site keeps earlier parts of the stream. Otherwise recording starts now.
+让同一 Wi-Fi 里的设备播放下载好的视频和音乐	Let devices on the same Wi-Fi play your downloaded videos and music
+在电视、平板或手机的播放器里（例如 VLC、Infuse、Kodi）添加 WebDAV 服务器，填下面的地址、用户名和密码。只能看，不能改或删。	In a player on your TV, tablet or phone (such as VLC, Infuse or Kodi), add a WebDAV server with the address, user name and password below. Files can be played, not changed or deleted.
+换一个密码	New password
+内容没有加密传送，请只在信任的网络使用。Mac 睡眠时看不了。	Files are sent without encryption, so use this only on networks you trust. It does not work while the Mac is asleep.
+减轻画面抖动	Reduce camera shake
+四周会裁掉一小圈	The edges are cropped slightly
+没有连上，请检查网络后重试	Could not connect. Check the network and try again.
+没有可以下载的版本	No versions are available to download
+机型	Model
+苹果还允许安装	Apple still allows installing this
+苹果已不允许安装	Apple no longer allows installing this
+下载后打开，会在“应用程序”里放一个 macOS 安装器，可以用来升级、重装或做成启动 U 盘。	Open the file after downloading to put a macOS installer in Applications. Use it to upgrade, reinstall or make a bootable USB drive.
+用访达或“Apple 配置器”安装。型号和版本来自 ipsw.me，文件从苹果的服务器下载，下完会核对校验值。	Install it with Finder or Apple Configurator. Models and versions come from ipsw.me. The file comes from Apple’s servers and its checksum is verified.
+系统	System
+重试	Retry
+这个文件不能边下边看，请等下载完成后打开	This file can’t be played while it downloads. Open it when the download finishes.
+写成 地址:端口，用空格分隔，例如 203.0.113.5:6881	Write address:port, separated by spaces, for example 203.0.113.5:6881
+没有看懂这些地址，请写成 地址:端口	These addresses were not understood. Write them as address:port.
+请在打开的网页里重新点一次下载	Click the download again on the page that opened
+下完后不留下记录	Leave no record when finished
+下完后从列表里移除，也不计入统计。文件会留着。	The download is removed from the list and not counted in statistics. The file stays.
+网页，会找里面的视频	Web page. The video on it will be downloaded.
+查看大小	Check sizes
+BT 下载不和这些地址连接。每行一个，可以写成 1.2.3.4、1.2.3.0/24 或 1.2.3.4-1.2.3.9，也可以读取常见的屏蔽名单文件。	Torrents never connect to these addresses. One per line, as 1.2.3.4, 1.2.3.0/24 or 1.2.3.4-1.2.3.9. Common blocklist files can be loaded too.
+名单很长，这里不显示内容。	The list is long, so it is not shown here.
+从文件读取…	Load from a file…
+没有找到可用的地址	No usable addresses were found
+{} 段地址	Address ranges: {}
+改动从下一次开始的 BT 下载生效。	Changes apply to torrents started from now on.
+有 {} 行没有看懂，请检查	Lines not understood: {}. Please check them.

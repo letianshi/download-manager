@@ -6,40 +6,9 @@
 
 <span dir="rtl">ویدیوهای وب را با کیفیت دلخواه ذخیره کنید و بارگیری‌های بزرگ را از همان جا که متوقف شده ادامه دهید.</span>
 
-<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-fa.webp" height="54" alt="بارگیری برای Mac"></a>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-fa.webp" height="54" alt="بارگیری برای Mac"></a>&nbsp;&nbsp;<a href="../languages.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/langs/fa-dark.webp"><img src="../images/langs/fa-light.webp" height="54" alt="فارسی · 32 زبان"></picture></a>
 
 <sub>macOS 14+ · Apple silicon · Intel · <span dir="rtl">رایگان برای استفادهٔ غیرتجاری</span></sub>
-
-<p align="center" dir="ltr"><a href="../../README.md">English</a> ·
-<b>فارسی</b> ·
-<a href="../../README.zh-CN.md">简&NoBreak;体&NoBreak;中&NoBreak;文</a> ·
-<a href="README.es.md">Español</a> ·
-<a href="README.fr.md">Français</a> ·
-<a href="README.de.md">Deutsch</a> ·
-<a href="README.ja.md">日&NoBreak;本&NoBreak;語</a> ·
-<a href="README.pt.md">Português</a> ·
-<a href="README.ru.md">Русский</a></p>
-
-<details>
-<summary>🌐 32 زبان</summary>
-
-<br>
-
-<table dir="ltr">
-<tr><td align="center" width="33%"><a href="../../README.md">English</a></td><td align="center" width="33%"><a href="../../README.zh-CN.md">简&NoBreak;体&NoBreak;中&NoBreak;文</a></td><td align="center" width="33%"><a href="README.zh-Hant.md">繁&NoBreak;體&NoBreak;中&NoBreak;文</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.es.md">Español</a></td><td align="center" width="33%"><a href="README.fr.md">Français</a></td><td align="center" width="33%"><a href="README.de.md">Deutsch</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.it.md">Italiano</a></td><td align="center" width="33%"><a href="README.pt.md">Português</a></td><td align="center" width="33%"><a href="README.nl.md">Nederlands</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.sv.md">Svenska</a></td><td align="center" width="33%"><a href="README.pl.md">Polski</a></td><td align="center" width="33%"><a href="README.cs.md">Čeština</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.hu.md">Magyar</a></td><td align="center" width="33%"><a href="README.ro.md">Română</a></td><td align="center" width="33%"><a href="README.el.md">Ελληνικά</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ru.md">Русский</a></td><td align="center" width="33%"><a href="README.uk.md">Українська</a></td><td align="center" width="33%"><a href="README.tr.md">Türkçe</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ar.md">العربية</a></td><td align="center" width="33%"><b>فارسی</b></td><td align="center" width="33%"><a href="README.he.md">עברית</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ur.md">اردو</a></td><td align="center" width="33%"><a href="README.hi.md">हिन्दी</a></td><td align="center" width="33%"><a href="README.bn.md">বাংলা</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ta.md">தமிழ்</a></td><td align="center" width="33%"><a href="README.th.md">ไทย</a></td><td align="center" width="33%"><a href="README.vi.md">Tiếng Việt</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.id.md">Bahasa Indonesia</a></td><td align="center" width="33%"><a href="README.ms.md">Bahasa Melayu</a></td><td align="center" width="33%"><a href="README.fil.md">Filipino</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ja.md">日&NoBreak;本&NoBreak;語</a></td><td align="center" width="33%"><a href="README.ko.md">한&NoBreak;국&NoBreak;어</a></td><td align="center" width="33%"></td></tr>
-</table>
-
-</details>
 
 <br>
 
@@ -118,6 +87,8 @@
 - وقتی برنامه‌های دیگر از شبکه استفاده می‌کنند کندتر می‌شود، دانلودها را گروه‌بندی می‌کند، نام چند فایل را تغییر می‌دهد و فایل‌های فشرده را بررسی می‌کند.
 - فایل‌های کامل‌شده را به NAS یا سرور شما می‌فرستد، چند مسیر صدا را نگه می‌دارد و ضبط زنده را محدود می‌کند.
 - کتاب صوتی، کمیک و فهرست پخش می‌سازد، تصویرها را تبدیل می‌کند و متن صفحه‌های وب را ذخیره می‌کند.
+- ویدیوها را هنگام دانلود پخش می‌کند، روی تلویزیون یا تبلت نشان می‌دهد و از ویدیو برگهٔ پیش‌نمایش می‌سازد.
+- نصب‌کننده‌های macOS و فایل‌های سیستم iPhone را دانلود می‌کند و مقاله‌ها را با صدا در فایل صوتی می‌خواند.
 - **خصوصی.** بدون حساب، تبلیغ و تحلیل استفاده. افزونه کوکی‌ها را نمی‌خواند.
 
 </details>

@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Petsa ng bisa: 2027-01-08
+Petsa ng bisa: 2027-01-15
 
 ## Sa madaling salita
 
@@ -34,11 +34,12 @@ Saklaw ng patakarang ito ang Download Manager (“ang app”) at ang extension n
 - Mga account na sine-save mo sa Mga Opsyon → Mga Login sa Site. Nasa keychain ng macOS ang mga password at ginagamit lang para sa mga site na pinili mo. Nasa memory lang ang user name at password na inilagay para sa iisang download, hanggang isara mo ang app.
 - Mga password ng archive na sine-save mo. Ang Mac account mo lang ang makakabasa sa file, pero hindi ito naka-encrypt.
 - Estadistika: kung gaano karami ang natapos bawat araw mula sa bawat site, hanggang 400 araw. Puwede mo itong i-clear sa pahina nito.
+- Kung pipiliin mong huwag mag-iwan ng tala ng isang download, aalisin ito ng app sa listahan, statistics at mga kopya ng listahan kapag tapos na. Mananatili ang file, at maaaring may tala pa rin ang site, browser mo o macOS.
 - Pananalita para sa subtitle. Kinikilala ito sa Mac mo at hindi kailanman ina-upload. Maaaring mag-download ang macOS ng speech model mula sa Apple.
 - Isinasalin ng macOS ang mga subtitle sa Mac mo, at walang ina-upload ang app. Maaaring mag-download ang macOS ng mga wika mula sa Apple.
 - Kung hahayaan mong mahanap ng Spotlight ang mga download mo, ibinibigay ng app sa macOS ang mga pangalan, lokasyon, site at tala ng mga ito para sa paghahanap sa Mac na ito. Kapag in-off mo ito, aalisin ng app ang mga iyon.
 - Mga backup ng setting, na sine-save lang kung saan mo pinili. Nakalista rito ang mga subscription, patakaran sa site, at folder mo, kaya ituring itong pribado.
-- Nagtatago ang app ng ilang bagong kopya ng listahan ng download sa folder na FluxLocal para maayos ang nasirang listahan. Maaaring naroon pa ang mga download na binura mo na sa listahan. Mabubura mo ang lahat ng kopya sa File → Ibalik ang listahan ng download….
+- Nagtatago ang app ng ilang bagong kopya ng listahan ng download sa folder na FluxLocal para maayos ang nasirang listahan. Maaaring naroon pa ang mga download na binura mo na sa listahan. Mabubura mo ang lahat ng kopya sa Mga Gawain → Backup at paglipat → Ibalik ang listahan ng download….
 - Ang mga komento at paglalarawang sine-save mo ay naglalaman ng isinulat ng ibang tao, madalas kasama ang pangalan nila. Igalang ang privacy nila kung ipapasa mo ang mga file na ito.
 - Galing sa site ng stream ang naka-save na live chat at laman nito ang isinulat ng mga nanonood, kasama ang pangalan nila. Igalang ang privacy nila kung ibibigay mo ito sa iba.
 - Nasa file para sa paglipat ng mga download sa ibang Mac ang mga link at ang mga bahaging na-download na. Ibigay lang ito sa mga pinagkakatiwalaan mo.
@@ -65,6 +66,7 @@ Para makahanap ng mga video at hawakan ang mga download, kailangan ng extension 
 - Kapag nagse-save ka ng video habang tumutugtog ito, binabasa ng extension ang hindi naka-encrypt na data ng video at tunog na natatanggap ng pahina at ipinapasa ito sa app. Ginagawa lang nito iyon para sa pinili mong video, at humihinto kapag pinahinto mo o isinara mo ang pahina.
 - Kung pipiliin mong mag-save ng web page, binabasa ng extension ang ipinapakita ng page sa sandaling iyon, pati ang content na nakikita lang pagkatapos mag-sign in, at ipinapasa ito sa app. Kinukuha ang mga kulang na larawan at font nang hindi ginagamit ang iyong pag-sign in. Suriin ang file bago ito ipasa sa iba.
 - Kung magbigay ang Douyin sa extension ng address na gumagana lang sa sarili nitong player, binubuksan ng extension ang page ng video sa isang naka-mute na tab sa background, binabasa roon ang karaniwang address at isinasara ang tab.
+- Kung bubuksan mo ang window ng extension habang tumatakbo ang app, ipinapakita nito ang mga pangalan at progreso ng mga hindi pa tapos na download. Hindi iniimbak ng extension ang mga ito.
 
 Para saan ang bawat pahintulot:
 
@@ -99,6 +101,7 @@ Hindi tumatakbo ang extension sa mga pribadong window maliban kung papayagan mo 
 
 - Kapag pumipili ng mga file mula sa link, hinihingi ang listahan ng file sa GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain, o sa server na inilagay mo.
 - Kapag inaalis ang mga bahaging may sponsor, ipinapadala sa sponsor.ajay.app ang unang apat na character ng fingerprint (SHA-256) ng ID ng video sa YouTube. Hinahanap ng app ang video mo sa mismong Mac mo.
+- Naka-off ang mga pamagat na pinili ng komunidad hanggang i-on mo. Ipinapadala nito sa sponsor.ajay.app ang unang apat na karakter ng fingerprint (SHA-256) ng ID ng YouTube video at tinatanong sa YouTube ang orihinal na pamagat.
 - Kinokontak ng mga subscription ang bawat address na sinubscribe mo nang isang beses kada oras habang bukas ang app.
 - Kung hihilingin mong sabihan ka kapag nagbago ang isang file, tinitingnan ng app ang site nito isang beses sa isang araw habang nakabukas ang app.
 - Kapag naghahanap ng lyrics, ipinapadala sa lrclib.net ang pamagat ng kanta at ang artist kung alam. Galing sa site ng video ang mga paglalarawan, komento at lumulutang na komento.
@@ -109,6 +112,7 @@ Hindi tumatakbo ang extension sa mga pribadong window maliban kung papayagan mo 
 - Kung i-on mo ang pampublikong listahan ng tracker, dina-download ito mula sa GitHub nang isang beses kada araw. Hindi ito ginagamit ng mga pribadong torrent.
 - Kung i-on mo ang pagsuri ng bersyon, tinatanong ng app sa GitHub ang numero ng pinakabagong bersyon nang isang beses kada araw.
 - Kapag ina-update mo ang app, dina-download ito mula sa GitHub. Dina-download ang video engine mula sa PyPI kapag nag-click ka, o isang beses sa isang araw kung io-on mo iyon.
+- Tinatanong ng page para sa mga system file ang ipsw.me tungkol sa mga modelo at bersyon ng iPhone at iPad, at ang Apple tungkol sa mga bersyon ng macOS. Galing sa Apple ang mga file.
 - Kumokonekta ang “Suriin ang koneksyon” sa site ng download. Kung hindi ito gumana, nagbubukas din ito ng test page sa captive.apple.com para malaman kung nasa network mo ang problema. Ang pag-download ng gallery ay kumokonekta sa site nito at sa mga server na may hawak ng mga larawan.
 - Puwedeng kumontak ang mga plug-in sa mga site na idineklara nila. Ipinapakita ng app ang mga site na ito bago ka magdagdag ng plug-in.
 - Nakikita ng bawat isa sa mga serbisyong ito ang IP address mo at ang oras ng request. Hindi nagpapadala ang app ng pangalan, email address, o numero ng device kasama nito. Kung hindi mo ginagamit ang isang feature, hindi kinokontak ang serbisyo nito.
@@ -123,6 +127,7 @@ Hindi tumatakbo ang extension sa mga pribadong window maliban kung papayagan mo 
 - Naka-encrypt ang paglipat sa pagitan ng dalawang app maliban kung in-off ito ng kabilang device. Hindi naka-encrypt ang pahina para sa mga browser, kaya gamitin lang ito sa mga pinagkakatiwalaang network.
 - Kung magkokonekta ka ng NAS, doon nakatago ang mga link na ipinapadala mo at ang listahan ng download, at ang NAS mismo ang kumokonekta sa mga site. Mananatili ang key sa folder na FluxLocal hanggang idiskonekta mo ang NAS. May lagda ang mga kahilingan pero hindi naka-encrypt. Walang ipinapadala ang server sa may-akda.
 - Kapag binuksan mo ang podcast para sa telepono, iniaalok ng Mac sa lokal na network ang mga file na idinagdag mo. Kayang i-play at kopyahin ng sinumang naroon na may address ang mga ito, at hindi naka-encrypt ang koneksyon. Tumitigil ito kapag pinatay mo ang feature, inalis ang mga file, binawi ang access, o isinara ang app.
+- Kung hahayaan mong i-play ng TV o tablet ang mga download mo, iniaalok ng Mac mo ang mga tapos na video at musika sa lokal na network. Kailangan ng user name at password, pero hindi naka-encrypt ang koneksyon. Walang mababago o mabubura ang mga device. Natatapos ito kapag in-off mo o isinara ang app.
 - Makikita ng AI assistant na ikinokonekta mo ang listahan ng download mo. Umiiral ang patakaran sa privacy ng nagbibigay nito sa kung ano ang gagawin nito rito.
 
 ## 9. Ang hindi ginagawa ng app

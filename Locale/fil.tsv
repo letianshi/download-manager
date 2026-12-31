@@ -1110,3 +1110,68 @@ http 不加密，只能用在自己家里的网络。	Hindi naka-encrypt ang htt
 正在保存，请稍后再试	Nagse-save na. Subukan ulit maya-maya.
 正在从视频页取下载地址…	Kinukuha ang address mula sa page ng video…
 @menuText	I-save ang teksto ng page na ito gamit ang Download Manager
+修改筛选词…	I-edit ang mga keyword…
+筛选	I-filter
+不连接的 IP	Mga naka-block na IP address
+不连接的 IP…	Mga naka-block na IP address…
+需要登录或已过期	Kailangang mag-sign in o nag-expire na ang link
+服务器返回 {}	Sagot ng server: {}
+没有可以朗读的文字	Walang tekstong babasahin
+YouTube 视频换成网友投票选出的标题（DeArrow）	Gamitin ang mga pamagat na pinili ng komunidad para sa mga video sa YouTube (DeArrow)
+用来去掉夸张的标题。会把视频编号的加密摘要前四位发给 sponsor.ajay.app，自己改过名字的不会换。	Pinapalitan ang mga pamagat na clickbait. Ipinapadala sa sponsor.ajay.app ang unang apat na karakter ng hash ng video ID. Nananatili ang mga pangalang ikaw mismo ang nag-type.
+没有在这个网页里找到视频	Walang nahanap na video sa page na ito
+边下边看	I-play habang nagda-download
+打开原网页重新获取地址	Buksan ang pinagmulang page para makakuha ng bagong link
+下载网页里的视频，或 m3u8、mpd 链接	I-download ang video sa page na ito, o isang m3u8 o mpd link
+下载系统文件	Mag-download ng mga system file
+下载系统文件…	Mag-download ng mga system file…
+在电视和平板上看	Manood sa TV at tablet
+在电视和平板上看…	Manood sa TV at tablet…
+从网站获取	Kunin mula sa website
+备份与搬家	Backup at paglipat
+自动处理	Automation
+手机和其他设备	Telepono at iba pang device
+工具	Mga tool
+链接和网络	Link at network
+手动添加连接对象…	Manwal na magdagdag ng peer…
+转换和编辑	Mag-convert at mag-edit
+做成预览图	Gumawa ng preview sheet
+读成音频	Basahin nang malakas papunta sa audio file
+把所有选项恢复成默认？	Ibalik sa default ang lahat ng opsyon?
+网站规则、代理、自动命名等设置也会清掉。站点登录、下载列表和文件不受影响。	Mabubura rin ang mga patakaran sa site, proxy, patakaran sa pangalan at katulad na setting. Hindi magbabago ang mga login sa site, listahan ng download at mga file mo.
+粘贴链接，把链接拖进来，或者在浏览器里点下载。	Mag-paste ng link, i-drag ito rito, o mag-click ng download sa browser mo.
+发送到	Ipadala sa
+检查	Suriin
+还没有下载	Wala pang download
+从头开始录	I-record mula sa simula
+网站保留了回看内容时才有用，否则从现在开始录。	Gumagana lang kung itinatago ng site ang mga naunang bahagi ng stream. Kung hindi, ngayon magsisimula ang pag-record.
+让同一 Wi-Fi 里的设备播放下载好的视频和音乐	Hayaang i-play ng mga device sa parehong Wi-Fi ang mga na-download mong video at musika
+在电视、平板或手机的播放器里（例如 VLC、Infuse、Kodi）添加 WebDAV 服务器，填下面的地址、用户名和密码。只能看，不能改或删。	Sa player ng TV, tablet o telepono mo (gaya ng VLC, Infuse o Kodi), magdagdag ng WebDAV server gamit ang address, user name at password sa ibaba. Mape-play ang mga file pero hindi mababago o mabubura.
+换一个密码	Bagong password
+内容没有加密传送，请只在信任的网络使用。Mac 睡眠时看不了。	Ipinapadala ang mga file nang walang encryption, kaya gamitin lang ito sa mga network na pinagkakatiwalaan mo. Hindi ito gumagana habang naka-sleep ang Mac.
+减轻画面抖动	Bawasan ang pag-alog ng video
+四周会裁掉一小圈	Bahagyang napuputol ang mga gilid
+没有连上，请检查网络后重试	Hindi makakonekta. Suriin ang network at subukan ulit.
+没有可以下载的版本	Walang bersyong mada-download
+机型	Modelo
+苹果还允许安装	Pinapayagan pa ng Apple ang pag-install nito
+苹果已不允许安装	Hindi na pinapayagan ng Apple ang pag-install nito
+下载后打开，会在“应用程序”里放一个 macOS 安装器，可以用来升级、重装或做成启动 U 盘。	Buksan ang file pagkatapos mag-download para mailagay ang macOS installer sa Applications. Gamitin ito para mag-upgrade, mag-install ulit o gumawa ng bootable na USB drive.
+用访达或“Apple 配置器”安装。型号和版本来自 ipsw.me，文件从苹果的服务器下载，下完会核对校验值。	I-install gamit ang Finder o Apple Configurator. Galing sa ipsw.me ang mga modelo at bersyon. Galing sa mga server ng Apple ang file at sinusuri ang checksum nito.
+系统	System
+重试	Subukan ulit
+这个文件不能边下边看，请等下载完成后打开	Hindi mape-play ang file na ito habang nagda-download. Buksan ito kapag tapos na.
+写成 地址:端口，用空格分隔，例如 203.0.113.5:6881	Isulat ang address:port, pinaghihiwalay ng espasyo, halimbawa 203.0.113.5:6881
+没有看懂这些地址，请写成 地址:端口	Hindi naintindihan ang mga address na ito. Isulat bilang address:port.
+请在打开的网页里重新点一次下载	I-click ulit ang download sa nabuksang page
+下完后不留下记录	Huwag mag-iwan ng tala kapag tapos na
+下完后从列表里移除，也不计入统计。文件会留着。	Aalisin ang download sa listahan at hindi ibibilang sa statistics. Mananatili ang file.
+网页，会找里面的视频	Web page. Ida-download ang video na nasa loob nito.
+查看大小	Tingnan ang mga laki
+BT 下载不和这些地址连接。每行一个，可以写成 1.2.3.4、1.2.3.0/24 或 1.2.3.4-1.2.3.9，也可以读取常见的屏蔽名单文件。	Hindi kailanman kumokonekta ang mga torrent sa mga address na ito. Isa bawat linya, gaya ng 1.2.3.4, 1.2.3.0/24 o 1.2.3.4-1.2.3.9. Puwede ring i-load ang mga karaniwang blocklist file.
+名单很长，这里不显示内容。	Mahaba ang listahan kaya hindi ito ipinapakita rito.
+从文件读取…	Mag-load mula sa file…
+没有找到可用的地址	Walang nahanap na magagamit na address
+{} 段地址	Mga saklaw ng address: {}
+改动从下一次开始的 BT 下载生效。	Para sa mga torrent na sisimulan mula ngayon ang mga pagbabago.
+有 {} 行没有看懂，请检查	Mga linyang hindi naintindihan: {}. Pakisuri.

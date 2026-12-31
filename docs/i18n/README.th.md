@@ -6,40 +6,9 @@
 
 บันทึกวิดีโอจากเว็บด้วยความคมชัดที่คุณเลือก และดาวน์โหลดไฟล์ใหญ่ต่อจากจุดที่ค้างไว้
 
-<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-th.webp" height="54" alt="ดาวน์โหลดสำหรับ Mac"></a>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-th.webp" height="54" alt="ดาวน์โหลดสำหรับ Mac"></a>&nbsp;&nbsp;<a href="../languages.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/langs/th-dark.webp"><img src="../images/langs/th-light.webp" height="54" alt="ไทย · 32 ภาษา"></picture></a>
 
 <sub>macOS 14+ · Apple silicon · Intel · ฟรี สำหรับการใช้ที่ไม่ใช่เชิงพาณิชย์</sub>
-
-<p align="center" dir="ltr"><a href="../../README.md">English</a> ·
-<b>ไทย</b> ·
-<a href="../../README.zh-CN.md">简&NoBreak;体&NoBreak;中&NoBreak;文</a> ·
-<a href="README.es.md">Español</a> ·
-<a href="README.fr.md">Français</a> ·
-<a href="README.de.md">Deutsch</a> ·
-<a href="README.ja.md">日&NoBreak;本&NoBreak;語</a> ·
-<a href="README.pt.md">Português</a> ·
-<a href="README.ru.md">Русский</a></p>
-
-<details>
-<summary>🌐 32 ภาษา</summary>
-
-<br>
-
-<table dir="ltr">
-<tr><td align="center" width="33%"><a href="../../README.md">English</a></td><td align="center" width="33%"><a href="../../README.zh-CN.md">简&NoBreak;体&NoBreak;中&NoBreak;文</a></td><td align="center" width="33%"><a href="README.zh-Hant.md">繁&NoBreak;體&NoBreak;中&NoBreak;文</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.es.md">Español</a></td><td align="center" width="33%"><a href="README.fr.md">Français</a></td><td align="center" width="33%"><a href="README.de.md">Deutsch</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.it.md">Italiano</a></td><td align="center" width="33%"><a href="README.pt.md">Português</a></td><td align="center" width="33%"><a href="README.nl.md">Nederlands</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.sv.md">Svenska</a></td><td align="center" width="33%"><a href="README.pl.md">Polski</a></td><td align="center" width="33%"><a href="README.cs.md">Čeština</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.hu.md">Magyar</a></td><td align="center" width="33%"><a href="README.ro.md">Română</a></td><td align="center" width="33%"><a href="README.el.md">Ελληνικά</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ru.md">Русский</a></td><td align="center" width="33%"><a href="README.uk.md">Українська</a></td><td align="center" width="33%"><a href="README.tr.md">Türkçe</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ar.md">العربية</a></td><td align="center" width="33%"><a href="README.fa.md">فارسی</a></td><td align="center" width="33%"><a href="README.he.md">עברית</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ur.md">اردو</a></td><td align="center" width="33%"><a href="README.hi.md">हिन्दी</a></td><td align="center" width="33%"><a href="README.bn.md">বাংলা</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ta.md">தமிழ்</a></td><td align="center" width="33%"><b>ไทย</b></td><td align="center" width="33%"><a href="README.vi.md">Tiếng Việt</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.id.md">Bahasa Indonesia</a></td><td align="center" width="33%"><a href="README.ms.md">Bahasa Melayu</a></td><td align="center" width="33%"><a href="README.fil.md">Filipino</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ja.md">日&NoBreak;本&NoBreak;語</a></td><td align="center" width="33%"><a href="README.ko.md">한&NoBreak;국&NoBreak;어</a></td><td align="center" width="33%"></td></tr>
-</table>
-
-</details>
 
 <br>
 
@@ -116,6 +85,8 @@ Wi-Fi หลุดหรือ Mac หลับไป แอปจะทำต�
 - ลดความเร็วเมื่อแอปอื่นใช้เครือข่าย จัดกลุ่มการดาวน์โหลด เปลี่ยนชื่อหลายไฟล์ และตรวจไฟล์บีบอัด
 - อัปโหลดไฟล์ที่เสร็จแล้วไปยัง NAS หรือเซิร์ฟเวอร์ของคุณ เก็บเสียงได้หลายแทร็ก และจำกัดเวลาบันทึกถ่ายทอดสด
 - สร้างหนังสือเสียง การ์ตูน และเพลย์ลิสต์ แปลงรูปภาพ และบันทึกข้อความของหน้าเว็บ
+- เล่นวิดีโอระหว่างดาวน์โหลด แสดงบนทีวีหรือแท็บเล็ต และทำวิดีโอให้เป็นภาพตัวอย่าง
+- ดาวน์โหลดตัวติดตั้ง macOS และไฟล์ระบบ iPhone และอ่านบทความออกเสียงเป็นไฟล์เสียง
 - **เป็นส่วนตัว** ไม่ต้องมีบัญชี ไม่มีโฆษณา ไม่เก็บข้อมูลการใช้งาน ส่วนขยายไม่อ่านคุกกี้
 
 </details>

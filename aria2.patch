@@ -8,10 +8,11 @@
  #include <cstring>
  #include <vector>
  
-@@ -131,6 +132,20 @@
+@@ -130,6 +131,20 @@
+              PEER_ID_LENGTH) == 0) {
      throw DL_ABORT_EX(
          fmt("CUID#%" PRId64 " - Drop connection from the same Peer ID", cuid_));
-   }
++  }
 +  // Flux 2026-12-29: refuse clients whose peer ID starts with one of the
 +  // comma separated prefixes in the environment variable FLUX_BLOCK.
 +  if (const char* list = getenv("FLUX_BLOCK")) {
@@ -25,7 +26,99 @@
 +      }
 +      list += one.size() + (list[one.size()] == ',');
 +    }
-+  }
+   }
    for (auto& peer : peerStorage_->getUsedPeers()) {
      if (peer->isActive() &&
-         memcmp(peer->getPeerId(), message->getPeerId(), PEER_ID_LENGTH) == 0) {
+--- a/src/DefaultPeerStorage.cc
++++ b/src/DefaultPeerStorage.cc
+@@ -35,7 +35,13 @@
+ #include "DefaultPeerStorage.h"
+ 
+ #include <algorithm>
++#include <cstdint>
++#include <cstdlib>
++#include <fstream>
++#include <sstream>
+ 
++#include <arpa/inet.h>
++
+ #include "LogFactory.h"
+ #include "Logger.h"
+ #include "message.h"
+@@ -55,6 +61,39 @@
+ 
+ const size_t MAX_PEER_LIST_SIZE = 512;
+ 
++// Flux 2026-12-31: never talk to the IPv4 ranges listed in the file named by
++// the environment variable FLUX_DENY. Each line holds the first and the last
++// address as decimal numbers. The ranges are sorted and do not overlap.
++bool denied(const std::string& ipaddr)
++{
++  static const std::vector<std::pair<uint32_t, uint32_t>> ranges = [] {
++    std::vector<std::pair<uint32_t, uint32_t>> list;
++    if (const char* name = getenv("FLUX_DENY")) {
++      std::ifstream in(name);
++      uint32_t first, last;
++      while (in >> first >> last) {
++        list.emplace_back(first, last);
++      }
++    }
++    return list;
++  }();
++  const std::string mapped = "::ffff:";
++  const std::string plain = ipaddr.compare(0, mapped.size(), mapped) == 0
++                                ? ipaddr.substr(mapped.size())
++                                : ipaddr;
++  in_addr raw;
++  if (ranges.empty() || inet_pton(AF_INET, plain.c_str(), &raw) != 1) {
++    return false;
++  }
++  const uint32_t ip = ntohl(raw.s_addr);
++  auto next = std::upper_bound(
++      std::begin(ranges), std::end(ranges), ip,
++      [](uint32_t v, const std::pair<uint32_t, uint32_t>& r) {
++        return v < r.first;
++      });
++  return next != std::begin(ranges) && ip <= std::prev(next)->second;
++}
++
+ } // namespace
+ 
+ DefaultPeerStorage::DefaultPeerStorage()
+@@ -63,6 +102,16 @@
+       leecherStateChoke_(make_unique<BtLeecherStateChoke>()),
+       lastTransferStatMapUpdated_(Timer::zero())
+ {
++  // Flux 2026-12-31: peers the user typed in, as "address port" pairs in the
++  // environment variable FLUX_PEERS.
++  if (const char* list = getenv("FLUX_PEERS")) {
++    std::istringstream in(list);
++    std::string address;
++    uint16_t port;
++    while (in >> address >> port) {
++      addPeer(std::make_shared<Peer>(address, port));
++    }
++  }
+ }
+ 
+ DefaultPeerStorage::~DefaultPeerStorage()
+@@ -164,6 +213,9 @@
+ DefaultPeerStorage::addAndCheckoutPeer(const std::shared_ptr<Peer>& peer,
+                                        cuid_t cuid)
+ {
++  if (denied(peer->getIPAddress())) {
++    return nullptr;
++  }
+   if (isPeerAlreadyAdded(peer)) {
+     auto it = std::find_if(std::begin(unusedPeers_), std::end(unusedPeers_),
+                            [&peer](const std::shared_ptr<Peer>& p) {
+@@ -220,6 +272,9 @@
+ 
+ bool DefaultPeerStorage::isBadPeer(const std::string& ipaddr)
+ {
++  if (denied(ipaddr)) {
++    return true;
++  }
+   auto i = badPeers_.find(ipaddr);
+   if (i == std::end(badPeers_)) {
+     return false;

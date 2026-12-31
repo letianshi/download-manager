@@ -53,6 +53,8 @@ bash test.sh
 | Source/aria.swift | Interface for aria2 scripts |
 | Source/intents.swift, share.swift | Shortcuts actions and the Share menu |
 | Source/make.swift, more.swift | Pictures, CBZ, PDF, audiobooks, playlist files and upload addresses (tested on their own); their windows, presets, the small window, uploads and saving text |
+| Source/formats.swift, watch.swift, shelf.swift, systems.swift | List files, IP ranges and titles (tested on their own); playing while downloading; the WebDAV server for TVs; system files |
+| Source/menus.swift | Right-click menus and the General and Browser option pages |
 | Chrome/readable.js | Turns a page into Markdown, also used by the app |
 | aria2.patch | The one change made to aria2 |
 | Source/transfer.py | Segmented downloads |

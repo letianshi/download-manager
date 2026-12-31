@@ -6,40 +6,9 @@
 
 ওয়েব ভিডিও পছন্দের মানে সংরক্ষণ করুন, আর বড় ডাউনলোড যেখানে থেমেছিল সেখান থেকেই চালিয়ে যান।
 
-<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-bn.webp" height="54" alt="Mac-এর জন্য ডাউনলোড করুন"></a>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-bn.webp" height="54" alt="Mac-এর জন্য ডাউনলোড করুন"></a>&nbsp;&nbsp;<a href="../languages.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/langs/bn-dark.webp"><img src="../images/langs/bn-light.webp" height="54" alt="বাংলা · 32 ভাষা"></picture></a>
 
 <sub>macOS 14+ · Apple silicon · Intel · বিনা মূল্যে অবাণিজ্যিক ব্যবহারের জন্য</sub>
-
-<p align="center" dir="ltr"><a href="../../README.md">English</a> ·
-<b>বাংলা</b> ·
-<a href="../../README.zh-CN.md">简&NoBreak;体&NoBreak;中&NoBreak;文</a> ·
-<a href="README.es.md">Español</a> ·
-<a href="README.fr.md">Français</a> ·
-<a href="README.de.md">Deutsch</a> ·
-<a href="README.ja.md">日&NoBreak;本&NoBreak;語</a> ·
-<a href="README.pt.md">Português</a> ·
-<a href="README.ru.md">Русский</a></p>
-
-<details>
-<summary>🌐 32 ভাষা</summary>
-
-<br>
-
-<table dir="ltr">
-<tr><td align="center" width="33%"><a href="../../README.md">English</a></td><td align="center" width="33%"><a href="../../README.zh-CN.md">简&NoBreak;体&NoBreak;中&NoBreak;文</a></td><td align="center" width="33%"><a href="README.zh-Hant.md">繁&NoBreak;體&NoBreak;中&NoBreak;文</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.es.md">Español</a></td><td align="center" width="33%"><a href="README.fr.md">Français</a></td><td align="center" width="33%"><a href="README.de.md">Deutsch</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.it.md">Italiano</a></td><td align="center" width="33%"><a href="README.pt.md">Português</a></td><td align="center" width="33%"><a href="README.nl.md">Nederlands</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.sv.md">Svenska</a></td><td align="center" width="33%"><a href="README.pl.md">Polski</a></td><td align="center" width="33%"><a href="README.cs.md">Čeština</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.hu.md">Magyar</a></td><td align="center" width="33%"><a href="README.ro.md">Română</a></td><td align="center" width="33%"><a href="README.el.md">Ελληνικά</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ru.md">Русский</a></td><td align="center" width="33%"><a href="README.uk.md">Українська</a></td><td align="center" width="33%"><a href="README.tr.md">Türkçe</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ar.md">العربية</a></td><td align="center" width="33%"><a href="README.fa.md">فارسی</a></td><td align="center" width="33%"><a href="README.he.md">עברית</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ur.md">اردو</a></td><td align="center" width="33%"><a href="README.hi.md">हिन्दी</a></td><td align="center" width="33%"><b>বাংলা</b></td></tr>
-<tr><td align="center" width="33%"><a href="README.ta.md">தமிழ்</a></td><td align="center" width="33%"><a href="README.th.md">ไทย</a></td><td align="center" width="33%"><a href="README.vi.md">Tiếng Việt</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.id.md">Bahasa Indonesia</a></td><td align="center" width="33%"><a href="README.ms.md">Bahasa Melayu</a></td><td align="center" width="33%"><a href="README.fil.md">Filipino</a></td></tr>
-<tr><td align="center" width="33%"><a href="README.ja.md">日&NoBreak;本&NoBreak;語</a></td><td align="center" width="33%"><a href="README.ko.md">한&NoBreak;국&NoBreak;어</a></td><td align="center" width="33%"></td></tr>
-</table>
-
-</details>
 
 <br>
 
@@ -116,6 +85,8 @@ Wi-Fi চলে গেছে, বা Mac স্লিপে গেছে? অ্
 - অন্য অ্যাপ নেটওয়ার্ক ব্যবহার করলে গতি কমায়, ডাউনলোডের গ্রুপ বানায়, একাধিক ফাইলের নাম বদলায় এবং আর্কাইভ পরীক্ষা করে।
 - সম্পূর্ণ ফাইল আপনার NAS বা সার্ভারে আপলোড করে, একাধিক অডিও ট্র্যাক রাখে এবং লাইভ রেকর্ডিং সীমিত করে।
 - অডিওবুক, কমিক ও প্লেলিস্ট তৈরি করে, ছবি রূপান্তর করে এবং ওয়েব পাতার লেখা সংরক্ষণ করে।
+- ডাউনলোডের সময়ই ভিডিও চালায়, টিভি বা ট্যাবলেটে দেখায় এবং ভিডিও থেকে প্রিভিউ শিট তৈরি করে।
+- macOS ইনস্টলার ও iPhone-এর সিস্টেম ফাইল ডাউনলোড করে, আর নিবন্ধ পড়ে অডিও ফাইল বানায়।
 - **ব্যক্তিগত।** অ্যাকাউন্ট, বিজ্ঞাপন বা ব্যবহার বিশ্লেষণ নেই। এক্সটেনশন কুকি পড়ে না।
 
 </details>

@@ -75,582 +75,597 @@
 "message": "Datei"
 },
 "s12": {
-"message": "Quelle"
+"message": "Pause"
 },
 "s13": {
-"message": "Darstellung"
+"message": "Quelle"
 },
 "s14": {
-"message": "Alle"
+"message": "Darstellung"
 },
 "s15": {
-"message": "Status"
+"message": "Alle"
 },
 "s16": {
-"message": "Anmeldung"
+"message": "Status"
 },
 "s17": {
-"message": "OK"
+"message": "Anmeldung"
 },
 "s18": {
-"message": "Fortsetzen"
+"message": "OK"
 },
 "s19": {
-"message": "Download fortsetzen"
+"message": "Fortsetzen"
 },
 "s20": {
-"message": "Abgeschlossen"
+"message": "Download fortsetzen"
 },
 "s21": {
-"message": "Bestätigen"
+"message": "Abgeschlossen"
 },
 "s22": {
-"message": "Prüfen"
+"message": "Bestätigen"
 },
 "s23": {
-"message": "Verbindungen: {}"
+"message": "Prüfen"
 },
 "s24": {
-"message": "Etwa {}"
+"message": "Verbindungen: {}"
 },
 "s25": {
-"message": "Unbekannt"
+"message": "Etwa {}"
 },
 "s26": {
-"message": "Video"
+"message": "Unbekannt"
 },
 "s27": {
-"message": "Verbindung"
+"message": "Video"
 },
 "s28": {
-"message": "Anzeigen"
+"message": "Verbindung"
 },
 "s29": {
-"message": "Nicht anzeigen"
+"message": "Anzeigen"
 },
 "s30": {
-"message": "Ja"
+"message": "Nicht anzeigen"
 },
 "s31": {
-"message": "Nein"
+"message": "Ja"
 },
 "s32": {
-"message": "später"
+"message": "Nein"
 },
 "s33": {
-"message": "Nichts tun"
+"message": "später"
 },
 "s34": {
-"message": "Diagnose kopieren"
+"message": "Nichts tun"
 },
 "s35": {
-"message": "Gängige Dateien übernehmen"
+"message": "Diagnose kopieren"
 },
 "s36": {
-"message": "Downloadfeld auf Webvideos anzeigen"
+"message": "Gängige Dateien übernehmen"
 },
 "s37": {
-"message": "Download-Button anzeigen, wenn mehrere Links ausgewählt sind"
+"message": "Downloadfeld auf Webvideos anzeigen"
 },
 "s38": {
-"message": "Kleines Videofeld"
+"message": "Download-Button anzeigen, wenn mehrere Links ausgewählt sind"
 },
 "s39": {
-"message": "Position zurücksetzen"
+"message": "Kleines Videofeld"
 },
 "s40": {
-"message": "Eine Verbindung für Browser-Sitzungen verwenden"
+"message": "Position zurücksetzen"
 },
 "s41": {
-"message": "Videofeld anpassen"
+"message": "Eine Verbindung für Browser-Sitzungen verwenden"
 },
 "s42": {
-"message": "Anzuzeigende Formate"
+"message": "Videofeld anpassen"
 },
 "s43": {
-"message": "Leer zeigt alle"
+"message": "Anzuzeigende Formate"
 },
 "s44": {
-"message": "Durch Leerzeichen trennen, z. B. mp4 webm hls dash. Für Streams gehen auch m3u8 und mpd."
+"message": "Leer zeigt alle"
 },
 "s45": {
-"message": "Normale Videos ausblenden unter"
+"message": "Durch Leerzeichen trennen, z. B. mp4 webm hls dash. Für Streams gehen auch m3u8 und mpd."
 },
 "s46": {
-"message": "KB"
+"message": "Normale Videos ausblenden unter"
 },
 "s47": {
-"message": "Dateien unbekannter Größe werden weiterhin angezeigt."
+"message": "KB"
 },
 "s48": {
-"message": "Position"
+"message": "Dateien unbekannter Größe werden weiterhin angezeigt."
 },
 "s49": {
-"message": "Oben rechts"
+"message": "Position"
 },
 "s50": {
-"message": "Oben links"
+"message": "Oben rechts"
 },
 "s51": {
-"message": "Sichern und anwenden"
+"message": "Oben links"
 },
 "s52": {
-"message": "Verbinden…"
+"message": "Sichern und anwenden"
 },
 "s53": {
-"message": "Videos auf dieser Seite"
+"message": "Verbinden…"
 },
 "s54": {
-"message": "Prüfen Sie die Formatnamen"
+"message": "Videos auf dieser Seite"
 },
 "s55": {
-"message": "Gespeichert"
+"message": "Prüfen Sie die Formatnamen"
 },
 "s56": {
-"message": "Mit Download Manager verbunden · Link mit gedrückter Wahltaste anklicken, um mit Chrome zu laden"
+"message": "Gespeichert"
 },
 "s57": {
-"message": "Videofeld auf dieser Website wieder anzeigen"
+"message": "Mit Download Manager verbunden · Link mit gedrückter Wahltaste anklicken, um mit Chrome zu laden"
 },
 "s58": {
-"message": "Wiederhergestellt. Laden Sie die Seite neu."
+"message": "Videofeld auf dieser Website wieder anzeigen"
 },
 "s59": {
-"message": "Von der Seite angeboten"
+"message": "Wiederhergestellt. Laden Sie die Seite neu."
 },
 "s60": {
-"message": "An Download Manager gesendet"
+"message": "Von der Seite angeboten"
 },
 "s61": {
-"message": "Der Link hat sich geändert oder das Senden ist fehlgeschlagen. Öffnen Sie dieses Feld erneut."
-},
-"s62": {
-"message": "Dieses Medium ist geschützt und kann nicht geladen werden."
-},
-"s63": {
-"message": "Separater Download"
-},
-"s64": {
-"message": "Abspielen ist nicht nötig. Sie können die Seite schließen, sobald Download Manager den Download hat."
-},
-"s65": {
-"message": "Laden Sie die Videoseite neu und versuchen Sie es erneut."
-},
-"s66": {
-"message": "Verfügbare Qualitäten suchen"
-},
-"s67": {
-"message": "Prüfen…"
-},
-"s68": {
-"message": "{} Zum Wiederholen klicken."
-},
-"s69": {
-"message": "Beste Qualität"
-},
-"s70": {
-"message": "An Download Manager senden"
-},
-"s71": {
-"message": "Gesendet"
-},
-"s72": {
-"message": "Senden fehlgeschlagen. Versuchen Sie es erneut."
-},
-"s73": {
-"message": "Laden Sie die Seite neu, spielen Sie das Video ab und öffnen Sie dieses Feld erneut."
-},
-"s74": {
-"message": "Qualitäten bei der Website abfragen"
-},
-"s75": {
-"message": "zu MP4 zusammengeführt"
-},
-"s76": {
-"message": "Kopiert"
-},
-"s77": {
-"message": "Videoqualität"
-},
-"s78": {
-"message": "Senden fehlgeschlagen. Versuchen Sie es erneut."
-},
-"s79": {
-"message": "Browser"
-},
-"s80": {
-"message": "Mit Chrome und Ihrer aktuellen Anmeldung laden"
-},
-"s81": {
-"message": "Nicht gespeichert"
-},
-"s82": {
-"message": "Melden Sie sich bei {} erneut an und fahren Sie fort. Der Fortschritt bleibt erhalten."
-},
-"s83": {
-"message": "Ich bin angemeldet, fortfahren"
-},
-"s84": {
-"message": "Dateiversion wird geprüft…"
-},
-"s85": {
-"message": "Öffnen Sie dieses Feld erneut und wiederholen Sie es"
-},
-"s86": {
-"message": "Unbekannte Qualität"
-},
-"s87": {
-"message": "Die Website verlangt eine Anmeldung oder Bestätigung. Keine ladbare Qualität gefunden."
-},
-"s88": {
-"message": "Die Videoseite wurde umgeleitet. Der Link ist möglicherweise abgelaufen oder erfordert eine Anmeldung."
-},
-"s89": {
-"message": "Die Website hat den Zugriff auf das Video verweigert."
-},
-"s90": {
-"message": "Zu viele Anfragen. Versuchen Sie es später erneut."
-},
-"s91": {
-"message": "Diese Seite wird nicht unterstützt."
-},
-"s92": {
-"message": "Dieses Video ist kopiergeschützt. Download Manager lädt es nicht."
-},
-"s93": {
-"message": "Zeitüberschreitung beim Prüfen der Qualitäten. Versuchen Sie es später erneut."
-},
-"s94": {
-"message": "Keine zusammenführbaren Audio- und Videoformate gefunden."
-},
-"s95": {
-"message": "Die Videoqualitäten konnten nicht ermittelt werden. Prüfen Sie den Link und Ihren Zugriff auf die Website."
-},
-"s96": {
-"message": "Videostream des Players"
-},
-"s97": {
-"message": "{}-Stream"
-},
-"s98": {
-"message": "Nur Bild. Laden Sie die Seite für das ganze Video neu."
-},
-"s99": {
-"message": "Länge {}"
-},
-"s100": {
-"message": "Download Manager: Dieses Video laden"
-},
-"s101": {
-"message": "Dieses Video laden"
-},
-"s102": {
-"message": "Feld ausblenden"
-},
-"s103": {
 "message": "An Download Manager gesendet"
 },
+"s62": {
+"message": "Der Link hat sich geändert oder das Senden ist fehlgeschlagen. Öffnen Sie dieses Feld erneut."
+},
+"s63": {
+"message": "Dieses Medium ist geschützt und kann nicht geladen werden."
+},
+"s64": {
+"message": "Separater Download"
+},
+"s65": {
+"message": "Abspielen ist nicht nötig. Sie können die Seite schließen, sobald Download Manager den Download hat."
+},
+"s66": {
+"message": "Laden Sie die Videoseite neu und versuchen Sie es erneut."
+},
+"s67": {
+"message": "Verfügbare Qualitäten suchen"
+},
+"s68": {
+"message": "Prüfen…"
+},
+"s69": {
+"message": "{} Zum Wiederholen klicken."
+},
+"s70": {
+"message": "Beste Qualität"
+},
+"s71": {
+"message": "An Download Manager senden"
+},
+"s72": {
+"message": "Gesendet"
+},
+"s73": {
+"message": "Senden fehlgeschlagen. Versuchen Sie es erneut."
+},
+"s74": {
+"message": "Laden Sie die Seite neu, spielen Sie das Video ab und öffnen Sie dieses Feld erneut."
+},
+"s75": {
+"message": "Qualitäten bei der Website abfragen"
+},
+"s76": {
+"message": "zu MP4 zusammengeführt"
+},
+"s77": {
+"message": "Kopiert"
+},
+"s78": {
+"message": "Videoqualität"
+},
+"s79": {
+"message": "Senden fehlgeschlagen. Versuchen Sie es erneut."
+},
+"s80": {
+"message": "Browser"
+},
+"s81": {
+"message": "Mit Chrome und Ihrer aktuellen Anmeldung laden"
+},
+"s82": {
+"message": "Nicht gespeichert"
+},
+"s83": {
+"message": "Melden Sie sich bei {} erneut an und fahren Sie fort. Der Fortschritt bleibt erhalten."
+},
+"s84": {
+"message": "Ich bin angemeldet, fortfahren"
+},
+"s85": {
+"message": "Dateiversion wird geprüft…"
+},
+"s86": {
+"message": "Öffnen Sie dieses Feld erneut und wiederholen Sie es"
+},
+"s87": {
+"message": "Unbekannte Qualität"
+},
+"s88": {
+"message": "Die Website verlangt eine Anmeldung oder Bestätigung. Keine ladbare Qualität gefunden."
+},
+"s89": {
+"message": "Die Videoseite wurde umgeleitet. Der Link ist möglicherweise abgelaufen oder erfordert eine Anmeldung."
+},
+"s90": {
+"message": "Die Website hat den Zugriff auf das Video verweigert."
+},
+"s91": {
+"message": "Zu viele Anfragen. Versuchen Sie es später erneut."
+},
+"s92": {
+"message": "Diese Seite wird nicht unterstützt."
+},
+"s93": {
+"message": "Dieses Video ist kopiergeschützt. Download Manager lädt es nicht."
+},
+"s94": {
+"message": "Zeitüberschreitung beim Prüfen der Qualitäten. Versuchen Sie es später erneut."
+},
+"s95": {
+"message": "Keine zusammenführbaren Audio- und Videoformate gefunden."
+},
+"s96": {
+"message": "Die Videoqualitäten konnten nicht ermittelt werden. Prüfen Sie den Link und Ihren Zugriff auf die Website."
+},
+"s97": {
+"message": "Videostream des Players"
+},
+"s98": {
+"message": "{}-Stream"
+},
+"s99": {
+"message": "Nur Bild. Laden Sie die Seite für das ganze Video neu."
+},
+"s100": {
+"message": "Länge {}"
+},
+"s101": {
+"message": "Download Manager: Dieses Video laden"
+},
+"s102": {
+"message": "Dieses Video laden"
+},
+"s103": {
+"message": "Feld ausblenden"
+},
 "s104": {
-"message": "Senden fehlgeschlagen. Prüfen Sie Download Manager."
+"message": "An Download Manager gesendet"
 },
 "s105": {
-"message": "Start nicht möglich. Versuchen Sie es erneut."
+"message": "Senden fehlgeschlagen. Prüfen Sie Download Manager."
 },
 "s106": {
-"message": "Beim Abspielen speichern"
+"message": "Start nicht möglich. Versuchen Sie es erneut."
 },
 "s107": {
-"message": "Läuft stumm und schnell, stoppt nach dem Speichern"
+"message": "Beim Abspielen speichern"
 },
 "s108": {
-"message": "Läuft gerade {}"
+"message": "Läuft stumm und schnell, stoppt nach dem Speichern"
 },
 "s109": {
-"message": "Player wird geprüft…"
+"message": "Läuft gerade {}"
 },
 "s110": {
-"message": "Abspielen nicht nötig"
+"message": "Player wird geprüft…"
 },
 "s111": {
-"message": "Qualitäten werden geprüft…"
+"message": "Abspielen nicht nötig"
 },
 "s112": {
-"message": "Das Video hat gewechselt. Wählen Sie erneut."
+"message": "Qualitäten werden geprüft…"
 },
 "s113": {
-"message": "Ganzes Video"
+"message": "Das Video hat gewechselt. Wählen Sie erneut."
 },
 "s114": {
-"message": "Eventuell nur Bild oder Ton"
+"message": "Ganzes Video"
 },
 "s115": {
-"message": "Qualitäten werden bei der Website abgefragt…"
+"message": "Eventuell nur Bild oder Ton"
 },
 "s116": {
-"message": "Das Hauptvideo dieser Seite ist nicht das laufende. Möglicherweise läuft Werbung."
+"message": "Qualitäten werden bei der Website abgefragt…"
 },
 "s117": {
-"message": "Download Manager hat keine vollständige Datei oder Qualitätsliste gefunden."
+"message": "Das Hauptvideo dieser Seite ist nicht das laufende. Möglicherweise läuft Werbung."
 },
 "s118": {
-"message": "Qualitäten erneut prüfen"
+"message": "Download Manager hat keine vollständige Datei oder Qualitätsliste gefunden."
 },
 "s119": {
-"message": "Ihre Format- oder Größeneinstellungen blenden alle Quellen aus."
+"message": "Qualitäten erneut prüfen"
 },
 "s120": {
-"message": "Kein ladbares Video gefunden. Spielen Sie das Video zuerst ab oder laden Sie die Seite neu."
+"message": "Ihre Format- oder Größeneinstellungen blenden alle Quellen aus."
 },
 "s121": {
-"message": "Weitere Qualitäten suchen"
+"message": "Kein ladbares Video gefunden. Spielen Sie das Video zuerst ab oder laden Sie die Seite neu."
 },
 "s122": {
-"message": "Website abfragen"
+"message": "Weitere Qualitäten suchen"
 },
 "s123": {
-"message": "Ohne Cookies und Links"
+"message": "Website abfragen"
 },
 "s124": {
-"message": "Kopieren fehlgeschlagen"
+"message": "Ohne Cookies und Links"
 },
 "s125": {
-"message": "Gespeichert {}"
+"message": "Kopieren fehlgeschlagen"
 },
 "s126": {
-"message": "{} bis {} fehlt. Download Manager holt diesen Teil automatisch nach."
+"message": "Gespeichert {}"
 },
 "s127": {
-"message": "Video wird geholt. Schließen oder laden Sie die Seite nicht neu."
+"message": "{} bis {} fehlt. Download Manager holt diesen Teil automatisch nach."
 },
 "s128": {
-"message": "Speichern stoppen"
+"message": "Video wird geholt. Schließen oder laden Sie die Seite nicht neu."
 },
 "s129": {
-"message": "Verwirft das Gespeicherte"
+"message": "Speichern stoppen"
 },
 "s130": {
-"message": "Speichern {}"
+"message": "Verwirft das Gespeicherte"
 },
 "s131": {
-"message": "Vollbild beenden"
+"message": "Speichern {}"
 },
 "s132": {
-"message": "Vollbild"
+"message": "Vollbild beenden"
 },
 "s133": {
-"message": "Füllt die Seite, falls nicht verfügbar"
+"message": "Vollbild"
 },
 "s134": {
-"message": "Volles Feld verwenden"
+"message": "Füllt die Seite, falls nicht verfügbar"
 },
 "s135": {
-"message": "Kleines Feld verwenden"
+"message": "Volles Feld verwenden"
 },
 "s136": {
-"message": "Alle Websites"
+"message": "Kleines Feld verwenden"
 },
 "s137": {
-"message": "Dieses Feld ausblenden"
+"message": "Alle Websites"
 },
 "s138": {
-"message": "Nur diese Seite"
+"message": "Dieses Feld ausblenden"
 },
 "s139": {
-"message": "Auf dieser Website nie anzeigen"
+"message": "Nur diese Seite"
 },
 "s140": {
-"message": "Ausgewählte Links mit Download Manager laden ({})"
+"message": "Auf dieser Website nie anzeigen"
 },
 "s141": {
-"message": "Das Video ist kopiergeschützt. Gestoppt, nichts gespeichert."
+"message": "Ausgewählte Links mit Download Manager laden ({})"
 },
 "s142": {
-"message": "Das Video ist größer als 2 GB. Gestoppt."
+"message": "Das Video ist kopiergeschützt. Gestoppt, nichts gespeichert."
 },
 "s143": {
-"message": "Die Seite hat zu einem anderen Video gewechselt. Gestoppt."
+"message": "Das Video ist größer als 2 GB. Gestoppt."
 },
 "s144": {
-"message": "Gestoppt"
+"message": "Die Seite hat zu einem anderen Video gewechselt. Gestoppt."
 },
 "s145": {
-"message": "Speichern fehlgeschlagen. Versuchen Sie es erneut."
+"message": "Gestoppt"
 },
 "s146": {
-"message": "Wird an Download Manager gesendet"
+"message": "Speichern fehlgeschlagen. Versuchen Sie es erneut."
 },
 "s147": {
-"message": "Gesendet. Bestätigen Sie den Download in Download Manager."
+"message": "Wird an Download Manager gesendet"
 },
 "s148": {
-"message": "Laden in Teilen fehlgeschlagen. Neuer Versuch am Stück."
+"message": "Gesendet. Bestätigen Sie den Download in Download Manager."
 },
 "s149": {
-"message": "Die Download-Manager-App wurde nicht gefunden. Installieren Sie sie neu."
+"message": "Laden in Teilen fehlgeschlagen. Neuer Versuch am Stück."
 },
 "s150": {
-"message": "Nicht mit Download Manager verbunden. Öffnen Sie die Download-Manager-App einmal."
+"message": "Die Download-Manager-App wurde nicht gefunden. Installieren Sie sie neu."
 },
 "s151": {
 "message": "Nicht mit Download Manager verbunden. Öffnen Sie die Download-Manager-App einmal."
 },
 "s152": {
-"message": "Schnell, in Teilen"
+"message": "Nicht mit Download Manager verbunden. Öffnen Sie die Download-Manager-App einmal."
 },
 "s153": {
-"message": "Kleine Player: {}"
+"message": "Schnell, in Teilen"
 },
 "s154": {
-"message": "Zum Ändern klicken"
+"message": "Kleine Player: {}"
 },
 "s155": {
-"message": "Lädt in kleinen Playern unten links. Bestätigen Sie danach in Download Manager."
+"message": "Zum Ändern klicken"
 },
 "s156": {
-"message": "YouTube verlangt eine Anmeldung, daher ist der separate Download nicht verfügbar. Nutzen Sie oben „Beim Abspielen speichern“."
+"message": "Lädt in kleinen Playern unten links. Bestätigen Sie danach in Download Manager."
 },
 "s157": {
-"message": "{}"
+"message": "YouTube verlangt eine Anmeldung, daher ist der separate Download nicht verfügbar. Nutzen Sie oben „Beim Abspielen speichern“."
 },
 "s158": {
-"message": "✓ {}"
+"message": "{}"
 },
 "s159": {
-"message": "Standard"
+"message": "✓ {}"
 },
 "s160": {
-"message": "Bei schneller Verbindung sind mehr Player meist schneller, brauchen aber mehr Speicher und Bandbreite. Nehmen Sie weniger, wenn die Qualität sinkt oder Teile neu geladen werden. Kurze Videos nutzen automatisch weniger."
+"message": "Standard"
 },
 "s161": {
-"message": "wartet auf das Ende der Werbung"
+"message": "Bei schneller Verbindung sind mehr Player meist schneller, brauchen aber mehr Speicher und Bandbreite. Nehmen Sie weniger, wenn die Qualität sinkt oder Teile neu geladen werden. Kurze Videos nutzen automatisch weniger."
 },
 "s162": {
-"message": "Die Verbindung zu Download Manager ging verloren. Prüfen Sie die Downloadliste und versuchen Sie es erneut."
+"message": "wartet auf das Ende der Werbung"
 },
 "s163": {
-"message": "Übertragung beendet. Das Ergebnis sehen Sie in Download Manager."
+"message": "Die Verbindung zu Download Manager ging verloren. Prüfen Sie die Downloadliste und versuchen Sie es erneut."
 },
 "s164": {
-"message": "Kopieren"
+"message": "Übertragung beendet. Das Ergebnis sehen Sie in Download Manager."
 },
 "s165": {
-"message": "Höchste"
+"message": "Kopieren"
 },
 "s166": {
-"message": "Qualität"
+"message": "Höchste"
 },
 "s167": {
-"message": "Beim Klick auf das Videofeld"
+"message": "Qualität"
 },
 "s168": {
-"message": "Qualität jedes Mal wählen"
+"message": "Beim Klick auf das Videofeld"
 },
 "s169": {
-"message": "Sofort in höchster Qualität laden"
+"message": "Qualität jedes Mal wählen"
 },
 "s170": {
-"message": "Eigener"
+"message": "Sofort in höchster Qualität laden"
 },
 "s171": {
-"message": "Groß"
+"message": "Eigener"
 },
 "s172": {
-"message": "Downloadliste"
+"message": "Groß"
 },
 "s173": {
-"message": "Einklappen"
+"message": "Downloadliste"
 },
 "s174": {
-"message": "OK"
+"message": "Einklappen"
 },
 "s175": {
-"message": "Annehmen"
+"message": "OK"
 },
 "s176": {
-"message": "Ablehnen"
+"message": "Annehmen"
 },
 "s177": {
-"message": "Senden"
+"message": "Ablehnen"
 },
 "s178": {
-"message": "Automatisch"
+"message": "Senden"
 },
 "s179": {
-"message": "Updates"
+"message": "Automatisch"
 },
 "s180": {
-"message": "Cover"
+"message": "Updates"
 },
 "s181": {
-"message": "Sichern"
+"message": "Cover"
 },
 "s182": {
-"message": "Wiederherstellen"
+"message": "Sichern"
 },
 "s183": {
-"message": "Tags"
+"message": "Wiederherstellen"
 },
 "s184": {
-"message": "Format"
+"message": "Tags"
 },
 "s185": {
-"message": "Starten"
+"message": "Format"
 },
 "s186": {
-"message": "Alle"
+"message": "Starten"
 },
 "s187": {
-"message": "Das Speichern dieses Videos wurde bei der Veröffentlichung untersagt, daher lädt Download Manager es nicht."
+"message": "Alle"
 },
 "s188": {
-"message": "Lassen Sie diese Seite geöffnet und laden Sie sie nicht neu, bis der Download fertig ist."
+"message": "Das Speichern dieses Videos wurde bei der Veröffentlichung untersagt, daher lädt Download Manager es nicht."
 },
 "s189": {
-"message": "Als PDF sichern"
+"message": "Lassen Sie diese Seite geöffnet und laden Sie sie nicht neu, bis der Download fertig ist."
 },
 "s190": {
-"message": "Diese Seite sichern"
+"message": "Als PDF sichern"
 },
 "s191": {
-"message": "Seite wird gesichert…"
+"message": "Diese Seite sichern"
 },
 "s192": {
-"message": "Diese Seite kann nicht gesichert werden. Laden Sie sie neu und versuchen Sie es erneut."
+"message": "Seite wird gesichert…"
 },
 "s193": {
-"message": "Als Text sichern"
+"message": "Diese Seite kann nicht gesichert werden. Laden Sie sie neu und versuchen Sie es erneut."
 },
 "s194": {
-"message": "Länge"
+"message": "Als Text sichern"
 },
 "s195": {
-"message": "Tabs"
+"message": "Länge"
 },
 "s196": {
-"message": "Mehrere Tabs sichern"
+"message": "{} weitere"
 },
 "s197": {
-"message": "Ausgewählte Tabs sichern"
+"message": "Tabs"
 },
 "s198": {
-"message": "Alle Tabs dieses Fensters sichern"
+"message": "Mehrere Tabs sichern"
 },
 "s199": {
-"message": "Wird gesichert. Fertig: {}"
+"message": "Ausgewählte Tabs sichern"
 },
 "s200": {
-"message": "Gesicherte Tabs: {}"
+"message": "Alle Tabs dieses Fensters sichern"
 },
 "s201": {
-"message": "Gesichert: {}. Nicht gesichert: {}. Öffnen oder laden Sie diese Tabs zuerst neu."
+"message": "Wird gesichert. Fertig: {}"
 },
 "s202": {
-"message": "Keine Tabs, die gesichert werden können"
+"message": "Gesicherte Tabs: {}"
 },
 "s203": {
-"message": "Es wird bereits gesichert. Versuchen Sie es gleich noch einmal."
+"message": "Gesichert: {}. Nicht gesichert: {}. Öffnen oder laden Sie diese Tabs zuerst neu."
 },
 "s204": {
+"message": "Keine Tabs, die gesichert werden können"
+},
+"s205": {
+"message": "Es wird bereits gesichert. Versuchen Sie es gleich noch einmal."
+},
+"s206": {
 "message": "Download-Adresse wird von der Videoseite geholt…"
+},
+"s207": {
+"message": "Senden an"
+},
+"s208": {
+"message": "Prüfen"
+},
+"s209": {
+"message": "Erneut versuchen"
 }
 }

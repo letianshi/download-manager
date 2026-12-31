@@ -75,582 +75,597 @@
 "message": "Fichier"
 },
 "s12": {
-"message": "Source"
+"message": "Pause"
 },
 "s13": {
-"message": "Présentation"
+"message": "Source"
 },
 "s14": {
-"message": "Toutes les"
+"message": "Présentation"
 },
 "s15": {
-"message": "État"
+"message": "Toutes les"
 },
 "s16": {
-"message": "Connexion au site"
+"message": "État"
 },
 "s17": {
-"message": "OK"
+"message": "Connexion au site"
 },
 "s18": {
-"message": "Reprendre"
+"message": "OK"
 },
 "s19": {
-"message": "Reprendre le téléchargement"
+"message": "Reprendre"
 },
 "s20": {
-"message": "Terminé"
+"message": "Reprendre le téléchargement"
 },
 "s21": {
-"message": "Confirmer"
+"message": "Terminé"
 },
 "s22": {
-"message": "Vérification"
+"message": "Confirmer"
 },
 "s23": {
-"message": "Connexions : {}"
+"message": "Vérification"
 },
 "s24": {
-"message": "Environ {}"
+"message": "Connexions : {}"
 },
 "s25": {
-"message": "Inconnu"
+"message": "Environ {}"
 },
 "s26": {
-"message": "Vidéo"
+"message": "Inconnu"
 },
 "s27": {
-"message": "Connexion"
+"message": "Vidéo"
 },
 "s28": {
-"message": "Afficher"
+"message": "Connexion"
 },
 "s29": {
-"message": "Ne pas afficher"
+"message": "Afficher"
 },
 "s30": {
-"message": "Oui"
+"message": "Ne pas afficher"
 },
 "s31": {
-"message": "Non"
+"message": "Oui"
 },
 "s32": {
-"message": "plus tard"
+"message": "Non"
 },
 "s33": {
-"message": "Ne rien faire"
+"message": "plus tard"
 },
 "s34": {
-"message": "Copier le diagnostic"
+"message": "Ne rien faire"
 },
 "s35": {
-"message": "Reprendre les fichiers courants"
+"message": "Copier le diagnostic"
 },
 "s36": {
-"message": "Afficher le panneau de téléchargement sur les vidéos web"
+"message": "Reprendre les fichiers courants"
 },
 "s37": {
-"message": "Afficher un bouton de téléchargement quand plusieurs liens sont sélectionnés"
+"message": "Afficher le panneau de téléchargement sur les vidéos web"
 },
 "s38": {
-"message": "Mini-panneau vidéo"
+"message": "Afficher un bouton de téléchargement quand plusieurs liens sont sélectionnés"
 },
 "s39": {
-"message": "Réinitialiser la position"
+"message": "Mini-panneau vidéo"
 },
 "s40": {
-"message": "Utiliser une seule connexion pour les sessions du navigateur"
+"message": "Réinitialiser la position"
 },
 "s41": {
-"message": "Personnaliser le panneau vidéo"
+"message": "Utiliser une seule connexion pour les sessions du navigateur"
 },
 "s42": {
-"message": "Formats à afficher"
+"message": "Personnaliser le panneau vidéo"
 },
 "s43": {
-"message": "Vide = tout afficher"
+"message": "Formats à afficher"
 },
 "s44": {
-"message": "Séparez par des espaces, p. ex. mp4 webm hls dash. Les flux acceptent aussi m3u8 et mpd."
+"message": "Vide = tout afficher"
 },
 "s45": {
-"message": "Masquer les vidéos ordinaires de moins de"
+"message": "Séparez par des espaces, p. ex. mp4 webm hls dash. Les flux acceptent aussi m3u8 et mpd."
 },
 "s46": {
-"message": "KB"
+"message": "Masquer les vidéos ordinaires de moins de"
 },
 "s47": {
-"message": "Les fichiers de taille inconnue restent affichés."
+"message": "KB"
 },
 "s48": {
-"message": "Position"
+"message": "Les fichiers de taille inconnue restent affichés."
 },
 "s49": {
-"message": "En haut à droite"
+"message": "Position"
 },
 "s50": {
-"message": "En haut à gauche"
+"message": "En haut à droite"
 },
 "s51": {
-"message": "Enregistrer et appliquer"
+"message": "En haut à gauche"
 },
 "s52": {
-"message": "Connexion…"
+"message": "Enregistrer et appliquer"
 },
 "s53": {
-"message": "Vidéos de cette page"
+"message": "Connexion…"
 },
 "s54": {
-"message": "Vérifiez les noms de formats"
+"message": "Vidéos de cette page"
 },
 "s55": {
-"message": "Enregistré"
+"message": "Vérifiez les noms de formats"
 },
 "s56": {
-"message": "Connecté à Download Manager · Option-clic sur un lien pour télécharger avec Chrome"
+"message": "Enregistré"
 },
 "s57": {
-"message": "Réafficher le panneau vidéo sur ce site"
+"message": "Connecté à Download Manager · Option-clic sur un lien pour télécharger avec Chrome"
 },
 "s58": {
-"message": "Rétabli. Rechargez la page pour le voir."
+"message": "Réafficher le panneau vidéo sur ce site"
 },
 "s59": {
-"message": "Proposé par la page"
+"message": "Rétabli. Rechargez la page pour le voir."
 },
 "s60": {
-"message": "Envoyé à Download Manager"
+"message": "Proposé par la page"
 },
 "s61": {
-"message": "Le lien a changé ou l’envoi a échoué. Rouvrez ce panneau."
-},
-"s62": {
-"message": "Ce média est protégé et ne peut pas être téléchargé."
-},
-"s63": {
-"message": "Téléchargement séparé"
-},
-"s64": {
-"message": "Lecture inutile. Vous pouvez fermer la page dès que Download Manager a reçu le téléchargement."
-},
-"s65": {
-"message": "Rechargez la page vidéo et réessayez."
-},
-"s66": {
-"message": "Rechercher les qualités disponibles"
-},
-"s67": {
-"message": "Vérification…"
-},
-"s68": {
-"message": "{} Cliquez pour réessayer."
-},
-"s69": {
-"message": "Meilleure qualité"
-},
-"s70": {
-"message": "Envoyer à Download Manager"
-},
-"s71": {
-"message": "Envoyé"
-},
-"s72": {
-"message": "Échec de l’envoi. Réessayez."
-},
-"s73": {
-"message": "Rechargez la page, lisez la vidéo, puis rouvrez ce panneau."
-},
-"s74": {
-"message": "Demander les qualités au site"
-},
-"s75": {
-"message": "fusionné en MP4"
-},
-"s76": {
-"message": "Copié"
-},
-"s77": {
-"message": "Qualité vidéo"
-},
-"s78": {
-"message": "Échec de l’envoi. Réessayez."
-},
-"s79": {
-"message": "Navigateur"
-},
-"s80": {
-"message": "Télécharger avec Chrome avec votre session actuelle"
-},
-"s81": {
-"message": "Non enregistré"
-},
-"s82": {
-"message": "Reconnectez-vous sur {}, puis continuez. La progression est conservée."
-},
-"s83": {
-"message": "Je suis connecté, continuer"
-},
-"s84": {
-"message": "Vérification de la version du fichier…"
-},
-"s85": {
-"message": "Rouvrez ce panneau et réessayez"
-},
-"s86": {
-"message": "Qualité inconnue"
-},
-"s87": {
-"message": "Le site demande une connexion ou une vérification. Aucune qualité téléchargeable trouvée."
-},
-"s88": {
-"message": "La page vidéo a été redirigée. Le lien a peut-être expiré ou nécessite une connexion."
-},
-"s89": {
-"message": "Le site a refusé l’accès à la vidéo."
-},
-"s90": {
-"message": "Trop de requêtes. Réessayez plus tard."
-},
-"s91": {
-"message": "Cette page n’est pas prise en charge."
-},
-"s92": {
-"message": "Cette vidéo est protégée contre la copie. Download Manager ne la télécharge pas."
-},
-"s93": {
-"message": "La recherche des qualités a expiré. Réessayez plus tard."
-},
-"s94": {
-"message": "Aucun format audio et vidéo pouvant être fusionné n’a été trouvé."
-},
-"s95": {
-"message": "Impossible d’obtenir les qualités. Vérifiez le lien et votre accès au site."
-},
-"s96": {
-"message": "Download Manager vidéo du lecteur"
-},
-"s97": {
-"message": "Download Manager {}"
-},
-"s98": {
-"message": "Image seule. Rechargez la page pour la vidéo complète."
-},
-"s99": {
-"message": "Durée {}"
-},
-"s100": {
-"message": "Download Manager: Télécharger cette vidéo"
-},
-"s101": {
-"message": "Télécharger cette vidéo"
-},
-"s102": {
-"message": "Masquer le panneau"
-},
-"s103": {
 "message": "Envoyé à Download Manager"
 },
+"s62": {
+"message": "Le lien a changé ou l’envoi a échoué. Rouvrez ce panneau."
+},
+"s63": {
+"message": "Ce média est protégé et ne peut pas être téléchargé."
+},
+"s64": {
+"message": "Téléchargement séparé"
+},
+"s65": {
+"message": "Lecture inutile. Vous pouvez fermer la page dès que Download Manager a reçu le téléchargement."
+},
+"s66": {
+"message": "Rechargez la page vidéo et réessayez."
+},
+"s67": {
+"message": "Rechercher les qualités disponibles"
+},
+"s68": {
+"message": "Vérification…"
+},
+"s69": {
+"message": "{} Cliquez pour réessayer."
+},
+"s70": {
+"message": "Meilleure qualité"
+},
+"s71": {
+"message": "Envoyer à Download Manager"
+},
+"s72": {
+"message": "Envoyé"
+},
+"s73": {
+"message": "Échec de l’envoi. Réessayez."
+},
+"s74": {
+"message": "Rechargez la page, lisez la vidéo, puis rouvrez ce panneau."
+},
+"s75": {
+"message": "Demander les qualités au site"
+},
+"s76": {
+"message": "fusionné en MP4"
+},
+"s77": {
+"message": "Copié"
+},
+"s78": {
+"message": "Qualité vidéo"
+},
+"s79": {
+"message": "Échec de l’envoi. Réessayez."
+},
+"s80": {
+"message": "Navigateur"
+},
+"s81": {
+"message": "Télécharger avec Chrome avec votre session actuelle"
+},
+"s82": {
+"message": "Non enregistré"
+},
+"s83": {
+"message": "Reconnectez-vous sur {}, puis continuez. La progression est conservée."
+},
+"s84": {
+"message": "Je suis connecté, continuer"
+},
+"s85": {
+"message": "Vérification de la version du fichier…"
+},
+"s86": {
+"message": "Rouvrez ce panneau et réessayez"
+},
+"s87": {
+"message": "Qualité inconnue"
+},
+"s88": {
+"message": "Le site demande une connexion ou une vérification. Aucune qualité téléchargeable trouvée."
+},
+"s89": {
+"message": "La page vidéo a été redirigée. Le lien a peut-être expiré ou nécessite une connexion."
+},
+"s90": {
+"message": "Le site a refusé l’accès à la vidéo."
+},
+"s91": {
+"message": "Trop de requêtes. Réessayez plus tard."
+},
+"s92": {
+"message": "Cette page n’est pas prise en charge."
+},
+"s93": {
+"message": "Cette vidéo est protégée contre la copie. Download Manager ne la télécharge pas."
+},
+"s94": {
+"message": "La recherche des qualités a expiré. Réessayez plus tard."
+},
+"s95": {
+"message": "Aucun format audio et vidéo pouvant être fusionné n’a été trouvé."
+},
+"s96": {
+"message": "Impossible d’obtenir les qualités. Vérifiez le lien et votre accès au site."
+},
+"s97": {
+"message": "Download Manager vidéo du lecteur"
+},
+"s98": {
+"message": "Download Manager {}"
+},
+"s99": {
+"message": "Image seule. Rechargez la page pour la vidéo complète."
+},
+"s100": {
+"message": "Durée {}"
+},
+"s101": {
+"message": "Download Manager: Télécharger cette vidéo"
+},
+"s102": {
+"message": "Télécharger cette vidéo"
+},
+"s103": {
+"message": "Masquer le panneau"
+},
 "s104": {
-"message": "Échec de l’envoi. Vérifiez Download Manager."
+"message": "Envoyé à Download Manager"
 },
 "s105": {
-"message": "Démarrage impossible. Réessayez."
+"message": "Échec de l’envoi. Vérifiez Download Manager."
 },
 "s106": {
-"message": "Enregistrer pendant la lecture"
+"message": "Démarrage impossible. Réessayez."
 },
 "s107": {
-"message": "Lecture rapide et muette, arrêt une fois enregistré"
+"message": "Enregistrer pendant la lecture"
 },
 "s108": {
-"message": "En cours de lecture {}"
+"message": "Lecture rapide et muette, arrêt une fois enregistré"
 },
 "s109": {
-"message": "Vérification du lecteur…"
+"message": "En cours de lecture {}"
 },
 "s110": {
-"message": "lecture inutile"
+"message": "Vérification du lecteur…"
 },
 "s111": {
-"message": "Vérification des qualités…"
+"message": "lecture inutile"
 },
 "s112": {
-"message": "La vidéo a changé. Choisissez de nouveau."
+"message": "Vérification des qualités…"
 },
 "s113": {
-"message": "Vidéo complète"
+"message": "La vidéo a changé. Choisissez de nouveau."
 },
 "s114": {
-"message": "Peut-être image ou son seul"
+"message": "Vidéo complète"
 },
 "s115": {
-"message": "Demande des qualités au site…"
+"message": "Peut-être image ou son seul"
 },
 "s116": {
-"message": "La vidéo principale de cette page n’est pas celle en cours de lecture. Il s’agit peut-être d’une publicité."
+"message": "Demande des qualités au site…"
 },
 "s117": {
-"message": "Download Manager n’a trouvé ni fichier complet ni liste de qualités."
+"message": "La vidéo principale de cette page n’est pas celle en cours de lecture. Il s’agit peut-être d’une publicité."
 },
 "s118": {
-"message": "Revérifier les qualités"
+"message": "Download Manager n’a trouvé ni fichier complet ni liste de qualités."
 },
 "s119": {
-"message": "Vos réglages de format ou de taille masquent toutes les sources."
+"message": "Revérifier les qualités"
 },
 "s120": {
-"message": "Aucune vidéo téléchargeable trouvée. Lisez d’abord la vidéo, ou rechargez la page et réessayez."
+"message": "Vos réglages de format ou de taille masquent toutes les sources."
 },
 "s121": {
-"message": "Trouver d’autres qualités"
+"message": "Aucune vidéo téléchargeable trouvée. Lisez d’abord la vidéo, ou rechargez la page et réessayez."
 },
 "s122": {
-"message": "Demander au site"
+"message": "Trouver d’autres qualités"
 },
 "s123": {
-"message": "Sans cookies ni liens"
+"message": "Demander au site"
 },
 "s124": {
-"message": "Échec de la copie"
+"message": "Sans cookies ni liens"
 },
 "s125": {
-"message": "Enregistré {}"
+"message": "Échec de la copie"
 },
 "s126": {
-"message": "Il manque de {} à {}. Download Manager reviendra automatiquement sur cette partie."
+"message": "Enregistré {}"
 },
 "s127": {
-"message": "Récupération de la vidéo. Ne fermez pas et ne rechargez pas la page."
+"message": "Il manque de {} à {}. Download Manager reviendra automatiquement sur cette partie."
 },
 "s128": {
-"message": "Arrêter l’enregistrement"
+"message": "Récupération de la vidéo. Ne fermez pas et ne rechargez pas la page."
 },
 "s129": {
-"message": "Supprime ce qui a été enregistré"
+"message": "Arrêter l’enregistrement"
 },
 "s130": {
-"message": "Enregistrement {}"
+"message": "Supprime ce qui a été enregistré"
 },
 "s131": {
-"message": "Quitter le plein écran"
+"message": "Enregistrement {}"
 },
 "s132": {
-"message": "Plein écran"
+"message": "Quitter le plein écran"
 },
 "s133": {
-"message": "Remplit la page si indisponible"
+"message": "Plein écran"
 },
 "s134": {
-"message": "Utiliser le panneau complet"
+"message": "Remplit la page si indisponible"
 },
 "s135": {
-"message": "Utiliser le mini-panneau"
+"message": "Utiliser le panneau complet"
 },
 "s136": {
-"message": "Tous les sites"
+"message": "Utiliser le mini-panneau"
 },
 "s137": {
-"message": "Masquer ce panneau"
+"message": "Tous les sites"
 },
 "s138": {
-"message": "Cette page uniquement"
+"message": "Masquer ce panneau"
 },
 "s139": {
-"message": "Ne jamais afficher sur ce site"
+"message": "Cette page uniquement"
 },
 "s140": {
-"message": "Télécharger les liens sélectionnés avec Download Manager ({})"
+"message": "Ne jamais afficher sur ce site"
 },
 "s141": {
-"message": "La vidéo est protégée contre la copie. Arrêté, rien n’a été enregistré."
+"message": "Télécharger les liens sélectionnés avec Download Manager ({})"
 },
 "s142": {
-"message": "La vidéo dépasse 2 Go. Arrêté."
+"message": "La vidéo est protégée contre la copie. Arrêté, rien n’a été enregistré."
 },
 "s143": {
-"message": "La page est passée à une autre vidéo. Arrêté."
+"message": "La vidéo dépasse 2 Go. Arrêté."
 },
 "s144": {
-"message": "Arrêté"
+"message": "La page est passée à une autre vidéo. Arrêté."
 },
 "s145": {
-"message": "Échec de l’enregistrement. Réessayez."
+"message": "Arrêté"
 },
 "s146": {
-"message": "Envoi à Download Manager"
+"message": "Échec de l’enregistrement. Réessayez."
 },
 "s147": {
-"message": "Envoyé. Confirmez le téléchargement dans Download Manager."
+"message": "Envoi à Download Manager"
 },
 "s148": {
-"message": "Échec de la récupération par parties. Nouvel essai en une seule fois."
+"message": "Envoyé. Confirmez le téléchargement dans Download Manager."
 },
 "s149": {
-"message": "L’app Download Manager est introuvable. Réinstallez-la."
+"message": "Échec de la récupération par parties. Nouvel essai en une seule fois."
 },
 "s150": {
-"message": "Non connecté à Download Manager. Ouvrez l’app Download Manager une fois."
+"message": "L’app Download Manager est introuvable. Réinstallez-la."
 },
 "s151": {
 "message": "Non connecté à Download Manager. Ouvrez l’app Download Manager une fois."
 },
 "s152": {
-"message": "Rapide, par parties"
+"message": "Non connecté à Download Manager. Ouvrez l’app Download Manager une fois."
 },
 "s153": {
-"message": "Petits lecteurs : {}"
+"message": "Rapide, par parties"
 },
 "s154": {
-"message": "Cliquez pour modifier"
+"message": "Petits lecteurs : {}"
 },
 "s155": {
-"message": "Récupération par de petits lecteurs en bas à gauche. Confirmez dans Download Manager à la fin."
+"message": "Cliquez pour modifier"
 },
 "s156": {
-"message": "YouTube demande une connexion : le téléchargement séparé est indisponible. Utilisez « Enregistrer pendant la lecture » ci-dessus."
+"message": "Récupération par de petits lecteurs en bas à gauche. Confirmez dans Download Manager à la fin."
 },
 "s157": {
-"message": "{}"
+"message": "YouTube demande une connexion : le téléchargement séparé est indisponible. Utilisez « Enregistrer pendant la lecture » ci-dessus."
 },
 "s158": {
-"message": "✓ {}"
+"message": "{}"
 },
 "s159": {
-"message": "Par défaut"
+"message": "✓ {}"
 },
 "s160": {
-"message": "Avec une connexion rapide, plus de lecteurs accélèrent en général, mais consomment plus de mémoire et de bande passante. Réduisez leur nombre si la qualité baisse ou si des parties sont reprises. Les vidéos courtes en utilisent moins automatiquement."
+"message": "Par défaut"
 },
 "s161": {
-"message": "en attente de la fin de la publicité"
+"message": "Avec une connexion rapide, plus de lecteurs accélèrent en général, mais consomment plus de mémoire et de bande passante. Réduisez leur nombre si la qualité baisse ou si des parties sont reprises. Les vidéos courtes en utilisent moins automatiquement."
 },
 "s162": {
-"message": "La connexion à Download Manager a été perdue. Vérifiez la liste des téléchargements et réessayez."
+"message": "en attente de la fin de la publicité"
 },
 "s163": {
-"message": "Transfert terminé. Voir le résultat dans Download Manager."
+"message": "La connexion à Download Manager a été perdue. Vérifiez la liste des téléchargements et réessayez."
 },
 "s164": {
-"message": "Copier"
+"message": "Transfert terminé. Voir le résultat dans Download Manager."
 },
 "s165": {
-"message": "Maximale"
+"message": "Copier"
 },
 "s166": {
-"message": "Qualité"
+"message": "Maximale"
 },
 "s167": {
-"message": "Au clic sur le panneau vidéo"
+"message": "Qualité"
 },
 "s168": {
-"message": "Choisir la qualité à chaque fois"
+"message": "Au clic sur le panneau vidéo"
 },
 "s169": {
-"message": "Télécharger tout de suite en qualité maximale"
+"message": "Choisir la qualité à chaque fois"
 },
 "s170": {
-"message": "Personnalisé"
+"message": "Télécharger tout de suite en qualité maximale"
 },
 "s171": {
-"message": "Grand"
+"message": "Personnalisé"
 },
 "s172": {
-"message": "Liste des téléchargements"
+"message": "Grand"
 },
 "s173": {
-"message": "Replier"
+"message": "Liste des téléchargements"
 },
 "s174": {
-"message": "OK"
+"message": "Replier"
 },
 "s175": {
-"message": "Accepter"
+"message": "OK"
 },
 "s176": {
-"message": "Refuser"
+"message": "Accepter"
 },
 "s177": {
-"message": "Envoyer"
+"message": "Refuser"
 },
 "s178": {
-"message": "Automatique"
+"message": "Envoyer"
 },
 "s179": {
-"message": "Mises à jour"
+"message": "Automatique"
 },
 "s180": {
-"message": "Pochette"
+"message": "Mises à jour"
 },
 "s181": {
-"message": "Enregistrer"
+"message": "Pochette"
 },
 "s182": {
-"message": "Restaurer"
+"message": "Enregistrer"
 },
 "s183": {
-"message": "Tags"
+"message": "Restaurer"
 },
 "s184": {
-"message": "Format"
+"message": "Tags"
 },
 "s185": {
-"message": "Démarrer"
+"message": "Format"
 },
 "s186": {
-"message": "Tous"
+"message": "Démarrer"
 },
 "s187": {
-"message": "La personne qui a publié cette vidéo n’autorise pas son enregistrement, Download Manager ne la téléchargera donc pas."
+"message": "Tous"
 },
 "s188": {
-"message": "Gardez cette page ouverte et ne la rechargez pas avant la fin du téléchargement."
+"message": "La personne qui a publié cette vidéo n’autorise pas son enregistrement, Download Manager ne la téléchargera donc pas."
 },
 "s189": {
-"message": "Enregistrer en PDF"
+"message": "Gardez cette page ouverte et ne la rechargez pas avant la fin du téléchargement."
 },
 "s190": {
-"message": "Enregistrer cette page"
+"message": "Enregistrer en PDF"
 },
 "s191": {
-"message": "Enregistrement de la page…"
+"message": "Enregistrer cette page"
 },
 "s192": {
-"message": "Impossible d’enregistrer cette page. Actualisez-la et réessayez."
+"message": "Enregistrement de la page…"
 },
 "s193": {
-"message": "Enregistrer en texte"
+"message": "Impossible d’enregistrer cette page. Actualisez-la et réessayez."
 },
 "s194": {
-"message": "Durée"
+"message": "Enregistrer en texte"
 },
 "s195": {
-"message": "Onglets"
+"message": "Durée"
 },
 "s196": {
-"message": "Enregistrer plusieurs onglets"
+"message": "{} de plus"
 },
 "s197": {
-"message": "Enregistrer les onglets sélectionnés"
+"message": "Onglets"
 },
 "s198": {
-"message": "Enregistrer tous les onglets de cette fenêtre"
+"message": "Enregistrer plusieurs onglets"
 },
 "s199": {
-"message": "Enregistrement. Terminés : {}"
+"message": "Enregistrer les onglets sélectionnés"
 },
 "s200": {
-"message": "Onglets enregistrés : {}"
+"message": "Enregistrer tous les onglets de cette fenêtre"
 },
 "s201": {
-"message": "Enregistrés : {}. Non enregistrés : {}. Ouvrez ou rechargez d’abord ces onglets."
+"message": "Enregistrement. Terminés : {}"
 },
 "s202": {
-"message": "Aucun onglet ne peut être enregistré"
+"message": "Onglets enregistrés : {}"
 },
 "s203": {
-"message": "Enregistrement déjà en cours. Réessayez dans un instant."
+"message": "Enregistrés : {}. Non enregistrés : {}. Ouvrez ou rechargez d’abord ces onglets."
 },
 "s204": {
+"message": "Aucun onglet ne peut être enregistré"
+},
+"s205": {
+"message": "Enregistrement déjà en cours. Réessayez dans un instant."
+},
+"s206": {
 "message": "Récupération de l’adresse sur la page de la vidéo…"
+},
+"s207": {
+"message": "Envoyer vers"
+},
+"s208": {
+"message": "Vérifier"
+},
+"s209": {
+"message": "Réessayer"
 }
 }

@@ -249,8 +249,35 @@ def transfer(cfg):
         temp=Path('ranges.next')
         temp.write_text(json.dumps(dict(id=ident,src=src,ranges=durable,live=sum(b-a for a,b,c in snap),stamp=time.time(),**meta)))
         temp.replace(index)
+    # 边下边看：⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠播放器停在哪里，就先下那里往后的一段。位置由应用写在任务目录的 want 里
+    block,ahead=4<<20,32<<20
+    focus=[0,None]
+    def wanted():
+        now=time.monotonic()
+        if now-focus[0]>.2:
+            focus[0]=now
+            try:n=int(Path('want').read_text());focus[1]=n if 0<=n<total else None
+            except (OSError,ValueError):focus[1]=None
+        return focus[1]
+    def urgent():
+        # 找出要先下⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠的一小段，占住并返回编号。调用时已持有锁
+        at=wanted()
+        if at is None:return
+        for i,(a,b,c) in sorted(enumerate(ranges),key=lambda x:x[1][0]):
+            if c<=at or b>=c:continue
+            if a>=at+ahead:return
+            # 有连接正在⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠下的，只管它马上就要下到的一小段
+            here=max(b,at) if i not in live else b+block if b+minimum>=at else max(b+minimum,min(at,c-minimum)) # 离结尾太近就往前一点，MP4 的目录常在最末尾
+            if here>=min(c,at+ahead) or c-here<(minimum if i in live else 1):continue
+            if here>b:
+                ranges[i][2]=here;ranges.append([here,here,c]);i=len(ranges)-1
+            if c-here>=2*block:
+                ranges[i][2]=here+block;ranges.append([here+block,here+block,c])
+            live.add(i);return i
     def take():
         with lock:
+            i=urgent()
+            if i is not None:return i
             todo=[(end-pos,i) for i,(_,pos,end) in enumerate(ranges) if i not in live and pos<end]
             if todo:
                 _,i=max(todo)
@@ -269,7 +296,7 @@ def transfer(cfg):
             return i
     def worker():
         nonlocal next_slot,retries,net_bytes
-        conn=None;use=None
+        conn=None;use=None;jump=None
         def move(to):
             nonlocal conn,use
             if conn:conn.close();conn=None
@@ -277,7 +304,7 @@ def transfer(cfg):
             use=to;to.load+=1
         try:
             while not stop.is_set():
-                i=take()
+                i,jump=(take(),None) if jump is None else (jump,None)
                 if i is None:return
                 attempt=0
                 while True:
@@ -309,6 +336,11 @@ def transfer(cfg):
                         while not stop.is_set():
                             with lock:
                                 _,pos,limit=ranges[i]
+                                # 播放器在等⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠别处的数据，而手上这段暂时用不到
+                                at=wanted()
+                                if at is not None and pos<limit and not at-minimum<=pos<at+ahead:
+                                    jump=urgent()
+                                    if jump is not None:break
                                 # 新来源加入⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠或有来源停用后，把连接重新分匀
                                 if pos<limit and len(sources)>1:
                                     to=lightest()
@@ -336,7 +368,7 @@ def transfer(cfg):
                                     began=time.monotonic()
                                     recent=0
                         if moved:continue
-                        if ranges[i][1]!=end:
+                        if jump is not None or ranges[i][1]!=end:
                             response.close();conn.close();conn=None
                         break
                     except (PermissionError,LookupError,ValueError):

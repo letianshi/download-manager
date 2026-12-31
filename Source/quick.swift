@@ -57,7 +57,7 @@ extension Model{
   let q=DispatchQueue(label:"flux.grab"),route=prefs
   q.async{
    for s in l{
-    let u=URL(string:Links.read(s).url),web=Magnet(s)==nil && u.map{Self.page($0,route)}==true
+    let u=URL(string:Links.read(s).url),web=Magnet(s)==nil && u.map{Self.webPage($0,route)}==true
     DispatchQueue.main.async{
      guard let id=self.addRemote(s,web || sound,sound:sound ? self.prefs.saveAs ?? "m4a":nil),let i=self.items.firstIndex(where:{$0.id.uuidString==id}) else{return}
      Notices.shared.say(tr("已添加")+": "+self.items[i].name)
@@ -65,7 +65,7 @@ extension Model{
    }
   }
  }
- private static func page(_ u:URL,_ p:Preferences)->Bool{
+ static func webPage(_ u:URL,_ p:Preferences)->Bool{
   let e=u.pathExtension.lowercased();if FileTools.youtube(u) != nil{return true}
   if !e.isEmpty,!["html","htm","php","asp","aspx","jsp"].contains(e),e.count<6{return false}
   if u.scheme?.lowercased()=="ftp" || Gate.shared.shut{return false}
@@ -101,12 +101,12 @@ struct Command:Identifiable{var id:String{title};var title:String,run:()->Void}
 extension Model{
  var commands:[Command]{
   let l=chosen
-  var out=[Command(title:"添加 URL…"){self.newURL()},Command(title:"批量下载…"){self.batchFrom=nil;self.batch="";self.page="批量下载"},Command(title:"导入播放列表…"){self.importPlaylist()},Command(title:"预约直播…"){self.bookLive()},Command(title:"从链接选择文件…"){_=self.openListing()},Command(title:"下载图集…"){self.addGallery()},Command(title:"打开种子文件…"){self.chooseTorrent()},Command(title:"站点抓取器…"){self.openSpider()},Command(title:"拼接编号分段…"){self.page="拼接编号分段"},Command(title:"批量改名…"){self.page="批量改名"},Command(title:"合成有声书…"){BookDraft.shared.open([])},Command(title:"下载小窗口"){Mini.shared.show(!Mini.on)}]
+  var out=[Command(title:"添加 URL…"){self.newURL()},Command(title:"批量下载…"){self.batchFrom=nil;self.batch="";self.page="批量下载"},Command(title:"导入播放列表…"){self.importPlaylist()},Command(title:"预约直播…"){self.bookLive()},Command(title:"从链接选择文件…"){_=self.openListing()},Command(title:"下载图集…"){self.addGallery()},Command(title:"下载系统文件…"){self.page="下载系统文件"},Command(title:"打开种子文件…"){self.chooseTorrent()},Command(title:"制作种子…"){MakerDraft.shared.clear();self.page="制作种子"},Command(title:"站点抓取器…"){self.openSpider()},Command(title:"拼接编号分段…"){self.page="拼接编号分段"},Command(title:"批量改名…"){self.page="批量改名"},Command(title:"合成有声书…"){BookDraft.shared.open([])},Command(title:"下载小窗口"){Mini.shared.show(!Mini.on)}]
   out+=[Command(title:"全部继续"){self.continueAll()},Command(title:"全部停止"){self.pauseAll()},Command(title:Holds.slow ? "恢复全速":"慢速模式"){Holds.shared.setSlow(Holds.slow ? nil:0)}]
   if l.contains(where:{$0.file==nil}){out+=[Command(title:"继续下载"){self.resume(l)},Command(title:"停止下载"){self.pause(l)},Command(title:"定时下载…"){self.book(l)}]}
-  let pages=[("选项","选项"),("快捷键…","快捷键"),("标签…","标签"),("订阅…","订阅"),("计划任务","计划任务"),("网站规则…","网站规则"),("分时段限速…","分时段限速"),("自动命名…","自动命名"),("手机和命令行…","手机和命令行"),("手机播客…","手机播客"),("用 NAS 下载…","NAS"),("下载统计…","下载统计"),("重复文件…","重复文件"),("连接浏览器…","连接浏览器"),("更新…","更新"),("按分类处理…","按分类处理"),("自动上传…","自动上传")]
+  let pages=[("选项","选项"),("快捷键…","快捷键"),("标签…","标签"),("订阅…","订阅"),("计划任务","计划任务"),("网站规则…","网站规则"),("分时段限速…","分时段限速"),("自动命名…","自动命名"),("手机和命令行…","手机和命令行"),("手机播客…","手机播客"),("在电视和平板上看…","在电视和平板上看"),("不连接的 IP…","不连接的 IP"),("用 NAS 下载…","NAS"),("下载统计…","下载统计"),("重复文件…","重复文件"),("连接浏览器…","连接浏览器"),("更新…","更新"),("按分类处理…","按分类处理"),("自动上传…","自动上传"),("插件…","插件"),("新建队列…","新建队列")]
   for (t,p) in pages{out.append(Command(title:t){self.page=p})}
-  out+=[Command(title:"搜索字幕…"){Talk.shared.open(nil)},Command(title:"从文本导入链接…"){self.loadLinks()},Command(title:"导出链接…"){self.exportLinks()},Command(title:"备份设置…"){self.saveBackup()},Command(title:"恢复设置…"){self.loadBackup()},Command(title:"恢复下载列表…"){self.restoreList()},Command(title:"和附近的设备互传…"){Nearby.shared.open()},Command(title:"选择语言"){_=chooseLanguage(first:false)},Command(title:"使用说明"){NSWorkspace.shared.open(homepage)}]
+  out+=[Command(title:"搜索字幕…"){Talk.shared.open(nil)},Command(title:"压缩包密码…"){self.editPasswords()},Command(title:"把任务搬到另一台 Mac…"){self.exportTasks()},Command(title:"打开搬来的任务…"){self.importTasks()},Command(title:"从文本导入链接…"){self.loadLinks()},Command(title:"导出链接…"){self.exportLinks()},Command(title:"备份设置…"){self.saveBackup()},Command(title:"恢复设置…"){self.loadBackup()},Command(title:"恢复下载列表…"){self.restoreList()},Command(title:"和附近的设备互传…"){Nearby.shared.open()},Command(title:"选择语言"){_=chooseLanguage(first:false)},Command(title:"使用说明"){NSWorkspace.shared.open(homepage)}]
   return out
  }
 }

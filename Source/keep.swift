@@ -24,8 +24,11 @@ enum ListStore{
   if rename(tmp.path,to.path) != 0{try? fm.removeItem(at:tmp);return false};return true
  }
  // 最近一份⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠超过一小时、内容又有变化时才再存。空列表不存，免得把有用的挤掉
- static func keep(_ db:URL,_ now:Date=Date()){
-  let old=all(db);guard old.first.map({now.timeIntervalSince($0.date)>=3600 || $0.date>now}) ?? true,let d=try? Data(contentsOf:db),d.count>2,d != old.first.flatMap({try? Data(contentsOf:$0.file)}) else{return}
+ // drop⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ 是不留记录的任务，不写进备份
+ static func keep(_ db:URL,_ now:Date=Date(),drop:Set<String>=[]){
+  let old=all(db);guard old.first.map({now.timeIntervalSince($0.date)>=3600 || $0.date>now}) ?? true,var d=try? Data(contentsOf:db),d.count>2 else{return}
+  if !drop.isEmpty{guard let a=(try? JSONSerialization.jsonObject(with:d)) as? [[String:Any]],case let l=a.filter({!drop.contains($0["id"] as? String ?? "")}),!l.isEmpty,let e=try? JSONSerialization.data(withJSONObject:l,options:.sortedKeys) else{return};d=e}
+  guard d != old.first.flatMap({try? Data(contentsOf:$0.file)}) else{return}
   guard write(d,folder(db).appendingPathComponent("items-"+form.string(from:now)+".json")) else{return}
   let gone=Set(extra(old.map(\.date)+[now],now));for x in old where gone.contains(x.date){try? FileManager.default.removeItem(at:x.file)}
  }

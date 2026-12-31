@@ -75,582 +75,597 @@
 "message": "檔案"
 },
 "s12": {
-"message": "來源"
+"message": "暫停"
 },
 "s13": {
-"message": "檢視"
+"message": "來源"
 },
 "s14": {
-"message": "每"
+"message": "檢視"
 },
 "s15": {
-"message": "狀態"
+"message": "每"
 },
 "s16": {
-"message": "登入"
+"message": "狀態"
 },
 "s17": {
-"message": "確定"
+"message": "登入"
 },
 "s18": {
-"message": "繼續"
+"message": "確定"
 },
 "s19": {
-"message": "繼續下載"
+"message": "繼續"
 },
 "s20": {
-"message": "已完成"
+"message": "繼續下載"
 },
 "s21": {
-"message": "確認"
+"message": "已完成"
 },
 "s22": {
-"message": "正在檢查"
+"message": "確認"
 },
 "s23": {
-"message": "{} 連線"
+"message": "正在檢查"
 },
 "s24": {
-"message": "約 {}"
+"message": "{} 連線"
 },
 "s25": {
-"message": "未知"
+"message": "約 {}"
 },
 "s26": {
-"message": "影片"
+"message": "未知"
 },
 "s27": {
-"message": "連線"
+"message": "影片"
 },
 "s28": {
-"message": "顯示"
+"message": "連線"
 },
 "s29": {
-"message": "不顯示"
+"message": "顯示"
 },
 "s30": {
-"message": "是"
+"message": "不顯示"
 },
 "s31": {
-"message": "否"
+"message": "是"
 },
 "s32": {
-"message": "稍後"
+"message": "否"
 },
 "s33": {
-"message": "無"
+"message": "稍後"
 },
 "s34": {
-"message": "複製診斷資訊"
+"message": "無"
 },
 "s35": {
-"message": "自動接管常見檔案"
+"message": "複製診斷資訊"
 },
 "s36": {
-"message": "在網頁播放器上顯示影片下載面板"
+"message": "自動接管常見檔案"
 },
 "s37": {
-"message": "選中多個連結時顯示下載按鈕"
+"message": "在網頁播放器上顯示影片下載面板"
 },
 "s38": {
-"message": "影片面板迷你模式"
+"message": "選中多個連結時顯示下載按鈕"
 },
 "s39": {
-"message": "重置位置"
+"message": "影片面板迷你模式"
 },
 "s40": {
-"message": "瀏覽器工作階段只用一個連線"
+"message": "重置位置"
 },
 "s41": {
-"message": "自訂影片下載面板"
+"message": "瀏覽器工作階段只用一個連線"
 },
 "s42": {
-"message": "顯示的格式"
+"message": "自訂影片下載面板"
 },
 "s43": {
-"message": "留空顯示全部"
+"message": "顯示的格式"
 },
 "s44": {
-"message": "空格分隔，例如 mp4 webm hls dash。串流媒體也支援 m3u8 和 mpd。"
+"message": "留空顯示全部"
 },
 "s45": {
-"message": "隱藏小於"
+"message": "空格分隔，例如 mp4 webm hls dash。串流媒體也支援 m3u8 和 mpd。"
 },
 "s46": {
-"message": "KB 的普通影片"
+"message": "隱藏小於"
 },
 "s47": {
-"message": "未知大小的檔案仍顯示。"
+"message": "KB 的普通影片"
 },
 "s48": {
-"message": "位置"
+"message": "未知大小的檔案仍顯示。"
 },
 "s49": {
-"message": "右上角"
+"message": "位置"
 },
 "s50": {
-"message": "左上角"
+"message": "右上角"
 },
 "s51": {
-"message": "儲存並套用"
+"message": "左上角"
 },
 "s52": {
-"message": "正在連線…"
+"message": "儲存並套用"
 },
 "s53": {
-"message": "目前頁面的影片"
+"message": "正在連線…"
 },
 "s54": {
-"message": "請檢查格式名稱"
+"message": "目前頁面的影片"
 },
 "s55": {
-"message": "已儲存"
+"message": "請檢查格式名稱"
 },
 "s56": {
-"message": "本機橋接正常 · 按 Option 點按可繞過接管"
+"message": "已儲存"
 },
 "s57": {
-"message": "在此網站恢復影片面板"
+"message": "本機橋接正常 · 按 Option 點按可繞過接管"
 },
 "s58": {
-"message": "已恢復，重新整理頁面後生效"
+"message": "在此網站恢復影片面板"
 },
 "s59": {
-"message": "網頁提供下載"
+"message": "已恢復，重新整理頁面後生效"
 },
 "s60": {
-"message": "已傳送至 Download Manager"
+"message": "網頁提供下載"
 },
 "s61": {
-"message": "連結已變化或傳送失敗，請重新開啟面板"
+"message": "已傳送至 Download Manager"
 },
 "s62": {
-"message": "媒體受保護，無法單獨下載。"
+"message": "連結已變化或傳送失敗，請重新開啟面板"
 },
 "s63": {
-"message": "單獨下載"
+"message": "媒體受保護，無法單獨下載。"
 },
 "s64": {
-"message": "無需播放。請在 Download Manager 接收任務後關閉網頁。"
+"message": "單獨下載"
 },
 "s65": {
-"message": "請重新整理影片頁後重試。"
+"message": "無需播放。請在 Download Manager 接收任務後關閉網頁。"
 },
 "s66": {
-"message": "查詢單獨下載畫質"
+"message": "請重新整理影片頁後重試。"
 },
 "s67": {
-"message": "正在查詢…"
+"message": "查詢單獨下載畫質"
 },
 "s68": {
-"message": "{} 點按重試"
+"message": "正在查詢…"
 },
 "s69": {
-"message": "自動選擇最高畫質"
+"message": "{} 點按重試"
 },
 "s70": {
-"message": "傳送至 Download Manager"
+"message": "自動選擇最高畫質"
 },
 "s71": {
-"message": "已傳送"
+"message": "傳送至 Download Manager"
 },
 "s72": {
-"message": "傳送失敗，請重試"
+"message": "已傳送"
 },
 "s73": {
-"message": "請重新整理頁面並播放影片，再開啟此面板。"
+"message": "傳送失敗，請重試"
 },
 "s74": {
-"message": "向網站查詢畫質"
+"message": "請重新整理頁面並播放影片，再開啟此面板。"
 },
 "s75": {
-"message": "合併為 MP4"
+"message": "向網站查詢畫質"
 },
 "s76": {
-"message": "已複製"
+"message": "合併為 MP4"
 },
 "s77": {
-"message": "影片畫質"
+"message": "已複製"
 },
 "s78": {
-"message": "傳送失敗，點按重試"
+"message": "影片畫質"
 },
 "s79": {
-"message": "瀏覽器"
+"message": "傳送失敗，點按重試"
 },
 "s80": {
-"message": "由 Chrome 使用目前登入狀態下載"
+"message": "瀏覽器"
 },
 "s81": {
-"message": "未儲存"
+"message": "由 Chrome 使用目前登入狀態下載"
 },
 "s82": {
-"message": "請在原網站重新登入 {}，然後繼續。進度已保留。"
+"message": "未儲存"
 },
 "s83": {
-"message": "已重新登入，繼續下載"
+"message": "請在原網站重新登入 {}，然後繼續。進度已保留。"
 },
 "s84": {
-"message": "正在驗證檔案版本…"
+"message": "已重新登入，繼續下載"
 },
 "s85": {
-"message": "請重新開啟面板再試"
+"message": "正在驗證檔案版本…"
 },
 "s86": {
-"message": "畫質未知"
+"message": "請重新開啟面板再試"
 },
 "s87": {
-"message": "網站要求登入或驗證，Download Manager 未取得可下載的畫質。"
+"message": "畫質未知"
 },
 "s88": {
-"message": "影片頁面發生跳轉，連結可能失效或需要登入。"
+"message": "網站要求登入或驗證，Download Manager 未取得可下載的畫質。"
 },
 "s89": {
-"message": "網站拒絕存取影片。"
+"message": "影片頁面發生跳轉，連結可能失效或需要登入。"
 },
 "s90": {
-"message": "請求過於頻繁，請稍後重試。"
+"message": "網站拒絕存取影片。"
 },
 "s91": {
-"message": "下載引擎不支援這個網頁。"
+"message": "請求過於頻繁，請稍後重試。"
 },
 "s92": {
-"message": "此影片受版權保護，Download Manager 不會下載。"
+"message": "下載引擎不支援這個網頁。"
 },
 "s93": {
-"message": "畫質查詢逾時，請稍後重試。"
+"message": "此影片受版權保護，Download Manager 不會下載。"
 },
 "s94": {
-"message": "未找到可合併的影音格式。"
+"message": "畫質查詢逾時，請稍後重試。"
 },
 "s95": {
-"message": "未取得完整影片畫質，請檢查連結及網站存取權限。"
+"message": "未找到可合併的影音格式。"
 },
 "s96": {
-"message": "播放器影片串流"
+"message": "未取得完整影片畫質，請檢查連結及網站存取權限。"
 },
 "s97": {
-"message": "{} 串流"
+"message": "播放器影片串流"
 },
 "s98": {
-"message": "僅畫面，重新整理網頁可取完整影片"
+"message": "{} 串流"
 },
 "s99": {
-"message": "時長 {}"
+"message": "僅畫面，重新整理網頁可取完整影片"
 },
 "s100": {
-"message": "Download Manager：下載此影片"
+"message": "時長 {}"
 },
 "s101": {
-"message": "下載此影片"
+"message": "Download Manager：下載此影片"
 },
 "s102": {
-"message": "隱藏面板"
+"message": "下載此影片"
 },
 "s103": {
-"message": "已傳送到 Download Manager"
+"message": "隱藏面板"
 },
 "s104": {
-"message": "傳送失敗，請檢查 Download Manager"
+"message": "已傳送到 Download Manager"
 },
 "s105": {
-"message": "無法啟動，請重試"
+"message": "傳送失敗，請檢查 Download Manager"
 },
 "s106": {
-"message": "邊播邊存"
+"message": "無法啟動，請重試"
 },
 "s107": {
-"message": "靜音快進，存完自動停"
+"message": "邊播邊存"
 },
 "s108": {
-"message": "目前播放 {}"
+"message": "靜音快進，存完自動停"
 },
 "s109": {
-"message": "正在檢查播放器來源…"
+"message": "目前播放 {}"
 },
 "s110": {
-"message": "無需保持播放"
+"message": "正在檢查播放器來源…"
 },
 "s111": {
-"message": "正在檢查可選畫質…"
+"message": "無需保持播放"
 },
 "s112": {
-"message": "影片已切換，請重新選擇"
+"message": "正在檢查可選畫質…"
 },
 "s113": {
-"message": "完整影片"
+"message": "影片已切換，請重新選擇"
 },
 "s114": {
-"message": "可能只有畫面或聲音"
+"message": "完整影片"
 },
 "s115": {
-"message": "正在向網站查詢畫質…"
+"message": "可能只有畫面或聲音"
 },
 "s116": {
-"message": "網頁上的主影片和正在播放的不是同一段，可能在播廣告。"
+"message": "正在向網站查詢畫質…"
 },
 "s117": {
-"message": "Download Manager 檢測不到完整檔案或可用畫質清單。"
+"message": "網頁上的主影片和正在播放的不是同一段，可能在播廣告。"
 },
 "s118": {
-"message": "重新查詢畫質"
+"message": "Download Manager 檢測不到完整檔案或可用畫質清單。"
 },
 "s119": {
-"message": "目前格式或大小設定已過濾所有來源。"
+"message": "重新查詢畫質"
 },
 "s120": {
-"message": "沒有檢測到可下載的影片網址。請先播放影片，或重新整理頁面後重試。"
+"message": "目前格式或大小設定已過濾所有來源。"
 },
 "s121": {
-"message": "查詢更多畫質"
+"message": "沒有檢測到可下載的影片網址。請先播放影片，或重新整理頁面後重試。"
 },
 "s122": {
-"message": "向網站查詢"
+"message": "查詢更多畫質"
 },
 "s123": {
-"message": "不含 Cookie 和連結"
+"message": "向網站查詢"
 },
 "s124": {
-"message": "複製失敗"
+"message": "不含 Cookie 和連結"
 },
 "s125": {
-"message": "已儲存 {}"
+"message": "複製失敗"
 },
 "s126": {
-"message": "還缺 {} 到 {}，稍後會自動回到這一段補上。"
+"message": "已儲存 {}"
 },
 "s127": {
-"message": "正在快進取資料，請不要關閉或重新整理頁面。"
+"message": "還缺 {} 到 {}，稍後會自動回到這一段補上。"
 },
 "s128": {
-"message": "停止儲存"
+"message": "正在快進取資料，請不要關閉或重新整理頁面。"
 },
 "s129": {
-"message": "不保留已儲存的部分"
+"message": "停止儲存"
 },
 "s130": {
-"message": "邊播邊存 {}"
+"message": "不保留已儲存的部分"
 },
 "s131": {
-"message": "結束全螢幕"
+"message": "邊播邊存 {}"
 },
 "s132": {
-"message": "全螢幕播放"
+"message": "結束全螢幕"
 },
 "s133": {
-"message": "不可用時鋪滿網頁"
+"message": "全螢幕播放"
 },
 "s134": {
-"message": "恢復完整面板"
+"message": "不可用時鋪滿網頁"
 },
 "s135": {
-"message": "使用迷你面板"
+"message": "恢復完整面板"
 },
 "s136": {
-"message": "所有網站"
+"message": "使用迷你面板"
 },
 "s137": {
-"message": "隱藏此面板"
+"message": "所有網站"
 },
 "s138": {
-"message": "僅本頁"
+"message": "隱藏此面板"
 },
 "s139": {
-"message": "在此網站不再顯示"
+"message": "僅本頁"
 },
 "s140": {
-"message": "用 Download Manager 下載所選的 {} 個連結"
+"message": "在此網站不再顯示"
 },
 "s141": {
-"message": "影片受版權保護，已停止且未儲存"
+"message": "用 Download Manager 下載所選的 {} 個連結"
 },
 "s142": {
-"message": "影片超過 2 GB，已停止"
+"message": "影片受版權保護，已停止且未儲存"
 },
 "s143": {
-"message": "頁面已切換到別的影片，已停止"
+"message": "影片超過 2 GB，已停止"
 },
 "s144": {
-"message": "已停止"
+"message": "頁面已切換到別的影片，已停止"
 },
 "s145": {
-"message": "儲存失敗，請重試"
+"message": "已停止"
 },
 "s146": {
-"message": "正在傳送到 Download Manager"
+"message": "儲存失敗，請重試"
 },
 "s147": {
-"message": "已傳送，請在 Download Manager 確認儲存"
+"message": "正在傳送到 Download Manager"
 },
 "s148": {
-"message": "分段取資料失敗，改為單段重試"
+"message": "已傳送，請在 Download Manager 確認儲存"
 },
 "s149": {
-"message": "找不到 Download Manager 應用程式，請重新安裝"
+"message": "分段取資料失敗，改為單段重試"
 },
 "s150": {
-"message": "沒有連上 Download Manager，請先開啟一次 Download Manager 應用程式"
+"message": "找不到 Download Manager 應用程式，請重新安裝"
 },
 "s151": {
-"message": "沒有連上 Download Manager，請先開啟一次 Download Manager 應用程式。"
+"message": "沒有連上 Download Manager，請先開啟一次 Download Manager 應用程式"
 },
 "s152": {
-"message": "分段快取"
+"message": "沒有連上 Download Manager，請先開啟一次 Download Manager 應用程式。"
 },
 "s153": {
-"message": "小播放器數量：{} 個"
+"message": "分段快取"
 },
 "s154": {
-"message": "點此更改"
+"message": "小播放器數量：{} 個"
 },
 "s155": {
-"message": "在頁面左下角分段取，存完在 Download Manager 確認。"
+"message": "點此更改"
 },
 "s156": {
-"message": "YouTube 要求登入，單獨下載不可用。請用上面的「邊播邊存」。"
+"message": "在頁面左下角分段取，存完在 Download Manager 確認。"
 },
 "s157": {
-"message": "{} 個"
+"message": "YouTube 要求登入，單獨下載不可用。請用上面的「邊播邊存」。"
 },
 "s158": {
-"message": "✓ {} 個"
+"message": "{} 個"
 },
 "s159": {
-"message": "預設"
+"message": "✓ {} 個"
 },
 "s160": {
-"message": "網速夠時，開得越多通常越快，但更佔記憶體和網速。如果畫質下降、反覆重取，請調少。短影片會自動少開。"
+"message": "預設"
 },
 "s161": {
-"message": "等待廣告結束"
+"message": "網速夠時，開得越多通常越快，但更佔記憶體和網速。如果畫質下降、反覆重取，請調少。短影片會自動少開。"
 },
 "s162": {
-"message": "Download Manager 連線已斷開，請檢查下載列表後重試"
+"message": "等待廣告結束"
 },
 "s163": {
-"message": "已結束傳輸，請在 Download Manager 檢視結果"
+"message": "Download Manager 連線已斷開，請檢查下載列表後重試"
 },
 "s164": {
-"message": "拷貝"
+"message": "已結束傳輸，請在 Download Manager 檢視結果"
 },
 "s165": {
-"message": "最高"
+"message": "拷貝"
 },
 "s166": {
-"message": "畫質"
+"message": "最高"
 },
 "s167": {
-"message": "點擊影片面板時"
+"message": "畫質"
 },
 "s168": {
-"message": "每次選擇畫質"
+"message": "點擊影片面板時"
 },
 "s169": {
-"message": "直接下載最高畫質"
+"message": "每次選擇畫質"
 },
 "s170": {
-"message": "自訂"
+"message": "直接下載最高畫質"
 },
 "s171": {
-"message": "大"
+"message": "自訂"
 },
 "s172": {
-"message": "下載清單"
+"message": "大"
 },
 "s173": {
-"message": "收合"
+"message": "下載清單"
 },
 "s174": {
-"message": "正常"
+"message": "收合"
 },
 "s175": {
-"message": "接收"
+"message": "正常"
 },
 "s176": {
-"message": "拒絕"
+"message": "接收"
 },
 "s177": {
-"message": "傳送"
+"message": "拒絕"
 },
 "s178": {
-"message": "自動"
+"message": "傳送"
 },
 "s179": {
-"message": "更新"
+"message": "自動"
 },
 "s180": {
-"message": "封面"
+"message": "更新"
 },
 "s181": {
-"message": "儲存"
+"message": "封面"
 },
 "s182": {
-"message": "復原"
+"message": "儲存"
 },
 "s183": {
-"message": "標籤"
+"message": "復原"
 },
 "s184": {
-"message": "格式"
+"message": "標籤"
 },
 "s185": {
-"message": "開始"
+"message": "格式"
 },
 "s186": {
-"message": "全部"
+"message": "開始"
 },
 "s187": {
-"message": "發布者不允許儲存這部影片，Download Manager 不會下載。"
+"message": "全部"
 },
 "s188": {
-"message": "下載完成前，請不要關閉或重新載入這個網頁。"
+"message": "發布者不允許儲存這部影片，Download Manager 不會下載。"
 },
 "s189": {
-"message": "存成 PDF"
+"message": "下載完成前，請不要關閉或重新載入這個網頁。"
 },
 "s190": {
-"message": "儲存這個網頁"
+"message": "存成 PDF"
 },
 "s191": {
-"message": "正在儲存網頁…"
+"message": "儲存這個網頁"
 },
 "s192": {
-"message": "不能儲存這個網頁，請重新載入後再試"
+"message": "正在儲存網頁…"
 },
 "s193": {
-"message": "存成文字"
+"message": "不能儲存這個網頁，請重新載入後再試"
 },
 "s194": {
-"message": "長度"
+"message": "存成文字"
 },
 "s195": {
-"message": "標籤頁"
+"message": "長度"
 },
 "s196": {
-"message": "儲存多個標籤頁"
+"message": "還有 {} 個"
 },
 "s197": {
-"message": "儲存選取的標籤頁"
+"message": "標籤頁"
 },
 "s198": {
-"message": "儲存這個視窗的全部標籤頁"
+"message": "儲存多個標籤頁"
 },
 "s199": {
-"message": "正在儲存，已完成 {} 個"
+"message": "儲存選取的標籤頁"
 },
 "s200": {
-"message": "已儲存 {} 個標籤頁"
+"message": "儲存這個視窗的全部標籤頁"
 },
 "s201": {
-"message": "已儲存 {} 個，沒有儲存 {} 個。請先打開或重新載入這些標籤頁"
+"message": "正在儲存，已完成 {} 個"
 },
 "s202": {
-"message": "沒有可以儲存的標籤頁"
+"message": "已儲存 {} 個標籤頁"
 },
 "s203": {
-"message": "正在儲存，請稍後再試"
+"message": "已儲存 {} 個，沒有儲存 {} 個。請先打開或重新載入這些標籤頁"
 },
 "s204": {
+"message": "沒有可以儲存的標籤頁"
+},
+"s205": {
+"message": "正在儲存，請稍後再試"
+},
+"s206": {
 "message": "正在從影片頁取得下載地址…"
+},
+"s207": {
+"message": "傳送到"
+},
+"s208": {
+"message": "檢查"
+},
+"s209": {
+"message": "重試"
 }
 }

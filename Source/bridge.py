@@ -427,6 +427,25 @@ def latest_extension():
  # 应用放在固⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠定文件夹里的扩展版本；扩展发现更新后自己重新载入
  try:return str(json.loads((root/'Download Manager Extension/manifest.json').read_text())['version'])
  except (OSError,ValueError,KeyError,TypeError):return ''
+def glance():
+ # 扩展的小窗⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠口开着时，把应用写好的进度转给它；窗口关掉就结束。应用没开时不去打开它
+ import select,time
+ look=root/'look';now=root/'now.json';inbox=root/'Inbox';last=None;began=time.time();root.mkdir(parents=True,exist_ok=True)
+ while True:
+  look.touch();os.utime(look)
+  try:
+   data=json.loads(now.read_text()) if now.stat().st_mtime>began-5 else None
+  except (OSError,ValueError):data=None
+  if data is not None:
+   if data!=last or time.time()-began>20:send('now',**data);last=data;began=time.time()
+  elif last is not None or time.time()-began>2:
+   if last!=():send('idle')
+   last=();began=time.time()
+  if not select.select([sys.stdin.buffer],[],[],0.6)[0]:continue
+  try:cmd=read_frame()
+  except (struct.error,ValueError,TimeoutError):return
+  if cmd.get('act') in('pause','resume') and re.fullmatch('[A-F0-9-]{36}',str(cmd.get('id'))):
+   inbox.mkdir(parents=True,exist_ok=True);f=inbox/(cmd['id']+'.act');t=f.with_suffix('.new');t.write_text(cmd['act']);t.rename(f)
 def main():
  n=struct.unpack('<I',sys.stdin.buffer.read(4))[0]
  if n>65536:return send('failed')
@@ -455,6 +474,7 @@ def main():
   path.with_suffix('.watch').touch()
   path.with_suffix('.rejoin').touch()
   return wait_task(path,dict(profile=cp['profile'],url=cp['url'],size=cp['size'],_saved=cp))
+ if obj.get('watch'):return glance()
  if obj.get('ping'):
   connected(obj)
   return send('ready' if app.is_dir() else 'failed')

@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Date d’entrée en vigueur : 2027-01-08
+Date d’entrée en vigueur : 2027-01-15
 
 ## En bref
 
@@ -34,11 +34,12 @@ Cette politique s’applique à Download Manager (« l’app ») et à son exten
 - Les comptes que vous enregistrez dans Options → Accès aux sites. Les mots de passe sont dans le trousseau de macOS et ne servent que pour les sites que vous avez choisis. L’identifiant et le mot de passe saisis pour un seul téléchargement ne restent qu’en mémoire, jusqu’à ce que vous quittiez l’app.
 - Les mots de passe d’archives que vous enregistrez. Seul votre compte Mac peut lire ce fichier, mais il n’est pas chiffré.
 - Statistiques : ce qui a été terminé chaque jour depuis chaque site, pendant 400 jours au plus. Vous pouvez les effacer sur leur page.
+- Si vous choisissez de ne garder aucune trace d’un téléchargement, l’app le retire de sa liste, des statistiques et des copies de la liste une fois terminé. Le fichier reste, et le site, votre navigateur ou macOS peuvent encore en garder une trace.
 - La parole utilisée pour les sous-titres. Elle est reconnue sur votre Mac et jamais envoyée. macOS peut télécharger un modèle vocal auprès d’Apple.
 - Les sous-titres sont traduits par macOS sur votre Mac, et l’app n’envoie rien. macOS peut télécharger des langues auprès d’Apple.
 - Si vous autorisez Spotlight à trouver vos téléchargements, l’app transmet à macOS leurs noms, emplacements, sites et notes pour la recherche sur ce Mac. Si vous désactivez cette option, l’app les retire.
 - Les sauvegardes des réglages, enregistrées uniquement où vous le choisissez. Elles contiennent vos abonnements, règles de sites et dossiers : traitez-les comme privées.
-- L’app garde quelques copies récentes de la liste des téléchargements dans le dossier FluxLocal, afin de pouvoir réparer une liste endommagée. Elles peuvent encore mentionner des téléchargements que vous avez supprimés de la liste. Vous pouvez effacer toutes les copies dans Fichier → Restaurer la liste des téléchargements….
+- L’app garde quelques copies récentes de la liste des téléchargements dans le dossier FluxLocal, afin de pouvoir réparer une liste endommagée. Elles peuvent encore mentionner des téléchargements que vous avez supprimés de la liste. Vous pouvez effacer toutes les copies dans Tâches → Sauvegarde et transfert → Restaurer la liste des téléchargements….
 - Les commentaires et descriptions que vous enregistrez contiennent des textes écrits par d’autres personnes, souvent avec leur nom. Respectez leur vie privée si vous transmettez ces fichiers.
 - Un chat en direct enregistré provient du site de la diffusion et contient ce que les spectateurs ont écrit, avec leurs noms. Respectez leur vie privée si vous le transmettez.
 - Le fichier servant à déplacer des téléchargements vers un autre Mac contient les liens et les parties déjà téléchargées. Ne le donnez qu’à des personnes de confiance.
@@ -65,6 +66,7 @@ Pour trouver les vidéos et prendre en charge les téléchargements, l’extensi
 - Lorsque vous enregistrez une vidéo pendant sa lecture, l'extension lit les données vidéo et audio non chiffrées que la page reçoit et les transmet à l'app. Elle ne le fait que pour la vidéo choisie et s'arrête quand vous l'arrêtez ou fermez la page.
 - Si vous choisissez d’enregistrer une page web, l’extension lit ce que la page affiche à ce moment, y compris le contenu visible seulement après connexion, et le transmet à l’app. Les images et polices manquantes sont récupérées sans votre session. Vérifiez le fichier avant de le transmettre.
 - Si Douyin donne à l’extension une adresse qui ne fonctionne que dans son propre lecteur, l’extension ouvre la page de cette vidéo dans un onglet muet en arrière-plan, y lit l’adresse ordinaire et ferme l’onglet.
+- Si vous ouvrez la fenêtre de l’extension pendant que l’app fonctionne, elle affiche les noms et la progression des téléchargements non terminés. L’extension ne les conserve pas.
 
 À quoi sert chaque autorisation :
 
@@ -99,6 +101,7 @@ L'extension ne fonctionne pas dans les fenêtres privées, sauf si vous l'autori
 
 - Quand vous choisissez des fichiers à partir d’un lien, la liste est demandée à GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain ou au serveur que vous avez saisi.
 - Quand vous retirez les passages sponsorisés, les quatre premiers caractères d’une empreinte (SHA-256) de l’identifiant de la vidéo YouTube sont envoyés à sponsor.ajay.app. L’app retrouve votre vidéo sur votre Mac.
+- Les titres choisis par la communauté sont désactivés tant que vous ne les activez pas. Ils envoient à sponsor.ajay.app les quatre premiers caractères d’une empreinte (SHA-256) de l’identifiant de la vidéo YouTube et demandent à YouTube le titre d’origine.
 - Les abonnements consultent chaque adresse à laquelle vous êtes abonné une fois par heure tant que l’app est ouverte.
 - Si vous demandez à être averti quand un fichier change, l’app interroge son site une fois par jour tant qu’elle est ouverte.
 - La recherche de paroles envoie le titre et, s’il est connu, l’artiste à lrclib.net. Les descriptions, les commentaires et les commentaires défilants proviennent du site de la vidéo.
@@ -109,6 +112,7 @@ L'extension ne fonctionne pas dans les fenêtres privées, sauf si vous l'autori
 - Si vous activez la liste publique de trackers, elle est téléchargée depuis GitHub une fois par jour. Les torrents privés ne l’utilisent pas.
 - Si vous activez la vérification de version, l’app demande à GitHub le numéro de la dernière version une fois par jour.
 - Quand vous mettez l’app à jour, elle est téléchargée depuis GitHub. Le moteur vidéo est téléchargé depuis PyPI quand vous cliquez, ou une fois par jour si vous l’activez.
+- La page des fichiers système demande à ipsw.me les modèles et versions d’iPhone et d’iPad, et à Apple les versions de macOS. Les fichiers viennent d’Apple.
 - « Vérifier la connexion » contacte le site du téléchargement. En cas d’échec, l’app ouvre aussi une page de test sur captive.apple.com pour savoir si le problème vient de votre réseau. Télécharger une galerie contacte son site et les serveurs qui hébergent les images.
 - Les modules peuvent contacter les sites qu’ils déclarent. L’app affiche ces sites avant que vous n’ajoutiez un module.
 - Chacun de ces services voit votre adresse IP et l'heure de la requête. L'app n'y joint ni nom, ni adresse e-mail, ni numéro d'appareil. Si vous n'utilisez pas une fonction, son service n'est pas contacté.
@@ -123,6 +127,7 @@ L'extension ne fonctionne pas dans les fenêtres privées, sauf si vous l'autori
 - Les transferts entre deux apps sont chiffrés, sauf si l’autre appareil a désactivé le chiffrement. La page pour navigateurs n’est pas chiffrée, utilisez-la donc uniquement sur des réseaux de confiance.
 - Si vous connectez un NAS, les liens que vous lui envoyez et la liste des téléchargements y sont conservés, et le NAS contacte lui-même les sites. La clé reste dans le dossier FluxLocal jusqu’à ce que vous déconnectiez le NAS. Les requêtes sont signées, mais pas chiffrées. Le serveur n’envoie rien à l’auteur.
 - Si vous activez le podcast pour téléphone, votre Mac propose les fichiers ajoutés sur votre réseau local. Toute personne de ce réseau qui a l’adresse peut les lire et les copier, et la connexion n’est pas chiffrée. Cela cesse lorsque vous désactivez la fonction, retirez les fichiers, révoquez l’accès ou quittez l’app.
+- Si vous laissez une télé ou une tablette lire vos téléchargements, votre Mac propose les vidéos et musiques terminées à votre réseau local. Un nom d’utilisateur et un mot de passe sont exigés, mais la connexion n’est pas chiffrée. Les appareils ne peuvent rien modifier ni supprimer. Cela s’arrête quand vous désactivez la fonction ou quittez l’app.
 - Un assistant IA que vous connectez peut voir votre liste de téléchargements. La politique de confidentialité de son fournisseur s’applique à ce qu’il en fait.
 
 ## 9. Ce que l'app ne fait pas

@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Platí od: 2027-01-08
+Platí od: 2027-01-15
 
 ## Ve zkratce
 
@@ -34,11 +34,12 @@ Tyto zásady se vztahují na Download Manager („aplikace“) a jeho rozšíře
 - Účty uložené v Možnosti → Přihlášení k webům. Hesla jsou v klíčence macOS a používají se jen pro weby, které jste vybrali. Uživatelské jméno a heslo zadané pro jedno stahování zůstávají jen v paměti, dokud aplikaci neukončíte.
 - Uložená hesla k archivům. Tento soubor může číst jen váš účet na Macu, není však zašifrovaný.
 - Statistiky: kolik se každý den dokončilo z každého webu, nejvýše za 400 dní. Můžete je vymazat na jejich stránce.
+- Pokud zvolíte, že po stahování nemá zůstat záznam, aplikace ho po dokončení odstraní ze seznamu, statistik i kopií seznamu. Soubor zůstane a web, prohlížeč nebo macOS mohou záznam stále mít.
 - Řeč pro titulky. Rozpoznává se na vašem Macu a nikdy se nenahrává. macOS může stáhnout jazykový model od společnosti Apple.
 - Titulky překládá macOS na vašem Macu a aplikace nic neodesílá. macOS může stahovat jazyky od společnosti Apple.
 - Pokud dovolíte Spotlightu vyhledávat stažené soubory, aplikace předá macOS jejich názvy, umístění, weby a poznámky pro hledání na tomto Macu. Když to vypnete, aplikace je zase odebere.
 - Zálohy nastavení, které se ukládají jen tam, kam určíte. Obsahují vaše odběry, pravidla webů a složky, proto s nimi zacházejte jako se soukromými.
-- Aplikace uchovává ve složce FluxLocal několik posledních kopií seznamu stahování, aby mohla opravit poškozený seznam. Mohou stále obsahovat stahování, která jste ze seznamu smazali. Všechny kopie můžete smazat v nabídce Soubor → Obnovit seznam stahování….
+- Aplikace uchovává ve složce FluxLocal několik posledních kopií seznamu stahování, aby mohla opravit poškozený seznam. Mohou stále obsahovat stahování, která jste ze seznamu smazali. Všechny kopie můžete smazat v nabídce Úlohy → Záloha a přesun → Obnovit seznam stahování….
 - Uložené komentáře a popisy obsahují texty jiných lidí, často s jejich jmény. Pokud tyto soubory předáváte dál, respektujte jejich soukromí.
 - Uložený živý chat pochází z webu vysílání a obsahuje, co napsali diváci, i s jejich jmény. Pokud ho předáváte dál, respektujte jejich soukromí.
 - Soubor pro přesun stahování na jiný Mac obsahuje odkazy a dosud stažené části. Dávejte ho jen lidem, kterým důvěřujete.
@@ -65,6 +66,7 @@ Aby rozšíření našlo videa a převzalo stahování, potřebuje přístup ke 
 - Když ukládáte video během přehrávání, čte rozšíření nešifrovaná obrazová a zvuková data, která stránka přijímá, a předává je aplikaci. Dělá to jen u videa, které jste vybrali, a skončí, když ukládání zastavíte nebo stránku zavřete.
 - Pokud se rozhodnete uložit webovou stránku, rozšíření přečte, co stránka v tu chvíli zobrazuje, včetně obsahu viditelného jen po přihlášení, a předá to aplikaci. Chybějící obrázky a písma načte bez vašeho přihlášení. Než soubor předáte dál, zkontrolujte jej.
 - Pokud Douyin dá rozšíření adresu, která funguje jen v jeho vlastním přehrávači, rozšíření otevře stránku daného videa na ztlumeném panelu na pozadí, přečte tam běžnou adresu a panel zavře.
+- Když otevřete okno rozšíření a aplikace běží, zobrazí názvy a průběh nedokončených stahování. Rozšíření je neuchovává.
 
 K čemu slouží jednotlivá oprávnění:
 
@@ -99,6 +101,7 @@ V anonymních oknech rozšíření nefunguje, pokud to nepovolíte v nastavení 
 
 - Při výběru souborů z odkazu se seznam souborů vyžádá od služby GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain nebo ze serveru, který jste zadali.
 - Při odstranění sponzorovaných částí se první čtyři znaky otisku (SHA-256) identifikátoru videa na YouTube odešlou na sponsor.ajay.app. Vaše video aplikace dohledá na vašem Macu.
+- Názvy zvolené komunitou jsou vypnuté, dokud je nezapnete. Odesílají na sponsor.ajay.app první čtyři znaky otisku (SHA-256) ID videa z YouTube a ptají se YouTube na původní název.
 - Odběry se připojují ke každé odebírané adrese jednou za hodinu, dokud je aplikace otevřená.
 - Pokud chcete být upozorněni na změnu souboru, aplikace se jednou denně zeptá jeho webu, dokud je otevřená.
 - Při hledání textu písně se na lrclib.net odešle název a, pokud je znám, interpret. Popisy, komentáře a plovoucí komentáře pocházejí z webu videa.
@@ -109,6 +112,7 @@ V anonymních oknech rozšíření nefunguje, pokud to nepovolíte v nastavení 
 - Pokud zapnete veřejný seznam trackerů, stahuje se jednou denně z GitHubu. Soukromé torrenty ho nepoužívají.
 - Pokud zapnete kontrolu verze, aplikace se jednou denně zeptá GitHubu na číslo nejnovější verze.
 - Při aktualizaci se aplikace stahuje z GitHub. Video engine se stahuje z PyPI po kliknutí, nebo jednou denně, pokud to zapnete.
+- Stránka systémových souborů se ptá ipsw.me na modely a verze iPhonu a iPadu a společnosti Apple na verze macOS. Soubory pocházejí od Applu.
 - „Zkontrolovat připojení“ kontaktuje web, ze kterého stahujete. Když to selže, otevře také testovací stránku captive.apple.com, aby zjistila, zda je problém ve vaší síti. Stahování galerie kontaktuje její web a servery s obrázky.
 - Doplňky se mohou připojovat k webům, které uvádějí. Aplikace tyto weby ukáže, než doplněk přidáte.
 - Každá z těchto služeb vidí vaši IP adresu a čas požadavku. Aplikace k němu nepřikládá jméno, e-mailovou adresu ani číslo zařízení. Pokud funkci nepoužíváte, její služba se nekontaktuje.
@@ -123,6 +127,7 @@ V anonymních oknech rozšíření nefunguje, pokud to nepovolíte v nastavení 
 - Přenosy mezi dvěma aplikacemi jsou šifrované, pokud to druhé zařízení nevypnulo. Stránka pro prohlížeče šifrovaná není, proto ji používejte jen v sítích, kterým důvěřujete.
 - Pokud připojíte NAS, odeslané odkazy a seznam stahování se ukládají na něm a k webům se připojuje sám. Klíč zůstává ve složce FluxLocal, dokud NAS neodpojíte. Požadavky jsou podepsané, ale nešifrované. Server autorovi nic neposílá.
 - Pokud zapnete podcast do telefonu, váš Mac nabízí přidané soubory v místní síti. Kdokoli v ní, kdo zná adresu, je může přehrávat a kopírovat, a spojení není šifrované. Skončí to, když funkci vypnete, soubory odeberete, zrušíte přístup nebo ukončíte aplikaci.
+- Pokud povolíte televizi nebo tabletu přehrávat stažené soubory, Mac nabídne hotová videa a hudbu ve vaší místní síti. Je potřeba uživatelské jméno a heslo, ale spojení není šifrované. Zařízení nemohou nic změnit ani smazat. Skončí to, když funkci vypnete nebo aplikaci ukončíte.
 - Asistent AI, kterého připojíte, vidí váš seznam stahování. Na to, co s ním udělá, se vztahují zásady ochrany soukromí jeho poskytovatele.
 
 ## 9. Co aplikace nedělá

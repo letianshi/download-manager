@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Geldig vanaf: 2027-01-08
+Geldig vanaf: 2027-01-15
 
 ## In het kort
 
@@ -34,11 +34,12 @@ Dit beleid geldt voor Download Manager (‘de app’) en de bijbehorende browser
 - Accounts die je bewaart via Opties → Sitelogins. De wachtwoorden staan in de sleutelhanger van macOS en worden alleen gebruikt voor de sites die je hebt gekozen. Een gebruikersnaam en wachtwoord voor één download blijven alleen in het geheugen, tot je de app afsluit.
 - Wachtwoorden voor archieven die je bewaart. Alleen je Mac-account kan dat bestand lezen, maar het is niet versleuteld.
 - Statistieken: hoeveel er per dag van elke site klaar was, maximaal 400 dagen lang. Je kunt ze wissen op hun pagina.
+- Als je geen spoor van een download wilt achterlaten, haalt de app hem na voltooiing uit de lijst, de statistieken en de kopieën van de lijst. Het bestand blijft, en de site, je browser of macOS kan nog een spoor hebben.
 - Spraak voor ondertitels. Die wordt op je Mac herkend en nooit geüpload. macOS kan een spraakmodel van Apple downloaden.
 - Ondertitels worden door macOS op je Mac vertaald en de app uploadt niets. macOS kan talen van Apple downloaden.
 - Als je Spotlight je downloads laat vinden, geeft de app namen, locaties, sites en notities aan macOS door voor zoeken op deze Mac. Zet je dit uit, dan verwijdert de app ze weer.
 - Reservekopieën van de instellingen, alleen op de plek die je kiest. Er staan je abonnementen, siteregels en mappen in, dus behandel ze als privé.
-- De app bewaart enkele recente kopieën van de downloadlijst in de map FluxLocal om een beschadigde lijst te kunnen herstellen. Daarin kunnen nog downloads staan die je uit de lijst hebt verwijderd. Je kunt alle kopieën wissen via Bestand → Downloadlijst herstellen….
+- De app bewaart enkele recente kopieën van de downloadlijst in de map FluxLocal om een beschadigde lijst te kunnen herstellen. Daarin kunnen nog downloads staan die je uit de lijst hebt verwijderd. Je kunt alle kopieën wissen via Taken → Back-up en verhuizen → Downloadlijst herstellen….
 - Reacties en beschrijvingen die je bewaart, bevatten teksten van anderen, vaak met hun naam. Respecteer hun privacy als je deze bestanden doorgeeft.
 - Een bewaarde livechat komt van de site van de stream en bevat wat kijkers schreven, met hun namen. Respecteer hun privacy als je hem doorgeeft.
 - Het bestand om downloads naar een andere Mac te verplaatsen bevat de links en de al gedownloade delen. Geef het alleen aan mensen die je vertrouwt.
@@ -65,6 +66,7 @@ Om video’s te vinden en downloads over te nemen, heeft de extensie toegang nod
 - Als je een video tijdens het afspelen bewaart, leest de extensie de onversleutelde video- en geluidsgegevens die de pagina ontvangt en geeft ze door aan de app. Dat gebeurt alleen voor de video die je hebt gekozen en stopt als je het stopt of de pagina sluit.
 - Als je een webpagina bewaart, leest de extensie wat de pagina op dat moment toont, ook inhoud die alleen na het inloggen zichtbaar is, en geeft die door aan de app. Ontbrekende afbeeldingen en lettertypen worden zonder jouw aanmelding opgehaald. Controleer het bestand voordat je het doorgeeft.
 - Als Douyin de extensie een adres geeft dat alleen in de eigen speler werkt, opent de extensie de pagina van die video in een gedempt tabblad op de achtergrond, leest daar het gewone adres en sluit het tabblad.
+- Als je het venster van de extensie opent terwijl de app draait, toont het de namen en voortgang van onvoltooide downloads. De extensie bewaart ze niet.
 
 Waar elke toestemming voor dient:
 
@@ -99,6 +101,7 @@ De extensie werkt niet in privévensters, tenzij je dat in de browserinstellinge
 
 - Als je bestanden uit een link kiest, wordt de bestandslijst opgevraagd bij GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain of de server die je hebt ingevoerd.
 - Als je gesponsorde stukken verwijdert, worden de eerste vier tekens van een vingerafdruk (SHA-256) van de YouTube-video-ID naar sponsor.ajay.app gestuurd. De app zoekt jouw video op je Mac op.
+- Titels van de gemeenschap staan uit tot je ze aanzet. Dan gaan de eerste vier tekens van een vingerafdruk (SHA-256) van de YouTube-video-ID naar sponsor.ajay.app en wordt YouTube om de oorspronkelijke titel gevraagd.
 - Abonnementen controleren elk adres waarop je bent geabonneerd één keer per uur zolang de app open is.
 - Als je bericht wilt krijgen wanneer een bestand verandert, vraagt de app dit één keer per dag na bij de website, zolang de app open is.
 - Bij het opzoeken van songteksten worden de titel en, indien bekend, de artiest naar lrclib.net gestuurd. Beschrijvingen, reacties en zwevende reacties komen van de site van de video.
@@ -109,6 +112,7 @@ De extensie werkt niet in privévensters, tenzij je dat in de browserinstellinge
 - Als je de openbare trackerlijst aanzet, wordt die één keer per dag van GitHub gedownload. Privétorrents gebruiken die niet.
 - Als je de versiecontrole aanzet, vraagt de app GitHub één keer per dag naar het nieuwste versienummer.
 - Als je de app bijwerkt, wordt die van GitHub gedownload. De video-engine wordt van PyPI gedownload als je klikt, of één keer per dag als je dat aanzet.
+- De pagina voor systeembestanden vraagt ipsw.me om modellen en versies van iPhone en iPad, en Apple om versies van macOS. De bestanden komen van Apple.
 - ‘Verbinding controleren’ maakt verbinding met de site van de download. Lukt dat niet, dan opent de app ook een testpagina op captive.apple.com om te zien of het probleem in je netwerk zit. Bij het downloaden van een galerij wordt verbinding gemaakt met de site en de servers met de afbeeldingen.
 - Plug-ins kunnen verbinding maken met de sites die ze opgeven. De app toont die sites voordat je een plug-in toevoegt.
 - Elk van deze diensten ziet je IP-adres en het tijdstip van het verzoek. De app stuurt geen naam, e-mailadres of apparaatnummer mee. Gebruik je een functie niet, dan wordt er geen contact gemaakt met de dienst erachter.
@@ -123,6 +127,7 @@ De extensie werkt niet in privévensters, tenzij je dat in de browserinstellinge
 - Overdrachten tussen twee apps zijn versleuteld, tenzij het andere apparaat dat heeft uitgezet. De pagina voor browsers is niet versleuteld, dus gebruik die alleen op netwerken die je vertrouwt.
 - Als je een NAS verbindt, worden de links die je stuurt en de downloadlijst daar bewaard, en maakt de NAS zelf verbinding met de sites. De sleutel blijft in de map FluxLocal tot je de NAS loskoppelt. Verzoeken zijn ondertekend maar niet versleuteld. De server stuurt niets naar de auteur.
 - Als je de podcast voor je telefoon inschakelt, biedt je Mac de toegevoegde bestanden aan op je lokale netwerk. Iedereen daar met het adres kan ze afspelen en kopiëren, en de verbinding is niet versleuteld. Dat stopt als je de functie uitzet, de bestanden weghaalt, de toegang intrekt of de app afsluit.
+- Als je een tv of tablet je downloads laat afspelen, biedt je Mac voltooide video’s en muziek aan op je lokale netwerk. Een gebruikersnaam en wachtwoord zijn nodig, maar de verbinding is niet versleuteld. Apparaten kunnen niets wijzigen of verwijderen. Dit stopt als je het uitzet of de app afsluit.
 - Een AI-assistent die je koppelt, kan je downloadlijst zien. Voor wat die ermee doet, geldt het privacybeleid van de aanbieder.
 
 ## 9. Wat de app niet doet

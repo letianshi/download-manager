@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Gültig ab: 2027-01-08
+Gültig ab: 2027-01-15
 
 ## Kurz gesagt
 
@@ -34,11 +34,12 @@ Diese Erklärung gilt für Download Manager („die App“) und die zugehörige 
 - Konten, die Sie unter Optionen → Website-Logins speichern. Die Passwörter liegen im Schlüsselbund von macOS und werden nur für die Websites verwendet, die Sie gewählt haben. Benutzername und Passwort für einen einzelnen Download bleiben nur im Arbeitsspeicher, bis Sie die App beenden.
 - Passwörter für Archive, die Sie speichern. Nur Ihr Mac-Account kann die Datei lesen, sie ist aber nicht verschlüsselt.
 - Statistik: wie viel pro Tag von jeder Website fertig wurde, bis zu 400 Tage lang. Sie können sie auf ihrer Seite löschen.
+- Wenn Sie zu einem Download keinen Eintrag behalten möchten, entfernt ihn die App nach Abschluss aus Liste, Statistik und Kopien der Liste. Die Datei bleibt, und Website, Browser oder macOS können weiterhin einen Eintrag haben.
 - Sprache für Untertitel. Sie wird auf Ihrem Mac erkannt und nie hochgeladen. macOS lädt eventuell ein Sprachmodell von Apple.
 - Untertitel werden von macOS auf Ihrem Mac übersetzt, und die App lädt nichts hoch. macOS kann Sprachen von Apple laden.
 - Wenn Spotlight Ihre Downloads finden darf, übergibt die App macOS deren Namen, Speicherorte, Websites und Notizen für die Suche auf diesem Mac. Schalten Sie dies aus, entfernt die App sie wieder.
 - Sicherungen der Einstellungen, die nur dort gespeichert werden, wo Sie es wollen. Sie enthalten Ihre Abos, Website-Regeln und Ordner. Behandeln Sie sie also vertraulich.
-- Die App behält im Ordner FluxLocal einige aktuelle Kopien der Download-Liste, um eine beschädigte Liste reparieren zu können. Darin können noch Downloads stehen, die Sie aus der Liste gelöscht haben. Unter Datei → Download-Liste wiederherstellen… können Sie alle Kopien löschen.
+- Die App behält im Ordner FluxLocal einige aktuelle Kopien der Download-Liste, um eine beschädigte Liste reparieren zu können. Darin können noch Downloads stehen, die Sie aus der Liste gelöscht haben. Unter Aufgaben → Backup und Umzug → Download-Liste wiederherstellen… können Sie alle Kopien löschen.
 - Gesicherte Kommentare und Beschreibungen enthalten Texte anderer Personen, oft mit deren Namen. Achten Sie deren Privatsphäre, wenn Sie diese Dateien weitergeben.
 - Ein gesicherter Livechat stammt von der Website des Streams und enthält, was Zuschauer geschrieben haben, samt ihren Namen. Achten Sie deren Privatsphäre, wenn Sie ihn weitergeben.
 - Die Datei zum Umziehen von Downloads auf einen anderen Mac enthält die Links und die schon geladenen Teile. Geben Sie sie nur Personen, denen Sie vertrauen.
@@ -65,6 +66,7 @@ Um Videos zu finden und Downloads zu übernehmen, braucht die Erweiterung Zugrif
 - Wenn Sie ein Video während der Wiedergabe speichern, liest die Erweiterung die unverschlüsselten Bild- und Tondaten, die die Seite empfängt, und gibt sie an die App weiter. Das geschieht nur für das gewählte Video und endet, wenn Sie es stoppen oder die Seite schließen.
 - Wenn Sie eine Webseite sichern, liest die Erweiterung, was die Seite in diesem Moment zeigt, auch Inhalte, die nur nach der Anmeldung sichtbar sind, und gibt es an die App weiter. Fehlende Bilder und Schriften holt sie ohne Ihre Anmeldung. Prüfen Sie die Datei, bevor Sie sie weitergeben.
 - Wenn Douyin der Erweiterung eine Adresse gibt, die nur im eigenen Player funktioniert, öffnet die Erweiterung die Seite dieses Videos in einem stummen Tab im Hintergrund, liest dort die normale Adresse und schließt den Tab.
+- Wenn Sie das Fenster der Erweiterung öffnen, während die App läuft, zeigt es Namen und Fortschritt unfertiger Downloads. Die Erweiterung speichert sie nicht.
 
 Wofür jede Berechtigung da ist:
 
@@ -99,6 +101,7 @@ In privaten Fenstern arbeitet die Erweiterung nicht, es sei denn, Sie erlauben e
 
 - Wenn Sie Dateien aus einem Link auswählen, wird die Dateiliste bei GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain oder dem von Ihnen angegebenen Server abgefragt.
 - Beim Entfernen von Sponsorenabschnitten werden die ersten vier Zeichen eines Fingerabdrucks (SHA-256) der YouTube-Video-ID an sponsor.ajay.app gesendet. Die App sucht Ihr Video auf Ihrem Mac heraus.
+- Von Nutzern gewählte Titel sind ausgeschaltet, bis Sie sie einschalten. Dabei gehen die ersten vier Zeichen eines Fingerabdrucks (SHA-256) der YouTube-Video-ID an sponsor.ajay.app, und YouTube wird nach dem ursprünglichen Titel gefragt.
 - Abos fragen jede abonnierte Adresse einmal pro Stunde ab, solange die App geöffnet ist.
 - Wenn Sie über Änderungen an einer Datei benachrichtigt werden möchten, fragt die App bei deren Website einmal am Tag nach, solange sie geöffnet ist.
 - Bei der Suche nach Liedtexten werden der Titel und, falls bekannt, der Interpret an lrclib.net gesendet. Beschreibungen, Kommentare und Bullet-Kommentare stammen von der Website des Videos.
@@ -109,6 +112,7 @@ In privaten Fenstern arbeitet die Erweiterung nicht, es sei denn, Sie erlauben e
 - Wenn Sie die öffentliche Trackerliste einschalten, wird sie einmal am Tag von GitHub geladen. Private Torrents nutzen sie nicht.
 - Wenn Sie die Versionsprüfung einschalten, fragt die App GitHub einmal am Tag nach der neuesten Versionsnummer.
 - Wenn Sie die App aktualisieren, wird sie von GitHub geladen. Die Video-Engine wird von PyPI geladen, wenn Sie klicken, oder einmal täglich, wenn Sie das einschalten.
+- Die Seite für Systemdateien fragt ipsw.me nach Modellen und Versionen für iPhone und iPad und Apple nach macOS-Versionen. Die Dateien kommen von Apple.
 - „Verbindung prüfen“ kontaktiert die Website des Downloads. Schlägt das fehl, öffnet die App zusätzlich eine Testseite auf captive.apple.com, um herauszufinden, ob das Problem in Ihrem Netzwerk liegt. Beim Laden einer Galerie werden deren Website und die Server mit den Bildern kontaktiert.
 - Plug-ins können die Websites kontaktieren, die sie angeben. Die App zeigt diese Websites, bevor Sie ein Plug-in hinzufügen.
 - Jeder dieser Dienste sieht Ihre IP-Adresse und den Zeitpunkt der Anfrage. Die App sendet dabei weder Namen noch E-Mail-Adresse noch Gerätenummer mit. Nutzen Sie eine Funktion nicht, wird ihr Dienst nicht kontaktiert.
@@ -123,6 +127,7 @@ In privaten Fenstern arbeitet die Erweiterung nicht, es sei denn, Sie erlauben e
 - Übertragungen zwischen zwei Apps sind verschlüsselt, sofern das andere Gerät dies nicht ausgeschaltet hat. Die Seite für Browser ist nicht verschlüsselt. Verwenden Sie sie nur in Netzwerken, denen Sie vertrauen.
 - Wenn Sie ein NAS verbinden, werden die gesendeten Links und die Downloadliste dort gespeichert, und das NAS verbindet sich selbst mit den Websites. Der Schlüssel bleibt im Ordner FluxLocal, bis Sie das NAS trennen. Anfragen sind signiert, aber nicht verschlüsselt. Der Server sendet nichts an den Autor.
 - Wenn Sie den Podcast fürs Handy einschalten, bietet Ihr Mac die hinzugefügten Dateien in Ihrem lokalen Netzwerk an. Wer dort die Adresse kennt, kann sie abspielen und kopieren, und die Verbindung ist nicht verschlüsselt. Das endet, wenn Sie die Funktion ausschalten, die Dateien entfernen, den Zugriff aufheben oder die App beenden.
+- Wenn Sie einem Fernseher oder Tablet erlauben, Ihre Downloads abzuspielen, bietet Ihr Mac fertige Videos und Musik im lokalen Netzwerk an. Benutzername und Passwort sind nötig, die Verbindung ist aber nicht verschlüsselt. Geräte können nichts ändern oder löschen. Das endet, wenn Sie es ausschalten oder die App beenden.
 - Ein KI-Assistent, den Sie verbinden, kann Ihre Download-Liste sehen. Für das, was er damit macht, gilt die Datenschutzerklärung seines Anbieters.
 
 ## 9. Was die App nicht tut

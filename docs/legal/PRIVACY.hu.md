@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Hatályos: 2027-01-08
+Hatályos: 2027-01-15
 
 ## Röviden
 
@@ -34,11 +34,12 @@ Ez a tájékoztató a Download Manager appra („az app”) és annak böngész�
 - Az itt mentett fiókok: Beállítások → Webhely-bejelentkezések. A jelszavak a macOS kulcskarikáján vannak, és csak az Ön által választott webhelyekhez használja őket az app. Az egyetlen letöltéshez megadott felhasználónév és jelszó csak a memóriában marad, amíg ki nem lép az appból.
 - A mentett archívumjelszavak. Ezt a fájlt csak az Ön Mac-fiókja olvashatja, de nincs titkosítva.
 - Statisztikák: naponta mennyi letöltés fejeződött be az egyes webhelyekről, legfeljebb 400 napig. A saját oldalukon törölheti őket.
+- Ha úgy dönt, hogy egy letöltésnek ne maradjon nyoma, az alkalmazás a befejezés után eltávolítja a listáról, a statisztikából és a lista másolataiból. A fájl megmarad, és a webhelynél, a böngészőben vagy a macOS-ben még lehet róla bejegyzés.
 - A feliratokhoz használt beszéd. A felismerés az Ön Macjén történik, a hang soha nem kerül feltöltésre. A macOS letölthet egy beszédmodellt az Apple kiszolgálóiról.
 - A feliratokat a macOS fordítja le az Ön Macjén, az app semmit sem tölt fel. A macOS nyelveket tölthet le az Apple szervereiről.
 - Ha engedi, hogy a Spotlight megtalálja a letöltéseit, az alkalmazás átadja a macOS-nek a nevüket, helyüket, webhelyüket és jegyzeteiket az ezen a Macen végzett kereséshez. Kikapcsoláskor az alkalmazás eltávolítja őket.
 - A beállítások biztonsági másolatai, amelyek csak oda kerülnek, ahová Ön választja. Tartalmazzák a feliratkozásokat, a webhelyszabályokat és a mappákat, ezért kezelje őket bizalmasan.
-- Az alkalmazás a FluxLocal mappában megőrzi a letöltési lista néhány friss másolatát, hogy meg tudja javítani a sérült listát. Ezekben még szerepelhetnek a listából törölt letöltések. Az összes másolatot a Fájl → Letöltési lista visszaállítása… menüpontban törölheti.
+- Az alkalmazás a FluxLocal mappában megőrzi a letöltési lista néhány friss másolatát, hogy meg tudja javítani a sérült listát. Ezekben még szerepelhetnek a listából törölt letöltések. Az összes másolatot a Feladatok → Mentés és átköltöztetés → Letöltési lista visszaállítása… menüpontban törölheti.
 - A mentett hozzászólások és leírások mások szövegeit tartalmazzák, gyakran a nevükkel együtt. Tartsa tiszteletben a magánszférájukat, ha továbbadja ezeket a fájlokat.
 - A mentett élő csevegés a közvetítés webhelyéről származik, és a nézők üzeneteit tartalmazza a nevükkel együtt. Ha továbbadja, tartsa tiszteletben a magánszférájukat.
 - A letöltések másik Macre költöztetéséhez készült fájl tartalmazza a hivatkozásokat és az eddig letöltött részeket. Csak megbízható embereknek adja oda.
@@ -65,6 +66,7 @@ A videók megtalálásához és a letöltések átvételéhez a bővítménynek 
 - Amikor lejátszás közben ment videót, a böngészőbővítmény beolvassa az oldal által fogadott titkosítatlan kép- és hangadatokat, és átadja az appnak. Ezt csak a kiválasztott videónál teszi, és leáll, ha megállítja vagy bezárja az oldalt.
 - Ha weboldalt ment, a bővítmény beolvassa, amit az oldal abban a pillanatban mutat, a csak bejelentkezés után látható tartalmat is, és átadja az appnak. A hiányzó képeket és betűtípusokat az Ön bejelentkezése nélkül kéri le. Ellenőrizze a fájlt, mielőtt továbbadja.
 - Ha a Douyin olyan címet ad a bővítménynek, amely csak a saját lejátszójában működik, a bővítmény némított háttérlapon megnyitja a videó oldalát, kiolvassa onnan a rendes címet, majd bezárja a lapot.
+- Ha megnyitja a bővítmény ablakát, miközben az alkalmazás fut, az megmutatja a befejezetlen letöltések nevét és állapotát. A bővítmény ezeket nem őrzi meg.
 
 Mire szolgálnak az engedélyek:
 
@@ -99,6 +101,7 @@ A böngészőbővítmény privát ablakban nem működik, hacsak nem engedi a b�
 
 - Amikor egy linkből választ fájlokat, az app a GitHub, a Hugging Face, az Internet Archive, a Google Drive, a pixeldrain vagy a megadott kiszolgáló fájllistáját kéri le.
 - A szponzorált részek eltávolításakor a YouTube-videó azonosítójából képzett ujjlenyomat (SHA-256) első négy karaktere kerül a sponsor.ajay.app címre. Az app az Ön Macjén keresi ki a megfelelő videót.
+- A közösség által választott címek ki vannak kapcsolva, amíg be nem kapcsolja őket. Ekkor a YouTube-videó azonosítójából készült ujjlenyomat (SHA-256) első négy karaktere a sponsor.ajay.app címre kerül, az eredeti címet pedig a YouTube-tól kérdezzük le.
 - A feliratkozások óránként egyszer ellenőrzik az összes címet, amíg az app nyitva van.
 - Ha értesítést kér egy fájl változásáról, az app naponta egyszer lekérdezi a fájl webhelyét, amíg nyitva van.
 - Dalszöveg keresésekor a cím és – ha ismert – az előadó elküldésre kerül az lrclib.net oldalra. A leírások, hozzászólások és úszó hozzászólások a videó webhelyéről származnak.
@@ -109,6 +112,7 @@ A böngészőbővítmény privát ablakban nem működik, hacsak nem engedi a b�
 - Ha bekapcsolja a nyilvános trackerlistát, az naponta egyszer letöltődik a GitHub webhelyéről. A privát torrentek nem használják.
 - Ha bekapcsolja a verzióellenőrzést, az app naponta egyszer lekérdezi a legújabb verziószámot a GitHub webhelyéről.
 - Az app frissítésekor az új verzió a GitHub oldaláról töltődik le. A videómotor a PyPI oldaláról töltődik le kattintásra, vagy naponta egyszer, ha ezt bekapcsolja.
+- A rendszerfájlok oldala az iPhone- és iPad-modelleket és -verziókat az ipsw.me webhelytől, a macOS-verziókat az Apple-től kérdezi le. A fájlok az Apple-től érkeznek.
 - A(z) „Kapcsolat ellenőrzése” a letöltés webhelyéhez kapcsolódik. Ha ez nem sikerül, megnyit egy tesztoldalt is a captive.apple.com címen, hogy kiderüljön, az Ön hálózatában van-e a hiba. Galéria letöltésekor az app annak webhelyéhez és a képeket tároló szerverekhez kapcsolódik.
 - A bővítmények az általuk megadott webhelyekhez csatlakozhatnak. Az app a bővítmény hozzáadása előtt megmutatja ezeket.
 - Ezek a szolgáltatások mind látják az IP-címét és a kérés időpontját. Az app nem küld mellé nevet, e-mail-címet vagy eszközszámot. Ha egy funkciót nem használ, az app nem lép kapcsolatba a szolgáltatásával.
@@ -123,6 +127,7 @@ A böngészőbővítmény privát ablakban nem működik, hacsak nem engedi a b�
 - Két app között az átvitel titkosított, hacsak a másik eszközön ki nem kapcsolták. A böngészőknek szánt oldal nem titkosított, ezért csak megbízható hálózaton használja.
 - Ha NAS-t csatlakoztat, az elküldött hivatkozások és a letöltési lista azon tárolódnak, és a NAS maga kapcsolódik a webhelyekhez. A kulcs a FluxLocal mappában marad, amíg le nem választja a NAS-t. A kérések aláírtak, de nem titkosítottak. A kiszolgáló semmit sem küld a szerzőnek.
 - Ha bekapcsolja a telefonra szánt podcastot, a Mac a helyi hálózaton elérhetővé teszi a hozzáadott fájlokat. Ott bárki, aki ismeri a címet, lejátszhatja és lemásolhatja őket, és a kapcsolat nem titkosított. Ez megszűnik, ha kikapcsolja a funkciót, eltávolítja a fájlokat, visszavonja a hozzáférést vagy kilép az alkalmazásból.
+- Ha engedélyezi, hogy egy tévé vagy táblagép lejátssza a letöltéseit, a Mac a kész videókat és zenéket elérhetővé teszi a helyi hálózaton. Felhasználónév és jelszó szükséges, de a kapcsolat nem titkosított. Az eszközök semmit sem módosíthatnak vagy törölhetnek. Ez véget ér, amikor kikapcsolja, vagy kilép az alkalmazásból.
 - A csatlakoztatott MI-asszisztens láthatja a letöltési listát. Arra, hogy mit tesz vele, a szolgáltatója adatvédelmi szabályzata vonatkozik.
 
 ## 9. Amit az app nem tesz

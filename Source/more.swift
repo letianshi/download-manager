@@ -46,8 +46,10 @@ struct LiveFields:View{
  private func long(_ s:Int)->String{s%3600==0 ? tr("\(s/3600) 小时"):tr("\(s/60) 分钟")}
  var body:some View{
   // 设过限制⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠的打开着，免得忘了
-  FoldGroup("直播录制",open:open ?? !(m.video.stop==nil && m.video.last==nil && m.video.split==nil)){
+  FoldGroup("直播录制",open:open ?? !(m.video.stop==nil && m.video.last==nil && m.video.split==nil && m.video.start != true)){
    VStack(alignment:.leading,spacing:8){
+    Toggle("从头开始录",isOn:Binding(get:{m.video.start==true},set:{m.video.start=$0 ? true:nil}))
+    if m.video.start==true{Text("网站保留了回看内容时才有用，否则从现在开始录。").font(.caption).foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)}
     Picker("录够就停",selection:pick(\.stop)){Text("不限").tag(0);ForEach([1800,3600,7200,10800,21600,43200],id:\.self){Text(verbatim:long($0)).tag($0)}}.fixedSize()
     Picker("只留最近",selection:pick(\.last)){Text("全部").tag(0);ForEach([600,1800,3600,7200],id:\.self){Text(verbatim:long($0)).tag($0)}}.fixedSize()
     Picker("分成几个文件，每个",selection:pick(\.split)){Text("不分").tag(0);ForEach([900,1800,3600,7200],id:\.self){Text(verbatim:long($0)).tag($0)}}.fixedSize()
@@ -128,25 +130,13 @@ extension Model{
   let l=items.filter{$0.row?.id==id && $0.file != nil && !Lost.gone.contains($0.id)}.sorted{$0.row!.at<$1.row!.at};guard let f=l.first,let dir=f.file?.deletingLastPathComponent() else{return}
   _=try? Tunes.save(f.row!.title,id.uuidString,l.map{(($0.file!.lastPathComponent as NSString).deletingPathExtension,$0.file!)},dir)
  }
- private func media(_ x:Item)->[Item]{(selected.contains(x.id) ? visible.filter{selected.contains($0.id)}:[x]).filter{$0.file.map{!$0.hasDirectoryPath && ["视频","音乐"].contains(classify($0.lastPathComponent))}==true}}
- @ViewBuilder func moreMenu(_ x:Item)->some View{
-  if let f=x.file{
-   let folder=f.hasDirectoryPath || x.gallery==true,l=(selected.contains(x.id) ? chosen:[x]).filter{$0.file.map(Pictures.fits)==true}
-   if Pictures.fits(f) && !folder || x.gallery==true{Menu("转换图片"){ForEach(["jpg","png","heic"],id:\.self){k in Button{for y in l.isEmpty ? [x]:l{self.process(y){[try Pictures.convert($0,k)]}}}label:{Text(verbatim:k=="jpg" ? "JPEG":k.uppercased())}}}}
-   if x.gallery==true{Button("打包成漫画（CBZ）"){self.process(x){[try Pictures.pack($0,"cbz")]}};Button("合成一个 PDF"){self.process(x){[try Pictures.pack($0,"pdf")]}}}
-   else if l.count>1{Button("打包成漫画（CBZ）"){self.bind(l,"cbz")};Button("合成一个 PDF"){self.bind(l,"pdf")}}
-   let songs=media(x)
-   if songs.count>1{Button("做成播放列表文件…"){self.makeList(songs)}}
-   if songs.contains(where:{classify($0.file!.lastPathComponent)=="音乐"}){Button("合成有声书…"){BookDraft.shared.open(songs.compactMap(\.file))}}
-   if prefs.depot?.place != nil{Button("上传到自己的服务器"){for y in self.selected.contains(x.id) ? self.chosen:[x] where y.file != nil{self.send(y)}}}
-  }else if active[x.id]==nil,x.stream != true,x.torrent != true,x.sessionSource != true,!x.waiting,Relic.fits(x.url){Button("去互联网档案馆找旧副本…"){self.relic(x)}}
- }
+ func media(_ x:Item)->[Item]{(selected.contains(x.id) ? visible.filter{selected.contains($0.id)}:[x]).filter{$0.file.map{!$0.hasDirectoryPath && ["视频","音乐"].contains(classify($0.lastPathComponent))}==true}}
  // 按列表里看到的顺序
- private func bind(_ l:[Item],_ kind:String){
+ func bind(_ l:[Item],_ kind:String){
   let ids=Set(l.map(\.id)),all=visible.filter{ids.contains($0.id)}.compactMap(\.file);guard let one=l.first,let first=all.first,let s=ask(kind=="pdf" ? "合成一个 PDF":"打包成漫画（CBZ）","文件名",first.deletingPathExtension().lastPathComponent) else{return}
   let to=first.deletingLastPathComponent().appendingPathComponent(Torrent.fileName(s.isEmpty ? "images":s)+"."+kind);process(one){_ in [kind=="pdf" ? try Pictures.pdf(all,to):try Pictures.cbz(all,to)]}
  }
- private func makeList(_ l:[Item]){
+ func makeList(_ l:[Item]){
   let all=l.compactMap(\.file);guard let f=all.first,let s=ask("做成播放列表文件…","文件名",f.deletingLastPathComponent().lastPathComponent) else{return}
   do{let u=try Tunes.save(Torrent.fileName(s.isEmpty ? "playlist":s),UUID().uuidString,all.map{($0.deletingPathExtension().lastPathComponent,$0)},f.deletingLastPathComponent());NSWorkspace.shared.activateFileViewerSelecting([u])}catch{NSApp.presentError(error)}
  }

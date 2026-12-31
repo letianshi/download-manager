@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Effective⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ date: 2027-01-08
+Effective⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ date: 2027-01-15
 
 ## In short
 
@@ -34,11 +34,12 @@ This policy covers Download Manager (“the app”) and its browser extension.
 - Accounts you save under Options → Site logins. The passwords are in the macOS keychain and are used only for the sites you chose. A user name and password entered for a single download stay in memory only, until you quit the app.
 - Archive passwords you save. Only your Mac account can read the file, but it isn't encrypted.
 - Statistics: how much finished each day from each site, for up to 400 days. You can clear them on their page.
+- If you choose to leave no record of a download, the app removes it from its list, statistics and copies of the list when it finishes. The file stays, and the site, your browser or macOS may still have a record.
 - Speech for subtitles. It is recognised on your Mac and never uploaded. macOS may download a speech model from Apple.
 - Subtitles are translated by macOS on your Mac, and the app uploads nothing. macOS may download languages from Apple.
 - If you let Spotlight find your downloads, the app gives macOS their names, locations, sites and notes for search on this Mac. When you turn this off, the app removes them again.
 - Settings backups, saved only where you choose. They list your subscriptions, site rules and folders, so treat them as private.
-- The app keeps several recent copies of the download list in the FluxLocal folder, so that it can repair a damaged list. They may still name downloads that you have deleted from the list. You can delete all copies under File → Restore download list….
+- The app keeps several recent copies of the download list in the FluxLocal folder, so that it can repair a damaged list. They may still name downloads that you have deleted from the list. You can delete all copies under Tasks → Backup and transfer → Restore download list….
 - Comments and descriptions you save contain what other people wrote, often with their names. Respect their privacy if you pass these files on.
 - A saved live chat comes from the site of the stream and contains what viewers wrote, with their names. Respect their privacy if you pass it on.
 - The file for moving downloads to another Mac contains the links and the parts downloaded so far. Give it only to people you trust.
@@ -65,6 +66,7 @@ To find v⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​�
 - When you save a video while it plays, the extension reads the unencrypted video and sound data that the page receives and passes it to the app. It does so only for the video you chose, and it stops when you stop it or close the page.
 - If you choose to save a web page, the extension reads what the page shows at that moment, including content visible only after you sign in, and passes it to the app. It fetches missing pictures and fonts without your sign-in. Check the file before you pass it on.
 - If Douyin gives the extension an address that only works in its own player, the extension opens the page of that video in a muted background tab, reads the ordinary address there and closes the tab.
+- If you open the extension’s window while the app is running, it shows the names and progress of unfinished downloads. The extension doesn't keep them.
 
 What each permission is for:
 
@@ -99,6 +101,7 @@ The extension doesn't work in private windows unless you allow it in the browser
 
 - Choosing files from a link asks GitHub, Hugging Face, Internet Archive, Google Drive, pixeldrain or the server you entered for the file list.
 - Removing sponsor segments sends the first four characters of a fingerprint (SHA-256) of the YouTube video ID to sponsor.ajay.app. The app picks out your video on your Mac.
+- Crowd-sourced titles are off until you turn them on. They send the first four characters of a fingerprint (SHA-256) of the YouTube video ID to sponsor.ajay.app and ask YouTube for the original title.
 - Subscriptions contact each address you subscribed to once an hour while the app is open.
 - If you ask to be told when a file changes, the app checks its site once a day while it is open.
 - Looking up lyrics sends the song title and, if known, the artist to lrclib.net. Descriptions, comments and bullet comments come from the site of the video.
@@ -109,6 +112,7 @@ The extension doesn't work in private windows unless you allow it in the browser
 - If you turn on the public tracker list, it is downloaded from GitHub once a day. Private torrents don't use it.
 - If you turn on the version check, the app asks GitHub for the latest version number once a day.
 - When you update the app, it is downloaded from GitHub. The video engine is downloaded from PyPI when you click, or once a day if you turn that on.
+- The page for system files asks ipsw.me for iPhone and iPad models and versions, and Apple for macOS versions. The files come from Apple.
 - “Check connection” contacts the site of the download. If that fails, it also opens a test page at captive.apple.com to find out whether the problem is in your network. Downloading a gallery contacts its site and the servers that hold the images.
 - Plug-ins can contact the sites they declare. The app shows these sites before you add a plug-in.
 - Each of these services sees your IP address and the time of the request. The app sends no name, email address or device number with it. If you don't use a feature, its service isn't contacted.
@@ -123,6 +127,7 @@ The extension doesn't work in private windows unless you allow it in the browser
 - Transfers between two apps are encrypted unless the other device has turned that off. The page for browsers isn't encrypted, so use it only on networks you trust.
 - If you connect a NAS, the links you send it and the download list are stored there, and the NAS contacts the sites itself. The key stays in the FluxLocal folder until you disconnect the NAS. Requests are signed but not encrypted. The server sends nothing to the author.
 - If you turn on the podcast for your phone, your Mac offers the files you added to your local network. Anyone there who has the address can play and copy them, and the connection isn't encrypted. This ends when you turn it off, remove the files, revoke access or quit the app.
+- If you let a TV or tablet play your downloads, your Mac offers finished videos and music to your local network. A user name and password are required, but the connection isn't encrypted. Devices can't change or delete anything. This ends when you turn it off or quit the app.
 - An AI assistant you connect can see your download list. Its provider's privacy policy applies to what it does with it.
 
 ## 9. What the app doesn't do

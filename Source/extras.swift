@@ -3,7 +3,7 @@ import SwiftUI
 import AppKit
 
 var engineTools:FileTools.Engine{FileTools.Engine(python:python,script:(Bundle.main.resourceURL ?? Bundle.main.bundleURL).appendingPathComponent("engine.py"),modules:EngineStore.modules)}
-private var busy=Set<UUID>()
+var busy=Set<UUID>()
 extension Model{
  // 上次退出⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠时没处理完的，恢复为已完成
  func clearBusy(){for i in items.indices where items[i].file != nil && items[i].state=="已完成 · 正在处理…"{items[i].state="已完成"}}
@@ -68,22 +68,5 @@ extension Model{
    if file{x.row=Row(id:id,title:name,at:n)}
    x.queued=true;x.queueName=q;arrange(&x);enqueue(x)
   }
- }
- @ViewBuilder func fileMenu(_ x:Item)->some View{
-  if let f=x.file,!f.hasDirectoryPath{
-   Divider()
-   self.castMenu(x)
-   Button("核对文件…"){self.verify(x)}
-   Button("计算校验值…"){Sums.shared.open(x)}
-   if FileTools.archive(f) != nil{Button("解压"){self.unpack(x)}}
-   if ["视频","音乐"].contains(classify(f.lastPathComponent)){Button("自动生成字幕…"){self.caption(x)};Button("翻译字幕…"){self.translate(x)};Button("按章节拆成多个文件"){self.chapters(x)};self.sideMenu(x);self.studioMenu(x)}
-   if classify(f.lastPathComponent)=="视频"{
-    self.soundMenu(x)
-    self.videoMenu(x)
-    if x.stream==true{Button("下载字幕"){self.process(x){try FileTools.subtitles(x.url,x.referer,$0,engineTools)}}}
-   }
-  }
-  moreMenu(x)
-  macMenu(x)
  }
 }

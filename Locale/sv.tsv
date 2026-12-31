@@ -1110,3 +1110,68 @@ http 不加密，只能用在自己家里的网络。	http är inte krypterat oc
 正在保存，请稍后再试	Sparar redan. Försök igen om en stund.
 正在从视频页取下载地址…	Hämtar adressen från videons sida…
 @menuText	Spara sidans text med Download Manager
+修改筛选词…	Redigera nyckelord…
+筛选	Filtrera
+不连接的 IP	Blockerade IP-adresser
+不连接的 IP…	Blockerade IP-adresser…
+需要登录或已过期	Inloggning krävs eller länken har gått ut
+服务器返回 {}	Serverns svar: {}
+没有可以朗读的文字	Det finns ingen text att läsa upp
+YouTube 视频换成网友投票选出的标题（DeArrow）	Använd titlar som användare valt för YouTube-videor (DeArrow)
+用来去掉夸张的标题。会把视频编号的加密摘要前四位发给 sponsor.ajay.app，自己改过名字的不会换。	Ersätter klickbetestitlar. De fyra första tecknen i en hash av video-ID:t skickas till sponsor.ajay.app. Namn du själv har skrivit behålls.
+没有在这个网页里找到视频	Ingen video hittades på sidan
+边下边看	Spela upp under hämtning
+打开原网页重新获取地址	Öppna källsidan för att få en ny länk
+下载网页里的视频，或 m3u8、mpd 链接	Hämta videon på sidan, eller en m3u8- eller mpd-länk
+下载系统文件	Hämta systemfiler
+下载系统文件…	Hämta systemfiler…
+在电视和平板上看	Titta på tv och surfplatta
+在电视和平板上看…	Titta på tv och surfplatta…
+从网站获取	Hämta från en webbplats
+备份与搬家	Säkerhetskopia och flytt
+自动处理	Automatisering
+手机和其他设备	Telefon och andra enheter
+工具	Verktyg
+链接和网络	Länk och nätverk
+手动添加连接对象…	Lägg till peers för hand…
+转换和编辑	Konvertera och redigera
+做成预览图	Skapa förhandsbild
+读成音频	Läs upp till en ljudfil
+把所有选项恢复成默认？	Återställa alla alternativ till standard?
+网站规则、代理、自动命名等设置也会清掉。站点登录、下载列表和文件不受影响。	Webbplatsregler, proxyservrar, namnregler och liknande inställningar rensas också. Webbplatsinloggningar, hämtningslistan och dina filer påverkas inte.
+粘贴链接，把链接拖进来，或者在浏览器里点下载。	Klistra in en länk, dra hit en eller klicka på en hämtning i webbläsaren.
+发送到	Skicka till
+检查	Kontrollera
+还没有下载	Inga hämtningar ännu
+从头开始录	Spela in från början
+网站保留了回看内容时才有用，否则从现在开始录。	Fungerar bara om webbplatsen sparar tidigare delar av sändningen. Annars börjar inspelningen nu.
+让同一 Wi-Fi 里的设备播放下载好的视频和音乐	Låt enheter på samma wifi spela upp dina hämtade videor och din musik
+在电视、平板或手机的播放器里（例如 VLC、Infuse、Kodi）添加 WebDAV 服务器，填下面的地址、用户名和密码。只能看，不能改或删。	Lägg till en WebDAV-server med adressen, användarnamnet och lösenordet nedan i en spelare på tv:n, surfplattan eller telefonen (till exempel VLC, Infuse eller Kodi). Filer kan spelas upp men inte ändras eller raderas.
+换一个密码	Nytt lösenord
+内容没有加密传送，请只在信任的网络使用。Mac 睡眠时看不了。	Filerna skickas utan kryptering, så använd detta bara i nätverk du litar på. Det fungerar inte när datorn är i vila.
+减轻画面抖动	Minska skakningar i bilden
+四周会裁掉一小圈	Kanterna beskärs något
+没有连上，请检查网络后重试	Det gick inte att ansluta. Kontrollera nätverket och försök igen.
+没有可以下载的版本	Det finns inga versioner att hämta
+机型	Modell
+苹果还允许安装	Apple tillåter fortfarande installation
+苹果已不允许安装	Apple tillåter inte längre installation
+下载后打开，会在“应用程序”里放一个 macOS 安装器，可以用来升级、重装或做成启动 U 盘。	Öppna filen efter hämtningen för att lägga ett macOS-installationsprogram i Program. Använd det för att uppgradera, installera om eller skapa ett startbart USB-minne.
+用访达或“Apple 配置器”安装。型号和版本来自 ipsw.me，文件从苹果的服务器下载，下完会核对校验值。	Installera den med Finder eller Apple Configurator. Modeller och versioner kommer från ipsw.me. Filen kommer från Apples servrar och dess kontrollsumma verifieras.
+系统	System
+重试	Försök igen
+这个文件不能边下边看，请等下载完成后打开	Filen kan inte spelas upp medan den hämtas. Öppna den när hämtningen är klar.
+写成 地址:端口，用空格分隔，例如 203.0.113.5:6881	Skriv adress:port, åtskilda med blanksteg, till exempel 203.0.113.5:6881
+没有看懂这些地址，请写成 地址:端口	Adresserna gick inte att tolka. Skriv dem som adress:port.
+请在打开的网页里重新点一次下载	Klicka på hämtningen igen på sidan som öppnades
+下完后不留下记录	Lämna inga spår när den är klar
+下完后从列表里移除，也不计入统计。文件会留着。	Hämtningen tas bort från listan och räknas inte i statistiken. Filen finns kvar.
+网页，会找里面的视频	Webbsida. Videon på den hämtas.
+查看大小	Kontrollera storlekar
+BT 下载不和这些地址连接。每行一个，可以写成 1.2.3.4、1.2.3.0/24 或 1.2.3.4-1.2.3.9，也可以读取常见的屏蔽名单文件。	Torrenter ansluter aldrig till dessa adresser. En per rad, som 1.2.3.4, 1.2.3.0/24 eller 1.2.3.4-1.2.3.9. Vanliga blockeringslistor kan också läsas in.
+名单很长，这里不显示内容。	Listan är lång och visas därför inte här.
+从文件读取…	Läs in från en fil…
+没有找到可用的地址	Inga användbara adresser hittades
+{} 段地址	Adressintervall: {}
+改动从下一次开始的 BT 下载生效。	Ändringar gäller torrenter som startas från och med nu.
+有 {} 行没有看懂，请检查	Rader som inte gick att tolka: {}. Kontrollera dem.

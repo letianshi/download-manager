@@ -1175,3 +1175,4 @@ BT 下载不和这些地址连接。每行一个，可以写成 1.2.3.4、1.2.3.
 {} 段地址	Adresreeksen: {}
 改动从下一次开始的 BT 下载生效。	Wijzigingen gelden voor torrents die je vanaf nu start.
 有 {} 行没有看懂，请检查	Niet begrepen regels: {}. Controleer ze.
+没查到直播状态，正在重试	Kan niet nagaan of de livestream is begonnen. Nieuwe poging.

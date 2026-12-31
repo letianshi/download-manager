@@ -3,7 +3,7 @@
 import base64,http.server,json,os,plistlib,re,shutil,subprocess,sys,tempfile,threading,time
 from pathlib import Path
 G=Path(__file__).resolve().parents[1];A=G/'DownloadManager.app/Contents';FF=os.environ.get('FLUX_TEST_FFMPEG') or shutil.which('ffmpeg') or sys.exit('测试需要带 libx264 的 ffmpeg：brew install ffmpeg')
-DATA=os.urandom(6<<20);lock=threading.Lock();busy={};most={};told=[];air=[None];asked=[0]
+DATA=os.urandom(6<<20);lock=threading.Lock();busy={};most={};told=[];air=[None];asked=[0];show=dict(look=0,cut=0);heard=set()
 class S(http.server.BaseHTTPRequestHandler):
     def handle(s):
         try:super().handle()
@@ -17,6 +17,12 @@ class S(http.server.BaseHTTPRequestHandler):
             asked[0]+=1
             if not air[0]:return s.send(b'',404)
             n=min(6,2+int(time.time()-air[0]));return s.send(('#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-TARGETDURATION:1\n#EXT-X-MEDIA-SEQUENCE:0\n'+''.join(f'#EXTINF:1.0,\ns{i}.ts\n' for i in range(n))+('#EXT-X-ENDLIST\n' if n==6 else '')).encode(),200,'application/vnd.apple.mpegurl')
+        # 直播间：前两次打不开；主播中途断过一次，断开时网页仍说在播
+        if p=='/show':
+            player=(s.headers.get('User-Agent') or '').startswith('Lavf');show['look']+=not player
+            if show['look']<3 or show['cut']>1:return s.send(b'',503)
+            a=3*min(1,show['cut']);show['cut']+=player
+            return s.send(('#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-TARGETDURATION:1\n#EXT-X-MEDIA-SEQUENCE:%d\n'%a+''.join(f'#EXTINF:1.0,\ns{i}.ts\n' for i in range(a,a+3))+('#EXT-X-ENDLIST\n' if player else '')).encode(),200,'application/vnd.apple.mpegurl')
         f=W/'www'/p[1:]
         if f.is_file():return s.send(f.read_bytes())
         m=re.match(r'bytes=(\d+)-(\d*)',s.headers.get('Range') or '');a=int(m[1]) if m else 0;b=min(len(DATA),int(m[2])+1 if m and m[2] else len(DATA))
@@ -41,10 +47,14 @@ with tempfile.TemporaryDirectory(prefix='flux-plan-') as t:
     def item(i,u,**k):return dict(dict(id=f'00000000-0000-4000-8000-{i:012d}',url=u,name=f'{i}.bin',count=4,total=0,done=0,speed=0,state='等待中',queued=True,folder=out.as_uri()+'/'),**k)
     (D/'items.json').write_text(json.dumps([item(1,U+'a1'),item(2,U+'a2'),item(3,V+'b1'),item(4,V+'b2'),item(5,V+'b3'),
         item(6,V+'live.m3u8',name='6.mp4',stream=True,options=dict(**{'from':'','to':''},lang='',cover=False,wait=True)),
-        item(7,'http://127.1.2.3:1/x',state='已暂停',queueName='别的日子'),item(8,U+'c1',state='已暂停',queueName='夜里')]))
+        item(7,'http://127.1.2.3:1/x',state='已暂停',queueName='别的日子'),item(8,U+'c1',state='已暂停',queueName='夜里'),
+        item(9,V+'show',name='9.mp4',stream=True,options=dict(**{'from':'','to':''},lang='',cover=False,wait=True))]))
     env=dict(HOME=str(H),CFFIXED_USER_HOME=str(H),PATH='/usr/bin:/bin',FLUX_TEST_NETS='lo0');app=subprocess.Popen([A/'MacOS/DownloadManager'],env=env,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
     cli=lambda *a:subprocess.run([A/'Resources/dm',*a],env=env,capture_output=True,text=True,timeout=60)
-    look=lambda:{int(x['id'][-12:]):x for x in json.loads(cli('list','--json').stdout or '[]') if x['id'].startswith('00000000')}
+    def look():
+        l={int(x['id'][-12:]):x for x in json.loads(cli('list','--json').stdout or '[]') if x['id'].startswith('00000000')}
+        if 9 in l:heard.add(l[9]['state'])
+        return l
     def wait(f,why,n=400):
         for _ in range(n):
             if v:=f():return v
@@ -61,6 +71,9 @@ with tempfile.TemporaryDirectory(prefix='flux-plan-') as t:
         wait(lambda:all(look()[i]['finished'] for i in(1,2,3,4,5,8)),'完成');assert most['a']==1 and most['b']==2,most
         for i in(1,2,3,4,5,8):assert (out/f'{i}.bin').read_bytes()==DATA,i
         x=wait(lambda:look()[6]['finished'] and look()[6],'录制');r=subprocess.run([FF,'-hide_banner','-i',x['path']],capture_output=True,text=True).stderr;assert 'Video: h264' in r and re.search(r'Duration: 00:00:0[3-6]',r),r
+        # 打不开网页不能当成没开播；中途断开后要接着录，合成一个文件
+        x=wait(lambda:look()[9]['finished'] and look()[9],'断开后接着录');r=subprocess.run([FF,'-hide_banner','-i',x['path']],capture_output=True,text=True).stderr;assert 'Video: h264' in r and re.search(r'Duration: 00:00:0[5-7]',r),(show,heard,r)
+        assert any('没查到' in h or "Couldn't check" in h for h in heard),heard
         assert not look()[7]['finished'] and not look()[7]['active'] and not look()[7]['waiting'],look()[7]
         link='thunder://'+base64.b64encode(f'AA{V}d1.binZZ'.encode()).decode();i=cli('add',link).stdout.strip();wait(lambda:cli('wait',i).returncode==0,'迅雷链接');assert (out/'d1.bin').read_bytes()==DATA
         wait(lambda:len(told)>=8,'消息');x=next(b for p,b in told if b['name']=='1.bin');assert x['event']=='finished' and x['size']==len(DATA) and x['site']=='127.0.0.1' and all(p=='/hook' and '://' not in json.dumps(b) for p,b in told),told

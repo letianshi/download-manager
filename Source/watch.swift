@@ -216,7 +216,7 @@ enum Deny{
 extension FileTools{
  // 一看就是⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠视频网页的地址：直接按视频下载，不用用户自己去勾
  static func tube(_ u:URL)->Bool{
-  if youtube(u) != nil{return true};guard var h=u.host?.lowercased() else{return false};for p in ["www.","m."] where h.hasPrefix(p){h.removeFirst(p.count)};let p=u.path
+  if youtube(u) != nil || room(u){return true};guard var h=u.host?.lowercased() else{return false};for p in ["www.","m."] where h.hasPrefix(p){h.removeFirst(p.count)};let p=u.path
   switch h{
   case "b23.tv","fb.watch","vm.tiktok.com","vt.tiktok.com","v.douyin.com","dai.ly","streamable.com","clips.twitch.tv":return p.count>1
   case "bilibili.com":return p.hasPrefix("/video/") || p.hasPrefix("/bangumi/play/")

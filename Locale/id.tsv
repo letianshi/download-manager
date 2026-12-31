@@ -1175,3 +1175,4 @@ BT 下载不和这些地址连接。每行一个，可以写成 1.2.3.4、1.2.3.
 {} 段地址	Rentang alamat: {}
 改动从下一次开始的 BT 下载生效。	Perubahan berlaku untuk torrent yang dimulai sejak sekarang.
 有 {} 行没有看懂，请检查	Baris yang tidak dikenali: {}. Silakan periksa.
+没查到直播状态，正在重试	Tidak dapat memeriksa apakah siaran sudah dimulai. Mencoba lagi.

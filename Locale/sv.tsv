@@ -1175,3 +1175,4 @@ BT 下载不和这些地址连接。每行一个，可以写成 1.2.3.4、1.2.3.
 {} 段地址	Adressintervall: {}
 改动从下一次开始的 BT 下载生效。	Ändringar gäller torrenter som startas från och med nu.
 有 {} 行没有看懂，请检查	Rader som inte gick att tolka: {}. Kontrollera dem.
+没查到直播状态，正在重试	Det gick inte att se om sändningen har börjat. Försöker igen.

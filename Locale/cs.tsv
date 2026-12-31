@@ -1175,3 +1175,4 @@ BT 下载不和这些地址连接。每行一个，可以写成 1.2.3.4、1.2.3.
 {} 段地址	Rozsahy adres: {}
 改动从下一次开始的 BT 下载生效。	Změny platí pro torrenty spuštěné od této chvíle.
 有 {} 行没有看懂，请检查	Nerozpoznané řádky: {}. Zkontrolujte je.
+没查到直播状态，正在重试	Nepodařilo se zjistit, zda vysílání začalo. Zkouší se znovu.

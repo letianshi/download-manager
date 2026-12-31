@@ -79,7 +79,9 @@ extension Worker{
   if let p,p.isRunning{p.interrupt()}
  }
  func recorded(_ d:URL)->[URL]{((try? fm.contentsOfDirectory(at:d,includingPropertiesForKeys:nil)) ?? []).filter{$0.lastPathComponent.hasPrefix("live-") && size($0)>0}.sorted{$0.lastPathComponent<$1.lastPathComponent}}
- func record(_ item:Item,_ from:URL?,_ report:@escaping(Int64,Int64,Int)->Void)throws->URL{
+ // shor⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠t：连着几次很快就断。网站一直说在播却没有新内容时，不再接着录
+ func record(_ item:Item,_ from:URL?,_ report:@escaping(Int64,Int64,Int)->Void,short:Int=0)throws->URL{
+  let since=Date()
   let d=item.dir
   func parts()->[URL]{recorded(d)}
   guard let url=from else{return try assemble(item,parts()[0].pathExtension != "ts",report)}
@@ -119,6 +121,17 @@ extension Worker{
   try check()
   lock.lock();let ended=wrapping || quiet || enough || p.terminationStatus==0;lock.unlock()
   guard ended,!quiet || !recorded(d).isEmpty else{throw Failure("传输中断，已保留分段，请重试")}
+  // 自己断开⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠而主播还在播：换新地址接着录，最后合成一个文件
+  lock.lock();let mine=wrapping || enough;lock.unlock()
+  let got=dash ? parts().count>old.count:size(out)>0 || roll != nil
+  if !mine,got,short<5,!["m3u8","mpd"].contains(item.url.pathExtension.lowercased()){
+   Thread.sleep(forTimeInterval:isolated ? 0.3:3);try check()
+   if FileTools.liveState(item.url,item.referer,engineTools) == .on{
+    try check();lock.lock();let done=wrapping;lock.unlock()
+    if !done,let u=FileTools.liveSource(item.url,item.options?.cap,engineTools,{(try? self.check()) != nil}){return try record(item,u,report,short:Date().timeIntervalSince(since)<20 ? short+1:0)}
+   }
+   try check()
+  }
   return try assemble(item,dash,report)
  }
  private func assemble(_ item:Item,_ dash:Bool,_ report:@escaping(Int64,Int64,Int)->Void)throws->URL{

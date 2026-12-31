@@ -653,7 +653,7 @@ class Worker: @unchecked Sendable {
   }
   if item.stream==true {
    if item.options?.wait==true,item.options?.start != true || ["m3u8","mpd"].contains(item.url.pathExtension.lowercased()){
-    let plain=["m3u8","mpd"].contains(item.url.pathExtension.lowercased()),u=plain ? Self.live(item.url,item.referer,item.quality):FileTools.liveSource(item.url,item.options?.cap,engineTools)
+    let plain=["m3u8","mpd"].contains(item.url.pathExtension.lowercased()),u=plain ? Self.live(item.url,item.referer,item.quality):FileTools.liveSource(item.url,item.options?.cap,engineTools,{(try? self.check()) != nil})
     try check()
     // 直播已经结束而手里有录好的部分，就用录好的
     if u != nil || !recorded(d).isEmpty{if Gate.strict{throw Failure(tunnelLimit)};var y=item;if !plain{y.referer=item.url.absoluteString};return try record(y,u,report)}
@@ -1563,6 +1563,7 @@ extension Model {
   if item==nil,incoming==nil{let r=Links.read(link);link=r.url;linkFrom=r.referer;named=r.name}
   if item==nil,openTorrent(link) || (incoming==nil && !media && openListing(link)){return}
   video=item?.options ?? freshVideo
+  if item==nil,let u=url,FileTools.room(u){video.wait=true}
   if let x=item,x.torrent==true{progress(x.id);return}
   editing=item?.id
   if item != nil{clearAuth()}

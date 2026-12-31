@@ -1013,3 +1013,100 @@ HDR 视频不能这样处理，颜色会变	A HDR-videók így nem dolgozhatók 
 不能保存这个网页，请刷新后再试	Ez az oldal nem menthető. Töltse be újra, és próbálkozzon ismét.
 @menuPage	Oldal mentése a Download Manager segítségével
 @menuPdf	Oldal mentése PDF-ként a Download Manager segítségével
+存成文字	Mentés szövegként
+已经是这种格式了	A fájl már ebben a formátumban van
+把图片转成 JPEG	Képek átalakítása JPEG-re
+把图片转成 PNG	Képek átalakítása PNG-re
+{} 分钟	{} perc
+{} 小时	{} óra
+最短	Legrövidebb
+最长	Leghosszabb
+时长	Hossz
+不要 Shorts	Shorts kihagyása
+下载后打包	Csomagolás letöltés után
+不打包	Ne csomagolja
+打包成漫画（CBZ）	Csomagolás képregényként (CBZ)
+合成一个 PDF	Egyesítés egy PDF-be
+只留在菜单栏，不在程序坞显示	Csak a menüsorban jelenjen meg, a Dockban ne
+点菜单栏的图标，或再打开一次 Download Manager，就能回到主窗口。	A főablakhoz kattintson a menüsor ikonjára, vagy nyissa meg újra a Download Manager alkalmazást.
+附一个播放列表文件（M3U），播放器按原来的顺序播放	Lejátszási lista (M3U) hozzáadása a sorrend megőrzéséhez
+常用设置	Sablonok
+选择…	Kiválasztás…
+把现在的选项存成常用设置…	A mostani beállítások mentése sablonként…
+起个名字。清晰度、格式、音轨和字幕都会记住，时间段不记。	Adjon nevet. A minőséget, formátumot, hangot és feliratot megjegyzi, a kezdő és záró időt nem.
+正在使用电池，接上电源后自动继续	Akkumulátorról megy. Töltőre csatlakoztatva folytatódik
+用电池时	Akkumulátorról
+照常下载	Letöltés folytatása
+暂停下载	Letöltések szüneteltetése
+电量低于 {}% 时暂停	Szünet {}% alatt
+下载小窗口	Kis ablak
+没有正在下载的任务	Semmi sem töltődik le
+还有 {} 个	Még {}
+自动上传…	Automatikus feltöltés…
+自动上传	Automatikus feltöltés
+合成有声书…	Hangoskönyv készítése…
+合成有声书	Hangoskönyv készítése
+把几个音频合成一个有声书（M4B），每个文件是一章。原文件会保留。	Hangfájlokat egyesít egy hangoskönyvbe (M4B), fájlonként egy fejezettel. Az eredetiek megmaradnak.
+章节名	Fejezet neve
+上移	Fel
+下移	Le
+添加文件…	Fájlok hozzáadása…
+书名	Könyv címe
+作者	Szerző
+合成	Létrehozás
+有的文件里没有声音	Az egyik fájlban nincs hang
+转换图片	Kép átalakítása
+无法读取这张图片	Ez a kép nem olvasható
+动图转换后不会动，所以没有转换	Az animált kép elveszítené a mozgást, ezért nem lett átalakítva
+这个文件夹里没有图片	Ebben a mappában nincsenek képek
+有的图片无法读取，没有打包	Néhány kép nem olvasható, ezért nem készült csomag
+做成播放列表文件…	Lejátszási lista készítése…
+上传到自己的服务器	Feltöltés a saját szerverre
+去互联网档案馆找旧副本…	Régi másolat keresése az Internet Archive-ban…
+去互联网档案馆找旧副本	Régi másolat keresése az Internet Archive-ban
+会把这个网址发给 web.archive.org，只问这一次：	Ezt a címet elküldi a web.archive.org oldalnak, csak most az egyszer:
+正在查找旧副本…	Régi másolat keresése…
+找到了 {} 的副本	Másolat innen: {}
+内容可能和后来的不一样。	Eltérhet a későbbi változatoktól.
+下载这个副本	Másolat letöltése
+来自互联网档案馆	Az Internet Archive-ból
+互联网档案馆里没有这个文件	Az Internet Archive-ban nincs meg ez a fájl
+互联网档案馆现在连不上，请稍后再试	Az Internet Archive most nem érhető el. Próbálja meg később.
+正在上传	Feltöltés
+已上传	Feltöltve
+连不上服务器，稍后再传	A szerver nem érhető el. Később újra megpróbálja.
+上传失败，连不上服务器	A feltöltés nem sikerült. A szerver nem érhető el.
+上传失败，用户名或密码不对	A feltöltés nem sikerült. Hibás felhasználónév vagy jelszó.
+上传失败，没有写入权限	A feltöltés nem sikerült. Nincs írási jogosultsága ott.
+上传失败，服务器上没有这个文件夹	A feltöltés nem sikerült. Ez a mappa nincs a szerveren.
+上传失败，这个地址不支持 WebDAV	A feltöltés nem sikerült. Ez a cím nem támogatja a WebDAV-ot.
+上传失败，服务器空间不足	A feltöltés nem sikerült. A szerveren elfogyott a hely.
+上传失败，服务器的证书不受信任	A feltöltés nem sikerült. A szerver tanúsítványa nem megbízható.
+上传失败，找不到文件	A feltöltés nem sikerült. A fájl nem található.
+请检查地址	Ellenőrizze a címet
+可以上传。服务器上多了一个测试文件，可以删掉。	A feltöltés működik. Egy próbafájl került a szerverre. Törölheti.
+把下载好的文件传到自己的 NAS 或服务器，支持 WebDAV 和 SFTP。本机的文件会保留，服务器上的同名文件不会被覆盖。	A kész letöltéseket WebDAV-on vagy SFTP-n a saját NAS-ára vagy szerverére küldi. A Macen lévő fájlok megmaradnak, a szerveren az azonos nevűeket soha nem írja felül.
+已保存在钥匙串	Mentve a kulcskarikában
+SFTP 写成 sftp://主机/文件夹。没填密码时用这台 Mac 上的 SSH 密钥。密码存在 macOS 钥匙串。	SFTP-hez: sftp://gép/mappa. Jelszó nélkül a Mac SSH-kulcsait használja. A jelszavak a macOS kulcskarikájában vannak.
+http 不加密，只能用在自己家里的网络。	A http nem titkosított, ezért csak otthoni hálózaton használható.
+下载完成后自动上传	Feltöltés a letöltés végén
+这个网页里没有找到正文	Nem található fő szöveg ezen az oldalon
+标签页	Lapok
+直播录制	Élő felvétel
+录够就停	Leállítás ennyi után
+只留最近	Csak az utolsó ennyi maradjon
+分成几个文件，每个	Felosztás ekkora fájlokra
+不分	Ne ossza fel
+只对正在直播的内容有用。分文件在录完以后进行，会放进一个文件夹。	Csak élő adásokra vonatkozik. A felosztás a felvétel után történik, a fájlok egy mappába kerülnek.
+字幕语言	Feliratok nyelve
+可以填几种语言，用逗号隔开，会都放进同一个视频；填 all 表示全部。留空时只要原来的声音，不要字幕。	Több nyelvet is megadhat vesszővel elválasztva. Mind ugyanabba a videóba kerül. „all”: minden nyelv. Üresen: eredeti hang, felirat nélkül.
+保存多个标签页	Több lap mentése
+保存选中的标签页	Kijelölt lapok mentése
+保存这个窗口的全部标签页	Az ablak összes lapjának mentése
+正在保存，已完成 {} 个	Mentés. Kész: {}
+已保存 {} 个标签页	Mentett lapok: {}
+已保存 {} 个，没有保存 {} 个。请先打开或刷新这些标签页	Mentve: {}. Nincs mentve: {}. Előbb nyissa meg vagy töltse újra ezeket a lapokat.
+没有可以保存的标签页	Nincs menthető lap
+正在保存，请稍后再试	A mentés már folyik. Próbálja meg kicsit később.
+正在从视频页取下载地址…	Cím lekérése a videó oldaláról…
+@menuText	Az oldal szövegének mentése a Download Manager segítségével

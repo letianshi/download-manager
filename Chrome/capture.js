@@ -208,6 +208,11 @@ function playerPost(v){
   v.dispatchEvent(new CustomEvent('flux-post',{bubbles:true,composed:true}))
  })
 }
+chrome.runtime.onMessage.addListener((m,sender,reply)=>{
+ if(sender.id!==chrome.runtime.id||typeof m.clipPost!=='string'||location.pathname!=='/video/'+m.clipPost)return
+ ;(async()=>{for(const v of document.querySelectorAll('video')){const x=await playerPost(v);if(x?.id===m.clipPost&&x.files?.length)return x}return null})().then(reply,()=>reply(null))
+ return true
+})
 // 数据还在⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠这个网页里：关闭、刷新或离开前先提醒。分段小播放器自己的跳转不提醒
 if(!/^flux-part:/.test(window.name))window.addEventListener('beforeunload',ev=>{if(fluxCapture.active||fluxCapture.sending)ev.preventDefault()})
 function stopCapture(){if(fluxParts)return fluxParts.stop();window.postMessage({fluxStop:1},'*')}

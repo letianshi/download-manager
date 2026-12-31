@@ -110,25 +110,31 @@ enum FileTools{
   if saved.isEmpty{throw Problem("没有找到字幕")}
   return saved
  }
- struct Entry:Equatable{var url:URL,title:String}
+ struct Entry:Equatable{var url:URL,title:String,length:Int?}
  // YouTube 频道主页列出的是几个栏目，改取“视频”栏目
  static func channel(_ u:URL)->URL{
   guard let h=u.host?.lowercased(),h=="youtube.com" || h.hasSuffix(".youtube.com") else{return u}
   let p=u.path.split(separator:"/");return p.count==1 && p[0].hasPrefix("@") || p.count==2 && ["channel","c","user"].contains(p[0]) ? u.appendingPathComponent("videos"):u
  }
- static func playlist(_ page:URL,_ e:Engine,_ most:Int=200)->[Entry]{
+ static func playlist(_ page:URL,_ e:Engine,_ most:Int=200)->[Entry]{listing(page,e,most).list}
+ static func listing(_ page:URL,_ e:Engine,_ most:Int=200)->(title:String,list:[Entry]){
   let page=channel(page)
   let dir=FileManager.default.temporaryDirectory
   let r=engine(e,["--flat-playlist","--playlist-end",String(most),"-J","--",page.absoluteString],dir)
-  guard let o=(try? JSONSerialization.jsonObject(with:r.out)) as? [String:Any] else{return[]}
-  return entries(o)
+  guard let o=(try? JSONSerialization.jsonObject(with:r.out)) as? [String:Any] else{return("",[])}
+  return(o["title"] as? String ?? "",entries(o))
+ }
+ // 视频多长⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠（秒）。只读信息，不下载
+ static func duration(_ page:URL,_ e:Engine)->Int?{
+  let r=engine(e,["--no-playlist","--skip-download","--print","duration","--",page.absoluteString],FileManager.default.temporaryDirectory)
+  return Double(String(decoding:r.out,as:UTF8.self).trimmingCharacters(in:.whitespacesAndNewlines)).map{Int($0)}
  }
  static func entries(_ o:[String:Any])->[Entry]{
   var seen=Set<URL>(),list=[Entry]()
   for x in (o["entries"] as? [Any] ?? []).compactMap({$0 as? [String:Any]}){
    guard let s=(x["url"] ?? x["webpage_url"]) as? String,s.count<4000,let u=URL(string:s),["http","https"].contains(u.scheme?.lowercased() ?? ""),u.host != nil,u.user==nil,seen.insert(u).inserted else{continue}
    let raw=(x["title"] as? String ?? "").components(separatedBy:CharacterSet(charactersIn:"/:\\").union(.controlCharacters)).joined(separator:"_").trimmingCharacters(in:.whitespaces.union(CharacterSet(charactersIn:".")))
-   list.append(Entry(url:u,title:raw.isEmpty ? "video \(list.count+1)":String(raw.prefix(70))))
+   list.append(Entry(url:u,title:raw.isEmpty ? "video \(list.count+1)":String(raw.prefix(70)),length:(x["duration"] as? NSNumber)?.intValue))
   }
   return list
  }

@@ -218,7 +218,7 @@ def talk(p,commands,limit=60):
             if os.getppid()!=home or end and time.time()>end:p.kill();raise Stop('network') from None
     if p.returncode:
         e=e.decode('utf8','replace')
-        raise Stop('changed' if 'IDENTIFICATION HAS CHANGED' in e or 'Host key verification failed' in e else 'login' if 'Permission denied' in e else 'missing' if re.search('not found|No such file',e) else 'network')
+        raise Stop('changed' if 'IDENTIFICATION HAS CHANGED' in e or 'Host key verification failed' in e else 'denied' if re.search('(dest open|mkdir|rename).*Permission denied',e) else 'login' if 'Permission denied' in e else 'missing' if re.search('not found|No such file',e) else 'network')
     return o.decode('utf8','replace')
 def entries(text):
     "sftp 的 ls -lan 输出"
@@ -333,6 +333,76 @@ def unzip(job):
                 o.write(b)
     if size!=full or sum_!=crc:raw.unlink();part.unlink();raise Stop('other')
     raw.unlink();tag.unlink()
+class Meter:
+    "读文件时报告进度"
+    def __init__(s,f,said):s.f,s.said,s.n=f,said,0
+    def read(s,n=-1):
+        d=s.f.read(1<<17 if n<0 else n);s.n+=len(d);s.said(s.n);return d
+def free(name,taken):
+    k=1;n=name
+    while n in taken:n=f'{k}-{name}';k+=1
+    return n
+def send(job):
+    """把一个文件或文件夹传到 WebDAV 或 SFTP。先传成临时名字，传完再改名；同名文件不覆盖。
+    标准输出每行一个 {sent,size}，最后一行 {done:名字} 或 {error}"""
+    src=Path(job['file']);user,pw=job.get('user') or '',job.get('password') or ''
+    if src.is_symlink() or not src.exists():raise Stop('gone')
+    rows=[(p.relative_to(src).as_posix(),p) for p in sorted(src.rglob('*')) if p.is_file() and not p.is_symlink() and not p.name.startswith('.')] if src.is_dir() else [('',src)]
+    total=sum(p.stat().st_size for _,p in rows);last=[0.0]
+    if not rows or len(rows)>LIMIT:raise Stop('gone')
+    def said(n):
+        if time.monotonic()-last[0]>.4:last[0]=time.monotonic();print(json.dumps(dict(sent=n,size=total)),flush=True)
+    u=U.urlsplit(job['url']);temp='.'+src.name[:60]+'.part-'+os.urandom(3).hex()
+    if u.scheme=='sftp':
+        at=(U.unquote(u.path) or '.').rstrip('/') or '/';url,root=job['url'],job['root'];join=lambda *a:'/'.join(x.rstrip('/') if i else (x if x!='/' else '') for i,x in enumerate(a) if x)
+        go=lambda c,limit=60:talk(*sftp(url,user,pw,c,root),limit)
+        have={n for _,_,n in entries(go(['ls -lan '+quote(at)]))};name=free(src.name,have);said(0)
+        dirs=sorted({d.as_posix() for r,_ in rows for d in Path(r).parents if d.as_posix()!='.'});part=join(at,temp)
+        try:
+            if src.is_dir():go(['mkdir '+quote(part),*['mkdir '+quote(join(part,d)) for d in dirs],*[f'put {quote(str(p))} {quote(join(part,r))}' for r,p in rows]],None)
+            else:go([f'put {quote(str(src))} {quote(part)}'],None)
+            go([f'rename {quote(part)} {quote(join(at,name))}'])
+        except Stop:
+            # 传到一半的⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠临时文件清掉，清不掉就算了；命令前的减号表示失败也继续
+            try:go(['-rm '+quote(join(part,r)) for r,_ in rows if r]+['-rmdir '+quote(join(part,d)) for d in reversed(dirs)]+[('-rmdir ' if src.is_dir() else '-rm ')+quote(part)])
+            except Stop:pass
+            raise
+        return name
+    import http.client,ssl
+    base=u.path.rstrip('/')+'/';head={'User-Agent':'DownloadManager'};done=[0]
+    if user:head['Authorization']='Basic '+base64.b64encode(f'{user}:{pw}'.encode()).decode()
+    make=lambda:(http.client.HTTPSConnection if u.scheme=='https' else http.client.HTTPConnection)(u.hostname,u.port,timeout=60)
+    def ask(how,path,body=None,ok=(),**h):
+        c=make()
+        try:
+            # 有的服务器⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠没收完就回答（例如空间不足），这时也要读到它的原因
+            try:c.request(how,path,body=body,headers={**head,**{k.replace('_','-'):v for k,v in h.items()}})
+            except (BrokenPipeError,ConnectionResetError):pass
+            r=c.getresponse();r.read(1<<20);code=r.status
+        except ssl.SSLCertVerificationError:raise Stop('tls') from None
+        except (OSError,http.client.HTTPException):raise Stop('network') from None
+        finally:c.close()
+        if 200<=code<300 or code in ok:return code
+        raise Stop({401:'login',403:'denied',404:'missing',405:'dav',409:'missing',501:'dav',507:'full'}.get(code,'network'))
+    def there(n):return ask('PROPFIND',base+Q(n),b'',(404,),Depth='0')!=404
+    ask('PROPFIND',base,b'',Depth='0');name,k=src.name,1
+    while there(name):name=f'{k}-{src.name}';k+=1
+    def put(p,path):
+        with open(p,'rb') as f:ask('PUT',path,Meter(f,lambda n:said(done[0]+n)),Content_Length=str(p.stat().st_size),Content_Type='application/octet-stream')
+        done[0]+=p.stat().st_size
+    part=base+Q(temp)
+    try:
+        if src.is_dir():
+            ask('MKCOL',part+'/')
+            for d in sorted({d.as_posix() for r,_ in rows for d in Path(r).parents if d.as_posix()!='.'}):ask('MKCOL',part+'/'+Q(d)+'/')
+            for r,p in rows:put(p,part+'/'+Q(r))
+        else:put(src,part)
+        ask('MOVE',part+('/' if src.is_dir() else ''),Destination=f'{u.scheme}://{u.netloc}{base}{Q(name)}'+('/' if src.is_dir() else ''),Overwrite='F')
+    except Stop:
+        try:ask('DELETE',part+('/' if src.is_dir() else ''))
+        except Stop:pass
+        raise
+    return name
 def main(job):
     url,user,pw=job['url'],job.get('user') or '',job.get('password') or '';u=U.urlsplit(url);h=(u.hostname or '').lower().removeprefix('www.');p=[U.unquote(x) for x in u.path.split('/') if x]
     if u.scheme=='sftp':return remote(url,user,pw,job['root'])
@@ -358,7 +428,8 @@ def main(job):
 if __name__=='__main__':
     job=json.loads(sys.stdin.readline())
     try:
-        if job.get('zip'):unzip(job)
+        if job.get('send'):print(json.dumps(dict(done=send(job))))
+        elif job.get('zip'):unzip(job)
         elif job.get('part'):fetch(job)
         else:
             t,f=main(job);seen={};f=[seen.setdefault(x['path'],x) for x in f if x['path'] and x['path'] not in seen]

@@ -34,5 +34,8 @@
 },
 "menuPdf": {
 "message": "用 Download Manager 把这个网页存成 PDF"
+},
+"menuText": {
+"message": "用 Download Manager 把正文存成文字"
 }
 }

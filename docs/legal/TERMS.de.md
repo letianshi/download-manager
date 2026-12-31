@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Gültig ab: 2027-01-07
+Gültig ab: 2027-01-08
 
 ## Kurz gesagt
 

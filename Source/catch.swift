@@ -172,7 +172,7 @@ struct CutPage:View{
  }
 }
 // 图集：可⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠以只下载最近一段时间的
-final class AlbumDraft:ObservableObject{static let shared=AlbumDraft();@Published var url="";@Published var days=0}
+final class AlbumDraft:ObservableObject{static let shared=AlbumDraft();@Published var url="";@Published var days=0;@Published var pack=""}
 struct AlbumPage:View{
  @ObservedObject var m:Model
  @ObservedObject var d=AlbumDraft.shared
@@ -182,7 +182,8 @@ struct AlbumPage:View{
    Text("粘贴图集、相册或作者页面的网址。只能下载不用登录就能看到的图片。").foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
    TextField("https://",text:$d.url).accessibilityLabel(tr("地址"))
    Picker("发布时间",selection:$d.days){Text("不限").tag(0);Text("最近 7 天").tag(7);Text("最近 30 天").tag(30);Text("最近一年").tag(365)}.fixedSize()
-   HStack{Spacer();Button("取消"){m.page=""}.keyboardShortcut(.cancelAction);Button("加入队列"){if let u=url{m.page="";m.album(u,d.days)}}.keyboardShortcut(.defaultAction).disabled(url==nil)}
+   Picker("下载后打包",selection:$d.pack){Text("不打包").tag("");Text("打包成漫画（CBZ）").tag("cbz");Text("合成一个 PDF").tag("pdf")}.fixedSize()
+   HStack{Spacer();Button("取消"){m.page=""}.keyboardShortcut(.cancelAction);Button("加入队列"){if let u=url{m.page="";m.album(u,d.days,d.pack)}}.keyboardShortcut(.defaultAction).disabled(url==nil)}
   }
  }
 }
@@ -245,9 +246,9 @@ extension Model{
    }
   }
  }
- func album(_ u:URL,_ days:Int){
+ func album(_ u:URL,_ days:Int,_ pack:String=""){
   let last=FileTools.plain(u.pathComponents.last{$0 != "/"} ?? "")
-  var x=Item(url:u,name:Torrent.fileName(u.host!.replacingOccurrences(of:"www.",with:"")+(last.isEmpty ? "":" "+last)),count:1,speedLimit:rate);x.gallery=true;x.since=days>0 ? days:nil;x.queueName=selectedQueue;x.queued=true
+  var x=Item(url:u,name:Torrent.fileName(u.host!.replacingOccurrences(of:"www.",with:"")+(last.isEmpty ? "":" "+last)),count:1,speedLimit:rate);x.gallery=true;x.since=days>0 ? days:nil;x.pack=pack.isEmpty ? nil:pack;x.queueName=selectedQueue;x.queued=true
   filter=0;category="";query="";selected=[x.id];enqueue(x)
  }
 }

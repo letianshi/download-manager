@@ -1013,3 +1013,100 @@ HDR 视频不能这样处理，颜色会变	HDR-Videos können so nicht bearbeit
 不能保存这个网页，请刷新后再试	Diese Seite kann nicht gesichert werden. Laden Sie sie neu und versuchen Sie es erneut.
 @menuPage	Diese Seite mit Download Manager sichern
 @menuPdf	Diese Seite mit Download Manager als PDF sichern
+存成文字	Als Text sichern
+已经是这种格式了	Die Datei hat bereits dieses Format
+把图片转成 JPEG	Bilder in JPEG umwandeln
+把图片转成 PNG	Bilder in PNG umwandeln
+{} 分钟	{} Min.
+{} 小时	{} Std.
+最短	Mindestens
+最长	Höchstens
+时长	Länge
+不要 Shorts	Ohne Shorts
+下载后打包	Nach dem Download packen
+不打包	Nicht packen
+打包成漫画（CBZ）	Als Comic packen (CBZ)
+合成一个 PDF	Zu einer PDF zusammenfassen
+只留在菜单栏，不在程序坞显示	Nur in der Menüleiste zeigen, nicht im Dock
+点菜单栏的图标，或再打开一次 Download Manager，就能回到主窗口。	Zurück zum Hauptfenster: Klicken Sie auf das Symbol in der Menüleiste oder öffnen Sie Download Manager erneut.
+附一个播放列表文件（M3U），播放器按原来的顺序播放	Playlist-Datei (M3U) beilegen, damit Player die Reihenfolge behalten
+常用设置	Vorlagen
+选择…	Auswählen…
+把现在的选项存成常用设置…	Aktuelle Optionen als Vorlage sichern…
+起个名字。清晰度、格式、音轨和字幕都会记住，时间段不记。	Geben Sie einen Namen ein. Qualität, Format, Ton und Untertitel werden gemerkt, Start- und Endzeit nicht.
+正在使用电池，接上电源后自动继续	Akkubetrieb. Geht am Stromnetz automatisch weiter
+用电池时	Bei Akkubetrieb
+照常下载	Weiter laden
+暂停下载	Downloads anhalten
+电量低于 {}% 时暂停	Unter {} % anhalten
+下载小窗口	Mini-Fenster
+没有正在下载的任务	Zurzeit wird nichts geladen
+还有 {} 个	{} weitere
+自动上传…	Automatisch hochladen…
+自动上传	Automatisch hochladen
+合成有声书…	Hörbuch erstellen…
+合成有声书	Hörbuch erstellen
+把几个音频合成一个有声书（M4B），每个文件是一章。原文件会保留。	Fasst Audiodateien zu einem Hörbuch (M4B) mit einem Kapitel je Datei zusammen. Die Originale bleiben erhalten.
+章节名	Name des Kapitels
+上移	Nach oben
+下移	Nach unten
+添加文件…	Dateien hinzufügen…
+书名	Buchtitel
+作者	Autor
+合成	Erstellen
+有的文件里没有声音	Eine der Dateien hat keinen Ton
+转换图片	Bild umwandeln
+无法读取这张图片	Dieses Bild kann nicht gelesen werden
+动图转换后不会动，所以没有转换	Animierte Bilder würden ihre Bewegung verlieren, daher wurde nichts umgewandelt
+这个文件夹里没有图片	In diesem Ordner sind keine Bilder
+有的图片无法读取，没有打包	Einige Bilder können nicht gelesen werden, daher wurde nichts gepackt
+做成播放列表文件…	Playlist-Datei erstellen…
+上传到自己的服务器	Auf den eigenen Server hochladen
+去互联网档案馆找旧副本…	Alte Kopie im Internet Archive suchen…
+去互联网档案馆找旧副本	Alte Kopie im Internet Archive suchen
+会把这个网址发给 web.archive.org，只问这一次：	Diese Adresse wird nur dieses eine Mal an web.archive.org gesendet:
+正在查找旧副本…	Alte Kopie wird gesucht…
+找到了 {} 的副本	Kopie vom {} gefunden
+内容可能和后来的不一样。	Sie kann von späteren Versionen abweichen.
+下载这个副本	Diese Kopie laden
+来自互联网档案馆	Aus dem Internet Archive
+互联网档案馆里没有这个文件	Das Internet Archive hat diese Datei nicht
+互联网档案馆现在连不上，请稍后再试	Das Internet Archive ist gerade nicht erreichbar. Versuchen Sie es später erneut.
+正在上传	Wird hochgeladen
+已上传	Hochgeladen
+连不上服务器，稍后再传	Server nicht erreichbar. Neuer Versuch später.
+上传失败，连不上服务器	Hochladen fehlgeschlagen. Der Server ist nicht erreichbar.
+上传失败，用户名或密码不对	Hochladen fehlgeschlagen. Benutzername oder Passwort ist falsch.
+上传失败，没有写入权限	Hochladen fehlgeschlagen. Sie dürfen dort nicht schreiben.
+上传失败，服务器上没有这个文件夹	Hochladen fehlgeschlagen. Diesen Ordner gibt es auf dem Server nicht.
+上传失败，这个地址不支持 WebDAV	Hochladen fehlgeschlagen. Diese Adresse unterstützt kein WebDAV.
+上传失败，服务器空间不足	Hochladen fehlgeschlagen. Auf dem Server ist kein Platz mehr.
+上传失败，服务器的证书不受信任	Hochladen fehlgeschlagen. Das Zertifikat des Servers ist nicht vertrauenswürdig.
+上传失败，找不到文件	Hochladen fehlgeschlagen. Die Datei wurde nicht gefunden.
+请检查地址	Prüfen Sie die Adresse
+可以上传。服务器上多了一个测试文件，可以删掉。	Hochladen funktioniert. Auf dem Server liegt jetzt eine Testdatei, die Sie löschen können.
+把下载好的文件传到自己的 NAS 或服务器，支持 WebDAV 和 SFTP。本机的文件会保留，服务器上的同名文件不会被覆盖。	Sendet fertige Downloads per WebDAV oder SFTP an Ihr NAS oder Ihren Server. Dateien auf diesem Mac bleiben erhalten, gleichnamige Dateien auf dem Server werden nie überschrieben.
+已保存在钥匙串	Im Schlüsselbund gesichert
+SFTP 写成 sftp://主机/文件夹。没填密码时用这台 Mac 上的 SSH 密钥。密码存在 macOS 钥匙串。	Für SFTP: sftp://host/ordner. Ohne Passwort werden die SSH-Schlüssel dieses Mac verwendet. Passwörter liegen im macOS-Schlüsselbund.
+http 不加密，只能用在自己家里的网络。	http ist nicht verschlüsselt und daher nur im Heimnetz erlaubt.
+下载完成后自动上传	Nach jedem Download hochladen
+这个网页里没有找到正文	Auf dieser Seite wurde kein Haupttext gefunden
+标签页	Tabs
+直播录制	Live-Aufnahme
+录够就停	Beenden nach
+只留最近	Nur das Letzte behalten
+分成几个文件，每个	In Dateien teilen zu je
+不分	Nicht teilen
+只对正在直播的内容有用。分文件在录完以后进行，会放进一个文件夹。	Gilt nur für Livestreams. Geteilt wird nach der Aufnahme, die Dateien kommen in einen Ordner.
+字幕语言	Untertitelsprachen
+可以填几种语言，用逗号隔开，会都放进同一个视频；填 all 表示全部。留空时只要原来的声音，不要字幕。	Mehrere Sprachen mit Komma trennen. Alle kommen in dasselbe Video. „all“ steht für alle Sprachen. Leer: Originalton ohne Untertitel.
+保存多个标签页	Mehrere Tabs sichern
+保存选中的标签页	Ausgewählte Tabs sichern
+保存这个窗口的全部标签页	Alle Tabs dieses Fensters sichern
+正在保存，已完成 {} 个	Wird gesichert. Fertig: {}
+已保存 {} 个标签页	Gesicherte Tabs: {}
+已保存 {} 个，没有保存 {} 个。请先打开或刷新这些标签页	Gesichert: {}. Nicht gesichert: {}. Öffnen oder laden Sie diese Tabs zuerst neu.
+没有可以保存的标签页	Keine Tabs, die gesichert werden können
+正在保存，请稍后再试	Es wird bereits gesichert. Versuchen Sie es gleich noch einmal.
+正在从视频页取下载地址…	Download-Adresse wird von der Videoseite geholt…
+@menuText	Text dieser Seite mit Download Manager sichern

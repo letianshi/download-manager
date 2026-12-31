@@ -2,9 +2,10 @@
 import SwiftUI
 import AppKit
 import Network
+import IOKit.ps
 
 // 使用手机⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠热点时先停下，以及只在连着 VPN 时下载
-let meterNote="正在使用手机热点或低数据模式，换网络后自动继续",tunnelNote="没有连接 VPN，连上后自动继续",tunnelLimit="打开“只在连接 VPN 时下载”后，不能录制直播或只下载片段"
+let meterNote="正在使用手机热点或低数据模式，换网络后自动继续",tunnelNote="没有连接 VPN，连上后自动继续",powerNote="正在使用电池，接上电源后自动继续",tunnelLimit="打开“只在连接 VPN 时下载”后，不能录制直播或只下载片段"
 final class Gate:ObservableObject{
  static let shared=Gate()
  struct Via:Equatable{var name:String,address:String}
@@ -25,7 +26,15 @@ final class Gate:ObservableObject{
  static var env:[String:String]{ProcessInfo.processInfo.environment.merging(extra){_,b in b}}
  static var extra:[String:String]{bound.map{["FLUX_IF":$0]} ?? [:]}
  func note(_ id:UUID)->String?{held.remove(id)==nil ? nil:reason ?? "等待中"}
- private var costly=false,anyway=false
+ private var costly=false,anyway=false,low=false,looked=Date.distantPast
+ // 测试实例⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠里从文件读：第一个词是 battery 或 ac，第二个是电量
+ private static let meter=isolated ? ProcessInfo.processInfo.environment["FLUX_TEST_POWER"]:nil
+ static func power()->(battery:Bool,level:Int){
+  if let f=meter{let w=((try? String(contentsOfFile:f,encoding:.utf8)) ?? "").split(whereSeparator:\.isWhitespace);return(w.first=="battery",w.count>1 ? Int(w[1]) ?? 100:100)}
+  guard let i=IOPSCopyPowerSourcesInfo()?.takeRetainedValue(),IOPSGetProvidingPowerSourceType(i)?.takeUnretainedValue() as String?==kIOPSBatteryPowerValue,let l=IOPSCopyPowerSourcesList(i)?.takeRetainedValue() as? [CFTypeRef] else{return(false,100)}
+  for s in l{if let d=IOPSGetPowerSourceDescription(i,s)?.takeUnretainedValue() as? [String:Any],let n=d[kIOPSCurrentCapacityKey] as? Int,let m=d[kIOPSMaxCapacityKey] as? Int,m>0{return(true,100*n/m)}}
+  return(true,100)
+ }
  func seen(_ p:NWPath){let c=p.status == .satisfied && (p.isExpensive || p.isConstrained);DispatchQueue.main.async{if c != self.costly{self.costly=c;self.anyway=false}}}
  // 去往公网⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠的数据从哪个接口出去。UDP 的 connect 只查路由，不发送数据
  static func path()->Via?{
@@ -47,14 +56,15 @@ final class Gate:ObservableObject{
  var shut:Bool{strict && via==nil}
  func go(){anyway=true;tick()}
  func tick(){
+  if Date().timeIntervalSince(looked)>(isolated ? 0.5:5){looked=Date();let p=model.prefs.battery==nil ? (false,100):Self.power(),l=Power.low(p.0,p.1,model.prefs.battery);if l != low{low=l;anyway=false}}
   let old=via;via=strict ? Self.tunnel(Self.path()):nil
   Self.lock.lock();Self.now=(strict,via?.name ?? "",via?.address ?? "");Self.lock.unlock()
-  let now=shut ? tunnelNote:!strict && model.prefs.saver==true && costly && !anyway ? meterNote:nil
+  let now=shut ? tunnelNote:!strict && model.prefs.saver==true && costly && !anyway ? meterNote:low && !anyway ? powerNote:nil
   // VPN ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠换了出口：旧连接绑在旧地址上，全部重新连接
   let moved=strict && old != nil && via != nil && old != via
   if now != reason{
    reason=now
-   if now != nil{held.formUnion(model.active.keys);for w in model.active.values{w.stop()};if shut{Seeds.shared.stopAll();model.discardPreview()}}
+   if now != nil{for (id,w) in model.active where now != powerNote || model.items.first(where:{$0.id==id})?.state.contains("正在录制直播") != true{held.insert(id);w.stop()};if shut{Seeds.shared.stopAll();model.discardPreview()}}
   }else if moved{Seeds.shared.stopAll();model.restart(Array(model.active.keys))}
   var changed=false
   for i in model.items.indices where model.active[model.items[i].id]==nil && model.items[i].file==nil{
@@ -68,13 +78,14 @@ final class Gate:ObservableObject{
 struct GateHint:View{
  @ObservedObject var g=Gate.shared
  var body:some View{
-  if let r=g.reason{HStack(spacing:6){Image(systemName:g.shut ? "lock.shield":"personalhotspot").accessibilityHidden(true);Text(tr(r)).lineLimit(1);if !g.shut{Button("仍然下载"){g.go()}.buttonStyle(.link)}}.foregroundStyle(.orange)}
+  if let r=g.reason{HStack(spacing:6){Image(systemName:g.shut ? "lock.shield":r==powerNote ? "battery.25percent":"personalhotspot").accessibilityHidden(true);Text(tr(r)).lineLimit(1);if !g.shut{Button("仍然下载"){g.go()}.buttonStyle(.link)}}.foregroundStyle(.orange)}
  }
 }
 struct GateOptions:View{
  @ObservedObject var m:Model
  var body:some View{
   Toggle("用手机热点或低数据模式时暂停下载",isOn:Binding(get:{m.prefs.saver==true},set:{m.prefs.saver=$0}))
+  Picker("用电池时",selection:Binding(get:{m.prefs.battery ?? 0},set:{m.prefs.battery=$0>0 ? $0:nil})){Text("照常下载").tag(0);Text("暂停下载").tag(100);ForEach([50,30,20,10],id:\.self){Text(tr("电量低于 \($0)% 时暂停")).tag($0)}}.fixedSize()
   Toggle("只在连接 VPN 时下载，断开就停止",isOn:Binding(get:{m.prefs.vpnOnly==true},set:{m.prefs.vpnOnly=$0}))
   if m.prefs.vpnOnly==true{Text("只管 Download Manager 自己的下载。浏览器的流量，以及把网址换成 IP 地址的查询，仍按系统设置走。").font(.caption).foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)}
  }

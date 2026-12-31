@@ -1,12 +1,14 @@
 <div align="center">
 
-<h1><img src="../images/icon.png" width="112" alt=""><br>Download Manager<br><sup><sub>for macOS</sub></sup></h1>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="images/hero-nl.webp" width="900" alt="Download Manager for macOS"></a>
 
-**Een gratis downloadmanager voor de Mac.**<br>Bewaar video’s van het web in de kwaliteit die je kiest en ga bij grote downloads verder waar ze stopten.
+<h3>Een gratis downloadmanager voor de Mac</h3>
 
-<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-nl.webp" height="60" alt="Download voor Mac"></a>
+Bewaar video’s van het web in de kwaliteit die je kiest en ga bij grote downloads verder waar ze stopten.
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-nl.webp" height="54" alt="Download voor Mac"></a>
+
+<sub>macOS 14+ · Apple silicon · Intel · Gratis voor niet-commercieel gebruik</sub>
 
 <p align="center" dir="ltr"><a href="../../README.md">English</a> ·
 <b>Nederlands</b> ·
@@ -39,42 +41,49 @@
 
 </details>
 
-<img src="../images/demo-video-en.gif" width="900" alt="Bewaar de video die je kijkt">
+<br>
 
-<sub>Opgenomen in de app met een voorbeeldfilm. De download zelf is versneld.</sub>
-
-<table>
-<tr>
-<td align="center" valign="top" width="25%"><img src="../images/number-connections.svg" height="48" alt="32"><br>verbindingen voor één bestand</td>
-<td align="center" valign="top" width="25%"><img src="../images/number-accounts.svg" height="48" alt="0"><br>accounts, advertenties en trackers</td>
-<td align="center" valign="top" width="25%"><img src="../images/number-languages.svg" height="48" alt="32"><br>talen</td>
-<td align="center" valign="top" width="25%"><img src="../images/number-price.svg" height="48" alt="0"><br><b>Gratis</b><br>voor niet-commercieel gebruik</td>
-</tr>
-</table>
-
-[Wat je ermee kunt doen](#use) · [Download Manager installeren](#install) · [Functies](#features) · [Beperkingen](#limits) · [Veelgestelde vragen](#faq) · [Documentatie](#documentation)
-
-</div>
-
-<a id="use"></a>
-
-## Wat je ermee kunt doen
-
-### Bewaar de video die je kijkt
+<h3>Bewaar de video die je kijkt</h3>
 
 Speel hem af, klik op de knop op de speler en kies een kwaliteit.
 
-### Maak grote downloads af zonder opnieuw te beginnen
+<img src="../images/demo-video-en.webp" width="900" alt="Bewaar de video die je kijkt">
+
+<sub>Opgenomen in de app met een voorbeeldfilm. De download zelf is versneld.</sub>
+
+<br><br>
+
+<h3>Maak grote downloads af zonder opnieuw te beginnen</h3>
 
 Wifi weggevallen of de Mac in sluimerstand? De app gaat vanzelf verder. Je kunt ook pauzeren en later terugkomen. Is een link verlopen, plak dan een nieuwe en ga verder vanaf hetzelfde punt.
 
-<div align="center">
+<img src="../images/demo-resume-en.webp" width="900" alt="Maak grote downloads af zonder opnieuw te beginnen">
 
-<img src="../images/demo-resume-en.gif" width="900" alt="Maak grote downloads af zonder opnieuw te beginnen">
+<br><br>
+
+<a id="speed"></a>
+
+<h3>Hoe snel is het?</h3>
+
+De site staat 4 MB/s per verbinding toe
+
+<img src="../images/speed-each.svg" width="900" alt="Download Manager 1.8 seconds, web browser 12.7 seconds">
+
+Geen limiet per verbinding, 20 MB/s in totaal
+
+<img src="../images/speed-all.svg" width="900" alt="Download Manager 2.6 seconds, web browser 3.1 seconds">
+
+<sub>Seconden om hetzelfde bestand van 48 MB te downloaden op één Mac, mediaan van drie metingen. Blauw: Download Manager met 8 verbindingen. Grijs: een webbrowser. Gemeten met een testserver op dezelfde Mac. Echte sites geven andere resultaten.<br>Meer verbindingen helpen alleen als een site elke verbinding beperkt. Is je internetverbinding de grens, dan win je weinig.</sub>
+
+<br><br>
+
+<h3>Haal alleen de bestanden die je nodig hebt</h3>
+
+<b>Stuur links vanaf je telefoon</b> via je eigen wifi<br><b>Zie wat je hebt gedownload</b>, met gegevens die alleen op je Mac staan
+
+<img src="../images/more-en.webp" width="900" alt="Zo ziet het eruit">
 
 </div>
-
-### Meer ideeën
 
 - **Bewaar alles van een pagina.** Toont de afbeeldingen, video’s en bestanden, zodat je aanvinkt wat je wilt.
 - **Volg een podcast, kanaal of afspeellijst.** Abonneer je één keer, en nieuwe afleveringen worden gedownload zolang de app open is.
@@ -85,39 +94,31 @@ Wifi weggevallen of de Mac in sluimerstand? De app gaat vanzelf verder. Je kunt 
 - **Overlaten aan een NAS.** Installeer daar de kleine server. Je Mac of telefoon stuurt de links en hij gaat door, ook als de Mac uit is.
 - **Luisteren op je telefoon.** Zet voltooide audio en video in een podcastfeed die alleen je eigen netwerk kan bereiken.
 
-<a id="look"></a>
+<details>
+<summary><b>Functies</b></summary>
 
-## Zo ziet het eruit
+<br>
 
-<table>
-<tr>
-<td width="50%" valign="top"><img src="../images/progress-en.webp" alt=""><br><b>Alle verbindingen in beeld</b>, met snelheid en resterende tijd</td>
-<td width="50%" valign="top"><img src="../images/video-en.webp" alt=""><br><b>Kies de kwaliteit</b> op de video zelf</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="../images/pick-en.webp" alt=""><br><b>Haal alleen de bestanden die je nodig hebt</b> van GitHub, Hugging Face en meer</td>
-<td width="50%" valign="top"><img src="../images/feeds-en.webp" alt=""><br><b>Volg podcasts en kanalen</b> en krijg nieuwe afleveringen vanzelf</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="../images/phone-en.webp" alt=""><br><b>Stuur links vanaf je telefoon</b> via je eigen wifi</td>
-<td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Zie wat je hebt gedownload</b>, met gegevens die alleen op je Mac staan</td>
-</tr>
-</table>
+- **Snel.** Splitst grote bestanden in segmenten, met maximaal 32 verbindingen per bestand.
+- **Downloaden:** meerdere adressen voor één bestand, wachtrijen en planner, reeksen en genummerde links, Metalink, BitTorrent en magneetlinks, MD5- en SHA-controle.
+- **Bronnen:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, sitegrabber en plug-ins.
+- **Video en geluid:** HLS/DASH-livestreams opnemen, fragmenten, ondertitels, afspeellijsten, M4A en MP3, HEVC-compressie, GIF en ondertitels uit spraak op je Mac (macOS 26 of nieuwer).
+- **Ordenen en automatiseren:** categorieën, automatische namen, siteregels, uitpakken, dubbele bestanden zoeken, abonnementen, snelheidslimieten per tijdstip, opdrachten en reservekopie van instellingen.
+- **Bediening:** telefoon, opdrachtregel, AI-assistenten (MCP) en aria2-scripts. Alles staat standaard uit.
+- **En verder:** bestanden uitwisselen met apparaten in de buurt (LocalSend), afbeeldingsgalerijen downloaden, losse bestanden uit een online ZIP halen, ondertitels op je Mac vertalen (macOS 15 of nieuwer), video’s per hoofdstuk splitsen, torrents maken en alleen via een VPN downloaden.
+- Wacht op aangekondigde livestreams, voegt meerdere fragmenten samen, past een video aan een grootte aan en bewaart songteksten, beschrijvingen en info voor je mediabibliotheek.
+- Gebruikt meerdere netwerken tegelijk, plant wachtrijen per weekdag, beperkt downloads per site en stuurt een bericht als het klaar is.
+- Tags, snelle acties met ⌘K, sneltoetsen die in elke app werken en een langzame modus als anderen het netwerk nodig hebben.
+- Pauzeert als de schijf vol of losgekoppeld is, gaat vanzelf verder en bewaart kopieën van de downloadlijst.
+- Bewerkt ondertitels, snijdt video's bij, draait ze, verwijdert stiltes, vindt wat er is gezegd en bewaart livechats.
+- Downloadt hele FTP- en webmappen met hun structuur en bewaart desgewenst alleen de nieuwste afleveringen van een abonnement.
+- Bewaart webpagina’s als één bestand of pdf en downloadt bij het opnieuw bewaren van een site alleen wat veranderd is.
+- Vertraagt als andere apps het netwerk gebruiken, groepeert downloads, hernoemt meerdere bestanden en controleert archieven.
+- Uploadt voltooide bestanden naar je NAS of server, bewaart meerdere geluidssporen en begrenst live-opnamen.
+- Maakt luisterboeken, strips en afspeellijsten, zet afbeeldingen om en bewaart de tekst van webpagina’s.
+- **Privé.** Geen account, geen advertenties en geen gebruiksanalyse. De extensie leest geen cookies.
 
-<a id="speed"></a>
-
-## Hoe snel is het?
-
-<table>
-<tr>
-<td align="center" valign="top" width="50%"><img src="../images/speed-each.svg" width="420" alt="Download Manager 1.8 seconds, web browser 12.7 seconds"><br><b>De site staat 4 MB/s per verbinding toe</b></td>
-<td align="center" valign="top" width="50%"><img src="../images/speed-all.svg" width="420" alt="Download Manager 2.6 seconds, web browser 3.1 seconds"><br><b>Geen limiet per verbinding, 20 MB/s in totaal</b></td>
-</tr>
-</table>
-
-Seconden om hetzelfde bestand van 48 MB te downloaden op één Mac, mediaan van drie metingen. Blauw: Download Manager met 8 verbindingen. Grijs: een webbrowser. Gemeten met een testserver op dezelfde Mac. Echte sites geven andere resultaten.
-
-Meer verbindingen helpen alleen als een site elke verbinding beperkt. Is je internetverbinding de grens, dan win je weinig.
+</details>
 
 <a id="install"></a>
 
@@ -148,36 +149,6 @@ Volg de stappen in Download Manager om Chrome te verbinden:
 1. Open Chrome, plak chrome://extensions in de adresbalk en druk op Return.
 2. Zet rechtsboven op de pagina ‘Ontwikkelaarsmodus’ aan en laat die aan staan.
 3. Sleep de map Download Manager Extension vanuit de Finder naar die pagina.
-
-<a id="features"></a>
-
-## Functies
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/main-nl-dark.webp">
-  <img src="images/main-nl.webp" width="900" alt="Download Manager">
-</picture>
-
-</div>
-
-- **Snel.** Splitst grote bestanden in segmenten, met maximaal 32 verbindingen per bestand.
-- **Downloaden:** meerdere adressen voor één bestand, wachtrijen en planner, reeksen en genummerde links, Metalink, BitTorrent en magneetlinks, MD5- en SHA-controle.
-- **Bronnen:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, sitegrabber en plug-ins.
-- **Video en geluid:** HLS/DASH-livestreams opnemen, fragmenten, ondertitels, afspeellijsten, M4A en MP3, HEVC-compressie, GIF en ondertitels uit spraak op je Mac (macOS 26 of nieuwer).
-- **Ordenen en automatiseren:** categorieën, automatische namen, siteregels, uitpakken, dubbele bestanden zoeken, abonnementen, snelheidslimieten per tijdstip, opdrachten en reservekopie van instellingen.
-- **Bediening:** telefoon, opdrachtregel, AI-assistenten (MCP) en aria2-scripts. Alles staat standaard uit.
-- **En verder:** bestanden uitwisselen met apparaten in de buurt (LocalSend), afbeeldingsgalerijen downloaden, losse bestanden uit een online ZIP halen, ondertitels op je Mac vertalen (macOS 15 of nieuwer), video’s per hoofdstuk splitsen, torrents maken en alleen via een VPN downloaden.
-- Wacht op aangekondigde livestreams, voegt meerdere fragmenten samen, past een video aan een grootte aan en bewaart songteksten, beschrijvingen en info voor je mediabibliotheek.
-- Gebruikt meerdere netwerken tegelijk, plant wachtrijen per weekdag, beperkt downloads per site en stuurt een bericht als het klaar is.
-- Tags, snelle acties met ⌘K, sneltoetsen die in elke app werken en een langzame modus als anderen het netwerk nodig hebben.
-- Pauzeert als de schijf vol of losgekoppeld is, gaat vanzelf verder en bewaart kopieën van de downloadlijst.
-- Bewerkt ondertitels, snijdt video's bij, draait ze, verwijdert stiltes, vindt wat er is gezegd en bewaart livechats.
-- Downloadt hele FTP- en webmappen met hun structuur en bewaart desgewenst alleen de nieuwste afleveringen van een abonnement.
-- Bewaart webpagina’s als één bestand of pdf en downloadt bij het opnieuw bewaren van een site alleen wat veranderd is.
-- Vertraagt als andere apps het netwerk gebruiken, groepeert downloads, hernoemt meerdere bestanden en controleert archieven.
-- **Privé.** Geen account, geen advertenties en geen gebruiksanalyse. De extensie leest geen cookies.
 
 <a id="limits"></a>
 

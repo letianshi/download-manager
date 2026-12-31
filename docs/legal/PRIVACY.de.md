@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Gültig ab: 2027-01-07
+Gültig ab: 2027-01-08
 
 ## Kurz gesagt
 
@@ -64,6 +64,7 @@ Um Videos zu finden und Downloads zu übernehmen, braucht die Erweiterung Zugrif
 - Zu diesen Einstellungen gehören die Namen von Websites, auf denen Sie die Schaltfläche verschoben oder ausgeblendet haben. Sie bleiben im Browser und verschwinden, wenn Sie die Erweiterung entfernen. Was sie sich zu geöffneten Videos merkt, wird beim Schließen des Browsers gelöscht.
 - Wenn Sie ein Video während der Wiedergabe speichern, liest die Erweiterung die unverschlüsselten Bild- und Tondaten, die die Seite empfängt, und gibt sie an die App weiter. Das geschieht nur für das gewählte Video und endet, wenn Sie es stoppen oder die Seite schließen.
 - Wenn Sie eine Webseite sichern, liest die Erweiterung, was die Seite in diesem Moment zeigt, auch Inhalte, die nur nach der Anmeldung sichtbar sind, und gibt es an die App weiter. Fehlende Bilder und Schriften holt sie ohne Ihre Anmeldung. Prüfen Sie die Datei, bevor Sie sie weitergeben.
+- Wenn Douyin der Erweiterung eine Adresse gibt, die nur im eigenen Player funktioniert, öffnet die Erweiterung die Seite dieses Videos in einem stummen Tab im Hintergrund, liest dort die normale Adresse und schließt den Tab.
 
 Wofür jede Berechtigung da ist:
 
@@ -103,6 +104,8 @@ In privaten Fenstern arbeitet die Erweiterung nicht, es sei denn, Sie erlauben e
 - Bei der Suche nach Liedtexten werden der Titel und, falls bekannt, der Interpret an lrclib.net gesendet. Beschreibungen, Kommentare und Bullet-Kommentare stammen von der Website des Videos.
 - Wartet die App auf einen Livestream, fragt sie die Website etwa einmal pro Minute, ob er begonnen hat.
 - Wenn Sie eine Adresse für Nachrichten eingeben, sendet die App dorthin Dateiname, Größe, Name der Website und Ergebnis, sobald ein Download endet oder fehlschlägt. Der gewählte Dienst kann diese Angaben speichern.
+- Wenn Sie das automatische Hochladen einschalten, sendet die App fertige Dateien an den von Ihnen eingetragenen Server. Wer diesen Server betreibt, kann sie sehen. Das Passwort liegt im macOS-Schlüsselbund.
+- Wenn Sie nach einer alten Kopie einer Datei suchen, sendet die App deren Adresse an web.archive.org. Das geschieht nur auf Ihren Wunsch, und Adressen mit Anmeldedaten oder einer Signatur werden nie gesendet.
 - Wenn Sie die öffentliche Trackerliste einschalten, wird sie einmal am Tag von GitHub geladen. Private Torrents nutzen sie nicht.
 - Wenn Sie die Versionsprüfung einschalten, fragt die App GitHub einmal am Tag nach der neuesten Versionsnummer.
 - Wenn Sie die App aktualisieren, wird sie von GitHub geladen. Die Video-Engine wird von PyPI geladen, wenn Sie klicken, oder einmal täglich, wenn Sie das einschalten.

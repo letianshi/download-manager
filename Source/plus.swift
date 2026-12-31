@@ -88,7 +88,7 @@ struct Backup:Codable{
  static func clean(_ p:Preferences)->Preferences{
   var p=p;p.siteLogins=nil;p.tempDirectory=nil
   // 能运行程⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠序或让别人控制 Download Manager 的选项只能在这台 Mac 上亲手打开
-  p.scanPath=nil;p.scanArgs=nil;p.shortcut=nil;p.watch=nil;p.cli=nil;p.phone=nil;p.aria=nil;p.hook=nil;return p
+  p.scanPath=nil;p.scanArgs=nil;p.shortcut=nil;p.watch=nil;p.cli=nil;p.phone=nil;p.aria=nil;p.hook=nil;p.depot=nil;return p
  }
 }
 extension Model{
@@ -96,7 +96,7 @@ extension Model{
  func restore(_ b:Backup)->Bool{
   guard b.ours,b.format==1,b.prefs.proxyOK,(b.prefs.rules ?? []).allSatisfy({Route.ok($0.proxy ?? "")}) else{return false}
   var p=Backup.clean(b.prefs),dir:ObjCBool=false;let old=prefs
-  p.siteLogins=old.siteLogins;p.tempDirectory=old.tempDirectory;p.scanPath=old.scanPath;p.scanArgs=old.scanArgs;p.shortcut=old.shortcut;p.watch=old.watch;p.cli=old.cli;p.phone=old.phone;p.aria=old.aria;p.hook=old.hook
+  p.siteLogins=old.siteLogins;p.tempDirectory=old.tempDirectory;p.scanPath=old.scanPath;p.scanArgs=old.scanArgs;p.shortcut=old.shortcut;p.watch=old.watch;p.cli=old.cli;p.phone=old.phone;p.aria=old.aria;p.hook=old.hook;p.depot=old.depot
   if !fm.fileExists(atPath:p.directory,isDirectory:&dir) || !dir.boolValue{p.directory=old.directory}
   p.retries=min(20,max(0,p.retries));p.timeout=min(300,max(5,p.timeout));p.fragments=min(16,max(1,p.fragments))
   prefs=p;storePrefs();limit=min(8,max(1,b.limit));connections=min(32,max(1,b.connections));rate=max(0,b.rate)

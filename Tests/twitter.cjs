@@ -3,7 +3,7 @@
 const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path'),assert=require('node:assert/strict')
 const read=f=>fs.readFileSync(path.join(__dirname,'../Chrome',f),'utf8')
 let hear
-const c=vm.createContext({URL,Math,Number,document:{querySelector:()=>null},location:{href:"https://x.com/"},window:{addEventListener:(t,f)=>{if(t==='message')hear=f}},chrome:{runtime:{sendMessage:async()=>false}}})
+const c=vm.createContext({URL,Math,Number,document:{querySelector:()=>null},location:{href:"https://x.com/"},window:{addEventListener:(t,f)=>{if(t==='message')hear=f}},chrome:{runtime:{onMessage:{addListener(){}},sendMessage:async()=>false}}})
 c.window.window=c.window
 vm.runInContext(read('capture.js')+'\n;globalThis.lists=fluxLists',c);vm.runInContext(read('quality.js'),c)
 const post=(url,text)=>hear({source:c.window,data:{flux:1,list:'HLS',url,text}})

@@ -1,12 +1,14 @@
 <div align="center">
 
-<h1><img src="../images/icon.png" width="112" alt=""><br>Download Manager<br><sup><sub>for macOS</sub></sup></h1>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="images/hero-cs.webp" width="900" alt="Download Manager for macOS"></a>
 
-**Bezplatný správce stahování pro Mac.**<br>Ukládejte videa z webu ve zvolené kvalitě a navazujte ve velkých stahováních tam, kde skončila.
+<h3>Bezplatný správce stahování pro Mac</h3>
 
-<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-cs.webp" height="60" alt="Stáhnout pro Mac"></a>
+Ukládejte videa z webu ve zvolené kvalitě a navazujte ve velkých stahováních tam, kde skončila.
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-cs.webp" height="54" alt="Stáhnout pro Mac"></a>
+
+<sub>macOS 14+ · Apple silicon · Intel · Zdarma pro nekomerční použití</sub>
 
 <p align="center" dir="ltr"><a href="../../README.md">English</a> ·
 <b>Čeština</b> ·
@@ -39,42 +41,49 @@
 
 </details>
 
-<img src="../images/demo-video-en.gif" width="900" alt="Uložte si video, na které se díváte">
+<br>
 
-<sub>Nahráno v aplikaci s ukázkovým filmem. Samotné stahování je zrychlené.</sub>
-
-<table>
-<tr>
-<td align="center" valign="top" width="25%"><img src="../images/number-connections.svg" height="48" alt="32"><br>připojení pro jeden soubor</td>
-<td align="center" valign="top" width="25%"><img src="../images/number-accounts.svg" height="48" alt="0"><br>účtů, reklam a sledování</td>
-<td align="center" valign="top" width="25%"><img src="../images/number-languages.svg" height="48" alt="32"><br>jazyků</td>
-<td align="center" valign="top" width="25%"><img src="../images/number-price.svg" height="48" alt="0"><br><b>Zdarma</b><br>pro nekomerční použití</td>
-</tr>
-</table>
-
-[Co s ním můžete dělat](#use) · [Instalace Download Manager](#install) · [Funkce](#features) · [Omezení](#limits) · [Časté otázky](#faq) · [Dokumentace](#documentation)
-
-</div>
-
-<a id="use"></a>
-
-## Co s ním můžete dělat
-
-### Uložte si video, na které se díváte
+<h3>Uložte si video, na které se díváte</h3>
 
 Přehrajte ho, klikněte na tlačítko na přehrávači a vyberte kvalitu.
 
-### Dokončete velká stahování bez začínání od začátku
+<img src="../images/demo-video-en.webp" width="900" alt="Uložte si video, na které se díváte">
+
+<sub>Nahráno v aplikaci s ukázkovým filmem. Samotné stahování je zrychlené.</sub>
+
+<br><br>
+
+<h3>Dokončete velká stahování bez začínání od začátku</h3>
 
 Vypadla Wi-Fi nebo se Mac uspal? Aplikace sama pokračuje. Můžete také stahování pozastavit a vrátit se později. Když odkaz vyprší, vložte nový a pokračujte ze stejného místa.
 
-<div align="center">
+<img src="../images/demo-resume-en.webp" width="900" alt="Dokončete velká stahování bez začínání od začátku">
 
-<img src="../images/demo-resume-en.gif" width="900" alt="Dokončete velká stahování bez začínání od začátku">
+<br><br>
+
+<a id="speed"></a>
+
+<h3>Jak je rychlý?</h3>
+
+Web povoluje 4 MB/s na připojení
+
+<img src="../images/speed-each.svg" width="900" alt="Download Manager 1.8 seconds, web browser 12.7 seconds">
+
+Bez omezení na připojení, celkem 20 MB/s
+
+<img src="../images/speed-all.svg" width="900" alt="Download Manager 2.6 seconds, web browser 3.1 seconds">
+
+<sub>Sekundy potřebné ke stažení stejného souboru o velikosti 48 MB na jednom Macu, medián ze tří pokusů. Modrá: Download Manager s 8 připojeními. Šedá: webový prohlížeč. Měřeno s testovacím serverem na stejném Macu. Skutečné weby dají jiné výsledky.<br>Více připojení pomáhá jen tehdy, když web omezuje každé z nich. Pokud je limitem vaše připojení k internetu, rozdíl je malý.</sub>
+
+<br><br>
+
+<h3>Stáhněte jen soubory, které potřebujete</h3>
+
+<b>Posílejte odkazy z telefonu</b> přes vlastní Wi-Fi<br><b>Podívejte se, co jste stáhli</b>, údaje jsou jen na vašem Macu
+
+<img src="../images/more-en.webp" width="900" alt="Podívejte se, jak vypadá">
 
 </div>
-
-### Další nápady
 
 - **Uložte si vše ze stránky.** Vypíše obrázky, videa a soubory a vy zaškrtnete ty, které chcete.
 - **Sledujte podcast, kanál nebo playlist.** Stačí jednou nastavit odběr a novinky se stahují, když je aplikace otevřená.
@@ -85,39 +94,31 @@ Vypadla Wi-Fi nebo se Mac uspal? Aplikace sama pokračuje. Můžete také stahov
 - **Nechat to na NAS.** Nainstalujte tam malý server. Odkazy posílá Mac nebo telefon a stahování pokračuje i s vypnutým Macem.
 - **Poslouchejte v telefonu.** Stažený zvuk a video přidejte do podcastu, na který se dostane jen vaše síť.
 
-<a id="look"></a>
+<details>
+<summary><b>Funkce</b></summary>
 
-## Podívejte se, jak vypadá
+<br>
 
-<table>
-<tr>
-<td width="50%" valign="top"><img src="../images/progress-en.webp" alt=""><br><b>Všechna připojení na očích</b>, i s rychlostí a zbývajícím časem</td>
-<td width="50%" valign="top"><img src="../images/video-en.webp" alt=""><br><b>Vyberte kvalitu</b> přímo na videu</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="../images/pick-en.webp" alt=""><br><b>Stáhněte jen soubory, které potřebujete</b>, z GitHub, Hugging Face a dalších</td>
-<td width="50%" valign="top"><img src="../images/feeds-en.webp" alt=""><br><b>Sledujte podcasty a kanály</b> a nové díly dostanete automaticky</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="../images/phone-en.webp" alt=""><br><b>Posílejte odkazy z telefonu</b> přes vlastní Wi-Fi</td>
-<td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Podívejte se, co jste stáhli</b>, údaje jsou jen na vašem Macu</td>
-</tr>
-</table>
+- **Rychlý.** Rozděluje velké soubory na části a používá až 32 připojení na soubor.
+- **Stahování:** více adres pro jeden soubor, fronty a plánovač, hromadné a číslované odkazy, Metalink, BitTorrent a odkazy magnet, součty MD5 a SHA.
+- **Zdroje:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, stahování webů a zásuvné moduly.
+- **Video a zvuk:** nahrávání přenosů HLS/DASH, úryvky, titulky, playlisty, M4A a MP3, komprese HEVC, GIF a titulky z řeči přímo na Macu (macOS 26 nebo novější).
+- **Uspořádání a automatizace:** kategorie, automatické názvy, pravidla pro weby, rozbalování, hledání duplicit, odběry, rychlostní limity podle hodin, zkratky a záloha nastavení.
+- **Ovládání:** telefon, příkazový řádek, asistenti AI (MCP) a skripty pro aria2. Ve výchozím stavu je vše vypnuté.
+- **A dále:** výměna souborů se zařízeními v okolí (LocalSend), stahování galerií obrázků, vyjmutí jednotlivých souborů z online archivu ZIP, překlad titulků na Macu (macOS 15 nebo novější), dělení videí podle kapitol, tvorba torrentů a stahování pouze přes VPN.
+- Čeká na začátek ohlášených vysílání, spojuje více úseků, upraví video na zadanou velikost a ukládá texty písní, popisy a údaje pro knihovnu médií.
+- Používá více sítí najednou, plánuje fronty podle dnů v týdnu, omezuje stahování na web a po dokončení pošle zprávu.
+- Štítky, rychlé akce pomocí ⌘K, zkratky fungující v každé aplikaci a pomalý režim, když síť potřebují ostatní.
+- Při plném nebo odpojeném disku se pozastaví, sám pokračuje a zálohuje seznam stahování.
+- Upravuje titulky, ořezává a otáčí video, odstraňuje tiché pauzy, najde, co ve videu zaznělo, a ukládá živé chaty.
+- Stahuje celé složky FTP a webu i se strukturou a u odběru může ponechat jen nejnovější díly.
+- Ukládá webové stránky do jednoho souboru nebo PDF a při dalším uložení webu stáhne jen změny.
+- Zpomalí, když síť používají jiné aplikace, seskupuje stahování, přejmenovává více souborů a kontroluje archivy.
+- Nahrává dokončené soubory na váš NAS nebo server, zachová více zvukových stop a omezí záznam živého vysílání.
+- Vytváří audioknihy, komiksy a seznamy skladeb, převádí obrázky a ukládá text webových stránek.
+- **Soukromý.** Bez účtu, reklam a sledování používání. Rozšíření nečte cookies.
 
-<a id="speed"></a>
-
-## Jak je rychlý?
-
-<table>
-<tr>
-<td align="center" valign="top" width="50%"><img src="../images/speed-each.svg" width="420" alt="Download Manager 1.8 seconds, web browser 12.7 seconds"><br><b>Web povoluje 4 MB/s na připojení</b></td>
-<td align="center" valign="top" width="50%"><img src="../images/speed-all.svg" width="420" alt="Download Manager 2.6 seconds, web browser 3.1 seconds"><br><b>Bez omezení na připojení, celkem 20 MB/s</b></td>
-</tr>
-</table>
-
-Sekundy potřebné ke stažení stejného souboru o velikosti 48 MB na jednom Macu, medián ze tří pokusů. Modrá: Download Manager s 8 připojeními. Šedá: webový prohlížeč. Měřeno s testovacím serverem na stejném Macu. Skutečné weby dají jiné výsledky.
-
-Více připojení pomáhá jen tehdy, když web omezuje každé z nich. Pokud je limitem vaše připojení k internetu, rozdíl je malý.
+</details>
 
 <a id="install"></a>
 
@@ -148,36 +149,6 @@ Podle kroků ve Download Manager připojte Chrome:
 1. Otevřete Chrome, vložte chrome://extensions do adresního řádku a stiskněte Return.
 2. Vpravo nahoře na stránce zapněte „Režim pro vývojáře“ a nechte ho zapnutý.
 3. Přetáhněte složku Download Manager Extension z Finderu na tuto stránku.
-
-<a id="features"></a>
-
-## Funkce
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/main-cs-dark.webp">
-  <img src="images/main-cs.webp" width="900" alt="Download Manager">
-</picture>
-
-</div>
-
-- **Rychlý.** Rozděluje velké soubory na části a používá až 32 připojení na soubor.
-- **Stahování:** více adres pro jeden soubor, fronty a plánovač, hromadné a číslované odkazy, Metalink, BitTorrent a odkazy magnet, součty MD5 a SHA.
-- **Zdroje:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, stahování webů a zásuvné moduly.
-- **Video a zvuk:** nahrávání přenosů HLS/DASH, úryvky, titulky, playlisty, M4A a MP3, komprese HEVC, GIF a titulky z řeči přímo na Macu (macOS 26 nebo novější).
-- **Uspořádání a automatizace:** kategorie, automatické názvy, pravidla pro weby, rozbalování, hledání duplicit, odběry, rychlostní limity podle hodin, zkratky a záloha nastavení.
-- **Ovládání:** telefon, příkazový řádek, asistenti AI (MCP) a skripty pro aria2. Ve výchozím stavu je vše vypnuté.
-- **A dále:** výměna souborů se zařízeními v okolí (LocalSend), stahování galerií obrázků, vyjmutí jednotlivých souborů z online archivu ZIP, překlad titulků na Macu (macOS 15 nebo novější), dělení videí podle kapitol, tvorba torrentů a stahování pouze přes VPN.
-- Čeká na začátek ohlášených vysílání, spojuje více úseků, upraví video na zadanou velikost a ukládá texty písní, popisy a údaje pro knihovnu médií.
-- Používá více sítí najednou, plánuje fronty podle dnů v týdnu, omezuje stahování na web a po dokončení pošle zprávu.
-- Štítky, rychlé akce pomocí ⌘K, zkratky fungující v každé aplikaci a pomalý režim, když síť potřebují ostatní.
-- Při plném nebo odpojeném disku se pozastaví, sám pokračuje a zálohuje seznam stahování.
-- Upravuje titulky, ořezává a otáčí video, odstraňuje tiché pauzy, najde, co ve videu zaznělo, a ukládá živé chaty.
-- Stahuje celé složky FTP a webu i se strukturou a u odběru může ponechat jen nejnovější díly.
-- Ukládá webové stránky do jednoho souboru nebo PDF a při dalším uložení webu stáhne jen změny.
-- Zpomalí, když síť používají jiné aplikace, seskupuje stahování, přejmenovává více souborů a kontroluje archivy.
-- **Soukromý.** Bez účtu, reklam a sledování používání. Rozšíření nečte cookies.
 
 <a id="limits"></a>
 

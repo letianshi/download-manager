@@ -113,14 +113,16 @@ async function snapshot(){
  return new Blob(['<!DOCTYPE html>\n<!-- '+from+' -->\n'+root.outerHTML],{type:'text/html'})
 }
 let savingPage=false
+// 只要正文
+function pageWords(){const s=pageText(document,location.href);return s.length>20?new Blob([s],{type:'text/markdown'}):null}
 chrome.runtime.onMessage.addListener((m,sender,reply)=>{
  if(sender.id!==chrome.runtime.id||m.savePage!==true||savingPage||chrome.extension.inIncognitoContext)return
  savingPage=true
  ;(async()=>{
-  const file=await snapshot(),key=crypto.randomUUID();fluxObjects.set(key,file)
+  const file=m.text===true?pageWords():await snapshot(),key=crypto.randomUUID();if(!file)return false;fluxObjects.set(key,file)
   // 网页已经⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠存好就算完成；用户在 Download Manager 里确认或取消要等很久，不用等
-  chrome.runtime.sendMessage({pageFile:true,page:true,pdf:m.pdf===true,key,size:file.size,type:file.type,name:'',title:document.title||location.hostname}).catch(()=>false).then(ok=>{if(!ok)fluxObjects.delete(key)})
-  return true
+  const sent=chrome.runtime.sendMessage({pageFile:true,page:true,pdf:m.pdf===true,quiet:m.quiet===true,key,size:file.size,type:file.type,name:'',title:document.title||location.hostname}).catch(()=>false).then(ok=>{if(!ok)fluxObjects.delete(key);return ok===true})
+  return m.quiet===true?await sent:true
  })().then(reply,()=>reply(false)).finally(()=>{savingPage=false})
  return true
 })

@@ -1013,3 +1013,100 @@ HDR 视频不能这样处理，颜色会变	Video HDR tidak dapat diproses seper
 不能保存这个网页，请刷新后再试	Halaman ini tidak dapat disimpan. Muat ulang lalu coba lagi.
 @menuPage	Simpan halaman ini dengan Download Manager
 @menuPdf	Simpan halaman ini sebagai PDF dengan Download Manager
+存成文字	Simpan sebagai teks
+已经是这种格式了	File sudah dalam format ini
+把图片转成 JPEG	Konversi gambar ke JPEG
+把图片转成 PNG	Konversi gambar ke PNG
+{} 分钟	{} mnt
+{} 小时	{} jam
+最短	Terpendek
+最长	Terpanjang
+时长	Durasi
+不要 Shorts	Lewati Shorts
+下载后打包	Kemas setelah mengunduh
+不打包	Jangan kemas
+打包成漫画（CBZ）	Kemas sebagai komik (CBZ)
+合成一个 PDF	Gabungkan jadi satu PDF
+只留在菜单栏，不在程序坞显示	Tampilkan hanya di bar menu, tidak di Dock
+点菜单栏的图标，或再打开一次 Download Manager，就能回到主窗口。	Untuk kembali ke jendela utama, klik ikon di bar menu atau buka lagi Download Manager.
+附一个播放列表文件（M3U），播放器按原来的顺序播放	Tambahkan file daftar putar (M3U) agar urutannya tetap
+常用设置	Prasetel
+选择…	Pilih…
+把现在的选项存成常用设置…	Simpan opsi saat ini sebagai prasetel…
+起个名字。清晰度、格式、音轨和字幕都会记住，时间段不记。	Beri nama. Kualitas, format, audio, dan subtitel diingat, waktu mulai dan selesai tidak.
+正在使用电池，接上电源后自动继续	Memakai baterai. Berlanjut saat daya terhubung
+用电池时	Saat memakai baterai
+照常下载	Tetap mengunduh
+暂停下载	Jeda unduhan
+电量低于 {}% 时暂停	Jeda di bawah {}%
+下载小窗口	Jendela mini
+没有正在下载的任务	Tidak ada yang sedang diunduh
+还有 {} 个	{} lagi
+自动上传…	Unggah otomatis…
+自动上传	Unggah otomatis
+合成有声书…	Buat buku audio…
+合成有声书	Buat buku audio
+把几个音频合成一个有声书（M4B），每个文件是一章。原文件会保留。	Menggabungkan file audio menjadi satu buku audio (M4B) dengan satu bab per file. File asli tetap ada.
+章节名	Nama bab
+上移	Pindah ke atas
+下移	Pindah ke bawah
+添加文件…	Tambah file…
+书名	Judul buku
+作者	Penulis
+合成	Buat
+有的文件里没有声音	Salah satu file tidak memiliki suara
+转换图片	Konversi gambar
+无法读取这张图片	Gambar ini tidak dapat dibaca
+动图转换后不会动，所以没有转换	Gambar animasi akan kehilangan geraknya, jadi tidak dikonversi
+这个文件夹里没有图片	Tidak ada gambar di folder ini
+有的图片无法读取，没有打包	Beberapa gambar tidak dapat dibaca, jadi tidak ada yang dikemas
+做成播放列表文件…	Buat file daftar putar…
+上传到自己的服务器	Unggah ke server Anda
+去互联网档案馆找旧副本…	Cari salinan lama di Internet Archive…
+去互联网档案馆找旧副本	Cari salinan lama di Internet Archive
+会把这个网址发给 web.archive.org，只问这一次：	Alamat ini akan dikirim ke web.archive.org, hanya kali ini:
+正在查找旧副本…	Mencari salinan lama…
+找到了 {} 的副本	Salinan dari {} ditemukan
+内容可能和后来的不一样。	Isinya bisa berbeda dari versi berikutnya.
+下载这个副本	Unduh salinan ini
+来自互联网档案馆	Dari Internet Archive
+互联网档案馆里没有这个文件	Internet Archive tidak memiliki file ini
+互联网档案馆现在连不上，请稍后再试	Internet Archive tidak dapat dihubungi saat ini. Coba lagi nanti.
+正在上传	Mengunggah
+已上传	Terunggah
+连不上服务器，稍后再传	Server tidak dapat dihubungi. Akan dicoba lagi nanti.
+上传失败，连不上服务器	Gagal mengunggah. Server tidak dapat dihubungi.
+上传失败，用户名或密码不对	Gagal mengunggah. Nama pengguna atau kata sandi salah.
+上传失败，没有写入权限	Gagal mengunggah. Anda tidak punya izin menulis di sana.
+上传失败，服务器上没有这个文件夹	Gagal mengunggah. Folder itu tidak ada di server.
+上传失败，这个地址不支持 WebDAV	Gagal mengunggah. Alamat ini tidak mendukung WebDAV.
+上传失败，服务器空间不足	Gagal mengunggah. Server kehabisan ruang.
+上传失败，服务器的证书不受信任	Gagal mengunggah. Sertifikat server tidak tepercaya.
+上传失败，找不到文件	Gagal mengunggah. File tidak ditemukan.
+请检查地址	Periksa alamatnya
+可以上传。服务器上多了一个测试文件，可以删掉。	Unggah berfungsi. Satu file uji ditambahkan ke server. Anda boleh menghapusnya.
+把下载好的文件传到自己的 NAS 或服务器，支持 WebDAV 和 SFTP。本机的文件会保留，服务器上的同名文件不会被覆盖。	Mengirim unduhan yang selesai ke NAS atau server Anda lewat WebDAV atau SFTP. File di Mac ini tetap ada, dan file bernama sama di server tidak pernah ditimpa.
+已保存在钥匙串	Disimpan di Rantai Kunci
+SFTP 写成 sftp://主机/文件夹。没填密码时用这台 Mac 上的 SSH 密钥。密码存在 macOS 钥匙串。	Untuk SFTP, gunakan sftp://host/folder. Tanpa kata sandi, kunci SSH di Mac ini dipakai. Kata sandi disimpan di Rantai Kunci macOS.
+http 不加密，只能用在自己家里的网络。	http tidak dienkripsi, jadi hanya bisa dipakai di jaringan rumah.
+下载完成后自动上传	Unggah setelah unduhan selesai
+这个网页里没有找到正文	Teks utama tidak ditemukan di halaman ini
+标签页	Tab
+直播录制	Rekaman langsung
+录够就停	Berhenti setelah
+只留最近	Simpan hanya bagian akhir
+分成几个文件，每个	Bagi menjadi file per
+不分	Jangan bagi
+只对正在直播的内容有用。分文件在录完以后进行，会放进一个文件夹。	Hanya untuk siaran langsung. Pembagian dilakukan setelah rekaman selesai dan filenya masuk ke folder.
+字幕语言	Bahasa subtitel
+可以填几种语言，用逗号隔开，会都放进同一个视频；填 all 表示全部。留空时只要原来的声音，不要字幕。	Anda bisa menulis beberapa bahasa, dipisahkan koma. Semuanya masuk ke video yang sama. “all” untuk semua bahasa. Kosong: suara asli tanpa subtitel.
+保存多个标签页	Simpan beberapa tab
+保存选中的标签页	Simpan tab yang dipilih
+保存这个窗口的全部标签页	Simpan semua tab di jendela ini
+正在保存，已完成 {} 个	Menyimpan. Selesai: {}
+已保存 {} 个标签页	Tab tersimpan: {}
+已保存 {} 个，没有保存 {} 个。请先打开或刷新这些标签页	Tersimpan: {}. Tidak tersimpan: {}. Buka atau muat ulang tab itu dulu.
+没有可以保存的标签页	Tidak ada tab yang bisa disimpan
+正在保存，请稍后再试	Sedang menyimpan. Coba lagi sebentar.
+正在从视频页取下载地址…	Mengambil alamat dari halaman video…
+@menuText	Simpan teks halaman ini dengan Download Manager

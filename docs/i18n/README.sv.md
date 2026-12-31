@@ -1,12 +1,14 @@
 <div align="center">
 
-<h1><img src="../images/icon.png" width="112" alt=""><br>Download Manager<br><sup><sub>for macOS</sub></sup></h1>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="images/hero-sv.webp" width="900" alt="Download Manager for macOS"></a>
 
-**En gratis hämtningshanterare för Mac.**<br>Spara webbvideor i den kvalitet du väljer och fortsätt stora hämtningar där de stannade.
+<h3>En gratis hämtningshanterare för Mac</h3>
 
-<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-sv.webp" height="60" alt="Hämta för Mac"></a>
+Spara webbvideor i den kvalitet du väljer och fortsätt stora hämtningar där de stannade.
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-sv.webp" height="54" alt="Hämta för Mac"></a>
+
+<sub>macOS 14+ · Apple silicon · Intel · Gratis för icke-kommersiell användning</sub>
 
 <p align="center" dir="ltr"><a href="../../README.md">English</a> ·
 <b>Svenska</b> ·
@@ -39,42 +41,49 @@
 
 </details>
 
-<img src="../images/demo-video-en.gif" width="900" alt="Spara videon du tittar på">
+<br>
 
-<sub>Inspelat i appen med en exempelfilm. Själva hämtningen är uppsnabbad.</sub>
-
-<table>
-<tr>
-<td align="center" valign="top" width="25%"><img src="../images/number-connections.svg" height="48" alt="32"><br>anslutningar för en enda fil</td>
-<td align="center" valign="top" width="25%"><img src="../images/number-accounts.svg" height="48" alt="0"><br>konton, annonser och spårare</td>
-<td align="center" valign="top" width="25%"><img src="../images/number-languages.svg" height="48" alt="32"><br>språk</td>
-<td align="center" valign="top" width="25%"><img src="../images/number-price.svg" height="48" alt="0"><br><b>Gratis</b><br>för icke-kommersiell användning</td>
-</tr>
-</table>
-
-[Det här kan du göra](#use) · [Installera Download Manager](#install) · [Funktioner](#features) · [Begränsningar](#limits) · [Vanliga frågor](#faq) · [Dokumentation](#documentation)
-
-</div>
-
-<a id="use"></a>
-
-## Det här kan du göra
-
-### Spara videon du tittar på
+<h3>Spara videon du tittar på</h3>
 
 Spela upp den, klicka på knappen på spelaren och välj kvalitet.
 
-### Bli klar med stora hämtningar utan att börja om
+<img src="../images/demo-video-en.webp" width="900" alt="Spara videon du tittar på">
+
+<sub>Inspelat i appen med en exempelfilm. Själva hämtningen är uppsnabbad.</sub>
+
+<br><br>
+
+<h3>Bli klar med stora hämtningar utan att börja om</h3>
 
 Försvann Wi-Fi eller gick Mac-datorn i vila? Appen fortsätter av sig själv. Du kan också pausa och komma tillbaka senare. Om en länk har gått ut klistrar du in en ny och fortsätter från samma ställe.
 
-<div align="center">
+<img src="../images/demo-resume-en.webp" width="900" alt="Bli klar med stora hämtningar utan att börja om">
 
-<img src="../images/demo-resume-en.gif" width="900" alt="Bli klar med stora hämtningar utan att börja om">
+<br><br>
+
+<a id="speed"></a>
+
+<h3>Hur snabbt är det?</h3>
+
+Webbplatsen tillåter 4 MB/s per anslutning
+
+<img src="../images/speed-each.svg" width="900" alt="Download Manager 1.8 seconds, web browser 12.7 seconds">
+
+Ingen gräns per anslutning, 20 MB/s totalt
+
+<img src="../images/speed-all.svg" width="900" alt="Download Manager 2.6 seconds, web browser 3.1 seconds">
+
+<sub>Sekunder för att hämta samma fil på 48 MB på en Mac, median av tre körningar. Blått: Download Manager med 8 anslutningar. Grått: en webbläsare. Uppmätt med en testserver på samma Mac. Verkliga webbplatser ger andra resultat.<br>Fler anslutningar hjälper bara när en webbplats begränsar varje anslutning. Är det din internetanslutning som är gränsen blir vinsten liten.</sub>
+
+<br><br>
+
+<h3>Hämta bara filerna du behöver</h3>
+
+<b>Skicka länkar från telefonen</b> över ditt eget wifi<br><b>Se vad du har hämtat</b>, med uppgifter som bara finns på din Mac
+
+<img src="../images/more-en.webp" width="900" alt="Så ser den ut">
 
 </div>
-
-### Fler idéer
 
 - **Behåll allt på en sida.** Visar sidans bilder, videor och filer så att du kan bocka för dem du vill ha.
 - **Följ en podd, kanal eller spellista.** Prenumerera en gång, så hämtas nya avsnitt medan appen är öppen.
@@ -85,39 +94,31 @@ Försvann Wi-Fi eller gick Mac-datorn i vila? Appen fortsätter av sig själv. D
 - **Låt en NAS göra jobbet.** Installera den lilla servern där. Din Mac eller telefon skickar länkarna, och den fortsätter även när datorn är avstängd.
 - **Lyssna på mobilen.** Lägg färdiga ljud- och videofiler i ett poddflöde som bara ditt eget nätverk når.
 
-<a id="look"></a>
+<details>
+<summary><b>Funktioner</b></summary>
 
-## Så ser den ut
+<br>
 
-<table>
-<tr>
-<td width="50%" valign="top"><img src="../images/progress-en.webp" alt=""><br><b>Se alla anslutningar</b>, med hastighet och återstående tid</td>
-<td width="50%" valign="top"><img src="../images/video-en.webp" alt=""><br><b>Välj kvalitet</b> direkt på videon</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="../images/pick-en.webp" alt=""><br><b>Hämta bara filerna du behöver</b> från GitHub, Hugging Face med flera</td>
-<td width="50%" valign="top"><img src="../images/feeds-en.webp" alt=""><br><b>Följ poddar och kanaler</b> och få nya avsnitt automatiskt</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="../images/phone-en.webp" alt=""><br><b>Skicka länkar från telefonen</b> över ditt eget wifi</td>
-<td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Se vad du har hämtat</b>, med uppgifter som bara finns på din Mac</td>
-</tr>
-</table>
+- **Snabb.** Delar upp stora filer i segment, med upp till 32 anslutningar per fil.
+- **Hämtning:** flera adresser till en fil, köer och schemaläggare, flera och numrerade länkar, Metalink, BitTorrent och magnetlänkar, MD5- och SHA-kontroll.
+- **Källor:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, webbplatshämtare och insticksprogram.
+- **Video och ljud:** inspelning av HLS/DASH-sändningar, klipp, undertexter, spellistor, M4A och MP3, HEVC-komprimering, GIF och undertexter från tal på din Mac (macOS 26 eller senare).
+- **Ordning och automatisering:** kategorier, automatiska namn, webbplatsregler, uppackning, dubblettsökning, prenumerationer, hastighetsgränser efter klockslag, genvägar och säkerhetskopia av inställningar.
+- **Styrning:** telefon, kommandorad, AI-assistenter (MCP) och aria2-skript. Allt är avstängt från början.
+- **Dessutom:** utbyta filer med enheter i närheten (LocalSend), hämta bildgallerier, plocka enstaka filer ur en ZIP på nätet, översätta undertexter på din Mac (macOS 15 eller senare), dela upp videor efter kapitel, skapa torrenter och hämta enbart via VPN.
+- Väntar på kommande livesändningar, slår ihop flera klipp, anpassar en video till en storlek och sparar låttexter, beskrivningar och info för mediebibliotek.
+- Använder flera nätverk samtidigt, schemalägger köer efter veckodag, begränsar hämtningar per webbplats och skickar ett meddelande när det är klart.
+- Taggar, snabbåtgärder med ⌘K, kortkommandon som fungerar i alla appar och ett långsamt läge när andra behöver nätet.
+- Pausar när disken är full eller urkopplad, fortsätter av sig själv och sparar kopior av hämtningslistan.
+- Redigerar undertexter, beskär och roterar video, tar bort tysta pauser, hittar det som sagts och sparar livechattar.
+- Hämtar hela FTP- och webbmappar med deras struktur och kan behålla bara de senaste avsnitten av en prenumeration.
+- Sparar webbsidor som en enda fil eller PDF och hämtar bara det som ändrats när du sparar en webbplats igen.
+- Saktar ner när andra appar använder nätverket, grupperar hämtningar, byter namn på flera filer och kontrollerar arkiv.
+- Laddar upp färdiga filer till din NAS eller server, behåller flera ljudspår och begränsar liveinspelningar.
+- Skapar ljudböcker, serier och spellistor, konverterar bilder och sparar texten på webbsidor.
+- **Privat.** Inget konto, inga annonser och ingen användningsanalys. Tillägget läser inte kakor.
 
-<a id="speed"></a>
-
-## Hur snabbt är det?
-
-<table>
-<tr>
-<td align="center" valign="top" width="50%"><img src="../images/speed-each.svg" width="420" alt="Download Manager 1.8 seconds, web browser 12.7 seconds"><br><b>Webbplatsen tillåter 4 MB/s per anslutning</b></td>
-<td align="center" valign="top" width="50%"><img src="../images/speed-all.svg" width="420" alt="Download Manager 2.6 seconds, web browser 3.1 seconds"><br><b>Ingen gräns per anslutning, 20 MB/s totalt</b></td>
-</tr>
-</table>
-
-Sekunder för att hämta samma fil på 48 MB på en Mac, median av tre körningar. Blått: Download Manager med 8 anslutningar. Grått: en webbläsare. Uppmätt med en testserver på samma Mac. Verkliga webbplatser ger andra resultat.
-
-Fler anslutningar hjälper bara när en webbplats begränsar varje anslutning. Är det din internetanslutning som är gränsen blir vinsten liten.
+</details>
 
 <a id="install"></a>
 
@@ -148,36 +149,6 @@ Följ stegen i Download Manager för att ansluta Chrome:
 1. Öppna Chrome, klistra in chrome://extensions i adressfältet och tryck på retur.
 2. Slå på ”Programmerarläge” uppe till höger på sidan och låt det vara på.
 3. Dra mappen Download Manager Extension från Finder till sidan.
-
-<a id="features"></a>
-
-## Funktioner
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/main-sv-dark.webp">
-  <img src="images/main-sv.webp" width="900" alt="Download Manager">
-</picture>
-
-</div>
-
-- **Snabb.** Delar upp stora filer i segment, med upp till 32 anslutningar per fil.
-- **Hämtning:** flera adresser till en fil, köer och schemaläggare, flera och numrerade länkar, Metalink, BitTorrent och magnetlänkar, MD5- och SHA-kontroll.
-- **Källor:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, webbplatshämtare och insticksprogram.
-- **Video och ljud:** inspelning av HLS/DASH-sändningar, klipp, undertexter, spellistor, M4A och MP3, HEVC-komprimering, GIF och undertexter från tal på din Mac (macOS 26 eller senare).
-- **Ordning och automatisering:** kategorier, automatiska namn, webbplatsregler, uppackning, dubblettsökning, prenumerationer, hastighetsgränser efter klockslag, genvägar och säkerhetskopia av inställningar.
-- **Styrning:** telefon, kommandorad, AI-assistenter (MCP) och aria2-skript. Allt är avstängt från början.
-- **Dessutom:** utbyta filer med enheter i närheten (LocalSend), hämta bildgallerier, plocka enstaka filer ur en ZIP på nätet, översätta undertexter på din Mac (macOS 15 eller senare), dela upp videor efter kapitel, skapa torrenter och hämta enbart via VPN.
-- Väntar på kommande livesändningar, slår ihop flera klipp, anpassar en video till en storlek och sparar låttexter, beskrivningar och info för mediebibliotek.
-- Använder flera nätverk samtidigt, schemalägger köer efter veckodag, begränsar hämtningar per webbplats och skickar ett meddelande när det är klart.
-- Taggar, snabbåtgärder med ⌘K, kortkommandon som fungerar i alla appar och ett långsamt läge när andra behöver nätet.
-- Pausar när disken är full eller urkopplad, fortsätter av sig själv och sparar kopior av hämtningslistan.
-- Redigerar undertexter, beskär och roterar video, tar bort tysta pauser, hittar det som sagts och sparar livechattar.
-- Hämtar hela FTP- och webbmappar med deras struktur och kan behålla bara de senaste avsnitten av en prenumeration.
-- Sparar webbsidor som en enda fil eller PDF och hämtar bara det som ändrats när du sparar en webbplats igen.
-- Saktar ner när andra appar använder nätverket, grupperar hämtningar, byter namn på flera filer och kontrollerar arkiv.
-- **Privat.** Inget konto, inga annonser och ingen användningsanalys. Tillägget läser inte kakor.
 
 <a id="limits"></a>
 

@@ -323,7 +323,11 @@ function makePanel(v){
   }
   // 抖音、TikTok：网页会预先加载前后多条视频，嗅探到的多是分离的画面和声音。只列当前视频的完整文件
   if(!page&&clipSite.test(location.hostname)&&typeof playerPost==='function'&&!v.mediaKeys){
-   const rows=postRows(await playerPost(v),v.duration)
+   const post=await playerPost(v);let rows=postRows(post,v.duration)
+   if(!rows.length&&heldPost(post)){
+    status.textContent=say('正在从视频页取下载地址…');openMenu()
+    rows=postRows(await chrome.runtime.sendMessage({clipPost:post.id}).catch(()=>null),v.duration)
+   }
    if(stale())return
    if(rows.length){
     sharp=true;found++

@@ -1013,3 +1013,100 @@ HDR 视频不能这样处理，颜色会变	HDR-video’s kunnen niet zo worden 
 不能保存这个网页，请刷新后再试	Deze pagina kan niet worden bewaard. Laad haar opnieuw en probeer het nog eens.
 @menuPage	Deze pagina bewaren met Download Manager
 @menuPdf	Deze pagina als pdf bewaren met Download Manager
+存成文字	Bewaar als tekst
+已经是这种格式了	Het bestand heeft deze indeling al
+把图片转成 JPEG	Afbeeldingen omzetten naar JPEG
+把图片转成 PNG	Afbeeldingen omzetten naar PNG
+{} 分钟	{} min
+{} 小时	{} uur
+最短	Minimaal
+最长	Maximaal
+时长	Lengte
+不要 Shorts	Shorts overslaan
+下载后打包	Inpakken na het downloaden
+不打包	Niet inpakken
+打包成漫画（CBZ）	Inpakken als strip (CBZ)
+合成一个 PDF	Samenvoegen tot één pdf
+只留在菜单栏，不在程序坞显示	Alleen in de menubalk tonen, niet in het Dock
+点菜单栏的图标，或再打开一次 Download Manager，就能回到主窗口。	Terug naar het hoofdvenster: klik op het symbool in de menubalk of open Download Manager opnieuw.
+附一个播放列表文件（M3U），播放器按原来的顺序播放	Voeg een afspeellijst (M3U) toe zodat spelers de volgorde behouden
+常用设置	Voorinstellingen
+选择…	Kies…
+把现在的选项存成常用设置…	Bewaar huidige opties als voorinstelling…
+起个名字。清晰度、格式、音轨和字幕都会记住，时间段不记。	Geef een naam. Kwaliteit, formaat, audio en ondertitels worden onthouden, begin- en eindtijd niet.
+正在使用电池，接上电源后自动继续	Op batterij. Gaat verder zodra de stroom is aangesloten
+用电池时	Op batterij
+照常下载	Doorgaan met downloaden
+暂停下载	Downloads pauzeren
+电量低于 {}% 时暂停	Pauzeren onder {}%
+下载小窗口	Minivenster
+没有正在下载的任务	Er wordt niets gedownload
+还有 {} 个	Nog {}
+自动上传…	Automatisch uploaden…
+自动上传	Automatisch uploaden
+合成有声书…	Luisterboek maken…
+合成有声书	Luisterboek maken
+把几个音频合成一个有声书（M4B），每个文件是一章。原文件会保留。	Voegt audiobestanden samen tot één luisterboek (M4B) met een hoofdstuk per bestand. De originelen blijven bewaard.
+章节名	Naam van hoofdstuk
+上移	Omhoog
+下移	Omlaag
+添加文件…	Voeg bestanden toe…
+书名	Boektitel
+作者	Auteur
+合成	Maak
+有的文件里没有声音	Een van de bestanden heeft geen geluid
+转换图片	Afbeelding omzetten
+无法读取这张图片	Deze afbeelding kan niet worden gelezen
+动图转换后不会动，所以没有转换	Een bewegende afbeelding zou stil worden en is daarom niet omgezet
+这个文件夹里没有图片	Er staan geen afbeeldingen in deze map
+有的图片无法读取，没有打包	Sommige afbeeldingen zijn onleesbaar, daarom is er niets ingepakt
+做成播放列表文件…	Maak afspeellijstbestand…
+上传到自己的服务器	Upload naar je server
+去互联网档案馆找旧副本…	Zoek een oude kopie in het Internet Archive…
+去互联网档案馆找旧副本	Zoek een oude kopie in het Internet Archive
+会把这个网址发给 web.archive.org，只问这一次：	Dit adres wordt alleen deze keer naar web.archive.org gestuurd:
+正在查找旧副本…	Oude kopie zoeken…
+找到了 {} 的副本	Kopie van {} gevonden
+内容可能和后来的不一样。	Deze kan afwijken van latere versies.
+下载这个副本	Download deze kopie
+来自互联网档案馆	Uit het Internet Archive
+互联网档案馆里没有这个文件	Het Internet Archive heeft dit bestand niet
+互联网档案馆现在连不上，请稍后再试	Het Internet Archive is nu niet bereikbaar. Probeer het later opnieuw.
+正在上传	Uploaden
+已上传	Geüpload
+连不上服务器，稍后再传	Server niet bereikbaar. Later opnieuw proberen.
+上传失败，连不上服务器	Upload mislukt. De server is niet bereikbaar.
+上传失败，用户名或密码不对	Upload mislukt. Gebruikersnaam of wachtwoord is onjuist.
+上传失败，没有写入权限	Upload mislukt. Je hebt daar geen schrijfrechten.
+上传失败，服务器上没有这个文件夹	Upload mislukt. Die map bestaat niet op de server.
+上传失败，这个地址不支持 WebDAV	Upload mislukt. Dit adres ondersteunt geen WebDAV.
+上传失败，服务器空间不足	Upload mislukt. De server heeft geen ruimte meer.
+上传失败，服务器的证书不受信任	Upload mislukt. Het certificaat van de server wordt niet vertrouwd.
+上传失败，找不到文件	Upload mislukt. Het bestand is niet gevonden.
+请检查地址	Controleer het adres
+可以上传。服务器上多了一个测试文件，可以删掉。	Uploaden werkt. Er staat nu een testbestand op de server. Je kunt het verwijderen.
+把下载好的文件传到自己的 NAS 或服务器，支持 WebDAV 和 SFTP。本机的文件会保留，服务器上的同名文件不会被覆盖。	Stuurt voltooide downloads via WebDAV of SFTP naar je NAS of server. Bestanden op deze Mac blijven bewaard en bestanden met dezelfde naam op de server worden nooit overschreven.
+已保存在钥匙串	Bewaard in Sleutelhanger
+SFTP 写成 sftp://主机/文件夹。没填密码时用这台 Mac 上的 SSH 密钥。密码存在 macOS 钥匙串。	Gebruik voor SFTP sftp://host/map. Zonder wachtwoord worden de SSH-sleutels van deze Mac gebruikt. Wachtwoorden staan in de macOS-sleutelhanger.
+http 不加密，只能用在自己家里的网络。	http is niet versleuteld en kan daarom alleen in je thuisnetwerk worden gebruikt.
+下载完成后自动上传	Uploaden zodra een download klaar is
+这个网页里没有找到正文	Geen hoofdtekst gevonden op deze pagina
+标签页	Tabbladen
+直播录制	Live-opname
+录够就停	Stop na
+只留最近	Bewaar alleen het laatste
+分成几个文件，每个	Splits in bestanden van
+不分	Niet splitsen
+只对正在直播的内容有用。分文件在录完以后进行，会放进一个文件夹。	Geldt alleen voor livestreams. Splitsen gebeurt na de opname en de bestanden komen in een map.
+字幕语言	Ondertiteltalen
+可以填几种语言，用逗号隔开，会都放进同一个视频；填 all 表示全部。留空时只要原来的声音，不要字幕。	Je kunt meerdere talen opgeven, gescheiden door komma’s. Ze komen allemaal in dezelfde video. ‘all’ voor alle talen. Leeg: origineel geluid, geen ondertitels.
+保存多个标签页	Bewaar meerdere tabbladen
+保存选中的标签页	Bewaar geselecteerde tabbladen
+保存这个窗口的全部标签页	Bewaar alle tabbladen in dit venster
+正在保存，已完成 {} 个	Bewaren. Klaar: {}
+已保存 {} 个标签页	Bewaarde tabbladen: {}
+已保存 {} 个，没有保存 {} 个。请先打开或刷新这些标签页	Bewaard: {}. Niet bewaard: {}. Open of herlaad die tabbladen eerst.
+没有可以保存的标签页	Er zijn geen tabbladen die bewaard kunnen worden
+正在保存，请稍后再试	Er wordt al bewaard. Probeer het zo opnieuw.
+正在从视频页取下载地址…	Downloadadres ophalen van de videopagina…
+@menuText	Bewaar de tekst van deze pagina met Download Manager

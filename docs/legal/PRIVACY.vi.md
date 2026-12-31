@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Ngày có hiệu lực: 2027-01-07
+Ngày có hiệu lực: 2027-01-08
 
 ## Tóm tắt
 
@@ -64,6 +64,7 @@ Chính sách này áp dụng cho Download Manager (“ứng dụng”) và tiệ
 - Các thiết lập này gồm tên những trang web nơi bạn đã di chuyển hoặc ẩn nút. Chúng nằm trong trình duyệt và biến mất khi bạn gỡ tiện ích. Những gì tiện ích ghi nhận về video đang mở bị xóa khi bạn đóng trình duyệt.
 - Khi bạn lưu video trong lúc phát, tiện ích đọc dữ liệu hình và tiếng không mã hóa mà trang nhận được rồi chuyển cho ứng dụng. Nó chỉ làm vậy với video bạn đã chọn, và dừng khi bạn dừng hoặc đóng trang.
 - Nếu bạn chọn lưu một trang web, tiện ích đọc những gì trang đang hiển thị lúc đó, kể cả nội dung chỉ thấy được sau khi đăng nhập, rồi chuyển cho ứng dụng. Hình ảnh và phông chữ còn thiếu được lấy mà không dùng phiên đăng nhập của bạn. Hãy kiểm tra tệp trước khi đưa cho người khác.
+- Nếu Douyin đưa cho tiện ích một địa chỉ chỉ dùng được trong trình phát của họ, tiện ích mở trang của video đó trong một thẻ nền đã tắt tiếng, đọc địa chỉ thông thường ở đó rồi đóng thẻ.
 
 Mỗi quyền dùng để làm gì:
 
@@ -103,6 +104,8 @@ Tiện ích không chạy trong cửa sổ riêng tư, trừ khi bạn cho phép
 - Khi tra lời bài hát, tên bài và nghệ sĩ (nếu biết) được gửi tới lrclib.net. Mô tả, bình luận và bình luận chạy lấy từ trang web của video.
 - Khi chờ một buổi phát trực tiếp, ứng dụng hỏi trang web khoảng mỗi phút một lần xem đã bắt đầu chưa.
 - Nếu bạn nhập địa chỉ nhận tin nhắn, mỗi khi một lượt tải hoàn tất hoặc thất bại, ứng dụng sẽ gửi tới đó tên tệp, dung lượng, tên trang web và kết quả. Dịch vụ bạn chọn có thể lưu lại.
+- Nếu bạn bật tự động tải lên, ứng dụng gửi các tệp đã xong tới máy chủ bạn đã nhập. Người quản lý máy chủ đó có thể xem chúng. Mật khẩu được lưu trong Chuỗi khóa macOS.
+- Nếu bạn tìm bản sao cũ của một tệp, ứng dụng gửi địa chỉ của tệp tới web.archive.org. Việc này chỉ xảy ra khi bạn yêu cầu, và địa chỉ có thông tin đăng nhập hoặc chữ ký không bao giờ được gửi.
 - Nếu bạn bật danh sách tracker công khai, danh sách được tải từ GitHub mỗi ngày một lần. Torrent riêng tư không dùng danh sách này.
 - Nếu bạn bật kiểm tra phiên bản, ứng dụng hỏi GitHub số phiên bản mới nhất mỗi ngày một lần.
 - Khi bạn cập nhật, ứng dụng được tải từ GitHub. Bộ xử lý video được tải từ PyPI khi bạn bấm, hoặc mỗi ngày một lần nếu bạn bật tùy chọn đó.

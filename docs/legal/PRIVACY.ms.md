@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Tarikh berkuat kuasa: 2027-01-07
+Tarikh berkuat kuasa: 2027-01-08
 
 ## Secara ringkas
 
@@ -64,6 +64,7 @@ Untuk mencari video dan mengambil alih muat turun, sambungan memerlukan akses ke
 - Tetapan ini termasuk nama laman tempat anda mengalihkan atau menyembunyikan butang. Semuanya kekal dalam pelayar dan hilang apabila anda membuang sambungan pelayar. Catatannya tentang video yang terbuka dipadamkan apabila anda menutup pelayar.
 - Apabila anda menyimpan video semasa dimainkan, sambungan pelayar membaca data video dan bunyi tidak disulitkan yang diterima halaman dan menyerahkannya kepada aplikasi. Ia berbuat demikian hanya untuk video yang anda pilih, dan berhenti apabila anda menghentikannya atau menutup halaman.
 - Jika anda memilih untuk menyimpan halaman web, sambungan membaca apa yang dipaparkan halaman pada masa itu, termasuk kandungan yang hanya kelihatan selepas log masuk, dan menyerahkannya kepada aplikasi. Gambar dan fon yang tiada diambil tanpa log masuk anda. Periksa fail sebelum memberikannya kepada orang lain.
+- Jika Douyin memberi sambungan alamat yang hanya berfungsi dalam pemainnya sendiri, sambungan membuka halaman video itu dalam tab latar belakang tanpa bunyi, membaca alamat biasa di situ dan menutup tab.
 
 Kegunaan setiap kebenaran:
 
@@ -103,6 +104,8 @@ Sambungan pelayar tidak berjalan dalam tetingkap peribadi melainkan anda membena
 - Carian lirik menghantar tajuk lagu dan, jika diketahui, artisnya ke lrclib.net. Huraian, komen dan komen terapung datang daripada laman video itu.
 - Semasa menunggu siaran langsung, aplikasi bertanya kepada laman kira-kira sekali seminit sama ada siaran sudah bermula.
 - Jika anda memasukkan alamat untuk mesej, aplikasi menghantar nama fail, saiz, nama laman dan hasil ke sana setiap kali muat turun selesai atau gagal. Perkhidmatan yang anda pilih mungkin menyimpannya.
+- Jika anda menghidupkan muat naik automatik, aplikasi menghantar fail yang siap ke pelayan yang anda masukkan. Orang yang mengurus pelayan itu boleh melihatnya. Kata laluan disimpan dalam Rantai Kunci macOS.
+- Jika anda mencari salinan lama sesuatu fail, aplikasi menghantar alamatnya ke web.archive.org. Ini hanya berlaku apabila anda memintanya, dan alamat yang mengandungi log masuk atau tandatangan tidak sekali-kali dihantar.
 - Jika anda menghidupkan senarai tracker awam, senarai itu dimuat turun dari GitHub sekali sehari. Torrent peribadi tidak menggunakannya.
 - Jika anda menghidupkan semakan versi, aplikasi bertanya GitHub nombor versi terkini sekali sehari.
 - Apabila anda mengemas kini aplikasi, ia dimuat turun dari GitHub. Enjin video dimuat turun dari PyPI apabila anda mengklik, atau sekali sehari jika anda menghidupkannya.

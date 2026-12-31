@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Data wejścia w życie: 2027-01-07
+Data wejścia w życie: 2027-01-08
 
 ## W skrócie
 
@@ -64,6 +64,7 @@ Aby znajdować filmy i przejmować pobieranie, rozszerzenie potrzebuje dostępu 
 - Te ustawienia obejmują nazwy stron, na których przycisk został przesunięty lub ukryty. Pozostają w przeglądarce i znikają po usunięciu rozszerzenia. To, co rozszerzenie notuje o otwartych filmach, jest usuwane po zamknięciu przeglądarki.
 - Gdy zapisujesz film podczas odtwarzania, rozszerzenie odczytuje niezaszyfrowane dane obrazu i dźwięku, które odbiera strona, i przekazuje je aplikacji. Robi to tylko dla wybranego filmu i kończy, gdy to zatrzymasz lub zamkniesz stronę.
 - Jeśli zdecydujesz się zapisać stronę internetową, rozszerzenie odczyta to, co strona w tej chwili pokazuje, także treści widoczne tylko po zalogowaniu, i przekaże je aplikacji. Brakujące obrazy i czcionki są pobierane bez Twojego logowania. Sprawdź plik, zanim przekażesz go dalej.
+- Jeśli Douyin poda rozszerzeniu adres działający tylko we własnym odtwarzaczu, rozszerzenie otwiera stronę tego filmu w wyciszonej karcie w tle, odczytuje tam zwykły adres i zamyka kartę.
 
 Do czego służy każde uprawnienie:
 
@@ -103,6 +104,8 @@ Rozszerzenie nie działa w oknach prywatnych, chyba że pozwolisz na to w ustawi
 - Wyszukiwanie tekstu utworu wysyła do lrclib.net tytuł i wykonawcę, jeśli jest znany. Opisy, komentarze i pływające komentarze pochodzą z witryny filmu.
 - Gdy aplikacja czeka na transmisję, mniej więcej raz na minutę pyta witrynę, czy już się zaczęła.
 - Jeśli podasz adres do wiadomości, aplikacja wyśle tam nazwę pliku, rozmiar, nazwę witryny i wynik za każdym razem, gdy pobieranie się zakończy lub nie powiedzie. Wybrana usługa może to przechowywać.
+- Jeśli włączysz automatyczne wysyłanie, aplikacja wysyła ukończone pliki na podany przez Ciebie serwer. Osoba zarządzająca tym serwerem może je zobaczyć. Hasło jest przechowywane w pęku kluczy macOS.
+- Jeśli szukasz starej kopii pliku, aplikacja wysyła jego adres do web.archive.org. Dzieje się to tylko na Twoje życzenie, a adresy zawierające dane logowania lub podpis nigdy nie są wysyłane.
 - Jeśli włączysz publiczną listę trackerów, jest ona pobierana z GitHub raz dziennie. Prywatne torrenty jej nie używają.
 - Jeśli włączysz sprawdzanie wersji, aplikacja raz dziennie pyta GitHub o numer najnowszej wersji.
 - Podczas aktualizacji aplikacja jest pobierana z GitHub. Silnik wideo jest pobierany z PyPI po kliknięciu albo raz dziennie, jeśli to włączysz.

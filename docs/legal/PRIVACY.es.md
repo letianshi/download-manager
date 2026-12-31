@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Fecha de entrada en vigor: 2027-01-07
+Fecha de entrada en vigor: 2027-01-08
 
 ## En pocas palabras
 
@@ -64,6 +64,7 @@ Para encontrar vídeos y encargarse de las descargas, la extensión necesita acc
 - Estos ajustes incluyen los nombres de los sitios donde moviste u ocultaste el botón. Se quedan en el navegador y desaparecen al quitar la extensión. Lo que anota sobre los vídeos abiertos se borra al cerrar el navegador.
 - Cuando guardas un vídeo mientras se reproduce, la extensión lee los datos de vídeo y sonido sin cifrar que recibe la página y los pasa a la aplicación. Solo lo hace con el vídeo que elegiste y se detiene cuando lo paras o cierras la página.
 - Si decides guardar una página web, la extensión lee lo que la página muestra en ese momento, incluido el contenido visible solo tras iniciar sesión, y lo pasa a la app. Las imágenes y fuentes que falten se obtienen sin tu sesión. Revisa el archivo antes de compartirlo.
+- Si Douyin da a la extensión una dirección que solo funciona en su propio reproductor, la extensión abre la página de ese vídeo en una pestaña en segundo plano sin sonido, lee allí la dirección normal y cierra la pestaña.
 
 Para qué sirve cada permiso:
 
@@ -103,6 +104,8 @@ La extensión no funciona en ventanas privadas salvo que lo permitas en los ajus
 - Al buscar la letra se envían a lrclib.net el título y, si se conoce, el artista. Las descripciones, los comentarios y los comentarios flotantes proceden del sitio del vídeo.
 - Mientras la app espera un directo, pregunta al sitio aproximadamente una vez por minuto si ya ha empezado.
 - Si introduces una dirección para los mensajes, la app envía allí el nombre del archivo, el tamaño, el nombre del sitio y el resultado cada vez que una descarga termina o falla. El servicio que elijas puede conservarlos.
+- Si activas la subida automática, la aplicación envía los archivos terminados al servidor que has indicado. Quien administra ese servidor puede verlos. La contraseña se guarda en el llavero de macOS.
+- Si buscas una copia antigua de un archivo, la aplicación envía su dirección a web.archive.org. Solo ocurre cuando tú lo pides, y nunca se envían direcciones que contengan un inicio de sesión o una firma.
 - Si activas la lista pública de trackers, se descarga de GitHub una vez al día. Los torrents privados no la usan.
 - Si activas la comprobación de versiones, la app pregunta a GitHub por el número de la última versión una vez al día.
 - Cuando actualizas la app, se descarga de GitHub. El motor de vídeo se descarga de PyPI cuando pulsas el botón, o una vez al día si lo activas.

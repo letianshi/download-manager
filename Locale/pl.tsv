@@ -1013,3 +1013,100 @@ HDR 视频不能这样处理，颜色会变	Filmów HDR nie można tak przetworz
 不能保存这个网页，请刷新后再试	Nie można zapisać tej strony. Odśwież ją i spróbuj ponownie.
 @menuPage	Zapisz tę stronę za pomocą Download Manager
 @menuPdf	Zapisz tę stronę jako PDF za pomocą Download Manager
+存成文字	Zapisz jako tekst
+已经是这种格式了	Plik jest już w tym formacie
+把图片转成 JPEG	Konwertuj obrazy na JPEG
+把图片转成 PNG	Konwertuj obrazy na PNG
+{} 分钟	{} min
+{} 小时	{} godz.
+最短	Najkrócej
+最长	Najdłużej
+时长	Długość
+不要 Shorts	Pomijaj Shorts
+下载后打包	Spakuj po pobraniu
+不打包	Nie pakuj
+打包成漫画（CBZ）	Spakuj jako komiks (CBZ)
+合成一个 PDF	Połącz w jeden PDF
+只留在菜单栏，不在程序坞显示	Pokazuj tylko na pasku menu, nie w Docku
+点菜单栏的图标，或再打开一次 Download Manager，就能回到主窗口。	Aby wrócić do głównego okna, kliknij ikonę na pasku menu lub ponownie otwórz Download Manager.
+附一个播放列表文件（M3U），播放器按原来的顺序播放	Dodaj plik playlisty (M3U), aby odtwarzacze zachowały kolejność
+常用设置	Szablony
+选择…	Wybierz…
+把现在的选项存成常用设置…	Zapisz bieżące opcje jako szablon…
+起个名字。清晰度、格式、音轨和字幕都会记住，时间段不记。	Podaj nazwę. Jakość, format, dźwięk i napisy zostaną zapamiętane, a czas początku i końca nie.
+正在使用电池，接上电源后自动继续	Zasilanie z baterii. Wznowi się po podłączeniu zasilania
+用电池时	Na baterii
+照常下载	Pobieraj dalej
+暂停下载	Wstrzymaj pobieranie
+电量低于 {}% 时暂停	Wstrzymaj poniżej {}%
+下载小窗口	Małe okno
+没有正在下载的任务	Nic nie jest pobierane
+还有 {} 个	Jeszcze {}
+自动上传…	Automatyczne wysyłanie…
+自动上传	Automatyczne wysyłanie
+合成有声书…	Utwórz audiobooka…
+合成有声书	Utwórz audiobooka
+把几个音频合成一个有声书（M4B），每个文件是一章。原文件会保留。	Łączy pliki dźwiękowe w jeden audiobook (M4B) z rozdziałem dla każdego pliku. Oryginały zostają.
+章节名	Nazwa rozdziału
+上移	Przenieś w górę
+下移	Przenieś w dół
+添加文件…	Dodaj pliki…
+书名	Tytuł książki
+作者	Autor
+合成	Utwórz
+有的文件里没有声音	Jeden z plików nie ma dźwięku
+转换图片	Konwertuj obraz
+无法读取这张图片	Nie można odczytać tego obrazu
+动图转换后不会动，所以没有转换	Animowany obraz straciłby ruch, więc nie został przekonwertowany
+这个文件夹里没有图片	W tym folderze nie ma obrazów
+有的图片无法读取，没有打包	Niektórych obrazów nie można odczytać, więc nic nie spakowano
+做成播放列表文件…	Utwórz plik playlisty…
+上传到自己的服务器	Wyślij na swój serwer
+去互联网档案馆找旧副本…	Poszukaj starej kopii w Internet Archive…
+去互联网档案馆找旧副本	Poszukaj starej kopii w Internet Archive
+会把这个网址发给 web.archive.org，只问这一次：	Ten adres zostanie wysłany do web.archive.org, tylko ten jeden raz:
+正在查找旧副本…	Szukanie starej kopii…
+找到了 {} 的副本	Znaleziono kopię z {}
+内容可能和后来的不一样。	Może się różnić od późniejszych wersji.
+下载这个副本	Pobierz tę kopię
+来自互联网档案馆	Z Internet Archive
+互联网档案馆里没有这个文件	Internet Archive nie ma tego pliku
+互联网档案馆现在连不上，请稍后再试	Internet Archive jest teraz niedostępne. Spróbuj później.
+正在上传	Wysyłanie
+已上传	Wysłano
+连不上服务器，稍后再传	Serwer niedostępny. Ponowna próba później.
+上传失败，连不上服务器	Wysyłanie nie powiodło się. Serwer jest niedostępny.
+上传失败，用户名或密码不对	Wysyłanie nie powiodło się. Błędna nazwa użytkownika lub hasło.
+上传失败，没有写入权限	Wysyłanie nie powiodło się. Brak uprawnień do zapisu w tym miejscu.
+上传失败，服务器上没有这个文件夹	Wysyłanie nie powiodło się. Na serwerze nie ma takiego folderu.
+上传失败，这个地址不支持 WebDAV	Wysyłanie nie powiodło się. Ten adres nie obsługuje WebDAV.
+上传失败，服务器空间不足	Wysyłanie nie powiodło się. Na serwerze brakuje miejsca.
+上传失败，服务器的证书不受信任	Wysyłanie nie powiodło się. Certyfikat serwera nie jest zaufany.
+上传失败，找不到文件	Wysyłanie nie powiodło się. Nie znaleziono pliku.
+请检查地址	Sprawdź adres
+可以上传。服务器上多了一个测试文件，可以删掉。	Wysyłanie działa. Na serwerze pojawił się plik testowy. Możesz go usunąć.
+把下载好的文件传到自己的 NAS 或服务器，支持 WebDAV 和 SFTP。本机的文件会保留，服务器上的同名文件不会被覆盖。	Wysyła ukończone pobrania na Twój NAS lub serwer przez WebDAV albo SFTP. Pliki na tym Macu zostają, a pliki o tej samej nazwie na serwerze nigdy nie są nadpisywane.
+已保存在钥匙串	Zapisano w pęku kluczy
+SFTP 写成 sftp://主机/文件夹。没填密码时用这台 Mac 上的 SSH 密钥。密码存在 macOS 钥匙串。	Dla SFTP użyj sftp://host/folder. Bez hasła używane są klucze SSH tego Maca. Hasła są przechowywane w pęku kluczy macOS.
+http 不加密，只能用在自己家里的网络。	http nie jest szyfrowane, dlatego działa tylko w sieci domowej.
+下载完成后自动上传	Wysyłaj po ukończeniu pobierania
+这个网页里没有找到正文	Nie znaleziono głównego tekstu na tej stronie
+标签页	Karty
+直播录制	Nagrywanie na żywo
+录够就停	Zatrzymaj po
+只留最近	Zachowaj tylko ostatnie
+分成几个文件，每个	Podziel na pliki po
+不分	Nie dziel
+只对正在直播的内容有用。分文件在录完以后进行，会放进一个文件夹。	Dotyczy tylko transmisji na żywo. Podział następuje po nagraniu, a pliki trafiają do folderu.
+字幕语言	Języki napisów
+可以填几种语言，用逗号隔开，会都放进同一个视频；填 all 表示全部。留空时只要原来的声音，不要字幕。	Możesz podać kilka języków, oddzielając je przecinkami. Wszystkie trafią do jednego filmu. „all” oznacza wszystkie. Puste: oryginalny dźwięk bez napisów.
+保存多个标签页	Zapisz kilka kart
+保存选中的标签页	Zapisz zaznaczone karty
+保存这个窗口的全部标签页	Zapisz wszystkie karty w tym oknie
+正在保存，已完成 {} 个	Zapisywanie. Gotowe: {}
+已保存 {} 个标签页	Zapisane karty: {}
+已保存 {} 个，没有保存 {} 个。请先打开或刷新这些标签页	Zapisane: {}. Niezapisane: {}. Najpierw otwórz lub odśwież te karty.
+没有可以保存的标签页	Nie ma kart, które można zapisać
+正在保存，请稍后再试	Zapisywanie już trwa. Spróbuj za chwilę.
+正在从视频页取下载地址…	Pobieranie adresu ze strony filmu…
+@menuText	Zapisz tekst tej strony w Download Manager

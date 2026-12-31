@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Petsa ng bisa: 2027-01-07
+Petsa ng bisa: 2027-01-08
 
 ## Sa madaling salita
 
@@ -64,6 +64,7 @@ Para makahanap ng mga video at hawakan ang mga download, kailangan ng extension 
 - Kasama sa mga setting na ito ang mga pangalan ng site kung saan mo inilipat o itinago ang button. Nananatili ang mga ito sa browser at nawawala kapag inalis mo ang extension. Nabubura ang itinatala nito tungkol sa mga bukas na video kapag isinara mo ang browser.
 - Kapag nagse-save ka ng video habang tumutugtog ito, binabasa ng extension ang hindi naka-encrypt na data ng video at tunog na natatanggap ng pahina at ipinapasa ito sa app. Ginagawa lang nito iyon para sa pinili mong video, at humihinto kapag pinahinto mo o isinara mo ang pahina.
 - Kung pipiliin mong mag-save ng web page, binabasa ng extension ang ipinapakita ng page sa sandaling iyon, pati ang content na nakikita lang pagkatapos mag-sign in, at ipinapasa ito sa app. Kinukuha ang mga kulang na larawan at font nang hindi ginagamit ang iyong pag-sign in. Suriin ang file bago ito ipasa sa iba.
+- Kung magbigay ang Douyin sa extension ng address na gumagana lang sa sarili nitong player, binubuksan ng extension ang page ng video sa isang naka-mute na tab sa background, binabasa roon ang karaniwang address at isinasara ang tab.
 
 Para saan ang bawat pahintulot:
 
@@ -103,6 +104,8 @@ Hindi tumatakbo ang extension sa mga pribadong window maliban kung papayagan mo 
 - Kapag naghahanap ng lyrics, ipinapadala sa lrclib.net ang pamagat ng kanta at ang artist kung alam. Galing sa site ng video ang mga paglalarawan, komento at lumulutang na komento.
 - Habang naghihintay ng live stream, tinatanong ng app ang site nang mga isang beses bawat minuto kung nagsimula na ito.
 - Kung maglalagay ka ng address para sa mga mensahe, ipinapadala roon ng app ang pangalan ng file, laki, pangalan ng site at resulta tuwing matatapos o mabibigo ang isang download. Maaaring itago ito ng serbisyong pinili mo.
+- Kung io-on mo ang awtomatikong pag-upload, ipinapadala ng app ang mga natapos na file sa server na inilagay mo. Makikita ang mga ito ng nagpapatakbo ng server. Nasa macOS Keychain ang password.
+- Kung maghahanap ka ng lumang kopya ng file, ipinapadala ng app ang address nito sa web.archive.org. Nangyayari lang ito kapag hiniling mo, at hindi kailanman ipinapadala ang mga address na may sign-in o lagda.
 - Kung i-on mo ang pampublikong listahan ng tracker, dina-download ito mula sa GitHub nang isang beses kada araw. Hindi ito ginagamit ng mga pribadong torrent.
 - Kung i-on mo ang pagsuri ng bersyon, tinatanong ng app sa GitHub ang numero ng pinakabagong bersyon nang isang beses kada araw.
 - Kapag ina-update mo ang app, dina-download ito mula sa GitHub. Dina-download ang video engine mula sa PyPI kapag nag-click ka, o isang beses sa isang araw kung io-on mo iyon.

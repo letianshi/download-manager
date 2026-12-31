@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Tanggal berlaku: 2027-01-07
+Tanggal berlaku: 2027-01-08
 
 ## Ringkasnya
 
@@ -64,6 +64,7 @@ Untuk menemukan video dan mengambil alih unduhan, ekstensi memerlukan akses ke h
 - Pengaturan ini mencakup nama situs tempat Anda memindahkan atau menyembunyikan tombol. Semuanya tetap di peramban dan hilang saat Anda menghapus ekstensi. Catatannya tentang video yang terbuka dihapus saat Anda menutup peramban.
 - Saat Anda menyimpan video selagi diputar, ekstensi membaca data video dan suara tak terenkripsi yang diterima halaman dan meneruskannya ke aplikasi. Ini hanya dilakukan untuk video yang Anda pilih, dan berhenti saat Anda menghentikannya atau menutup halaman.
 - Jika Anda memilih menyimpan halaman web, ekstensi membaca apa yang ditampilkan halaman saat itu, termasuk konten yang hanya terlihat setelah masuk, dan meneruskannya ke aplikasi. Gambar dan font yang kurang diambil tanpa sesi masuk Anda. Periksa file sebelum memberikannya kepada orang lain.
+- Jika Douyin memberi ekstensi alamat yang hanya berfungsi di pemutarnya sendiri, ekstensi membuka halaman video itu di tab latar belakang tanpa suara, membaca alamat biasa di sana, lalu menutup tab.
 
 Kegunaan setiap izin:
 
@@ -103,6 +104,8 @@ Ekstensi tidak berjalan di jendela pribadi kecuali Anda mengizinkannya di pengat
 - Pencarian lirik mengirim judul lagu dan, jika diketahui, artisnya ke lrclib.net. Deskripsi, komentar, dan komentar melayang berasal dari situs videonya.
 - Saat menunggu siaran langsung, aplikasi bertanya kepada situs kira-kira sekali per menit apakah siaran sudah dimulai.
 - Jika Anda memasukkan alamat untuk pesan, aplikasi mengirim nama file, ukuran, nama situs, dan hasil ke sana setiap kali unduhan selesai atau gagal. Layanan yang Anda pilih dapat menyimpannya.
+- Jika Anda mengaktifkan unggah otomatis, aplikasi mengirim file yang selesai ke server yang Anda masukkan. Pengelola server itu dapat melihatnya. Kata sandi disimpan di Rantai Kunci macOS.
+- Jika Anda mencari salinan lama sebuah file, aplikasi mengirim alamatnya ke web.archive.org. Ini hanya terjadi saat Anda memintanya, dan alamat yang memuat data masuk atau tanda tangan tidak pernah dikirim.
 - Jika Anda mengaktifkan daftar tracker publik, daftar itu diunduh dari GitHub sekali sehari. Torrent pribadi tidak menggunakannya.
 - Jika Anda mengaktifkan pemeriksaan versi, aplikasi menanyakan nomor versi terbaru ke GitHub sekali sehari.
 - Saat Anda memperbarui aplikasi, aplikasi diunduh dari GitHub. Mesin video diunduh dari PyPI saat Anda mengeklik, atau sekali sehari jika Anda mengaktifkannya.

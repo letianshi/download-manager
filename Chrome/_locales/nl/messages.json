@@ -35,6 +35,9 @@
 "menuPdf": {
 "message": "Deze pagina als pdf bewaren met Download Manager"
 },
+"menuText": {
+"message": "Bewaar de tekst van deze pagina met Download Manager"
+},
 "s0": {
 "message": "Downloads"
 },
@@ -96,519 +99,558 @@
 "message": "Download hervatten"
 },
 "s20": {
-"message": "Bevestig"
+"message": "Voltooid"
 },
 "s21": {
-"message": "Controleren"
+"message": "Bevestig"
 },
 "s22": {
-"message": "Verbindingen: {}"
+"message": "Controleren"
 },
 "s23": {
-"message": "Ongeveer {}"
+"message": "Verbindingen: {}"
 },
 "s24": {
-"message": "Onbekend"
+"message": "Ongeveer {}"
 },
 "s25": {
-"message": "Video"
+"message": "Onbekend"
 },
 "s26": {
-"message": "Verbinding"
+"message": "Video"
 },
 "s27": {
-"message": "Toon"
+"message": "Verbinding"
 },
 "s28": {
-"message": "Niet tonen"
+"message": "Toon"
 },
 "s29": {
-"message": "Ja"
+"message": "Niet tonen"
 },
 "s30": {
-"message": "Nee"
+"message": "Ja"
 },
 "s31": {
-"message": "later"
+"message": "Nee"
 },
 "s32": {
-"message": "Niets doen"
+"message": "later"
 },
 "s33": {
-"message": "Kopieer diagnose"
+"message": "Niets doen"
 },
 "s34": {
-"message": "Gangbare bestanden overnemen"
+"message": "Kopieer diagnose"
 },
 "s35": {
-"message": "Downloadpaneel tonen op webvideo’s"
+"message": "Gangbare bestanden overnemen"
 },
 "s36": {
-"message": "Downloadknop tonen als meerdere links zijn geselecteerd"
+"message": "Downloadpaneel tonen op webvideo’s"
 },
 "s37": {
-"message": "Mini-videopaneel"
+"message": "Downloadknop tonen als meerdere links zijn geselecteerd"
 },
 "s38": {
-"message": "Positie herstellen"
+"message": "Mini-videopaneel"
 },
 "s39": {
-"message": "Eén verbinding voor browsersessies"
+"message": "Positie herstellen"
 },
 "s40": {
-"message": "Videopaneel aanpassen"
+"message": "Eén verbinding voor browsersessies"
 },
 "s41": {
-"message": "Te tonen formaten"
+"message": "Videopaneel aanpassen"
 },
 "s42": {
-"message": "Leeg toont alles"
+"message": "Te tonen formaten"
 },
 "s43": {
-"message": "Scheid met spaties, bijv. mp4 webm hls dash. Voor streams ook m3u8 en mpd."
+"message": "Leeg toont alles"
 },
 "s44": {
-"message": "Gewone video’s verbergen onder"
+"message": "Scheid met spaties, bijv. mp4 webm hls dash. Voor streams ook m3u8 en mpd."
 },
 "s45": {
-"message": "KB"
+"message": "Gewone video’s verbergen onder"
 },
 "s46": {
-"message": "Bestanden met onbekende grootte worden nog getoond."
+"message": "KB"
 },
 "s47": {
-"message": "Positie"
+"message": "Bestanden met onbekende grootte worden nog getoond."
 },
 "s48": {
-"message": "Rechtsboven"
+"message": "Positie"
 },
 "s49": {
-"message": "Linksboven"
+"message": "Rechtsboven"
 },
 "s50": {
-"message": "Bewaar en pas toe"
+"message": "Linksboven"
 },
 "s51": {
-"message": "Verbinden…"
+"message": "Bewaar en pas toe"
 },
 "s52": {
-"message": "Video’s op deze pagina"
+"message": "Verbinden…"
 },
 "s53": {
-"message": "Controleer de formaatnamen"
+"message": "Video’s op deze pagina"
 },
 "s54": {
-"message": "Bewaard"
+"message": "Controleer de formaatnamen"
 },
 "s55": {
-"message": "Verbonden met Download Manager · Option-klik op een link om met Chrome te downloaden"
+"message": "Bewaard"
 },
 "s56": {
-"message": "Videopaneel weer tonen op deze site"
+"message": "Verbonden met Download Manager · Option-klik op een link om met Chrome te downloaden"
 },
 "s57": {
-"message": "Hersteld. Laad de pagina opnieuw."
+"message": "Videopaneel weer tonen op deze site"
 },
 "s58": {
-"message": "Aangeboden door de pagina"
+"message": "Hersteld. Laad de pagina opnieuw."
 },
 "s59": {
-"message": "Verstuurd naar Download Manager"
+"message": "Aangeboden door de pagina"
 },
 "s60": {
-"message": "De link is gewijzigd of versturen is mislukt. Open dit paneel opnieuw."
-},
-"s61": {
-"message": "Deze media is beveiligd en kan niet worden gedownload."
-},
-"s62": {
-"message": "Aparte download"
-},
-"s63": {
-"message": "Afspelen is niet nodig. Je kunt de pagina sluiten zodra Download Manager de download heeft."
-},
-"s64": {
-"message": "Laad de videopagina opnieuw en probeer het nog eens."
-},
-"s65": {
-"message": "Beschikbare kwaliteiten zoeken"
-},
-"s66": {
-"message": "Controleren…"
-},
-"s67": {
-"message": "{} Klik om opnieuw te proberen."
-},
-"s68": {
-"message": "Beste kwaliteit"
-},
-"s69": {
-"message": "Stuur naar Download Manager"
-},
-"s70": {
-"message": "Verstuurd"
-},
-"s71": {
-"message": "Versturen mislukt. Probeer het opnieuw."
-},
-"s72": {
-"message": "Laad de pagina opnieuw, speel de video af en open dit paneel weer."
-},
-"s73": {
-"message": "Kwaliteiten opvragen bij de site"
-},
-"s74": {
-"message": "samengevoegd tot MP4"
-},
-"s75": {
-"message": "Gekopieerd"
-},
-"s76": {
-"message": "Videokwaliteit"
-},
-"s77": {
-"message": "Versturen mislukt. Probeer het opnieuw."
-},
-"s78": {
-"message": "Browser"
-},
-"s79": {
-"message": "Downloaden met Chrome en je huidige login"
-},
-"s80": {
-"message": "Niet bewaard"
-},
-"s81": {
-"message": "Log opnieuw in bij {} en ga verder. De voortgang blijft bewaard."
-},
-"s82": {
-"message": "Ik ben ingelogd, ga verder"
-},
-"s83": {
-"message": "Bestandsversie controleren…"
-},
-"s84": {
-"message": "Open dit paneel opnieuw en probeer het nog eens"
-},
-"s85": {
-"message": "Onbekende kwaliteit"
-},
-"s86": {
-"message": "De site vraagt om inloggen of verificatie. Geen downloadbare kwaliteit gevonden."
-},
-"s87": {
-"message": "De videopagina is doorgestuurd. De link is mogelijk verlopen of vereist inloggen."
-},
-"s88": {
-"message": "De site weigerde toegang tot de video."
-},
-"s89": {
-"message": "Te veel verzoeken. Probeer het later opnieuw."
-},
-"s90": {
-"message": "Deze pagina wordt niet ondersteund."
-},
-"s91": {
-"message": "Deze video is tegen kopiëren beveiligd. Download Manager downloadt hem niet."
-},
-"s92": {
-"message": "Kwaliteiten controleren duurde te lang. Probeer het later opnieuw."
-},
-"s93": {
-"message": "Geen audio- en videoformaten gevonden die kunnen worden samengevoegd."
-},
-"s94": {
-"message": "Kan de videokwaliteiten niet ophalen. Controleer de link en je toegang tot de site."
-},
-"s95": {
-"message": "Videostream van speler"
-},
-"s96": {
-"message": "{}-stream"
-},
-"s97": {
-"message": "Alleen beeld. Laad de pagina opnieuw voor de volledige video."
-},
-"s98": {
-"message": "Duur {}"
-},
-"s99": {
-"message": "Download Manager: Download deze video"
-},
-"s100": {
-"message": "Download deze video"
-},
-"s101": {
-"message": "Verberg paneel"
-},
-"s102": {
 "message": "Verstuurd naar Download Manager"
 },
+"s61": {
+"message": "De link is gewijzigd of versturen is mislukt. Open dit paneel opnieuw."
+},
+"s62": {
+"message": "Deze media is beveiligd en kan niet worden gedownload."
+},
+"s63": {
+"message": "Aparte download"
+},
+"s64": {
+"message": "Afspelen is niet nodig. Je kunt de pagina sluiten zodra Download Manager de download heeft."
+},
+"s65": {
+"message": "Laad de videopagina opnieuw en probeer het nog eens."
+},
+"s66": {
+"message": "Beschikbare kwaliteiten zoeken"
+},
+"s67": {
+"message": "Controleren…"
+},
+"s68": {
+"message": "{} Klik om opnieuw te proberen."
+},
+"s69": {
+"message": "Beste kwaliteit"
+},
+"s70": {
+"message": "Stuur naar Download Manager"
+},
+"s71": {
+"message": "Verstuurd"
+},
+"s72": {
+"message": "Versturen mislukt. Probeer het opnieuw."
+},
+"s73": {
+"message": "Laad de pagina opnieuw, speel de video af en open dit paneel weer."
+},
+"s74": {
+"message": "Kwaliteiten opvragen bij de site"
+},
+"s75": {
+"message": "samengevoegd tot MP4"
+},
+"s76": {
+"message": "Gekopieerd"
+},
+"s77": {
+"message": "Videokwaliteit"
+},
+"s78": {
+"message": "Versturen mislukt. Probeer het opnieuw."
+},
+"s79": {
+"message": "Browser"
+},
+"s80": {
+"message": "Downloaden met Chrome en je huidige login"
+},
+"s81": {
+"message": "Niet bewaard"
+},
+"s82": {
+"message": "Log opnieuw in bij {} en ga verder. De voortgang blijft bewaard."
+},
+"s83": {
+"message": "Ik ben ingelogd, ga verder"
+},
+"s84": {
+"message": "Bestandsversie controleren…"
+},
+"s85": {
+"message": "Open dit paneel opnieuw en probeer het nog eens"
+},
+"s86": {
+"message": "Onbekende kwaliteit"
+},
+"s87": {
+"message": "De site vraagt om inloggen of verificatie. Geen downloadbare kwaliteit gevonden."
+},
+"s88": {
+"message": "De videopagina is doorgestuurd. De link is mogelijk verlopen of vereist inloggen."
+},
+"s89": {
+"message": "De site weigerde toegang tot de video."
+},
+"s90": {
+"message": "Te veel verzoeken. Probeer het later opnieuw."
+},
+"s91": {
+"message": "Deze pagina wordt niet ondersteund."
+},
+"s92": {
+"message": "Deze video is tegen kopiëren beveiligd. Download Manager downloadt hem niet."
+},
+"s93": {
+"message": "Kwaliteiten controleren duurde te lang. Probeer het later opnieuw."
+},
+"s94": {
+"message": "Geen audio- en videoformaten gevonden die kunnen worden samengevoegd."
+},
+"s95": {
+"message": "Kan de videokwaliteiten niet ophalen. Controleer de link en je toegang tot de site."
+},
+"s96": {
+"message": "Videostream van speler"
+},
+"s97": {
+"message": "{}-stream"
+},
+"s98": {
+"message": "Alleen beeld. Laad de pagina opnieuw voor de volledige video."
+},
+"s99": {
+"message": "Duur {}"
+},
+"s100": {
+"message": "Download Manager: Download deze video"
+},
+"s101": {
+"message": "Download deze video"
+},
+"s102": {
+"message": "Verberg paneel"
+},
 "s103": {
-"message": "Versturen mislukt. Controleer Download Manager."
+"message": "Verstuurd naar Download Manager"
 },
 "s104": {
-"message": "Kan niet starten. Probeer het opnieuw."
+"message": "Versturen mislukt. Controleer Download Manager."
 },
 "s105": {
-"message": "Bewaren tijdens afspelen"
+"message": "Kan niet starten. Probeer het opnieuw."
 },
 "s106": {
-"message": "Speelt snel en zonder geluid, stopt als alles bewaard is"
+"message": "Bewaren tijdens afspelen"
 },
 "s107": {
-"message": "Speelt nu {}"
+"message": "Speelt snel en zonder geluid, stopt als alles bewaard is"
 },
 "s108": {
-"message": "Speler controleren…"
+"message": "Speelt nu {}"
 },
 "s109": {
-"message": "afspelen niet nodig"
+"message": "Speler controleren…"
 },
 "s110": {
-"message": "Kwaliteiten controleren…"
+"message": "afspelen niet nodig"
 },
 "s111": {
-"message": "De video is veranderd. Kies opnieuw."
+"message": "Kwaliteiten controleren…"
 },
 "s112": {
-"message": "Volledige video"
+"message": "De video is veranderd. Kies opnieuw."
 },
 "s113": {
-"message": "Mogelijk alleen beeld of geluid"
+"message": "Volledige video"
 },
 "s114": {
-"message": "Kwaliteiten opvragen bij de site…"
+"message": "Mogelijk alleen beeld of geluid"
 },
 "s115": {
-"message": "De hoofdvideo van deze pagina wordt niet afgespeeld. Mogelijk speelt er een advertentie."
+"message": "Kwaliteiten opvragen bij de site…"
 },
 "s116": {
-"message": "Download Manager vond geen volledig bestand of kwaliteitenlijst."
+"message": "De hoofdvideo van deze pagina wordt niet afgespeeld. Mogelijk speelt er een advertentie."
 },
 "s117": {
-"message": "Kwaliteiten opnieuw controleren"
+"message": "Download Manager vond geen volledig bestand of kwaliteitenlijst."
 },
 "s118": {
-"message": "Je formaat- of grootte-instellingen verbergen alle bronnen."
+"message": "Kwaliteiten opnieuw controleren"
 },
 "s119": {
-"message": "Geen downloadbare video gevonden. Speel de video eerst af of laad de pagina opnieuw."
+"message": "Je formaat- of grootte-instellingen verbergen alle bronnen."
 },
 "s120": {
-"message": "Meer kwaliteiten zoeken"
+"message": "Geen downloadbare video gevonden. Speel de video eerst af of laad de pagina opnieuw."
 },
 "s121": {
-"message": "Vraag de site"
+"message": "Meer kwaliteiten zoeken"
 },
 "s122": {
-"message": "Zonder cookies en links"
+"message": "Vraag de site"
 },
 "s123": {
-"message": "Kopiëren mislukt"
+"message": "Zonder cookies en links"
 },
 "s124": {
-"message": "Bewaard {}"
+"message": "Kopiëren mislukt"
 },
 "s125": {
-"message": "{} tot {} ontbreekt. Download Manager haalt dit deel later automatisch op."
+"message": "Bewaard {}"
 },
 "s126": {
-"message": "Video ophalen. Sluit of herlaad de pagina niet."
+"message": "{} tot {} ontbreekt. Download Manager haalt dit deel later automatisch op."
 },
 "s127": {
-"message": "Stop met bewaren"
+"message": "Video ophalen. Sluit of herlaad de pagina niet."
 },
 "s128": {
-"message": "Verwijdert wat is bewaard"
+"message": "Stop met bewaren"
 },
 "s129": {
-"message": "Bewaren {}"
+"message": "Verwijdert wat is bewaard"
 },
 "s130": {
-"message": "Schermvullende weergave uit"
+"message": "Bewaren {}"
 },
 "s131": {
-"message": "Schermvullend"
+"message": "Schermvullende weergave uit"
 },
 "s132": {
-"message": "Vult de pagina als dit niet beschikbaar is"
+"message": "Schermvullend"
 },
 "s133": {
-"message": "Volledig paneel gebruiken"
+"message": "Vult de pagina als dit niet beschikbaar is"
 },
 "s134": {
-"message": "Minipaneel gebruiken"
+"message": "Volledig paneel gebruiken"
 },
 "s135": {
-"message": "Alle sites"
+"message": "Minipaneel gebruiken"
 },
 "s136": {
-"message": "Verberg dit paneel"
+"message": "Alle sites"
 },
 "s137": {
-"message": "Alleen deze pagina"
+"message": "Verberg dit paneel"
 },
 "s138": {
-"message": "Nooit tonen op deze site"
+"message": "Alleen deze pagina"
 },
 "s139": {
-"message": "Geselecteerde links downloaden met Download Manager ({})"
+"message": "Nooit tonen op deze site"
 },
 "s140": {
-"message": "De video is tegen kopiëren beveiligd. Gestopt, niets bewaard."
+"message": "Geselecteerde links downloaden met Download Manager ({})"
 },
 "s141": {
-"message": "De video is groter dan 2 GB. Gestopt."
+"message": "De video is tegen kopiëren beveiligd. Gestopt, niets bewaard."
 },
 "s142": {
-"message": "De pagina ging naar een andere video. Gestopt."
+"message": "De video is groter dan 2 GB. Gestopt."
 },
 "s143": {
-"message": "Gestopt"
+"message": "De pagina ging naar een andere video. Gestopt."
 },
 "s144": {
-"message": "Bewaren mislukt. Probeer het opnieuw."
+"message": "Gestopt"
 },
 "s145": {
-"message": "Versturen naar Download Manager"
+"message": "Bewaren mislukt. Probeer het opnieuw."
 },
 "s146": {
-"message": "Verstuurd. Bevestig de download in Download Manager."
+"message": "Versturen naar Download Manager"
 },
 "s147": {
-"message": "Ophalen in delen mislukt. Opnieuw proberen in één keer."
+"message": "Verstuurd. Bevestig de download in Download Manager."
 },
 "s148": {
-"message": "De Download Manager-app is niet gevonden. Installeer hem opnieuw."
+"message": "Ophalen in delen mislukt. Opnieuw proberen in één keer."
 },
 "s149": {
-"message": "Niet verbonden met Download Manager. Open de Download Manager-app één keer."
+"message": "De Download Manager-app is niet gevonden. Installeer hem opnieuw."
 },
 "s150": {
 "message": "Niet verbonden met Download Manager. Open de Download Manager-app één keer."
 },
 "s151": {
-"message": "Snel, in delen"
+"message": "Niet verbonden met Download Manager. Open de Download Manager-app één keer."
 },
 "s152": {
-"message": "Kleine spelers: {}"
+"message": "Snel, in delen"
 },
 "s153": {
-"message": "Klik om te wijzigen"
+"message": "Kleine spelers: {}"
 },
 "s154": {
-"message": "Haalt op in kleine spelers linksonder. Bevestig daarna in Download Manager."
+"message": "Klik om te wijzigen"
 },
 "s155": {
-"message": "YouTube vraagt om inloggen, dus een aparte download kan niet. Gebruik hierboven ‘Bewaren tijdens afspelen’."
+"message": "Haalt op in kleine spelers linksonder. Bevestig daarna in Download Manager."
 },
 "s156": {
-"message": "{}"
+"message": "YouTube vraagt om inloggen, dus een aparte download kan niet. Gebruik hierboven ‘Bewaren tijdens afspelen’."
 },
 "s157": {
-"message": "✓ {}"
+"message": "{}"
 },
 "s158": {
-"message": "Standaard"
+"message": "✓ {}"
 },
 "s159": {
-"message": "Met een snelle verbinding zijn meer spelers meestal sneller, maar ze gebruiken meer geheugen en bandbreedte. Kies er minder als de kwaliteit daalt of delen opnieuw worden opgehaald. Korte video’s gebruiken er automatisch minder."
+"message": "Standaard"
 },
 "s160": {
-"message": "wacht op het einde van de advertentie"
+"message": "Met een snelle verbinding zijn meer spelers meestal sneller, maar ze gebruiken meer geheugen en bandbreedte. Kies er minder als de kwaliteit daalt of delen opnieuw worden opgehaald. Korte video’s gebruiken er automatisch minder."
 },
 "s161": {
-"message": "De verbinding met Download Manager is verbroken. Controleer de downloadlijst en probeer het opnieuw."
+"message": "wacht op het einde van de advertentie"
 },
 "s162": {
-"message": "Overdracht klaar. Bekijk het resultaat in Download Manager."
+"message": "De verbinding met Download Manager is verbroken. Controleer de downloadlijst en probeer het opnieuw."
 },
 "s163": {
-"message": "Kopiëren"
+"message": "Overdracht klaar. Bekijk het resultaat in Download Manager."
 },
 "s164": {
-"message": "Hoogste"
+"message": "Kopiëren"
 },
 "s165": {
-"message": "Kwaliteit"
+"message": "Hoogste"
 },
 "s166": {
-"message": "Bij klikken op het videopaneel"
+"message": "Kwaliteit"
 },
 "s167": {
-"message": "Elke keer kwaliteit kiezen"
+"message": "Bij klikken op het videopaneel"
 },
 "s168": {
-"message": "Meteen in hoogste kwaliteit downloaden"
+"message": "Elke keer kwaliteit kiezen"
 },
 "s169": {
-"message": "Aangepast"
+"message": "Meteen in hoogste kwaliteit downloaden"
 },
 "s170": {
-"message": "Groot"
+"message": "Aangepast"
 },
 "s171": {
-"message": "Downloadlijst"
+"message": "Groot"
 },
 "s172": {
-"message": "Samenvouwen"
+"message": "Downloadlijst"
 },
 "s173": {
-"message": "OK"
+"message": "Samenvouwen"
 },
 "s174": {
-"message": "Accepteren"
+"message": "OK"
 },
 "s175": {
-"message": "Weigeren"
+"message": "Accepteren"
 },
 "s176": {
-"message": "Verstuur"
+"message": "Weigeren"
 },
 "s177": {
-"message": "Automatisch"
+"message": "Verstuur"
 },
 "s178": {
-"message": "Updates"
+"message": "Automatisch"
 },
 "s179": {
-"message": "Hoes"
+"message": "Updates"
 },
 "s180": {
-"message": "Bewaar"
+"message": "Hoes"
 },
 "s181": {
-"message": "Herstel"
+"message": "Bewaar"
 },
 "s182": {
-"message": "Tags"
+"message": "Herstel"
 },
 "s183": {
-"message": "Formaat"
+"message": "Tags"
 },
 "s184": {
-"message": "Start"
+"message": "Formaat"
 },
 "s185": {
-"message": "Alle"
+"message": "Start"
 },
 "s186": {
-"message": "De uitgever staat niet toe dat deze video wordt bewaard, dus Download Manager downloadt hem niet."
+"message": "Alle"
 },
 "s187": {
-"message": "Houd deze pagina open en laad hem niet opnieuw totdat de download klaar is."
+"message": "De uitgever staat niet toe dat deze video wordt bewaard, dus Download Manager downloadt hem niet."
 },
 "s188": {
-"message": "Bewaren als pdf"
+"message": "Houd deze pagina open en laad hem niet opnieuw totdat de download klaar is."
 },
 "s189": {
-"message": "Deze pagina bewaren"
+"message": "Bewaren als pdf"
 },
 "s190": {
-"message": "Pagina wordt bewaard…"
+"message": "Deze pagina bewaren"
 },
 "s191": {
+"message": "Pagina wordt bewaard…"
+},
+"s192": {
 "message": "Deze pagina kan niet worden bewaard. Laad haar opnieuw en probeer het nog eens."
+},
+"s193": {
+"message": "Bewaar als tekst"
+},
+"s194": {
+"message": "Lengte"
+},
+"s195": {
+"message": "Tabbladen"
+},
+"s196": {
+"message": "Bewaar meerdere tabbladen"
+},
+"s197": {
+"message": "Bewaar geselecteerde tabbladen"
+},
+"s198": {
+"message": "Bewaar alle tabbladen in dit venster"
+},
+"s199": {
+"message": "Bewaren. Klaar: {}"
+},
+"s200": {
+"message": "Bewaarde tabbladen: {}"
+},
+"s201": {
+"message": "Bewaard: {}. Niet bewaard: {}. Open of herlaad die tabbladen eerst."
+},
+"s202": {
+"message": "Er zijn geen tabbladen die bewaard kunnen worden"
+},
+"s203": {
+"message": "Er wordt al bewaard. Probeer het zo opnieuw."
+},
+"s204": {
+"message": "Downloadadres ophalen van de videopagina…"
 }
 }

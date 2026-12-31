@@ -43,19 +43,30 @@ extension Model{
    let u=URL(string:s.trimmingCharacters(in:.whitespacesAndNewlines)),["http","https"].contains(u.scheme),u.host != nil,u.user==nil else{return}
   let q=selectedQueue
   DispatchQueue.global().async{
-   let list=FileTools.playlist(u,engineTools)
+   let all=FileTools.listing(u,engineTools),list=all.list
    present{[self] in
     if list.isEmpty{tell("没有找到可导入的视频");return}
-    let a=NSAlert();a.messageText=tr("加入队列");a.informativeText=list.prefix(8).map(\.title).joined(separator:"\n")+(list.count>8 ? "\n… \(list.count)":"")
+    let a=NSAlert(),box=NSStackView(),habits=prefs.habits ?? [],pop=NSPopUpButton(),mark=NSButton(checkboxWithTitle:tr("附一个播放列表文件（M3U），播放器按原来的顺序播放"),target:nil,action:nil)
+    a.messageText=tr("加入队列");a.informativeText=list.prefix(8).map(\.title).joined(separator:"\n")+(list.count>8 ? "\n… \(list.count)":"")
+    box.orientation = .vertical;box.alignment = .leading;box.spacing=8;pop.addItem(withTitle:tr("默认"))
+    for h in habits{pop.menu?.addItem(NSMenuItem(title:h.name,action:nil,keyEquivalent:""))}
+    if !habits.isEmpty{let line=NSStackView(views:[NSTextField(labelWithString:tr("常用设置")),pop]);pop.setAccessibilityLabel(tr("常用设置"));box.addArrangedSubview(line)}
+    mark.state=store.object(forKey:"listFile") as? Bool==true ? .on:.off;box.addArrangedSubview(mark);box.frame=NSRect(origin:.zero,size:box.fittingSize);a.accessoryView=box
     a.addButton(withTitle:tr("确定"));a.addButton(withTitle:tr("取消"))
     guard a.runModal() == .alertFirstButtonReturn else{return}
-    // 新任务插⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠在最前，倒序加入后仍按列表顺序下载
-    for e in list.reversed() where !items.contains(where:{$0.url==e.url}){
-     var x=Item(url:e.url,name:e.title+".mp4",count:connections,speedLimit:rate,stream:true)
-     if prefs.cap != nil || prefs.saveAs != nil{var v=VideoOptions();v.cap=prefs.cap;v.sound=prefs.saveAs;x.options=v}
-     x.queued=true;x.queueName=q;arrange(&x);enqueue(x)
-    }
+    let file=mark.state == .on,k=pop.indexOfSelectedItem;store.set(file,forKey:"listFile")
+    addPlaylist(all.title,list,q,habits.indices.contains(k-1) ? habits[k-1].options:nil,file)
    }
+  }
+ }
+ func addPlaylist(_ title:String,_ list:[FileTools.Entry],_ q:String,_ o:VideoOptions?,_ file:Bool){
+  let id=UUID(),name=Torrent.fileName(title.isEmpty ? NameRule.site(list[0].url):String(title.prefix(80)))
+  // 新任务插⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠在最前，倒序加入后仍按列表顺序下载
+  for (n,e) in list.enumerated().reversed() where !items.contains(where:{$0.url==e.url}){
+   var x=Item(url:e.url,name:e.title+".mp4",count:connections,speedLimit:rate,stream:true)
+   if let o{if !o.empty{x.options=o}}else if prefs.cap != nil || prefs.saveAs != nil{var v=VideoOptions();v.cap=prefs.cap;v.sound=prefs.saveAs;x.options=v}
+   if file{x.row=Row(id:id,title:name,at:n)}
+   x.queued=true;x.queueName=q;arrange(&x);enqueue(x)
   }
  }
  @ViewBuilder func fileMenu(_ x:Item)->some View{
@@ -72,6 +83,7 @@ extension Model{
     if x.stream==true{Button("下载字幕"){self.process(x){try FileTools.subtitles(x.url,x.referer,$0,engineTools)}}}
    }
   }
+  moreMenu(x)
   macMenu(x)
  }
 }

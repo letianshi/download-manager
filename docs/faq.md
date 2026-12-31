@@ -148,6 +148,22 @@ Right-click a finished file. **Check against the site's checksum** looks for a c
 
 For DMG, PKG and app files, **Check developer signature** shows who signed the file and whether Apple has checked it. A signature doesn't guarantee that an app is harmless either.
 
+### Uploading to your own server
+
+Under Downloads → Automatic upload, enter a WebDAV address (`https://…`) or an SFTP address (`sftp://host/folder`). Click Test first: it sends one small text file. Files on your Mac are kept, and nothing on the server is overwritten. If a file with the same name exists there, the new one gets a number. If the server can't be reached, Download Manager tries again a few times. `http` addresses work only on your home network, because the connection isn't encrypted.
+
+### Looking for an old copy
+
+If a link is dead, right-click the download and choose Look for an old copy in the Internet Archive. Download Manager asks web.archive.org once and shows the date of the copy before downloading it. Private links with a sign-in or signature are not sent. The Archive has only part of the web, and is sometimes busy.
+
+### Saving several tabs
+
+Select tabs with ⌘ or Shift, open the extension's window and choose Save several tabs. Each tab becomes one HTML file, and all of them go into one group. Tabs that the browser has put to sleep need to be opened first. Private windows are left out.
+
+### Pausing on battery
+
+Under Options → Connection, choose whether downloads pause on battery, or only when the charge is low. They continue when you connect power.
+
 ## Video
 
 ### Telegram videos
@@ -163,6 +179,18 @@ Some videos are split into files such as `part001.ts`, `part002.ts`. Under Tasks
 ### Live streams
 
 Recording starts from the moment you add it. Choose Stop recording and save when you have enough. HLS and DASH live streams work. For DASH, some sites offer only the last few seconds, so recording may start a little later than what you see.
+
+### Limits for a live recording
+
+In the download window, open Live recording. You can stop after a set time, keep only the last part, or split the recording into several files. Splitting happens after recording, and the files go into one folder.
+
+### Several languages in one video
+
+Enter languages such as `en, zh` next to Audio languages or Subtitle languages, or `all`. This works only if the site offers separate tracks.
+
+### Videos on Douyin's Recommended page
+
+Douyin gives this page addresses that only its own player can use. Download Manager then opens the video's own page for a moment in a muted background tab, reads the ordinary address there and closes the tab. If Douyin asks for a verification on that page, open the video from its own page yourself, or use Save while playing.
 
 ### When a stream breaks off
 

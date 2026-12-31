@@ -1,12 +1,14 @@
 <div align="center">
 
-<h1><img src="../images/icon.png" width="112" alt=""><br>Download Manager<br><sup><sub>for macOS</sub></sup></h1>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="images/hero-de.webp" width="900" alt="Download Manager for macOS"></a>
 
-**Ein kostenloser Download-Manager für den Mac.**<br>Speichern Sie Videos aus dem Web in der gewünschten Qualität und setzen Sie große Downloads dort fort, wo sie aufgehört haben.
+<h3>Ein kostenloser Download-Manager für den Mac</h3>
 
-<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-de.webp" height="60" alt="Für den Mac laden"></a>
+Speichern Sie Videos aus dem Web in der gewünschten Qualität und setzen Sie große Downloads dort fort, wo sie aufgehört haben.
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-de.webp" height="54" alt="Für den Mac laden"></a>
+
+<sub>macOS 14+ · Apple silicon · Intel · Kostenlos für nicht kommerzielle Nutzung</sub>
 
 <p align="center" dir="ltr"><a href="../../README.md">English</a> ·
 <a href="../../README.zh-CN.md">简&NoBreak;体&NoBreak;中&NoBreak;文</a> ·
@@ -39,42 +41,49 @@
 
 </details>
 
-<img src="../images/demo-video-en.gif" width="900" alt="Das Video speichern, das Sie gerade ansehen">
+<br>
 
-<sub>In der App mit einem Beispielfilm aufgenommen. Der Download läuft schneller als in Wirklichkeit.</sub>
-
-<table>
-<tr>
-<td align="center" valign="top" width="25%"><img src="../images/number-connections.svg" height="48" alt="32"><br>Verbindungen für eine Datei</td>
-<td align="center" valign="top" width="25%"><img src="../images/number-accounts.svg" height="48" alt="0"><br>Konten, Werbung und Tracker</td>
-<td align="center" valign="top" width="25%"><img src="../images/number-languages.svg" height="48" alt="32"><br>Sprachen</td>
-<td align="center" valign="top" width="25%"><img src="../images/number-price.svg" height="48" alt="0"><br><b>Kostenlos</b><br>für nicht kommerzielle Nutzung</td>
-</tr>
-</table>
-
-[Was Sie damit machen können](#use) · [Download Manager installieren](#install) · [Funktionen](#features) · [Grenzen](#limits) · [Häufige Fragen](#faq) · [Dokumentation](#documentation)
-
-</div>
-
-<a id="use"></a>
-
-## Was Sie damit machen können
-
-### Das Video speichern, das Sie gerade ansehen
+<h3>Das Video speichern, das Sie gerade ansehen</h3>
 
 Starten Sie das Video, klicken Sie auf die Taste am Player und wählen Sie die Qualität.
 
-### Große Downloads beenden, ohne von vorn zu beginnen
+<img src="../images/demo-video-en.webp" width="900" alt="Das Video speichern, das Sie gerade ansehen">
+
+<sub>In der App mit einem Beispielfilm aufgenommen. Der Download läuft schneller als in Wirklichkeit.</sub>
+
+<br><br>
+
+<h3>Große Downloads beenden, ohne von vorn zu beginnen</h3>
 
 WLAN weg oder Mac im Ruhezustand? Die App macht von selbst weiter. Sie können auch pausieren und später weitermachen. Ist ein Link abgelaufen, fügen Sie einen neuen ein und setzen an derselben Stelle fort.
 
-<div align="center">
+<img src="../images/demo-resume-en.webp" width="900" alt="Große Downloads beenden, ohne von vorn zu beginnen">
 
-<img src="../images/demo-resume-en.gif" width="900" alt="Große Downloads beenden, ohne von vorn zu beginnen">
+<br><br>
+
+<a id="speed"></a>
+
+<h3>Wie schnell ist die App?</h3>
+
+Die Website erlaubt 4 MB/s pro Verbindung
+
+<img src="../images/speed-each.svg" width="900" alt="Download Manager 1.8 seconds, web browser 12.7 seconds">
+
+Kein Limit pro Verbindung, insgesamt 20 MB/s
+
+<img src="../images/speed-all.svg" width="900" alt="Download Manager 2.6 seconds, web browser 3.1 seconds">
+
+<sub>Sekunden für dieselbe 48-MB-Datei auf einem Mac, Median aus drei Durchläufen. Blau: Download Manager mit 8 Verbindungen. Grau: ein Webbrowser. Gemessen mit einem Testserver auf demselben Mac. Echte Websites weichen davon ab.<br>Mehr Verbindungen helfen nur, wenn eine Website jede einzelne begrenzt. Ist Ihr Internetanschluss die Grenze, ist der Gewinn klein.</sub>
+
+<br><br>
+
+<h3>Nur die Dateien laden, die Sie brauchen</h3>
+
+<b>Links vom Telefon senden</b>, über Ihr eigenes WLAN<br><b>Sehen, was Sie geladen haben</b>, gespeichert nur auf Ihrem Mac
+
+<img src="../images/more-en.webp" width="900" alt="So sieht es aus">
 
 </div>
-
-### Weitere Ideen
 
 - **Alles von einer Seite behalten.** Zeigt Bilder, Videos und Dateien der Seite an, und Sie kreuzen an, was Sie möchten.
 - **Einem Podcast, Kanal oder einer Playlist folgen.** Einmal abonnieren, dann wird Neues geladen, solange die App geöffnet ist.
@@ -85,39 +94,31 @@ WLAN weg oder Mac im Ruhezustand? Die App macht von selbst weiter. Sie können a
 - **Ein NAS laden lassen.** Installieren Sie dort den kleinen Server. Ihr Mac oder Telefon schickt die Links, und er lädt auch bei ausgeschaltetem Mac weiter.
 - **Auf dem Handy hören.** Fertige Audio- und Videodateien kommen in einen Podcast-Feed, den nur Ihr eigenes Netzwerk erreicht.
 
-<a id="look"></a>
+<details>
+<summary><b>Funktionen</b></summary>
 
-## So sieht es aus
+<br>
 
-<table>
-<tr>
-<td width="50%" valign="top"><img src="../images/progress-en.webp" alt=""><br><b>Alle Verbindungen im Blick</b>, mit Tempo und Restzeit</td>
-<td width="50%" valign="top"><img src="../images/video-en.webp" alt=""><br><b>Qualität wählen</b>, direkt am Video</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="../images/pick-en.webp" alt=""><br><b>Nur die Dateien laden, die Sie brauchen</b>, von GitHub, Hugging Face und anderen</td>
-<td width="50%" valign="top"><img src="../images/feeds-en.webp" alt=""><br><b>Podcasts und Kanälen folgen</b> und neue Folgen automatisch erhalten</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="../images/phone-en.webp" alt=""><br><b>Links vom Telefon senden</b>, über Ihr eigenes WLAN</td>
-<td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Sehen, was Sie geladen haben</b>, gespeichert nur auf Ihrem Mac</td>
-</tr>
-</table>
+- **Schnell.** Teilt große Dateien in Segmente auf, mit bis zu 32 Verbindungen pro Datei.
+- **Laden:** mehrere Adressen für eine Datei, Warteschlangen und Zeitplaner, Stapel- und nummerierte Links, Metalink, BitTorrent und Magnet-Links, MD5- und SHA-Prüfsummen.
+- **Quellen:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, Website-Grabber und Plug-ins.
+- **Video und Ton:** HLS/DASH-Livestreams aufnehmen, Ausschnitte, Untertitel, Wiedergabelisten, M4A und MP3, HEVC-Komprimierung, GIF und Untertitel aus Sprache direkt auf dem Mac (macOS 26 oder neuer).
+- **Ordnen und Automatisieren:** Kategorien, automatische Namen, Website-Regeln, Entpacken, Duplikatsuche, Abos, Tempolimits nach Uhrzeit, Kurzbefehle und Sicherung der Einstellungen.
+- **Steuerung:** Telefon, Befehlszeile, KI-Assistenten (MCP) und aria2-Skripte. Alles ist anfangs ausgeschaltet.
+- **Außerdem:** Dateien mit Geräten in der Nähe austauschen (LocalSend), Bildergalerien laden, einzelne Dateien aus einem ZIP im Internet holen, Untertitel auf dem Mac übersetzen (macOS 15 oder neuer), Videos nach Kapiteln teilen, Torrents erstellen und nur über ein VPN laden.
+- Wartet auf angekündigte Livestreams, verbindet mehrere Ausschnitte, bringt Videos auf eine Größe und sichert Liedtexte, Beschreibungen und Infos für die Mediathek.
+- Nutzt mehrere Netzwerke zugleich, plant Warteschlangen nach Wochentag, begrenzt Downloads pro Website und meldet, wenn etwas fertig ist.
+- Tags, Schnellaktionen mit ⌘K, Tastenkürzel in jeder App und ein langsamer Modus, wenn andere das Netz brauchen.
+- Pausiert bei vollem Speicher oder getrenntem Laufwerk, macht danach von selbst weiter und sichert die Download-Liste.
+- Bearbeitet Untertitel, schneidet Videos zu, dreht sie, entfernt stille Pausen, findet Gesagtes im Video und sichert Livechats.
+- Lädt ganze FTP- und Web-Ordner mit ihrer Struktur und behält auf Wunsch nur die neuesten Folgen eines Abos.
+- Sichert Webseiten als einzelne Datei oder PDF und lädt beim erneuten Sichern einer Website nur, was sich geändert hat.
+- Wird langsamer, wenn andere Apps das Netzwerk nutzen, gruppiert Downloads, benennt mehrere Dateien um und prüft Archive.
+- Lädt fertige Dateien auf Ihr NAS oder Ihren Server, behält mehrere Tonspuren und begrenzt Live-Aufnahmen.
+- Erstellt Hörbücher, Comics und Playlists, wandelt Bilder um und sichert den Text von Webseiten.
+- **Privat.** Kein Konto, keine Werbung, keine Nutzungsanalyse. Die Erweiterung liest keine Cookies.
 
-<a id="speed"></a>
-
-## Wie schnell ist die App?
-
-<table>
-<tr>
-<td align="center" valign="top" width="50%"><img src="../images/speed-each.svg" width="420" alt="Download Manager 1.8 seconds, web browser 12.7 seconds"><br><b>Die Website erlaubt 4 MB/s pro Verbindung</b></td>
-<td align="center" valign="top" width="50%"><img src="../images/speed-all.svg" width="420" alt="Download Manager 2.6 seconds, web browser 3.1 seconds"><br><b>Kein Limit pro Verbindung, insgesamt 20 MB/s</b></td>
-</tr>
-</table>
-
-Sekunden für dieselbe 48-MB-Datei auf einem Mac, Median aus drei Durchläufen. Blau: Download Manager mit 8 Verbindungen. Grau: ein Webbrowser. Gemessen mit einem Testserver auf demselben Mac. Echte Websites weichen davon ab.
-
-Mehr Verbindungen helfen nur, wenn eine Website jede einzelne begrenzt. Ist Ihr Internetanschluss die Grenze, ist der Gewinn klein.
+</details>
 
 <a id="install"></a>
 
@@ -148,36 +149,6 @@ Folgen Sie den Schritten in Download Manager, um Chrome zu verbinden:
 1. Öffnen Sie Chrome, fügen Sie chrome://extensions in die Adressleiste ein und drücken Sie die Eingabetaste.
 2. Schalten Sie oben rechts auf der Seite den „Entwicklermodus“ ein und lassen Sie ihn eingeschaltet.
 3. Ziehen Sie den Ordner Download Manager Extension aus dem Finder auf diese Seite.
-
-<a id="features"></a>
-
-## Funktionen
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/main-de-dark.webp">
-  <img src="images/main-de.webp" width="900" alt="Download Manager">
-</picture>
-
-</div>
-
-- **Schnell.** Teilt große Dateien in Segmente auf, mit bis zu 32 Verbindungen pro Datei.
-- **Laden:** mehrere Adressen für eine Datei, Warteschlangen und Zeitplaner, Stapel- und nummerierte Links, Metalink, BitTorrent und Magnet-Links, MD5- und SHA-Prüfsummen.
-- **Quellen:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, Website-Grabber und Plug-ins.
-- **Video und Ton:** HLS/DASH-Livestreams aufnehmen, Ausschnitte, Untertitel, Wiedergabelisten, M4A und MP3, HEVC-Komprimierung, GIF und Untertitel aus Sprache direkt auf dem Mac (macOS 26 oder neuer).
-- **Ordnen und Automatisieren:** Kategorien, automatische Namen, Website-Regeln, Entpacken, Duplikatsuche, Abos, Tempolimits nach Uhrzeit, Kurzbefehle und Sicherung der Einstellungen.
-- **Steuerung:** Telefon, Befehlszeile, KI-Assistenten (MCP) und aria2-Skripte. Alles ist anfangs ausgeschaltet.
-- **Außerdem:** Dateien mit Geräten in der Nähe austauschen (LocalSend), Bildergalerien laden, einzelne Dateien aus einem ZIP im Internet holen, Untertitel auf dem Mac übersetzen (macOS 15 oder neuer), Videos nach Kapiteln teilen, Torrents erstellen und nur über ein VPN laden.
-- Wartet auf angekündigte Livestreams, verbindet mehrere Ausschnitte, bringt Videos auf eine Größe und sichert Liedtexte, Beschreibungen und Infos für die Mediathek.
-- Nutzt mehrere Netzwerke zugleich, plant Warteschlangen nach Wochentag, begrenzt Downloads pro Website und meldet, wenn etwas fertig ist.
-- Tags, Schnellaktionen mit ⌘K, Tastenkürzel in jeder App und ein langsamer Modus, wenn andere das Netz brauchen.
-- Pausiert bei vollem Speicher oder getrenntem Laufwerk, macht danach von selbst weiter und sichert die Download-Liste.
-- Bearbeitet Untertitel, schneidet Videos zu, dreht sie, entfernt stille Pausen, findet Gesagtes im Video und sichert Livechats.
-- Lädt ganze FTP- und Web-Ordner mit ihrer Struktur und behält auf Wunsch nur die neuesten Folgen eines Abos.
-- Sichert Webseiten als einzelne Datei oder PDF und lädt beim erneuten Sichern einer Website nur, was sich geändert hat.
-- Wird langsamer, wenn andere Apps das Netzwerk nutzen, gruppiert Downloads, benennt mehrere Dateien um und prüft Archive.
-- **Privat.** Kein Konto, keine Werbung, keine Nutzungsanalyse. Die Erweiterung liest keine Cookies.
 
 <a id="limits"></a>
 

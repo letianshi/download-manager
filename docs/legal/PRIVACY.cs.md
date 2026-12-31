@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Platí od: 2027-01-07
+Platí od: 2027-01-08
 
 ## Ve zkratce
 
@@ -64,6 +64,7 @@ Aby rozšíření našlo videa a převzalo stahování, potřebuje přístup ke 
 - Tato nastavení zahrnují názvy webů, na kterých jste tlačítko přesunuli nebo skryli. Zůstávají v prohlížeči a zmizí, když rozšíření odstraníte. Co si poznamená o otevřených videích, se smaže po zavření prohlížeče.
 - Když ukládáte video během přehrávání, čte rozšíření nešifrovaná obrazová a zvuková data, která stránka přijímá, a předává je aplikaci. Dělá to jen u videa, které jste vybrali, a skončí, když ukládání zastavíte nebo stránku zavřete.
 - Pokud se rozhodnete uložit webovou stránku, rozšíření přečte, co stránka v tu chvíli zobrazuje, včetně obsahu viditelného jen po přihlášení, a předá to aplikaci. Chybějící obrázky a písma načte bez vašeho přihlášení. Než soubor předáte dál, zkontrolujte jej.
+- Pokud Douyin dá rozšíření adresu, která funguje jen v jeho vlastním přehrávači, rozšíření otevře stránku daného videa na ztlumeném panelu na pozadí, přečte tam běžnou adresu a panel zavře.
 
 K čemu slouží jednotlivá oprávnění:
 
@@ -103,6 +104,8 @@ V anonymních oknech rozšíření nefunguje, pokud to nepovolíte v nastavení 
 - Při hledání textu písně se na lrclib.net odešle název a, pokud je znám, interpret. Popisy, komentáře a plovoucí komentáře pocházejí z webu videa.
 - Když aplikace čeká na živé vysílání, ptá se webu přibližně jednou za minutu, zda už začalo.
 - Pokud zadáte adresu pro zprávy, aplikace tam pošle název souboru, velikost, název webu a výsledek pokaždé, když stahování skončí nebo selže. Zvolená služba je může uchovávat.
+- Pokud zapnete automatické nahrávání, aplikace odesílá dokončené soubory na server, který jste zadali. Kdo tento server spravuje, může je vidět. Heslo je uloženo v Klíčence macOS.
+- Pokud hledáte starou kopii souboru, aplikace odešle jeho adresu na web.archive.org. Děje se to jen na vaši žádost a adresy obsahující přihlášení nebo podpis se nikdy neodesílají.
 - Pokud zapnete veřejný seznam trackerů, stahuje se jednou denně z GitHubu. Soukromé torrenty ho nepoužívají.
 - Pokud zapnete kontrolu verze, aplikace se jednou denně zeptá GitHubu na číslo nejnovější verze.
 - Při aktualizaci se aplikace stahuje z GitHub. Video engine se stahuje z PyPI po kliknutí, nebo jednou denně, pokud to zapnete.

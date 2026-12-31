@@ -35,6 +35,9 @@
 "menuPdf": {
 "message": "Lưu trang này thành PDF bằng Download Manager"
 },
+"menuText": {
+"message": "Lưu nội dung chữ của trang này bằng Download Manager"
+},
 "s0": {
 "message": "Tải xuống"
 },
@@ -96,519 +99,558 @@
 "message": "Tiếp tục tải"
 },
 "s20": {
-"message": "Xác nhận"
+"message": "Hoàn tất"
 },
 "s21": {
-"message": "Đang kiểm tra"
+"message": "Xác nhận"
 },
 "s22": {
-"message": "Kết nối: {}"
+"message": "Đang kiểm tra"
 },
 "s23": {
-"message": "Khoảng {}"
+"message": "Kết nối: {}"
 },
 "s24": {
-"message": "Không rõ"
+"message": "Khoảng {}"
 },
 "s25": {
-"message": "Video"
+"message": "Không rõ"
 },
 "s26": {
-"message": "Kết nối"
+"message": "Video"
 },
 "s27": {
-"message": "Hiện"
+"message": "Kết nối"
 },
 "s28": {
-"message": "Không hiện"
+"message": "Hiện"
 },
 "s29": {
-"message": "Có"
+"message": "Không hiện"
 },
 "s30": {
-"message": "Không"
+"message": "Có"
 },
 "s31": {
-"message": "sau"
+"message": "Không"
 },
 "s32": {
-"message": "Không làm gì"
+"message": "sau"
 },
 "s33": {
-"message": "Sao chép chẩn đoán"
+"message": "Không làm gì"
 },
 "s34": {
-"message": "Nhận các tệp phổ biến"
+"message": "Sao chép chẩn đoán"
 },
 "s35": {
-"message": "Hiện bảng tải trên video web"
+"message": "Nhận các tệp phổ biến"
 },
 "s36": {
-"message": "Hiện nút tải khi chọn nhiều liên kết"
+"message": "Hiện bảng tải trên video web"
 },
 "s37": {
-"message": "Bảng video thu nhỏ"
+"message": "Hiện nút tải khi chọn nhiều liên kết"
 },
 "s38": {
-"message": "Đặt lại vị trí"
+"message": "Bảng video thu nhỏ"
 },
 "s39": {
-"message": "Dùng một kết nối cho phiên trình duyệt"
+"message": "Đặt lại vị trí"
 },
 "s40": {
-"message": "Tùy chỉnh bảng video"
+"message": "Dùng một kết nối cho phiên trình duyệt"
 },
 "s41": {
-"message": "Định dạng hiển thị"
+"message": "Tùy chỉnh bảng video"
 },
 "s42": {
-"message": "Để trống là hiện tất cả"
+"message": "Định dạng hiển thị"
 },
 "s43": {
-"message": "Cách nhau bằng dấu cách, ví dụ mp4 webm hls dash. Luồng cũng nhận m3u8 và mpd."
+"message": "Để trống là hiện tất cả"
 },
 "s44": {
-"message": "Ẩn video thường nhỏ hơn"
+"message": "Cách nhau bằng dấu cách, ví dụ mp4 webm hls dash. Luồng cũng nhận m3u8 và mpd."
 },
 "s45": {
-"message": "KB"
+"message": "Ẩn video thường nhỏ hơn"
 },
 "s46": {
-"message": "Tệp không rõ kích thước vẫn hiện."
+"message": "KB"
 },
 "s47": {
-"message": "Vị trí"
+"message": "Tệp không rõ kích thước vẫn hiện."
 },
 "s48": {
-"message": "Trên bên phải"
+"message": "Vị trí"
 },
 "s49": {
-"message": "Trên bên trái"
+"message": "Trên bên phải"
 },
 "s50": {
-"message": "Lưu và áp dụng"
+"message": "Trên bên trái"
 },
 "s51": {
-"message": "Đang kết nối…"
+"message": "Lưu và áp dụng"
 },
 "s52": {
-"message": "Video trên trang này"
+"message": "Đang kết nối…"
 },
 "s53": {
-"message": "Kiểm tra tên định dạng"
+"message": "Video trên trang này"
 },
 "s54": {
-"message": "Đã lưu"
+"message": "Kiểm tra tên định dạng"
 },
 "s55": {
-"message": "Đã kết nối với Download Manager · Giữ Option và bấm liên kết để tải bằng Chrome"
+"message": "Đã lưu"
 },
 "s56": {
-"message": "Hiện lại bảng video trên trang này"
+"message": "Đã kết nối với Download Manager · Giữ Option và bấm liên kết để tải bằng Chrome"
 },
 "s57": {
-"message": "Đã khôi phục. Tải lại trang để thấy."
+"message": "Hiện lại bảng video trên trang này"
 },
 "s58": {
-"message": "Do trang cung cấp"
+"message": "Đã khôi phục. Tải lại trang để thấy."
 },
 "s59": {
-"message": "Đã gửi đến Download Manager"
+"message": "Do trang cung cấp"
 },
 "s60": {
-"message": "Liên kết đã đổi hoặc gửi thất bại. Hãy mở lại bảng này."
-},
-"s61": {
-"message": "Nội dung này được bảo vệ và không thể tải."
-},
-"s62": {
-"message": "Tải riêng"
-},
-"s63": {
-"message": "Không cần phát. Bạn có thể đóng trang khi Download Manager đã nhận lượt tải."
-},
-"s64": {
-"message": "Tải lại trang video rồi thử lại."
-},
-"s65": {
-"message": "Tìm chất lượng có sẵn"
-},
-"s66": {
-"message": "Đang kiểm tra…"
-},
-"s67": {
-"message": "{} Bấm để thử lại."
-},
-"s68": {
-"message": "Chất lượng tốt nhất"
-},
-"s69": {
-"message": "Gửi đến Download Manager"
-},
-"s70": {
-"message": "Đã gửi"
-},
-"s71": {
-"message": "Gửi thất bại. Hãy thử lại."
-},
-"s72": {
-"message": "Tải lại trang, phát video rồi mở lại bảng này."
-},
-"s73": {
-"message": "Hỏi trang về chất lượng"
-},
-"s74": {
-"message": "ghép thành MP4"
-},
-"s75": {
-"message": "Đã sao chép"
-},
-"s76": {
-"message": "Chất lượng video"
-},
-"s77": {
-"message": "Gửi thất bại. Hãy thử lại."
-},
-"s78": {
-"message": "Trình duyệt"
-},
-"s79": {
-"message": "Tải bằng Chrome với phiên đăng nhập hiện tại"
-},
-"s80": {
-"message": "Chưa lưu"
-},
-"s81": {
-"message": "Đăng nhập lại tại {} rồi tiếp tục. Tiến trình được giữ lại."
-},
-"s82": {
-"message": "Tôi đã đăng nhập, tiếp tục"
-},
-"s83": {
-"message": "Đang kiểm tra phiên bản tệp…"
-},
-"s84": {
-"message": "Mở lại bảng này và thử lại"
-},
-"s85": {
-"message": "Không rõ chất lượng"
-},
-"s86": {
-"message": "Trang yêu cầu đăng nhập hoặc xác minh. Không tìm thấy chất lượng tải được."
-},
-"s87": {
-"message": "Trang video đã chuyển hướng. Liên kết có thể đã hết hạn hoặc cần đăng nhập."
-},
-"s88": {
-"message": "Trang từ chối truy cập video."
-},
-"s89": {
-"message": "Quá nhiều yêu cầu. Hãy thử lại sau."
-},
-"s90": {
-"message": "Trang này không được hỗ trợ."
-},
-"s91": {
-"message": "Video này được chống sao chép. Download Manager không tải."
-},
-"s92": {
-"message": "Kiểm tra chất lượng quá lâu. Hãy thử lại sau."
-},
-"s93": {
-"message": "Không tìm thấy định dạng âm thanh và video có thể ghép."
-},
-"s94": {
-"message": "Không lấy được chất lượng video. Kiểm tra liên kết và quyền truy cập trang."
-},
-"s95": {
-"message": "Luồng video của trình phát"
-},
-"s96": {
-"message": "Luồng {}"
-},
-"s97": {
-"message": "Chỉ có hình. Tải lại trang để lấy video đầy đủ."
-},
-"s98": {
-"message": "Thời lượng {}"
-},
-"s99": {
-"message": "Download Manager: Tải video này"
-},
-"s100": {
-"message": "Tải video này"
-},
-"s101": {
-"message": "Ẩn bảng"
-},
-"s102": {
 "message": "Đã gửi đến Download Manager"
 },
+"s61": {
+"message": "Liên kết đã đổi hoặc gửi thất bại. Hãy mở lại bảng này."
+},
+"s62": {
+"message": "Nội dung này được bảo vệ và không thể tải."
+},
+"s63": {
+"message": "Tải riêng"
+},
+"s64": {
+"message": "Không cần phát. Bạn có thể đóng trang khi Download Manager đã nhận lượt tải."
+},
+"s65": {
+"message": "Tải lại trang video rồi thử lại."
+},
+"s66": {
+"message": "Tìm chất lượng có sẵn"
+},
+"s67": {
+"message": "Đang kiểm tra…"
+},
+"s68": {
+"message": "{} Bấm để thử lại."
+},
+"s69": {
+"message": "Chất lượng tốt nhất"
+},
+"s70": {
+"message": "Gửi đến Download Manager"
+},
+"s71": {
+"message": "Đã gửi"
+},
+"s72": {
+"message": "Gửi thất bại. Hãy thử lại."
+},
+"s73": {
+"message": "Tải lại trang, phát video rồi mở lại bảng này."
+},
+"s74": {
+"message": "Hỏi trang về chất lượng"
+},
+"s75": {
+"message": "ghép thành MP4"
+},
+"s76": {
+"message": "Đã sao chép"
+},
+"s77": {
+"message": "Chất lượng video"
+},
+"s78": {
+"message": "Gửi thất bại. Hãy thử lại."
+},
+"s79": {
+"message": "Trình duyệt"
+},
+"s80": {
+"message": "Tải bằng Chrome với phiên đăng nhập hiện tại"
+},
+"s81": {
+"message": "Chưa lưu"
+},
+"s82": {
+"message": "Đăng nhập lại tại {} rồi tiếp tục. Tiến trình được giữ lại."
+},
+"s83": {
+"message": "Tôi đã đăng nhập, tiếp tục"
+},
+"s84": {
+"message": "Đang kiểm tra phiên bản tệp…"
+},
+"s85": {
+"message": "Mở lại bảng này và thử lại"
+},
+"s86": {
+"message": "Không rõ chất lượng"
+},
+"s87": {
+"message": "Trang yêu cầu đăng nhập hoặc xác minh. Không tìm thấy chất lượng tải được."
+},
+"s88": {
+"message": "Trang video đã chuyển hướng. Liên kết có thể đã hết hạn hoặc cần đăng nhập."
+},
+"s89": {
+"message": "Trang từ chối truy cập video."
+},
+"s90": {
+"message": "Quá nhiều yêu cầu. Hãy thử lại sau."
+},
+"s91": {
+"message": "Trang này không được hỗ trợ."
+},
+"s92": {
+"message": "Video này được chống sao chép. Download Manager không tải."
+},
+"s93": {
+"message": "Kiểm tra chất lượng quá lâu. Hãy thử lại sau."
+},
+"s94": {
+"message": "Không tìm thấy định dạng âm thanh và video có thể ghép."
+},
+"s95": {
+"message": "Không lấy được chất lượng video. Kiểm tra liên kết và quyền truy cập trang."
+},
+"s96": {
+"message": "Luồng video của trình phát"
+},
+"s97": {
+"message": "Luồng {}"
+},
+"s98": {
+"message": "Chỉ có hình. Tải lại trang để lấy video đầy đủ."
+},
+"s99": {
+"message": "Thời lượng {}"
+},
+"s100": {
+"message": "Download Manager: Tải video này"
+},
+"s101": {
+"message": "Tải video này"
+},
+"s102": {
+"message": "Ẩn bảng"
+},
 "s103": {
-"message": "Gửi thất bại. Hãy kiểm tra Download Manager."
+"message": "Đã gửi đến Download Manager"
 },
 "s104": {
-"message": "Không bắt đầu được. Hãy thử lại."
+"message": "Gửi thất bại. Hãy kiểm tra Download Manager."
 },
 "s105": {
-"message": "Lưu khi đang phát"
+"message": "Không bắt đầu được. Hãy thử lại."
 },
 "s106": {
-"message": "Phát nhanh không tiếng, dừng khi lưu xong"
+"message": "Lưu khi đang phát"
 },
 "s107": {
-"message": "Đang phát {}"
+"message": "Phát nhanh không tiếng, dừng khi lưu xong"
 },
 "s108": {
-"message": "Đang kiểm tra trình phát…"
+"message": "Đang phát {}"
 },
 "s109": {
-"message": "không cần tiếp tục phát"
+"message": "Đang kiểm tra trình phát…"
 },
 "s110": {
-"message": "Đang kiểm tra chất lượng…"
+"message": "không cần tiếp tục phát"
 },
 "s111": {
-"message": "Video đã đổi. Hãy chọn lại."
+"message": "Đang kiểm tra chất lượng…"
 },
 "s112": {
-"message": "Video đầy đủ"
+"message": "Video đã đổi. Hãy chọn lại."
 },
 "s113": {
-"message": "Có thể chỉ có hình hoặc tiếng"
+"message": "Video đầy đủ"
 },
 "s114": {
-"message": "Đang hỏi trang về chất lượng…"
+"message": "Có thể chỉ có hình hoặc tiếng"
 },
 "s115": {
-"message": "Video chính của trang không phải video đang phát. Có thể đang phát quảng cáo."
+"message": "Đang hỏi trang về chất lượng…"
 },
 "s116": {
-"message": "Download Manager không tìm thấy tệp đầy đủ hoặc danh sách chất lượng."
+"message": "Video chính của trang không phải video đang phát. Có thể đang phát quảng cáo."
 },
 "s117": {
-"message": "Kiểm tra lại chất lượng"
+"message": "Download Manager không tìm thấy tệp đầy đủ hoặc danh sách chất lượng."
 },
 "s118": {
-"message": "Cài đặt định dạng hoặc kích thước đang ẩn mọi nguồn."
+"message": "Kiểm tra lại chất lượng"
 },
 "s119": {
-"message": "Không tìm thấy video tải được. Hãy phát video trước, hoặc tải lại trang rồi thử lại."
+"message": "Cài đặt định dạng hoặc kích thước đang ẩn mọi nguồn."
 },
 "s120": {
-"message": "Tìm thêm chất lượng"
+"message": "Không tìm thấy video tải được. Hãy phát video trước, hoặc tải lại trang rồi thử lại."
 },
 "s121": {
-"message": "Hỏi trang"
+"message": "Tìm thêm chất lượng"
 },
 "s122": {
-"message": "Không có cookie hay liên kết"
+"message": "Hỏi trang"
 },
 "s123": {
-"message": "Sao chép thất bại"
+"message": "Không có cookie hay liên kết"
 },
 "s124": {
-"message": "Đã lưu {}"
+"message": "Sao chép thất bại"
 },
 "s125": {
-"message": "Còn thiếu {} đến {}. Download Manager sẽ tự quay lại phần này."
+"message": "Đã lưu {}"
 },
 "s126": {
-"message": "Đang lấy video. Đừng đóng hoặc tải lại trang."
+"message": "Còn thiếu {} đến {}. Download Manager sẽ tự quay lại phần này."
 },
 "s127": {
-"message": "Dừng lưu"
+"message": "Đang lấy video. Đừng đóng hoặc tải lại trang."
 },
 "s128": {
-"message": "Bỏ phần đã lưu"
+"message": "Dừng lưu"
 },
 "s129": {
-"message": "Đang lưu {}"
+"message": "Bỏ phần đã lưu"
 },
 "s130": {
-"message": "Thoát toàn màn hình"
+"message": "Đang lưu {}"
 },
 "s131": {
-"message": "Toàn màn hình"
+"message": "Thoát toàn màn hình"
 },
 "s132": {
-"message": "Lấp đầy trang nếu không dùng được"
+"message": "Toàn màn hình"
 },
 "s133": {
-"message": "Dùng bảng đầy đủ"
+"message": "Lấp đầy trang nếu không dùng được"
 },
 "s134": {
-"message": "Dùng bảng thu nhỏ"
+"message": "Dùng bảng đầy đủ"
 },
 "s135": {
-"message": "Tất cả các trang"
+"message": "Dùng bảng thu nhỏ"
 },
 "s136": {
-"message": "Ẩn bảng này"
+"message": "Tất cả các trang"
 },
 "s137": {
-"message": "Chỉ trang này"
+"message": "Ẩn bảng này"
 },
 "s138": {
-"message": "Không bao giờ hiện trên trang web này"
+"message": "Chỉ trang này"
 },
 "s139": {
-"message": "Tải các liên kết đã chọn bằng Download Manager ({})"
+"message": "Không bao giờ hiện trên trang web này"
 },
 "s140": {
-"message": "Video được chống sao chép. Đã dừng, không lưu gì."
+"message": "Tải các liên kết đã chọn bằng Download Manager ({})"
 },
 "s141": {
-"message": "Video lớn hơn 2 GB. Đã dừng."
+"message": "Video được chống sao chép. Đã dừng, không lưu gì."
 },
 "s142": {
-"message": "Trang đã chuyển sang video khác. Đã dừng."
+"message": "Video lớn hơn 2 GB. Đã dừng."
 },
 "s143": {
-"message": "Đã dừng"
+"message": "Trang đã chuyển sang video khác. Đã dừng."
 },
 "s144": {
-"message": "Lưu thất bại. Hãy thử lại."
+"message": "Đã dừng"
 },
 "s145": {
-"message": "Đang gửi đến Download Manager"
+"message": "Lưu thất bại. Hãy thử lại."
 },
 "s146": {
-"message": "Đã gửi. Hãy xác nhận lượt tải trong Download Manager."
+"message": "Đang gửi đến Download Manager"
 },
 "s147": {
-"message": "Lấy theo từng phần thất bại. Đang thử lại một lượt."
+"message": "Đã gửi. Hãy xác nhận lượt tải trong Download Manager."
 },
 "s148": {
-"message": "Không tìm thấy ứng dụng Download Manager. Hãy cài đặt lại."
+"message": "Lấy theo từng phần thất bại. Đang thử lại một lượt."
 },
 "s149": {
-"message": "Chưa kết nối với Download Manager. Hãy mở ứng dụng Download Manager một lần."
+"message": "Không tìm thấy ứng dụng Download Manager. Hãy cài đặt lại."
 },
 "s150": {
 "message": "Chưa kết nối với Download Manager. Hãy mở ứng dụng Download Manager một lần."
 },
 "s151": {
-"message": "Nhanh, theo từng phần"
+"message": "Chưa kết nối với Download Manager. Hãy mở ứng dụng Download Manager một lần."
 },
 "s152": {
-"message": "Trình phát nhỏ: {}"
+"message": "Nhanh, theo từng phần"
 },
 "s153": {
-"message": "Bấm để thay đổi"
+"message": "Trình phát nhỏ: {}"
 },
 "s154": {
-"message": "Lấy bằng các trình phát nhỏ ở góc dưới bên trái. Xác nhận trong Download Manager khi xong."
+"message": "Bấm để thay đổi"
 },
 "s155": {
-"message": "YouTube yêu cầu đăng nhập nên không tải riêng được. Hãy dùng “Lưu khi đang phát” ở trên."
+"message": "Lấy bằng các trình phát nhỏ ở góc dưới bên trái. Xác nhận trong Download Manager khi xong."
 },
 "s156": {
-"message": "{}"
+"message": "YouTube yêu cầu đăng nhập nên không tải riêng được. Hãy dùng “Lưu khi đang phát” ở trên."
 },
 "s157": {
-"message": "✓ {}"
+"message": "{}"
 },
 "s158": {
-"message": "Mặc định"
+"message": "✓ {}"
 },
 "s159": {
-"message": "Với mạng nhanh, nhiều trình phát thường nhanh hơn nhưng tốn bộ nhớ và băng thông hơn. Hãy giảm bớt nếu chất lượng giảm hoặc phải lấy lại nhiều lần. Video ngắn tự động dùng ít hơn."
+"message": "Mặc định"
 },
 "s160": {
-"message": "đang chờ quảng cáo kết thúc"
+"message": "Với mạng nhanh, nhiều trình phát thường nhanh hơn nhưng tốn bộ nhớ và băng thông hơn. Hãy giảm bớt nếu chất lượng giảm hoặc phải lấy lại nhiều lần. Video ngắn tự động dùng ít hơn."
 },
 "s161": {
-"message": "Mất kết nối với Download Manager. Kiểm tra danh sách tải rồi thử lại."
+"message": "đang chờ quảng cáo kết thúc"
 },
 "s162": {
-"message": "Truyền tải đã xong. Xem kết quả trong Download Manager."
+"message": "Mất kết nối với Download Manager. Kiểm tra danh sách tải rồi thử lại."
 },
 "s163": {
-"message": "Sao chép"
+"message": "Truyền tải đã xong. Xem kết quả trong Download Manager."
 },
 "s164": {
-"message": "Cao nhất"
+"message": "Sao chép"
 },
 "s165": {
-"message": "Chất lượng"
+"message": "Cao nhất"
 },
 "s166": {
-"message": "Khi bấm vào bảng video"
+"message": "Chất lượng"
 },
 "s167": {
-"message": "Chọn chất lượng mỗi lần"
+"message": "Khi bấm vào bảng video"
 },
 "s168": {
-"message": "Tải ngay chất lượng cao nhất"
+"message": "Chọn chất lượng mỗi lần"
 },
 "s169": {
-"message": "Tùy chỉnh"
+"message": "Tải ngay chất lượng cao nhất"
 },
 "s170": {
-"message": "Lớn"
+"message": "Tùy chỉnh"
 },
 "s171": {
-"message": "Danh sách tải xuống"
+"message": "Lớn"
 },
 "s172": {
-"message": "Thu gọn"
+"message": "Danh sách tải xuống"
 },
 "s173": {
-"message": "OK"
+"message": "Thu gọn"
 },
 "s174": {
-"message": "Nhận"
+"message": "OK"
 },
 "s175": {
-"message": "Từ chối"
+"message": "Nhận"
 },
 "s176": {
-"message": "Gửi"
+"message": "Từ chối"
 },
 "s177": {
-"message": "Tự động"
+"message": "Gửi"
 },
 "s178": {
-"message": "Cập nhật"
+"message": "Tự động"
 },
 "s179": {
-"message": "Ảnh bìa"
+"message": "Cập nhật"
 },
 "s180": {
-"message": "Lưu"
+"message": "Ảnh bìa"
 },
 "s181": {
-"message": "Khôi phục"
+"message": "Lưu"
 },
 "s182": {
-"message": "Thẻ"
+"message": "Khôi phục"
 },
 "s183": {
-"message": "Định dạng"
+"message": "Thẻ"
 },
 "s184": {
-"message": "Bắt đầu"
+"message": "Định dạng"
 },
 "s185": {
-"message": "Tất cả"
+"message": "Bắt đầu"
 },
 "s186": {
-"message": "Người đăng không cho phép lưu video này, nên Download Manager sẽ không tải xuống."
+"message": "Tất cả"
 },
 "s187": {
-"message": "Hãy giữ trang này mở và đừng tải lại cho đến khi tải xuống xong."
+"message": "Người đăng không cho phép lưu video này, nên Download Manager sẽ không tải xuống."
 },
 "s188": {
-"message": "Lưu thành PDF"
+"message": "Hãy giữ trang này mở và đừng tải lại cho đến khi tải xuống xong."
 },
 "s189": {
-"message": "Lưu trang này"
+"message": "Lưu thành PDF"
 },
 "s190": {
-"message": "Đang lưu trang…"
+"message": "Lưu trang này"
 },
 "s191": {
+"message": "Đang lưu trang…"
+},
+"s192": {
 "message": "Không thể lưu trang này. Hãy tải lại trang rồi thử lại."
+},
+"s193": {
+"message": "Lưu thành văn bản"
+},
+"s194": {
+"message": "Thời lượng"
+},
+"s195": {
+"message": "Thẻ"
+},
+"s196": {
+"message": "Lưu nhiều thẻ"
+},
+"s197": {
+"message": "Lưu các thẻ đã chọn"
+},
+"s198": {
+"message": "Lưu mọi thẻ trong cửa sổ này"
+},
+"s199": {
+"message": "Đang lưu. Đã xong: {}"
+},
+"s200": {
+"message": "Số thẻ đã lưu: {}"
+},
+"s201": {
+"message": "Đã lưu: {}. Chưa lưu: {}. Hãy mở hoặc tải lại các thẻ đó trước."
+},
+"s202": {
+"message": "Không có thẻ nào lưu được"
+},
+"s203": {
+"message": "Đang lưu rồi. Hãy thử lại sau giây lát."
+},
+"s204": {
+"message": "Đang lấy địa chỉ từ trang của video…"
 }
 }

@@ -39,15 +39,18 @@ struct VideoFields:View{
  @ObservedObject var m:Model
  var body:some View{
   VStack(alignment:.leading,spacing:8){
+   HabitBar(m:m)
    HStack{
     if m.incoming?.quality==nil{Picker("清晰度",selection:$m.video.cap){Text("最高").tag(Int?.none);ForEach([2160,1440,1080,720,480],id:\.self){Text(verbatim:"≤ \($0)p").tag(Int?.some($0))}}.fixedSize().disabled(m.video.sound != nil)}
     Picker("保存为",selection:$m.video.sound){Text(verbatim:"MP4").tag(String?.none);Text("只要声音（M4A）").tag(String?.some("m4a"));Text("只要声音（MP3）").tag(String?.some("mp3"));Text("只要声音（FLAC）").tag(String?.some("flac"));Text("只要声音（Opus）").tag(String?.some("opus"))}.fixedSize()
    }
    Picker("视频编码",selection:$m.video.codec){Text("自动").tag(String?.none);Text("H.264（兼容性最好）").tag(String?.some("h264"));Text("HEVC（H.265）").tag(String?.some("hevc"));Text("AV1（文件最小）").tag(String?.some("av1"))}.fixedSize().disabled(m.video.sound != nil).help("没有这种编码时，会选用网站提供的其他编码")
-   HStack{Text("只下载片段");TextField("开始时间",text:$m.video.from).frame(width:90);Text(verbatim:"–");TextField("停止时间",text:$m.video.to).frame(width:90);Spacer()
-    Text("音轨语言");TextField("en",text:$m.video.lang).frame(width:60)}
+   HStack{Text("只下载片段");TextField("开始时间",text:$m.video.from).frame(width:90);Text(verbatim:"–");TextField("停止时间",text:$m.video.to).frame(width:90);Spacer()}
+   HStack{Text("音轨语言");TextField("en, zh",text:$m.video.lang).frame(width:90).accessibilityLabel(tr("音轨语言"));Text("字幕语言");TextField("en, zh",text:Binding(get:{m.video.subs ?? ""},set:{m.video.subs=$0.isEmpty ? nil:$0})).frame(width:90).accessibilityLabel(tr("字幕语言")).disabled(m.video.sound != nil);Spacer()}
+   Text("可以填几种语言，用逗号隔开，会都放进同一个视频；填 all 表示全部。留空时只要原来的声音，不要字幕。").font(.caption).foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
    Toggle("写入封面和章节",isOn:$m.video.cover)
    if m.incoming==nil{Toggle("没开播就等着，开播后自动录制",isOn:Binding(get:{m.video.wait==true},set:{m.video.wait=$0 ? true:nil}))}
+   LiveFields(m:m)
   }
  }
 }
@@ -85,11 +88,17 @@ extension Worker{
   let d=item.dir
   func parts()->[URL]{recorded(d)}
   guard let url=from else{return try assemble(item,parts()[0].pathExtension != "ts",report)}
-  let old=parts(),out=d.appendingPathComponent(String(format:"live-%04d.ts",old.count)),base=old.map(size).reduce(0,+),dash=url.pathExtension.lowercased()=="mpd",feed=Pipe()
+  let old=parts(),dash=url.pathExtension.lowercased()=="mpd",feed=Pipe(),plan=item.options
+  let next=(old.last.flatMap{Int($0.deletingPathExtension().lastPathComponent.dropFirst(5))} ?? -1)+1,out=d.appendingPathComponent(String(format:"live-%04d.ts",next)),base=old.map(size).reduce(0,+)
+  // 录够时间⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠就停：以前录到的也算在内
+  let left=plan?.stop.map{Double($0)-old.reduce(0){$0+(FileTools.length($1,ffmpegTool) ?? 0)}};if let left,left<1{return try assemble(item,old[0].pathExtension != "ts",report)}
+  // 只留最近⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠一段：切成小段录，旧的边录边删
+  let roll=dash ? nil:plan?.last,slice=roll.map{max(2,min(60,$0/5))}
   var args=["-nostdin","-v","error","-y","-protocol_whitelist","http,https,tls,tcp,crypto","-rw_timeout","30000000"]
   if let r=item.referer{args+=["-referer",r]}
   args+=["-i",url.absoluteString]
-  let p=Process();p.executableURL=ffmpegTool;p.arguments=args+["-c","copy","-f","mpegts",out.path];p.currentDirectoryURL=d
+  if let left{args+=["-t",String(left)]}
+  let p=Process();p.executableURL=ffmpegTool;p.arguments=args+["-c","copy"]+(slice.map{["-f","segment","-segment_time",String($0),"-segment_format","mpegts","-segment_start_number",String(next),d.appendingPathComponent("live-%04d.ts").path]} ?? ["-f","mpegts",out.path]);p.currentDirectoryURL=d
   if dash{p.executableURL=python;p.arguments=["-I","-B",helper("dashlive")]}
   p.standardInput=dash ? feed:FileHandle.nullDevice;p.standardOutput=FileHandle.nullDevice;p.standardError=FileHandle.nullDevice
   lock.lock()
@@ -101,24 +110,35 @@ extension Worker{
    try? feed.fileHandleForWriting.write(contentsOf:JSONSerialization.data(withJSONObject:job)+Data("\n".utf8));try? feed.fileHandleForWriting.close()
   }
   // 断流：文⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠件几分钟都不再变大，就把已经录到的保存下来
-  var seen:Int64 = -1,still=Date(),quiet=false
+  var seen:Int64 = -1,still=Date(),quiet=false,begun:Date?,enough=false
   while p.isRunning{
-   let n=dash ? (parts()+["rec.video","rec.audio"].map(d.appendingPathComponent)).map(size).reduce(0,+):base+size(out);report(n,0,2)
+   let n=dash ? (parts()+["rec.video","rec.audio"].map(d.appendingPathComponent)).map(size).reduce(0,+):slice != nil ? parts().map(size).reduce(0,+):base+size(out);report(n,0,2)
+   if let roll,let slice{for f in parts().dropLast(roll/slice+2){try? fm.removeItem(at:f)}}
+   // DASH⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ 没有时长参数，从录到内容时算起
+   if begun==nil,n>base{begun=Date()};if let left,let b=begun,!enough,Date().timeIntervalSince(b)>left+(dash ? 0:90){enough=true;p.interrupt()}
    if n != seen{seen=n;still=Date()}else if !quiet,Date().timeIntervalSince(still)>Self.lull{quiet=true;p.interrupt()}
    Thread.sleep(forTimeInterval:0.4)
   }
   try check()
-  lock.lock();let ended=wrapping || quiet || p.terminationStatus==0;lock.unlock()
+  lock.lock();let ended=wrapping || quiet || enough || p.terminationStatus==0;lock.unlock()
   guard ended,!quiet || !recorded(d).isEmpty else{throw Failure("传输中断，已保留分段，请重试")}
   return try assemble(item,dash,report)
  }
  private func assemble(_ item:Item,_ dash:Bool,_ report:@escaping(Int64,Int64,Int)->Void)throws->URL{
-  let d=item.dir,all=recorded(d);guard !all.isEmpty else{throw Failure("视频合并失败，请检查链接、访问权限或媒体格式")}
+  let d=item.dir,takes=recorded(d);guard !takes.isEmpty else{throw Failure("视频合并失败，请检查链接、访问权限或媒体格式")}
   let list=d.appendingPathComponent("live.txt"),made=d.appendingPathComponent("media.mp4")
-  try all.map{"file '"+$0.lastPathComponent+"'\n"}.joined().write(to:list,atomically:true,encoding:.utf8)
-  report(all.map(size).reduce(0,+),0,0)
+  try takes.map{"file '"+$0.lastPathComponent+"'\n"}.joined().write(to:list,atomically:true,encoding:.utf8)
+  report(takes.map(size).reduce(0,+),0,0)
   let r=FileTools.run(ffmpegTool,["-nostdin","-v","error","-y","-fflags","+genpts","-f","concat","-safe","0","-i",list.path,"-map","0","-c","copy"]+(dash ? []:["-bsf:a","aac_adtstoasc"])+["-movflags","+faststart",made.path])
   guard r.code==0,size(made)>0 else{throw Failure("视频合并失败，请检查链接、访问权限或媒体格式")}
-  report(size(made),size(made),1);return try finish(item,made,d)
+  if let n=item.options?.last{_=FileTools.tail(made,n,ffmpegTool)}
+  let all=size(made);report(all,all,1)
+  // 分成几个⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠文件时放进一个文件夹
+  let name=(item.name as NSString).deletingPathExtension
+  if let n=item.options?.split,let dir=FileTools.shelves(made,name,n,ffmpegTool){
+   FileTools.mark(dir,Array(("0083;"+String(Int(Date().timeIntervalSince1970),radix:16)+";Download Manager;").utf8));var y=item;y.name=name
+   return URL(fileURLWithPath:try finish(y,dir,d).path,isDirectory:true)
+  }
+  return try finish(item,made,d)
  }
 }

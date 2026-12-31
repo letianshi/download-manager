@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Geldig vanaf: 2027-01-07
+Geldig vanaf: 2027-01-08
 
 ## In het kort
 

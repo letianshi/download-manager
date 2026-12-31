@@ -9,3 +9,4 @@
 @menuMedia	用 Download Manager 下载本页的图片和视频
 @menuPage	用 Download Manager 保存这个网页
 @menuPdf	用 Download Manager 把这个网页存成 PDF
+@menuText	用 Download Manager 把正文存成文字

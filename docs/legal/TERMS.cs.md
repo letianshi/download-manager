@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Platí od: 2027-01-07
+Platí od: 2027-01-08
 
 ## Ve zkratce
 

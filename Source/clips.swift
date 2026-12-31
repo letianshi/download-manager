@@ -5,6 +5,14 @@ import CryptoKit
 // 视频下载⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠时的可选项。时间可写成 90、1:30 或 1:02:03
 struct VideoOptions:Codable,Hashable{
  var from="",to="",lang="",cover=false,cap:Int?,sound:String?,codec:String?,wait:Bool?
+ // 字幕语言⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠；直播：录够多久停、多久分一个文件、只留最近多久（秒）
+ var subs:String?,stop:Int?,split:Int?,last:Int?
+ static func codes(_ s:String)->[String]{s.split(whereSeparator:{", ，、".contains($0)}).map(String.init)}
+ static func fits(_ s:String)->Bool{codes(s).count<=8 && codes(s).allSatisfy{$0.range(of:"^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$",options:.regularExpression) != nil}}
+ // 填了几种⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠语言，或填 all，就保留几条音轨
+ var several:Bool{Self.codes(lang).count>1 || Self.codes(lang).first?.lowercased()=="all"}
+ // 存成常用⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠设置时不带时间段和预约
+ var habit:VideoOptions{var v=self;v.from="";v.to="";v.wait=nil;return v}
  static func seconds(_ s:String)->Double?{
   let p=s.trimmingCharacters(in:.whitespaces).split(separator:":",omittingEmptySubsequences:false).map(String.init)
   guard (1...3).contains(p.count),p.allSatisfy({!$0.isEmpty && $0.allSatisfy{"0123456789.".contains($0)}}) else{return nil}
@@ -18,13 +26,16 @@ struct VideoOptions:Codable,Hashable{
   if b.isEmpty{return (x,nil)}
   guard let y=seconds(b),y>x else{return nil};return (x,y)
  }
- var valid:Bool{Self.range(from,to) != nil && (lang.isEmpty || lang.range(of:"^[A-Za-z]{2,3}(-[A-Za-z0-9]{2,8})*$",options:.regularExpression) != nil)}
+ var valid:Bool{Self.range(from,to) != nil && Self.fits(lang) && Self.fits(subs ?? "")}
  var empty:Bool{self==Self()}
  func args(_ height:Int?)->[String]{
   var out=[String]()
   if let (a,b)=Self.range(from,to),a>0 || b != nil{out+=["--download-sections","*\(a)-"+(b.map{"\($0)"} ?? "inf")]}
+  let every=Self.codes(lang),lang=every.first{$0.lowercased() != "all"} ?? ""
   if let sound,["mp3","m4a","flac","opus"].contains(sound){
    let a=["m4a":"ba[ext=m4a]/ba/b","opus":"ba[acodec^=opus]/ba/b"][sound] ?? "ba/b";out+=["-f",(lang.isEmpty ? "":"ba[language^=\(lang)]/")+a]
+  }else if several{
+   out+=["--audio-multistreams","--embed-metadata","-f","FLUXAUDIO:\(height ?? 0):"+every.joined(separator:",").lowercased()]
   }else if !lang.isEmpty{
    let h=height.map{"[height=\($0)]"} ?? "",l="ba[language^=\(lang)]"
    out+=["-f","bv\(h)+\(l)/b\(h)[language^=\(lang)]/bv\(h)+ba/b\(h)/bv\(h)"]
@@ -32,6 +43,7 @@ struct VideoOptions:Codable,Hashable{
   // 指定的编⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠码排在清晰度前面：没有这种编码时才用别的
   let sort=(sound==nil ? codec.flatMap{["h264":"vcodec:h264","hevc":"vcodec:h265","av1":"vcodec:av01"][$0]}.map{[$0]} ?? []:[])+(height==nil ? cap.map{["res:\($0)"]} ?? []:[])
   if !sort.isEmpty{out+=["-S",sort.joined(separator:",")]}
+  if sound==nil,let s=subs.map(Self.codes),!s.isEmpty{out+=["--write-subs","--embed-subs","--sub-langs",(s.map{$0.lowercased()=="all" ? "all":$0+".*"}+["-live_chat","-danmaku"]).joined(separator:",")]}
   if cover{out+=["--embed-chapters","--embed-metadata","--write-thumbnail","--convert-thumbnails","jpg"]}
   return out
  }

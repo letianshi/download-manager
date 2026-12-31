@@ -55,6 +55,23 @@ def tail(data,start):
         if data[i]==0x47 and data[i+188]==0x47 and data[i+376]==0x47 and data[i+564]==0x47:return data[i:]
         if data[i+4:i+8] in(b'ftyp',b'styp',b'moof') and i:return data[i:]
 
+# 一个视频里⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠留几条音轨：按语言各取最好的一条，原声排在最前
+build=yt_dlp.YoutubeDL.build_format_selector
+def tongues(formats,height,want):
+    best={}
+    for f in formats:
+        if f.get('vcodec')=='none' and f.get('acodec')!='none' and f.get('format_id'):best[(f.get('language') or '').lower()]=f
+    hit=lambda l:'all' in want or any(l==w or l.startswith(w+'-') for w in want)
+    first=lambda f:(-(f.get('language_preference') or -1),)
+    picks=sorted((f for l,f in best.items() if hit(l)),key=first)[:12];cap=f'[height<=?{height}]' if height else ''
+    more=f'bv*{cap}+ba/b{cap}/b'
+    if not picks:return more
+    return f'(bv{cap}/bv*{cap})'+''.join('+ba[format_id="%s"]'%f['format_id'].replace('"','') for f in picks)+'/'+more
+def build_format_selector(self,spec):
+    if not isinstance(spec,str) or not spec.startswith('FLUXAUDIO:'):return build(self,spec)
+    _,height,want=spec.split(':',2)
+    return lambda ctx:build(self,tongues(list(ctx['formats']),int(height or 0),[w for w in want.split(',') if w]))(ctx)
+yt_dlp.YoutubeDL.build_format_selector=build_format_selector
 original=yt_dlp.YoutubeDL.urlopen
 def urlopen(self,req):
     r=original(self,req)

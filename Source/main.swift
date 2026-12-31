@@ -53,6 +53,7 @@ struct Item: Codable, Identifiable {
  var queueRetries:Int?
  var tags:[String]?, cast:Bool?, feed:UUID?
  var set:String?, mark:Mark?, watch:Bool?, looked:Date?, since:Int?, parts:Cut?, pdf:Bool?
+ var row:Row?, pack:String?, sent:Bool?
  var kind:String {category ?? classify(name)}
  var status:String {file != nil ? Lost.gone.contains(id) ? Lost.note:(state.hasPrefix("已完成 · ") ? state:"已完成"):state=="等待中" && (scheduled ?? .distantPast)>Date() ? "定于 "+Moment.text(scheduled!):state.hasPrefix("下载中") && total>0 ? String(format:"%.2f%%",100*Double(done)/Double(total)):state}
  // 分段视频完成前只有估算值
@@ -245,6 +246,7 @@ struct Preferences:Codable{
  var engineAuto:Bool?, saver:Bool?, vpnOnly:Bool?, nearby:Bool?
  var nets:Bool?, perSite:Int?, beside:[String]?, spotlight:Bool?, hook:String?, cast:Bool?, castFeeds:Bool?
  var yield:Bool?, quiet:Bool?, testZip:Bool?, after:[String:String]?, pac:String?, click:Bool?
+ var habits:[Habit]?, battery:Int?, menuOnly:Bool?, depot:Depot?
  var menuProgress:Bool?, whereFrom:Bool?, finderTags:Bool?, watch:String?
  var appearance:String?
  var keepAwake:Bool?, notify:Bool?, cli:Bool?, phone:Bool?
@@ -582,7 +584,7 @@ class Worker: @unchecked Sendable {
   let ftp=item.url.scheme?.lowercased()=="ftp"
   p.arguments=["-q","-fsSL","--proto",ftp ? "=ftp":"=https,http","--connect-timeout",String(prefs.timeout),"-Y","1","-y","45"]+Gate.curl(prefs.route(item.url))+args+["--",item.url.absoluteString]
   if ftp && prefs.ftpActive==true{p.arguments?.insert(contentsOf:["--ftp-port","-"],at:1)}
-  if item.browser != true,let ua=prefs.userAgent,!ua.isEmpty{p.arguments?.insert(contentsOf:["-A",ua],at:1)}
+  if item.browser != true,let ua=prefs.userAgent,!ua.isEmpty{p.arguments?.insert(contentsOf:["-A",ua],at:1)}else if Model.archive(item.url){p.arguments?.insert(contentsOf:["-A","DownloadManager/"+version],at:1)}
   if let r=item.referer{p.arguments?.insert(contentsOf:["-e",r],at:1)}
   let route=prefs.route(item.url);if !route.isEmpty{p.arguments?.insert(contentsOf:["--proxy",route],at:1)}
   if let maxRate=item.speedLimit,maxRate>0,!args.contains("0-0"){
@@ -1425,6 +1427,8 @@ if entry.folder==nil{entry.folder=home(entry.kind,entry.url)};entry.added=Date()
    if items.contains(where:{$0.url==u && $0.quality==x.quality && $0.state=="等待中 · 确认"}){
     replyBrowser(id,"cancel");continue
    }
+   // 一次保存多个标签页时不逐个询问；只对扩展自己存好的网页文件有效
+   if obj["quiet"] as? Bool==true,x.sessionSource==true,u.fragment?.hasPrefix("flux-file-")==true{x.set=Model.tabGroup();arrange(&x);enqueue(x);continue}
    if x.sessionSource==true || askBrowser || obj["force"] as? Bool == true || obj["direct"] as? Bool == true || items.contains(where:{$0.url==u}) {
     var draft=x;draft.state="等待中 · 确认"
     items.insert(draft,at:0);pending.append(draft);save()
@@ -1499,7 +1503,7 @@ if entry.folder==nil{entry.folder=home(entry.kind,entry.url)};entry.added=Date()
     guard let j=items.firstIndex(where:{$0.id==id}) else{return}
     items[j].speed=0
     switch result{
-    case .success(let file):authorization[id]=nil;items[j].file=file;items[j].finished=Date();if item.torrent==true || item.gallery==true{items[j].name=file.lastPathComponent;items[j].done=items[j].total}else{items[j].done=size(file);items[j].total=size(file)};items[j].state=Gallery.partial.remove(id)==nil ? "已完成":"已完成 · 有的图片没有下载成功";items[j].mark=Marks.take(id) ?? items[j].mark;if prefs.sound,!Quiet.shared.on{playSound(prefs.doneSound ?? "Glass")}
+    case .success(let file):authorization[id]=nil;items[j].file=file;items[j].finished=Date();if item.torrent==true || item.gallery==true || file.hasDirectoryPath{items[j].name=file.lastPathComponent;items[j].done=items[j].total}else{items[j].done=size(file);items[j].total=size(file)};items[j].state=Gallery.partial.remove(id)==nil ? "已完成":"已完成 · 有的图片没有下载成功";items[j].mark=Marks.take(id) ?? items[j].mark;if prefs.sound,!Quiet.shared.on{playSound(prefs.doneSound ?? "Glass")}
      if Quiet.shared.keep(items[j],true) || !prefs.completed{close(id)}else if windows[id]==nil{progress(id)}
      scan(id,file);if item.pdf==true{printed(id)}else{settle(id)};Seeds.shared.start(id);announce(items[j],true);wrapUp(id,file)
     case .failure(let e):
@@ -1844,6 +1848,8 @@ struct Dialog:View{
    case "批量改名":RenamePage(m:m)
    case "拼接编号分段":CutPage(m:m)
    case "下载图集":AlbumPage(m:m)
+   case "合成有声书":BookPage(m:m)
+   case "自动上传":DepotPage(m:m)
    case "快速操作":PalettePage(m:m)
    case "快捷键":HotKeyPage(m:m)
    case "标签":TagPage(m:m)
@@ -1979,10 +1985,10 @@ struct Panel:View{
  }
  var menubar:some View{
   HStack(spacing:15){
-   Menu("任务"){Button("添加 URL…"){m.newURL()}.keyboardShortcut("n");Button("批量下载…"){batch()};Button("导入播放列表…"){m.importPlaylist()};Button("预约直播…"){m.bookLive()};Button("订阅…"){m.page="订阅"};Button("打开种子文件…"){m.chooseTorrent()};Button("从链接选择文件…"){_=m.openListing()};Button("下载图集…"){m.addGallery()};Button("拼接编号分段…"){m.page="拼接编号分段"};Button("制作种子…"){MakerDraft.shared.clear();m.page="制作种子"};Button("站点抓取器…"){m.openSpider()};Divider();actions}
+   Menu("任务"){Button("添加 URL…"){m.newURL()}.keyboardShortcut("n");Button("批量下载…"){batch()};Button("导入播放列表…"){m.importPlaylist()};Button("预约直播…"){m.bookLive()};Button("订阅…"){m.page="订阅"};Button("打开种子文件…"){m.chooseTorrent()};Button("从链接选择文件…"){_=m.openListing()};Button("下载图集…"){m.addGallery()};Button("拼接编号分段…"){m.page="拼接编号分段"};Button("合成有声书…"){BookDraft.shared.open([])};Button("制作种子…"){MakerDraft.shared.clear();m.page="制作种子"};Button("站点抓取器…"){m.openSpider()};Divider();actions}
    Menu("文件"){Button("从文本导入链接…"){m.loadLinks()};Button("导出链接…"){m.exportLinks()};Button("重复文件…"){m.page="重复文件"};Button("压缩包密码…"){m.editPasswords()};Button("备份设置…"){m.saveBackup()};Button("恢复设置…"){m.loadBackup()};Button("恢复下载列表…"){m.restoreList()};Button("搜索字幕…"){Talk.shared.open(nil)};Button("把任务搬到另一台 Mac…"){m.exportTasks()};Button("打开搬来的任务…"){m.importTasks()};Button("和附近的设备互传…"){Nearby.shared.open()};Divider();actions}
-   Menu("下载"){limiterMenu;SlowMenu();Divider();Button("新建队列…"){m.page="新建队列"};Button("全部停止"){m.pauseAll()};Button("开始队列"){startQueue()};Button("计划任务"){m.page="计划任务"};Button("网站规则…"){m.page="网站规则"};Button("分时段限速…"){m.page="分时段限速"};Button("自动命名…"){m.page="自动命名"};Button("按分类处理…"){m.page="按分类处理"};Divider();Button("手机和命令行…"){m.page="手机和命令行"};Button("用 NAS 下载…"){m.page="NAS"};Button("手机播客…"){m.page="手机播客"};Button("插件…"){m.page="插件"};Button("选项"){m.page="选项"}}
-   Menu("查看"){columnMenu;toolMenu;Button("恢复默认布局"){m.resetLayout()};Divider();Button("快速操作…"){m.page="快速操作"};Button("快捷键…"){m.page="快捷键"};Button("标签…"){m.page="标签"};Divider();Toggle("显示分类",isOn:$m.showTree);Button("放大文字"){m.enlarge(1)}.disabled(zoom>1.3);Button("缩小文字"){m.enlarge(-1)}.disabled(zoom==1);Toggle("悬浮小窗",isOn:Binding(get:{DropSpot.on},set:{DropSpot.show($0);m.objectWillChange.send()}));Button("下载统计…"){m.page="下载统计"};Button("刷新"){m.pump()};Divider();Button{_=chooseLanguage(first:false)}label:{Text(verbatim:"🌐 "+tr("选择语言")+"…")}}
+   Menu("下载"){limiterMenu;SlowMenu();Divider();Button("新建队列…"){m.page="新建队列"};Button("全部停止"){m.pauseAll()};Button("开始队列"){startQueue()};Button("计划任务"){m.page="计划任务"};Button("网站规则…"){m.page="网站规则"};Button("分时段限速…"){m.page="分时段限速"};Button("自动命名…"){m.page="自动命名"};Button("按分类处理…"){m.page="按分类处理"};Button("自动上传…"){m.page="自动上传"};Divider();Button("手机和命令行…"){m.page="手机和命令行"};Button("用 NAS 下载…"){m.page="NAS"};Button("手机播客…"){m.page="手机播客"};Button("插件…"){m.page="插件"};Button("选项"){m.page="选项"}}
+   Menu("查看"){columnMenu;toolMenu;Button("恢复默认布局"){m.resetLayout()};Divider();Button("快速操作…"){m.page="快速操作"};Button("快捷键…"){m.page="快捷键"};Button("标签…"){m.page="标签"};Divider();Toggle("显示分类",isOn:$m.showTree);Button("放大文字"){m.enlarge(1)}.disabled(zoom>1.3);Button("缩小文字"){m.enlarge(-1)}.disabled(zoom==1);Toggle("悬浮小窗",isOn:Binding(get:{DropSpot.on},set:{DropSpot.show($0);m.objectWillChange.send()}));Toggle("下载小窗口",isOn:Binding(get:{Mini.on},set:{Mini.shared.show($0)}));Button("下载统计…"){m.page="下载统计"};Button("刷新"){m.pump()};Divider();Button{_=chooseLanguage(first:false)}label:{Text(verbatim:"🌐 "+tr("选择语言")+"…")}}
    Menu("帮助"){Button("关于 Download Manager"){m.page="关于 Download Manager"};Button("使用说明"){NSWorkspace.shared.open(homepage)};Button("连接浏览器…"){m.page="连接浏览器"};Button("更新…"){m.page="更新"};Button("无障碍使用说明"){NSWorkspace.shared.open(homepage.appendingPathComponent("blob/main/docs/accessibility"+(language.hasPrefix("zh") ? ".zh-CN":"")+".md"))};Divider();ForEach(["用户协议","隐私政策","第三方许可"],id:\.self){x in Button(x){showDocument(x)}}}
   }.menuStyle(.borderlessButton).menuIndicator(.hidden).fixedSize(horizontal:true,vertical:false).padding(.horizontal,8).frame(maxWidth:.infinity,alignment:.leading).overlay(alignment:.trailing){HStack(spacing:12){UpdateHint();LanguageButton()}.padding(.trailing,12)}.font(.system(size:12*zoom)).frame(height:23*zoom).background(LinearGradient(colors:[Color.paper,Color.bar],startPoint:.top,endPoint:.bottom))
  }
@@ -2193,14 +2199,15 @@ final class AppDelegate:NSObject,NSApplicationDelegate{
   if !flag{model.showMain()}
   return true
  }
+ func applicationWillFinishLaunching(_ notification:Notification){dockShown()}
  func applicationDidFinishLaunching(_ notification:Notification){
   if LoginItem.launched,agreed{DispatchQueue.main.async{for w in NSApp.windows where w.identifier?.rawValue.contains("main")==true{w.close()}}}
   applyAppearance();whenAgreed{[self] in begin()}
  }
  func begin(){
   registerBridge();installExtension();model.clearBusy()
-  Seeds.shared.clean();Notices.shared.setup();Control.shared.apply();Link.shared.start();EngineStore.tidy();FileTools.more={Gate.extra};if model.prefs.nearby==true{Nearby.shared.start()};Keys.shared.start();HotKeys.shared.start();Holds.shared.start();Cast.shared.apply();FileTools.python=python;FileTools.unlocker=URL(fileURLWithPath:helper("unlock"));if DropSpot.on{DropSpot.show(true)}
-  let t=Timer(timeInterval:0.6,repeats:true){_ in model.receive();model.showIncoming();model.dailyTick();Trackers.refresh();offerExtension();model.watchClipboard();Gate.shared.tick();Weeks.shared.tick();Lives.shared.tick();Spot.shared.tick();Nas.shared.tick();Holds.shared.tick();Yield.shared.tick();Quiet.shared.tick();Lost.shared.tick();Fresh.shared.tick();Speeds.shared.tick();Upgrade.shared.tick();model.pump();let part=DockProgress.fraction(model.items.filter{model.active[$0.id] != nil});DockProgress.shared.update(part);Bar.shared.update(part)}
+  Seeds.shared.clean();Notices.shared.setup();Control.shared.apply();Link.shared.start();EngineStore.tidy();FileTools.more={Gate.extra};if model.prefs.nearby==true{Nearby.shared.start()};Keys.shared.start();HotKeys.shared.start();Holds.shared.start();Cast.shared.apply();FileTools.python=python;FileTools.unlocker=URL(fileURLWithPath:helper("unlock"));if DropSpot.on{DropSpot.show(true)};if Mini.on{Mini.shared.show(true)};dockShown()
+  let t=Timer(timeInterval:0.6,repeats:true){_ in model.receive();model.showIncoming();model.dailyTick();Trackers.refresh();offerExtension();model.watchClipboard();Gate.shared.tick();Weeks.shared.tick();Lives.shared.tick();Spot.shared.tick();Nas.shared.tick();Holds.shared.tick();Yield.shared.tick();Quiet.shared.tick();Lost.shared.tick();Fresh.shared.tick();Sender.shared.tick();Speeds.shared.tick();Upgrade.shared.tick();model.pump();let part=DockProgress.fraction(model.items.filter{model.active[$0.id] != nil});DockProgress.shared.update(part);Bar.shared.update(part)}
   RunLoop.main.add(t,forMode:.common);timer=t
   let s=NSStatusBar.system.statusItem(withLength:NSStatusItem.squareLength)
   s.button?.identifier=NSUserInterfaceItemIdentifier(revision)
@@ -2209,7 +2216,7 @@ final class AppDelegate:NSObject,NSApplicationDelegate{
  }
  func applicationWillTerminate(_ notification:Notification){
   if model.incoming != nil{model.dismiss(true)}
-  Seeds.shared.stopAll();Awake.shared.update(false)
+  Mini.shared.quitting=true;Sender.shared.stop();Seeds.shared.stopAll();Awake.shared.update(false)
   model.stopScan();for w in model.active.values{w.stop()};model.save()
  }
 }

@@ -1,5 +1,5 @@
 # Copyright ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠(c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
-"""读取一个订阅。标准输入是网址，标准输出是 {title,entries:[{id,url,title,video}]}、{page:true}（不是订阅，交给 yt-dlp）或 {error}。
+"""读取一个订阅。标准输入是网址，标准输出是 {title,entries:[{id,url,title,video,length}]}、{page:true}（不是订阅，交给 yt-dlp）或 {error}。
 支持 RSS 2.0、RSS 1.0 和 Atom。只取能直接下载的内容：附件、文件链接、磁力链接和 YouTube 视频。"""
 import json,re,sys,urllib.error,urllib.parse as U,urllib.request as R
 import xml.etree.ElementTree as X
@@ -10,6 +10,14 @@ def text(e,*names):
         for c in e:
             if local(c)==n and (c.text or '').strip():return c.text.strip()
     return ''
+def seconds(e):
+    "时长：播客的 itunes:duration（秒数或 1:02:03），或 media:content 的 duration"
+    for c in e.iter():
+        s=(c.text or '').strip() if local(c)=='duration' else c.get('duration') or '' if local(c)=='content' else ''
+        if re.fullmatch(r'\d{1,6}(\.\d+)?|(\d{1,3}:)?\d{1,3}:\d\d',s):
+            n=0
+            for x in s.split(':'):n=n*60+float(x)
+            if n>0:return int(n)
 def video(u):return bool(re.fullmatch(r'(www\.|m\.)?youtube\.com|youtu\.be',U.urlsplit(u).hostname or ''))
 def entry(e,base):
     links=[]
@@ -30,7 +38,7 @@ def entry(e,base):
             if rank==1 and video(u):continue
             if rank and not video(u) and not FILE.search(p.path):continue
         t=re.sub(r'[\x00-\x1f]+',' ',text(e,'title'))[:200]
-        return dict(id=(text(e,'guid','id') or u)[:500],url=u,title=t,video=not u.startswith('magnet:') and video(u))
+        return dict(id=(text(e,'guid','id') or u)[:500],url=u,title=t,video=not u.startswith('magnet:') and video(u),length=seconds(e))
 def parse(data,base):
     if re.search(rb'<!ENTITY',data[:20000]):raise ValueError
     r=X.fromstring(data)

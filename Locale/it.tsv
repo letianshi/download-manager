@@ -1013,3 +1013,100 @@ HDR 视频不能这样处理，颜色会变	I video HDR non possono essere elabo
 不能保存这个网页，请刷新后再试	Impossibile salvare questa pagina. Ricaricala e riprova.
 @menuPage	Salva questa pagina con Download Manager
 @menuPdf	Salva questa pagina come PDF con Download Manager
+存成文字	Salva come testo
+已经是这种格式了	Il file è già in questo formato
+把图片转成 JPEG	Converti le immagini in JPEG
+把图片转成 PNG	Converti le immagini in PNG
+{} 分钟	{} min
+{} 小时	{} h
+最短	Minimo
+最长	Massimo
+时长	Durata
+不要 Shorts	Ignora gli Shorts
+下载后打包	Crea un pacchetto dopo il download
+不打包	Nessun pacchetto
+打包成漫画（CBZ）	Crea un fumetto (CBZ)
+合成一个 PDF	Unisci in un solo PDF
+只留在菜单栏，不在程序坞显示	Mostra solo nella barra dei menu, non nel Dock
+点菜单栏的图标，或再打开一次 Download Manager，就能回到主窗口。	Per tornare alla finestra principale, fai clic sull’icona nella barra dei menu o riapri Download Manager.
+附一个播放列表文件（M3U），播放器按原来的顺序播放	Aggiungi un file playlist (M3U) per mantenere l’ordine di riproduzione
+常用设置	Preimpostazioni
+选择…	Scegli…
+把现在的选项存成常用设置…	Salva le opzioni attuali come preimpostazione…
+起个名字。清晰度、格式、音轨和字幕都会记住，时间段不记。	Dai un nome. Qualità, formato, audio e sottotitoli vengono ricordati, gli orari di inizio e fine no.
+正在使用电池，接上电源后自动继续	A batteria. Riprende quando colleghi l’alimentazione
+用电池时	A batteria
+照常下载	Continua a scaricare
+暂停下载	Metti in pausa i download
+电量低于 {}% 时暂停	Pausa sotto il {}%
+下载小窗口	Mini finestra
+没有正在下载的任务	Nessun download in corso
+还有 {} 个	Altri {}
+自动上传…	Caricamento automatico…
+自动上传	Caricamento automatico
+合成有声书…	Crea audiolibro…
+合成有声书	Crea audiolibro
+把几个音频合成一个有声书（M4B），每个文件是一章。原文件会保留。	Unisce file audio in un audiolibro (M4B) con un capitolo per file. Gli originali vengono conservati.
+章节名	Nome del capitolo
+上移	Sposta su
+下移	Sposta giù
+添加文件…	Aggiungi file…
+书名	Titolo del libro
+作者	Autore
+合成	Crea
+有的文件里没有声音	Uno dei file non ha audio
+转换图片	Converti immagine
+无法读取这张图片	Impossibile leggere questa immagine
+动图转换后不会动，所以没有转换	Un’immagine animata perderebbe il movimento, quindi non è stata convertita
+这个文件夹里没有图片	Non ci sono immagini in questa cartella
+有的图片无法读取，没有打包	Alcune immagini non sono leggibili, quindi non è stato creato il pacchetto
+做成播放列表文件…	Crea file playlist…
+上传到自己的服务器	Carica sul tuo server
+去互联网档案馆找旧副本…	Cerca una vecchia copia nell’Internet Archive…
+去互联网档案馆找旧副本	Cerca una vecchia copia nell’Internet Archive
+会把这个网址发给 web.archive.org，只问这一次：	Questo indirizzo verrà inviato a web.archive.org, solo questa volta:
+正在查找旧副本…	Ricerca di una vecchia copia…
+找到了 {} 的副本	Trovata una copia del {}
+内容可能和后来的不一样。	Può essere diversa dalle versioni successive.
+下载这个副本	Scarica questa copia
+来自互联网档案馆	Da Internet Archive
+互联网档案馆里没有这个文件	L’Internet Archive non ha questo file
+互联网档案馆现在连不上，请稍后再试	L’Internet Archive non è raggiungibile al momento. Riprova più tardi.
+正在上传	Caricamento in corso
+已上传	Caricato
+连不上服务器，稍后再传	Server non raggiungibile. Nuovo tentativo più tardi.
+上传失败，连不上服务器	Caricamento non riuscito. Il server non è raggiungibile.
+上传失败，用户名或密码不对	Caricamento non riuscito. Nome utente o password errati.
+上传失败，没有写入权限	Caricamento non riuscito. Non hai il permesso di scrivere lì.
+上传失败，服务器上没有这个文件夹	Caricamento non riuscito. La cartella non esiste sul server.
+上传失败，这个地址不支持 WebDAV	Caricamento non riuscito. Questo indirizzo non supporta WebDAV.
+上传失败，服务器空间不足	Caricamento non riuscito. Spazio esaurito sul server.
+上传失败，服务器的证书不受信任	Caricamento non riuscito. Il certificato del server non è attendibile.
+上传失败，找不到文件	Caricamento non riuscito. Il file non si trova.
+请检查地址	Controlla l’indirizzo
+可以上传。服务器上多了一个测试文件，可以删掉。	Il caricamento funziona. Sul server è stato aggiunto un file di prova. Puoi eliminarlo.
+把下载好的文件传到自己的 NAS 或服务器，支持 WebDAV 和 SFTP。本机的文件会保留，服务器上的同名文件不会被覆盖。	Invia i download completati al tuo NAS o server tramite WebDAV o SFTP. I file su questo Mac vengono conservati e quelli con lo stesso nome sul server non vengono mai sovrascritti.
+已保存在钥匙串	Salvata nel portachiavi
+SFTP 写成 sftp://主机/文件夹。没填密码时用这台 Mac 上的 SSH 密钥。密码存在 macOS 钥匙串。	Per SFTP usa sftp://host/cartella. Senza password si usano le chiavi SSH di questo Mac. Le password sono conservate nel portachiavi di macOS.
+http 不加密，只能用在自己家里的网络。	http non è cifrato, quindi si può usare solo nella rete di casa.
+下载完成后自动上传	Carica al termine di ogni download
+这个网页里没有找到正文	Nessun testo principale trovato in questa pagina
+标签页	Schede
+直播录制	Registrazione dal vivo
+录够就停	Interrompi dopo
+只留最近	Conserva solo gli ultimi
+分成几个文件，每个	Dividi in file da
+不分	Non dividere
+只对正在直播的内容有用。分文件在录完以后进行，会放进一个文件夹。	Vale solo per le dirette. La divisione avviene dopo la registrazione e i file vanno in una cartella.
+字幕语言	Lingue dei sottotitoli
+可以填几种语言，用逗号隔开，会都放进同一个视频；填 all 表示全部。留空时只要原来的声音，不要字幕。	Puoi indicare più lingue separate da virgole. Finiscono tutte nello stesso video. “all” per tutte. Vuoto: audio originale, senza sottotitoli.
+保存多个标签页	Salva più schede
+保存选中的标签页	Salva le schede selezionate
+保存这个窗口的全部标签页	Salva tutte le schede di questa finestra
+正在保存，已完成 {} 个	Salvataggio. Completate: {}
+已保存 {} 个标签页	Schede salvate: {}
+已保存 {} 个，没有保存 {} 个。请先打开或刷新这些标签页	Salvate: {}. Non salvate: {}. Apri o ricarica prima queste schede.
+没有可以保存的标签页	Non ci sono schede da salvare
+正在保存，请稍后再试	Salvataggio già in corso. Riprova tra poco.
+正在从视频页取下载地址…	Recupero dell’indirizzo dalla pagina del video…
+@menuText	Salva il testo di questa pagina con Download Manager

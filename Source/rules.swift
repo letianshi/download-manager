@@ -43,7 +43,15 @@ struct Feed:Codable,Identifiable,Hashable{
  var title:String
  var words="",video=false,on=true,seen=[String]()
  var checked:Date?,problem:String?,keep:Int?
- struct Entry:Codable{var id:String,url:String,title:String,video:Bool}
+ // 时长（秒⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠）和 Shorts
+ var least:Int?,most:Int?,noShorts:Bool?
+ struct Entry:Codable{var id:String,url:String,title:String,video:Bool,length:Int?=nil}
+ var timed:Bool{least != nil || most != nil}
+ // 时长还不⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠知道的先留着，由调用方去查；查不到的照样下载
+ func fits(_ e:Entry)->Bool{
+  if noShorts==true,e.url.range(of:#"^https?://([a-z]+\.)?youtube\.com/shorts/"#,options:.regularExpression) != nil{return false}
+  guard let n=e.length else{return true};return n>=(least ?? 0) && n<=(most ?? Int.max)
+ }
  // word⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠s：空格分隔，都要出现；前面加减号表示不能出现
  func wants(_ title:String)->Bool{
   let t=title.lowercased()
@@ -53,7 +61,7 @@ struct Feed:Codable,Identifiable,Hashable{
  mutating func take(_ list:[Entry],first:Int?)->[Entry]{
   let old=Set(seen),fresh=list.filter{!old.contains($0.id)}
   seen=Array((list.map(\.id)+seen.filter{s in !list.contains{$0.id==s}}).prefix(3000))
-  return Array(fresh.filter{wants($0.title)}.prefix(first ?? 20))
+  return Array(fresh.filter{wants($0.title) && fits($0)}.prefix(first ?? 20))
  }
 }
 // 断网后自⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠动重试的间隔。有进展就重新计数

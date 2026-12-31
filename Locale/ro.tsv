@@ -1013,3 +1013,100 @@ HDR 视频不能这样处理，颜色会变	Videoclipurile HDR nu pot fi procesa
 不能保存这个网页，请刷新后再试	Această pagină nu poate fi salvată. Reîncărcați-o și încercați din nou.
 @menuPage	Salvează această pagină cu Download Manager
 @menuPdf	Salvează această pagină ca PDF cu Download Manager
+存成文字	Salvează ca text
+已经是这种格式了	Fișierul este deja în acest format
+把图片转成 JPEG	Convertește imaginile în JPEG
+把图片转成 PNG	Convertește imaginile în PNG
+{} 分钟	{} min
+{} 小时	{} h
+最短	Minim
+最长	Maxim
+时长	Durată
+不要 Shorts	Fără Shorts
+下载后打包	Împachetează după descărcare
+不打包	Nu împacheta
+打包成漫画（CBZ）	Împachetează ca bandă desenată (CBZ)
+合成一个 PDF	Combină într-un singur PDF
+只留在菜单栏，不在程序坞显示	Arată doar în bara de meniu, nu în Dock
+点菜单栏的图标，或再打开一次 Download Manager，就能回到主窗口。	Pentru a reveni la fereastra principală, clic pe pictograma din bara de meniu sau deschide din nou Download Manager.
+附一个播放列表文件（M3U），播放器按原来的顺序播放	Adaugă un fișier playlist (M3U) ca playerele să păstreze ordinea
+常用设置	Preseturi
+选择…	Alege…
+把现在的选项存成常用设置…	Salvează opțiunile curente ca preset…
+起个名字。清晰度、格式、音轨和字幕都会记住，时间段不记。	Dă-i un nume. Calitatea, formatul, sunetul și subtitrările se păstrează, orele de început și sfârșit nu.
+正在使用电池，接上电源后自动继续	Pe baterie. Continuă când conectezi alimentarea
+用电池时	Pe baterie
+照常下载	Continuă descărcarea
+暂停下载	Pune descărcările pe pauză
+电量低于 {}% 时暂停	Pauză sub {}%
+下载小窗口	Fereastră mică
+没有正在下载的任务	Nu se descarcă nimic
+还有 {} 个	Încă {}
+自动上传…	Încărcare automată…
+自动上传	Încărcare automată
+合成有声书…	Creează carte audio…
+合成有声书	Creează carte audio
+把几个音频合成一个有声书（M4B），每个文件是一章。原文件会保留。	Combină fișiere audio într-o carte audio (M4B), cu un capitol pentru fiecare fișier. Originalele se păstrează.
+章节名	Numele capitolului
+上移	Mută în sus
+下移	Mută în jos
+添加文件…	Adaugă fișiere…
+书名	Titlul cărții
+作者	Autor
+合成	Creează
+有的文件里没有声音	Unul dintre fișiere nu are sunet
+转换图片	Convertește imaginea
+无法读取这张图片	Imaginea nu poate fi citită
+动图转换后不会动，所以没有转换	O imagine animată și-ar pierde mișcarea, așa că nu a fost convertită
+这个文件夹里没有图片	Nu există imagini în acest dosar
+有的图片无法读取，没有打包	Unele imagini nu pot fi citite, așa că nu s-a împachetat nimic
+做成播放列表文件…	Creează fișier playlist…
+上传到自己的服务器	Încarcă pe serverul tău
+去互联网档案馆找旧副本…	Caută o copie veche în Internet Archive…
+去互联网档案馆找旧副本	Caută o copie veche în Internet Archive
+会把这个网址发给 web.archive.org，只问这一次：	Adresa va fi trimisă la web.archive.org, doar de data aceasta:
+正在查找旧副本…	Se caută o copie veche…
+找到了 {} 的副本	S-a găsit o copie din {}
+内容可能和后来的不一样。	Poate diferi de versiunile ulterioare.
+下载这个副本	Descarcă această copie
+来自互联网档案馆	Din Internet Archive
+互联网档案馆里没有这个文件	Internet Archive nu are acest fișier
+互联网档案馆现在连不上，请稍后再试	Internet Archive nu poate fi accesat acum. Încearcă mai târziu.
+正在上传	Se încarcă
+已上传	Încărcat
+连不上服务器，稍后再传	Serverul nu poate fi accesat. Se reîncearcă mai târziu.
+上传失败，连不上服务器	Încărcarea a eșuat. Serverul nu poate fi accesat.
+上传失败，用户名或密码不对	Încărcarea a eșuat. Nume de utilizator sau parolă greșite.
+上传失败，没有写入权限	Încărcarea a eșuat. Nu ai permisiunea de a scrie acolo.
+上传失败，服务器上没有这个文件夹	Încărcarea a eșuat. Dosarul nu există pe server.
+上传失败，这个地址不支持 WebDAV	Încărcarea a eșuat. Adresa nu acceptă WebDAV.
+上传失败，服务器空间不足	Încărcarea a eșuat. Serverul nu mai are spațiu.
+上传失败，服务器的证书不受信任	Încărcarea a eșuat. Certificatul serverului nu este de încredere.
+上传失败，找不到文件	Încărcarea a eșuat. Fișierul nu a fost găsit.
+请检查地址	Verifică adresa
+可以上传。服务器上多了一个测试文件，可以删掉。	Încărcarea funcționează. Pe server a fost adăugat un fișier de test. Îl poți șterge.
+把下载好的文件传到自己的 NAS 或服务器，支持 WebDAV 和 SFTP。本机的文件会保留，服务器上的同名文件不会被覆盖。	Trimite descărcările terminate pe NAS-ul sau serverul tău prin WebDAV ori SFTP. Fișierele de pe acest Mac se păstrează, iar cele cu același nume de pe server nu sunt suprascrise niciodată.
+已保存在钥匙串	Salvată în portchei
+SFTP 写成 sftp://主机/文件夹。没填密码时用这台 Mac 上的 SSH 密钥。密码存在 macOS 钥匙串。	Pentru SFTP folosește sftp://gazdă/dosar. Fără parolă se folosesc cheile SSH de pe acest Mac. Parolele se păstrează în portcheiul macOS.
+http 不加密，只能用在自己家里的网络。	http nu este criptat, deci poate fi folosit doar în rețeaua de acasă.
+下载完成后自动上传	Încarcă la terminarea descărcării
+这个网页里没有找到正文	Nu s-a găsit textul principal pe această pagină
+标签页	File
+直播录制	Înregistrare live
+录够就停	Oprește după
+只留最近	Păstrează doar ultimele
+分成几个文件，每个	Împarte în fișiere de
+不分	Nu împărți
+只对正在直播的内容有用。分文件在录完以后进行，会放进一个文件夹。	Se aplică doar transmisiunilor live. Împărțirea se face după înregistrare, iar fișierele ajung într-un dosar.
+字幕语言	Limbile subtitrărilor
+可以填几种语言，用逗号隔开，会都放进同一个视频；填 all 表示全部。留空时只要原来的声音，不要字幕。	Poți scrie mai multe limbi, separate prin virgule. Toate ajung în același videoclip. „all” pentru toate. Gol: sunetul original, fără subtitrări.
+保存多个标签页	Salvează mai multe file
+保存选中的标签页	Salvează filele selectate
+保存这个窗口的全部标签页	Salvează toate filele din fereastră
+正在保存，已完成 {} 个	Se salvează. Gata: {}
+已保存 {} 个标签页	File salvate: {}
+已保存 {} 个，没有保存 {} 个。请先打开或刷新这些标签页	Salvate: {}. Nesalvate: {}. Deschide sau reîncarcă întâi acele file.
+没有可以保存的标签页	Nu există file care pot fi salvate
+正在保存，请稍后再试	Se salvează deja. Încearcă peste puțin timp.
+正在从视频页取下载地址…	Se obține adresa din pagina videoclipului…
+@menuText	Salvează textul acestei pagini cu Download Manager

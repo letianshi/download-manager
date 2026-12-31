@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Yürürlük tarihi: 2027-01-07
+Yürürlük tarihi: 2027-01-08
 
 ## Kısaca
 
@@ -64,6 +64,7 @@ Uzantının videoları bulmak ve indirmeleri devralmak için Chrome’da veya Ch
 - Bu ayarlar, düğmeyi taşıdığınız veya gizlediğiniz sitelerin adlarını içerir. Tarayıcıda kalırlar ve uzantıyı kaldırdığınızda yok olurlar. Açık videolarla ilgili tuttuğu notlar, tarayıcıyı kapattığınızda silinir.
 - Bir videoyu oynarken kaydettiğinizde uzantı, sayfanın aldığı şifrelenmemiş görüntü ve ses verilerini okur ve uygulamaya aktarır. Bunu yalnızca seçtiğiniz video için yapar ve siz durdurduğunuzda veya sayfayı kapattığınızda durur.
 - Bir web sayfasını kaydetmeyi seçerseniz uzantı, yalnızca oturum açınca görünen içerik de dahil, sayfanın o anda gösterdiklerini okur ve uygulamaya aktarır. Eksik resimler ve yazı tipleri oturumunuz olmadan alınır. Dosyayı başkasına vermeden önce kontrol edin.
+- Douyin uzantıya yalnızca kendi oynatıcısında çalışan bir adres verirse uzantı, o videonun sayfasını sessiz bir arka plan sekmesinde açar, normal adresi oradan okur ve sekmeyi kapatır.
 
 Her iznin ne işe yaradığı:
 
@@ -103,6 +104,8 @@ Uzantı, tarayıcı ayarlarında izin vermedikçe gizli pencerelerde çalışmaz
 - Şarkı sözü aranırken lrclib.net’e şarkının adı ve biliniyorsa sanatçısı gönderilir. Açıklamalar, yorumlar ve kayan yorumlar videonun sitesinden gelir.
 - Uygulama bir canlı yayını beklerken siteye yaklaşık dakikada bir başlayıp başlamadığını sorar.
 - Mesajlar için bir adres girerseniz uygulama, bir indirme bittiğinde veya başarısız olduğunda oraya dosya adını, boyutu, site adını ve sonucu gönderir. Seçtiğiniz hizmet bunları saklayabilir.
+- Otomatik yüklemeyi açarsanız uygulama, biten dosyaları girdiğiniz sunucuya gönderir. O sunucuyu yöneten kişi dosyaları görebilir. Parola macOS Anahtar Zinciri’nde saklanır.
+- Bir dosyanın eski kopyasını ararsanız uygulama, dosyanın adresini web.archive.org’a gönderir. Bu yalnızca siz istediğinizde olur ve oturum bilgisi ya da imza içeren adresler hiçbir zaman gönderilmez.
 - Herkese açık izleyici listesini açarsanız liste günde bir kez GitHub üzerinden indirilir. Özel torrentler bunu kullanmaz.
 - Sürüm denetimini açarsanız uygulama günde bir kez GitHub üzerinden en son sürüm numarasını sorar.
 - Uygulamayı güncellediğinizde GitHub üzerinden indirilir. Video motoru, tıkladığınızda veya bunu açarsanız günde bir kez PyPI üzerinden indirilir.

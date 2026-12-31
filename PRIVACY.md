@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Effective⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ date: 2027-01-07
+Effective⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ date: 2027-01-08
 
 ## In short
 
@@ -64,6 +64,7 @@ To find v⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​�
 - These settings include the names of sites on which you moved or hid the button. They stay in the browser and disappear when you remove the extension. What it notes about open videos is deleted when you close the browser.
 - When you save a video while it plays, the extension reads the unencrypted video and sound data that the page receives and passes it to the app. It does so only for the video you chose, and it stops when you stop it or close the page.
 - If you choose to save a web page, the extension reads what the page shows at that moment, including content visible only after you sign in, and passes it to the app. It fetches missing pictures and fonts without your sign-in. Check the file before you pass it on.
+- If Douyin gives the extension an address that only works in its own player, the extension opens the page of that video in a muted background tab, reads the ordinary address there and closes the tab.
 
 What each permission is for:
 
@@ -103,6 +104,8 @@ The extension doesn't work in private windows unless you allow it in the browser
 - Looking up lyrics sends the song title and, if known, the artist to lrclib.net. Descriptions, comments and bullet comments come from the site of the video.
 - If the app waits for a live stream, it asks the site about once a minute whether the stream has started.
 - If you enter an address for messages, the app sends the file name, size, site name and result there whenever a download finishes or fails. The service you chose may keep them.
+- If you turn on automatic upload, the app sends finished files to the server you entered. Anyone who runs that server can see them. The password is stored in the macOS Keychain.
+- If you look for an old copy of a file, the app sends its address to web.archive.org. This happens only when you ask for it, and addresses that contain a sign-in or a signature are never sent.
 - If you turn on the public tracker list, it is downloaded from GitHub once a day. Private torrents don't use it.
 - If you turn on the version check, the app asks GitHub for the latest version number once a day.
 - When you update the app, it is downloaded from GitHub. The video engine is downloaded from PyPI when you click, or once a day if you turn that on.

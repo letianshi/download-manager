@@ -1,12 +1,14 @@
 <div align="center">
 
-<h1><img src="../images/icon.png" width="112" alt=""><br>Download Manager<br><sup><sub>for macOS</sub></sup></h1>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="images/hero-it.webp" width="900" alt="Download Manager for macOS"></a>
 
-**Un gestore di download gratuito per Mac.**<br>Salva i video del web nella qualità che preferisci e riprendi i download grandi da dove si erano fermati.
+<h3>Un gestore di download gratuito per Mac</h3>
 
-<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-it.webp" height="60" alt="Scarica per Mac"></a>
+Salva i video del web nella qualità che preferisci e riprendi i download grandi da dove si erano fermati.
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-it.webp" height="54" alt="Scarica per Mac"></a>
+
+<sub>macOS 14+ · Apple silicon · Intel · Gratis per uso non commerciale</sub>
 
 <p align="center" dir="ltr"><a href="../../README.md">English</a> ·
 <b>Italiano</b> ·
@@ -39,42 +41,49 @@
 
 </details>
 
-<img src="../images/demo-video-en.gif" width="900" alt="Salva il video che stai guardando">
+<br>
 
-<sub>Registrato nell’app con un filmato di esempio. Il download è accelerato.</sub>
-
-<table>
-<tr>
-<td align="center" valign="top" width="25%"><img src="../images/number-connections.svg" height="48" alt="32"><br>connessioni per un solo file</td>
-<td align="center" valign="top" width="25%"><img src="../images/number-accounts.svg" height="48" alt="0"><br>account, pubblicità e tracker</td>
-<td align="center" valign="top" width="25%"><img src="../images/number-languages.svg" height="48" alt="32"><br>lingue</td>
-<td align="center" valign="top" width="25%"><img src="../images/number-price.svg" height="48" alt="0"><br><b>Gratis</b><br>per uso non commerciale</td>
-</tr>
-</table>
-
-[Che cosa puoi fare](#use) · [Installa Download Manager](#install) · [Funzioni](#features) · [Limiti](#limits) · [Domande frequenti](#faq) · [Documentazione](#documentation)
-
-</div>
-
-<a id="use"></a>
-
-## Che cosa puoi fare
-
-### Salva il video che stai guardando
+<h3>Salva il video che stai guardando</h3>
 
 Avvialo, fai clic sul pulsante nel lettore e scegli la qualità.
 
-### Completa i download grandi senza ricominciare
+<img src="../images/demo-video-en.webp" width="900" alt="Salva il video che stai guardando">
+
+<sub>Registrato nell’app con un filmato di esempio. Il download è accelerato.</sub>
+
+<br><br>
+
+<h3>Completa i download grandi senza ricominciare</h3>
 
 È caduto il Wi-Fi o il Mac è andato in stop? L’app continua da sola. Puoi anche mettere in pausa e tornare più tardi. Se un link è scaduto, incollane uno nuovo e riprendi dallo stesso punto.
 
-<div align="center">
+<img src="../images/demo-resume-en.webp" width="900" alt="Completa i download grandi senza ricominciare">
 
-<img src="../images/demo-resume-en.gif" width="900" alt="Completa i download grandi senza ricominciare">
+<br><br>
+
+<a id="speed"></a>
+
+<h3>Quanto è veloce?</h3>
+
+Il sito consente 4 MB/s per connessione
+
+<img src="../images/speed-each.svg" width="900" alt="Download Manager 1.8 seconds, web browser 12.7 seconds">
+
+Nessun limite per connessione, 20 MB/s in totale
+
+<img src="../images/speed-all.svg" width="900" alt="Download Manager 2.6 seconds, web browser 3.1 seconds">
+
+<sub>Secondi per scaricare lo stesso file da 48 MB su un Mac, mediana di tre prove. Blu: Download Manager con 8 connessioni. Grigio: un browser web. Misurato con un server di prova sullo stesso Mac. I siti reali danno risultati diversi.<br>Più connessioni aiutano solo quando un sito limita ciascuna di esse. Se il limite è la tua connessione a internet, il vantaggio è piccolo.</sub>
+
+<br><br>
+
+<h3>Scarica solo i file che ti servono</h3>
+
+<b>Invia link dal telefono</b> sulla tua rete Wi-Fi<br><b>Guarda che cosa hai scaricato</b>, con dati che restano solo sul tuo Mac
+
+<img src="../images/more-en.webp" width="900" alt="Guarda com'è">
 
 </div>
-
-### Altre idee
 
 - **Tieni tutto ciò che c’è in una pagina.** Elenca immagini, video e file, così spunti quelli che vuoi.
 - **Segui un podcast, un canale o una playlist.** Abbonati una volta: le novità si scaricano mentre l’app è aperta.
@@ -85,39 +94,31 @@ Avvialo, fai clic sul pulsante nel lettore e scegli la qualità.
 - **Affidarlo a un NAS.** Installa lì il piccolo server. Il Mac o il telefono invia i link, e lui continua a scaricare anche a Mac spento.
 - **Ascoltare sul telefono.** Aggiungi audio e video completati a un feed podcast raggiungibile solo dalla tua rete.
 
-<a id="look"></a>
+<details>
+<summary><b>Funzioni</b></summary>
 
-## Guarda com'è
+<br>
 
-<table>
-<tr>
-<td width="50%" valign="top"><img src="../images/progress-en.webp" alt=""><br><b>Tutte le connessioni in vista</b>, con velocità e tempo rimanente</td>
-<td width="50%" valign="top"><img src="../images/video-en.webp" alt=""><br><b>Scegli la qualità</b> direttamente sul video</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="../images/pick-en.webp" alt=""><br><b>Scarica solo i file che ti servono</b> da GitHub, Hugging Face e altri</td>
-<td width="50%" valign="top"><img src="../images/feeds-en.webp" alt=""><br><b>Segui podcast e canali</b> e ricevi i nuovi episodi senza fare nulla</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="../images/phone-en.webp" alt=""><br><b>Invia link dal telefono</b> sulla tua rete Wi-Fi</td>
-<td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Guarda che cosa hai scaricato</b>, con dati che restano solo sul tuo Mac</td>
-</tr>
-</table>
+- **Veloce.** Divide i file grandi in segmenti, con un massimo di 32 connessioni per file.
+- **Download:** più indirizzi per un file, code e pianificazione, link in blocco e numerati, Metalink, BitTorrent e link magnet, checksum MD5 e SHA.
+- **Fonti:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, cattura di siti e plug-in.
+- **Video e audio:** registrazione di dirette HLS/DASH, ritagli, sottotitoli, playlist, M4A e MP3, compressione HEVC, GIF e sottotitoli dal parlato sul tuo Mac (macOS 26 o successivo).
+- **Organizzazione e automazione:** categorie, nomi automatici, regole per sito, estrazione di archivi, ricerca di duplicati, abbonamenti, limiti di velocità a orario, comandi rapidi e copia delle impostazioni.
+- **Controllo:** telefono, riga di comando, assistenti IA (MCP) e script aria2. All’inizio è tutto disattivato.
+- **E inoltre:** scambiare file con dispositivi vicini (LocalSend), scaricare gallerie di immagini, prendere singoli file da uno ZIP online, tradurre sottotitoli sul Mac (macOS 15 o successivo), dividere video per capitoli, creare torrent e scaricare solo tramite una VPN.
+- Aspetta l’inizio delle dirette annunciate, unisce più clip, adatta un video a una dimensione e salva testi, descrizioni e dati per la libreria multimediale.
+- Usa più reti insieme, pianifica le code per giorno della settimana, limita i download per sito e invia un messaggio al termine.
+- Tag, azioni rapide con ⌘K, scorciatoie valide in ogni app e una modalità lenta per quando la rete serve ad altri.
+- Si mette in pausa se il disco è pieno o scollegato, riprende da sola e salva copie dell’elenco dei download.
+- Modifica i sottotitoli, ritaglia e ruota i video, toglie i silenzi, trova ciò che è stato detto e salva le chat dal vivo.
+- Scarica intere cartelle FTP e web con la loro struttura e può tenere solo gli ultimi episodi di un abbonamento.
+- Salva le pagine web in un unico file o in PDF e, quando salvi di nuovo un sito, scarica solo ciò che è cambiato.
+- Rallenta quando altre app usano la rete, raggruppa i download, rinomina più file e controlla gli archivi.
+- Carica i file completati sul tuo NAS o server, conserva più tracce audio e limita le registrazioni dal vivo.
+- Crea audiolibri, fumetti e playlist, converte immagini e salva il testo delle pagine web.
+- **Riservato.** Nessun account, nessuna pubblicità, nessuna analisi d’uso. L’estensione non legge i cookie.
 
-<a id="speed"></a>
-
-## Quanto è veloce?
-
-<table>
-<tr>
-<td align="center" valign="top" width="50%"><img src="../images/speed-each.svg" width="420" alt="Download Manager 1.8 seconds, web browser 12.7 seconds"><br><b>Il sito consente 4 MB/s per connessione</b></td>
-<td align="center" valign="top" width="50%"><img src="../images/speed-all.svg" width="420" alt="Download Manager 2.6 seconds, web browser 3.1 seconds"><br><b>Nessun limite per connessione, 20 MB/s in totale</b></td>
-</tr>
-</table>
-
-Secondi per scaricare lo stesso file da 48 MB su un Mac, mediana di tre prove. Blu: Download Manager con 8 connessioni. Grigio: un browser web. Misurato con un server di prova sullo stesso Mac. I siti reali danno risultati diversi.
-
-Più connessioni aiutano solo quando un sito limita ciascuna di esse. Se il limite è la tua connessione a internet, il vantaggio è piccolo.
+</details>
 
 <a id="install"></a>
 
@@ -148,36 +149,6 @@ Segui i passaggi in Download Manager per collegare Chrome:
 1. Apri Chrome, incolla chrome://extensions nella barra degli indirizzi e premi Invio.
 2. Attiva la “Modalità sviluppatore” in alto a destra nella pagina e lasciala attiva.
 3. Trascina la cartella Download Manager Extension dal Finder su quella pagina.
-
-<a id="features"></a>
-
-## Funzioni
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/main-it-dark.webp">
-  <img src="images/main-it.webp" width="900" alt="Download Manager">
-</picture>
-
-</div>
-
-- **Veloce.** Divide i file grandi in segmenti, con un massimo di 32 connessioni per file.
-- **Download:** più indirizzi per un file, code e pianificazione, link in blocco e numerati, Metalink, BitTorrent e link magnet, checksum MD5 e SHA.
-- **Fonti:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, cattura di siti e plug-in.
-- **Video e audio:** registrazione di dirette HLS/DASH, ritagli, sottotitoli, playlist, M4A e MP3, compressione HEVC, GIF e sottotitoli dal parlato sul tuo Mac (macOS 26 o successivo).
-- **Organizzazione e automazione:** categorie, nomi automatici, regole per sito, estrazione di archivi, ricerca di duplicati, abbonamenti, limiti di velocità a orario, comandi rapidi e copia delle impostazioni.
-- **Controllo:** telefono, riga di comando, assistenti IA (MCP) e script aria2. All’inizio è tutto disattivato.
-- **E inoltre:** scambiare file con dispositivi vicini (LocalSend), scaricare gallerie di immagini, prendere singoli file da uno ZIP online, tradurre sottotitoli sul Mac (macOS 15 o successivo), dividere video per capitoli, creare torrent e scaricare solo tramite una VPN.
-- Aspetta l’inizio delle dirette annunciate, unisce più clip, adatta un video a una dimensione e salva testi, descrizioni e dati per la libreria multimediale.
-- Usa più reti insieme, pianifica le code per giorno della settimana, limita i download per sito e invia un messaggio al termine.
-- Tag, azioni rapide con ⌘K, scorciatoie valide in ogni app e una modalità lenta per quando la rete serve ad altri.
-- Si mette in pausa se il disco è pieno o scollegato, riprende da sola e salva copie dell’elenco dei download.
-- Modifica i sottotitoli, ritaglia e ruota i video, toglie i silenzi, trova ciò che è stato detto e salva le chat dal vivo.
-- Scarica intere cartelle FTP e web con la loro struttura e può tenere solo gli ultimi episodi di un abbonamento.
-- Salva le pagine web in un unico file o in PDF e, quando salvi di nuovo un sito, scarica solo ciò che è cambiato.
-- Rallenta quando altre app usano la rete, raggruppa i download, rinomina più file e controlla gli archivi.
-- **Riservato.** Nessun account, nessuna pubblicità, nessuna analisi d’uso. L’estensione non legge i cookie.
 
 <a id="limits"></a>
 

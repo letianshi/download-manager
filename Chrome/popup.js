@@ -27,10 +27,23 @@ const selectPanel=document.querySelector('#selectPanel')
 chrome.storage.local.get('selectPanel').then(x=>selectPanel.checked=x.selectPanel!==false)
 selectPanel.onchange=()=>chrome.storage.local.set({selectPanel:selectPanel.checked})
 // 把当前网⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠页存成一个文件
-for(const [id,pdf] of [['#savePage',false],['#savePdf',true]])document.querySelector(id).onclick=async()=>{
+for(const [id,pdf,text] of [['#savePage',false],['#savePdf',true],['#saveText',false,true]])document.querySelector(id).onclick=async()=>{
  const note=document.querySelector('#pageNote'),[tab]=await chrome.tabs.query({active:true,currentWindow:true});note.textContent='正在保存网页…'
- const ok=tab.incognito?false:await chrome.tabs.sendMessage(tab.id,{savePage:true,pdf},{frameId:0}).catch(()=>false)
+ const ok=tab.incognito?false:await chrome.tabs.sendMessage(tab.id,{savePage:true,pdf,text:text===true},{frameId:0}).catch(()=>false)
  note.textContent=ok?'已发送至 Download Manager':'不能保存这个网页，请刷新后再试'
+}
+// 保存多个⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠标签页：选中的（按住 Command 或 Shift 点标签页），或这个窗口的全部
+{
+ const note=document.querySelector('#tabsNote'),fits=t=>/^https?:/.test(t.url||'')&&!t.incognito,buttons=[document.querySelector('#saveChosen'),document.querySelector('#saveAll')]
+ const show=(a,b,end)=>note.textContent=!end?`正在保存，已完成 ${a+b} 个`:b?`已保存 ${a} 个，没有保存 ${b} 个。请先打开或刷新这些标签页`:`已保存 ${a} 个标签页`
+ chrome.runtime.onMessage.addListener(m=>{if(Number.isInteger(m.tabsSaved))show(m.tabsSaved,m.tabsFailed)})
+ buttons.forEach((b,i)=>b.onclick=async()=>{
+  const list=(await chrome.tabs.query(i?{currentWindow:true}:{highlighted:true,currentWindow:true})).filter(fits)
+  if(!list.length){note.textContent='没有可以保存的标签页';return}
+  buttons.forEach(x=>x.disabled=true);show(0,0)
+  const r=await chrome.runtime.sendMessage({saveTabs:list.map(t=>t.id)}).catch(()=>null)
+  buttons.forEach(x=>x.disabled=false);if(r)show(r.saved,r.failed,true);else note.textContent='正在保存，请稍后再试'
+ })
 }
 const auto=document.querySelector('#auto')
 chrome.storage.local.get('auto').then(x=>auto.checked=x.auto!==false)

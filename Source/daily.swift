@@ -16,20 +16,29 @@ final class Awake{
 // 系统通知⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠：Download Manager 在前台时不发。第一次要发时才请求权限
 final class Notices:NSObject,UNUserNotificationCenterDelegate{
  static let shared=Notices()
- func setup(){if !isolated{UNUserNotificationCenter.current().delegate=self}}
+ func setup(){
+  guard !isolated else{return};let c=UNUserNotificationCenter.current();c.delegate=self
+  func act(_ id:String,_ s:String,_ front:Bool=false)->UNNotificationAction{UNNotificationAction(identifier:id,title:tr(s),options:front ? [.foreground]:[])}
+  c.setNotificationCategories([UNNotificationCategory(identifier:"done",actions:[act("open","打开"),act("reveal","在访达中显示")],intentIdentifiers:[]),UNNotificationCategory(identifier:"failed",actions:[act("retry","重试"),act("show","显示",true)],intentIdentifiers:[])])
+ }
  func post(_ x:Item,_ text:String){
   announce(x.name+", "+text)
   guard !isolated,model.prefs.notify != false,!NSApp.isActive else{return}
-  let c=UNMutableNotificationContent();c.title=x.name;c.body=text;c.userInfo=["id":x.id.uuidString]
+  let c=UNMutableNotificationContent();c.title=x.name;c.body=text;c.userInfo=["id":x.id.uuidString];c.categoryIdentifier=x.file==nil ? "failed":"done"
   let center=UNUserNotificationCenter.current()
   center.requestAuthorization(options:[.alert]){ok,_ in if ok{center.add(UNNotificationRequest(identifier:x.id.uuidString,content:c,trigger:nil))}}
  }
  func userNotificationCenter(_ center:UNUserNotificationCenter,didReceive r:UNNotificationResponse,withCompletionHandler done:@escaping()->Void){
   let id=(r.notification.request.content.userInfo["id"] as? String).flatMap{UUID(uuidString:$0)}
   DispatchQueue.main.async{
-   if let x=model.items.first(where:{$0.id==id}){if let f=x.file,fm.fileExists(atPath:f.path){NSWorkspace.shared.activateFileViewerSelecting([f])}else{model.selected=[x.id];model.showMain()}}
-   done()
+   if r.actionIdentifier != UNNotificationDismissActionIdentifier,let id{Self.act(r.actionIdentifier,id)};done()
   }
+ }
+ // 点通知本⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠身等于“显示”
+ static func act(_ what:String,_ id:UUID){
+  guard let x=model.items.first(where:{$0.id==id}) else{return}
+  if let f=x.file,fm.fileExists(atPath:f.path){if what=="open"{NSWorkspace.shared.open(f)}else{NSWorkspace.shared.activateFileViewerSelecting([f])};return}
+  if what=="retry"{model.wake([x])}else{model.selected=[x.id];model.showMain()}
  }
 }
 enum LoginItem{
@@ -56,6 +65,8 @@ struct DailyOptions:View{
   Toggle("登录 Mac 时自动打开 Download Manager",isOn:Binding(get:{LoginItem.on},set:{LoginItem.set($0);m.objectWillChange.send()}))
   TextSizePicker(m:m)
   Toggle("在菜单栏显示下载进度",isOn:Binding(get:{m.prefs.menuProgress != false},set:{m.prefs.menuProgress=$0}))
+  Toggle("只留在菜单栏，不在程序坞显示",isOn:Binding(get:{m.prefs.menuOnly==true},set:{m.prefs.menuOnly=$0 ? true:nil;dockShown()}))
+  if m.prefs.menuOnly==true{Text("点菜单栏的图标，或再打开一次 Download Manager，就能回到主窗口。").font(.caption).foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)}
   FinishOptions(m:m)
  }
 }

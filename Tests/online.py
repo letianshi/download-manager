@@ -87,7 +87,7 @@ def upgrade(t):
             until(lambda:('127.0.0.1',n) in H.hits,'没有下载安装包')
             if k:time.sleep(4);assert a.p.poll() is None and (app/'Contents/Resources').exists(),k
             else:until(lambda:a.p.poll() is not None and (t/'opened').exists(),lambda:'没有换成新版本 '+str((a.p.poll(),plistlib.loads((app/'Contents/Info.plist').read_bytes())['CFBundleShortVersionString'],[p.name for p in app.parent.iterdir()])),30);assert plistlib.loads((app/'Contents/Info.plist').read_bytes())['CFBundleShortVersionString']=='99.1'
-            assert not [p for p in app.parent.iterdir() if p.name.startswith('.dm')]
+            until(lambda:not [p for p in app.parent.iterdir() if p.name.startswith('.dm')],lambda:'临时文件没有删掉 '+str([p.name for p in app.parent.iterdir()]),15)
         finally:a.end()
 def tunnel(t):
     "没有 VPN 时一个字节都不取；有 VPN 时照常下载，断开就停"

@@ -10,6 +10,7 @@ chrome.runtime.onInstalled.addListener(()=>{
   chrome.contextMenus.create({id:'all',title:chrome.i18n?.getMessage('menuAll')||'用 Download Manager 下载全部链接',contexts:['page']})
   chrome.contextMenus.create({id:'page',title:chrome.i18n?.getMessage('menuPage')||'用 Download Manager 保存这个网页',contexts:['page']})
   chrome.contextMenus.create({id:'pdf',title:chrome.i18n?.getMessage('menuPdf')||'用 Download Manager 把这个网页存成 PDF',contexts:['page']})
+  chrome.contextMenus.create({id:'text',title:chrome.i18n?.getMessage('menuText')||'用 Download Manager 把正文存成文字',contexts:['page']})
   chrome.contextMenus.create({id:'media',title:chrome.i18n?.getMessage('menuMedia')||'用 Download Manager 下载本页的图片和视频',contexts:['page','image']})
  })
 })
@@ -25,7 +26,7 @@ chrome.contextMenus.onClicked.addListener((info,tab)=>{
   if(tab.incognito)return
   return chrome.tabs.sendMessage(tab.id,{collectLinks:info.menuItemId},{frameId:0}).then(list=>sendBatch(tab.id,list,info.menuItemId==='media'?originOf(tab.url):'')).catch(()=>{})
  }
- if(info.menuItemId==='page'||info.menuItemId==='pdf'){if(!tab.incognito)chrome.tabs.sendMessage(tab.id,{savePage:true,pdf:info.menuItemId==='pdf'},{frameId:0}).catch(()=>{});return}
+ if(['page','pdf','text'].includes(info.menuItemId)){if(!tab.incognito)chrome.tabs.sendMessage(tab.id,{savePage:true,pdf:info.menuItemId==='pdf',text:info.menuItemId==='text'},{frameId:0}).catch(()=>{});return}
  if(info.menuItemId!=='single'){
   if(info.mediaType==='video'&&!info.linkUrl&&!tab.incognito)return chrome.tabs.sendMessage(tab.id,{pageMedia:info.srcUrl},{frameId:info.frameId||0}).catch(()=>false).then(ok=>ok||handoff(tab.id,info.srcUrl))
   return handoff(tab.id,info.linkUrl||info.srcUrl)
@@ -652,12 +653,47 @@ chrome.runtime.onMessage.addListener((m,sender,reply)=>{
  })().then(reply,()=>reply(false))
  return true
 })
+// 一次保存多个标签页。在这里进行，关掉弹窗也不会停；一次两个，免得占用太多内存
+chrome.runtime.onMessage.addListener((m,sender,reply)=>{
+ if(sender.id!==chrome.runtime.id||sender.tab||!Array.isArray(m.saveTabs)||savingTabs)return
+ savingTabs=true
+ const list=m.saveTabs.filter(Number.isInteger).slice(0,200),awake=setInterval(()=>chrome.runtime.getPlatformInfo?.(()=>{}),20000);let saved=0,failed=0
+ const one=async()=>{
+  for(let id;(id=list.shift())!==undefined;){
+   const tab=await chrome.tabs.get(id).catch(()=>null)
+   const ok=tab&&!tab.incognito&&!tab.discarded&&/^https?:/.test(tab.url||'')&&await chrome.tabs.sendMessage(id,{savePage:true,quiet:true},{frameId:0}).catch(()=>false)
+   if(ok)saved++;else failed++
+   chrome.runtime.sendMessage({tabsSaved:saved,tabsFailed:failed}).catch(()=>{})
+  }
+ }
+ Promise.all([one(),one()]).then(()=>reply({saved,failed}),()=>reply({saved,failed})).finally(()=>{savingTabs=false;clearInterval(awake)})
+ return true
+})
+let savingTabs=false
+let clipLine=Promise.resolve()
+chrome.runtime.onMessage.addListener((m,sender,reply)=>{
+ if(sender.id!==chrome.runtime.id||typeof m.clipPost!=='string'||!/^\d{10,25}$/.test(m.clipPost)||!sender.tab||sender.tab.incognito||!/^https:\/\/(?:www\.)?douyin\.com\//.test(sender.url||''))return
+ const go=async()=>{
+  const tab=await chrome.tabs.create({url:'https://www.douyin.com/video/'+m.clipPost,active:false,windowId:sender.tab.windowId,index:sender.tab.index+1})
+  try{
+   await chrome.tabs.update(tab.id,{muted:true}).catch(()=>{})
+   for(const end=Date.now()+20000;Date.now()<end;){
+    await new Promise(r=>setTimeout(r,400))
+    const x=await chrome.tabs.sendMessage(tab.id,{clipPost:m.clipPost},{frameId:0}).catch(()=>null)
+    if(x)return x
+   }
+   return null
+  }finally{chrome.tabs.remove(tab.id).catch(()=>{})}
+ }
+ clipLine=clipLine.then(go,go);clipLine.then(reply,()=>reply(null))
+ return true
+})
 // 内容只在网页里存在：网页分段读出，经这里交给 Download Manager
 const pageKinds={'video/mp4':'mp4','video/webm':'webm','video/quicktime':'mov','video/x-matroska':'mkv','video/x-m4v':'m4v'}
 function pageFileName(m,now=new Date()){
  const clean=s=>String(s||'').replace(/[\\/:*?"<>|\x00-\x1f]/g,'_').replace(/^[.\s]+/,'').trim()
  const own=clean(m.name).slice(0,120)
- if(m.page===true)return(clean(m.title)||'page').slice(0,90).trim()+'.html'
+ if(m.page===true)return(clean(m.title)||'page').slice(0,90).trim()+(m.type==='text/markdown'?'.md':'.html')
  if(eligible(own)&&/\.(mp4|webm|mov|mkv|m4v|avi|ogv)$/i.test(own))return own
  const two=n=>String(n).padStart(2,'0')
  return ([...clean(m.title)].slice(0,50).join('').trim()||'Telegram '+now.getFullYear()+'-'+two(now.getMonth()+1)+'-'+two(now.getDate())+' '+two(now.getHours())+'.'+two(now.getMinutes())+'.'+two(now.getSeconds()))+'.'+(pageKinds[m.type]||'mp4')
@@ -683,11 +719,11 @@ chrome.runtime.onMessage.addListener((m,sender,reply)=>{
    return{type,data:btoa(s)}
   }
   if(!/^[a-f0-9-]{36}$/.test(m.key)||!Number.isSafeInteger(m.size)||m.size<=0)return false
-  return ['accepted','handled'].includes(await bridge({url:origin+'/#flux-file-'+m.key,name:pageFileName(m),video:m.page!==true,...(m.page===true&&m.pdf===true?{pdf:true}:{}),session:true,direct:true,force:true,size:m.size},{tab:sender.tab.id,frame:sender.frameId,key:m.key,size:m.size,close:true}))
+  return ['accepted','handled'].includes(await bridge({url:origin+'/#flux-file-'+m.key,name:pageFileName(m),video:m.page!==true,...(m.page===true&&m.pdf===true?{pdf:true}:{}),...(m.page===true&&m.quiet===true?{quiet:true}:{}),session:true,direct:true,force:true,size:m.size},{tab:sender.tab.id,frame:sender.frameId,key:m.key,size:m.size,close:true}))
  })().then(reply,()=>reply(false))
  return true
 })
-// Stop⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ the original only after the renderer has pinned the generated file.
+// Stop the original only after the renderer has pinned the generated file.
 chrome.downloads.onDeterminingFilename?.addListener((d,suggest)=>{
  if(d.incognito||d.byExtensionId||d.danger!=='safe'||!d.url.startsWith('blob:'))return
  const name=d.filename.split('/').pop()
@@ -771,7 +807,7 @@ chrome.runtime.onMessage.addListener((m,sender,reply)=>{
  return true
 })
 
-// B 站：画面和声音地址由网页里的播放器取得，Download Manager 不需要登录信息。只接受 B 站页面和它的媒体服务器
+// B 站：⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠画面和声音地址由网页里的播放器取得，Download Manager 不需要登录信息。只接受 B 站页面和它的媒体服务器
 function trackPayload(m,page){
  const base=new URL(page),good=raw=>{
   const u=new URL(raw)

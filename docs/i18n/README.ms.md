@@ -1,12 +1,14 @@
 <div align="center">
 
-<h1><img src="../images/icon.png" width="112" alt=""><br>Download Manager<br><sup><sub>for macOS</sub></sup></h1>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="images/hero-ms.webp" width="900" alt="Download Manager for macOS"></a>
 
-**Pengurus muat turun percuma untuk Mac.**<br>Simpan video web dalam kualiti pilihan anda, dan sambung semula muat turun besar dari tempat ia terhenti.
+<h3>Pengurus muat turun percuma untuk Mac</h3>
 
-<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-ms.webp" height="60" alt="Muat turun untuk Mac"></a>
+Simpan video web dalam kualiti pilihan anda, dan sambung semula muat turun besar dari tempat ia terhenti.
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-ms.webp" height="54" alt="Muat turun untuk Mac"></a>
+
+<sub>macOS 14+ · Apple silicon · Intel · Percuma untuk kegunaan bukan komersial</sub>
 
 <p align="center" dir="ltr"><a href="../../README.md">English</a> ·
 <b>Bahasa&nbsp;Melayu</b> ·
@@ -39,42 +41,49 @@
 
 </details>
 
-<img src="../images/demo-video-en.gif" width="900" alt="Simpan video yang sedang anda tonton">
+<br>
 
-<sub>Dirakam dalam aplikasi dengan filem contoh. Bahagian muat turun dipercepatkan.</sub>
-
-<table>
-<tr>
-<td align="center" valign="top" width="25%"><img src="../images/number-connections.svg" height="48" alt="32"><br>sambungan untuk satu fail</td>
-<td align="center" valign="top" width="25%"><img src="../images/number-accounts.svg" height="48" alt="0"><br>akaun, iklan dan penjejak</td>
-<td align="center" valign="top" width="25%"><img src="../images/number-languages.svg" height="48" alt="32"><br>bahasa</td>
-<td align="center" valign="top" width="25%"><img src="../images/number-price.svg" height="48" alt="0"><br><b>Percuma</b><br>untuk kegunaan bukan komersial</td>
-</tr>
-</table>
-
-[Apa yang boleh anda lakukan](#use) · [Pasang Download Manager](#install) · [Ciri](#features) · [Had](#limits) · [Soalan lazim](#faq) · [Dokumentasi](#documentation)
-
-</div>
-
-<a id="use"></a>
-
-## Apa yang boleh anda lakukan
-
-### Simpan video yang sedang anda tonton
+<h3>Simpan video yang sedang anda tonton</h3>
 
 Mainkan video, klik butang pada pemain, kemudian pilih kualiti.
 
-### Selesaikan muat turun besar tanpa bermula semula
+<img src="../images/demo-video-en.webp" width="900" alt="Simpan video yang sedang anda tonton">
+
+<sub>Dirakam dalam aplikasi dengan filem contoh. Bahagian muat turun dipercepatkan.</sub>
+
+<br><br>
+
+<h3>Selesaikan muat turun besar tanpa bermula semula</h3>
 
 Wi-Fi terputus, atau Mac tidur? Aplikasi menyambungnya sendiri. Anda juga boleh menjeda dan kembali kemudian. Jika pautan tamat tempoh, tampal yang baharu dan teruskan dari tempat yang sama.
 
-<div align="center">
+<img src="../images/demo-resume-en.webp" width="900" alt="Selesaikan muat turun besar tanpa bermula semula">
 
-<img src="../images/demo-resume-en.gif" width="900" alt="Selesaikan muat turun besar tanpa bermula semula">
+<br><br>
+
+<a id="speed"></a>
+
+<h3>Sepantas mana?</h3>
+
+Laman membenarkan 4 MB/s bagi setiap sambungan
+
+<img src="../images/speed-each.svg" width="900" alt="Download Manager 1.8 seconds, web browser 12.7 seconds">
+
+Tiada had bagi setiap sambungan, jumlah 20 MB/s
+
+<img src="../images/speed-all.svg" width="900" alt="Download Manager 2.6 seconds, web browser 3.1 seconds">
+
+<sub>Saat untuk memuat turun fail 48 MB yang sama pada satu Mac, median tiga percubaan. Biru: Download Manager dengan 8 sambungan. Kelabu: pelayar web. Diukur dengan pelayan ujian pada Mac yang sama. Hasil di laman sebenar akan berbeza.<br>Lebih banyak sambungan hanya membantu apabila laman mengehadkan setiap satu. Jika hadnya ialah sambungan internet anda, manfaatnya kecil.</sub>
+
+<br><br>
+
+<h3>Ambil hanya fail yang anda perlukan</h3>
+
+<b>Hantar pautan dari telefon</b> melalui Wi-Fi anda sendiri<br><b>Lihat apa yang anda muat turun</b>, datanya hanya ada pada Mac anda
+
+<img src="../images/more-en.webp" width="900" alt="Lihat rupanya">
 
 </div>
-
-### Lagi idea
 
 - **Simpan semua yang ada pada halaman.** Menyenaraikan imej, video dan fail supaya anda boleh menandai yang dikehendaki.
 - **Ikuti podcast, saluran atau senarai main.** Langgan sekali, dan episod baharu dimuat turun semasa aplikasi terbuka.
@@ -85,39 +94,31 @@ Wi-Fi terputus, atau Mac tidur? Aplikasi menyambungnya sendiri. Anda juga boleh 
 - **Serahkan kepada NAS.** Pasang pelayan kecil di sana. Mac atau telefon menghantar pautan, dan muat turun diteruskan walaupun Mac dimatikan.
 - **Dengar pada telefon.** Tambah audio dan video yang selesai ke suapan podcast yang hanya boleh dicapai oleh rangkaian anda sendiri.
 
-<a id="look"></a>
+<details>
+<summary><b>Ciri</b></summary>
 
-## Lihat rupanya
+<br>
 
-<table>
-<tr>
-<td width="50%" valign="top"><img src="../images/progress-en.webp" alt=""><br><b>Lihat setiap sambungan</b>, bersama kelajuan dan masa yang tinggal</td>
-<td width="50%" valign="top"><img src="../images/video-en.webp" alt=""><br><b>Pilih kualiti</b> terus pada video</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="../images/pick-en.webp" alt=""><br><b>Ambil hanya fail yang anda perlukan</b> dari GitHub, Hugging Face dan lain-lain</td>
-<td width="50%" valign="top"><img src="../images/feeds-en.webp" alt=""><br><b>Ikuti podcast dan saluran</b> supaya episod baharu tiba sendiri</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="../images/phone-en.webp" alt=""><br><b>Hantar pautan dari telefon</b> melalui Wi-Fi anda sendiri</td>
-<td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Lihat apa yang anda muat turun</b>, datanya hanya ada pada Mac anda</td>
-</tr>
-</table>
+- **Pantas.** Membahagi fail besar kepada segmen, sehingga 32 sambungan bagi setiap fail.
+- **Muat turun:** beberapa alamat untuk satu fail, baris gilir dan penjadual, pautan berkumpulan dan bernombor, Metalink, BitTorrent dan pautan magnet, semakan MD5 dan SHA.
+- **Sumber:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, pengambil laman dan pemalam.
+- **Video dan bunyi:** rakaman siaran langsung HLS/DASH, klip, sari kata, senarai main, M4A dan MP3, pemampatan HEVC, GIF dan sari kata daripada pertuturan pada Mac anda (macOS 26 atau lebih baharu).
+- **Susunan dan automasi:** kategori, nama automatik, peraturan laman, pengekstrakan arkib, carian pendua, langganan, had kelajuan mengikut waktu, pintasan dan sandaran tetapan.
+- **Kawalan:** telefon, baris perintah, pembantu AI (MCP) dan skrip aria2. Pada mulanya semuanya dimatikan.
+- **Selain itu:** bertukar fail dengan peranti berdekatan (LocalSend), memuat turun galeri gambar, mengambil beberapa fail sahaja daripada ZIP dalam talian, menterjemah sari kata pada Mac (macOS 15 atau lebih baharu), membahagi video mengikut bab, mencipta torrent dan memuat turun hanya melalui VPN.
+- Menunggu siaran langsung akan datang, menggabungkan beberapa klip, memuatkan video pada saiz tertentu, serta menyimpan lirik, huraian dan maklumat pustaka media.
+- Menggunakan beberapa rangkaian serentak, menjadualkan baris gilir mengikut hari, mengehadkan muat turun setiap laman dan menghantar mesej selepas selesai.
+- Tag, tindakan pantas dengan ⌘K, pintasan yang berfungsi dalam mana-mana apl, dan mod perlahan apabila orang lain memerlukan rangkaian.
+- Berhenti seketika apabila cakera penuh atau ditanggalkan, bersambung sendiri dan membuat sandaran senarai muat turun.
+- Mengedit sari kata, memangkas dan memutar video, membuang jeda senyap, mencari perkara yang disebut dan menyimpan sembang langsung.
+- Memuat turun seluruh folder FTP dan web beserta strukturnya, dan boleh menyimpan episod terbaharu langganan sahaja.
+- Menyimpan halaman web sebagai satu fail atau PDF, dan apabila menyimpan semula laman hanya memuat turun yang berubah.
+- Menjadi perlahan apabila aplikasi lain menggunakan rangkaian, mengumpulkan muat turun, menamakan semula beberapa fail dan memeriksa arkib.
+- Memuat naik fail yang siap ke NAS atau pelayan anda, menyimpan beberapa trek audio dan mengehadkan rakaman langsung.
+- Mencipta buku audio, komik dan senarai main, menukar gambar dan menyimpan teks halaman web.
+- **Peribadi.** Tiada akaun, iklan atau analisis penggunaan. Sambungan pelayar tidak membaca kuki.
 
-<a id="speed"></a>
-
-## Sepantas mana?
-
-<table>
-<tr>
-<td align="center" valign="top" width="50%"><img src="../images/speed-each.svg" width="420" alt="Download Manager 1.8 seconds, web browser 12.7 seconds"><br><b>Laman membenarkan 4 MB/s bagi setiap sambungan</b></td>
-<td align="center" valign="top" width="50%"><img src="../images/speed-all.svg" width="420" alt="Download Manager 2.6 seconds, web browser 3.1 seconds"><br><b>Tiada had bagi setiap sambungan, jumlah 20 MB/s</b></td>
-</tr>
-</table>
-
-Saat untuk memuat turun fail 48 MB yang sama pada satu Mac, median tiga percubaan. Biru: Download Manager dengan 8 sambungan. Kelabu: pelayar web. Diukur dengan pelayan ujian pada Mac yang sama. Hasil di laman sebenar akan berbeza.
-
-Lebih banyak sambungan hanya membantu apabila laman mengehadkan setiap satu. Jika hadnya ialah sambungan internet anda, manfaatnya kecil.
+</details>
 
 <a id="install"></a>
 
@@ -148,36 +149,6 @@ Ikut langkah dalam Download Manager untuk menyambungkan Chrome:
 1. Buka Chrome, tampal chrome://extensions dalam bar alamat dan tekan Return.
 2. Hidupkan “Mod pembangun” di kanan atas halaman dan biarkan ia hidup.
 3. Seret folder Download Manager Extension dari Finder ke halaman itu.
-
-<a id="features"></a>
-
-## Ciri
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/main-ms-dark.webp">
-  <img src="images/main-ms.webp" width="900" alt="Download Manager">
-</picture>
-
-</div>
-
-- **Pantas.** Membahagi fail besar kepada segmen, sehingga 32 sambungan bagi setiap fail.
-- **Muat turun:** beberapa alamat untuk satu fail, baris gilir dan penjadual, pautan berkumpulan dan bernombor, Metalink, BitTorrent dan pautan magnet, semakan MD5 dan SHA.
-- **Sumber:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, pengambil laman dan pemalam.
-- **Video dan bunyi:** rakaman siaran langsung HLS/DASH, klip, sari kata, senarai main, M4A dan MP3, pemampatan HEVC, GIF dan sari kata daripada pertuturan pada Mac anda (macOS 26 atau lebih baharu).
-- **Susunan dan automasi:** kategori, nama automatik, peraturan laman, pengekstrakan arkib, carian pendua, langganan, had kelajuan mengikut waktu, pintasan dan sandaran tetapan.
-- **Kawalan:** telefon, baris perintah, pembantu AI (MCP) dan skrip aria2. Pada mulanya semuanya dimatikan.
-- **Selain itu:** bertukar fail dengan peranti berdekatan (LocalSend), memuat turun galeri gambar, mengambil beberapa fail sahaja daripada ZIP dalam talian, menterjemah sari kata pada Mac (macOS 15 atau lebih baharu), membahagi video mengikut bab, mencipta torrent dan memuat turun hanya melalui VPN.
-- Menunggu siaran langsung akan datang, menggabungkan beberapa klip, memuatkan video pada saiz tertentu, serta menyimpan lirik, huraian dan maklumat pustaka media.
-- Menggunakan beberapa rangkaian serentak, menjadualkan baris gilir mengikut hari, mengehadkan muat turun setiap laman dan menghantar mesej selepas selesai.
-- Tag, tindakan pantas dengan ⌘K, pintasan yang berfungsi dalam mana-mana apl, dan mod perlahan apabila orang lain memerlukan rangkaian.
-- Berhenti seketika apabila cakera penuh atau ditanggalkan, bersambung sendiri dan membuat sandaran senarai muat turun.
-- Mengedit sari kata, memangkas dan memutar video, membuang jeda senyap, mencari perkara yang disebut dan menyimpan sembang langsung.
-- Memuat turun seluruh folder FTP dan web beserta strukturnya, dan boleh menyimpan episod terbaharu langganan sahaja.
-- Menyimpan halaman web sebagai satu fail atau PDF, dan apabila menyimpan semula laman hanya memuat turun yang berubah.
-- Menjadi perlahan apabila aplikasi lain menggunakan rangkaian, mengumpulkan muat turun, menamakan semula beberapa fail dan memeriksa arkib.
-- **Peribadi.** Tiada akaun, iklan atau analisis penggunaan. Sambungan pelayar tidak membaca kuki.
 
 <a id="limits"></a>
 

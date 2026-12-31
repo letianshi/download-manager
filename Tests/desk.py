@@ -70,7 +70,7 @@ def turns():
     with r:
         wait(lambda:sum(x['active'] for x in r.look().values())==3,'三个一起下');r.cli('pause',ID%3);assert r.cli('first',ID%3).stdout.strip()=='1'
         wait(lambda:(x:=r.look()) and x[3]['active'] and not x[1]['active'] and not x[2]['active'] and x[1]['waiting'] and x[2]['waiting'],'其余让路');wait(lambda:r.look()[3]['finished'],'先完成');wait(lambda:(x:=r.look()) and x[1]['active'] and x[2]['active'],'让路后继续')
-        assert r.cli('slow').stdout.strip()=='on';x=wait(lambda:(x:=r.look()) and sorted((x[i]['active'],x[i]['waiting']) for i in(1,2))==[(False,True),(True,False)] and x,'只下一个',100);k=next(i for i in(1,2) if x[i]['active']);time.sleep(1);a=r.look()[k]['done'];t=time.time();time.sleep(3);b=r.look()[k]['done'];assert 0<(b-a)/(time.time()-t)<1.6*2**20,(a,b)
+        assert r.cli('slow').stdout.strip()=='on';x=wait(lambda:(x:=r.look()) and sorted((x[i]['active'],x[i]['waiting']) for i in(1,2))==[(False,True),(True,False)] and x,'只下一个',100);k=next(i for i in(1,2) if x[i]['active']);z=r.look()[k]['done'];wait(lambda:r.look()[k]['done']>z,'慢速时仍在下载');a=r.look()[k]['done'];t=time.time();time.sleep(3);b=wait(lambda:(n:=r.look()[k]['done'])>a and n,'慢速时继续前进');assert 0<(b-a)/(time.time()-t)<1.6*2**20,(a,b)
         assert r.cli('slow','off').stdout.strip()=='off';wait(lambda:all(x['finished'] for x in r.look().values()),'恢复全速后完成',500)
         for i in(1,2,3):assert (r.out/f'{i}.bin').read_bytes()==DATA,i
 def drive():

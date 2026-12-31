@@ -2,7 +2,7 @@
 import SwiftUI
 
 // 协议有实⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠质变化时改这里，日期要与 TERMS.md、PRIVACY.md 和 docs/legal 里的一致，应用会请用户重新同意
-let legalVersion="2027-01-07"
+let legalVersion="2027-01-08"
 // 只处理协⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠议用到的写法：标题、列表和加粗
 private func paper(_ source:String,rtl:Bool)->NSAttributedString{
  let out=NSMutableAttributedString();var text=source

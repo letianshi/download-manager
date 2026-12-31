@@ -1,12 +1,14 @@
 <div align="center">
 
-<h1><img src="../images/icon.png" width="112" alt=""><br>Download Manager<br><sup><sub>for macOS</sub></sup></h1>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="images/hero-tr.webp" width="900" alt="Download Manager for macOS"></a>
 
-**Mac için ücretsiz bir indirme yöneticisi.**<br>Web videolarını seçtiğiniz kalitede kaydedin, büyük indirmeleri kaldıkları yerden sürdürün.
+<h3>Mac için ücretsiz bir indirme yöneticisi</h3>
 
-<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-tr.webp" height="60" alt="Mac için indir"></a>
+Web videolarını seçtiğiniz kalitede kaydedin, büyük indirmeleri kaldıkları yerden sürdürün.
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-tr.webp" height="54" alt="Mac için indir"></a>
+
+<sub>macOS 14+ · Apple silicon · Intel · Ücretsiz ticari olmayan kullanım için</sub>
 
 <p align="center" dir="ltr"><a href="../../README.md">English</a> ·
 <b>Türkçe</b> ·
@@ -39,42 +41,49 @@
 
 </details>
 
-<img src="../images/demo-video-en.gif" width="900" alt="İzlediğiniz videoyu kaydedin">
+<br>
 
-<sub>Uygulamada örnek bir filmle kaydedildi. İndirme bölümü hızlandırılmıştır.</sub>
-
-<table>
-<tr>
-<td align="center" valign="top" width="25%"><img src="../images/number-connections.svg" height="48" alt="32"><br>tek dosya için bağlantı</td>
-<td align="center" valign="top" width="25%"><img src="../images/number-accounts.svg" height="48" alt="0"><br>hesap, reklam ve izleyici</td>
-<td align="center" valign="top" width="25%"><img src="../images/number-languages.svg" height="48" alt="32"><br>dil</td>
-<td align="center" valign="top" width="25%"><img src="../images/number-price.svg" height="48" alt="0"><br><b>Ücretsiz</b><br>ticari olmayan kullanım için</td>
-</tr>
-</table>
-
-[Neler yapabilirsiniz](#use) · [Download Manager’ı yükleyin](#install) · [Özellikler](#features) · [Sınırlar](#limits) · [Sık sorulan sorular](#faq) · [Belgeler](#documentation)
-
-</div>
-
-<a id="use"></a>
-
-## Neler yapabilirsiniz
-
-### İzlediğiniz videoyu kaydedin
+<h3>İzlediğiniz videoyu kaydedin</h3>
 
 Videoyu oynatın, oynatıcıdaki düğmeye tıklayın ve kaliteyi seçin.
 
-### Büyük indirmeleri baştan başlamadan bitirin
+<img src="../images/demo-video-en.webp" width="900" alt="İzlediğiniz videoyu kaydedin">
+
+<sub>Uygulamada örnek bir filmle kaydedildi. İndirme bölümü hızlandırılmıştır.</sub>
+
+<br><br>
+
+<h3>Büyük indirmeleri baştan başlamadan bitirin</h3>
 
 Wi-Fi koptu veya Mac uykuya mı geçti? Uygulama kendiliğinden devam eder. Duraklatıp sonra da dönebilirsiniz. Bağlantının süresi dolduysa yenisini yapıştırıp aynı noktadan sürdürün.
 
-<div align="center">
+<img src="../images/demo-resume-en.webp" width="900" alt="Büyük indirmeleri baştan başlamadan bitirin">
 
-<img src="../images/demo-resume-en.gif" width="900" alt="Büyük indirmeleri baştan başlamadan bitirin">
+<br><br>
+
+<a id="speed"></a>
+
+<h3>Ne kadar hızlı?</h3>
+
+Site, bağlantı başına 4 MB/sn’ye izin veriyor
+
+<img src="../images/speed-each.svg" width="900" alt="Download Manager 1.8 seconds, web browser 12.7 seconds">
+
+Bağlantı başına sınır yok, toplam 20 MB/sn
+
+<img src="../images/speed-all.svg" width="900" alt="Download Manager 2.6 seconds, web browser 3.1 seconds">
+
+<sub>Aynı 48 MB’lık dosyanın tek bir Mac’te indirilme süresi (saniye), üç denemenin ortancası. Mavi: 8 bağlantıyla Download Manager. Gri: bir web tarayıcısı. Aynı Mac’teki bir test sunucusuyla ölçüldü. Gerçek sitelerde sonuçlar farklı olur.<br>Daha çok bağlantı yalnızca site her birini sınırladığında işe yarar. Sınır internet bağlantınızsa kazanç küçüktür.</sub>
+
+<br><br>
+
+<h3>Yalnızca gereken dosyaları alın</h3>
+
+<b>Telefonunuzdan bağlantı gönderin</b>, kendi Wi-Fi ağınız üzerinden<br><b>Ne indirdiğinizi görün</b>, veriler yalnızca Mac'inizde kalır
+
+<img src="../images/more-en.webp" width="900" alt="Nasıl göründüğüne bakın">
 
 </div>
-
-### Başka fikirler
 
 - **Bir sayfadaki her şeyi saklayın.** Sayfadaki görselleri, videoları ve dosyaları listeler, siz istediklerinizi işaretlersiniz.
 - **Bir podcast’i, kanalı veya oynatma listesini takip edin.** Bir kez abone olun, uygulama açıkken yeni bölümler indirilsin.
@@ -85,39 +94,31 @@ Wi-Fi koptu veya Mac uykuya mı geçti? Uygulama kendiliğinden devam eder. Dura
 - **İşi bir NAS’a bırakın.** Küçük sunucuyu oraya kurun. Bağlantıları Mac’iniz veya telefonunuz gönderir, Mac kapalıyken de indirme sürer.
 - **Telefonunuzda dinleyin.** İnen ses ve videoları yalnızca kendi ağınızın erişebildiği bir podcast akışına ekleyin.
 
-<a id="look"></a>
+<details>
+<summary><b>Özellikler</b></summary>
 
-## Nasıl göründüğüne bakın
+<br>
 
-<table>
-<tr>
-<td width="50%" valign="top"><img src="../images/progress-en.webp" alt=""><br><b>Tüm bağlantıları görün</b>, hız ve kalan süreyle birlikte</td>
-<td width="50%" valign="top"><img src="../images/video-en.webp" alt=""><br><b>Kaliteyi seçin</b>, doğrudan videonun üzerinde</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="../images/pick-en.webp" alt=""><br><b>Yalnızca gereken dosyaları alın</b>; GitHub, Hugging Face ve daha fazlası</td>
-<td width="50%" valign="top"><img src="../images/feeds-en.webp" alt=""><br><b>Podcast ve kanalları izleyin</b>, yeni bölümler kendiliğinden gelsin</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="../images/phone-en.webp" alt=""><br><b>Telefonunuzdan bağlantı gönderin</b>, kendi Wi-Fi ağınız üzerinden</td>
-<td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Ne indirdiğinizi görün</b>, veriler yalnızca Mac'inizde kalır</td>
-</tr>
-</table>
+- **Hızlı.** Büyük dosyaları parçalara böler, dosya başına en fazla 32 bağlantı kullanır.
+- **İndirme:** bir dosya için birden çok adres, kuyruklar ve zamanlayıcı, toplu ve numaralı bağlantılar, Metalink, BitTorrent ve magnet bağlantıları, MD5 ve SHA denetimi.
+- **Kaynaklar:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, site yakalayıcı ve eklentiler.
+- **Video ve ses:** HLS/DASH canlı yayın kaydı, kesitler, altyazılar, oynatma listeleri, M4A ve MP3, HEVC sıkıştırma, GIF ve Mac’inizde konuşmadan altyazı (macOS 26 veya sonrası).
+- **Düzen ve otomasyon:** kategoriler, otomatik adlar, site kuralları, arşiv açma, yinelenen dosyaları bulma, abonelikler, saate göre hız sınırı, kestirmeler ve ayar yedeği.
+- **Denetim:** telefon, komut satırı, yapay zekâ asistanları (MCP) ve aria2 betikleri. Başlangıçta hepsi kapalıdır.
+- **Ayrıca:** yakındaki aygıtlarla dosya alışverişi (LocalSend), resim galerilerini indirme, çevrimiçi bir ZIP’ten tek tek dosya alma, altyazıları Mac’te çevirme (macOS 15 veya sonrası), videoları bölümlere ayırma, torrent oluşturma ve yalnızca VPN üzerinden indirme.
+- Duyurulan canlı yayınların başlamasını bekler, birkaç parçayı birleştirir, videoyu belirli boyuta sığdırır, şarkı sözlerini, açıklamaları ve medya kitaplığı bilgilerini kaydeder.
+- Birden çok ağı birlikte kullanır, kuyrukları haftanın gününe göre çalıştırır, site başına indirmeyi sınırlar ve bitince mesaj gönderir.
+- Etiketler, ⌘K ile hızlı işlemler, her uygulamada çalışan kısayollar ve ağa başkalarının ihtiyacı olduğunda yavaş mod.
+- Disk dolduğunda veya çıkarıldığında duraklar, kendiliğinden sürdürür ve indirme listesini yedekler.
+- Altyazıları düzenler, videoları kırpar ve döndürür, sessiz araları çıkarır, videoda söyleneni bulur ve canlı sohbetleri kaydeder.
+- FTP ve web klasörlerini yapılarıyla birlikte bütün olarak indirir ve bir aboneliğin yalnızca en yeni bölümlerini tutabilir.
+- Web sayfalarını tek dosya veya PDF olarak kaydeder; bir siteyi yeniden kaydederken yalnızca değişenleri indirir.
+- Diğer uygulamalar ağı kullanırken yavaşlar, indirmeleri gruplar, birden çok dosyayı yeniden adlandırır ve arşivleri denetler.
+- Biten dosyaları kendi NAS’ınıza veya sunucunuza yükler, birden çok ses kanalını korur ve canlı kayıtları sınırlar.
+- Sesli kitap, çizgi roman ve çalma listesi oluşturur, resimleri dönüştürür ve web sayfalarının metnini kaydeder.
+- **Gizliliğe saygılı.** Hesap, reklam ve kullanım analizi yoktur. Uzantı çerezleri okumaz.
 
-<a id="speed"></a>
-
-## Ne kadar hızlı?
-
-<table>
-<tr>
-<td align="center" valign="top" width="50%"><img src="../images/speed-each.svg" width="420" alt="Download Manager 1.8 seconds, web browser 12.7 seconds"><br><b>Site, bağlantı başına 4 MB/sn’ye izin veriyor</b></td>
-<td align="center" valign="top" width="50%"><img src="../images/speed-all.svg" width="420" alt="Download Manager 2.6 seconds, web browser 3.1 seconds"><br><b>Bağlantı başına sınır yok, toplam 20 MB/sn</b></td>
-</tr>
-</table>
-
-Aynı 48 MB’lık dosyanın tek bir Mac’te indirilme süresi (saniye), üç denemenin ortancası. Mavi: 8 bağlantıyla Download Manager. Gri: bir web tarayıcısı. Aynı Mac’teki bir test sunucusuyla ölçüldü. Gerçek sitelerde sonuçlar farklı olur.
-
-Daha çok bağlantı yalnızca site her birini sınırladığında işe yarar. Sınır internet bağlantınızsa kazanç küçüktür.
+</details>
 
 <a id="install"></a>
 
@@ -148,36 +149,6 @@ Chrome’u bağlamak için Download Manager’daki adımları izleyin:
 1. Chrome’u açın, adres çubuğuna chrome://extensions yapıştırın ve Return tuşuna basın.
 2. Sayfanın sağ üstündeki “Geliştirici modu”nu açın ve açık bırakın.
 3. Download Manager Extension klasörünü Finder’dan bu sayfaya sürükleyin.
-
-<a id="features"></a>
-
-## Özellikler
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/main-tr-dark.webp">
-  <img src="images/main-tr.webp" width="900" alt="Download Manager">
-</picture>
-
-</div>
-
-- **Hızlı.** Büyük dosyaları parçalara böler, dosya başına en fazla 32 bağlantı kullanır.
-- **İndirme:** bir dosya için birden çok adres, kuyruklar ve zamanlayıcı, toplu ve numaralı bağlantılar, Metalink, BitTorrent ve magnet bağlantıları, MD5 ve SHA denetimi.
-- **Kaynaklar:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, site yakalayıcı ve eklentiler.
-- **Video ve ses:** HLS/DASH canlı yayın kaydı, kesitler, altyazılar, oynatma listeleri, M4A ve MP3, HEVC sıkıştırma, GIF ve Mac’inizde konuşmadan altyazı (macOS 26 veya sonrası).
-- **Düzen ve otomasyon:** kategoriler, otomatik adlar, site kuralları, arşiv açma, yinelenen dosyaları bulma, abonelikler, saate göre hız sınırı, kestirmeler ve ayar yedeği.
-- **Denetim:** telefon, komut satırı, yapay zekâ asistanları (MCP) ve aria2 betikleri. Başlangıçta hepsi kapalıdır.
-- **Ayrıca:** yakındaki aygıtlarla dosya alışverişi (LocalSend), resim galerilerini indirme, çevrimiçi bir ZIP’ten tek tek dosya alma, altyazıları Mac’te çevirme (macOS 15 veya sonrası), videoları bölümlere ayırma, torrent oluşturma ve yalnızca VPN üzerinden indirme.
-- Duyurulan canlı yayınların başlamasını bekler, birkaç parçayı birleştirir, videoyu belirli boyuta sığdırır, şarkı sözlerini, açıklamaları ve medya kitaplığı bilgilerini kaydeder.
-- Birden çok ağı birlikte kullanır, kuyrukları haftanın gününe göre çalıştırır, site başına indirmeyi sınırlar ve bitince mesaj gönderir.
-- Etiketler, ⌘K ile hızlı işlemler, her uygulamada çalışan kısayollar ve ağa başkalarının ihtiyacı olduğunda yavaş mod.
-- Disk dolduğunda veya çıkarıldığında duraklar, kendiliğinden sürdürür ve indirme listesini yedekler.
-- Altyazıları düzenler, videoları kırpar ve döndürür, sessiz araları çıkarır, videoda söyleneni bulur ve canlı sohbetleri kaydeder.
-- FTP ve web klasörlerini yapılarıyla birlikte bütün olarak indirir ve bir aboneliğin yalnızca en yeni bölümlerini tutabilir.
-- Web sayfalarını tek dosya veya PDF olarak kaydeder; bir siteyi yeniden kaydederken yalnızca değişenleri indirir.
-- Diğer uygulamalar ağı kullanırken yavaşlar, indirmeleri gruplar, birden çok dosyayı yeniden adlandırır ve arşivleri denetler.
-- **Gizliliğe saygılı.** Hesap, reklam ve kullanım analizi yoktur. Uzantı çerezleri okumaz.
 
 <a id="limits"></a>
 

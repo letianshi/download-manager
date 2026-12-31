@@ -52,6 +52,8 @@ bash test.sh
 | Source/dashlive.py | DASH live recording |
 | Source/aria.swift | Interface for aria2 scripts |
 | Source/intents.swift, share.swift | Shortcuts actions and the Share menu |
+| Source/make.swift, more.swift | Pictures, CBZ, PDF, audiobooks, playlist files and upload addresses (tested on their own); their windows, presets, the small window, uploads and saving text |
+| Chrome/readable.js | Turns a page into Markdown, also used by the app |
 | aria2.patch | The one change made to aria2 |
 | Source/transfer.py | Segmented downloads |
 | Source/bridge.py | Bridge between Chrome and the app |

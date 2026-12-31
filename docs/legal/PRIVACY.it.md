@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-In vigore dal: 2027-01-07
+In vigore dal: 2027-01-08
 
 ## In breve
 
@@ -64,6 +64,7 @@ Per trovare i video e gestire i download, l’estensione deve accedere alle pagi
 - Queste impostazioni comprendono i nomi dei siti in cui hai spostato o nascosto il pulsante. Restano nel browser e spariscono quando rimuovi l'estensione. Ciò che annota sui video aperti viene eliminato quando chiudi il browser.
 - Quando salvi un video durante la riproduzione, l'estensione legge i dati video e audio non cifrati che la pagina riceve e li passa all'app. Lo fa solo per il video che hai scelto e si ferma quando la interrompi o chiudi la pagina.
 - Se scegli di salvare una pagina web, l’estensione legge ciò che la pagina mostra in quel momento, compresi i contenuti visibili solo dopo l’accesso, e lo passa all’app. Le immagini e i font mancanti vengono recuperati senza la tua sessione. Controlla il file prima di condividerlo.
+- Se Douyin fornisce all’estensione un indirizzo che funziona solo nel suo lettore, l’estensione apre la pagina di quel video in una scheda in background senza audio, vi legge l’indirizzo normale e chiude la scheda.
 
 A che cosa serve ogni autorizzazione:
 
@@ -103,6 +104,8 @@ L'estensione non funziona nelle finestre private, a meno che tu non lo permetta 
 - La ricerca dei testi invia a lrclib.net il titolo e, se noto, l’artista. Descrizioni, commenti e commenti scorrevoli provengono dal sito del video.
 - Quando l’app aspetta una diretta, chiede al sito circa una volta al minuto se è iniziata.
 - Se inserisci un indirizzo per i messaggi, l’app vi invia nome del file, dimensione, nome del sito ed esito ogni volta che un download finisce o non riesce. Il servizio scelto può conservarli.
+- Se attivi il caricamento automatico, l’app invia i file completati al server che hai indicato. Chi gestisce quel server può vederli. La password è conservata nel portachiavi di macOS.
+- Se cerchi una vecchia copia di un file, l’app ne invia l’indirizzo a web.archive.org. Avviene solo quando lo chiedi tu, e gli indirizzi che contengono un accesso o una firma non vengono mai inviati.
 - Se attivi l’elenco pubblico dei tracker, viene scaricato da GitHub una volta al giorno. I torrent privati non lo usano.
 - Se attivi il controllo della versione, l’app chiede a GitHub il numero dell’ultima versione una volta al giorno.
 - Quando aggiorni l’app, viene scaricata da GitHub. Il motore video viene scaricato da PyPI quando fai clic, o una volta al giorno se lo attivi.

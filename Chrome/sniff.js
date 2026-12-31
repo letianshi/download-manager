@@ -120,7 +120,7 @@
   const files=x.video.bitRateList?x.video.bitRateList.slice(0,80).filter(b=>b?.format==='mp4').map(b=>({width:b.width,height:b.height,codec:b.isH265===0||b.isH265===false?'h264':b.isH265===1||b.isH265===true?'h265':'',fps:b.fps,size:Number(b.dataSize),urls:(Array.isArray(b.playAddr)?b.playAddr:[]).slice(0,4).map(link)}))
    :x.video.bitrateInfo.slice(0,80).map(b=>({width:b?.PlayAddr?.Width,height:b?.PlayAddr?.Height,codec:/^h26[45]/.exec(b?.CodecType||'')?.[0]||'',fps:b?.FPS,size:Number(b?.PlayAddr?.DataSize),urls:(b?.PlayAddr?.UrlList||[]).slice(0,4)}))
   // 抖音的时⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠长是毫秒，TikTok 是秒
-  return {seconds:x.video.bitRateList?x.video.duration/1000:Number(x.video.duration),title:String(x.desc||'').slice(0,200),files}
+  return {id:String(x.awemeId||x.id||''),seconds:x.video.bitRateList?x.video.duration/1000:Number(x.video.duration),title:String(x.desc||'').slice(0,200),files}
  }
  if(clips)window.addEventListener('flux-post',e=>{
   let found=null

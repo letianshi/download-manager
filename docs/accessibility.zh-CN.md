@@ -45,6 +45,7 @@ Download Manager 可以配合旁白使用，可以只用键盘操作，也支持
 
 ## 已知限制
 
+- 下载小窗口始终在其他窗口前面，按钮会连同文件名一起读出。
 - 悬浮小窗只能通过拖放接收链接，可以改用 ⌘V 或 ⌘N。
 
 如果有内容无法到达或读错，请[提交问题](https://github.com/letianshi/download-manager/issues)，并写明 macOS 版本和使用的辅助功能。

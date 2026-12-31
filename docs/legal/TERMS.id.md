@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Tanggal berlaku: 2027-01-07
+Tanggal berlaku: 2027-01-08
 
 ## Ringkasnya
 

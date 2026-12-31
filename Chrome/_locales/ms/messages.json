@@ -35,6 +35,9 @@
 "menuPdf": {
 "message": "Simpan halaman ini sebagai PDF dengan Download Manager"
 },
+"menuText": {
+"message": "Simpan teks halaman ini dengan Download Manager"
+},
 "s0": {
 "message": "Muat turun"
 },
@@ -96,519 +99,558 @@
 "message": "Sambung Muat Turun"
 },
 "s20": {
-"message": "Sahkan"
+"message": "Selesai"
 },
 "s21": {
-"message": "Memeriksa"
+"message": "Sahkan"
 },
 "s22": {
-"message": "Sambungan: {}"
+"message": "Memeriksa"
 },
 "s23": {
-"message": "Kira-kira {}"
+"message": "Sambungan: {}"
 },
 "s24": {
-"message": "Tidak diketahui"
+"message": "Kira-kira {}"
 },
 "s25": {
-"message": "Video"
+"message": "Tidak diketahui"
 },
 "s26": {
-"message": "Sambungan"
+"message": "Video"
 },
 "s27": {
-"message": "Tunjukkan"
+"message": "Sambungan"
 },
 "s28": {
-"message": "Jangan tunjukkan"
+"message": "Tunjukkan"
 },
 "s29": {
-"message": "Ya"
+"message": "Jangan tunjukkan"
 },
 "s30": {
-"message": "Tidak"
+"message": "Ya"
 },
 "s31": {
-"message": "kemudian"
+"message": "Tidak"
 },
 "s32": {
-"message": "Jangan buat apa-apa"
+"message": "kemudian"
 },
 "s33": {
-"message": "Salin Diagnostik"
+"message": "Jangan buat apa-apa"
 },
 "s34": {
-"message": "Ambil alih fail biasa"
+"message": "Salin Diagnostik"
 },
 "s35": {
-"message": "Tunjukkan panel muat turun pada video web"
+"message": "Ambil alih fail biasa"
 },
 "s36": {
-"message": "Tunjukkan butang muat turun apabila beberapa pautan dipilih"
+"message": "Tunjukkan panel muat turun pada video web"
 },
 "s37": {
-"message": "Panel video mini"
+"message": "Tunjukkan butang muat turun apabila beberapa pautan dipilih"
 },
 "s38": {
-"message": "Set semula kedudukan"
+"message": "Panel video mini"
 },
 "s39": {
-"message": "Guna satu sambungan untuk sesi pelayar"
+"message": "Set semula kedudukan"
 },
 "s40": {
-"message": "Sesuaikan panel video"
+"message": "Guna satu sambungan untuk sesi pelayar"
 },
 "s41": {
-"message": "Format untuk ditunjukkan"
+"message": "Sesuaikan panel video"
 },
 "s42": {
-"message": "Kosong menunjukkan semua"
+"message": "Format untuk ditunjukkan"
 },
 "s43": {
-"message": "Pisahkan dengan ruang, cth. mp4 webm hls dash. Strim juga menerima m3u8 dan mpd."
+"message": "Kosong menunjukkan semua"
 },
 "s44": {
-"message": "Sembunyikan video biasa di bawah"
+"message": "Pisahkan dengan ruang, cth. mp4 webm hls dash. Strim juga menerima m3u8 dan mpd."
 },
 "s45": {
-"message": "KB"
+"message": "Sembunyikan video biasa di bawah"
 },
 "s46": {
-"message": "Fail yang tidak diketahui saiznya masih ditunjukkan."
+"message": "KB"
 },
 "s47": {
-"message": "Kedudukan"
+"message": "Fail yang tidak diketahui saiznya masih ditunjukkan."
 },
 "s48": {
-"message": "Kanan atas"
+"message": "Kedudukan"
 },
 "s49": {
-"message": "Kiri atas"
+"message": "Kanan atas"
 },
 "s50": {
-"message": "Simpan dan guna"
+"message": "Kiri atas"
 },
 "s51": {
-"message": "Menyambung…"
+"message": "Simpan dan guna"
 },
 "s52": {
-"message": "Video pada halaman ini"
+"message": "Menyambung…"
 },
 "s53": {
-"message": "Periksa nama format"
+"message": "Video pada halaman ini"
 },
 "s54": {
-"message": "Disimpan"
+"message": "Periksa nama format"
 },
 "s55": {
-"message": "Bersambung ke Download Manager · Option-klik pautan untuk memuat turun dengan Chrome"
+"message": "Disimpan"
 },
 "s56": {
-"message": "Tunjukkan semula panel video di laman ini"
+"message": "Bersambung ke Download Manager · Option-klik pautan untuk memuat turun dengan Chrome"
 },
 "s57": {
-"message": "Dipulihkan. Muat semula halaman untuk melihatnya."
+"message": "Tunjukkan semula panel video di laman ini"
 },
 "s58": {
-"message": "Ditawarkan oleh halaman"
+"message": "Dipulihkan. Muat semula halaman untuk melihatnya."
 },
 "s59": {
-"message": "Dihantar ke Download Manager"
+"message": "Ditawarkan oleh halaman"
 },
 "s60": {
-"message": "Pautan berubah atau penghantaran gagal. Buka panel ini sekali lagi."
-},
-"s61": {
-"message": "Media ini dilindungi dan tidak boleh dimuat turun."
-},
-"s62": {
-"message": "Muat turun berasingan"
-},
-"s63": {
-"message": "Tidak perlu dimainkan. Anda boleh menutup halaman selepas Download Manager menerima muat turun."
-},
-"s64": {
-"message": "Muat semula halaman video dan cuba lagi."
-},
-"s65": {
-"message": "Cari kualiti yang tersedia"
-},
-"s66": {
-"message": "Memeriksa…"
-},
-"s67": {
-"message": "{} Klik untuk cuba lagi."
-},
-"s68": {
-"message": "Kualiti terbaik"
-},
-"s69": {
-"message": "Hantar ke Download Manager"
-},
-"s70": {
-"message": "Dihantar"
-},
-"s71": {
-"message": "Penghantaran gagal. Cuba lagi."
-},
-"s72": {
-"message": "Muat semula halaman, mainkan video, kemudian buka panel ini sekali lagi."
-},
-"s73": {
-"message": "Tanya laman tentang kualiti"
-},
-"s74": {
-"message": "digabungkan kepada MP4"
-},
-"s75": {
-"message": "Disalin"
-},
-"s76": {
-"message": "Kualiti video"
-},
-"s77": {
-"message": "Penghantaran gagal. Cuba lagi."
-},
-"s78": {
-"message": "Pelayar"
-},
-"s79": {
-"message": "Muat turun dengan Chrome menggunakan log masuk semasa"
-},
-"s80": {
-"message": "Tidak disimpan"
-},
-"s81": {
-"message": "Log masuk semula di {}, kemudian teruskan. Kemajuan dikekalkan."
-},
-"s82": {
-"message": "Saya sudah log masuk, teruskan"
-},
-"s83": {
-"message": "Memeriksa versi fail…"
-},
-"s84": {
-"message": "Buka panel ini sekali lagi dan cuba semula"
-},
-"s85": {
-"message": "Kualiti tidak diketahui"
-},
-"s86": {
-"message": "Laman meminta log masuk atau pengesahan. Tiada kualiti yang boleh dimuat turun ditemui."
-},
-"s87": {
-"message": "Halaman video dialihkan. Pautan mungkin telah tamat atau memerlukan log masuk."
-},
-"s88": {
-"message": "Laman menolak akses kepada video."
-},
-"s89": {
-"message": "Terlalu banyak permintaan. Cuba lagi kemudian."
-},
-"s90": {
-"message": "Halaman ini tidak disokong."
-},
-"s91": {
-"message": "Video ini dilindungi daripada disalin. Download Manager tidak memuat turunnya."
-},
-"s92": {
-"message": "Pemeriksaan kualiti tamat masa. Cuba lagi kemudian."
-},
-"s93": {
-"message": "Tiada format audio dan video yang boleh digabungkan ditemui."
-},
-"s94": {
-"message": "Kualiti video tidak dapat diperoleh. Periksa pautan dan akses anda ke laman."
-},
-"s95": {
-"message": "Strim video pemain"
-},
-"s96": {
-"message": "Strim {}"
-},
-"s97": {
-"message": "Gambar sahaja. Muat semula halaman untuk video penuh."
-},
-"s98": {
-"message": "Tempoh {}"
-},
-"s99": {
-"message": "Download Manager: Muat turun video ini"
-},
-"s100": {
-"message": "Muat turun video ini"
-},
-"s101": {
-"message": "Sembunyikan panel"
-},
-"s102": {
 "message": "Dihantar ke Download Manager"
 },
+"s61": {
+"message": "Pautan berubah atau penghantaran gagal. Buka panel ini sekali lagi."
+},
+"s62": {
+"message": "Media ini dilindungi dan tidak boleh dimuat turun."
+},
+"s63": {
+"message": "Muat turun berasingan"
+},
+"s64": {
+"message": "Tidak perlu dimainkan. Anda boleh menutup halaman selepas Download Manager menerima muat turun."
+},
+"s65": {
+"message": "Muat semula halaman video dan cuba lagi."
+},
+"s66": {
+"message": "Cari kualiti yang tersedia"
+},
+"s67": {
+"message": "Memeriksa…"
+},
+"s68": {
+"message": "{} Klik untuk cuba lagi."
+},
+"s69": {
+"message": "Kualiti terbaik"
+},
+"s70": {
+"message": "Hantar ke Download Manager"
+},
+"s71": {
+"message": "Dihantar"
+},
+"s72": {
+"message": "Penghantaran gagal. Cuba lagi."
+},
+"s73": {
+"message": "Muat semula halaman, mainkan video, kemudian buka panel ini sekali lagi."
+},
+"s74": {
+"message": "Tanya laman tentang kualiti"
+},
+"s75": {
+"message": "digabungkan kepada MP4"
+},
+"s76": {
+"message": "Disalin"
+},
+"s77": {
+"message": "Kualiti video"
+},
+"s78": {
+"message": "Penghantaran gagal. Cuba lagi."
+},
+"s79": {
+"message": "Pelayar"
+},
+"s80": {
+"message": "Muat turun dengan Chrome menggunakan log masuk semasa"
+},
+"s81": {
+"message": "Tidak disimpan"
+},
+"s82": {
+"message": "Log masuk semula di {}, kemudian teruskan. Kemajuan dikekalkan."
+},
+"s83": {
+"message": "Saya sudah log masuk, teruskan"
+},
+"s84": {
+"message": "Memeriksa versi fail…"
+},
+"s85": {
+"message": "Buka panel ini sekali lagi dan cuba semula"
+},
+"s86": {
+"message": "Kualiti tidak diketahui"
+},
+"s87": {
+"message": "Laman meminta log masuk atau pengesahan. Tiada kualiti yang boleh dimuat turun ditemui."
+},
+"s88": {
+"message": "Halaman video dialihkan. Pautan mungkin telah tamat atau memerlukan log masuk."
+},
+"s89": {
+"message": "Laman menolak akses kepada video."
+},
+"s90": {
+"message": "Terlalu banyak permintaan. Cuba lagi kemudian."
+},
+"s91": {
+"message": "Halaman ini tidak disokong."
+},
+"s92": {
+"message": "Video ini dilindungi daripada disalin. Download Manager tidak memuat turunnya."
+},
+"s93": {
+"message": "Pemeriksaan kualiti tamat masa. Cuba lagi kemudian."
+},
+"s94": {
+"message": "Tiada format audio dan video yang boleh digabungkan ditemui."
+},
+"s95": {
+"message": "Kualiti video tidak dapat diperoleh. Periksa pautan dan akses anda ke laman."
+},
+"s96": {
+"message": "Strim video pemain"
+},
+"s97": {
+"message": "Strim {}"
+},
+"s98": {
+"message": "Gambar sahaja. Muat semula halaman untuk video penuh."
+},
+"s99": {
+"message": "Tempoh {}"
+},
+"s100": {
+"message": "Download Manager: Muat turun video ini"
+},
+"s101": {
+"message": "Muat turun video ini"
+},
+"s102": {
+"message": "Sembunyikan panel"
+},
 "s103": {
-"message": "Penghantaran gagal. Periksa Download Manager."
+"message": "Dihantar ke Download Manager"
 },
 "s104": {
-"message": "Tidak dapat bermula. Cuba lagi."
+"message": "Penghantaran gagal. Periksa Download Manager."
 },
 "s105": {
-"message": "Simpan semasa dimainkan"
+"message": "Tidak dapat bermula. Cuba lagi."
 },
 "s106": {
-"message": "Dimainkan laju tanpa bunyi, berhenti selepas disimpan"
+"message": "Simpan semasa dimainkan"
 },
 "s107": {
-"message": "Sedang dimainkan {}"
+"message": "Dimainkan laju tanpa bunyi, berhenti selepas disimpan"
 },
 "s108": {
-"message": "Memeriksa pemain…"
+"message": "Sedang dimainkan {}"
 },
 "s109": {
-"message": "tidak perlu terus dimainkan"
+"message": "Memeriksa pemain…"
 },
 "s110": {
-"message": "Memeriksa kualiti…"
+"message": "tidak perlu terus dimainkan"
 },
 "s111": {
-"message": "Video telah berubah. Pilih sekali lagi."
+"message": "Memeriksa kualiti…"
 },
 "s112": {
-"message": "Video penuh"
+"message": "Video telah berubah. Pilih sekali lagi."
 },
 "s113": {
-"message": "Mungkin gambar atau bunyi sahaja"
+"message": "Video penuh"
 },
 "s114": {
-"message": "Bertanya laman tentang kualiti…"
+"message": "Mungkin gambar atau bunyi sahaja"
 },
 "s115": {
-"message": "Video utama halaman ini bukan yang sedang dimainkan. Mungkin iklan sedang dimainkan."
+"message": "Bertanya laman tentang kualiti…"
 },
 "s116": {
-"message": "Download Manager tidak menemui fail lengkap atau senarai kualiti."
+"message": "Video utama halaman ini bukan yang sedang dimainkan. Mungkin iklan sedang dimainkan."
 },
 "s117": {
-"message": "Periksa kualiti sekali lagi"
+"message": "Download Manager tidak menemui fail lengkap atau senarai kualiti."
 },
 "s118": {
-"message": "Tetapan format atau saiz anda menyembunyikan semua sumber."
+"message": "Periksa kualiti sekali lagi"
 },
 "s119": {
-"message": "Tiada video yang boleh dimuat turun ditemui. Mainkan video dahulu, atau muat semula halaman dan cuba lagi."
+"message": "Tetapan format atau saiz anda menyembunyikan semua sumber."
 },
 "s120": {
-"message": "Cari lebih banyak kualiti"
+"message": "Tiada video yang boleh dimuat turun ditemui. Mainkan video dahulu, atau muat semula halaman dan cuba lagi."
 },
 "s121": {
-"message": "Tanya laman"
+"message": "Cari lebih banyak kualiti"
 },
 "s122": {
-"message": "Tanpa kuki atau pautan"
+"message": "Tanya laman"
 },
 "s123": {
-"message": "Gagal menyalin"
+"message": "Tanpa kuki atau pautan"
 },
 "s124": {
-"message": "Disimpan {}"
+"message": "Gagal menyalin"
 },
 "s125": {
-"message": "Kurang {} hingga {}. Download Manager akan kembali ke bahagian ini secara automatik."
+"message": "Disimpan {}"
 },
 "s126": {
-"message": "Mendapatkan video. Jangan tutup atau muat semula halaman."
+"message": "Kurang {} hingga {}. Download Manager akan kembali ke bahagian ini secara automatik."
 },
 "s127": {
-"message": "Berhenti menyimpan"
+"message": "Mendapatkan video. Jangan tutup atau muat semula halaman."
 },
 "s128": {
-"message": "Membuang yang telah disimpan"
+"message": "Berhenti menyimpan"
 },
 "s129": {
-"message": "Menyimpan {}"
+"message": "Membuang yang telah disimpan"
 },
 "s130": {
-"message": "Keluar dari skrin penuh"
+"message": "Menyimpan {}"
 },
 "s131": {
-"message": "Skrin penuh"
+"message": "Keluar dari skrin penuh"
 },
 "s132": {
-"message": "Memenuhi halaman jika tidak tersedia"
+"message": "Skrin penuh"
 },
 "s133": {
-"message": "Guna panel penuh"
+"message": "Memenuhi halaman jika tidak tersedia"
 },
 "s134": {
-"message": "Guna panel mini"
+"message": "Guna panel penuh"
 },
 "s135": {
-"message": "Semua laman"
+"message": "Guna panel mini"
 },
 "s136": {
-"message": "Sembunyikan panel ini"
+"message": "Semua laman"
 },
 "s137": {
-"message": "Halaman ini sahaja"
+"message": "Sembunyikan panel ini"
 },
 "s138": {
-"message": "Jangan sekali-kali tunjukkan di laman ini"
+"message": "Halaman ini sahaja"
 },
 "s139": {
-"message": "Muat turun pautan terpilih dengan Download Manager ({})"
+"message": "Jangan sekali-kali tunjukkan di laman ini"
 },
 "s140": {
-"message": "Video dilindungi daripada disalin. Dihentikan, tiada yang disimpan."
+"message": "Muat turun pautan terpilih dengan Download Manager ({})"
 },
 "s141": {
-"message": "Video melebihi 2 GB. Dihentikan."
+"message": "Video dilindungi daripada disalin. Dihentikan, tiada yang disimpan."
 },
 "s142": {
-"message": "Halaman bertukar ke video lain. Dihentikan."
+"message": "Video melebihi 2 GB. Dihentikan."
 },
 "s143": {
-"message": "Dihentikan"
+"message": "Halaman bertukar ke video lain. Dihentikan."
 },
 "s144": {
-"message": "Gagal menyimpan. Cuba lagi."
+"message": "Dihentikan"
 },
 "s145": {
-"message": "Menghantar ke Download Manager"
+"message": "Gagal menyimpan. Cuba lagi."
 },
 "s146": {
-"message": "Dihantar. Sahkan muat turun dalam Download Manager."
+"message": "Menghantar ke Download Manager"
 },
 "s147": {
-"message": "Pengambilan secara bahagian gagal. Mencuba semula sekali gus."
+"message": "Dihantar. Sahkan muat turun dalam Download Manager."
 },
 "s148": {
-"message": "Aplikasi Download Manager tidak ditemui. Pasang semula."
+"message": "Pengambilan secara bahagian gagal. Mencuba semula sekali gus."
 },
 "s149": {
-"message": "Tidak bersambung ke Download Manager. Buka aplikasi Download Manager sekali."
+"message": "Aplikasi Download Manager tidak ditemui. Pasang semula."
 },
 "s150": {
 "message": "Tidak bersambung ke Download Manager. Buka aplikasi Download Manager sekali."
 },
 "s151": {
-"message": "Pantas, secara bahagian"
+"message": "Tidak bersambung ke Download Manager. Buka aplikasi Download Manager sekali."
 },
 "s152": {
-"message": "Pemain kecil: {}"
+"message": "Pantas, secara bahagian"
 },
 "s153": {
-"message": "Klik untuk menukar"
+"message": "Pemain kecil: {}"
 },
 "s154": {
-"message": "Diambil dalam pemain kecil di kiri bawah. Sahkan dalam Download Manager apabila selesai."
+"message": "Klik untuk menukar"
 },
 "s155": {
-"message": "YouTube meminta log masuk, jadi muat turun berasingan tidak tersedia. Guna “Simpan semasa dimainkan” di atas."
+"message": "Diambil dalam pemain kecil di kiri bawah. Sahkan dalam Download Manager apabila selesai."
 },
 "s156": {
-"message": "{}"
+"message": "YouTube meminta log masuk, jadi muat turun berasingan tidak tersedia. Guna “Simpan semasa dimainkan” di atas."
 },
 "s157": {
-"message": "✓ {}"
+"message": "{}"
 },
 "s158": {
-"message": "Lalai"
+"message": "✓ {}"
 },
 "s159": {
-"message": "Dengan sambungan pantas, lebih banyak pemain biasanya lebih laju tetapi menggunakan lebih memori dan lebar jalur. Kurangkan jika kualiti menurun atau bahagian diambil semula. Video pendek menggunakan kurang secara automatik."
+"message": "Lalai"
 },
 "s160": {
-"message": "menunggu iklan tamat"
+"message": "Dengan sambungan pantas, lebih banyak pemain biasanya lebih laju tetapi menggunakan lebih memori dan lebar jalur. Kurangkan jika kualiti menurun atau bahagian diambil semula. Video pendek menggunakan kurang secara automatik."
 },
 "s161": {
-"message": "Sambungan ke Download Manager terputus. Periksa senarai muat turun dan cuba lagi."
+"message": "menunggu iklan tamat"
 },
 "s162": {
-"message": "Pemindahan selesai. Lihat hasilnya dalam Download Manager."
+"message": "Sambungan ke Download Manager terputus. Periksa senarai muat turun dan cuba lagi."
 },
 "s163": {
-"message": "Salin"
+"message": "Pemindahan selesai. Lihat hasilnya dalam Download Manager."
 },
 "s164": {
-"message": "Tertinggi"
+"message": "Salin"
 },
 "s165": {
-"message": "Kualiti"
+"message": "Tertinggi"
 },
 "s166": {
-"message": "Apabila panel video diklik"
+"message": "Kualiti"
 },
 "s167": {
-"message": "Pilih kualiti setiap kali"
+"message": "Apabila panel video diklik"
 },
 "s168": {
-"message": "Terus muat turun kualiti tertinggi"
+"message": "Pilih kualiti setiap kali"
 },
 "s169": {
-"message": "Tersuai"
+"message": "Terus muat turun kualiti tertinggi"
 },
 "s170": {
-"message": "Besar"
+"message": "Tersuai"
 },
 "s171": {
-"message": "Senarai muat turun"
+"message": "Besar"
 },
 "s172": {
-"message": "Kuncupkan"
+"message": "Senarai muat turun"
 },
 "s173": {
-"message": "OK"
+"message": "Kuncupkan"
 },
 "s174": {
-"message": "Terima"
+"message": "OK"
 },
 "s175": {
-"message": "Tolak"
+"message": "Terima"
 },
 "s176": {
-"message": "Hantar"
+"message": "Tolak"
 },
 "s177": {
-"message": "Automatik"
+"message": "Hantar"
 },
 "s178": {
-"message": "Kemas kini"
+"message": "Automatik"
 },
 "s179": {
-"message": "Kulit"
+"message": "Kemas kini"
 },
 "s180": {
-"message": "Simpan"
+"message": "Kulit"
 },
 "s181": {
-"message": "Pulihkan"
+"message": "Simpan"
 },
 "s182": {
-"message": "Tag"
+"message": "Pulihkan"
 },
 "s183": {
-"message": "Format"
+"message": "Tag"
 },
 "s184": {
-"message": "Mula"
+"message": "Format"
 },
 "s185": {
-"message": "Semua"
+"message": "Mula"
 },
 "s186": {
-"message": "Penerbit tidak membenarkan video ini disimpan, jadi Download Manager tidak akan memuat turunnya."
+"message": "Semua"
 },
 "s187": {
-"message": "Biarkan halaman ini terbuka dan jangan muat semula sehingga muat turun selesai."
+"message": "Penerbit tidak membenarkan video ini disimpan, jadi Download Manager tidak akan memuat turunnya."
 },
 "s188": {
-"message": "Simpan sebagai PDF"
+"message": "Biarkan halaman ini terbuka dan jangan muat semula sehingga muat turun selesai."
 },
 "s189": {
-"message": "Simpan halaman ini"
+"message": "Simpan sebagai PDF"
 },
 "s190": {
-"message": "Menyimpan halaman…"
+"message": "Simpan halaman ini"
 },
 "s191": {
+"message": "Menyimpan halaman…"
+},
+"s192": {
 "message": "Halaman ini tidak dapat disimpan. Muat semula dan cuba lagi."
+},
+"s193": {
+"message": "Simpan sebagai teks"
+},
+"s194": {
+"message": "Tempoh"
+},
+"s195": {
+"message": "Tab"
+},
+"s196": {
+"message": "Simpan beberapa tab"
+},
+"s197": {
+"message": "Simpan tab yang dipilih"
+},
+"s198": {
+"message": "Simpan semua tab dalam tetingkap ini"
+},
+"s199": {
+"message": "Menyimpan. Siap: {}"
+},
+"s200": {
+"message": "Tab disimpan: {}"
+},
+"s201": {
+"message": "Disimpan: {}. Tidak disimpan: {}. Buka atau muat semula tab itu dahulu."
+},
+"s202": {
+"message": "Tiada tab yang boleh disimpan"
+},
+"s203": {
+"message": "Sedang menyimpan. Cuba lagi sebentar lagi."
+},
+"s204": {
+"message": "Mendapatkan alamat daripada halaman video…"
 }
 }

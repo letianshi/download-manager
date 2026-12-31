@@ -87,15 +87,22 @@ final class Feeds:ObservableObject{
   guard let r=try? JSONDecoder().decode(Reply.self,from:d) else{return("",[],"连接失败，请稍后再试")}
   if let e=r.error{return("",[],Listed.reasons[e] ?? "连接失败，请稍后再试")}
   if r.page != true{return(r.title ?? "",r.entries ?? [],(r.entries ?? []).isEmpty ? "没有找到可下载的内容":nil)}
-  let l=FileTools.playlist(u,engineTools,30).map{Feed.Entry(id:$0.url.absoluteString,url:$0.url.absoluteString,title:$0.title,video:true)}
+  let l=FileTools.playlist(u,engineTools,30).map{Feed.Entry(id:$0.url.absoluteString,url:$0.url.absoluteString,title:$0.title,video:true,length:$0.length)}
   return("",l,l.isEmpty ? "没有找到可下载的内容":nil)
  }
- func add(_ u:URL,_ words:String,_ first:Int,_ keep:Int=0){
+ // 订阅里没⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠写时长的，逐个去网站问。查不到的留着
+ private static func timed(_ l:[Feed.Entry],_ f:Feed)->[Feed.Entry]{
+  guard f.timed else{return l}
+  return l.filter{e in
+   guard e.length==nil,e.video,let u=URL(string:e.url) else{return true};var e=e;e.length=FileTools.duration(u,engineTools);return f.fits(e)
+  }
+ }
+ func add(_ u:URL,_ words:String,_ first:Int,_ keep:Int=0,_ least:Int=0,_ most:Int=0,_ noShorts:Bool=false){
   guard !list.contains(where:{$0.url==u}) else{note="此链接已在下载列表中";return}
-  note="正在处理…";let f=Feed(url:u,title:u.host ?? "",words:words,keep:keep>0 ? keep:nil)
+  note="正在处理…";let f=Feed(url:u,title:u.host ?? "",words:words,keep:keep>0 ? keep:nil,least:least>0 ? least:nil,most:most>0 ? most:nil,noShorts:noShorts ? true:nil)
   queue.async{let r=Self.read(u);DispatchQueue.main.async{
    if let p=r.problem{self.note=p;return}
-   self.note="";var f=f;if !r.title.isEmpty{f.title=r.title};f.checked=Date();let new=f.take(r.list,first:first);self.list.append(f);self.save();self.send(new,f.id)
+   self.note="";var f=f;if !r.title.isEmpty{f.title=r.title};f.checked=Date();let new=f.take(r.list,first:first);self.list.append(f);self.save();self.send(new,f)
   }}
  }
  func check(_ f:Feed){
@@ -103,14 +110,17 @@ final class Feeds:ObservableObject{
   queue.async{let r=Self.read(f.url);DispatchQueue.main.async{
    self.busy.remove(f.id);guard let i=self.list.firstIndex(where:{$0.id==f.id}) else{return}
    self.list[i].checked=Date();self.list[i].problem=r.problem
-   let new=r.problem==nil ? self.list[i].take(r.list,first:nil):[];self.save();self.send(new,f.id)
+   let new=r.problem==nil ? self.list[i].take(r.list,first:nil):[];self.save();self.send(new,self.list[i])
   }}
  }
  func tick(){guard Link.shared.online,Gate.shared.reason==nil else{return};for f in list where f.on && Date().timeIntervalSince(f.checked ?? .distantPast)>3600{check(f)}}
  func change(_ id:UUID,_ f:(inout Feed)->Void){if let i=list.firstIndex(where:{$0.id==id}){f(&list[i]);save()}}
  func replace(_ l:[Feed]){list=l;save()}
  func remove(_ id:UUID){list.removeAll{$0.id==id};save()}
- private func send(_ l:[Feed.Entry],_ id:UUID){for e in l.reversed(){model.addEntry(e,id)}}
+ private func send(_ l:[Feed.Entry],_ f:Feed){
+  guard f.timed,l.contains(where:{$0.length==nil && $0.video}) else{for e in l.reversed(){model.addEntry(e,f.id)};return}
+  busy.insert(f.id);queue.async{let ok=Self.timed(l,f);DispatchQueue.main.async{self.busy.remove(f.id);for e in ok.reversed(){model.addEntry(e,f.id)}}}
+ }
 }
 extension Model{
  func addEntry(_ e:Feed.Entry,_ feed:UUID){
@@ -127,6 +137,23 @@ final class FeedDraft:ObservableObject{
  @Published var words=""
  @Published var first=0
  @Published var keep=0
+ @Published var least=0
+ @Published var most=0
+ @Published var noShorts=false
+ func clear(){url="";words="";first=0;keep=0;least=0;most=0;noShorts=false}
+}
+// 时长：分钟换成秒
+private struct LengthPicks:View{
+ @Binding var least:Int
+ @Binding var most:Int
+ var body:some View{
+  Picker("最短",selection:$least){Text("不限").tag(0);ForEach([1,2,3,5,10,20,30],id:\.self){Text(tr("\($0) 分钟")).tag($0*60)}}
+  Picker("最长",selection:$most){Text("不限").tag(0);ForEach([5,10,20,30,60,120,180],id:\.self){Text(tr("\($0) 分钟")).tag($0*60)}}
+ }
+}
+extension Feed{
+ // 列表里的一句话说明
+ var rules:String{([words]+[noShorts==true ? tr("不要 Shorts"):"",least.map{"≥ "+tr("\($0/60) 分钟")} ?? "",most.map{"≤ "+tr("\($0/60) 分钟")} ?? ""]).filter{!$0.isEmpty}.joined(separator:" · ")}
 }
 private let feedDraft=FeedDraft()
 struct FeedsPage:View{
@@ -142,19 +169,24 @@ struct FeedsPage:View{
    ScrollView{VStack(alignment:.leading,spacing:6){ForEach(f.list){x in
     HStack{
      Toggle(isOn:Binding(get:{x.on},set:{v in f.change(x.id){$0.on=v}})){Text(verbatim:x.title).lineLimit(1)}.help(x.url.absoluteString)
-     if let p=x.problem{Text(tr(p)).font(.caption).foregroundStyle(.red).lineLimit(1)}else if !x.words.isEmpty{Text(verbatim:x.words).font(.caption).foregroundStyle(.secondary).lineLimit(1)}
+     if let p=x.problem{Text(tr(p)).font(.caption).foregroundStyle(.red).lineLimit(1)}else if !x.rules.isEmpty{Text(verbatim:x.rules).font(.caption).foregroundStyle(.secondary).lineLimit(1)}
      Spacer();Picker("只保留最近",selection:Binding(get:{x.keep ?? 0},set:{v in f.change(x.id){$0.keep=v>0 ? v:nil};m.pruneFeed(x.id)})){Text("全部").tag(0);ForEach([1,3,5,10,20,50],id:\.self){Text(verbatim:"\($0)").tag($0)}}.labelsHidden().fixedSize().help("只保留最近")
+     Menu{
+      Toggle("不要 Shorts",isOn:Binding(get:{x.noShorts==true},set:{v in f.change(x.id){$0.noShorts=v ? true:nil}}))
+      LengthPicks(least:Binding(get:{x.least ?? 0},set:{v in f.change(x.id){$0.least=v>0 ? v:nil}}),most:Binding(get:{x.most ?? 0},set:{v in f.change(x.id){$0.most=v>0 ? v:nil}}))
+     }label:{Image(systemName:"line.3.horizontal.decrease.circle").accessibilityLabel(tr("时长"))}.menuStyle(.borderlessButton).menuIndicator(.hidden).fixedSize().help("时长")
      if f.busy.contains(x.id){ProgressView().controlSize(.small)}else{Button("刷新"){f.check(x)}}
      Button("删除"){f.remove(x.id)}
     }
    }}.padding(8).frame(maxWidth:.infinity,alignment:.leading)}.frame(height:150).background(Color.paper).border(Color.track)
    TextField("地址",text:$d.url)
    TextField("标题要包含的词，用空格分隔；前面加 - 表示不要",text:$d.words)
+   HStack{LengthPicks(least:$d.least,most:$d.most).fixedSize();Toggle("不要 Shorts",isOn:$d.noShorts)}
    Picker("先下载已有的",selection:$d.first){Text("不下载").tag(0);ForEach([1,3,5,10],id:\.self){Text(verbatim:"\($0)").tag($0)}}.fixedSize()
    Picker("只保留最近",selection:$d.keep){Text("全部").tag(0);ForEach([1,3,5,10,20,50],id:\.self){Text(verbatim:"\($0)").tag($0)}}.fixedSize()
    Text("超出的已下载内容会移到废纸篓。").font(.caption).foregroundStyle(.secondary)
    HStack{Text(tr(f.note)).foregroundStyle(.secondary);Spacer()
-    Button("添加"){if let u=url{f.add(u,d.words,d.first,d.keep);d.url="";d.words="";d.first=0;d.keep=0}}.disabled(url==nil)
+    Button("添加"){if let u=url{f.add(u,d.words,d.first,d.keep,d.least,d.most,d.noShorts);d.clear()}}.disabled(url==nil)
     Button("关闭"){m.page=""}.keyboardShortcut(.cancelAction)
    }
   }
@@ -249,7 +281,7 @@ struct DoublesPage:View{
 // 下载完成后的收尾
 extension Model{
  func wrapUp(_ id:UUID,_ f:URL){
-  Link.shared.forget(id)
+  Link.shared.forget(id);defer{after33(id)}
   guard let i=items.firstIndex(where:{$0.id==id}) else{return}
   if items[i].options?.sound != nil{items[i].name=f.lastPathComponent}
   Tally.shared.add(items[i]);finderInfo(items[i],f);Shortcuts.shared.run(f);Hook.report(items[i],true,tr("下载完成"));if items[i].feed != nil,prefs.castFeeds==true,Cast.fits(items[i]){items[i].cast=true};pruneFeed(items[i].feed);gather(items[i])

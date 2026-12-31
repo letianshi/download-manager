@@ -35,6 +35,9 @@
 "menuPdf": {
 "message": "Bu sayfayı Download Manager ile PDF olarak kaydet"
 },
+"menuText": {
+"message": "Bu sayfanın metnini Download Manager ile kaydet"
+},
 "s0": {
 "message": "İndirilenler"
 },
@@ -96,519 +99,558 @@
 "message": "İndirmeyi sürdür"
 },
 "s20": {
-"message": "Onayla"
+"message": "Tamamlandı"
 },
 "s21": {
-"message": "Denetleniyor"
+"message": "Onayla"
 },
 "s22": {
-"message": "Bağlantı: {}"
+"message": "Denetleniyor"
 },
 "s23": {
-"message": "Yaklaşık {}"
+"message": "Bağlantı: {}"
 },
 "s24": {
-"message": "Bilinmiyor"
+"message": "Yaklaşık {}"
 },
 "s25": {
-"message": "Video"
+"message": "Bilinmiyor"
 },
 "s26": {
-"message": "Bağlantı"
+"message": "Video"
 },
 "s27": {
-"message": "Göster"
+"message": "Bağlantı"
 },
 "s28": {
-"message": "Gösterme"
+"message": "Göster"
 },
 "s29": {
-"message": "Evet"
+"message": "Gösterme"
 },
 "s30": {
-"message": "Hayır"
+"message": "Evet"
 },
 "s31": {
-"message": "daha sonra"
+"message": "Hayır"
 },
 "s32": {
-"message": "Hiçbir şey yapma"
+"message": "daha sonra"
 },
 "s33": {
-"message": "Tanılamayı kopyala"
+"message": "Hiçbir şey yapma"
 },
 "s34": {
-"message": "Yaygın dosyaları devral"
+"message": "Tanılamayı kopyala"
 },
 "s35": {
-"message": "Web videolarında indirme panelini göster"
+"message": "Yaygın dosyaları devral"
 },
 "s36": {
-"message": "Birden çok bağlantı seçilince indirme düğmesi göster"
+"message": "Web videolarında indirme panelini göster"
 },
 "s37": {
-"message": "Mini video paneli"
+"message": "Birden çok bağlantı seçilince indirme düğmesi göster"
 },
 "s38": {
-"message": "Konumu sıfırla"
+"message": "Mini video paneli"
 },
 "s39": {
-"message": "Tarayıcı oturumlarında tek bağlantı kullan"
+"message": "Konumu sıfırla"
 },
 "s40": {
-"message": "Video panelini özelleştir"
+"message": "Tarayıcı oturumlarında tek bağlantı kullan"
 },
 "s41": {
-"message": "Gösterilecek biçimler"
+"message": "Video panelini özelleştir"
 },
 "s42": {
-"message": "Boşsa tümü gösterilir"
+"message": "Gösterilecek biçimler"
 },
 "s43": {
-"message": "Boşlukla ayırın, örn. mp4 webm hls dash. Akışlar için m3u8 ve mpd de olur."
+"message": "Boşsa tümü gösterilir"
 },
 "s44": {
-"message": "Şundan küçük normal videoları gizle"
+"message": "Boşlukla ayırın, örn. mp4 webm hls dash. Akışlar için m3u8 ve mpd de olur."
 },
 "s45": {
-"message": "KB"
+"message": "Şundan küçük normal videoları gizle"
 },
 "s46": {
-"message": "Boyutu bilinmeyen dosyalar yine gösterilir."
+"message": "KB"
 },
 "s47": {
-"message": "Konum"
+"message": "Boyutu bilinmeyen dosyalar yine gösterilir."
 },
 "s48": {
-"message": "Sağ üst"
+"message": "Konum"
 },
 "s49": {
-"message": "Sol üst"
+"message": "Sağ üst"
 },
 "s50": {
-"message": "Kaydet ve uygula"
+"message": "Sol üst"
 },
 "s51": {
-"message": "Bağlanıyor…"
+"message": "Kaydet ve uygula"
 },
 "s52": {
-"message": "Bu sayfadaki videolar"
+"message": "Bağlanıyor…"
 },
 "s53": {
-"message": "Biçim adlarını denetleyin"
+"message": "Bu sayfadaki videolar"
 },
 "s54": {
-"message": "Kaydedildi"
+"message": "Biçim adlarını denetleyin"
 },
 "s55": {
-"message": "Download Manager’a bağlı · Chrome ile indirmek için bağlantıya Option ile tıklayın"
+"message": "Kaydedildi"
 },
 "s56": {
-"message": "Video panelini bu sitede yeniden göster"
+"message": "Download Manager’a bağlı · Chrome ile indirmek için bağlantıya Option ile tıklayın"
 },
 "s57": {
-"message": "Geri yüklendi. Görmek için sayfayı yenileyin."
+"message": "Video panelini bu sitede yeniden göster"
 },
 "s58": {
-"message": "Sayfanın sunduğu"
+"message": "Geri yüklendi. Görmek için sayfayı yenileyin."
 },
 "s59": {
-"message": "Download Manager’a gönderildi"
+"message": "Sayfanın sunduğu"
 },
 "s60": {
-"message": "Bağlantı değişti veya gönderilemedi. Bu paneli yeniden açın."
-},
-"s61": {
-"message": "Bu içerik korumalı ve indirilemez."
-},
-"s62": {
-"message": "Ayrı indirme"
-},
-"s63": {
-"message": "Oynatmak gerekmez. Download Manager indirmeyi alınca sayfayı kapatabilirsiniz."
-},
-"s64": {
-"message": "Video sayfasını yenileyip yeniden deneyin."
-},
-"s65": {
-"message": "Kullanılabilir kaliteleri bul"
-},
-"s66": {
-"message": "Denetleniyor…"
-},
-"s67": {
-"message": "{} Yeniden denemek için tıklayın."
-},
-"s68": {
-"message": "En iyi kalite"
-},
-"s69": {
-"message": "Download Manager’a gönder"
-},
-"s70": {
-"message": "Gönderildi"
-},
-"s71": {
-"message": "Gönderilemedi. Yeniden deneyin."
-},
-"s72": {
-"message": "Sayfayı yenileyin, videoyu oynatın ve bu paneli yeniden açın."
-},
-"s73": {
-"message": "Kaliteleri siteden sor"
-},
-"s74": {
-"message": "MP4 olarak birleştirilir"
-},
-"s75": {
-"message": "Kopyalandı"
-},
-"s76": {
-"message": "Video kalitesi"
-},
-"s77": {
-"message": "Gönderilemedi. Yeniden deneyin."
-},
-"s78": {
-"message": "Tarayıcı"
-},
-"s79": {
-"message": "Geçerli oturumunuzla Chrome’da indir"
-},
-"s80": {
-"message": "Kaydedilmedi"
-},
-"s81": {
-"message": "{} sitesinde yeniden oturum açın ve devam edin. İlerleme korunur."
-},
-"s82": {
-"message": "Oturum açtım, devam et"
-},
-"s83": {
-"message": "Dosya sürümü denetleniyor…"
-},
-"s84": {
-"message": "Bu paneli yeniden açıp tekrar deneyin"
-},
-"s85": {
-"message": "Bilinmeyen kalite"
-},
-"s86": {
-"message": "Site oturum açma veya doğrulama istiyor. İndirilebilir kalite bulunamadı."
-},
-"s87": {
-"message": "Video sayfası yönlendirildi. Bağlantının süresi dolmuş veya oturum gerekiyor olabilir."
-},
-"s88": {
-"message": "Site videoya erişimi reddetti."
-},
-"s89": {
-"message": "Çok fazla istek. Daha sonra yeniden deneyin."
-},
-"s90": {
-"message": "Bu sayfa desteklenmiyor."
-},
-"s91": {
-"message": "Bu video kopya korumalı. Download Manager bunu indirmez."
-},
-"s92": {
-"message": "Kalite denetimi zaman aşımına uğradı. Daha sonra yeniden deneyin."
-},
-"s93": {
-"message": "Birleştirilebilecek ses ve video biçimi bulunamadı."
-},
-"s94": {
-"message": "Video kaliteleri alınamadı. Bağlantıyı ve siteye erişiminizi denetleyin."
-},
-"s95": {
-"message": "Oynatıcı video akışı"
-},
-"s96": {
-"message": "{} akışı"
-},
-"s97": {
-"message": "Yalnızca görüntü. Tam video için sayfayı yenileyin."
-},
-"s98": {
-"message": "Süre {}"
-},
-"s99": {
-"message": "Download Manager: Bu videoyu indir"
-},
-"s100": {
-"message": "Bu videoyu indir"
-},
-"s101": {
-"message": "Paneli gizle"
-},
-"s102": {
 "message": "Download Manager’a gönderildi"
 },
+"s61": {
+"message": "Bağlantı değişti veya gönderilemedi. Bu paneli yeniden açın."
+},
+"s62": {
+"message": "Bu içerik korumalı ve indirilemez."
+},
+"s63": {
+"message": "Ayrı indirme"
+},
+"s64": {
+"message": "Oynatmak gerekmez. Download Manager indirmeyi alınca sayfayı kapatabilirsiniz."
+},
+"s65": {
+"message": "Video sayfasını yenileyip yeniden deneyin."
+},
+"s66": {
+"message": "Kullanılabilir kaliteleri bul"
+},
+"s67": {
+"message": "Denetleniyor…"
+},
+"s68": {
+"message": "{} Yeniden denemek için tıklayın."
+},
+"s69": {
+"message": "En iyi kalite"
+},
+"s70": {
+"message": "Download Manager’a gönder"
+},
+"s71": {
+"message": "Gönderildi"
+},
+"s72": {
+"message": "Gönderilemedi. Yeniden deneyin."
+},
+"s73": {
+"message": "Sayfayı yenileyin, videoyu oynatın ve bu paneli yeniden açın."
+},
+"s74": {
+"message": "Kaliteleri siteden sor"
+},
+"s75": {
+"message": "MP4 olarak birleştirilir"
+},
+"s76": {
+"message": "Kopyalandı"
+},
+"s77": {
+"message": "Video kalitesi"
+},
+"s78": {
+"message": "Gönderilemedi. Yeniden deneyin."
+},
+"s79": {
+"message": "Tarayıcı"
+},
+"s80": {
+"message": "Geçerli oturumunuzla Chrome’da indir"
+},
+"s81": {
+"message": "Kaydedilmedi"
+},
+"s82": {
+"message": "{} sitesinde yeniden oturum açın ve devam edin. İlerleme korunur."
+},
+"s83": {
+"message": "Oturum açtım, devam et"
+},
+"s84": {
+"message": "Dosya sürümü denetleniyor…"
+},
+"s85": {
+"message": "Bu paneli yeniden açıp tekrar deneyin"
+},
+"s86": {
+"message": "Bilinmeyen kalite"
+},
+"s87": {
+"message": "Site oturum açma veya doğrulama istiyor. İndirilebilir kalite bulunamadı."
+},
+"s88": {
+"message": "Video sayfası yönlendirildi. Bağlantının süresi dolmuş veya oturum gerekiyor olabilir."
+},
+"s89": {
+"message": "Site videoya erişimi reddetti."
+},
+"s90": {
+"message": "Çok fazla istek. Daha sonra yeniden deneyin."
+},
+"s91": {
+"message": "Bu sayfa desteklenmiyor."
+},
+"s92": {
+"message": "Bu video kopya korumalı. Download Manager bunu indirmez."
+},
+"s93": {
+"message": "Kalite denetimi zaman aşımına uğradı. Daha sonra yeniden deneyin."
+},
+"s94": {
+"message": "Birleştirilebilecek ses ve video biçimi bulunamadı."
+},
+"s95": {
+"message": "Video kaliteleri alınamadı. Bağlantıyı ve siteye erişiminizi denetleyin."
+},
+"s96": {
+"message": "Oynatıcı video akışı"
+},
+"s97": {
+"message": "{} akışı"
+},
+"s98": {
+"message": "Yalnızca görüntü. Tam video için sayfayı yenileyin."
+},
+"s99": {
+"message": "Süre {}"
+},
+"s100": {
+"message": "Download Manager: Bu videoyu indir"
+},
+"s101": {
+"message": "Bu videoyu indir"
+},
+"s102": {
+"message": "Paneli gizle"
+},
 "s103": {
-"message": "Gönderilemedi. Download Manager’ı denetleyin."
+"message": "Download Manager’a gönderildi"
 },
 "s104": {
-"message": "Başlatılamadı. Yeniden deneyin."
+"message": "Gönderilemedi. Download Manager’ı denetleyin."
 },
 "s105": {
-"message": "Oynatırken kaydet"
+"message": "Başlatılamadı. Yeniden deneyin."
 },
 "s106": {
-"message": "Sessiz ve hızlı oynatır, kaydedince durur"
+"message": "Oynatırken kaydet"
 },
 "s107": {
-"message": "Şu an oynatılan {}"
+"message": "Sessiz ve hızlı oynatır, kaydedince durur"
 },
 "s108": {
-"message": "Oynatıcı denetleniyor…"
+"message": "Şu an oynatılan {}"
 },
 "s109": {
-"message": "oynatmayı sürdürmek gerekmez"
+"message": "Oynatıcı denetleniyor…"
 },
 "s110": {
-"message": "Kaliteler denetleniyor…"
+"message": "oynatmayı sürdürmek gerekmez"
 },
 "s111": {
-"message": "Video değişti. Yeniden seçin."
+"message": "Kaliteler denetleniyor…"
 },
 "s112": {
-"message": "Tam video"
+"message": "Video değişti. Yeniden seçin."
 },
 "s113": {
-"message": "Yalnızca görüntü veya ses olabilir"
+"message": "Tam video"
 },
 "s114": {
-"message": "Kaliteler siteden soruluyor…"
+"message": "Yalnızca görüntü veya ses olabilir"
 },
 "s115": {
-"message": "Bu sayfanın ana videosu şu an oynatılan video değil. Reklam oynuyor olabilir."
+"message": "Kaliteler siteden soruluyor…"
 },
 "s116": {
-"message": "Download Manager tam dosya veya kalite listesi bulamadı."
+"message": "Bu sayfanın ana videosu şu an oynatılan video değil. Reklam oynuyor olabilir."
 },
 "s117": {
-"message": "Kaliteleri yeniden denetle"
+"message": "Download Manager tam dosya veya kalite listesi bulamadı."
 },
 "s118": {
-"message": "Biçim veya boyut ayarlarınız tüm kaynakları gizliyor."
+"message": "Kaliteleri yeniden denetle"
 },
 "s119": {
-"message": "İndirilebilir video bulunamadı. Önce videoyu oynatın veya sayfayı yenileyip yeniden deneyin."
+"message": "Biçim veya boyut ayarlarınız tüm kaynakları gizliyor."
 },
 "s120": {
-"message": "Daha fazla kalite bul"
+"message": "İndirilebilir video bulunamadı. Önce videoyu oynatın veya sayfayı yenileyip yeniden deneyin."
 },
 "s121": {
-"message": "Siteye sor"
+"message": "Daha fazla kalite bul"
 },
 "s122": {
-"message": "Çerez ve bağlantı içermez"
+"message": "Siteye sor"
 },
 "s123": {
-"message": "Kopyalanamadı"
+"message": "Çerez ve bağlantı içermez"
 },
 "s124": {
-"message": "Kaydedilen {}"
+"message": "Kopyalanamadı"
 },
 "s125": {
-"message": "{} ile {} arası eksik. Download Manager bu bölüme otomatik olarak döner."
+"message": "Kaydedilen {}"
 },
 "s126": {
-"message": "Video alınıyor. Sayfayı kapatmayın veya yenilemeyin."
+"message": "{} ile {} arası eksik. Download Manager bu bölüme otomatik olarak döner."
 },
 "s127": {
-"message": "Kaydı durdur"
+"message": "Video alınıyor. Sayfayı kapatmayın veya yenilemeyin."
 },
 "s128": {
-"message": "Kaydedilenleri siler"
+"message": "Kaydı durdur"
 },
 "s129": {
-"message": "Kaydediliyor {}"
+"message": "Kaydedilenleri siler"
 },
 "s130": {
-"message": "Tam ekrandan çık"
+"message": "Kaydediliyor {}"
 },
 "s131": {
-"message": "Tam ekran"
+"message": "Tam ekrandan çık"
 },
 "s132": {
-"message": "Kullanılamıyorsa sayfayı doldurur"
+"message": "Tam ekran"
 },
 "s133": {
-"message": "Tam paneli kullan"
+"message": "Kullanılamıyorsa sayfayı doldurur"
 },
 "s134": {
-"message": "Mini paneli kullan"
+"message": "Tam paneli kullan"
 },
 "s135": {
-"message": "Tüm siteler"
+"message": "Mini paneli kullan"
 },
 "s136": {
-"message": "Bu paneli gizle"
+"message": "Tüm siteler"
 },
 "s137": {
-"message": "Yalnızca bu sayfa"
+"message": "Bu paneli gizle"
 },
 "s138": {
-"message": "Bu sitede asla gösterme"
+"message": "Yalnızca bu sayfa"
 },
 "s139": {
-"message": "Seçili bağlantıları Download Manager ile indir ({})"
+"message": "Bu sitede asla gösterme"
 },
 "s140": {
-"message": "Video kopya korumalı. Durduruldu, hiçbir şey kaydedilmedi."
+"message": "Seçili bağlantıları Download Manager ile indir ({})"
 },
 "s141": {
-"message": "Video 2 GB’tan büyük. Durduruldu."
+"message": "Video kopya korumalı. Durduruldu, hiçbir şey kaydedilmedi."
 },
 "s142": {
-"message": "Sayfa başka bir videoya geçti. Durduruldu."
+"message": "Video 2 GB’tan büyük. Durduruldu."
 },
 "s143": {
-"message": "Durduruldu"
+"message": "Sayfa başka bir videoya geçti. Durduruldu."
 },
 "s144": {
-"message": "Kaydedilemedi. Yeniden deneyin."
+"message": "Durduruldu"
 },
 "s145": {
-"message": "Download Manager’a gönderiliyor"
+"message": "Kaydedilemedi. Yeniden deneyin."
 },
 "s146": {
-"message": "Gönderildi. İndirmeyi Download Manager’da onaylayın."
+"message": "Download Manager’a gönderiliyor"
 },
 "s147": {
-"message": "Bölümler halinde alınamadı. Tek parça olarak yeniden deneniyor."
+"message": "Gönderildi. İndirmeyi Download Manager’da onaylayın."
 },
 "s148": {
-"message": "Download Manager uygulaması bulunamadı. Yeniden yükleyin."
+"message": "Bölümler halinde alınamadı. Tek parça olarak yeniden deneniyor."
 },
 "s149": {
-"message": "Download Manager’a bağlı değil. Download Manager uygulamasını bir kez açın."
+"message": "Download Manager uygulaması bulunamadı. Yeniden yükleyin."
 },
 "s150": {
 "message": "Download Manager’a bağlı değil. Download Manager uygulamasını bir kez açın."
 },
 "s151": {
-"message": "Hızlı, bölümler halinde"
+"message": "Download Manager’a bağlı değil. Download Manager uygulamasını bir kez açın."
 },
 "s152": {
-"message": "Küçük oynatıcı: {}"
+"message": "Hızlı, bölümler halinde"
 },
 "s153": {
-"message": "Değiştirmek için tıklayın"
+"message": "Küçük oynatıcı: {}"
 },
 "s154": {
-"message": "Sol alttaki küçük oynatıcılarla alınır. Bitince Download Manager’da onaylayın."
+"message": "Değiştirmek için tıklayın"
 },
 "s155": {
-"message": "YouTube oturum açılmasını istiyor, bu yüzden ayrı indirme kullanılamıyor. Yukarıdaki “Oynatırken kaydet” seçeneğini kullanın."
+"message": "Sol alttaki küçük oynatıcılarla alınır. Bitince Download Manager’da onaylayın."
 },
 "s156": {
-"message": "{}"
+"message": "YouTube oturum açılmasını istiyor, bu yüzden ayrı indirme kullanılamıyor. Yukarıdaki “Oynatırken kaydet” seçeneğini kullanın."
 },
 "s157": {
-"message": "✓ {}"
+"message": "{}"
 },
 "s158": {
-"message": "Varsayılan"
+"message": "✓ {}"
 },
 "s159": {
-"message": "Hızlı bağlantıda daha çok oynatıcı genellikle daha hızlıdır ama daha çok bellek ve bant genişliği kullanır. Kalite düşerse veya bölümler yeniden alınırsa azaltın. Kısa videolar otomatik olarak daha az kullanır."
+"message": "Varsayılan"
 },
 "s160": {
-"message": "reklamın bitmesi bekleniyor"
+"message": "Hızlı bağlantıda daha çok oynatıcı genellikle daha hızlıdır ama daha çok bellek ve bant genişliği kullanır. Kalite düşerse veya bölümler yeniden alınırsa azaltın. Kısa videolar otomatik olarak daha az kullanır."
 },
 "s161": {
-"message": "Download Manager bağlantısı koptu. İndirme listesini denetleyip yeniden deneyin."
+"message": "reklamın bitmesi bekleniyor"
 },
 "s162": {
-"message": "Aktarım bitti. Sonucu Download Manager’da görün."
+"message": "Download Manager bağlantısı koptu. İndirme listesini denetleyip yeniden deneyin."
 },
 "s163": {
-"message": "Kopyala"
+"message": "Aktarım bitti. Sonucu Download Manager’da görün."
 },
 "s164": {
-"message": "En yüksek"
+"message": "Kopyala"
 },
 "s165": {
-"message": "Kalite"
+"message": "En yüksek"
 },
 "s166": {
-"message": "Video paneline tıkladığımda"
+"message": "Kalite"
 },
 "s167": {
-"message": "Kaliteyi her seferinde seç"
+"message": "Video paneline tıkladığımda"
 },
 "s168": {
-"message": "Doğrudan en yüksek kalitede indir"
+"message": "Kaliteyi her seferinde seç"
 },
 "s169": {
-"message": "Özel"
+"message": "Doğrudan en yüksek kalitede indir"
 },
 "s170": {
-"message": "Büyük"
+"message": "Özel"
 },
 "s171": {
-"message": "İndirme listesi"
+"message": "Büyük"
 },
 "s172": {
-"message": "Daralt"
+"message": "İndirme listesi"
 },
 "s173": {
-"message": "Tamam"
+"message": "Daralt"
 },
 "s174": {
-"message": "Kabul et"
+"message": "Tamam"
 },
 "s175": {
-"message": "Reddet"
+"message": "Kabul et"
 },
 "s176": {
-"message": "Gönder"
+"message": "Reddet"
 },
 "s177": {
-"message": "Otomatik"
+"message": "Gönder"
 },
 "s178": {
-"message": "Güncellemeler"
+"message": "Otomatik"
 },
 "s179": {
-"message": "Kapak"
+"message": "Güncellemeler"
 },
 "s180": {
-"message": "Kaydet"
+"message": "Kapak"
 },
 "s181": {
-"message": "Geri yükle"
+"message": "Kaydet"
 },
 "s182": {
-"message": "Etiketler"
+"message": "Geri yükle"
 },
 "s183": {
-"message": "Biçim"
+"message": "Etiketler"
 },
 "s184": {
-"message": "Başlat"
+"message": "Biçim"
 },
 "s185": {
-"message": "Tümü"
+"message": "Başlat"
 },
 "s186": {
-"message": "Yayıncı bu videonun kaydedilmesine izin vermiyor, bu yüzden Download Manager videoyu indirmeyecek."
+"message": "Tümü"
 },
 "s187": {
-"message": "İndirme bitene kadar bu sayfayı açık tutun ve yenilemeyin."
+"message": "Yayıncı bu videonun kaydedilmesine izin vermiyor, bu yüzden Download Manager videoyu indirmeyecek."
 },
 "s188": {
-"message": "PDF olarak kaydet"
+"message": "İndirme bitene kadar bu sayfayı açık tutun ve yenilemeyin."
 },
 "s189": {
-"message": "Bu sayfayı kaydet"
+"message": "PDF olarak kaydet"
 },
 "s190": {
-"message": "Sayfa kaydediliyor…"
+"message": "Bu sayfayı kaydet"
 },
 "s191": {
+"message": "Sayfa kaydediliyor…"
+},
+"s192": {
 "message": "Bu sayfa kaydedilemiyor. Yenileyip tekrar deneyin."
+},
+"s193": {
+"message": "Metin olarak kaydet"
+},
+"s194": {
+"message": "Süre"
+},
+"s195": {
+"message": "Sekmeler"
+},
+"s196": {
+"message": "Birden çok sekmeyi kaydet"
+},
+"s197": {
+"message": "Seçili sekmeleri kaydet"
+},
+"s198": {
+"message": "Bu penceredeki tüm sekmeleri kaydet"
+},
+"s199": {
+"message": "Kaydediliyor. Biten: {}"
+},
+"s200": {
+"message": "Kaydedilen sekme: {}"
+},
+"s201": {
+"message": "Kaydedilen: {}. Kaydedilemeyen: {}. Önce bu sekmeleri açın veya yenileyin."
+},
+"s202": {
+"message": "Kaydedilebilecek sekme yok"
+},
+"s203": {
+"message": "Zaten kaydediliyor. Birazdan yeniden deneyin."
+},
+"s204": {
+"message": "Adres videonun sayfasından alınıyor…"
 }
 }

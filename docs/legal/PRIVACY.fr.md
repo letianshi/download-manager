@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Date d’entrée en vigueur : 2027-01-07
+Date d’entrée en vigueur : 2027-01-08
 
 ## En bref
 
@@ -64,6 +64,7 @@ Pour trouver les vidéos et prendre en charge les téléchargements, l’extensi
 - Ces réglages comprennent les noms des sites sur lesquels vous avez déplacé ou masqué le bouton. Ils restent dans le navigateur et disparaissent quand vous retirez l'extension. Ce qu'elle note sur les vidéos ouvertes est supprimé à la fermeture du navigateur.
 - Lorsque vous enregistrez une vidéo pendant sa lecture, l'extension lit les données vidéo et audio non chiffrées que la page reçoit et les transmet à l'app. Elle ne le fait que pour la vidéo choisie et s'arrête quand vous l'arrêtez ou fermez la page.
 - Si vous choisissez d’enregistrer une page web, l’extension lit ce que la page affiche à ce moment, y compris le contenu visible seulement après connexion, et le transmet à l’app. Les images et polices manquantes sont récupérées sans votre session. Vérifiez le fichier avant de le transmettre.
+- Si Douyin donne à l’extension une adresse qui ne fonctionne que dans son propre lecteur, l’extension ouvre la page de cette vidéo dans un onglet muet en arrière-plan, y lit l’adresse ordinaire et ferme l’onglet.
 
 À quoi sert chaque autorisation :
 
@@ -103,6 +104,8 @@ L'extension ne fonctionne pas dans les fenêtres privées, sauf si vous l'autori
 - La recherche de paroles envoie le titre et, s’il est connu, l’artiste à lrclib.net. Les descriptions, les commentaires et les commentaires défilants proviennent du site de la vidéo.
 - Lorsque l’app attend un direct, elle demande au site environ une fois par minute s’il a commencé.
 - Si vous saisissez une adresse pour les messages, l’app y envoie le nom du fichier, la taille, le nom du site et le résultat chaque fois qu’un téléchargement se termine ou échoue. Le service choisi peut les conserver.
+- Si vous activez l’envoi automatique, l’application envoie les fichiers terminés au serveur que vous avez indiqué. La personne qui gère ce serveur peut les voir. Le mot de passe est conservé dans le trousseau macOS.
+- Si vous cherchez une ancienne copie d’un fichier, l’application envoie son adresse à web.archive.org. Cela n’arrive que lorsque vous le demandez, et les adresses contenant une connexion ou une signature ne sont jamais envoyées.
 - Si vous activez la liste publique de trackers, elle est téléchargée depuis GitHub une fois par jour. Les torrents privés ne l’utilisent pas.
 - Si vous activez la vérification de version, l’app demande à GitHub le numéro de la dernière version une fois par jour.
 - Quand vous mettez l’app à jour, elle est téléchargée depuis GitHub. Le moteur vidéo est téléchargé depuis PyPI quand vous cliquez, ou une fois par jour si vous l’activez.

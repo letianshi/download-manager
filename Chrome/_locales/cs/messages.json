@@ -35,6 +35,9 @@
 "menuPdf": {
 "message": "Uložit tuto stránku jako PDF pomocí Download Manager"
 },
+"menuText": {
+"message": "Uložit text této stránky pomocí Download Manager"
+},
 "s0": {
 "message": "Stahování"
 },
@@ -96,519 +99,558 @@
 "message": "Pokračovat ve stahování"
 },
 "s20": {
-"message": "Potvrdit"
+"message": "Dokončeno"
 },
 "s21": {
-"message": "Kontrola"
+"message": "Potvrdit"
 },
 "s22": {
-"message": "Připojení: {}"
+"message": "Kontrola"
 },
 "s23": {
-"message": "Přibližně {}"
+"message": "Připojení: {}"
 },
 "s24": {
-"message": "Neznámé"
+"message": "Přibližně {}"
 },
 "s25": {
-"message": "Video"
+"message": "Neznámé"
 },
 "s26": {
-"message": "Připojení"
+"message": "Video"
 },
 "s27": {
-"message": "Zobrazit"
+"message": "Připojení"
 },
 "s28": {
-"message": "Nezobrazovat"
+"message": "Zobrazit"
 },
 "s29": {
-"message": "Ano"
+"message": "Nezobrazovat"
 },
 "s30": {
-"message": "Ne"
+"message": "Ano"
 },
 "s31": {
-"message": "později"
+"message": "Ne"
 },
 "s32": {
-"message": "Nedělat nic"
+"message": "později"
 },
 "s33": {
-"message": "Kopírovat diagnostiku"
+"message": "Nedělat nic"
 },
 "s34": {
-"message": "Přebírat běžné soubory"
+"message": "Kopírovat diagnostiku"
 },
 "s35": {
-"message": "Zobrazovat panel stahování u webových videí"
+"message": "Přebírat běžné soubory"
 },
 "s36": {
-"message": "Při výběru více odkazů zobrazit tlačítko stažení"
+"message": "Zobrazovat panel stahování u webových videí"
 },
 "s37": {
-"message": "Malý panel videa"
+"message": "Při výběru více odkazů zobrazit tlačítko stažení"
 },
 "s38": {
-"message": "Obnovit polohu"
+"message": "Malý panel videa"
 },
 "s39": {
-"message": "Pro relace prohlížeče používat jedno připojení"
+"message": "Obnovit polohu"
 },
 "s40": {
-"message": "Přizpůsobit panel videa"
+"message": "Pro relace prohlížeče používat jedno připojení"
 },
 "s41": {
-"message": "Zobrazené formáty"
+"message": "Přizpůsobit panel videa"
 },
 "s42": {
-"message": "Prázdné zobrazí vše"
+"message": "Zobrazené formáty"
 },
 "s43": {
-"message": "Oddělte mezerami, např. mp4 webm hls dash. Pro streamy lze zadat i m3u8 a mpd."
+"message": "Prázdné zobrazí vše"
 },
 "s44": {
-"message": "Skrýt běžná videa menší než"
+"message": "Oddělte mezerami, např. mp4 webm hls dash. Pro streamy lze zadat i m3u8 a mpd."
 },
 "s45": {
-"message": "KB"
+"message": "Skrýt běžná videa menší než"
 },
 "s46": {
-"message": "Soubory neznámé velikosti se zobrazí i tak."
+"message": "KB"
 },
 "s47": {
-"message": "Poloha"
+"message": "Soubory neznámé velikosti se zobrazí i tak."
 },
 "s48": {
-"message": "Vpravo nahoře"
+"message": "Poloha"
 },
 "s49": {
-"message": "Vlevo nahoře"
+"message": "Vpravo nahoře"
 },
 "s50": {
-"message": "Uložit a použít"
+"message": "Vlevo nahoře"
 },
 "s51": {
-"message": "Připojování…"
+"message": "Uložit a použít"
 },
 "s52": {
-"message": "Videa na této stránce"
+"message": "Připojování…"
 },
 "s53": {
-"message": "Zkontrolujte názvy formátů"
+"message": "Videa na této stránce"
 },
 "s54": {
-"message": "Uloženo"
+"message": "Zkontrolujte názvy formátů"
 },
 "s55": {
-"message": "Připojeno k Download Manager · Kliknutím na odkaz s klávesou Option stáhnete Chromem"
+"message": "Uloženo"
 },
 "s56": {
-"message": "Znovu zobrazovat panel videa na tomto webu"
+"message": "Připojeno k Download Manager · Kliknutím na odkaz s klávesou Option stáhnete Chromem"
 },
 "s57": {
-"message": "Obnoveno. Načtěte stránku znovu."
+"message": "Znovu zobrazovat panel videa na tomto webu"
 },
 "s58": {
-"message": "Nabízeno stránkou"
+"message": "Obnoveno. Načtěte stránku znovu."
 },
 "s59": {
-"message": "Odesláno do Download Manager"
+"message": "Nabízeno stránkou"
 },
 "s60": {
-"message": "Odkaz se změnil nebo se odeslání nezdařilo. Otevřete panel znovu."
-},
-"s61": {
-"message": "Toto médium je chráněné a nelze ho stáhnout."
-},
-"s62": {
-"message": "Samostatné stažení"
-},
-"s63": {
-"message": "Přehrávání není nutné. Až Download Manager stahování převezme, můžete stránku zavřít."
-},
-"s64": {
-"message": "Načtěte stránku s videem znovu a zkuste to ještě jednou."
-},
-"s65": {
-"message": "Najít dostupné kvality"
-},
-"s66": {
-"message": "Kontrola…"
-},
-"s67": {
-"message": "{} Kliknutím zkusíte znovu."
-},
-"s68": {
-"message": "Nejlepší kvalita"
-},
-"s69": {
-"message": "Odeslat do Download Manager"
-},
-"s70": {
-"message": "Odesláno"
-},
-"s71": {
-"message": "Odeslání se nezdařilo. Zkuste to znovu."
-},
-"s72": {
-"message": "Načtěte stránku znovu, přehrajte video a pak otevřete tento panel."
-},
-"s73": {
-"message": "Zeptat se webu na kvality"
-},
-"s74": {
-"message": "sloučeno do MP4"
-},
-"s75": {
-"message": "Zkopírováno"
-},
-"s76": {
-"message": "Kvalita videa"
-},
-"s77": {
-"message": "Odeslání se nezdařilo. Zkuste to znovu."
-},
-"s78": {
-"message": "Prohlížeč"
-},
-"s79": {
-"message": "Stáhnout Chromem s aktuálním přihlášením"
-},
-"s80": {
-"message": "Neuloženo"
-},
-"s81": {
-"message": "Přihlaste se znovu na {} a pokračujte. Průběh zůstává."
-},
-"s82": {
-"message": "Jsem přihlášen(a), pokračovat"
-},
-"s83": {
-"message": "Kontrola verze souboru…"
-},
-"s84": {
-"message": "Otevřete tento panel znovu a zkuste to ještě jednou"
-},
-"s85": {
-"message": "Neznámá kvalita"
-},
-"s86": {
-"message": "Web vyžaduje přihlášení nebo ověření. Nebyla nalezena žádná kvalita ke stažení."
-},
-"s87": {
-"message": "Stránka s videem byla přesměrována. Odkaz mohl vypršet nebo vyžaduje přihlášení."
-},
-"s88": {
-"message": "Web odepřel přístup k videu."
-},
-"s89": {
-"message": "Příliš mnoho požadavků. Zkuste to později."
-},
-"s90": {
-"message": "Tato stránka není podporována."
-},
-"s91": {
-"message": "Toto video je chráněno proti kopírování. Download Manager ho nestahuje."
-},
-"s92": {
-"message": "Kontrola kvalit trvala příliš dlouho. Zkuste to později."
-},
-"s93": {
-"message": "Nebyly nalezeny formáty zvuku a videa, které lze sloučit."
-},
-"s94": {
-"message": "Kvality videa nelze zjistit. Zkontrolujte odkaz a svůj přístup k webu."
-},
-"s95": {
-"message": "Videostream přehrávače"
-},
-"s96": {
-"message": "Stream {}"
-},
-"s97": {
-"message": "Jen obraz. Pro celé video načtěte stránku znovu."
-},
-"s98": {
-"message": "Délka {}"
-},
-"s99": {
-"message": "Download Manager: Stáhnout toto video"
-},
-"s100": {
-"message": "Stáhnout toto video"
-},
-"s101": {
-"message": "Skrýt panel"
-},
-"s102": {
 "message": "Odesláno do Download Manager"
 },
+"s61": {
+"message": "Odkaz se změnil nebo se odeslání nezdařilo. Otevřete panel znovu."
+},
+"s62": {
+"message": "Toto médium je chráněné a nelze ho stáhnout."
+},
+"s63": {
+"message": "Samostatné stažení"
+},
+"s64": {
+"message": "Přehrávání není nutné. Až Download Manager stahování převezme, můžete stránku zavřít."
+},
+"s65": {
+"message": "Načtěte stránku s videem znovu a zkuste to ještě jednou."
+},
+"s66": {
+"message": "Najít dostupné kvality"
+},
+"s67": {
+"message": "Kontrola…"
+},
+"s68": {
+"message": "{} Kliknutím zkusíte znovu."
+},
+"s69": {
+"message": "Nejlepší kvalita"
+},
+"s70": {
+"message": "Odeslat do Download Manager"
+},
+"s71": {
+"message": "Odesláno"
+},
+"s72": {
+"message": "Odeslání se nezdařilo. Zkuste to znovu."
+},
+"s73": {
+"message": "Načtěte stránku znovu, přehrajte video a pak otevřete tento panel."
+},
+"s74": {
+"message": "Zeptat se webu na kvality"
+},
+"s75": {
+"message": "sloučeno do MP4"
+},
+"s76": {
+"message": "Zkopírováno"
+},
+"s77": {
+"message": "Kvalita videa"
+},
+"s78": {
+"message": "Odeslání se nezdařilo. Zkuste to znovu."
+},
+"s79": {
+"message": "Prohlížeč"
+},
+"s80": {
+"message": "Stáhnout Chromem s aktuálním přihlášením"
+},
+"s81": {
+"message": "Neuloženo"
+},
+"s82": {
+"message": "Přihlaste se znovu na {} a pokračujte. Průběh zůstává."
+},
+"s83": {
+"message": "Jsem přihlášen(a), pokračovat"
+},
+"s84": {
+"message": "Kontrola verze souboru…"
+},
+"s85": {
+"message": "Otevřete tento panel znovu a zkuste to ještě jednou"
+},
+"s86": {
+"message": "Neznámá kvalita"
+},
+"s87": {
+"message": "Web vyžaduje přihlášení nebo ověření. Nebyla nalezena žádná kvalita ke stažení."
+},
+"s88": {
+"message": "Stránka s videem byla přesměrována. Odkaz mohl vypršet nebo vyžaduje přihlášení."
+},
+"s89": {
+"message": "Web odepřel přístup k videu."
+},
+"s90": {
+"message": "Příliš mnoho požadavků. Zkuste to později."
+},
+"s91": {
+"message": "Tato stránka není podporována."
+},
+"s92": {
+"message": "Toto video je chráněno proti kopírování. Download Manager ho nestahuje."
+},
+"s93": {
+"message": "Kontrola kvalit trvala příliš dlouho. Zkuste to později."
+},
+"s94": {
+"message": "Nebyly nalezeny formáty zvuku a videa, které lze sloučit."
+},
+"s95": {
+"message": "Kvality videa nelze zjistit. Zkontrolujte odkaz a svůj přístup k webu."
+},
+"s96": {
+"message": "Videostream přehrávače"
+},
+"s97": {
+"message": "Stream {}"
+},
+"s98": {
+"message": "Jen obraz. Pro celé video načtěte stránku znovu."
+},
+"s99": {
+"message": "Délka {}"
+},
+"s100": {
+"message": "Download Manager: Stáhnout toto video"
+},
+"s101": {
+"message": "Stáhnout toto video"
+},
+"s102": {
+"message": "Skrýt panel"
+},
 "s103": {
-"message": "Odeslání se nezdařilo. Zkontrolujte Download Manager."
+"message": "Odesláno do Download Manager"
 },
 "s104": {
-"message": "Nelze spustit. Zkuste to znovu."
+"message": "Odeslání se nezdařilo. Zkontrolujte Download Manager."
 },
 "s105": {
-"message": "Ukládat při přehrávání"
+"message": "Nelze spustit. Zkuste to znovu."
 },
 "s106": {
-"message": "Přehrává rychle bez zvuku, po uložení se zastaví"
+"message": "Ukládat při přehrávání"
 },
 "s107": {
-"message": "Právě se přehrává {}"
+"message": "Přehrává rychle bez zvuku, po uložení se zastaví"
 },
 "s108": {
-"message": "Kontrola přehrávače…"
+"message": "Právě se přehrává {}"
 },
 "s109": {
-"message": "není třeba dál přehrávat"
+"message": "Kontrola přehrávače…"
 },
 "s110": {
-"message": "Kontrola kvalit…"
+"message": "není třeba dál přehrávat"
 },
 "s111": {
-"message": "Video se změnilo. Vyberte znovu."
+"message": "Kontrola kvalit…"
 },
 "s112": {
-"message": "Celé video"
+"message": "Video se změnilo. Vyberte znovu."
 },
 "s113": {
-"message": "Může jít jen o obraz nebo zvuk"
+"message": "Celé video"
 },
 "s114": {
-"message": "Dotazování webu na kvality…"
+"message": "Může jít jen o obraz nebo zvuk"
 },
 "s115": {
-"message": "Přehrávané video není hlavním videem stránky. Možná se přehrává reklama."
+"message": "Dotazování webu na kvality…"
 },
 "s116": {
-"message": "Download Manager nenašel úplný soubor ani seznam kvalit."
+"message": "Přehrávané video není hlavním videem stránky. Možná se přehrává reklama."
 },
 "s117": {
-"message": "Znovu zkontrolovat kvality"
+"message": "Download Manager nenašel úplný soubor ani seznam kvalit."
 },
 "s118": {
-"message": "Vaše nastavení formátu nebo velikosti skrývá všechny zdroje."
+"message": "Znovu zkontrolovat kvality"
 },
 "s119": {
-"message": "Nebylo nalezeno video ke stažení. Nejprve video přehrajte, nebo načtěte stránku znovu a zkuste to ještě jednou."
+"message": "Vaše nastavení formátu nebo velikosti skrývá všechny zdroje."
 },
 "s120": {
-"message": "Najít další kvality"
+"message": "Nebylo nalezeno video ke stažení. Nejprve video přehrajte, nebo načtěte stránku znovu a zkuste to ještě jednou."
 },
 "s121": {
-"message": "Zeptat se webu"
+"message": "Najít další kvality"
 },
 "s122": {
-"message": "Bez cookies a odkazů"
+"message": "Zeptat se webu"
 },
 "s123": {
-"message": "Kopírování se nezdařilo"
+"message": "Bez cookies a odkazů"
 },
 "s124": {
-"message": "Uloženo {}"
+"message": "Kopírování se nezdařilo"
 },
 "s125": {
-"message": "Chybí {} až {}. Download Manager se k této části vrátí automaticky."
+"message": "Uloženo {}"
 },
 "s126": {
-"message": "Získávání videa. Stránku nezavírejte ani nenačítejte znovu."
+"message": "Chybí {} až {}. Download Manager se k této části vrátí automaticky."
 },
 "s127": {
-"message": "Ukončit ukládání"
+"message": "Získávání videa. Stránku nezavírejte ani nenačítejte znovu."
 },
 "s128": {
-"message": "Uložená část se zahodí"
+"message": "Ukončit ukládání"
 },
 "s129": {
-"message": "Ukládání {}"
+"message": "Uložená část se zahodí"
 },
 "s130": {
-"message": "Ukončit celou obrazovku"
+"message": "Ukládání {}"
 },
 "s131": {
-"message": "Celá obrazovka"
+"message": "Ukončit celou obrazovku"
 },
 "s132": {
-"message": "Pokud není k dispozici, vyplní stránku"
+"message": "Celá obrazovka"
 },
 "s133": {
-"message": "Použít plný panel"
+"message": "Pokud není k dispozici, vyplní stránku"
 },
 "s134": {
-"message": "Použít malý panel"
+"message": "Použít plný panel"
 },
 "s135": {
-"message": "Všechny weby"
+"message": "Použít malý panel"
 },
 "s136": {
-"message": "Skrýt tento panel"
+"message": "Všechny weby"
 },
 "s137": {
-"message": "Jen na této stránce"
+"message": "Skrýt tento panel"
 },
 "s138": {
-"message": "Na tomto webu nikdy nezobrazovat"
+"message": "Jen na této stránce"
 },
 "s139": {
-"message": "Stáhnout vybrané odkazy Download Manager ({})"
+"message": "Na tomto webu nikdy nezobrazovat"
 },
 "s140": {
-"message": "Video je chráněno proti kopírování. Zastaveno, nic se neuložilo."
+"message": "Stáhnout vybrané odkazy Download Manager ({})"
 },
 "s141": {
-"message": "Video je větší než 2 GB. Zastaveno."
+"message": "Video je chráněno proti kopírování. Zastaveno, nic se neuložilo."
 },
 "s142": {
-"message": "Stránka přešla na jiné video. Zastaveno."
+"message": "Video je větší než 2 GB. Zastaveno."
 },
 "s143": {
-"message": "Zastaveno"
+"message": "Stránka přešla na jiné video. Zastaveno."
 },
 "s144": {
-"message": "Uložení se nezdařilo. Zkuste to znovu."
+"message": "Zastaveno"
 },
 "s145": {
-"message": "Odesílání do Download Manager"
+"message": "Uložení se nezdařilo. Zkuste to znovu."
 },
 "s146": {
-"message": "Odesláno. Potvrďte stahování ve Download Manager."
+"message": "Odesílání do Download Manager"
 },
 "s147": {
-"message": "Načítání po částech se nezdařilo. Zkouší se znovu vcelku."
+"message": "Odesláno. Potvrďte stahování ve Download Manager."
 },
 "s148": {
-"message": "Aplikace Download Manager nebyla nalezena. Nainstalujte ji znovu."
+"message": "Načítání po částech se nezdařilo. Zkouší se znovu vcelku."
 },
 "s149": {
-"message": "Není připojeno k Download Manager. Otevřete jednou aplikaci Download Manager."
+"message": "Aplikace Download Manager nebyla nalezena. Nainstalujte ji znovu."
 },
 "s150": {
 "message": "Není připojeno k Download Manager. Otevřete jednou aplikaci Download Manager."
 },
 "s151": {
-"message": "Rychle, po částech"
+"message": "Není připojeno k Download Manager. Otevřete jednou aplikaci Download Manager."
 },
 "s152": {
-"message": "Malé přehrávače: {}"
+"message": "Rychle, po částech"
 },
 "s153": {
-"message": "Kliknutím změníte"
+"message": "Malé přehrávače: {}"
 },
 "s154": {
-"message": "Načítá se v malých přehrávačích vlevo dole. Po dokončení potvrďte ve Download Manager."
+"message": "Kliknutím změníte"
 },
 "s155": {
-"message": "YouTube vyžaduje přihlášení, samostatné stažení proto není k dispozici. Použijte „Ukládat při přehrávání“ výše."
+"message": "Načítá se v malých přehrávačích vlevo dole. Po dokončení potvrďte ve Download Manager."
 },
 "s156": {
-"message": "{}"
+"message": "YouTube vyžaduje přihlášení, samostatné stažení proto není k dispozici. Použijte „Ukládat při přehrávání“ výše."
 },
 "s157": {
-"message": "✓ {}"
+"message": "{}"
 },
 "s158": {
-"message": "Výchozí"
+"message": "✓ {}"
 },
 "s159": {
-"message": "S rychlým připojením bývá více přehrávačů rychlejších, ale spotřebují více paměti a dat. Snižte počet, pokud klesne kvalita nebo se části načítají opakovaně. Krátká videa jich automaticky použijí méně."
+"message": "Výchozí"
 },
 "s160": {
-"message": "čeká se na konec reklamy"
+"message": "S rychlým připojením bývá více přehrávačů rychlejších, ale spotřebují více paměti a dat. Snižte počet, pokud klesne kvalita nebo se části načítají opakovaně. Krátká videa jich automaticky použijí méně."
 },
 "s161": {
-"message": "Spojení s Download Manager bylo ztraceno. Zkontrolujte seznam stahování a zkuste to znovu."
+"message": "čeká se na konec reklamy"
 },
 "s162": {
-"message": "Přenos dokončen. Výsledek najdete ve Download Manager."
+"message": "Spojení s Download Manager bylo ztraceno. Zkontrolujte seznam stahování a zkuste to znovu."
 },
 "s163": {
-"message": "Kopírovat"
+"message": "Přenos dokončen. Výsledek najdete ve Download Manager."
 },
 "s164": {
-"message": "Nejvyšší"
+"message": "Kopírovat"
 },
 "s165": {
-"message": "Kvalita"
+"message": "Nejvyšší"
 },
 "s166": {
-"message": "Po kliknutí na panel videa"
+"message": "Kvalita"
 },
 "s167": {
-"message": "Pokaždé vybrat kvalitu"
+"message": "Po kliknutí na panel videa"
 },
 "s168": {
-"message": "Stáhnout rovnou v nejvyšší kvalitě"
+"message": "Pokaždé vybrat kvalitu"
 },
 "s169": {
-"message": "Vlastní"
+"message": "Stáhnout rovnou v nejvyšší kvalitě"
 },
 "s170": {
-"message": "Velký"
+"message": "Vlastní"
 },
 "s171": {
-"message": "Seznam stahování"
+"message": "Velký"
 },
 "s172": {
-"message": "Sbalit"
+"message": "Seznam stahování"
 },
 "s173": {
-"message": "OK"
+"message": "Sbalit"
 },
 "s174": {
-"message": "Přijmout"
+"message": "OK"
 },
 "s175": {
-"message": "Odmítnout"
+"message": "Přijmout"
 },
 "s176": {
-"message": "Odeslat"
+"message": "Odmítnout"
 },
 "s177": {
-"message": "Automaticky"
+"message": "Odeslat"
 },
 "s178": {
-"message": "Aktualizace"
+"message": "Automaticky"
 },
 "s179": {
-"message": "Obal"
+"message": "Aktualizace"
 },
 "s180": {
-"message": "Uložit"
+"message": "Obal"
 },
 "s181": {
-"message": "Obnovit"
+"message": "Uložit"
 },
 "s182": {
-"message": "Štítky"
+"message": "Obnovit"
 },
 "s183": {
-"message": "Formát"
+"message": "Štítky"
 },
 "s184": {
-"message": "Spustit"
+"message": "Formát"
 },
 "s185": {
-"message": "Vše"
+"message": "Spustit"
 },
 "s186": {
-"message": "Vydavatel nepovoluje uložení tohoto videa, proto ho Download Manager nestáhne."
+"message": "Vše"
 },
 "s187": {
-"message": "Nechte tuto stránku otevřenou a nenačítejte ji znovu, dokud se stahování nedokončí."
+"message": "Vydavatel nepovoluje uložení tohoto videa, proto ho Download Manager nestáhne."
 },
 "s188": {
-"message": "Uložit jako PDF"
+"message": "Nechte tuto stránku otevřenou a nenačítejte ji znovu, dokud se stahování nedokončí."
 },
 "s189": {
-"message": "Uložit tuto stránku"
+"message": "Uložit jako PDF"
 },
 "s190": {
-"message": "Ukládání stránky…"
+"message": "Uložit tuto stránku"
 },
 "s191": {
+"message": "Ukládání stránky…"
+},
+"s192": {
 "message": "Tuto stránku nelze uložit. Načtěte ji znovu a zkuste to ještě jednou."
+},
+"s193": {
+"message": "Uložit jako text"
+},
+"s194": {
+"message": "Délka"
+},
+"s195": {
+"message": "Panely"
+},
+"s196": {
+"message": "Uložit více panelů"
+},
+"s197": {
+"message": "Uložit vybrané panely"
+},
+"s198": {
+"message": "Uložit všechny panely v tomto okně"
+},
+"s199": {
+"message": "Ukládá se. Hotovo: {}"
+},
+"s200": {
+"message": "Uložené panely: {}"
+},
+"s201": {
+"message": "Uloženo: {}. Neuloženo: {}. Nejprve tyto panely otevřete nebo znovu načtěte."
+},
+"s202": {
+"message": "Žádné panely nelze uložit"
+},
+"s203": {
+"message": "Ukládání už probíhá. Zkuste to za chvíli."
+},
+"s204": {
+"message": "Získává se adresa ze stránky videa…"
 }
 }

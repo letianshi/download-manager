@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Hatályos: 2027-01-07
+Hatályos: 2027-01-08
 
 ## Röviden
 
@@ -64,6 +64,7 @@ A videók megtalálásához és a letöltések átvételéhez a bővítménynek 
 - E beállítások között vannak azoknak a webhelyeknek a nevei, ahol áthelyezte vagy elrejtette a gombot. A böngészőben maradnak, és a böngészőbővítmény eltávolításakor eltűnnek. Amit a megnyitott videókról feljegyez, a böngésző bezárásakor törlődik.
 - Amikor lejátszás közben ment videót, a böngészőbővítmény beolvassa az oldal által fogadott titkosítatlan kép- és hangadatokat, és átadja az appnak. Ezt csak a kiválasztott videónál teszi, és leáll, ha megállítja vagy bezárja az oldalt.
 - Ha weboldalt ment, a bővítmény beolvassa, amit az oldal abban a pillanatban mutat, a csak bejelentkezés után látható tartalmat is, és átadja az appnak. A hiányzó képeket és betűtípusokat az Ön bejelentkezése nélkül kéri le. Ellenőrizze a fájlt, mielőtt továbbadja.
+- Ha a Douyin olyan címet ad a bővítménynek, amely csak a saját lejátszójában működik, a bővítmény némított háttérlapon megnyitja a videó oldalát, kiolvassa onnan a rendes címet, majd bezárja a lapot.
 
 Mire szolgálnak az engedélyek:
 
@@ -103,6 +104,8 @@ A böngészőbővítmény privát ablakban nem működik, hacsak nem engedi a b�
 - Dalszöveg keresésekor a cím és – ha ismert – az előadó elküldésre kerül az lrclib.net oldalra. A leírások, hozzászólások és úszó hozzászólások a videó webhelyéről származnak.
 - Amíg az alkalmazás élő adásra vár, körülbelül percenként megkérdezi a webhelyet, hogy elkezdődött-e.
 - Ha megad egy címet az üzenetekhez, az alkalmazás minden befejezett vagy sikertelen letöltéskor elküldi oda a fájlnevet, a méretet, a webhely nevét és az eredményt. A választott szolgáltatás megőrizheti ezeket.
+- Ha bekapcsolja az automatikus feltöltést, az alkalmazás a kész fájlokat a megadott szerverre küldi. A szerver üzemeltetője láthatja őket. A jelszó a macOS kulcskarikájában van.
+- Ha egy fájl régi másolatát keresi, az alkalmazás elküldi a címét a web.archive.org oldalnak. Ez csak az Ön kérésére történik, és a bejelentkezést vagy aláírást tartalmazó címeket soha nem küldi el.
 - Ha bekapcsolja a nyilvános trackerlistát, az naponta egyszer letöltődik a GitHub webhelyéről. A privát torrentek nem használják.
 - Ha bekapcsolja a verzióellenőrzést, az app naponta egyszer lekérdezi a legújabb verziószámot a GitHub webhelyéről.
 - Az app frissítésekor az új verzió a GitHub oldaláról töltődik le. A videómotor a PyPI oldaláról töltődik le kattintásra, vagy naponta egyszer, ha ezt bekapcsolja.

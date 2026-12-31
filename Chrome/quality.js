@@ -161,7 +161,10 @@ function trackRows(plays,duration){
 }
 // 抖音、TikTok 各档完整文件。消息可能被网页伪造：只接受这两个网站自己的媒体服务器
 const clipSite=/(^|\.)(?:douyin|tiktok)\.com$/
+const heldClip=raw=>{try{const u=new URL(raw,'https://www.douyin.com');return /(^|\.)douyinvod\.com$/.test(u.hostname)&&(/-prime\./.test(u.hostname)||u.searchParams.get('tk')==='webid')}catch{return false}}
+const heldPost=x=>/^\d{10,25}$/.test(x?.id)&&Array.isArray(x.files)&&x.files.some(f=>Array.isArray(f?.urls)&&f.urls.some(heldClip))
 function clipURL(raw){
+ if(heldClip(raw))return
  try{
   const u=new URL(raw,'https://www.douyin.com')
   if(u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&u.href.length<=4000&&/\/video\/tos\//.test(u.pathname)&&!/\/media-(?:video|audio)-/.test(u.pathname)&&/(^|\.)(?:douyinvod\.com|zjcdn\.com|tiktok\.com|tiktokcdn(?:-[a-z]{2})?\.com)$/.test(u.hostname))return u.href

@@ -1013,3 +1013,100 @@ HDR 视频不能这样处理，颜色会变	Renkler değişeceği için HDR vide
 不能保存这个网页，请刷新后再试	Bu sayfa kaydedilemiyor. Yenileyip tekrar deneyin.
 @menuPage	Bu sayfayı Download Manager ile kaydet
 @menuPdf	Bu sayfayı Download Manager ile PDF olarak kaydet
+存成文字	Metin olarak kaydet
+已经是这种格式了	Dosya zaten bu biçimde
+把图片转成 JPEG	Resimleri JPEG’e dönüştür
+把图片转成 PNG	Resimleri PNG’ye dönüştür
+{} 分钟	{} dk
+{} 小时	{} sa
+最短	En kısa
+最长	En uzun
+时长	Süre
+不要 Shorts	Shorts’u atla
+下载后打包	İndirdikten sonra paketle
+不打包	Paketleme
+打包成漫画（CBZ）	Çizgi roman olarak paketle (CBZ)
+合成一个 PDF	Tek PDF’te birleştir
+只留在菜单栏，不在程序坞显示	Yalnızca menü çubuğunda göster, Dock’ta gösterme
+点菜单栏的图标，或再打开一次 Download Manager，就能回到主窗口。	Ana pencereye dönmek için menü çubuğu simgesini tıklayın veya Download Manager’ı yeniden açın.
+附一个播放列表文件（M3U），播放器按原来的顺序播放	Oynatıcılar sırayı korusun diye çalma listesi dosyası (M3U) ekle
+常用设置	Hazır ayarlar
+选择…	Seç…
+把现在的选项存成常用设置…	Geçerli seçenekleri hazır ayar olarak kaydet…
+起个名字。清晰度、格式、音轨和字幕都会记住，时间段不记。	Bir ad verin. Kalite, biçim, ses ve altyazı seçimleri saklanır, başlangıç ve bitiş saatleri saklanmaz.
+正在使用电池，接上电源后自动继续	Pille çalışıyor. Güce bağlanınca sürer
+用电池时	Pille çalışırken
+照常下载	İndirmeyi sürdür
+暂停下载	İndirmeleri duraklat
+电量低于 {}% 时暂停	%{} altında duraklat
+下载小窗口	Küçük pencere
+没有正在下载的任务	Hiçbir şey indirilmiyor
+还有 {} 个	{} tane daha
+自动上传…	Otomatik yükleme…
+自动上传	Otomatik yükleme
+合成有声书…	Sesli kitap oluştur…
+合成有声书	Sesli kitap oluştur
+把几个音频合成一个有声书（M4B），每个文件是一章。原文件会保留。	Ses dosyalarını tek bir sesli kitapta (M4B) birleştirir, her dosya bir bölüm olur. Asıl dosyalar korunur.
+章节名	Bölüm adı
+上移	Yukarı taşı
+下移	Aşağı taşı
+添加文件…	Dosya ekle…
+书名	Kitap adı
+作者	Yazar
+合成	Oluştur
+有的文件里没有声音	Dosyalardan birinde ses yok
+转换图片	Resmi dönüştür
+无法读取这张图片	Bu resim okunamıyor
+动图转换后不会动，所以没有转换	Hareketli resim hareketini kaybedeceği için dönüştürülmedi
+这个文件夹里没有图片	Bu klasörde resim yok
+有的图片无法读取，没有打包	Bazı resimler okunamadığı için paketleme yapılmadı
+做成播放列表文件…	Çalma listesi dosyası oluştur…
+上传到自己的服务器	Sunucunuza yükle
+去互联网档案馆找旧副本…	Internet Archive’da eski bir kopya ara…
+去互联网档案馆找旧副本	Internet Archive’da eski bir kopya ara
+会把这个网址发给 web.archive.org，只问这一次：	Bu adres yalnızca bu kez web.archive.org’a gönderilecek:
+正在查找旧副本…	Eski kopya aranıyor…
+找到了 {} 的副本	{} tarihli kopya bulundu
+内容可能和后来的不一样。	Sonraki sürümlerden farklı olabilir.
+下载这个副本	Bu kopyayı indir
+来自互联网档案馆	Internet Archive’dan
+互联网档案馆里没有这个文件	Internet Archive’da bu dosya yok
+互联网档案馆现在连不上，请稍后再试	Internet Archive’a şu anda ulaşılamıyor. Daha sonra deneyin.
+正在上传	Yükleniyor
+已上传	Yüklendi
+连不上服务器，稍后再传	Sunucuya ulaşılamıyor. Daha sonra yeniden denenecek.
+上传失败，连不上服务器	Yükleme başarısız. Sunucuya ulaşılamıyor.
+上传失败，用户名或密码不对	Yükleme başarısız. Kullanıcı adı veya parola yanlış.
+上传失败，没有写入权限	Yükleme başarısız. Orada yazma izniniz yok.
+上传失败，服务器上没有这个文件夹	Yükleme başarısız. Bu klasör sunucuda yok.
+上传失败，这个地址不支持 WebDAV	Yükleme başarısız. Bu adres WebDAV desteklemiyor.
+上传失败，服务器空间不足	Yükleme başarısız. Sunucuda yer kalmadı.
+上传失败，服务器的证书不受信任	Yükleme başarısız. Sunucunun sertifikasına güvenilmiyor.
+上传失败，找不到文件	Yükleme başarısız. Dosya bulunamadı.
+请检查地址	Adresi denetleyin
+可以上传。服务器上多了一个测试文件，可以删掉。	Yükleme çalışıyor. Sunucuya bir deneme dosyası eklendi. Silebilirsiniz.
+把下载好的文件传到自己的 NAS 或服务器，支持 WebDAV 和 SFTP。本机的文件会保留，服务器上的同名文件不会被覆盖。	Biten indirmeleri WebDAV veya SFTP ile kendi NAS’ınıza ya da sunucunuza gönderir. Bu Mac’teki dosyalar korunur, sunucudaki aynı adlı dosyaların üzerine hiçbir zaman yazılmaz.
+已保存在钥匙串	Anahtar Zinciri’nde kayıtlı
+SFTP 写成 sftp://主机/文件夹。没填密码时用这台 Mac 上的 SSH 密钥。密码存在 macOS 钥匙串。	SFTP için sftp://sunucu/klasör yazın. Parola yoksa bu Mac’teki SSH anahtarları kullanılır. Parolalar macOS Anahtar Zinciri’nde saklanır.
+http 不加密，只能用在自己家里的网络。	http şifreli değildir, bu yüzden yalnızca ev ağınızda kullanılabilir.
+下载完成后自动上传	İndirme bitince yükle
+这个网页里没有找到正文	Bu sayfada ana metin bulunamadı
+标签页	Sekmeler
+直播录制	Canlı kayıt
+录够就停	Şu süreden sonra dur
+只留最近	Yalnızca sonu sakla
+分成几个文件，每个	Dosyalara böl, her biri
+不分	Bölme
+只对正在直播的内容有用。分文件在录完以后进行，会放进一个文件夹。	Yalnızca canlı yayınlar için geçerlidir. Bölme kayıttan sonra yapılır ve dosyalar bir klasöre konur.
+字幕语言	Altyazı dilleri
+可以填几种语言，用逗号隔开，会都放进同一个视频；填 all 表示全部。留空时只要原来的声音，不要字幕。	Virgülle ayırarak birkaç dil yazabilirsiniz. Hepsi aynı videoya konur. “all” tüm diller demektir. Boş: özgün ses, altyazısız.
+保存多个标签页	Birden çok sekmeyi kaydet
+保存选中的标签页	Seçili sekmeleri kaydet
+保存这个窗口的全部标签页	Bu penceredeki tüm sekmeleri kaydet
+正在保存，已完成 {} 个	Kaydediliyor. Biten: {}
+已保存 {} 个标签页	Kaydedilen sekme: {}
+已保存 {} 个，没有保存 {} 个。请先打开或刷新这些标签页	Kaydedilen: {}. Kaydedilemeyen: {}. Önce bu sekmeleri açın veya yenileyin.
+没有可以保存的标签页	Kaydedilebilecek sekme yok
+正在保存，请稍后再试	Zaten kaydediliyor. Birazdan yeniden deneyin.
+正在从视频页取下载地址…	Adres videonun sayfasından alınıyor…
+@menuText	Bu sayfanın metnini Download Manager ile kaydet

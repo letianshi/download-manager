@@ -45,6 +45,7 @@ Choose Standard, Large or Extra large in **Options > General > Text size**, or p
 
 ## Known limits
 
+- The small window for running downloads stays above other windows. Its buttons are read with the name of the file.
 - The floating drop target takes links by dragging only. Use ⌘V or ⌘N instead.
 
 If something can’t be reached or is read incorrectly, please [open an issue](https://github.com/letianshi/download-manager/issues) and say which macOS version and assistive technology you use.

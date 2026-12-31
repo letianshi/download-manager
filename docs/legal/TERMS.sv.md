@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Gäller från: 2027-01-07
+Gäller från: 2027-01-08
 
 ## I korthet
 

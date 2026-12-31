@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Geldig vanaf: 2027-01-07
+Geldig vanaf: 2027-01-08
 
 ## In het kort
 
@@ -64,6 +64,7 @@ Om video’s te vinden en downloads over te nemen, heeft de extensie toegang nod
 - Bij deze instellingen horen de namen van sites waar je de knop hebt verplaatst of verborgen. Ze blijven in de browser en verdwijnen als je de extensie verwijdert. Wat ze over geopende video's noteert, wordt gewist als je de browser sluit.
 - Als je een video tijdens het afspelen bewaart, leest de extensie de onversleutelde video- en geluidsgegevens die de pagina ontvangt en geeft ze door aan de app. Dat gebeurt alleen voor de video die je hebt gekozen en stopt als je het stopt of de pagina sluit.
 - Als je een webpagina bewaart, leest de extensie wat de pagina op dat moment toont, ook inhoud die alleen na het inloggen zichtbaar is, en geeft die door aan de app. Ontbrekende afbeeldingen en lettertypen worden zonder jouw aanmelding opgehaald. Controleer het bestand voordat je het doorgeeft.
+- Als Douyin de extensie een adres geeft dat alleen in de eigen speler werkt, opent de extensie de pagina van die video in een gedempt tabblad op de achtergrond, leest daar het gewone adres en sluit het tabblad.
 
 Waar elke toestemming voor dient:
 
@@ -103,6 +104,8 @@ De extensie werkt niet in privévensters, tenzij je dat in de browserinstellinge
 - Bij het opzoeken van songteksten worden de titel en, indien bekend, de artiest naar lrclib.net gestuurd. Beschrijvingen, reacties en zwevende reacties komen van de site van de video.
 - Als de app op een livestream wacht, vraagt ze de site ongeveer één keer per minuut of die is begonnen.
 - Als je een adres voor berichten invoert, stuurt de app daar de bestandsnaam, grootte, sitenaam en het resultaat naartoe zodra een download klaar is of mislukt. De gekozen dienst kan dit bewaren.
+- Als je automatisch uploaden inschakelt, stuurt de app voltooide bestanden naar de server die je hebt ingevuld. Wie die server beheert, kan ze zien. Het wachtwoord staat in de macOS-sleutelhanger.
+- Als je een oude kopie van een bestand zoekt, stuurt de app het adres ervan naar web.archive.org. Dat gebeurt alleen als jij erom vraagt, en adressen met inloggegevens of een handtekening worden nooit verstuurd.
 - Als je de openbare trackerlijst aanzet, wordt die één keer per dag van GitHub gedownload. Privétorrents gebruiken die niet.
 - Als je de versiecontrole aanzet, vraagt de app GitHub één keer per dag naar het nieuwste versienummer.
 - Als je de app bijwerkt, wordt die van GitHub gedownload. De video-engine wordt van PyPI gedownload als je klikt, of één keer per dag als je dat aanzet.

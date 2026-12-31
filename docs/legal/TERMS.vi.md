@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Ngày có hiệu lực: 2027-01-07
+Ngày có hiệu lực: 2027-01-08
 
 ## Tóm tắt
 

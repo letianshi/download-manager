@@ -44,10 +44,12 @@ extension Model{
  }
  private func carry(_ id:UUID){
   guard let x=items.first(where:{$0.id==id}),let f=x.file else{return}
+  if let k=x.pack{process(x){[try Pictures.pack($0,k)]}}
   let act=prefs.after?[x.kind] ?? ""
   if FileTools.archive(f) != nil,prefs.unpack==true || act=="unpack"{process(x){_=try FileTools.unpack($0,Passwords.list);return[]}}
   switch act{
   case "music":if classify(f.lastPathComponent)=="音乐"{toMusic(x)}
+  case "jpg","png":if Pictures.fits(f){process(x){f in do{_=try Pictures.convert(f,act)}catch let e as FileTools.Problem where e.errorDescription=="已经是这种格式了"{};return[]}}
   case "open":NSWorkspace.shared.open(f)
   case "reveal":NSWorkspace.shared.activateFileViewerSelecting([f])
   case let s where s.hasPrefix("run:"):Shortcuts.shared.run(f,String(s.dropFirst(4)))
@@ -60,7 +62,7 @@ struct AfterPage:View{
  @ObservedObject var m:Model
  @ObservedObject var s=Shortcuts.shared
  private func choices(_ k:String)->[(String,String)]{
-  (k=="压缩文件" ? [("unpack","解压")]:[])+(k=="音乐" ? [("music","加入“音乐”应用")]:[])+[("open","打开"),("reveal","打开文件夹")]
+  (k=="压缩文件" ? [("unpack","解压")]:[])+(k=="音乐" ? [("music","加入“音乐”应用")]:[])+(["压缩文件","音乐","程序","视频"].contains(k) ? []:[("jpg","把图片转成 JPEG"),("png","把图片转成 PNG")])+[("open","打开"),("reveal","打开文件夹")]
  }
  var body:some View{
   VStack(alignment:.leading,spacing:10){
@@ -162,7 +164,7 @@ extension Mark{init(size:Int64){self.size=size>0 ? size:nil}}
 extension Model{
  @ViewBuilder func freshMenu(_ x:Item)->some View{
   if Fresh.fits(x){Toggle("有新版本时提醒我",isOn:Binding(get:{x.watch==true},set:{v in for y in self.selected.contains(x.id) ? self.chosen:[x] where Fresh.fits(y){if let i=self.items.firstIndex(where:{$0.id==y.id}){self.items[i].watch=v ? true:nil;self.items[i].looked=nil}};self.save()}))}
-  if let f=x.file,!f.hasDirectoryPath,["html","htm"].contains(f.pathExtension.lowercased()),x.note != tr("离线网站"){Button("存成 PDF"){self.process(x){[try FileTools.paper($0)]}}}
+  if let f=x.file,!f.hasDirectoryPath,["html","htm"].contains(f.pathExtension.lowercased()),x.note != tr("离线网站"){Button("存成 PDF"){self.process(x){[try FileTools.paper($0)]}};Button("存成文字"){self.process(x){[try FileTools.plainPage($0)]}}}
   if x.file.map({classify($0.lastPathComponent)=="音乐"})==true{Button("加入“音乐”应用"){for y in self.selected.contains(x.id) ? self.chosen:[x] where y.file.map({classify($0.lastPathComponent)=="音乐"})==true{self.toMusic(y)}}}
  }
 }

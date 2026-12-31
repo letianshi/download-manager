@@ -51,6 +51,8 @@ bash test.sh
 | Source/dashlive.py | 录制 DASH 直播 |
 | Source/aria.swift | 供 aria2 脚本使用的接口 |
 | Source/intents.swift、share.swift | 快捷指令和共享菜单 |
+| Source/make.swift, more.swift | 图片、CBZ、PDF、有声书、播放列表文件和上传地址（单独测试）；对应的窗口、常用设置、下载小窗口、上传、存成文字 |
+| Chrome/readable.js | 把网页变成 Markdown，应用也用它 |
 | aria2.patch | 对 aria2 的唯一一处改动 |
 | Source/transfer.py | 分段下载 |
 | Source/bridge.py | Chrome 与主程序之间的桥接 |

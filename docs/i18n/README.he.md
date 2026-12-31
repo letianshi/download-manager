@@ -1,12 +1,14 @@
 <div align="center">
 
-<h1><img src="../images/icon.png" width="112" alt=""><br>Download Manager<br><sup><sub>for macOS</sub></sup></h1>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="images/hero-he.webp" width="900" alt="Download Manager for macOS"></a>
 
-<span dir="rtl">**מנהל הורדות חינמי ל-Mac.**<br>שמרו סרטונים מהרשת באיכות שתבחרו והמשיכו הורדות גדולות מהמקום שבו נעצרו.</span>
+<h3 dir="rtl">מנהל הורדות חינמי ל-Mac</h3>
 
-<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-he.webp" height="60" alt="הורדה ל-Mac"></a>
+<span dir="rtl">שמרו סרטונים מהרשת באיכות שתבחרו והמשיכו הורדות גדולות מהמקום שבו נעצרו.</span>
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-he.webp" height="54" alt="הורדה ל-Mac"></a>
+
+<sub>macOS 14+ · Apple silicon · Intel · <span dir="rtl">חינם לשימוש לא מסחרי</span></sub>
 
 <p align="center" dir="ltr"><a href="../../README.md">English</a> ·
 <b>עברית</b> ·
@@ -39,44 +41,51 @@
 
 </details>
 
-<img src="../images/demo-video-en.gif" width="900" alt="שמרו את הסרטון שאתם צופים בו">
+<br>
+
+<h3 dir="rtl">שמרו את הסרטון שאתם צופים בו</h3>
+
+<span dir="rtl">הפעילו אותו, לחצו על הלחצן שעל הנגן ובחרו איכות.</span>
+
+<img src="../images/demo-video-en.webp" width="900" alt="שמרו את הסרטון שאתם צופים בו">
 
 <sub><span dir="rtl">הוקלט ביישום עם סרט לדוגמה. ההורדה עצמה מוצגת בהילוך מהיר.</span></sub>
 
-<table dir="rtl">
-<tr>
-<td align="center" valign="top" width="25%"><img src="../images/number-connections.svg" height="48" alt="32"><br>חיבורים לקובץ אחד</td>
-<td align="center" valign="top" width="25%"><img src="../images/number-accounts.svg" height="48" alt="0"><br>חשבונות, פרסומות ומעקב</td>
-<td align="center" valign="top" width="25%"><img src="../images/number-languages.svg" height="48" alt="32"><br>שפות</td>
-<td align="center" valign="top" width="25%"><img src="../images/number-price.svg" height="48" alt="0"><br><b>חינם</b><br>לשימוש לא מסחרי</td>
-</tr>
-</table>
+<br><br>
 
-[מה אפשר לעשות איתו](#use) · [התקנת Download Manager](#install) · [תכונות](#features) · [מגבלות](#limits) · [שאלות נפוצות](#faq) · [תיעוד](#documentation)
+<h3 dir="rtl">השלימו הורדות גדולות בלי להתחיל מחדש</h3>
+
+<span dir="rtl">ה-Wi-Fi נותק או שה-Mac נכנס לשינה? היישום ממשיך בעצמו. אפשר גם להשהות ולחזור מאוחר יותר. אם פג תוקפו של קישור, הדביקו קישור חדש והמשיכו מאותה נקודה.</span>
+
+<img src="../images/demo-resume-en.webp" width="900" alt="השלימו הורדות גדולות בלי להתחיל מחדש">
+
+<br><br>
+
+<a id="speed"></a>
+
+<h3 dir="rtl">כמה זה מהיר?</h3>
+
+<span dir="rtl">האתר מתיר 4 מ״ב לשנייה לכל חיבור</span>
+
+<img src="../images/speed-each.svg" width="900" alt="Download Manager 1.8 seconds, web browser 12.7 seconds">
+
+<span dir="rtl">ללא הגבלה לכל חיבור, 20 מ״ב לשנייה בסך הכול</span>
+
+<img src="../images/speed-all.svg" width="900" alt="Download Manager 2.6 seconds, web browser 3.1 seconds">
+
+<sub><span dir="rtl">מספר השניות להורדת אותו קובץ של 48 מ״ב ב־Mac אחד, חציון של שלוש מדידות. כחול: Download Manager עם 8 חיבורים. אפור: דפדפן. נמדד עם שרת בדיקה על אותו Mac. באתרים אמיתיים התוצאות שונות.<br>חיבורים נוספים עוזרים רק כשהאתר מגביל כל חיבור. אם המגבלה היא חיבור האינטרנט שלכם, הרווח קטן.</span></sub>
+
+<br><br>
+
+<h3 dir="rtl">מורידים רק את הקבצים שצריך</h3>
+
+<span dir="rtl"><b>שולחים קישורים מהטלפון</b> דרך רשת ה-Wi-Fi שלכם</span><br><span dir="rtl"><b>רואים מה הורדתם</b>, והנתונים נשארים רק ב-Mac שלכם</span>
+
+<img src="../images/more-en.webp" width="900" alt="כך זה נראה">
 
 </div>
 
 <div dir="rtl">
-
-<a id="use"></a>
-
-## מה אפשר לעשות איתו
-
-### שמרו את הסרטון שאתם צופים בו
-
-הפעילו אותו, לחצו על הלחצן שעל הנגן ובחרו איכות.
-
-### השלימו הורדות גדולות בלי להתחיל מחדש
-
-ה-Wi-Fi נותק או שה-Mac נכנס לשינה? היישום ממשיך בעצמו. אפשר גם להשהות ולחזור מאוחר יותר. אם פג תוקפו של קישור, הדביקו קישור חדש והמשיכו מאותה נקודה.
-
-<div align="center">
-
-<img src="../images/demo-resume-en.gif" width="900" alt="השלימו הורדות גדולות בלי להתחיל מחדש">
-
-</div>
-
-### רעיונות נוספים
 
 - **שמרו כל מה שיש בדף.** היישום מציג את התמונות, הסרטונים והקבצים שבדף, ואתם מסמנים את הרצויים.
 - **עקבו אחרי פודקאסט, ערוץ או פלייליסט.** הירשמו פעם אחת, ופרקים חדשים יורדים כל עוד היישום פתוח.
@@ -87,39 +96,31 @@
 - **להשאיר את זה ל־NAS.** מתקינים שם את השרת הקטן. ה־Mac או הטלפון שולחים את הקישורים, וההורדה נמשכת גם כשה־Mac כבוי.
 - **האזנה בטלפון.** הוסיפו שמע ווידאו שהורדו לערוץ פודקאסט שרק הרשת שלכם יכולה להגיע אליו.
 
-<a id="look"></a>
+<details>
+<summary><b>תכונות</b></summary>
 
-## כך זה נראה
+<br>
 
-<table dir="rtl">
-<tr>
-<td width="50%" valign="top"><img src="../images/progress-en.webp" alt=""><br><b>רואים כל חיבור</b>, עם המהירות והזמן שנותר</td>
-<td width="50%" valign="top"><img src="../images/video-en.webp" alt=""><br><b>בוחרים איכות</b> ישירות על הסרטון</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="../images/pick-en.webp" alt=""><br><b>מורידים רק את הקבצים שצריך</b> מ-GitHub, מ-Hugging Face ועוד</td>
-<td width="50%" valign="top"><img src="../images/feeds-en.webp" alt=""><br><b>עוקבים אחרי פודקאסטים וערוצים</b> ומקבלים פרקים חדשים אוטומטית</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="../images/phone-en.webp" alt=""><br><b>שולחים קישורים מהטלפון</b> דרך רשת ה-Wi-Fi שלכם</td>
-<td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>רואים מה הורדתם</b>, והנתונים נשארים רק ב-Mac שלכם</td>
-</tr>
-</table>
+- **מהיר.** מפצל קבצים גדולים למקטעים, עד 32 חיבורים לקובץ.
+- **הורדה:** כמה כתובות לקובץ אחד, תורים ותזמון, קישורים מרובים וממוספרים, Metalink, BitTorrent וקישורי magnet, בדיקת MD5 ו-SHA.
+- **מקורות:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, לכידת אתרים ותוספים.
+- **וידאו ושמע:** הקלטת שידורי HLS/DASH חיים, קטעים, כתוביות, פלייליסטים, M4A ו-MP3, דחיסת HEVC, GIF וכתוביות מדיבור ב-Mac שלכם (macOS 26 ואילך).
+- **ארגון ואוטומציה:** קטגוריות, שמות אוטומטיים, כללי אתרים, חילוץ ארכיונים, איתור כפילויות, מינויים, הגבלת מהירות לפי שעה, קיצורים וגיבוי הגדרות.
+- **שליטה:** טלפון, שורת פקודה, עוזרי AI (MCP) וסקריפטים של aria2. בתחילה הכול כבוי.
+- **ועוד:** החלפת קבצים עם מכשירים קרובים (LocalSend), הורדת גלריות תמונות, הוצאת קבצים בודדים מ־ZIP ברשת, תרגום כתוביות ב־Mac (‏macOS 15 ואילך), פיצול סרטונים לפי פרקים, יצירת טורנטים והורדה רק דרך VPN.
+- ממתין לתחילת שידורים חיים עתידיים, מאחד כמה קטעים, מתאים סרטון לגודל ושומר מילים לשירים, תיאורים ומידע לספריית מדיה.
+- משתמש בכמה רשתות יחד, מפעיל תורים לפי יום בשבוע, מגביל הורדות לכל אתר ושולח הודעה בסיום.
+- תגיות, פעולות מהירות עם ⌘K, קיצורי מקשים שפועלים בכל יישום ומצב איטי כשאחרים צריכים את הרשת.
+- משהה כשהדיסק מלא או מנותק, ממשיך מעצמו ומגבה את רשימת ההורדות.
+- עורך כתוביות, חותך ומסובב סרטונים, מסיר קטעי שקט, מוצא מה נאמר בסרטון ושומר צ׳אט חי.
+- מוריד תיקיות FTP ואתר שלמות עם המבנה שלהן, ויכול לשמור רק את הפרקים האחרונים של מינוי.
+- שומר דפי אינטרנט כקובץ אחד או כ־PDF, ובשמירה חוזרת של אתר מוריד רק את מה שהשתנה.
+- מאט כשיישומים אחרים משתמשים ברשת, מקבץ הורדות, משנה שמות של כמה קבצים ובודק קובצי ארכיון.
+- מעלה קבצים שהסתיימו ל־NAS או לשרת שלך, שומר כמה פסי קול ומגביל הקלטות של שידורים חיים.
+- יוצר ספרים קוליים, קומיקס ופלייליסטים, ממיר תמונות ושומר את הטקסט של דפי אינטרנט.
+- **פרטי.** בלי חשבון, בלי פרסומות ובלי ניתוח שימוש. התוסף אינו קורא קובצי Cookie.
 
-<a id="speed"></a>
-
-## כמה זה מהיר?
-
-<table dir="rtl">
-<tr>
-<td align="center" valign="top" width="50%"><img src="../images/speed-each.svg" width="420" alt="Download Manager 1.8 seconds, web browser 12.7 seconds"><br><b>האתר מתיר 4 מ״ב לשנייה לכל חיבור</b></td>
-<td align="center" valign="top" width="50%"><img src="../images/speed-all.svg" width="420" alt="Download Manager 2.6 seconds, web browser 3.1 seconds"><br><b>ללא הגבלה לכל חיבור, 20 מ״ב לשנייה בסך הכול</b></td>
-</tr>
-</table>
-
-מספר השניות להורדת אותו קובץ של 48 מ״ב ב־Mac אחד, חציון של שלוש מדידות. כחול: Download Manager עם 8 חיבורים. אפור: דפדפן. נמדד עם שרת בדיקה על אותו Mac. באתרים אמיתיים התוצאות שונות.
-
-חיבורים נוספים עוזרים רק כשהאתר מגביל כל חיבור. אם המגבלה היא חיבור האינטרנט שלכם, הרווח קטן.
+</details>
 
 <a id="install"></a>
 
@@ -154,36 +155,6 @@ curl -fsSL https://github.com/letianshi/download-manager/raw/main/install.sh | b
 1. יש לפתוח את Chrome, להדביק chrome://extensions בשורת הכתובת וללחוץ Return.
 2. יש להפעיל ”מצב מפתח“ בראש הדף ולהשאיר אותו פעיל.
 3. יש לגרור את התיקייה Download Manager Extension מה‑Finder אל הדף.
-
-<a id="features"></a>
-
-## תכונות
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/main-he-dark.webp">
-  <img src="images/main-he.webp" width="900" alt="Download Manager">
-</picture>
-
-</div>
-
-- **מהיר.** מפצל קבצים גדולים למקטעים, עד 32 חיבורים לקובץ.
-- **הורדה:** כמה כתובות לקובץ אחד, תורים ותזמון, קישורים מרובים וממוספרים, Metalink, BitTorrent וקישורי magnet, בדיקת MD5 ו-SHA.
-- **מקורות:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, לכידת אתרים ותוספים.
-- **וידאו ושמע:** הקלטת שידורי HLS/DASH חיים, קטעים, כתוביות, פלייליסטים, M4A ו-MP3, דחיסת HEVC, GIF וכתוביות מדיבור ב-Mac שלכם (macOS 26 ואילך).
-- **ארגון ואוטומציה:** קטגוריות, שמות אוטומטיים, כללי אתרים, חילוץ ארכיונים, איתור כפילויות, מינויים, הגבלת מהירות לפי שעה, קיצורים וגיבוי הגדרות.
-- **שליטה:** טלפון, שורת פקודה, עוזרי AI (MCP) וסקריפטים של aria2. בתחילה הכול כבוי.
-- **ועוד:** החלפת קבצים עם מכשירים קרובים (LocalSend), הורדת גלריות תמונות, הוצאת קבצים בודדים מ־ZIP ברשת, תרגום כתוביות ב־Mac (‏macOS 15 ואילך), פיצול סרטונים לפי פרקים, יצירת טורנטים והורדה רק דרך VPN.
-- ממתין לתחילת שידורים חיים עתידיים, מאחד כמה קטעים, מתאים סרטון לגודל ושומר מילים לשירים, תיאורים ומידע לספריית מדיה.
-- משתמש בכמה רשתות יחד, מפעיל תורים לפי יום בשבוע, מגביל הורדות לכל אתר ושולח הודעה בסיום.
-- תגיות, פעולות מהירות עם ⌘K, קיצורי מקשים שפועלים בכל יישום ומצב איטי כשאחרים צריכים את הרשת.
-- משהה כשהדיסק מלא או מנותק, ממשיך מעצמו ומגבה את רשימת ההורדות.
-- עורך כתוביות, חותך ומסובב סרטונים, מסיר קטעי שקט, מוצא מה נאמר בסרטון ושומר צ׳אט חי.
-- מוריד תיקיות FTP ואתר שלמות עם המבנה שלהן, ויכול לשמור רק את הפרקים האחרונים של מינוי.
-- שומר דפי אינטרנט כקובץ אחד או כ־PDF, ובשמירה חוזרת של אתר מוריד רק את מה שהשתנה.
-- מאט כשיישומים אחרים משתמשים ברשת, מקבץ הורדות, משנה שמות של כמה קבצים ובודק קובצי ארכיון.
-- **פרטי.** בלי חשבון, בלי פרסומות ובלי ניתוח שימוש. התוסף אינו קורא קובצי Cookie.
 
 <a id="limits"></a>
 

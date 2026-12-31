@@ -35,6 +35,9 @@
 "menuPdf": {
 "message": "Save this page as a PDF with Download Manager"
 },
+"menuText": {
+"message": "Save the text of this page with Download Manager"
+},
 "s0": {
 "message": "Downloads"
 },
@@ -96,519 +99,558 @@
 "message": "Resume Download"
 },
 "s20": {
-"message": "Confirm"
+"message": "Completed"
 },
 "s21": {
-"message": "Checking"
+"message": "Confirm"
 },
 "s22": {
-"message": "Connections: {}"
+"message": "Checking"
 },
 "s23": {
-"message": "About {}"
+"message": "Connections: {}"
 },
 "s24": {
-"message": "Unknown"
+"message": "About {}"
 },
 "s25": {
-"message": "Video"
+"message": "Unknown"
 },
 "s26": {
-"message": "Connection"
+"message": "Video"
 },
 "s27": {
-"message": "Show"
+"message": "Connection"
 },
 "s28": {
-"message": "Don't show"
+"message": "Show"
 },
 "s29": {
-"message": "Yes"
+"message": "Don't show"
 },
 "s30": {
-"message": "No"
+"message": "Yes"
 },
 "s31": {
-"message": "later"
+"message": "No"
 },
 "s32": {
-"message": "Do nothing"
+"message": "later"
 },
 "s33": {
-"message": "Copy Diagnostics"
+"message": "Do nothing"
 },
 "s34": {
-"message": "Take over common files"
+"message": "Copy Diagnostics"
 },
 "s35": {
-"message": "Show the download panel on web videos"
+"message": "Take over common files"
 },
 "s36": {
-"message": "Show a download button when several links are selected"
+"message": "Show the download panel on web videos"
 },
 "s37": {
-"message": "Mini video panel"
+"message": "Show a download button when several links are selected"
 },
 "s38": {
-"message": "Reset position"
+"message": "Mini video panel"
 },
 "s39": {
-"message": "Use one connection for browser sessions"
+"message": "Reset position"
 },
 "s40": {
-"message": "Customize the video panel"
+"message": "Use one connection for browser sessions"
 },
 "s41": {
-"message": "Formats to show"
+"message": "Customize the video panel"
 },
 "s42": {
-"message": "Empty shows all"
+"message": "Formats to show"
 },
 "s43": {
-"message": "Separate with spaces, e.g. mp4 webm hls dash. Streams also accept m3u8 and mpd."
+"message": "Empty shows all"
 },
 "s44": {
-"message": "Hide regular videos under"
+"message": "Separate with spaces, e.g. mp4 webm hls dash. Streams also accept m3u8 and mpd."
 },
 "s45": {
-"message": "KB"
+"message": "Hide regular videos under"
 },
 "s46": {
-"message": "Files of unknown size are still shown."
+"message": "KB"
 },
 "s47": {
-"message": "Position"
+"message": "Files of unknown size are still shown."
 },
 "s48": {
-"message": "Top right"
+"message": "Position"
 },
 "s49": {
-"message": "Top left"
+"message": "Top right"
 },
 "s50": {
-"message": "Save and apply"
+"message": "Top left"
 },
 "s51": {
-"message": "Connecting…"
+"message": "Save and apply"
 },
 "s52": {
-"message": "Videos on this page"
+"message": "Connecting…"
 },
 "s53": {
-"message": "Check the format names"
+"message": "Videos on this page"
 },
 "s54": {
-"message": "Saved"
+"message": "Check the format names"
 },
 "s55": {
-"message": "Connected to Download Manager · Option-click a link to download with Chrome"
+"message": "Saved"
 },
 "s56": {
-"message": "Show the video panel on this site again"
+"message": "Connected to Download Manager · Option-click a link to download with Chrome"
 },
 "s57": {
-"message": "Restored. Reload the page to see it."
+"message": "Show the video panel on this site again"
 },
 "s58": {
-"message": "Offered by the page"
+"message": "Restored. Reload the page to see it."
 },
 "s59": {
-"message": "Sent to Download Manager"
+"message": "Offered by the page"
 },
 "s60": {
-"message": "The link changed or sending failed. Open this panel again."
-},
-"s61": {
-"message": "This media is protected and cannot be downloaded."
-},
-"s62": {
-"message": "Separate download"
-},
-"s63": {
-"message": "No need to play. You can close the page once Download Manager has the download."
-},
-"s64": {
-"message": "Reload the video page and try again."
-},
-"s65": {
-"message": "Find available qualities"
-},
-"s66": {
-"message": "Checking…"
-},
-"s67": {
-"message": "{} Click to try again."
-},
-"s68": {
-"message": "Best quality"
-},
-"s69": {
-"message": "Send to Download Manager"
-},
-"s70": {
-"message": "Sent"
-},
-"s71": {
-"message": "Sending failed. Try again."
-},
-"s72": {
-"message": "Reload the page, play the video, then open this panel again."
-},
-"s73": {
-"message": "Ask the site for qualities"
-},
-"s74": {
-"message": "merged into MP4"
-},
-"s75": {
-"message": "Copied"
-},
-"s76": {
-"message": "Video quality"
-},
-"s77": {
-"message": "Sending failed. Click to try again."
-},
-"s78": {
-"message": "Browser"
-},
-"s79": {
-"message": "Download with Chrome using your current sign-in"
-},
-"s80": {
-"message": "Not saved"
-},
-"s81": {
-"message": "Sign in again at {}, then continue. Progress is kept."
-},
-"s82": {
-"message": "I signed in, continue"
-},
-"s83": {
-"message": "Checking the file version…"
-},
-"s84": {
-"message": "Open this panel again and retry"
-},
-"s85": {
-"message": "Unknown quality"
-},
-"s86": {
-"message": "The site asks for sign-in or verification. No downloadable quality was found."
-},
-"s87": {
-"message": "The video page redirected. The link may have expired or need sign-in."
-},
-"s88": {
-"message": "The site refused access to the video."
-},
-"s89": {
-"message": "Too many requests. Try again later."
-},
-"s90": {
-"message": "This page is not supported."
-},
-"s91": {
-"message": "This video is copy-protected. Download Manager does not download it."
-},
-"s92": {
-"message": "Checking qualities timed out. Try again later."
-},
-"s93": {
-"message": "No audio and video formats that can be merged were found."
-},
-"s94": {
-"message": "Could not get the video qualities. Check the link and your access to the site."
-},
-"s95": {
-"message": "Player video stream"
-},
-"s96": {
-"message": "{} stream"
-},
-"s97": {
-"message": "Picture only. Reload the page for the full video."
-},
-"s98": {
-"message": "Length {}"
-},
-"s99": {
-"message": "Download Manager: Download this video"
-},
-"s100": {
-"message": "Download this video"
-},
-"s101": {
-"message": "Hide panel"
-},
-"s102": {
 "message": "Sent to Download Manager"
 },
+"s61": {
+"message": "The link changed or sending failed. Open this panel again."
+},
+"s62": {
+"message": "This media is protected and cannot be downloaded."
+},
+"s63": {
+"message": "Separate download"
+},
+"s64": {
+"message": "No need to play. You can close the page once Download Manager has the download."
+},
+"s65": {
+"message": "Reload the video page and try again."
+},
+"s66": {
+"message": "Find available qualities"
+},
+"s67": {
+"message": "Checking…"
+},
+"s68": {
+"message": "{} Click to try again."
+},
+"s69": {
+"message": "Best quality"
+},
+"s70": {
+"message": "Send to Download Manager"
+},
+"s71": {
+"message": "Sent"
+},
+"s72": {
+"message": "Sending failed. Try again."
+},
+"s73": {
+"message": "Reload the page, play the video, then open this panel again."
+},
+"s74": {
+"message": "Ask the site for qualities"
+},
+"s75": {
+"message": "merged into MP4"
+},
+"s76": {
+"message": "Copied"
+},
+"s77": {
+"message": "Video quality"
+},
+"s78": {
+"message": "Sending failed. Click to try again."
+},
+"s79": {
+"message": "Browser"
+},
+"s80": {
+"message": "Download with Chrome using your current sign-in"
+},
+"s81": {
+"message": "Not saved"
+},
+"s82": {
+"message": "Sign in again at {}, then continue. Progress is kept."
+},
+"s83": {
+"message": "I signed in, continue"
+},
+"s84": {
+"message": "Checking the file version…"
+},
+"s85": {
+"message": "Open this panel again and retry"
+},
+"s86": {
+"message": "Unknown quality"
+},
+"s87": {
+"message": "The site asks for sign-in or verification. No downloadable quality was found."
+},
+"s88": {
+"message": "The video page redirected. The link may have expired or need sign-in."
+},
+"s89": {
+"message": "The site refused access to the video."
+},
+"s90": {
+"message": "Too many requests. Try again later."
+},
+"s91": {
+"message": "This page is not supported."
+},
+"s92": {
+"message": "This video is copy-protected. Download Manager does not download it."
+},
+"s93": {
+"message": "Checking qualities timed out. Try again later."
+},
+"s94": {
+"message": "No audio and video formats that can be merged were found."
+},
+"s95": {
+"message": "Could not get the video qualities. Check the link and your access to the site."
+},
+"s96": {
+"message": "Player video stream"
+},
+"s97": {
+"message": "{} stream"
+},
+"s98": {
+"message": "Picture only. Reload the page for the full video."
+},
+"s99": {
+"message": "Length {}"
+},
+"s100": {
+"message": "Download Manager: Download this video"
+},
+"s101": {
+"message": "Download this video"
+},
+"s102": {
+"message": "Hide panel"
+},
 "s103": {
-"message": "Sending failed. Check Download Manager."
+"message": "Sent to Download Manager"
 },
 "s104": {
-"message": "Could not start. Try again."
+"message": "Sending failed. Check Download Manager."
 },
 "s105": {
-"message": "Save while playing"
+"message": "Could not start. Try again."
 },
 "s106": {
-"message": "Plays muted and fast, stops when saved"
+"message": "Save while playing"
 },
 "s107": {
-"message": "Now playing {}"
+"message": "Plays muted and fast, stops when saved"
 },
 "s108": {
-"message": "Checking the player…"
+"message": "Now playing {}"
 },
 "s109": {
-"message": "no need to keep playing"
+"message": "Checking the player…"
 },
 "s110": {
-"message": "Checking qualities…"
+"message": "no need to keep playing"
 },
 "s111": {
-"message": "The video changed. Choose again."
+"message": "Checking qualities…"
 },
 "s112": {
-"message": "Full video"
+"message": "The video changed. Choose again."
 },
 "s113": {
-"message": "May be picture or sound only"
+"message": "Full video"
 },
 "s114": {
-"message": "Asking the site for qualities…"
+"message": "May be picture or sound only"
 },
 "s115": {
-"message": "The main video on this page is not the one playing. An ad may be playing."
+"message": "Asking the site for qualities…"
 },
 "s116": {
-"message": "Download Manager found no complete file or quality list."
+"message": "The main video on this page is not the one playing. An ad may be playing."
 },
 "s117": {
-"message": "Check qualities again"
+"message": "Download Manager found no complete file or quality list."
 },
 "s118": {
-"message": "Your format or size settings hide all sources."
+"message": "Check qualities again"
 },
 "s119": {
-"message": "No downloadable video was found. Play the video first, or reload the page and try again."
+"message": "Your format or size settings hide all sources."
 },
 "s120": {
-"message": "Find more qualities"
+"message": "No downloadable video was found. Play the video first, or reload the page and try again."
 },
 "s121": {
-"message": "Ask the site"
+"message": "Find more qualities"
 },
 "s122": {
-"message": "No cookies or links"
+"message": "Ask the site"
 },
 "s123": {
-"message": "Copy failed"
+"message": "No cookies or links"
 },
 "s124": {
-"message": "Saved {}"
+"message": "Copy failed"
 },
 "s125": {
-"message": "Missing {} to {}. Download Manager will go back for this part automatically."
+"message": "Saved {}"
 },
 "s126": {
-"message": "Fetching the video. Do not close or reload the page."
+"message": "Missing {} to {}. Download Manager will go back for this part automatically."
 },
 "s127": {
-"message": "Stop saving"
+"message": "Fetching the video. Do not close or reload the page."
 },
 "s128": {
-"message": "Discards what was saved"
+"message": "Stop saving"
 },
 "s129": {
-"message": "Saving {}"
+"message": "Discards what was saved"
 },
 "s130": {
-"message": "Exit full screen"
+"message": "Saving {}"
 },
 "s131": {
-"message": "Full screen"
+"message": "Exit full screen"
 },
 "s132": {
-"message": "Fills the page if unavailable"
+"message": "Full screen"
 },
 "s133": {
-"message": "Use the full panel"
+"message": "Fills the page if unavailable"
 },
 "s134": {
-"message": "Use the mini panel"
+"message": "Use the full panel"
 },
 "s135": {
-"message": "All sites"
+"message": "Use the mini panel"
 },
 "s136": {
-"message": "Hide this panel"
+"message": "All sites"
 },
 "s137": {
-"message": "This page only"
+"message": "Hide this panel"
 },
 "s138": {
-"message": "Never show on this site"
+"message": "This page only"
 },
 "s139": {
-"message": "Download selected links with Download Manager ({})"
+"message": "Never show on this site"
 },
 "s140": {
-"message": "The video is copy-protected. Stopped, nothing saved."
+"message": "Download selected links with Download Manager ({})"
 },
 "s141": {
-"message": "The video is over 2 GB. Stopped."
+"message": "The video is copy-protected. Stopped, nothing saved."
 },
 "s142": {
-"message": "The page switched to another video. Stopped."
+"message": "The video is over 2 GB. Stopped."
 },
 "s143": {
-"message": "Stopped"
+"message": "The page switched to another video. Stopped."
 },
 "s144": {
-"message": "Saving failed. Try again."
+"message": "Stopped"
 },
 "s145": {
-"message": "Sending to Download Manager"
+"message": "Saving failed. Try again."
 },
 "s146": {
-"message": "Sent. Confirm the download in Download Manager."
+"message": "Sending to Download Manager"
 },
 "s147": {
-"message": "Fetching in parts failed. Retrying in one piece."
+"message": "Sent. Confirm the download in Download Manager."
 },
 "s148": {
-"message": "The Download Manager app was not found. Reinstall it."
+"message": "Fetching in parts failed. Retrying in one piece."
 },
 "s149": {
-"message": "Not connected to Download Manager. Open the Download Manager app once."
+"message": "The Download Manager app was not found. Reinstall it."
 },
 "s150": {
 "message": "Not connected to Download Manager. Open the Download Manager app once."
 },
 "s151": {
-"message": "Fast, in parts"
+"message": "Not connected to Download Manager. Open the Download Manager app once."
 },
 "s152": {
-"message": "Small players: {}"
+"message": "Fast, in parts"
 },
 "s153": {
-"message": "Click to change"
+"message": "Small players: {}"
 },
 "s154": {
-"message": "Fetches in small players at the bottom left. Confirm in Download Manager when done."
+"message": "Click to change"
 },
 "s155": {
-"message": "YouTube asks for sign-in, so separate download is unavailable. Use “Save while playing” above."
+"message": "Fetches in small players at the bottom left. Confirm in Download Manager when done."
 },
 "s156": {
-"message": "{}"
+"message": "YouTube asks for sign-in, so separate download is unavailable. Use “Save while playing” above."
 },
 "s157": {
-"message": "✓ {}"
+"message": "{}"
 },
 "s158": {
-"message": "Default"
+"message": "✓ {}"
 },
 "s159": {
-"message": "With a fast connection, more players are usually faster but use more memory and bandwidth. Use fewer if quality drops or parts are fetched again. Short videos use fewer automatically."
+"message": "Default"
 },
 "s160": {
-"message": "waiting for the ad to end"
+"message": "With a fast connection, more players are usually faster but use more memory and bandwidth. Use fewer if quality drops or parts are fetched again. Short videos use fewer automatically."
 },
 "s161": {
-"message": "The connection to Download Manager was lost. Check the download list and try again."
+"message": "waiting for the ad to end"
 },
 "s162": {
-"message": "Transfer finished. See the result in Download Manager."
+"message": "The connection to Download Manager was lost. Check the download list and try again."
 },
 "s163": {
-"message": "Copy"
+"message": "Transfer finished. See the result in Download Manager."
 },
 "s164": {
-"message": "Highest"
+"message": "Copy"
 },
 "s165": {
-"message": "Quality"
+"message": "Highest"
 },
 "s166": {
-"message": "When I click the video panel"
+"message": "Quality"
 },
 "s167": {
-"message": "Choose the quality each time"
+"message": "When I click the video panel"
 },
 "s168": {
-"message": "Download the highest quality right away"
+"message": "Choose the quality each time"
 },
 "s169": {
-"message": "Custom"
+"message": "Download the highest quality right away"
 },
 "s170": {
-"message": "Large"
+"message": "Custom"
 },
 "s171": {
-"message": "Download list"
+"message": "Large"
 },
 "s172": {
-"message": "Collapse"
+"message": "Download list"
 },
 "s173": {
-"message": "OK"
+"message": "Collapse"
 },
 "s174": {
-"message": "Accept"
+"message": "OK"
 },
 "s175": {
-"message": "Decline"
+"message": "Accept"
 },
 "s176": {
-"message": "Send"
+"message": "Decline"
 },
 "s177": {
-"message": "Automatic"
+"message": "Send"
 },
 "s178": {
-"message": "Updates"
+"message": "Automatic"
 },
 "s179": {
-"message": "Cover"
+"message": "Updates"
 },
 "s180": {
-"message": "Save"
+"message": "Cover"
 },
 "s181": {
-"message": "Restore"
+"message": "Save"
 },
 "s182": {
-"message": "Tags"
+"message": "Restore"
 },
 "s183": {
-"message": "Format"
+"message": "Tags"
 },
 "s184": {
-"message": "Start"
+"message": "Format"
 },
 "s185": {
-"message": "All"
+"message": "Start"
 },
 "s186": {
-"message": "The publisher doesn’t allow saving this video, so Download Manager won’t download it."
+"message": "All"
 },
 "s187": {
-"message": "Keep this page open and don’t reload it until the download finishes."
+"message": "The publisher doesn’t allow saving this video, so Download Manager won’t download it."
 },
 "s188": {
-"message": "Save as PDF"
+"message": "Keep this page open and don’t reload it until the download finishes."
 },
 "s189": {
-"message": "Save this page"
+"message": "Save as PDF"
 },
 "s190": {
-"message": "Saving the page…"
+"message": "Save this page"
 },
 "s191": {
+"message": "Saving the page…"
+},
+"s192": {
 "message": "This page can’t be saved. Reload it and try again."
+},
+"s193": {
+"message": "Save as text"
+},
+"s194": {
+"message": "Length"
+},
+"s195": {
+"message": "Tabs"
+},
+"s196": {
+"message": "Save several tabs"
+},
+"s197": {
+"message": "Save selected tabs"
+},
+"s198": {
+"message": "Save all tabs in this window"
+},
+"s199": {
+"message": "Saving. Done: {}"
+},
+"s200": {
+"message": "Tabs saved: {}"
+},
+"s201": {
+"message": "Saved: {}. Not saved: {}. Open or reload those tabs first."
+},
+"s202": {
+"message": "There are no tabs that can be saved"
+},
+"s203": {
+"message": "Already saving. Try again in a moment."
+},
+"s204": {
+"message": "Getting the download address from the video’s page…"
 }
 }

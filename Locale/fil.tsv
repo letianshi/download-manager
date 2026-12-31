@@ -1013,3 +1013,100 @@ HDR 视频不能这样处理，颜色会变	Hindi puwedeng iproseso nang ganito 
 不能保存这个网页，请刷新后再试	Hindi ma-save ang page na ito. I-reload ito at subukan ulit.
 @menuPage	I-save ang page na ito gamit ang Download Manager
 @menuPdf	I-save ang page na ito bilang PDF gamit ang Download Manager
+存成文字	I-save bilang teksto
+已经是这种格式了	Nasa ganitong format na ang file
+把图片转成 JPEG	I-convert ang mga larawan sa JPEG
+把图片转成 PNG	I-convert ang mga larawan sa PNG
+{} 分钟	{} min
+{} 小时	{} oras
+最短	Pinakamaikli
+最长	Pinakamahaba
+时长	Haba
+不要 Shorts	Laktawan ang Shorts
+下载后打包	Pagsamahin pagkatapos mag-download
+不打包	Huwag pagsamahin
+打包成漫画（CBZ）	Gawing komiks (CBZ)
+合成一个 PDF	Pagsamahin sa isang PDF
+只留在菜单栏，不在程序坞显示	Ipakita lang sa menu bar, hindi sa Dock
+点菜单栏的图标，或再打开一次 Download Manager，就能回到主窗口。	Para bumalik sa pangunahing window, i-click ang icon sa menu bar o buksan muli ang Download Manager.
+附一个播放列表文件（M3U），播放器按原来的顺序播放	Magdagdag ng playlist file (M3U) para manatili ang pagkakasunod-sunod
+常用设置	Mga preset
+选择…	Pumili…
+把现在的选项存成常用设置…	I-save ang kasalukuyang opsyon bilang preset…
+起个名字。清晰度、格式、音轨和字幕都会记住，时间段不记。	Bigyan ito ng pangalan. Tatandaan ang kalidad, format, audio at subtitle, pero hindi ang oras ng simula at tapos.
+正在使用电池，接上电源后自动继续	Naka-baterya. Magpapatuloy kapag nakasaksak na
+用电池时	Kapag naka-baterya
+照常下载	Ituloy ang pag-download
+暂停下载	I-pause ang mga download
+电量低于 {}% 时暂停	I-pause kapag mababa sa {}%
+下载小窗口	Maliit na window
+没有正在下载的任务	Walang dina-download
+还有 {} 个	{} pa
+自动上传…	Awtomatikong pag-upload…
+自动上传	Awtomatikong pag-upload
+合成有声书…	Gumawa ng audiobook…
+合成有声书	Gumawa ng audiobook
+把几个音频合成一个有声书（M4B），每个文件是一章。原文件会保留。	Pinagsasama ang mga audio file sa isang audiobook (M4B) na may isang kabanata bawat file. Mananatili ang mga orihinal.
+章节名	Pangalan ng kabanata
+上移	Itaas
+下移	Ibaba
+添加文件…	Magdagdag ng mga file…
+书名	Pamagat ng aklat
+作者	May-akda
+合成	Gumawa
+有的文件里没有声音	Walang tunog ang isa sa mga file
+转换图片	I-convert ang larawan
+无法读取这张图片	Hindi mabasa ang larawang ito
+动图转换后不会动，所以没有转换	Mawawala ang galaw ng animated na larawan kaya hindi ito na-convert
+这个文件夹里没有图片	Walang larawan sa folder na ito
+有的图片无法读取，没有打包	May mga larawang hindi mabasa kaya walang pinagsama
+做成播放列表文件…	Gumawa ng playlist file…
+上传到自己的服务器	I-upload sa sarili mong server
+去互联网档案馆找旧副本…	Maghanap ng lumang kopya sa Internet Archive…
+去互联网档案馆找旧副本	Maghanap ng lumang kopya sa Internet Archive
+会把这个网址发给 web.archive.org，只问这一次：	Ipapadala ang address na ito sa web.archive.org, ngayon lang:
+正在查找旧副本…	Naghahanap ng lumang kopya…
+找到了 {} 的副本	May nakitang kopya mula {}
+内容可能和后来的不一样。	Maaaring iba ito sa mga sumunod na bersyon.
+下载这个副本	I-download ang kopyang ito
+来自互联网档案馆	Mula sa Internet Archive
+互联网档案馆里没有这个文件	Wala sa Internet Archive ang file na ito
+互联网档案馆现在连不上，请稍后再试	Hindi maabot ang Internet Archive ngayon. Subukan ulit mamaya.
+正在上传	Nag-a-upload
+已上传	Na-upload na
+连不上服务器，稍后再传	Hindi maabot ang server. Susubukan ulit mamaya.
+上传失败，连不上服务器	Hindi na-upload. Hindi maabot ang server.
+上传失败，用户名或密码不对	Hindi na-upload. Mali ang username o password.
+上传失败，没有写入权限	Hindi na-upload. Wala kang pahintulot na magsulat doon.
+上传失败，服务器上没有这个文件夹	Hindi na-upload. Wala sa server ang folder na iyon.
+上传失败，这个地址不支持 WebDAV	Hindi na-upload. Hindi sinusuportahan ng address na ito ang WebDAV.
+上传失败，服务器空间不足	Hindi na-upload. Wala nang espasyo ang server.
+上传失败，服务器的证书不受信任	Hindi na-upload. Hindi pinagkakatiwalaan ang certificate ng server.
+上传失败，找不到文件	Hindi na-upload. Hindi makita ang file.
+请检查地址	Suriin ang address
+可以上传。服务器上多了一个测试文件，可以删掉。	Gumagana ang pag-upload. May idinagdag na test file sa server. Puwede mo itong burahin.
+把下载好的文件传到自己的 NAS 或服务器，支持 WebDAV 和 SFTP。本机的文件会保留，服务器上的同名文件不会被覆盖。	Ipinapadala ang mga natapos na download sa iyong NAS o server gamit ang WebDAV o SFTP. Mananatili ang mga file sa Mac na ito, at hindi kailanman papatungan ang mga kapangalang file sa server.
+已保存在钥匙串	Naka-save sa Keychain
+SFTP 写成 sftp://主机/文件夹。没填密码时用这台 Mac 上的 SSH 密钥。密码存在 macOS 钥匙串。	Para sa SFTP, gamitin ang sftp://host/folder. Kung walang password, gagamitin ang mga SSH key sa Mac na ito. Nasa macOS Keychain ang mga password.
+http 不加密，只能用在自己家里的网络。	Hindi naka-encrypt ang http kaya sa home network mo lang ito magagamit.
+下载完成后自动上传	Mag-upload kapag tapos na ang download
+这个网页里没有找到正文	Walang nakitang pangunahing teksto sa page na ito
+标签页	Mga tab
+直播录制	Pag-record ng live
+录够就停	Huminto pagkalipas ng
+只留最近	Itago lang ang huling
+分成几个文件，每个	Hatiin sa mga file na
+不分	Huwag hatiin
+只对正在直播的内容有用。分文件在录完以后进行，会放进一个文件夹。	Para lang sa mga live stream. Hinahati pagkatapos mag-record at inilalagay ang mga file sa isang folder.
+字幕语言	Mga wika ng subtitle
+可以填几种语言，用逗号隔开，会都放进同一个视频；填 all 表示全部。留空时只要原来的声音，不要字幕。	Puwedeng maglagay ng ilang wika na pinaghihiwalay ng kuwit. Mapupunta lahat sa iisang video. “all” para sa lahat. Kung blangko: orihinal na tunog, walang subtitle.
+保存多个标签页	Mag-save ng ilang tab
+保存选中的标签页	I-save ang mga napiling tab
+保存这个窗口的全部标签页	I-save ang lahat ng tab sa window na ito
+正在保存，已完成 {} 个	Nagse-save. Tapos na: {}
+已保存 {} 个标签页	Na-save na tab: {}
+已保存 {} 个，没有保存 {} 个。请先打开或刷新这些标签页	Na-save: {}. Hindi na-save: {}. Buksan o i-reload muna ang mga tab na iyon.
+没有可以保存的标签页	Walang tab na puwedeng i-save
+正在保存，请稍后再试	Nagse-save na. Subukan ulit maya-maya.
+正在从视频页取下载地址…	Kinukuha ang address mula sa page ng video…
+@menuText	I-save ang teksto ng page na ito gamit ang Download Manager

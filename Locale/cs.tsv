@@ -1013,3 +1013,100 @@ HDR 视频不能这样处理，颜色会变	HDR videa takto zpracovat nejde, zm�
 不能保存这个网页，请刷新后再试	Tuto stránku nelze uložit. Načtěte ji znovu a zkuste to ještě jednou.
 @menuPage	Uložit tuto stránku pomocí Download Manager
 @menuPdf	Uložit tuto stránku jako PDF pomocí Download Manager
+存成文字	Uložit jako text
+已经是这种格式了	Soubor už je v tomto formátu
+把图片转成 JPEG	Převést obrázky na JPEG
+把图片转成 PNG	Převést obrázky na PNG
+{} 分钟	{} min
+{} 小时	{} h
+最短	Nejkratší
+最长	Nejdelší
+时长	Délka
+不要 Shorts	Vynechat Shorts
+下载后打包	Zabalit po stažení
+不打包	Nebalit
+打包成漫画（CBZ）	Zabalit jako komiks (CBZ)
+合成一个 PDF	Sloučit do jednoho PDF
+只留在菜单栏，不在程序坞显示	Zobrazovat jen v řádku nabídek, ne v Docku
+点菜单栏的图标，或再打开一次 Download Manager，就能回到主窗口。	Do hlavního okna se vrátíte kliknutím na ikonu v řádku nabídek nebo novým otevřením Download Manager.
+附一个播放列表文件（M3U），播放器按原来的顺序播放	Přidat soubor seznamu (M3U), aby přehrávače zachovaly pořadí
+常用设置	Předvolby
+选择…	Vybrat…
+把现在的选项存成常用设置…	Uložit současné volby jako předvolbu…
+起个名字。清晰度、格式、音轨和字幕都会记住，时间段不记。	Zadejte název. Kvalita, formát, zvuk a titulky se zapamatují, čas začátku a konce ne.
+正在使用电池，接上电源后自动继续	Na baterii. Bude pokračovat po připojení napájení
+用电池时	Na baterii
+照常下载	Stahovat dál
+暂停下载	Pozastavit stahování
+电量低于 {}% 时暂停	Pozastavit pod {} %
+下载小窗口	Malé okno
+没有正在下载的任务	Nic se nestahuje
+还有 {} 个	Další: {}
+自动上传…	Automatické nahrávání…
+自动上传	Automatické nahrávání
+合成有声书…	Vytvořit audioknihu…
+合成有声书	Vytvořit audioknihu
+把几个音频合成一个有声书（M4B），每个文件是一章。原文件会保留。	Sloučí zvukové soubory do jedné audioknihy (M4B) s kapitolou pro každý soubor. Originály zůstanou.
+章节名	Název kapitoly
+上移	Posunout nahoru
+下移	Posunout dolů
+添加文件…	Přidat soubory…
+书名	Název knihy
+作者	Autor
+合成	Vytvořit
+有的文件里没有声音	Jeden ze souborů nemá zvuk
+转换图片	Převést obrázek
+无法读取这张图片	Tento obrázek nelze přečíst
+动图转换后不会动，所以没有转换	Animovaný obrázek by ztratil pohyb, proto nebyl převeden
+这个文件夹里没有图片	V této složce nejsou žádné obrázky
+有的图片无法读取，没有打包	Některé obrázky nelze přečíst, proto se nic nezabalilo
+做成播放列表文件…	Vytvořit soubor seznamu…
+上传到自己的服务器	Nahrát na váš server
+去互联网档案馆找旧副本…	Hledat starou kopii v Internet Archive…
+去互联网档案馆找旧副本	Hledat starou kopii v Internet Archive
+会把这个网址发给 web.archive.org，只问这一次：	Tato adresa se odešle na web.archive.org, jen tentokrát:
+正在查找旧副本…	Hledá se stará kopie…
+找到了 {} 的副本	Nalezena kopie z {}
+内容可能和后来的不一样。	Může se lišit od pozdějších verzí.
+下载这个副本	Stáhnout tuto kopii
+来自互联网档案馆	Z Internet Archive
+互联网档案馆里没有这个文件	Internet Archive tento soubor nemá
+互联网档案馆现在连不上，请稍后再试	Internet Archive teď není dostupný. Zkuste to později.
+正在上传	Nahrává se
+已上传	Nahráno
+连不上服务器，稍后再传	Server není dostupný. Zkusí se to později.
+上传失败，连不上服务器	Nahrání selhalo. Server není dostupný.
+上传失败，用户名或密码不对	Nahrání selhalo. Nesprávné uživatelské jméno nebo heslo.
+上传失败，没有写入权限	Nahrání selhalo. Nemáte tam oprávnění k zápisu.
+上传失败，服务器上没有这个文件夹	Nahrání selhalo. Tato složka na serveru neexistuje.
+上传失败，这个地址不支持 WebDAV	Nahrání selhalo. Tato adresa nepodporuje WebDAV.
+上传失败，服务器空间不足	Nahrání selhalo. Na serveru došlo místo.
+上传失败，服务器的证书不受信任	Nahrání selhalo. Certifikát serveru není důvěryhodný.
+上传失败，找不到文件	Nahrání selhalo. Soubor nelze najít.
+请检查地址	Zkontrolujte adresu
+可以上传。服务器上多了一个测试文件，可以删掉。	Nahrávání funguje. Na server byl přidán zkušební soubor. Můžete ho smazat.
+把下载好的文件传到自己的 NAS 或服务器，支持 WebDAV 和 SFTP。本机的文件会保留，服务器上的同名文件不会被覆盖。	Odesílá dokončené soubory na váš NAS nebo server přes WebDAV nebo SFTP. Soubory v tomto Macu zůstanou a soubory se stejným názvem na serveru se nikdy nepřepíšou.
+已保存在钥匙串	Uloženo v Klíčence
+SFTP 写成 sftp://主机/文件夹。没填密码时用这台 Mac 上的 SSH 密钥。密码存在 macOS 钥匙串。	Pro SFTP použijte sftp://hostitel/složka. Bez hesla se použijí SSH klíče tohoto Macu. Hesla jsou uložena v Klíčence macOS.
+http 不加密，只能用在自己家里的网络。	http není šifrované, proto ho lze použít jen v domácí síti.
+下载完成后自动上传	Nahrát po dokončení stahování
+这个网页里没有找到正文	Na této stránce nebyl nalezen hlavní text
+标签页	Panely
+直播录制	Záznam živého vysílání
+录够就停	Zastavit po
+只留最近	Ponechat jen posledních
+分成几个文件，每个	Rozdělit na soubory po
+不分	Nerozdělovat
+只对正在直播的内容有用。分文件在录完以后进行，会放进一个文件夹。	Platí jen pro živé vysílání. Rozdělí se po nahrání a soubory se uloží do složky.
+字幕语言	Jazyky titulků
+可以填几种语言，用逗号隔开，会都放进同一个视频；填 all 表示全部。留空时只要原来的声音，不要字幕。	Můžete uvést více jazyků oddělených čárkami. Všechny budou ve stejném videu. „all“ znamená všechny. Prázdné: původní zvuk bez titulků.
+保存多个标签页	Uložit více panelů
+保存选中的标签页	Uložit vybrané panely
+保存这个窗口的全部标签页	Uložit všechny panely v tomto okně
+正在保存，已完成 {} 个	Ukládá se. Hotovo: {}
+已保存 {} 个标签页	Uložené panely: {}
+已保存 {} 个，没有保存 {} 个。请先打开或刷新这些标签页	Uloženo: {}. Neuloženo: {}. Nejprve tyto panely otevřete nebo znovu načtěte.
+没有可以保存的标签页	Žádné panely nelze uložit
+正在保存，请稍后再试	Ukládání už probíhá. Zkuste to za chvíli.
+正在从视频页取下载地址…	Získává se adresa ze stránky videa…
+@menuText	Uložit text této stránky pomocí Download Manager

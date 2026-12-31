@@ -8,7 +8,7 @@
 
 <!--/nav-->
 
-Gäller från: 2027-01-07
+Gäller från: 2027-01-08
 
 ## I korthet
 
@@ -64,6 +64,7 @@ För att hitta videor och ta över hämtningar behöver tillägget åtkomst till
 - Inställningarna omfattar namnen på webbplatser där du har flyttat eller dolt knappen. De finns kvar i webbläsaren och försvinner när du tar bort webbläsartillägget. Det som antecknas om öppna videor raderas när du stänger webbläsaren.
 - När du sparar en video medan den spelas läser webbläsartillägget de okrypterade video- och ljuddata som sidan tar emot och skickar dem till appen. Det sker bara för videon du har valt och slutar när du stoppar det eller stänger sidan.
 - Om du väljer att spara en webbsida läser tillägget det som sidan visar just då, även innehåll som bara syns efter inloggning, och skickar det till appen. Bilder och typsnitt som saknas hämtas utan din inloggning. Kontrollera filen innan du delar den.
+- Om Douyin ger tillägget en adress som bara fungerar i den egna spelaren öppnar tillägget videons sida i en tystad flik i bakgrunden, läser den vanliga adressen där och stänger fliken.
 
 Vad varje behörighet används till:
 
@@ -103,6 +104,8 @@ Webbläsartillägget fungerar inte i privata fönster om du inte tillåter det i
 - När låttext söks skickas titeln och, om den är känd, artisten till lrclib.net. Beskrivningar, kommentarer och svävande kommentarer kommer från videons webbplats.
 - När appen väntar på en livesändning frågar den webbplatsen ungefär en gång i minuten om den har börjat.
 - Om du anger en adress för meddelanden skickar appen filnamn, storlek, webbplatsens namn och resultat dit varje gång en hämtning blir klar eller misslyckas. Tjänsten du valt kan spara uppgifterna.
+- Om du slår på automatisk uppladdning skickar appen färdiga filer till den server du har angett. Den som driver servern kan se dem. Lösenordet sparas i macOS nyckelring.
+- Om du söker efter en gammal kopia av en fil skickar appen filens adress till web.archive.org. Det sker bara när du ber om det, och adresser som innehåller inloggning eller signatur skickas aldrig.
 - Om du slår på den offentliga trackerlistan hämtas den från GitHub en gång om dagen. Privata torrenter använder den inte.
 - Om du slår på versionskontrollen frågar appen GitHub efter det senaste versionsnumret en gång om dagen.
 - När du uppdaterar appen hämtas den från GitHub. Videomotorn hämtas från PyPI när du klickar, eller en gång om dagen om du slår på det.

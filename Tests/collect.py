@@ -56,6 +56,7 @@ func classify(_ s:String)->String{"常规"}
 func bytes(_ n:Int64)->String{String(n)}
 struct Tracks:Codable,Hashable{var video:[URL]=[]}
 struct Cut:Codable,Hashable{var pattern:String,first:String?}
+struct Row:Codable{var id:UUID}
 enum Lost{static var gone=Set<UUID>(),note=""}
 '''+part('main.swift','struct Item: Codable','\n}\n')+'\n}\n'
     (D/'main.swift').write_text(stub+part('collect.swift','enum Moving{','extension Model{')+MAIN);X=D/'tool'

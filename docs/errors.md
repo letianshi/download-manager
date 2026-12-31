@@ -35,7 +35,7 @@ What has already arrived is kept in almost every case, so try **Resume** before 
 | “This site can’t be found. The address may be wrong or the site closed. You can also try another DNS server.” | The name in the address leads nowhere | Check the address for typing errors and open it in your browser |
 | “Can’t reach the proxy server. Check its address or turn the proxy off.” | The proxy you entered doesn't answer | Check Options → Connection. If you don't know what a proxy is, leave the field empty |
 | “The site’s security certificate isn’t valid.” | The encrypted connection can't be checked | Check the date and time of your Mac first. Networks at work or school and antivirus software can also cause it. If it's only this one site, better leave it |
-| The download is slow | The site limits the speed, or your connection is the limit | Compare with another site. See [How fast is it?](../README.md#how-fast-is-it) |
+| The download is slow | The site limits the speed, or your connection is the limit | Compare with another site. See [How fast is it?](../README.md#speed) |
 
 ## The disk
 
@@ -62,6 +62,7 @@ What has already arrived is kept in almost every case, so try **Resume** before 
 | “Could not merge the video. Check the link, your access or the media format.” | Picture or sound couldn't be fetched or joined | Reload the page and try another quality. If all of them fail, update the video engine under Help → Updates |
 | “The publisher doesn’t allow saving this video, so Download Manager won’t download it.” | On Telegram, a channel, group or person can turn off saving and forwarding | Ask the person who posted it |
 | “The page was closed or reloaded. Go back to it and download again.” | Some pages, such as Telegram in the browser, put the video together themselves. Download Manager can only read it while that page is open | Open the page again, play the video, and keep the page open until the download finishes |
+| “Start this download again from the original web page” | The file came through the browser, and the page or its address is no longer valid | Open the page again and use the button on the player. For Douyin see [Common questions](faq.md#videos-on-douyins-recommended-page) |
 | No button appears on the player | The page hasn't loaded the video yet, or the extension is off | Play the video and reload the page. See [Common questions](faq.md#no-download-button-on-a-page) |
 
 ## BitTorrent

@@ -1,12 +1,14 @@
 <div align="center">
 
-<h1><img src="../images/icon.png" width="112" alt=""><br>Download Manager<br><sup><sub>for macOS</sub></sup></h1>
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="images/hero-hu.webp" width="900" alt="Download Manager for macOS"></a>
 
-**Ingyenes letöltéskezelő Macre.**<br>Mentsen webes videókat a kívánt minőségben, és folytassa a nagy letöltéseket ott, ahol abbamaradtak.
+<h3>Ingyenes letöltéskezelő Macre</h3>
 
-<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-hu.webp" height="60" alt="Letöltés Macre"></a>
+Mentsen webes videókat a kívánt minőségben, és folytassa a nagy letöltéseket ott, ahol abbamaradtak.
 
-[![Release](https://img.shields.io/github/v/release/letianshi/download-manager?label=release&color=1f6feb)](https://github.com/letianshi/download-manager/releases/latest) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-1f2937) ![Apple silicon, Intel](https://img.shields.io/badge/Mac-Apple%20silicon%20%7C%20Intel-1f2937) ![Languages](https://img.shields.io/badge/languages-32-2e7d32) [![License](https://img.shields.io/badge/license-PolyForm%20Noncommercial-8a6d3b)](../../LICENSE)
+<a href="https://github.com/letianshi/download-manager/releases/latest"><img src="../images/buttons/download-hu.webp" height="54" alt="Letöltés Macre"></a>
+
+<sub>macOS 14+ · Apple silicon · Intel · Ingyenes nem kereskedelmi használatra</sub>
 
 <p align="center" dir="ltr"><a href="../../README.md">English</a> ·
 <b>Magyar</b> ·
@@ -39,42 +41,49 @@
 
 </details>
 
-<img src="../images/demo-video-en.gif" width="900" alt="Mentse el a videót, amelyet éppen néz">
+<br>
 
-<sub>Az appban, mintafilmmel készült felvétel. Maga a letöltés gyorsítva látható.</sub>
-
-<table>
-<tr>
-<td align="center" valign="top" width="25%"><img src="../images/number-connections.svg" height="48" alt="32"><br>kapcsolat egyetlen fájlhoz</td>
-<td align="center" valign="top" width="25%"><img src="../images/number-accounts.svg" height="48" alt="0"><br>fiók, hirdetés és követő</td>
-<td align="center" valign="top" width="25%"><img src="../images/number-languages.svg" height="48" alt="32"><br>nyelv</td>
-<td align="center" valign="top" width="25%"><img src="../images/number-price.svg" height="48" alt="0"><br><b>Ingyenes</b><br>nem kereskedelmi használatra</td>
-</tr>
-</table>
-
-[Mire használhatja](#use) · [A Download Manager telepítése](#install) · [Funkciók](#features) · [Korlátok](#limits) · [Gyakori kérdések](#faq) · [Dokumentáció](#documentation)
-
-</div>
-
-<a id="use"></a>
-
-## Mire használhatja
-
-### Mentse el a videót, amelyet éppen néz
+<h3>Mentse el a videót, amelyet éppen néz</h3>
 
 Indítsa el, kattintson a lejátszón lévő gombra, és válasszon minőséget.
 
-### Fejezze be a nagy letöltéseket újrakezdés nélkül
+<img src="../images/demo-video-en.webp" width="900" alt="Mentse el a videót, amelyet éppen néz">
+
+<sub>Az appban, mintafilmmel készült felvétel. Maga a letöltés gyorsítva látható.</sub>
+
+<br><br>
+
+<h3>Fejezze be a nagy letöltéseket újrakezdés nélkül</h3>
 
 Megszakadt a Wi-Fi, vagy elaludt a Mac? Az app magától folytatja. Szüneteltetheti is, és később visszatérhet. Ha egy link lejárt, illesszen be újat, és folytassa ugyanonnan.
 
-<div align="center">
+<img src="../images/demo-resume-en.webp" width="900" alt="Fejezze be a nagy letöltéseket újrakezdés nélkül">
 
-<img src="../images/demo-resume-en.gif" width="900" alt="Fejezze be a nagy letöltéseket újrakezdés nélkül">
+<br><br>
+
+<a id="speed"></a>
+
+<h3>Milyen gyors?</h3>
+
+A webhely kapcsolatonként 4 MB/s sebességet enged
+
+<img src="../images/speed-each.svg" width="900" alt="Download Manager 1.8 seconds, web browser 12.7 seconds">
+
+Nincs kapcsolatonkénti korlát, összesen 20 MB/s
+
+<img src="../images/speed-all.svg" width="900" alt="Download Manager 2.6 seconds, web browser 3.1 seconds">
+
+<sub>Ugyanannak a 48 MB-os fájlnak a letöltési ideje másodpercben egy Macen, három mérés mediánja. Kék: Download Manager 8 kapcsolattal. Szürke: webböngésző. Ugyanazon a Macen futó tesztkiszolgálóval mérve. A valódi webhelyek más eredményt adnak.<br>A több kapcsolat csak akkor segít, ha a webhely mindegyiket külön korlátozza. Ha az internetkapcsolata a szűk keresztmetszet, kicsi a nyereség.</sub>
+
+<br><br>
+
+<h3>Csak a szükséges fájlokat töltse le</h3>
+
+<b>Küldjön hivatkozást a telefonjáról</b> a saját Wi-Fi-hálózatán<br><b>Nézze meg, mit töltött le</b>, az adatok csak a Macjén vannak
+
+<img src="../images/more-en.webp" width="900" alt="Így néz ki">
 
 </div>
-
-### További ötletek
 
 - **Tartson meg mindent egy oldalról.** Felsorolja a képeket, videókat és fájlokat, Ön pedig bejelöli, amelyiket kéri.
 - **Kövessen egy podcastot, csatornát vagy lejátszási listát.** Elég egyszer feliratkozni, és az újdonságok letöltődnek, amíg az app nyitva van.
@@ -85,39 +94,31 @@ Megszakadt a Wi-Fi, vagy elaludt a Mac? Az app magától folytatja. Szüneteltet
 - **Bízza egy NAS-ra.** Telepítse rá a kis kiszolgálót. A hivatkozásokat a Mac vagy a telefon küldi, a letöltés pedig kikapcsolt Mac mellett is folytatódik.
 - **Hallgatás telefonon.** A kész hang- és videofájlokat olyan podcastcsatornához adhatja, amelyet csak a saját hálózata ér el.
 
-<a id="look"></a>
+<details>
+<summary><b>Funkciók</b></summary>
 
-## Így néz ki
+<br>
 
-<table>
-<tr>
-<td width="50%" valign="top"><img src="../images/progress-en.webp" alt=""><br><b>Minden kapcsolat látható</b>, a sebességgel és a hátralévő idővel</td>
-<td width="50%" valign="top"><img src="../images/video-en.webp" alt=""><br><b>Válasszon minőséget</b> közvetlenül a videón</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="../images/pick-en.webp" alt=""><br><b>Csak a szükséges fájlokat töltse le</b> a GitHub, a Hugging Face és más oldalakról</td>
-<td width="50%" valign="top"><img src="../images/feeds-en.webp" alt=""><br><b>Kövessen podcastokat és csatornákat</b>, az új részek maguktól érkeznek</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><img src="../images/phone-en.webp" alt=""><br><b>Küldjön hivatkozást a telefonjáról</b> a saját Wi-Fi-hálózatán</td>
-<td width="50%" valign="top"><img src="../images/stats-en.webp" alt=""><br><b>Nézze meg, mit töltött le</b>, az adatok csak a Macjén vannak</td>
-</tr>
-</table>
+- **Gyors.** Részekre bontja a nagy fájlokat, fájlonként legfeljebb 32 kapcsolattal.
+- **Letöltés:** több cím egy fájlhoz, várólisták és ütemező, kötegelt és számozott linkek, Metalink, BitTorrent és magnet linkek, MD5- és SHA-ellenőrzés.
+- **Források:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, webhelyletöltő és beépülő modulok.
+- **Videó és hang:** HLS/DASH élő adás rögzítése, kivágás, feliratok, lejátszási listák, M4A és MP3, HEVC-tömörítés, GIF, valamint feliratok beszédből a Macen (macOS 26 vagy újabb).
+- **Rendezés és automatizálás:** kategóriák, automatikus nevek, webhelyszabályok, kicsomagolás, duplikátumok keresése, feliratkozások, időszakos sebességkorlát, parancsok és a beállítások mentése.
+- **Vezérlés:** telefon, parancssor, MI-asszisztensek (MCP) és aria2-szkriptek. Alapból minden ki van kapcsolva.
+- **Továbbá:** fájlcsere közeli eszközökkel (LocalSend), képgalériák letöltése, egyes fájlok kivétele egy online ZIP-ből, feliratok fordítása a Macen (macOS 15 vagy újabb), videók felosztása fejezetenként, torrentek készítése és letöltés kizárólag VPN-en át.
+- Megvárja a meghirdetett élő adásokat, több részletet egyesít, adott méretre alakítja a videót, és menti a dalszövegeket, leírásokat és a médiatár adatait.
+- Több hálózatot használ egyszerre, a hét napjai szerint ütemezi a várólistákat, webhelyenként korlátozza a letöltéseket, és befejezéskor üzenetet küld.
+- Címkék, gyorsműveletek a ⌘K billentyűkkel, minden alkalmazásban működő billentyűparancsok és lassú mód, ha másoknak kell a hálózat.
+- Megtelt vagy leválasztott lemeznél szünetel, magától folytatja, és biztonsági másolatot készít a letöltési listáról.
+- Feliratokat szerkeszt, videót vág körbe és forgat, eltávolítja a csendes részeket, megtalálja az elhangzottakat, és menti az élő csevegést.
+- Teljes FTP- és webmappákat tölt le a szerkezetükkel együtt, és egy feliratkozásnál megtarthatja csak a legújabb epizódokat.
+- Weboldalakat ment egyetlen fájlba vagy PDF-be, és egy webhely újbóli mentésekor csak a változásokat tölti le.
+- Lassít, amikor más appok használják a hálózatot, csoportosítja a letöltéseket, átnevez több fájlt, és ellenőrzi a tömörített fájlokat.
+- A kész fájlokat feltölti a saját NAS-ára vagy szerverére, több hangsávot is megtart, és korlátozza az élő felvételeket.
+- Hangoskönyvet, képregényt és lejátszási listát készít, képeket alakít át, és menti a weboldalak szövegét.
+- **Magánszféra.** Nincs fiók, reklám és használatelemzés. A bővítmény nem olvassa a sütiket.
 
-<a id="speed"></a>
-
-## Milyen gyors?
-
-<table>
-<tr>
-<td align="center" valign="top" width="50%"><img src="../images/speed-each.svg" width="420" alt="Download Manager 1.8 seconds, web browser 12.7 seconds"><br><b>A webhely kapcsolatonként 4 MB/s sebességet enged</b></td>
-<td align="center" valign="top" width="50%"><img src="../images/speed-all.svg" width="420" alt="Download Manager 2.6 seconds, web browser 3.1 seconds"><br><b>Nincs kapcsolatonkénti korlát, összesen 20 MB/s</b></td>
-</tr>
-</table>
-
-Ugyanannak a 48 MB-os fájlnak a letöltési ideje másodpercben egy Macen, három mérés mediánja. Kék: Download Manager 8 kapcsolattal. Szürke: webböngésző. Ugyanazon a Macen futó tesztkiszolgálóval mérve. A valódi webhelyek más eredményt adnak.
-
-A több kapcsolat csak akkor segít, ha a webhely mindegyiket külön korlátozza. Ha az internetkapcsolata a szűk keresztmetszet, kicsi a nyereség.
+</details>
 
 <a id="install"></a>
 
@@ -148,36 +149,6 @@ Kövesse a Download Manager lépéseit a Chrome csatlakoztatásához:
 1. Nyissa meg a Chrome-ot, illessze be a címsorba: chrome://extensions, majd nyomja meg a Return billentyűt.
 2. Az oldal jobb felső részén kapcsolja be a „Fejlesztői mód” lehetőséget, és hagyja bekapcsolva.
 3. Húzza a Download Manager Extension mappát a Finderből az oldalra.
-
-<a id="features"></a>
-
-## Funkciók
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/main-hu-dark.webp">
-  <img src="images/main-hu.webp" width="900" alt="Download Manager">
-</picture>
-
-</div>
-
-- **Gyors.** Részekre bontja a nagy fájlokat, fájlonként legfeljebb 32 kapcsolattal.
-- **Letöltés:** több cím egy fájlhoz, várólisták és ütemező, kötegelt és számozott linkek, Metalink, BitTorrent és magnet linkek, MD5- és SHA-ellenőrzés.
-- **Források:** GitHub, Hugging Face, Internet Archive, Dropbox, Google Drive, pixeldrain, WebDAV, SFTP, webhelyletöltő és beépülő modulok.
-- **Videó és hang:** HLS/DASH élő adás rögzítése, kivágás, feliratok, lejátszási listák, M4A és MP3, HEVC-tömörítés, GIF, valamint feliratok beszédből a Macen (macOS 26 vagy újabb).
-- **Rendezés és automatizálás:** kategóriák, automatikus nevek, webhelyszabályok, kicsomagolás, duplikátumok keresése, feliratkozások, időszakos sebességkorlát, parancsok és a beállítások mentése.
-- **Vezérlés:** telefon, parancssor, MI-asszisztensek (MCP) és aria2-szkriptek. Alapból minden ki van kapcsolva.
-- **Továbbá:** fájlcsere közeli eszközökkel (LocalSend), képgalériák letöltése, egyes fájlok kivétele egy online ZIP-ből, feliratok fordítása a Macen (macOS 15 vagy újabb), videók felosztása fejezetenként, torrentek készítése és letöltés kizárólag VPN-en át.
-- Megvárja a meghirdetett élő adásokat, több részletet egyesít, adott méretre alakítja a videót, és menti a dalszövegeket, leírásokat és a médiatár adatait.
-- Több hálózatot használ egyszerre, a hét napjai szerint ütemezi a várólistákat, webhelyenként korlátozza a letöltéseket, és befejezéskor üzenetet küld.
-- Címkék, gyorsműveletek a ⌘K billentyűkkel, minden alkalmazásban működő billentyűparancsok és lassú mód, ha másoknak kell a hálózat.
-- Megtelt vagy leválasztott lemeznél szünetel, magától folytatja, és biztonsági másolatot készít a letöltési listáról.
-- Feliratokat szerkeszt, videót vág körbe és forgat, eltávolítja a csendes részeket, megtalálja az elhangzottakat, és menti az élő csevegést.
-- Teljes FTP- és webmappákat tölt le a szerkezetükkel együtt, és egy feliratkozásnál megtarthatja csak a legújabb epizódokat.
-- Weboldalakat ment egyetlen fájlba vagy PDF-be, és egy webhely újbóli mentésekor csak a változásokat tölti le.
-- Lassít, amikor más appok használják a hálózatot, csoportosítja a letöltéseket, átnevez több fájlt, és ellenőrzi a tömörített fájlokat.
-- **Magánszféra.** Nincs fiók, reklám és használatelemzés. A bővítmény nem olvassa a sütiket.
 
 <a id="limits"></a>
 

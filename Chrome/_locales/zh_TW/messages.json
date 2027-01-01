@@ -588,84 +588,87 @@
 "message": "儲存"
 },
 "s183": {
-"message": "復原"
+"message": "直播"
 },
 "s184": {
-"message": "標籤"
+"message": "復原"
 },
 "s185": {
-"message": "格式"
+"message": "標籤"
 },
 "s186": {
-"message": "開始"
+"message": "格式"
 },
 "s187": {
-"message": "全部"
+"message": "開始"
 },
 "s188": {
-"message": "發布者不允許儲存這部影片，Download Manager 不會下載。"
+"message": "全部"
 },
 "s189": {
-"message": "下載完成前，請不要關閉或重新載入這個網頁。"
+"message": "發布者不允許儲存這部影片，Download Manager 不會下載。"
 },
 "s190": {
-"message": "存成 PDF"
+"message": "下載完成前，請不要關閉或重新載入這個網頁。"
 },
 "s191": {
-"message": "儲存這個網頁"
+"message": "存成 PDF"
 },
 "s192": {
-"message": "正在儲存網頁…"
+"message": "儲存這個網頁"
 },
 "s193": {
-"message": "不能儲存這個網頁，請重新載入後再試"
+"message": "正在儲存網頁…"
 },
 "s194": {
-"message": "存成文字"
+"message": "不能儲存這個網頁，請重新載入後再試"
 },
 "s195": {
-"message": "長度"
+"message": "存成文字"
 },
 "s196": {
-"message": "還有 {} 個"
+"message": "長度"
 },
 "s197": {
-"message": "標籤頁"
+"message": "還有 {} 個"
 },
 "s198": {
-"message": "儲存多個標籤頁"
+"message": "標籤頁"
 },
 "s199": {
-"message": "儲存選取的標籤頁"
+"message": "儲存多個標籤頁"
 },
 "s200": {
-"message": "儲存這個視窗的全部標籤頁"
+"message": "儲存選取的標籤頁"
 },
 "s201": {
-"message": "正在儲存，已完成 {} 個"
+"message": "儲存這個視窗的全部標籤頁"
 },
 "s202": {
-"message": "已儲存 {} 個標籤頁"
+"message": "正在儲存，已完成 {} 個"
 },
 "s203": {
-"message": "已儲存 {} 個，沒有儲存 {} 個。請先打開或重新載入這些標籤頁"
+"message": "已儲存 {} 個標籤頁"
 },
 "s204": {
-"message": "沒有可以儲存的標籤頁"
+"message": "已儲存 {} 個，沒有儲存 {} 個。請先打開或重新載入這些標籤頁"
 },
 "s205": {
-"message": "正在儲存，請稍後再試"
+"message": "沒有可以儲存的標籤頁"
 },
 "s206": {
-"message": "正在從影片頁取得下載地址…"
+"message": "正在儲存，請稍後再試"
 },
 "s207": {
-"message": "傳送到"
+"message": "正在從影片頁取得下載地址…"
 },
 "s208": {
-"message": "檢查"
+"message": "傳送到"
 },
 "s209": {
+"message": "檢查"
+},
+"s210": {
 "message": "重試"
 }
 }

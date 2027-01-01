@@ -1176,3 +1176,12 @@ BT 下载不和这些地址连接。每行一个，可以写成 1.2.3.4、1.2.3.
 改动从下一次开始的 BT 下载生效。	Modificările se aplică torrentelor pornite de acum înainte.
 有 {} 行没有看懂，请检查	Rânduri neînțelese: {}. Verificați-le.
 没查到直播状态，正在重试	Nu s-a putut verifica dacă transmisia a început. Se încearcă din nou.
+主播还没开播。可以用“预约直播…”，开播后自动录制	Transmisiunea nu a început încă. Folosește „Înregistrează o transmisiune viitoare…” ca să fie înregistrată automat când începe.
+这个视频有版权加密，不能下载	Acest videoclip este protejat la copiere și nu poate fi descărcat
+这个视频在你所在的地区看不了	Acest videoclip nu este disponibil în regiunea ta
+网站要求登录或验证。请在浏览器里播放，再用扩展下载	Site-ul cere autentificare sau verificare. Redă videoclipul în browser, apoi descarcă-l cu extensia.
+这个视频已删除或不公开	Acest videoclip a fost șters sau este privat
+网站不再提供这个画质，请重新选择	Site-ul nu mai oferă această calitate. Alege din nou.
+网站只给了试听片段，完整的要在网站上付费	Site-ul oferă doar un fragment. Versiunea completă este contra cost pe site.
+等待重试	Se așteaptă o nouă încercare
+只逛起始页所在的网站，遵守 robots.txt。网页里链接到别处的文件也会列出。项目设置会保存在本机。	Vizitează doar site-ul paginii de pornire și respectă robots.txt. Sunt afișate și fișierele de pe alte site-uri către care duc paginile sale. Setările proiectului sunt salvate pe acest Mac.

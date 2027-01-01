@@ -588,84 +588,87 @@
 "message": "Bewaar"
 },
 "s183": {
-"message": "Herstel"
+"message": "Live"
 },
 "s184": {
-"message": "Tags"
+"message": "Herstel"
 },
 "s185": {
-"message": "Formaat"
+"message": "Tags"
 },
 "s186": {
-"message": "Start"
+"message": "Formaat"
 },
 "s187": {
-"message": "Alle"
+"message": "Start"
 },
 "s188": {
-"message": "De uitgever staat niet toe dat deze video wordt bewaard, dus Download Manager downloadt hem niet."
+"message": "Alle"
 },
 "s189": {
-"message": "Houd deze pagina open en laad hem niet opnieuw totdat de download klaar is."
+"message": "De uitgever staat niet toe dat deze video wordt bewaard, dus Download Manager downloadt hem niet."
 },
 "s190": {
-"message": "Bewaren als pdf"
+"message": "Houd deze pagina open en laad hem niet opnieuw totdat de download klaar is."
 },
 "s191": {
-"message": "Deze pagina bewaren"
+"message": "Bewaren als pdf"
 },
 "s192": {
-"message": "Pagina wordt bewaard…"
+"message": "Deze pagina bewaren"
 },
 "s193": {
-"message": "Deze pagina kan niet worden bewaard. Laad haar opnieuw en probeer het nog eens."
+"message": "Pagina wordt bewaard…"
 },
 "s194": {
-"message": "Bewaar als tekst"
+"message": "Deze pagina kan niet worden bewaard. Laad haar opnieuw en probeer het nog eens."
 },
 "s195": {
-"message": "Lengte"
+"message": "Bewaar als tekst"
 },
 "s196": {
-"message": "Nog {}"
+"message": "Lengte"
 },
 "s197": {
-"message": "Tabbladen"
+"message": "Nog {}"
 },
 "s198": {
-"message": "Bewaar meerdere tabbladen"
+"message": "Tabbladen"
 },
 "s199": {
-"message": "Bewaar geselecteerde tabbladen"
+"message": "Bewaar meerdere tabbladen"
 },
 "s200": {
-"message": "Bewaar alle tabbladen in dit venster"
+"message": "Bewaar geselecteerde tabbladen"
 },
 "s201": {
-"message": "Bewaren. Klaar: {}"
+"message": "Bewaar alle tabbladen in dit venster"
 },
 "s202": {
-"message": "Bewaarde tabbladen: {}"
+"message": "Bewaren. Klaar: {}"
 },
 "s203": {
-"message": "Bewaard: {}. Niet bewaard: {}. Open of herlaad die tabbladen eerst."
+"message": "Bewaarde tabbladen: {}"
 },
 "s204": {
-"message": "Er zijn geen tabbladen die bewaard kunnen worden"
+"message": "Bewaard: {}. Niet bewaard: {}. Open of herlaad die tabbladen eerst."
 },
 "s205": {
-"message": "Er wordt al bewaard. Probeer het zo opnieuw."
+"message": "Er zijn geen tabbladen die bewaard kunnen worden"
 },
 "s206": {
-"message": "Downloadadres ophalen van de videopagina…"
+"message": "Er wordt al bewaard. Probeer het zo opnieuw."
 },
 "s207": {
-"message": "Sturen naar"
+"message": "Downloadadres ophalen van de videopagina…"
 },
 "s208": {
-"message": "Controleren"
+"message": "Sturen naar"
 },
 "s209": {
+"message": "Controleren"
+},
+"s210": {
 "message": "Opnieuw proberen"
 }
 }

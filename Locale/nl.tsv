@@ -1176,3 +1176,12 @@ BT 下载不和这些地址连接。每行一个，可以写成 1.2.3.4、1.2.3.
 改动从下一次开始的 BT 下载生效。	Wijzigingen gelden voor torrents die je vanaf nu start.
 有 {} 行没有看懂，请检查	Niet begrepen regels: {}. Controleer ze.
 没查到直播状态，正在重试	Kan niet nagaan of de livestream is begonnen. Nieuwe poging.
+主播还没开播。可以用“预约直播…”，开播后自动录制	De livestream is nog niet begonnen. Gebruik ‘Toekomstige livestream opnemen…’ om hem automatisch op te nemen zodra hij begint.
+这个视频有版权加密，不能下载	Deze video is tegen kopiëren beveiligd en kan niet worden gedownload
+这个视频在你所在的地区看不了	Deze video is niet beschikbaar in jouw regio
+网站要求登录或验证。请在浏览器里播放，再用扩展下载	De site vraagt om inloggen of verificatie. Speel de video af in je browser en download hem daarna met de extensie.
+这个视频已删除或不公开	Deze video is verwijderd of privé
+网站不再提供这个画质，请重新选择	De site biedt deze kwaliteit niet meer aan. Kies opnieuw.
+网站只给了试听片段，完整的要在网站上付费	De site geeft alleen een fragment. Voor de volledige versie moet je op de site betalen.
+等待重试	Wacht op nieuwe poging
+只逛起始页所在的网站，遵守 robots.txt。网页里链接到别处的文件也会列出。项目设置会保存在本机。	Bezoekt alleen de site van de startpagina en volgt robots.txt. Bestanden op andere sites waarnaar de pagina’s linken, worden ook getoond. Projectinstellingen worden op deze Mac bewaard.

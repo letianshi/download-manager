@@ -542,7 +542,7 @@ chrome.webRequest.onHeadersReceived.addListener(d=>{
  if(/\.(m4s|ts|cmfv|cmfa)$/i.test(path)||/mp2t/.test(mime))return
  // 部分网站把播放清单套在图片里返回。经跳转取得的已在跳转时登记，这里只处理直接返回的
  const disguised=d.type==='xmlhttprequest'&&mime.startsWith('image/')&&!disguisedHops.has(d.requestId)&&(/\/hls\/[\w-]+$/i.test(path)&&!new URL(d.url).search||disguisedList(path))
- const kind=disguised||/mpegurl/.test(mime)||/\.m3u8$/i.test(path)?'HLS':/dash\+xml/.test(mime)||/\.mpd$/i.test(path)?'DASH':mime.startsWith('video/')||/\.(mp4|webm|mov|mkv|m4v|avi)$/i.test(path)?'视频':null
+ const kind=disguised||/mpegurl/.test(mime)||/\.m3u8$/i.test(path)?'HLS':/dash\+xml/.test(mime)||/\.mpd$/i.test(path)?'DASH':(mime==='video/x-flv'||/\.flv$/i.test(path))&&!header('content-length')&&!header('content-range')?'FLV':mime.startsWith('video/')||/\.(mp4|webm|mov|mkv|m4v|avi|flv)$/i.test(path)?'视频':null
  if(!kind)return
  recordVideo(d,kind,mime,Number(header('content-range').split('/')[1]||header('content-length')))
 },{urls:['http://*/*','https://*/*']},['responseHeaders'])
@@ -563,7 +563,7 @@ chrome.runtime.onMessage.addListener((msg,sender,reply)=>{
 // 网址里的⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠文件名是随机编号或通用名时，改用网页标题
 function titleName(name,title){
  const dot=name.lastIndexOf('.'),stem=dot>0?name.slice(0,dot):name,ext=dot>0?name.slice(dot):''
- const odd=/^(?:index|master|playlist|manifest|chunklist|prog_index|video|media|stream|play|movie|file|main|hls|output|source|default)$/i.test(stem)||/^[\d_-]+$/.test(stem)||/[\da-f]{8}-[\da-f]{4}-/i.test(stem)||(stem.match(/[a-z\d]{12,}/gi)||[]).some(x=>/\d/.test(x)&&/[a-z]/i.test(x))
+ const odd=/^(?:index|master|playlist|manifest|chunklist|prog_index|video|media|stream|play|live|movie|file|main|hls|output|source|default)$/i.test(stem)||/^[a-z]+[_-](?:master[_-])?(?:playlist|manifest|chunklist)$/i.test(stem)||/^[\d_-]+$/.test(stem)||/\d{10,}/.test(stem)||/\d{7,}\D+\d{7,}/.test(stem)||/^(?=.*\d)[\da-f]{6,}$/i.test(stem)||/[\da-f]{8}-[\da-f]{4}-/i.test(stem)||(stem.match(/[a-z\d]{12,}/gi)||[]).some(x=>/\d/.test(x)&&/[a-z]/i.test(x))
  const text=String(title||'').replace(/^\(\d+\+?\)\s*/,'').replace(/[\\/:\x00-\x1f]/g,'_').replace(/^[.\s]+/,'').trim()
  if(!odd||text.length<2||/^微博正文|^https?_/.test(text))return name
  return [...text].slice(0,50).join('').trim()+ext
@@ -576,14 +576,14 @@ function samePlayer(u,origin){
 function videoPayload(v,origin,height,title){
  const u=new URL(v.url)
  if(!/^https?:$/.test(u.protocol)||u.username||u.password||u.href.length>16000)throw Error('invalid video')
- const stream=v.kind==='PAGE'||v.kind==='HLS'||v.kind==='DASH'||/\.(mpd|m3u8)$/i.test(u.pathname)
+ const stream=v.kind==='PAGE'||v.kind==='HLS'||v.kind==='DASH'||v.kind==='FLV'||/\.(mpd|m3u8)$/i.test(u.pathname)
  let name=u.pathname.split('/').pop()
  try{name=decodeURIComponent(name)}catch{}
  name=(name||'video').replace(/[\\/:\x00-\x1f]/g,'_').replace(/^\.+/,'').slice(0,60)||'video'
  if(stream)name=name.replace(/\.[^.]+$/,'')+'.mp4'
  else if(!/\.(mp4|webm|mov|mkv|avi|m4v|ogv)$/i.test(name))name+=v.mime==='video/webm'?'.webm':'.mp4'
  if(new TextEncoder().encode(name).length>230)name='video.mp4'
- name=titleName(name,title)
+ name=titleName(v.live?'live.mp4':name,title)
  const quality=stream&&Number.isInteger(height)&&height>0&&height<=16384?height:undefined
  if(quality)name=name.replace(/\.mp4$/i,'-'+quality+'p.mp4')
  return {url:u.href,name,quality,video:true,stream,force:true,direct:true,session:!stream,anon:origin!==u.origin&&!samePlayer(u,origin),size:-1}
@@ -627,7 +627,7 @@ chrome.runtime.onMessage.addListener((msg,sender,reply)=>{
   if(page.incognito)return false
   const pageURL=(popup||sender.frameId===0)?page.url:sender.url
   const direct=mediaPage(v?.url||msg.url)
-  const payload=direct?pagePayload(direct,msg.height):pageStream(videoPayload(v||{url:msg.url,kind:msg.kind,mime:msg.mime},new URL(popup?page.url:sender.url).origin,msg.height,!popup&&typeof msg.title==='string'&&msg.title.trim()?msg.title.slice(0,200):page.title),pageURL)
+  const payload=direct?pagePayload(direct,msg.height):pageStream(videoPayload({...(v||{url:msg.url,kind:msg.kind,mime:msg.mime}),live:msg.live===true},new URL(popup?page.url:sender.url).origin,msg.height,!popup&&typeof msg.title==='string'&&msg.title.trim()?msg.title.slice(0,200):page.title),pageURL)
   // 与浏览器默认行为一致：跨站请求只带来源站点，不带路径；很多视频服务器没有来源会拒绝
   if(payload.stream&&!direct&&!payload.referer){
    const origin=new URL(pageURL).origin

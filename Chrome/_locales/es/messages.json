@@ -588,84 +588,87 @@
 "message": "Guardar"
 },
 "s183": {
-"message": "Restaurar"
+"message": "En directo"
 },
 "s184": {
-"message": "Etiquetas"
+"message": "Restaurar"
 },
 "s185": {
-"message": "Formato"
+"message": "Etiquetas"
 },
 "s186": {
-"message": "Empezar"
+"message": "Formato"
 },
 "s187": {
-"message": "Todos"
+"message": "Empezar"
 },
 "s188": {
-"message": "Quien publicó este video no permite guardarlo, así que Download Manager no lo descargará."
+"message": "Todos"
 },
 "s189": {
-"message": "Mantén esta página abierta y no la recargues hasta que termine la descarga."
+"message": "Quien publicó este video no permite guardarlo, así que Download Manager no lo descargará."
 },
 "s190": {
-"message": "Guardar como PDF"
+"message": "Mantén esta página abierta y no la recargues hasta que termine la descarga."
 },
 "s191": {
-"message": "Guardar esta página"
+"message": "Guardar como PDF"
 },
 "s192": {
-"message": "Guardando la página…"
+"message": "Guardar esta página"
 },
 "s193": {
-"message": "No se puede guardar esta página. Recárgala e inténtalo de nuevo."
+"message": "Guardando la página…"
 },
 "s194": {
-"message": "Guardar como texto"
+"message": "No se puede guardar esta página. Recárgala e inténtalo de nuevo."
 },
 "s195": {
-"message": "Duración"
+"message": "Guardar como texto"
 },
 "s196": {
-"message": "{} más"
+"message": "Duración"
 },
 "s197": {
-"message": "Pestañas"
+"message": "{} más"
 },
 "s198": {
-"message": "Guardar varias pestañas"
+"message": "Pestañas"
 },
 "s199": {
-"message": "Guardar las pestañas seleccionadas"
+"message": "Guardar varias pestañas"
 },
 "s200": {
-"message": "Guardar todas las pestañas de esta ventana"
+"message": "Guardar las pestañas seleccionadas"
 },
 "s201": {
-"message": "Guardando. Listas: {}"
+"message": "Guardar todas las pestañas de esta ventana"
 },
 "s202": {
-"message": "Pestañas guardadas: {}"
+"message": "Guardando. Listas: {}"
 },
 "s203": {
-"message": "Guardadas: {}. No guardadas: {}. Abre o recarga antes esas pestañas."
+"message": "Pestañas guardadas: {}"
 },
 "s204": {
-"message": "No hay pestañas que se puedan guardar"
+"message": "Guardadas: {}. No guardadas: {}. Abre o recarga antes esas pestañas."
 },
 "s205": {
-"message": "Ya se está guardando. Inténtalo en un momento."
+"message": "No hay pestañas que se puedan guardar"
 },
 "s206": {
-"message": "Obteniendo la dirección desde la página del vídeo…"
+"message": "Ya se está guardando. Inténtalo en un momento."
 },
 "s207": {
-"message": "Enviar a"
+"message": "Obteniendo la dirección desde la página del vídeo…"
 },
 "s208": {
-"message": "Comprobar"
+"message": "Enviar a"
 },
 "s209": {
+"message": "Comprobar"
+},
+"s210": {
 "message": "Reintentar"
 }
 }

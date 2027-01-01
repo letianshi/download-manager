@@ -93,7 +93,7 @@ final class Picking:ObservableObject{
   }
  }
  static func run(_ exe:URL,_ args:[String],_ input:Data)->Data{
-  let p=Process(),i=Pipe(),o=Pipe();p.executableURL=exe;p.arguments=args;p.standardInput=i;p.standardOutput=o;p.standardError=FileHandle.nullDevice
+  let p=Process(),i=Pipe(),o=Pipe();p.executableURL=exe;p.arguments=args;p.standardInput=i;p.standardOutput=o;p.standardError=FileHandle.nullDevice;p.environment=Gate.env
   guard (try? p.run()) != nil else{return Data()}
   try? i.fileHandleForWriting.write(contentsOf:input+Data("\n".utf8));try? i.fileHandleForWriting.close()
   let d=o.fileHandleForReading.readDataToEndOfFile();p.waitUntilExit();return d

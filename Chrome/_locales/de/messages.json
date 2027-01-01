@@ -588,84 +588,87 @@
 "message": "Sichern"
 },
 "s183": {
-"message": "Wiederherstellen"
+"message": "Live"
 },
 "s184": {
-"message": "Tags"
+"message": "Wiederherstellen"
 },
 "s185": {
-"message": "Format"
+"message": "Tags"
 },
 "s186": {
-"message": "Starten"
+"message": "Format"
 },
 "s187": {
-"message": "Alle"
+"message": "Starten"
 },
 "s188": {
-"message": "Das Speichern dieses Videos wurde bei der Veröffentlichung untersagt, daher lädt Download Manager es nicht."
+"message": "Alle"
 },
 "s189": {
-"message": "Lassen Sie diese Seite geöffnet und laden Sie sie nicht neu, bis der Download fertig ist."
+"message": "Das Speichern dieses Videos wurde bei der Veröffentlichung untersagt, daher lädt Download Manager es nicht."
 },
 "s190": {
-"message": "Als PDF sichern"
+"message": "Lassen Sie diese Seite geöffnet und laden Sie sie nicht neu, bis der Download fertig ist."
 },
 "s191": {
-"message": "Diese Seite sichern"
+"message": "Als PDF sichern"
 },
 "s192": {
-"message": "Seite wird gesichert…"
+"message": "Diese Seite sichern"
 },
 "s193": {
-"message": "Diese Seite kann nicht gesichert werden. Laden Sie sie neu und versuchen Sie es erneut."
+"message": "Seite wird gesichert…"
 },
 "s194": {
-"message": "Als Text sichern"
+"message": "Diese Seite kann nicht gesichert werden. Laden Sie sie neu und versuchen Sie es erneut."
 },
 "s195": {
-"message": "Länge"
+"message": "Als Text sichern"
 },
 "s196": {
-"message": "{} weitere"
+"message": "Länge"
 },
 "s197": {
-"message": "Tabs"
+"message": "{} weitere"
 },
 "s198": {
-"message": "Mehrere Tabs sichern"
+"message": "Tabs"
 },
 "s199": {
-"message": "Ausgewählte Tabs sichern"
+"message": "Mehrere Tabs sichern"
 },
 "s200": {
-"message": "Alle Tabs dieses Fensters sichern"
+"message": "Ausgewählte Tabs sichern"
 },
 "s201": {
-"message": "Wird gesichert. Fertig: {}"
+"message": "Alle Tabs dieses Fensters sichern"
 },
 "s202": {
-"message": "Gesicherte Tabs: {}"
+"message": "Wird gesichert. Fertig: {}"
 },
 "s203": {
-"message": "Gesichert: {}. Nicht gesichert: {}. Öffnen oder laden Sie diese Tabs zuerst neu."
+"message": "Gesicherte Tabs: {}"
 },
 "s204": {
-"message": "Keine Tabs, die gesichert werden können"
+"message": "Gesichert: {}. Nicht gesichert: {}. Öffnen oder laden Sie diese Tabs zuerst neu."
 },
 "s205": {
-"message": "Es wird bereits gesichert. Versuchen Sie es gleich noch einmal."
+"message": "Keine Tabs, die gesichert werden können"
 },
 "s206": {
-"message": "Download-Adresse wird von der Videoseite geholt…"
+"message": "Es wird bereits gesichert. Versuchen Sie es gleich noch einmal."
 },
 "s207": {
-"message": "Senden an"
+"message": "Download-Adresse wird von der Videoseite geholt…"
 },
 "s208": {
-"message": "Prüfen"
+"message": "Senden an"
 },
 "s209": {
+"message": "Prüfen"
+},
+"s210": {
 "message": "Erneut versuchen"
 }
 }

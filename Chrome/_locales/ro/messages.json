@@ -588,84 +588,87 @@
 "message": "Salvează"
 },
 "s183": {
-"message": "Restaurează"
+"message": "În direct"
 },
 "s184": {
-"message": "Etichete"
+"message": "Restaurează"
 },
 "s185": {
-"message": "Format"
+"message": "Etichete"
 },
 "s186": {
-"message": "Pornește"
+"message": "Format"
 },
 "s187": {
-"message": "Toate"
+"message": "Pornește"
 },
 "s188": {
-"message": "Cel care a publicat acest videoclip nu permite salvarea lui, așa că Download Manager nu îl va descărca."
+"message": "Toate"
 },
 "s189": {
-"message": "Țineți această pagină deschisă și nu o reîncărcați până la finalul descărcării."
+"message": "Cel care a publicat acest videoclip nu permite salvarea lui, așa că Download Manager nu îl va descărca."
 },
 "s190": {
-"message": "Salvează ca PDF"
+"message": "Țineți această pagină deschisă și nu o reîncărcați până la finalul descărcării."
 },
 "s191": {
-"message": "Salvează această pagină"
+"message": "Salvează ca PDF"
 },
 "s192": {
-"message": "Se salvează pagina…"
+"message": "Salvează această pagină"
 },
 "s193": {
-"message": "Această pagină nu poate fi salvată. Reîncărcați-o și încercați din nou."
+"message": "Se salvează pagina…"
 },
 "s194": {
-"message": "Salvează ca text"
+"message": "Această pagină nu poate fi salvată. Reîncărcați-o și încercați din nou."
 },
 "s195": {
-"message": "Durată"
+"message": "Salvează ca text"
 },
 "s196": {
-"message": "Încă {}"
+"message": "Durată"
 },
 "s197": {
-"message": "File"
+"message": "Încă {}"
 },
 "s198": {
-"message": "Salvează mai multe file"
+"message": "File"
 },
 "s199": {
-"message": "Salvează filele selectate"
+"message": "Salvează mai multe file"
 },
 "s200": {
-"message": "Salvează toate filele din fereastră"
+"message": "Salvează filele selectate"
 },
 "s201": {
-"message": "Se salvează. Gata: {}"
+"message": "Salvează toate filele din fereastră"
 },
 "s202": {
-"message": "File salvate: {}"
+"message": "Se salvează. Gata: {}"
 },
 "s203": {
-"message": "Salvate: {}. Nesalvate: {}. Deschide sau reîncarcă întâi acele file."
+"message": "File salvate: {}"
 },
 "s204": {
-"message": "Nu există file care pot fi salvate"
+"message": "Salvate: {}. Nesalvate: {}. Deschide sau reîncarcă întâi acele file."
 },
 "s205": {
-"message": "Se salvează deja. Încearcă peste puțin timp."
+"message": "Nu există file care pot fi salvate"
 },
 "s206": {
-"message": "Se obține adresa din pagina videoclipului…"
+"message": "Se salvează deja. Încearcă peste puțin timp."
 },
 "s207": {
-"message": "Trimitere către"
+"message": "Se obține adresa din pagina videoclipului…"
 },
 "s208": {
-"message": "Verificare"
+"message": "Trimitere către"
 },
 "s209": {
+"message": "Verificare"
+},
+"s210": {
 "message": "Reîncercare"
 }
 }

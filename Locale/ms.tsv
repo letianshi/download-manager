@@ -1176,3 +1176,12 @@ BT 下载不和这些地址连接。每行一个，可以写成 1.2.3.4、1.2.3.
 改动从下一次开始的 BT 下载生效。	Perubahan terpakai pada torrent yang dimulakan dari sekarang.
 有 {} 行没有看懂，请检查	Baris yang tidak difahami: {}. Sila semak.
 没查到直播状态，正在重试	Tidak dapat menyemak sama ada siaran sudah bermula. Mencuba lagi.
+主播还没开播。可以用“预约直播…”，开播后自动录制	Siaran belum bermula. Gunakan “Rakam siaran langsung akan datang…” untuk merakamnya secara automatik apabila bermula.
+这个视频有版权加密，不能下载	Video ini dilindungi daripada penyalinan dan tidak boleh dimuat turun
+这个视频在你所在的地区看不了	Video ini tidak tersedia di rantau anda
+网站要求登录或验证。请在浏览器里播放，再用扩展下载	Laman meminta log masuk atau pengesahan. Mainkan video dalam pelayar, kemudian muat turun dengan sambungan.
+这个视频已删除或不公开	Video ini telah dipadamkan atau peribadi
+网站不再提供这个画质，请重新选择	Laman tidak lagi menawarkan kualiti ini. Sila pilih semula.
+网站只给了试听片段，完整的要在网站上付费	Laman hanya memberikan klip pratonton. Versi penuh perlu dibayar di laman itu.
+等待重试	Menunggu untuk cuba semula
+只逛起始页所在的网站，遵守 robots.txt。网页里链接到别处的文件也会列出。项目设置会保存在本机。	Hanya melawat laman halaman permulaan dan mematuhi robots.txt. Fail di laman lain yang dipautkan oleh halamannya turut disenaraikan. Tetapan projek disimpan pada Mac ini.

@@ -1176,3 +1176,12 @@ BT 下载不和这些地址连接。每行一个，可以写成 1.2.3.4、1.2.3.
 改动从下一次开始的 BT 下载生效。	Değişiklikler bundan sonra başlatılan torrentlerde geçerli olur.
 有 {} 行没有看懂，请检查	Anlaşılamayan satırlar: {}. Lütfen denetleyin.
 没查到直播状态，正在重试	Yayının başlayıp başlamadığı öğrenilemedi. Yeniden deneniyor.
+主播还没开播。可以用“预约直播…”，开播后自动录制	Canlı yayın henüz başlamadı. Başlayınca otomatik kaydetmek için “Gelecekteki canlı yayını kaydet…” seçeneğini kullanın.
+这个视频有版权加密，不能下载	Bu video kopya korumalı olduğu için indirilemiyor
+这个视频在你所在的地区看不了	Bu video bölgenizde kullanılamıyor
+网站要求登录或验证。请在浏览器里播放，再用扩展下载	Site giriş veya doğrulama istiyor. Videoyu tarayıcıda oynatın, sonra uzantıyla indirin.
+这个视频已删除或不公开	Bu video silinmiş veya gizli
+网站不再提供这个画质，请重新选择	Site artık bu kaliteyi sunmuyor. Lütfen yeniden seçin.
+网站只给了试听片段，完整的要在网站上付费	Site yalnızca kısa bir ön izleme veriyor. Tam sürüm sitede ücretli.
+等待重试	Yeniden denemek için bekleniyor
+只逛起始页所在的网站，遵守 robots.txt。网页里链接到别处的文件也会列出。项目设置会保存在本机。	Yalnızca başlangıç sayfasının sitesini gezer ve robots.txt kurallarına uyar. Sayfalarının başka sitelerde bağlantı verdiği dosyalar da listelenir. Proje ayarları bu Mac’te saklanır.

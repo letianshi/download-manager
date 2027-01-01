@@ -83,7 +83,7 @@ with tempfile.TemporaryDirectory(prefix='flux-auto-') as t:
     try:
         C=D/'control.json';wait(lambda:C.exists() and json.loads(C.read_text())['port'],'没有启动')
         big=lambda:next(x for x in live() if x['name']=='big.bin');wait(lambda:big()['done']>1<<20,'没有开始');down[0]=True
-        wait(lambda:big()['waiting'] and not big()['active'],'断线后应等待重试');assert I(1)['state']=='网络中断，恢复后自动继续' and not I(1).get('file'),I(1);had=big()['done'];assert had>0
+        wait(lambda:big()['waiting'] and not big()['active'],'断线后应等待重试');assert (I(1)['state']=='网络中断，恢复后自动继续' or I(1)['state'].startswith('等待重试 · ')) and not I(1).get('file'),I(1);had=big()['done'];assert had>0
         time.sleep(1);down[0]=False;wait(lambda:I(1).get('file'),'没有自动接着下');assert (out/'big.bin').read_bytes()==BIG
         wait(lambda:I(2).get('file'),'声音');assert I(2)['name']=='clip.mp3' and (out/'clip.mp3').exists() and not (out/'clip.mp4').exists()
         e=subprocess.run([FF,'-i',out/'clip.mp3'],capture_output=True,text=True).stderr;assert 'Audio: mp3' in e and 'Video:' not in e,e

@@ -588,84 +588,87 @@
 "message": "Salva"
 },
 "s183": {
-"message": "Ripristina"
+"message": "Diretta"
 },
 "s184": {
-"message": "Tag"
+"message": "Ripristina"
 },
 "s185": {
-"message": "Formato"
+"message": "Tag"
 },
 "s186": {
-"message": "Avvia"
+"message": "Formato"
 },
 "s187": {
-"message": "Tutti"
+"message": "Avvia"
 },
 "s188": {
-"message": "Chi ha pubblicato questo video non ne consente il salvataggio, quindi Download Manager non lo scaricherà."
+"message": "Tutti"
 },
 "s189": {
-"message": "Tieni aperta questa pagina e non ricaricarla finché il download non è terminato."
+"message": "Chi ha pubblicato questo video non ne consente il salvataggio, quindi Download Manager non lo scaricherà."
 },
 "s190": {
-"message": "Salva come PDF"
+"message": "Tieni aperta questa pagina e non ricaricarla finché il download non è terminato."
 },
 "s191": {
-"message": "Salva questa pagina"
+"message": "Salva come PDF"
 },
 "s192": {
-"message": "Salvataggio della pagina…"
+"message": "Salva questa pagina"
 },
 "s193": {
-"message": "Impossibile salvare questa pagina. Ricaricala e riprova."
+"message": "Salvataggio della pagina…"
 },
 "s194": {
-"message": "Salva come testo"
+"message": "Impossibile salvare questa pagina. Ricaricala e riprova."
 },
 "s195": {
-"message": "Durata"
+"message": "Salva come testo"
 },
 "s196": {
-"message": "Altri {}"
+"message": "Durata"
 },
 "s197": {
-"message": "Schede"
+"message": "Altri {}"
 },
 "s198": {
-"message": "Salva più schede"
+"message": "Schede"
 },
 "s199": {
-"message": "Salva le schede selezionate"
+"message": "Salva più schede"
 },
 "s200": {
-"message": "Salva tutte le schede di questa finestra"
+"message": "Salva le schede selezionate"
 },
 "s201": {
-"message": "Salvataggio. Completate: {}"
+"message": "Salva tutte le schede di questa finestra"
 },
 "s202": {
-"message": "Schede salvate: {}"
+"message": "Salvataggio. Completate: {}"
 },
 "s203": {
-"message": "Salvate: {}. Non salvate: {}. Apri o ricarica prima queste schede."
+"message": "Schede salvate: {}"
 },
 "s204": {
-"message": "Non ci sono schede da salvare"
+"message": "Salvate: {}. Non salvate: {}. Apri o ricarica prima queste schede."
 },
 "s205": {
-"message": "Salvataggio già in corso. Riprova tra poco."
+"message": "Non ci sono schede da salvare"
 },
 "s206": {
-"message": "Recupero dell’indirizzo dalla pagina del video…"
+"message": "Salvataggio già in corso. Riprova tra poco."
 },
 "s207": {
-"message": "Invia a"
+"message": "Recupero dell’indirizzo dalla pagina del video…"
 },
 "s208": {
-"message": "Controlla"
+"message": "Invia a"
 },
 "s209": {
+"message": "Controlla"
+},
+"s210": {
 "message": "Riprova"
 }
 }

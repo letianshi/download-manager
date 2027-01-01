@@ -4,8 +4,10 @@ import AppKit
 import Network
 import CryptoKit
 
-let waitNote="网络中断，恢复后自动继续",quotaHead="已达到下载限额，"
-extension Item{var waiting:Bool{state=="等待中" || state==waitNote || Gate.mine(state) || state.hasPrefix(quotaHead) || state.hasPrefix(liveNote) || Holds.mine(state)}}
+let waitNote="网络中断，恢复后自动继续",quotaHead="已达到下载限额，",retryHead="等待重试 · "
+// 断网，或⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠者网站暂时出错：都由这里过一会儿再试，显示的原因要和实际一致
+func retrying(_ s:String)->Bool{s==waitNote || s.hasPrefix(retryHead)}
+extension Item{var waiting:Bool{state=="等待中" || retrying(state) || Gate.mine(state) || state.hasPrefix(quotaHead) || state.hasPrefix(liveNote) || Holds.mine(state)}}
 // 网络断开⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠、换 Wi-Fi 或睡眠后，把因此中断的任务接着下
 final class Link{
  static let shared=Link()
@@ -26,7 +28,7 @@ final class Link{
  }
  func tick(){
   let now=Date();var changed=false
-  for i in model.items.indices where model.items[i].state==waitNote && (plans[model.items[i].id]?.at ?? .distantPast)<=now{model.items[i].state="等待中";model.items[i].scheduled=nil;changed=true}
+  for i in model.items.indices where retrying(model.items[i].state) && (plans[model.items[i].id]?.at ?? .distantPast)<=now{model.items[i].state="等待中";model.items[i].scheduled=nil;changed=true}
   if changed{model.save()}
  }
 }

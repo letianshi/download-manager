@@ -588,84 +588,87 @@
 "message": "Zapisz"
 },
 "s183": {
-"message": "Przywróć"
+"message": "Na żywo"
 },
 "s184": {
-"message": "Tagi"
+"message": "Przywróć"
 },
 "s185": {
-"message": "Format"
+"message": "Tagi"
 },
 "s186": {
-"message": "Rozpocznij"
+"message": "Format"
 },
 "s187": {
-"message": "Wszystkie"
+"message": "Rozpocznij"
 },
 "s188": {
-"message": "Wydawca nie zezwala na zapisanie tego filmu, więc Download Manager go nie pobierze."
+"message": "Wszystkie"
 },
 "s189": {
-"message": "Nie zamykaj ani nie odświeżaj tej strony, dopóki pobieranie się nie zakończy."
+"message": "Wydawca nie zezwala na zapisanie tego filmu, więc Download Manager go nie pobierze."
 },
 "s190": {
-"message": "Zapisz jako PDF"
+"message": "Nie zamykaj ani nie odświeżaj tej strony, dopóki pobieranie się nie zakończy."
 },
 "s191": {
-"message": "Zapisz tę stronę"
+"message": "Zapisz jako PDF"
 },
 "s192": {
-"message": "Zapisywanie strony…"
+"message": "Zapisz tę stronę"
 },
 "s193": {
-"message": "Nie można zapisać tej strony. Odśwież ją i spróbuj ponownie."
+"message": "Zapisywanie strony…"
 },
 "s194": {
-"message": "Zapisz jako tekst"
+"message": "Nie można zapisać tej strony. Odśwież ją i spróbuj ponownie."
 },
 "s195": {
-"message": "Długość"
+"message": "Zapisz jako tekst"
 },
 "s196": {
-"message": "Jeszcze {}"
+"message": "Długość"
 },
 "s197": {
-"message": "Karty"
+"message": "Jeszcze {}"
 },
 "s198": {
-"message": "Zapisz kilka kart"
+"message": "Karty"
 },
 "s199": {
-"message": "Zapisz zaznaczone karty"
+"message": "Zapisz kilka kart"
 },
 "s200": {
-"message": "Zapisz wszystkie karty w tym oknie"
+"message": "Zapisz zaznaczone karty"
 },
 "s201": {
-"message": "Zapisywanie. Gotowe: {}"
+"message": "Zapisz wszystkie karty w tym oknie"
 },
 "s202": {
-"message": "Zapisane karty: {}"
+"message": "Zapisywanie. Gotowe: {}"
 },
 "s203": {
-"message": "Zapisane: {}. Niezapisane: {}. Najpierw otwórz lub odśwież te karty."
+"message": "Zapisane karty: {}"
 },
 "s204": {
-"message": "Nie ma kart, które można zapisać"
+"message": "Zapisane: {}. Niezapisane: {}. Najpierw otwórz lub odśwież te karty."
 },
 "s205": {
-"message": "Zapisywanie już trwa. Spróbuj za chwilę."
+"message": "Nie ma kart, które można zapisać"
 },
 "s206": {
-"message": "Pobieranie adresu ze strony filmu…"
+"message": "Zapisywanie już trwa. Spróbuj za chwilę."
 },
 "s207": {
-"message": "Wyślij do"
+"message": "Pobieranie adresu ze strony filmu…"
 },
 "s208": {
-"message": "Sprawdź"
+"message": "Wyślij do"
 },
 "s209": {
+"message": "Sprawdź"
+},
+"s210": {
 "message": "Spróbuj ponownie"
 }
 }

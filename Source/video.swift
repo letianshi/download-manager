@@ -49,9 +49,48 @@ struct VideoFields:View{
   }
  }
 }
+final class LiveHead:NSObject,URLSessionDataDelegate{
+ private(set) var on=false;private var end:(()->Void)?
+ init(_ f:@escaping()->Void){end=f}
+ func urlSession(_ s:URLSession,dataTask:URLSessionDataTask,didReceive r:URLResponse,completionHandler:@escaping(URLSession.ResponseDisposition)->Void){
+  on=(r as? HTTPURLResponse)?.statusCode==200 && r.expectedContentLength<0;completionHandler(.cancel)
+ }
+ func urlSession(_ s:URLSession,task:URLSessionTask,didCompleteWithError e:Error?){end?();end=nil}
+}
 // 直播：录⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠成 TS，停止后转成 MP4。暂停后继续会接着录，中间没录到的部分不会补
 extension Worker{
+ // 应用意外⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠退出时，让还在录制或下载的进程也跟着结束，否则会一直写下去
+ static func leash(_ p:Process){
+  let w=Process();w.executableURL=URL(fileURLWithPath:"/bin/sh");w.arguments=["-c","while kill -0 \"$0\" 2>/dev/null;do kill -0 \"$1\" 2>/dev/null||exit 0;sleep 3;done;kill -INT \"$1\"",String(getpid()),String(p.processIdentifier)]
+  w.standardInput=FileHandle.nullDevice;w.standardOutput=FileHandle.nullDevice;w.standardError=FileHandle.nullDevice;try? w.run()
+ }
+ // 从引擎的⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠出错信息里看出真正的原因。看不出来返回 nil
+ static func why(_ log:String)->String?{
+  let lines=log.split(whereSeparator:\.isNewline).filter{$0.contains("ERROR")}.joined(separator:"\n")
+  func has(_ p:String)->Bool{lines.range(of:p,options:[.regularExpression,.caseInsensitive]) != nil}
+  if has("not currently (live|streaming)|(channel|video|stream|room) is (offline|not live)"){return offAir}
+  if log.contains("FLUXPREVIEW"){return partial}
+  if has("DRM"){return locked}
+  if has("geo.?restrict|(not|n.t) available (in|from) your"){return abroad}
+  if has("not a bot|cookies|log(ged)? ?in|sign in|registered users|authentication|members only|impersonat|TLS fingerprint|IP address is blocked|challenge"){return asks}
+  if has("video (is )?(private|unavailable)|private video|(been|was) (removed|deleted)|no longer available"){return gone}
+  if has("find any video"){return nothing}
+  if has("requested format is not available"){return dropped}
+  if has("timed out|connection (reset|refused|aborted)|Errno 8|temporary failure|EOF occurred|remote end closed|unreachable|CERTIFICATE_VERIFY"){return "网络错误"}
+  return nil
+ }
+ static let offAir="主播还没开播。可以用“预约直播…”，开播后自动录制",locked="这个视频有版权加密，不能下载",abroad="这个视频在你所在的地区看不了",asks="网站要求登录或验证。请在浏览器里播放，再用扩展下载",gone="这个视频已删除或不公开",nothing="没有在这个网页里找到视频",dropped="网站不再提供这个画质，请重新选择",partial="网站只给了试听片段，完整的要在网站上付费"
+ // 再试也没⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠有用的，不用反复重试
+ static let hopeless:Set<String>=[offAir,locked,abroad,asks,gone,nothing,dropped,partial,"图集功能不支持这个网站","这个图集要登录才能看，所以不能下载","文件不存在"]
+ // 直接给了⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠播放地址的直播，不用再去问网站
+ static func direct(_ u:URL)->Bool{["m3u8","mpd","flv","xs"].contains(u.pathExtension.lowercased())}
+ // FLV ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠没有清单：有回应而且不说总长度的就是直播
+ private static func airing(_ u:URL,_ referer:String?)->Bool{
+  let done=DispatchSemaphore(value:0);var q=URLRequest(url:u,timeoutInterval:10);if let referer{q.setValue(referer,forHTTPHeaderField:"Referer")}
+  let p=LiveHead{done.signal()},s=URLSession(configuration:.ephemeral,delegate:p,delegateQueue:nil);s.dataTask(with:q).resume();done.wait();s.invalidateAndCancel();return p.on
+ }
  static func live(_ url:URL,_ referer:String?,_ quality:Int?)->URL?{
+  if ["flv","xs"].contains(url.pathExtension.lowercased()){return airing(url,referer) ? url:nil}
   if url.pathExtension.lowercased()=="mpd",let p=StreamSize.fetch(url,referer),p.text.range(of:"<MPD[^>]+type=[\"']dynamic",options:.regularExpression) != nil,!p.text.contains("ContentProtection"){return url}
   guard url.pathExtension.lowercased()=="m3u8",var page=StreamSize.fetch(url,referer),page.text.hasPrefix("#EXTM3U") else{return nil}
   var record=url
@@ -69,7 +108,7 @@ extension Worker{
  static let lull=isolated ? ProcessInfo.processInfo.environment["FLUX_TEST_LULL"].flatMap(Double.init) ?? 300:300
  // 直播地址⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠已经打不开，而手里有录好的部分：等一会儿再确认，然后保存
  func rescue(_ item:Item,_ report:@escaping(Int64,Int64,Int)->Void)throws->URL?{
-  guard item.tracks==nil,let last=recorded(item.dir).last,StreamSize.fetch(item.url,item.referer)==nil else{return nil}
+  guard item.tracks==nil,let last=recorded(item.dir).last,["flv","xs"].contains(item.url.pathExtension.lowercased()) || StreamSize.fetch(item.url,item.referer)==nil else{return nil}
   let at=(try? fm.attributesOfItem(atPath:last.path)[.modificationDate] as? Date) ?? .distantPast
   guard Date().timeIntervalSince(at)>Self.lull else{throw Failure("传输中断，已保留分段，请重试")}
   return try record(item,nil,report)
@@ -106,12 +145,12 @@ extension Worker{
   args+=["-i",url.absoluteString]
   if let left{args+=["-t",String(left)]}
   let p=Process();p.executableURL=ffmpegTool;p.arguments=args+["-c","copy"]+(slice.map{["-f","segment","-segment_time",String($0),"-segment_format","mpegts","-segment_start_number",String(next),d.appendingPathComponent("live-%04d.ts").path]} ?? ["-f","mpegts",out.path]);p.currentDirectoryURL=d
-  if dash{p.executableURL=python;p.arguments=["-I","-B",helper("dashlive")]}
+  if dash{p.executableURL=python;p.arguments=["-I","-B",helper("dashlive")];p.environment=Gate.env}
   p.standardInput=dash ? feed:FileHandle.nullDevice;p.standardOutput=FileHandle.nullDevice;p.standardError=FileHandle.nullDevice
   lock.lock()
   if stopped{lock.unlock();throw CancellationError()}
   do{try p.run()}catch{lock.unlock();throw error}
-  processes.append(p);lock.unlock()
+  processes.append(p);lock.unlock();Self.leash(p)
   if dash{
    var job:[String:Any]=["url":url.absoluteString,"dir":d.path,"ffmpeg":ffmpegTool.path];job["referer"]=item.referer;job["height"]=item.quality ?? item.options?.cap;if plan?.start==true,old.isEmpty{job["start"]=true}
    try? feed.fileHandleForWriting.write(contentsOf:JSONSerialization.data(withJSONObject:job)+Data("\n".utf8));try? feed.fileHandleForWriting.close()
@@ -127,12 +166,14 @@ extension Worker{
    Thread.sleep(forTimeInterval:0.4)
   }
   try check()
+  // 录够了，⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠不是断线：直接收尾，不用再去问网站
+  if let left,!dash,p.terminationStatus==0,(roll==nil ? FileTools.length(out,ffmpegTool) ?? 0:parts().reduce(0){$0+(FileTools.length($1,ffmpegTool) ?? 0)})>left-1.5{enough=true}
   lock.lock();let ended=wrapping || quiet || enough || p.terminationStatus==0;lock.unlock()
   guard ended,!quiet || !recorded(d).isEmpty else{throw Failure("传输中断，已保留分段，请重试")}
   // 自己断开⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠而主播还在播：换新地址接着录，最后合成一个文件
   lock.lock();let mine=wrapping || enough;lock.unlock()
   let got=dash ? parts().count>old.count:size(out)>0 || roll != nil
-  if !mine,got,short<5,!["m3u8","mpd"].contains(item.url.pathExtension.lowercased()){
+  if !mine,got,short<5,!Self.direct(item.url){
    Thread.sleep(forTimeInterval:isolated ? 0.3:3);try check()
    if FileTools.liveState(item.url,item.referer,engineTools) == .on{
     try check();lock.lock();let done=wrapping;lock.unlock()

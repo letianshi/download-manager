@@ -5,7 +5,7 @@ import SwiftUI
 // 预约直播⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠：没开播时隔一会儿看一次，开播后自动录制。等待期间不占同时下载的名额
 let liveNote="等待开播"
 enum LiveState:Equatable{
- case on,off,over,shut,lost,later(Date)
+ case on,off,over,shut,lost,none,later(Date)
  // 引擎打印⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠的一行：状态和开播时间
  init?(_ s:String){
   let p=s.split(separator:" ").map(String.init);guard let k=p.first else{return nil}
@@ -14,6 +14,8 @@ enum LiveState:Equatable{
   case "is_live":self=p.count>2 && p[2]=="NA" ? .off:.on
   case "is_upcoming":self=p.count>1 ? Double(p[1]).map{.later(Date(timeIntervalSince1970:$0))} ?? .off:.off
   case "was_live","post_live","not_live":self = .over
+  // 网站没说⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠是不是直播，却有可下载的视频：按普通视频处理
+  case "NA" where p.count>2 && p[2] != "NA":self = .over
   default:return nil
   }
  }
@@ -21,17 +23,19 @@ enum LiveState:Equatable{
  static func read(_ t:String)->LiveState{
   for l in t.split(separator:"\n").reversed(){if let s=LiveState(String(l)){return s}}
   func has(_ p:String)->Bool{t.range(of:p,options:[.regularExpression,.caseInsensitive]) != nil}
+  if has("not (currently |yet )?(live|streaming|broadcasting|started|on air)|off ?line|will begin|n.t (yet )?started|no longer live|has ended"){return .off}
   if has("not a bot|cookies|log ?in|sign in"){return .shut}
-  if has("not (currently |yet )?(live|streaming|broadcasting|started|on air)|off ?line|will begin|n.t (yet )?started|no longer live|has ended|unsupported url"){return .off}
+  if has("unsupported url"){return .none}
   return t.contains("ERROR") || t.isEmpty ? .lost:.off
  }
 }
 extension FileTools{
  static func room(_ u:URL)->Bool{u.host?.lowercased()=="live.bilibili.com" && u.path.range(of:"^/(blanc/)?[0-9]+/?$",options:.regularExpression) != nil}
- private static func manifest(_ u:URL)->Bool{["m3u8","mpd"].contains(u.pathExtension.lowercased())}
+ private static func manifest(_ u:URL)->Bool{Worker.direct(u)}
  static func liveState(_ u:URL,_ referer:String?,_ e:Engine)->LiveState{
   if manifest(u){
    if Worker.live(u,referer,nil) != nil{return .on}
+   if !["m3u8","mpd"].contains(u.pathExtension.lowercased()){return .off}
    return StreamSize.fetch(u,referer).map{$0.text.contains("#EXT-X-ENDLIST") || $0.text.contains("type=\"static\"")}==true ? .over:.off
   }
   let t=String(decoding:engine(e,["--no-playlist","--skip-download","--ignore-no-formats-error","--print","%(live_status)s %(release_timestamp)s %(formats.0.format_id)s","--",u.absoluteString],fm.temporaryDirectory,all:true).out,as:UTF8.self)
@@ -39,11 +43,12 @@ extension FileTools{
  }
  // 正在播出⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠时可以直接录的地址
  // B 站默⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠认给的是省流版，选同一清晰度里码率高的普通版。偶尔取不到就再试两次
- static func liveSource(_ u:URL,_ height:Int?,_ e:Engine,_ go:()->Bool={true})->URL?{
+ // note⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠s：顺便把直播标题写进这个目录
+ static func liveSource(_ u:URL,_ height:Int?,_ e:Engine,_ go:()->Bool={true},notes:URL?=nil)->URL?{
   let h=height.map{"[height<=\($0)]"} ?? "",plain=u.host?.lowercased()=="live.bilibili.com" ? "b[protocol^=m3u8][vcodec^=avc]/":""
   for k in 0..<3{
    if k>0{Thread.sleep(forTimeInterval:isolated ? 0.5:2)};guard go() else{return nil}
-   let r=engine(e,["--no-playlist","--skip-download","-f","\(plain)b\(h)[protocol^=m3u8]/b[protocol^=m3u8]/b\(h)/b","--print","%(live_status)s %(url)s","--",u.absoluteString],fm.temporaryDirectory)
+   let r=engine(e,["--no-playlist","--skip-download","-f","\(plain)b\(h)[protocol^=m3u8]/b[protocol^=m3u8]/b\(h)/b","--print","%(live_status)s %(url)s"]+(notes.map{["--print-to-file","%(title)s",$0.appendingPathComponent("title.txt").path]} ?? [])+["--",u.absoluteString],fm.temporaryDirectory)
    guard let l=String(decoding:r.out,as:UTF8.self).split(separator:"\n").last else{continue}
    guard l.hasPrefix("is_live ") else{return nil}
    return URL(string:String(l.dropFirst(8))).flatMap{["http","https"].contains($0.scheme ?? "") ? $0:nil}
@@ -55,7 +60,8 @@ extension FileTools{
 final class Lives{
  static let shared=Lives()
  private var next=[UUID:Date](),misses=[UUID:Int](),looking=Set<UUID>(),ready=Set<UUID>(),look=Date.distantPast
- private let queue=DispatchQueue(label:"flux.live")
+ // 同时看几⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠个：一个网站慢，不耽误别的
+ private let queue={let q=OperationQueue();q.maxConcurrentOperationCount=4;return q}()
  // 能不能现⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠在就开始；不能就记成等待开播
  func hold(_ x:Item)->Bool{
   // 直播间网⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠址不用用户勾选，也按直播来录
@@ -70,7 +76,7 @@ final class Lives{
   guard Link.shared.online,Gate.shared.reason==nil else{return}
   for x in model.items where x.file==nil && x.state.hasPrefix(liveNote) && !looking.contains(x.id) && (next[x.id] ?? .distantPast)<=now{
    let id=x.id;looking.insert(id)
-   queue.async{
+   queue.addOperation{
     let s=FileTools.liveState(x.url,x.referer,engineTools)
     DispatchQueue.main.async{self.looking.remove(id);self.seen(id,s)}
    }
@@ -87,6 +93,7 @@ final class Lives{
   case .shut:model.items[i].state=liveNote+" · "+"网站要求登录或验证，暂时看不到";next[id]=Date().addingTimeInterval(600)
   case .lost:
    let n=misses[id] ?? 0;misses[id]=n+1;model.items[i].state=liveNote+" · "+"没查到直播状态，正在重试";next[id]=Date().addingTimeInterval(isolated ? 1:[5,10,20,40][min(n,3)])
+  case .none:model.items[i].state=liveNote+" · "+"没有在这个网页里找到视频";next[id]=Date().addingTimeInterval(300)
   case .off:model.items[i].state=liveNote;next[id]=Date().addingTimeInterval(isolated ? 1:60)
   case .later(let d):
    let f=DateFormatter();f.locale=Locale(identifier:"en_US_POSIX");f.dateFormat="yyyy-MM-dd HH:mm";model.items[i].state=liveNote+" · "+f.string(from:d)

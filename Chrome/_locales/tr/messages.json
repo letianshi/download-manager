@@ -588,84 +588,87 @@
 "message": "Kaydet"
 },
 "s183": {
-"message": "Geri yükle"
+"message": "Canlı"
 },
 "s184": {
-"message": "Etiketler"
+"message": "Geri yükle"
 },
 "s185": {
-"message": "Biçim"
+"message": "Etiketler"
 },
 "s186": {
-"message": "Başlat"
+"message": "Biçim"
 },
 "s187": {
-"message": "Tümü"
+"message": "Başlat"
 },
 "s188": {
-"message": "Yayıncı bu videonun kaydedilmesine izin vermiyor, bu yüzden Download Manager videoyu indirmeyecek."
+"message": "Tümü"
 },
 "s189": {
-"message": "İndirme bitene kadar bu sayfayı açık tutun ve yenilemeyin."
+"message": "Yayıncı bu videonun kaydedilmesine izin vermiyor, bu yüzden Download Manager videoyu indirmeyecek."
 },
 "s190": {
-"message": "PDF olarak kaydet"
+"message": "İndirme bitene kadar bu sayfayı açık tutun ve yenilemeyin."
 },
 "s191": {
-"message": "Bu sayfayı kaydet"
+"message": "PDF olarak kaydet"
 },
 "s192": {
-"message": "Sayfa kaydediliyor…"
+"message": "Bu sayfayı kaydet"
 },
 "s193": {
-"message": "Bu sayfa kaydedilemiyor. Yenileyip tekrar deneyin."
+"message": "Sayfa kaydediliyor…"
 },
 "s194": {
-"message": "Metin olarak kaydet"
+"message": "Bu sayfa kaydedilemiyor. Yenileyip tekrar deneyin."
 },
 "s195": {
-"message": "Süre"
+"message": "Metin olarak kaydet"
 },
 "s196": {
-"message": "{} tane daha"
+"message": "Süre"
 },
 "s197": {
-"message": "Sekmeler"
+"message": "{} tane daha"
 },
 "s198": {
-"message": "Birden çok sekmeyi kaydet"
+"message": "Sekmeler"
 },
 "s199": {
-"message": "Seçili sekmeleri kaydet"
+"message": "Birden çok sekmeyi kaydet"
 },
 "s200": {
-"message": "Bu penceredeki tüm sekmeleri kaydet"
+"message": "Seçili sekmeleri kaydet"
 },
 "s201": {
-"message": "Kaydediliyor. Biten: {}"
+"message": "Bu penceredeki tüm sekmeleri kaydet"
 },
 "s202": {
-"message": "Kaydedilen sekme: {}"
+"message": "Kaydediliyor. Biten: {}"
 },
 "s203": {
-"message": "Kaydedilen: {}. Kaydedilemeyen: {}. Önce bu sekmeleri açın veya yenileyin."
+"message": "Kaydedilen sekme: {}"
 },
 "s204": {
-"message": "Kaydedilebilecek sekme yok"
+"message": "Kaydedilen: {}. Kaydedilemeyen: {}. Önce bu sekmeleri açın veya yenileyin."
 },
 "s205": {
-"message": "Zaten kaydediliyor. Birazdan yeniden deneyin."
+"message": "Kaydedilebilecek sekme yok"
 },
 "s206": {
-"message": "Adres videonun sayfasından alınıyor…"
+"message": "Zaten kaydediliyor. Birazdan yeniden deneyin."
 },
 "s207": {
-"message": "Gönder"
+"message": "Adres videonun sayfasından alınıyor…"
 },
 "s208": {
-"message": "Denetle"
+"message": "Gönder"
 },
 "s209": {
+"message": "Denetle"
+},
+"s210": {
 "message": "Yeniden dene"
 }
 }

@@ -235,7 +235,7 @@ extension FileTools{
  }
  static func titled(_ name:String,_ u:URL,_ d:URL,_ rule:Bool)->String{
   guard !["m3u8","mpd","mp4","m4v","mov","webm","mkv","ts","flv"].contains(u.pathExtension.lowercased()),let raw=try? String(contentsOf:d.appendingPathComponent("title.txt"),encoding:.utf8),let line=raw.split(separator:"\n").last else{return name}
-  var title=Torrent.fileName(String(line)).trimmingCharacters(in:.whitespaces);guard !title.isEmpty,title != "NA" else{return name}
+  var title=Torrent.fileName(String(line)).trimmingCharacters(in:.whitespaces);guard !title.isEmpty,title != "NA",title.range(of:"^\\S+ video #",options:.regularExpression)==nil else{return name}
   title=title.replacingOccurrences(of:" \\(1\\)$",with:"",options:.regularExpression);while title.utf8.count>190{title.removeLast()}
   let ext=(name as NSString).pathExtension,base=(name as NSString).deletingPathExtension,s=stub(u);let to=base==s || base=="download" || base=="video" ? title:rule && s.count>2 ? base.replacingOccurrences(of:s,with:title):base
   return to==base || to.utf8.count>220 ? name:ext.isEmpty ? to:to+"."+ext

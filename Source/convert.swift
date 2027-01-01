@@ -229,7 +229,8 @@ extension FileTools{
  }
  static func nfo(_ p:Page,_ f:URL)throws->[URL]{
   let base=f.deletingPathExtension(),to=base.appendingPathExtension("nfo");if FileManager.default.fileExists(atPath:to.path){throw Problem("已经有同名的 NFO 文件")};try p.nfo.write(to:to,atomically:true,encoding:.utf8);var out=[to]
-  if let u=URL(string:p.image),["http","https"].contains(u.scheme ?? ""),let d=fetch(u,20<<20){
+  // 系统不让⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠应用取 http 图片；有的网站仍给 http 网址，但同一张图也有 https
+  if let u=URL(string:p.image.hasPrefix("http://") ? "https"+p.image.dropFirst(4):p.image),["http","https"].contains(u.scheme ?? ""),let d=fetch(u,20<<20){
    let fm=FileManager.default,raw=fm.temporaryDirectory.appendingPathComponent(UUID().uuidString);defer{try? fm.removeItem(at:raw)}
    let art=f.deletingLastPathComponent().appendingPathComponent(base.lastPathComponent+"-poster.jpg")
    if (try? d.write(to:raw)) != nil,run(URL(fileURLWithPath:"/usr/bin/sips"),["-s","format","jpeg",raw.path,"--out",art.path],limit:60).code==0{out.append(art)}

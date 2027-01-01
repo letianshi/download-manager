@@ -588,84 +588,87 @@
 "message": "Spara"
 },
 "s183": {
-"message": "Återställ"
+"message": "Live"
 },
 "s184": {
-"message": "Taggar"
+"message": "Återställ"
 },
 "s185": {
-"message": "Format"
+"message": "Taggar"
 },
 "s186": {
-"message": "Starta"
+"message": "Format"
 },
 "s187": {
-"message": "Alla"
+"message": "Starta"
 },
 "s188": {
-"message": "Utgivaren tillåter inte att videon sparas, så Download Manager hämtar den inte."
+"message": "Alla"
 },
 "s189": {
-"message": "Håll den här sidan öppen och ladda inte om den förrän hämtningen är klar."
+"message": "Utgivaren tillåter inte att videon sparas, så Download Manager hämtar den inte."
 },
 "s190": {
-"message": "Spara som PDF"
+"message": "Håll den här sidan öppen och ladda inte om den förrän hämtningen är klar."
 },
 "s191": {
-"message": "Spara den här sidan"
+"message": "Spara som PDF"
 },
 "s192": {
-"message": "Sparar sidan…"
+"message": "Spara den här sidan"
 },
 "s193": {
-"message": "Det går inte att spara den här sidan. Läs in den igen och försök på nytt."
+"message": "Sparar sidan…"
 },
 "s194": {
-"message": "Spara som text"
+"message": "Det går inte att spara den här sidan. Läs in den igen och försök på nytt."
 },
 "s195": {
-"message": "Längd"
+"message": "Spara som text"
 },
 "s196": {
-"message": "{} till"
+"message": "Längd"
 },
 "s197": {
-"message": "Flikar"
+"message": "{} till"
 },
 "s198": {
-"message": "Spara flera flikar"
+"message": "Flikar"
 },
 "s199": {
-"message": "Spara markerade flikar"
+"message": "Spara flera flikar"
 },
 "s200": {
-"message": "Spara alla flikar i fönstret"
+"message": "Spara markerade flikar"
 },
 "s201": {
-"message": "Sparar. Klara: {}"
+"message": "Spara alla flikar i fönstret"
 },
 "s202": {
-"message": "Sparade flikar: {}"
+"message": "Sparar. Klara: {}"
 },
 "s203": {
-"message": "Sparade: {}. Ej sparade: {}. Öppna eller ladda om de flikarna först."
+"message": "Sparade flikar: {}"
 },
 "s204": {
-"message": "Det finns inga flikar som kan sparas"
+"message": "Sparade: {}. Ej sparade: {}. Öppna eller ladda om de flikarna först."
 },
 "s205": {
-"message": "Sparar redan. Försök igen om en stund."
+"message": "Det finns inga flikar som kan sparas"
 },
 "s206": {
-"message": "Hämtar adressen från videons sida…"
+"message": "Sparar redan. Försök igen om en stund."
 },
 "s207": {
-"message": "Skicka till"
+"message": "Hämtar adressen från videons sida…"
 },
 "s208": {
-"message": "Kontrollera"
+"message": "Skicka till"
 },
 "s209": {
+"message": "Kontrollera"
+},
+"s210": {
 "message": "Försök igen"
 }
 }

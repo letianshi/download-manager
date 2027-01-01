@@ -48,7 +48,7 @@ with tempfile.TemporaryDirectory() as d:
  print('split count',state['splits'])
  assert state['splits']>3 and Path('payload').read_bytes()==payload
  result=json.loads(execute('grabber',dict(start=url,types='pdf jpg zip',depth=2,pages=10,exclude='')))
- assert result['links']==[url+'a.pdf',url+'b.jpg'],result
+ assert result['links']==[url+'a.pdf',url+'b.jpg','https://example.org/file.zip'] and result['pages']==2,result
  print('site ok',result)
  def run(route,expected=0,**opts):
   global seen

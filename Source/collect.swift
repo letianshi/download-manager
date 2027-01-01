@@ -48,7 +48,7 @@ extension Worker{
   lock.lock()
   if stopped{lock.unlock();throw CancellationError()}
   do{try p.run()}catch{lock.unlock();throw error}
-  processes.append(p);lock.unlock()
+  processes.append(p);lock.unlock();Self.leash(p)
   try "是".write(to:d.appendingPathComponent("resume"),atomically:true,encoding:.utf8)
   func made()->[URL]{((try? fm.contentsOfDirectory(at:out,includingPropertiesForKeys:nil)) ?? []).filter{$0.pathExtension != "part"}}
   while p.isRunning{let l=(try? fm.contentsOfDirectory(at:out,includingPropertiesForKeys:nil)) ?? [];report(l.map(size).reduce(0,+),0,max(1,l.count));Thread.sleep(forTimeInterval:0.6)}

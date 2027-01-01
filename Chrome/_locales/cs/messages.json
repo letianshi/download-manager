@@ -588,84 +588,87 @@
 "message": "Uložit"
 },
 "s183": {
-"message": "Obnovit"
+"message": "Živě"
 },
 "s184": {
-"message": "Štítky"
+"message": "Obnovit"
 },
 "s185": {
-"message": "Formát"
+"message": "Štítky"
 },
 "s186": {
-"message": "Spustit"
+"message": "Formát"
 },
 "s187": {
-"message": "Vše"
+"message": "Spustit"
 },
 "s188": {
-"message": "Vydavatel nepovoluje uložení tohoto videa, proto ho Download Manager nestáhne."
+"message": "Vše"
 },
 "s189": {
-"message": "Nechte tuto stránku otevřenou a nenačítejte ji znovu, dokud se stahování nedokončí."
+"message": "Vydavatel nepovoluje uložení tohoto videa, proto ho Download Manager nestáhne."
 },
 "s190": {
-"message": "Uložit jako PDF"
+"message": "Nechte tuto stránku otevřenou a nenačítejte ji znovu, dokud se stahování nedokončí."
 },
 "s191": {
-"message": "Uložit tuto stránku"
+"message": "Uložit jako PDF"
 },
 "s192": {
-"message": "Ukládání stránky…"
+"message": "Uložit tuto stránku"
 },
 "s193": {
-"message": "Tuto stránku nelze uložit. Načtěte ji znovu a zkuste to ještě jednou."
+"message": "Ukládání stránky…"
 },
 "s194": {
-"message": "Uložit jako text"
+"message": "Tuto stránku nelze uložit. Načtěte ji znovu a zkuste to ještě jednou."
 },
 "s195": {
-"message": "Délka"
+"message": "Uložit jako text"
 },
 "s196": {
-"message": "Další: {}"
+"message": "Délka"
 },
 "s197": {
-"message": "Panely"
+"message": "Další: {}"
 },
 "s198": {
-"message": "Uložit více panelů"
+"message": "Panely"
 },
 "s199": {
-"message": "Uložit vybrané panely"
+"message": "Uložit více panelů"
 },
 "s200": {
-"message": "Uložit všechny panely v tomto okně"
+"message": "Uložit vybrané panely"
 },
 "s201": {
-"message": "Ukládá se. Hotovo: {}"
+"message": "Uložit všechny panely v tomto okně"
 },
 "s202": {
-"message": "Uložené panely: {}"
+"message": "Ukládá se. Hotovo: {}"
 },
 "s203": {
-"message": "Uloženo: {}. Neuloženo: {}. Nejprve tyto panely otevřete nebo znovu načtěte."
+"message": "Uložené panely: {}"
 },
 "s204": {
-"message": "Žádné panely nelze uložit"
+"message": "Uloženo: {}. Neuloženo: {}. Nejprve tyto panely otevřete nebo znovu načtěte."
 },
 "s205": {
-"message": "Ukládání už probíhá. Zkuste to za chvíli."
+"message": "Žádné panely nelze uložit"
 },
 "s206": {
-"message": "Získává se adresa ze stránky videa…"
+"message": "Ukládání už probíhá. Zkuste to za chvíli."
 },
 "s207": {
-"message": "Odeslat do"
+"message": "Získává se adresa ze stránky videa…"
 },
 "s208": {
-"message": "Zkontrolovat"
+"message": "Odeslat do"
 },
 "s209": {
+"message": "Zkontrolovat"
+},
+"s210": {
 "message": "Zkusit znovu"
 }
 }

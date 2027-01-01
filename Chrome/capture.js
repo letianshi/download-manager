@@ -198,6 +198,24 @@ async function startParts(id,duration,height,count=3){
  fluxParts={stop:()=>end('已停止')}
  return true
 }
+// 当前直播⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠间的播放地址，没有就返回空
+function playerRoom(){
+ return new Promise(done=>{
+  const end=x=>{clearTimeout(t);window.removeEventListener('message',hear);done(x)},t=setTimeout(()=>end({rows:[]}),600)
+  function hear(e){
+   const m=e.source===window&&e.data?.flux===1&&e.data.room
+   if(!m||!Array.isArray(m.rows))return
+   const seen=new Set(),rows=[]
+   for(const x of m.rows.slice(0,8)){
+    let u;try{u=new URL(x?.url)}catch{continue}
+    if(!/^https?:$/.test(u.protocol)||u.username||u.password||u.href.length>8000||!/(^|\.)(?:douyincdn\.com|douyinliving\.com|douyucdn\d*\.(?:cn|com)|edgesrv\.com)$/.test(u.hostname)||!/\.(?:m3u8|flv|xs)$/i.test(u.pathname)||seen.has(u.pathname))continue
+    seen.add(u.pathname);rows.push({name:/^[A-Z ]{0,8}$/.test(x.name)?x.name:'',url:u.href,kind:/\.m3u8$/i.test(u.pathname)?'HLS':'FLV'})
+   }
+   end({title:typeof m.title==='string'?m.title.trim():'',rows})
+  }
+  window.addEventListener('message',hear);window.postMessage({fluxRoom:1},location.origin)
+ })
+}
 // 抖音、TikTok：询问这个播放器正在放的是哪条视频、有哪些完整文件
 function playerPost(v){
  return new Promise(done=>{

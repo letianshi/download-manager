@@ -46,13 +46,26 @@ def parse(data,base):
     ch=next((c for c in r if local(c)=='channel'),r)
     es=[c for p in ([r] if ch is r else [r,ch]) for c in p if local(c) in('item','entry')]
     return dict(title=text(ch,'title')[:120],entries=[x for x in (entry(e,base) for e in es[:300]) if x])
+def fetch(u,most=8<<20):
+    with R.urlopen(R.Request(u,headers={'User-Agent':'DownloadManager'}),timeout=25) as r:return r.read(most),r.geturl()
+def show(p):
+    """播客平台的节目页。苹果用它公开的目录接口查到节目自己的订阅地址；小宇宙的网页里带着最近几期的音频地址。不是这两家返回 None"""
+    if p.hostname=='podcasts.apple.com' and (m:=re.search(r'/id(\d+)',p.path)):
+        at=re.match(r'/([a-z]{2})/',p.path)
+        r=(json.loads(fetch('https://itunes.apple.com/lookup?entity=podcast&country='+(at[1] if at else 'us')+'&id='+m[1])[0]).get('results') or [{}])[0];u=r.get('feedUrl') or ''
+        return parse(*fetch(u)) if u.startswith(('http://','https://')) else dict(error='missing')
+    if p.hostname in('www.xiaoyuzhoufm.com','xiaoyuzhoufm.com') and p.path.startswith('/podcast/'):
+        m=re.search(rb'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>',fetch(p.geturl())[0],re.S);d=json.loads(m[1])['props']['pageProps']['podcast'] if m else {}
+        l=[dict(id=x['eid'],url=x['enclosure']['url'],title=re.sub(r'[\x00-\x1f]+',' ',x.get('title') or '')[:200],video=False,length=int(x.get('duration') or 0) or None) for x in d.get('episodes') or [] if (x.get('enclosure') or {}).get('url','').startswith('https://') and not x.get('isPrivateMedia')]
+        return dict(title=(d.get('title') or '')[:120],entries=l)
 def main(url):
     p=U.urlsplit(url)
     if p.scheme not in('http','https') or not p.hostname or p.username:return dict(error='bad')
     try:
+        if known:=show(p):return known
         with R.urlopen(R.Request(url,headers={'User-Agent':'DownloadManager','Accept':'application/rss+xml,application/atom+xml,application/xml;q=0.9,*/*;q=0.5'}),timeout=25) as r:d,base=r.read(8<<20),r.geturl()
     except urllib.error.HTTPError as e:return dict(error={401:'login',403:'login',404:'missing',429:'busy'}.get(e.code,'network'))
-    except (OSError,ValueError):return dict(error='network')
+    except (OSError,ValueError,KeyError,TypeError,X.ParseError):return dict(error='network')
     try:return parse(d,base)
     except (ValueError,X.ParseError):pass
     # 网页里声明的订阅地址

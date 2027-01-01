@@ -346,7 +346,7 @@ extension Model{
   guard scanProcess==nil,let input=try? JSONEncoder().encode(project) else{return}
   try? input.write(to:root.appendingPathComponent("project.json"),options:.atomic)
   let p=Process(),pipe=Pipe(),output=Pipe()
-  p.executableURL=python;p.arguments=["-I","-B",helper("grabber")];p.standardInput=pipe;p.standardOutput=output;p.standardError=FileHandle.nullDevice
+  p.executableURL=python;p.arguments=["-I","-B",helper("grabber")];p.environment=Gate.env;p.standardInput=pipe;p.standardOutput=output;p.standardError=FileHandle.nullDevice
   offlinePage=nil;scanText=project.offline==true ? "正在保存静态页面和资源…":"正在分析页面…";scanStep=3;results=[];checked=[]
   do{try p.run();scanProcess=p;try pipe.fileHandleForWriting.write(contentsOf:input);try pipe.fileHandleForWriting.close()}catch{scanText=error.localizedDescription;scanProcess=nil;return}
   DispatchQueue.global().async{
@@ -413,7 +413,7 @@ struct Spider:View{
      }
      Button("保存项目…"){m.exportProject()}
     }
-    Text("仅检查起始页同源的公开链接，遵守 robots.txt。项目设置会保存在本机。").foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
+    Text("只逛起始页所在的网站，遵守 robots.txt。网页里链接到别处的文件也会列出。项目设置会保存在本机。").foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
    case 1:
     HStack{Text(m.project.folder).lineLimit(2);Spacer();Button("浏览…"){if let u=chooseDir(URL(fileURLWithPath:m.project.folder)){m.project.folder=u.path}}}
     Toggle("保留站点目录结构",isOn:$m.project.tree)
@@ -652,8 +652,8 @@ class Worker: @unchecked Sendable {
    return result
   }
   if item.stream==true {
-   if item.options?.wait==true,item.options?.start != true || ["m3u8","mpd"].contains(item.url.pathExtension.lowercased()){
-    let plain=["m3u8","mpd"].contains(item.url.pathExtension.lowercased()),u=plain ? Self.live(item.url,item.referer,item.quality):FileTools.liveSource(item.url,item.options?.cap,engineTools,{(try? self.check()) != nil})
+   if item.options?.wait==true,item.options?.start != true || Self.direct(item.url){
+    let plain=Self.direct(item.url),u=plain ? Self.live(item.url,item.referer,item.quality):FileTools.liveSource(item.url,item.options?.cap,engineTools,{(try? self.check()) != nil},notes:d)
     try check()
     if u==nil{let s=FileTools.liveState(item.url,item.referer,engineTools);try check();if s != .over,s != .off || !Self.settled(d){throw Failure("传输中断，已保留分段，请重试")}}
     // 直播已经结束而手里有录好的部分，就用录好的
@@ -666,7 +666,7 @@ class Worker: @unchecked Sendable {
    let bin=Bundle.main.executableURL!.deletingLastPathComponent()
    let modules=EngineStore.modules
    p.executableURL=python
-   p.environment=["PYTHONPATH":modules.path,"PYTHONDONTWRITEBYTECODE":"1","PATH":"/usr/bin:/bin","HOME":d.path,"PYTHONNOUSERSITE":"1"].merging(Gate.extra){a,_ in a}
+   p.environment=["PYTHONPATH":modules.path,"PYTHONDONTWRITEBYTECODE":"1","PATH":"/usr/bin:/bin","HOME":d.path,"PYTHONNOUSERSITE":"1","FLUX_LIVE":"1"].merging(Gate.extra){a,_ in a}
    p.currentDirectoryURL=d
    let selection=item.quality.map{["-f","bv[height=\($0)]+ba/b[height=\($0)]/bv[height=\($0)]"]} ?? []
    var source=["--",item.url.absoluteString]
@@ -692,7 +692,7 @@ class Worker: @unchecked Sendable {
    lock.lock()
    if stopped {lock.unlock();throw CancellationError()}
    do{try p.run()}catch{lock.unlock();throw error}
-   processes.append(p);lock.unlock()
+   processes.append(p);lock.unlock();Self.leash(p)
    DispatchQueue.global().async{
     let n=StreamSize.estimate(item.url,item.referer,item.quality){!p.isRunning}
     if n>0{meter.know(n)}
@@ -711,14 +711,23 @@ class Worker: @unchecked Sendable {
     // 日志可能含带签名的地址，只用于归类，读完即删
     let log=(try? String(contentsOf:logFile,encoding:.utf8)) ?? ""
     if log.contains("FLUXVPN"){throw Failure(tunnelLimit)}
+    if log.contains("FLUXLIVE"){
+     if Gate.strict{throw Failure(tunnelLimit)}
+     DispatchQueue.main.async{if let i=model.items.firstIndex(where:{$0.id==item.id}){var o=model.items[i].options ?? VideoOptions();o.wait=true;model.items[i].options=o;model.save()}}
+     let u=FileTools.liveSource(item.url,item.options?.cap ?? item.quality,engineTools,{(try? self.check()) != nil},notes:d);try check()
+     guard let u else{throw Failure("传输中断，已保留分段，请重试")}
+     var y=item;y.referer=item.url.absoluteString;return try record(y,u,report)
+    }
+    if let s=Self.why(log){throw Failure(s)}
     if log.localizedCaseInsensitiveContains("redirection detected"){throw Failure("视频页对 Download Manager 返回跳转，请在网页播放后从浮窗选择画质")}
     if log.range(of:"HTTP Error (403|404|410|412)",options:.regularExpression) != nil{throw Failure("视频地址已失效或被站点拒绝，请回到网页重新点击下载")}
     if log.contains("Unsupported URL") || log.contains("No video formats found") || log.contains("No video could be found"){throw Failure("没有在这个网页里找到视频")}
     if log.contains("HTTP Error 429") || log.contains("HTTP Error 503"){throw Failure("站点限流，请稍后继续")}
    }
    guard p.terminationStatus==0 || ended,size(path("media.mp4"))>0 else{throw Failure("视频合并失败，请检查链接、访问权限或媒体格式")}
-   if item.options?.cover==true,size(path("media.jpg"))>0{FileTools.cover(path("media.mp4"),path("media.jpg"),ffmpegTool)}
-   if let s=item.options?.sound{let a=try FileTools.sound(s,path("media.mp4"),ffmpegTool);var y=item;y.name=(item.name as NSString).deletingPathExtension+"."+s;return try finish(y,a,d)}
+   let only=item.options?.sound ?? (item.tracks==nil ? FileTools.voice(path("media.mp4"),ffmpegTool):nil)
+   if only==nil,item.options?.cover==true,size(path("media.jpg"))>0{FileTools.cover(path("media.mp4"),path("media.jpg"),ffmpegTool)}
+   if let s=only{let a=try FileTools.sound(s,path("media.mp4"),ffmpegTool);if item.options?.cover==true,size(path("media.jpg"))>0{FileTools.cover(a,path("media.jpg"),ffmpegTool)};var y=item;y.name=(item.name as NSString).deletingPathExtension+"."+s;return try finish(y,a,d)}
    try? fm.removeItem(at:tmp)
    try fm.moveItem(at:path("media.mp4"),to:tmp)
    report(size(tmp),size(tmp),1)
@@ -755,6 +764,7 @@ class Worker: @unchecked Sendable {
   if ["401","403"].contains(h[":status"] ?? "") || (item.browser == true && (h["content-type"] ?? "").lowercased().contains("text/html")){
    if item.browser==true{return try sessionFile(item,report)};throw Failure("拒绝访问，请检查授权")
   }
+  if ["404","410"].contains(h[":status"] ?? ""),item.mirrors?.isEmpty != false{if item.browser==true{return try sessionFile(item,report)};throw Failure("文件不存在")}
   if ["429","503"].contains(h[":status"] ?? ""){throw Failure("服务器繁忙，请稍后继续")}
   let pageTypes=["","htm","html","xhtml","shtml","mht","mhtml"]
   if item.browser != true,(h["content-type"] ?? "").lowercased().contains("text/html"),!pageTypes.contains((item.name as NSString).pathExtension.lowercased()){
@@ -1232,14 +1242,15 @@ class Model:ObservableObject{
  func failed(_ x:Item)->Bool{
   x.file==nil && active[x.id]==nil && !x.waiting && !["等待中",waitNote,"已暂停","等待中 · 确认","连接中"].contains(x.state) && !x.state.hasPrefix("下载中")
  }
+ func revivable(_ x:Item)->Bool{failed(x) && (x.queueRetries ?? 0)<queueRetryLimit && !Worker.hopeless.contains(x.state)}
  func pending(_ q:String)->Bool{
-  items.contains{x in x.inQueue && x.queue==q && (active[x.id] != nil || x.waiting || (failed(x) && (x.queueRetries ?? 0)<queueRetryLimit))}
+  items.contains{x in x.inQueue && x.queue==q && (active[x.id] != nil || x.waiting || revivable(x))}
  }
  func queueTick(){
   if Date().timeIntervalSince(lastRetry)>=30{
    lastRetry=Date()
    var moved=false
-   for id in items.filter({$0.inQueue && busyQueues.contains($0.queue) && failed($0) && ($0.queueRetries ?? 0)<queueRetryLimit}).map(\.id){
+   for id in items.filter({$0.inQueue && busyQueues.contains($0.queue) && revivable($0)}).map(\.id){
     guard let i=items.firstIndex(where:{$0.id==id}) else{continue}
     var x=items.remove(at:i);x.queueRetries=(x.queueRetries ?? 0)+1;x.state="等待中";x.scheduled=nil
     items.insert(x,at:0);moved=true
@@ -1394,7 +1405,7 @@ if entry.folder==nil{entry.folder=home(entry.kind,entry.url)};entry.added=Date()
   }
   try? fm.createDirectory(at:root,withIntermediateDirectories:true)
   if let list=loadList(){
-   items=list.filter{$0.state != "等待中 · 确认"}.map{var x=$0;if x.state==waitNote || Gate.mine(x.state) || x.state.hasPrefix(liveNote) || Holds.mine(x.state) || x.state.hasPrefix(quotaHead) && quotaUntil==nil{x.state="等待中"};if x.file != nil,x.state.hasPrefix("已完成 · 正在"){x.state="已完成"};if x.file==nil && x.state != "等待中" && !(x.state.hasPrefix(quotaHead) && quotaUntil != nil) && !x.state.hasPrefix("登录已失效"){x.state="已暂停"};x.speed=0;return x}
+   items=list.filter{$0.state != "等待中 · 确认"}.map{var x=$0;if retrying(x.state) || Gate.mine(x.state) || x.state.hasPrefix(liveNote) || Holds.mine(x.state) || x.state.hasPrefix(quotaHead) && quotaUntil==nil{x.state="等待中"};if x.file != nil,x.state.hasPrefix("已完成 · 正在"){x.state="已完成"};if x.file==nil && x.state != "等待中" && !(x.state.hasPrefix(quotaHead) && quotaUntil != nil) && !x.state.hasPrefix("登录已失效"){x.state="已暂停"};x.speed=0;return x}
   }
  }
  func receive(){
@@ -1509,7 +1520,7 @@ if entry.folder==nil{entry.folder=home(entry.kind,entry.url)};entry.added=Date()
      scan(id,file);if item.pdf==true{printed(id)}else{settle(id)};Seeds.shared.start(id);announce(items[j],true);wrapUp(id,file)
     case .failure(let e):
      items[j].state=e is CancellationError ? (quotaPaused.remove(id) != nil ? quotaNote:Holds.shared.note(id) ?? Gate.shared.note(id) ?? "已暂停"):e.localizedDescription
-     let held = !(e is CancellationError) && (Holds.shared.failed(&items[j]) || Link.shared.hold(items[j],e.localizedDescription));if held,!Holds.mine(items[j].state){items[j].state=waitNote}
+     let held = !(e is CancellationError) && (Holds.shared.failed(&items[j]) || Link.shared.hold(items[j],e.localizedDescription));if held,!Holds.mine(items[j].state){items[j].state=Link.shared.online ? retryHead+items[j].state.trimmingCharacters(in:.whitespacesAndNewlines):waitNote}
      if !(e is CancellationError),!held{announce(items[j],false)}
      if !(e is CancellationError),!held,prefs.sound,!Quiet.shared.on{playSound(prefs.failSound ?? "Basso")}
      if e is CancellationError && item.browser==true{

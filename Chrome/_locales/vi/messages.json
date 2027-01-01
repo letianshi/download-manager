@@ -588,84 +588,87 @@
 "message": "Lưu"
 },
 "s183": {
-"message": "Khôi phục"
+"message": "Trực tiếp"
 },
 "s184": {
-"message": "Thẻ"
+"message": "Khôi phục"
 },
 "s185": {
-"message": "Định dạng"
-},
-"s186": {
-"message": "Bắt đầu"
-},
-"s187": {
-"message": "Tất cả"
-},
-"s188": {
-"message": "Người đăng không cho phép lưu video này, nên Download Manager sẽ không tải xuống."
-},
-"s189": {
-"message": "Hãy giữ trang này mở và đừng tải lại cho đến khi tải xuống xong."
-},
-"s190": {
-"message": "Lưu thành PDF"
-},
-"s191": {
-"message": "Lưu trang này"
-},
-"s192": {
-"message": "Đang lưu trang…"
-},
-"s193": {
-"message": "Không thể lưu trang này. Hãy tải lại trang rồi thử lại."
-},
-"s194": {
-"message": "Lưu thành văn bản"
-},
-"s195": {
-"message": "Thời lượng"
-},
-"s196": {
-"message": "Còn {} mục"
-},
-"s197": {
 "message": "Thẻ"
 },
+"s186": {
+"message": "Định dạng"
+},
+"s187": {
+"message": "Bắt đầu"
+},
+"s188": {
+"message": "Tất cả"
+},
+"s189": {
+"message": "Người đăng không cho phép lưu video này, nên Download Manager sẽ không tải xuống."
+},
+"s190": {
+"message": "Hãy giữ trang này mở và đừng tải lại cho đến khi tải xuống xong."
+},
+"s191": {
+"message": "Lưu thành PDF"
+},
+"s192": {
+"message": "Lưu trang này"
+},
+"s193": {
+"message": "Đang lưu trang…"
+},
+"s194": {
+"message": "Không thể lưu trang này. Hãy tải lại trang rồi thử lại."
+},
+"s195": {
+"message": "Lưu thành văn bản"
+},
+"s196": {
+"message": "Thời lượng"
+},
+"s197": {
+"message": "Còn {} mục"
+},
 "s198": {
-"message": "Lưu nhiều thẻ"
+"message": "Thẻ"
 },
 "s199": {
-"message": "Lưu các thẻ đã chọn"
+"message": "Lưu nhiều thẻ"
 },
 "s200": {
-"message": "Lưu mọi thẻ trong cửa sổ này"
+"message": "Lưu các thẻ đã chọn"
 },
 "s201": {
-"message": "Đang lưu. Đã xong: {}"
+"message": "Lưu mọi thẻ trong cửa sổ này"
 },
 "s202": {
-"message": "Số thẻ đã lưu: {}"
+"message": "Đang lưu. Đã xong: {}"
 },
 "s203": {
-"message": "Đã lưu: {}. Chưa lưu: {}. Hãy mở hoặc tải lại các thẻ đó trước."
+"message": "Số thẻ đã lưu: {}"
 },
 "s204": {
-"message": "Không có thẻ nào lưu được"
+"message": "Đã lưu: {}. Chưa lưu: {}. Hãy mở hoặc tải lại các thẻ đó trước."
 },
 "s205": {
-"message": "Đang lưu rồi. Hãy thử lại sau giây lát."
+"message": "Không có thẻ nào lưu được"
 },
 "s206": {
-"message": "Đang lấy địa chỉ từ trang của video…"
+"message": "Đang lưu rồi. Hãy thử lại sau giây lát."
 },
 "s207": {
-"message": "Gửi tới"
+"message": "Đang lấy địa chỉ từ trang của video…"
 },
 "s208": {
-"message": "Kiểm tra"
+"message": "Gửi tới"
 },
 "s209": {
+"message": "Kiểm tra"
+},
+"s210": {
 "message": "Thử lại"
 }
 }

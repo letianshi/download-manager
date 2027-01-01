@@ -588,84 +588,87 @@
 "message": "I-save"
 },
 "s183": {
-"message": "Ibalik"
+"message": "Live"
 },
 "s184": {
-"message": "Mga tag"
+"message": "Ibalik"
 },
 "s185": {
-"message": "Format"
+"message": "Mga tag"
 },
 "s186": {
-"message": "Simulan"
+"message": "Format"
 },
 "s187": {
-"message": "Lahat"
+"message": "Simulan"
 },
 "s188": {
-"message": "Hindi pinapayagan ng naglathala na i-save ang video na ito, kaya hindi ito ida-download ng Download Manager."
+"message": "Lahat"
 },
 "s189": {
-"message": "Panatilihing bukas ang page na ito at huwag i-reload hanggang matapos ang download."
+"message": "Hindi pinapayagan ng naglathala na i-save ang video na ito, kaya hindi ito ida-download ng Download Manager."
 },
 "s190": {
-"message": "I-save bilang PDF"
+"message": "Panatilihing bukas ang page na ito at huwag i-reload hanggang matapos ang download."
 },
 "s191": {
-"message": "I-save ang page na ito"
+"message": "I-save bilang PDF"
 },
 "s192": {
-"message": "Sine-save ang page…"
+"message": "I-save ang page na ito"
 },
 "s193": {
-"message": "Hindi ma-save ang page na ito. I-reload ito at subukan ulit."
+"message": "Sine-save ang page…"
 },
 "s194": {
-"message": "I-save bilang teksto"
+"message": "Hindi ma-save ang page na ito. I-reload ito at subukan ulit."
 },
 "s195": {
-"message": "Haba"
+"message": "I-save bilang teksto"
 },
 "s196": {
-"message": "{} pa"
+"message": "Haba"
 },
 "s197": {
-"message": "Mga tab"
+"message": "{} pa"
 },
 "s198": {
-"message": "Mag-save ng ilang tab"
+"message": "Mga tab"
 },
 "s199": {
-"message": "I-save ang mga napiling tab"
+"message": "Mag-save ng ilang tab"
 },
 "s200": {
-"message": "I-save ang lahat ng tab sa window na ito"
+"message": "I-save ang mga napiling tab"
 },
 "s201": {
-"message": "Nagse-save. Tapos na: {}"
+"message": "I-save ang lahat ng tab sa window na ito"
 },
 "s202": {
-"message": "Na-save na tab: {}"
+"message": "Nagse-save. Tapos na: {}"
 },
 "s203": {
-"message": "Na-save: {}. Hindi na-save: {}. Buksan o i-reload muna ang mga tab na iyon."
+"message": "Na-save na tab: {}"
 },
 "s204": {
-"message": "Walang tab na puwedeng i-save"
+"message": "Na-save: {}. Hindi na-save: {}. Buksan o i-reload muna ang mga tab na iyon."
 },
 "s205": {
-"message": "Nagse-save na. Subukan ulit maya-maya."
+"message": "Walang tab na puwedeng i-save"
 },
 "s206": {
-"message": "Kinukuha ang address mula sa page ng video…"
+"message": "Nagse-save na. Subukan ulit maya-maya."
 },
 "s207": {
-"message": "Ipadala sa"
+"message": "Kinukuha ang address mula sa page ng video…"
 },
 "s208": {
-"message": "Suriin"
+"message": "Ipadala sa"
 },
 "s209": {
+"message": "Suriin"
+},
+"s210": {
 "message": "Subukan ulit"
 }
 }

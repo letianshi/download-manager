@@ -6,6 +6,14 @@ import IOKit.ps
 
 // 使用手机⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠热点时先停下，以及只在连着 VPN 时下载
 let meterNote="正在使用手机热点或低数据模式，换网络后自动继续",tunnelNote="没有连接 VPN，连上后自动继续",powerNote="正在使用电池，接上电源后自动继续",tunnelLimit="打开“只在连接 VPN 时下载”后，不能录制直播或只下载片段"
+// 内置的 ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠Python 只认 /etc/ssl/cert.pem，那份比系统的旧，新签发机构的网站会连不上。这里把系统信任的根证书存一份给它用
+enum Roots{
+ static let file:String?={
+  var l:CFArray?;guard SecTrustCopyAnchorCertificates(&l)==errSecSuccess,let all=l as? [SecCertificate],all.count>50 else{return nil}
+  let to=root.appendingPathComponent("roots.pem"),t=all.map{"-----BEGIN CERTIFICATE-----\n"+(SecCertificateCopyData($0) as Data).base64EncodedString(options:.lineLength64Characters).replacingOccurrences(of:"\r\n",with:"\n")+"\n-----END CERTIFICATE-----\n"}.joined()
+  return (try? t.write(to:to,atomically:true,encoding:.utf8)) != nil ? to.path:nil
+ }()
+}
 final class Gate:ObservableObject{
  static let shared=Gate()
  // 因为这里⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠的原因停下的，原因消失后要自动继续
@@ -26,7 +34,7 @@ final class Gate:ObservableObject{
  static var address:String?{lock.lock();defer{lock.unlock()};return now.on ? (now.address.isEmpty ? "127.0.0.2":now.address):nil}
  static var aria:[String]{bound.map{["--interface="+$0]} ?? []}
  static var env:[String:String]{ProcessInfo.processInfo.environment.merging(extra){_,b in b}}
- static var extra:[String:String]{bound.map{["FLUX_IF":$0]} ?? [:]}
+ static var extra:[String:String]{var e=Roots.file.map{["SSL_CERT_FILE":$0]} ?? [:];if let b=bound{e["FLUX_IF"]=b};return e}
  func note(_ id:UUID)->String?{held.remove(id)==nil ? nil:reason ?? "等待中"}
  private var costly=false,anyway=false,low=false,looked=Date.distantPast
  // 测试实例⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠里从文件读：第一个词是 battery 或 ac，第二个是电量

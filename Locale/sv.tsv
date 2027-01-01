@@ -1176,3 +1176,12 @@ BT 下载不和这些地址连接。每行一个，可以写成 1.2.3.4、1.2.3.
 改动从下一次开始的 BT 下载生效。	Ändringar gäller torrenter som startas från och med nu.
 有 {} 行没有看懂，请检查	Rader som inte gick att tolka: {}. Kontrollera dem.
 没查到直播状态，正在重试	Det gick inte att se om sändningen har börjat. Försöker igen.
+主播还没开播。可以用“预约直播…”，开播后自动录制	Livesändningen har inte börjat än. Använd ”Spela in en kommande livesändning…” för att spela in den automatiskt när den börjar.
+这个视频有版权加密，不能下载	Den här videon är kopieringsskyddad och kan inte hämtas
+这个视频在你所在的地区看不了	Den här videon är inte tillgänglig i din region
+网站要求登录或验证。请在浏览器里播放，再用扩展下载	Webbplatsen kräver inloggning eller verifiering. Spela videon i webbläsaren och hämta den sedan med tillägget.
+这个视频已删除或不公开	Den här videon har raderats eller är privat
+网站不再提供这个画质，请重新选择	Webbplatsen erbjuder inte längre den här kvaliteten. Välj igen.
+网站只给了试听片段，完整的要在网站上付费	Webbplatsen ger bara ett smakprov. Hela versionen kostar pengar på webbplatsen.
+等待重试	Väntar på nytt försök
+只逛起始页所在的网站，遵守 robots.txt。网页里链接到别处的文件也会列出。项目设置会保存在本机。	Besöker bara startsidans webbplats och följer robots.txt. Filer på andra webbplatser som sidorna länkar till visas också. Projektinställningarna sparas på den här datorn.

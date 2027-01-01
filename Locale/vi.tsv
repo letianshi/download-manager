@@ -1176,3 +1176,12 @@ BT 下载不和这些地址连接。每行一个，可以写成 1.2.3.4、1.2.3.
 改动从下一次开始的 BT 下载生效。	Thay đổi áp dụng cho các torrent bắt đầu từ bây giờ.
 有 {} 行没有看懂，请检查	Số dòng không hiểu: {}. Hãy kiểm tra lại.
 没查到直播状态，正在重试	Không kiểm tra được buổi phát đã bắt đầu chưa. Đang thử lại.
+主播还没开播。可以用“预约直播…”，开播后自动录制	Buổi phát chưa bắt đầu. Hãy dùng “Ghi buổi phát trực tiếp sắp tới…” để tự động ghi khi bắt đầu.
+这个视频有版权加密，不能下载	Video này được bảo vệ chống sao chép nên không tải xuống được
+这个视频在你所在的地区看不了	Video này không xem được ở khu vực của bạn
+网站要求登录或验证。请在浏览器里播放，再用扩展下载	Trang web yêu cầu đăng nhập hoặc xác minh. Hãy phát video trong trình duyệt rồi tải bằng tiện ích.
+这个视频已删除或不公开	Video này đã bị xóa hoặc ở chế độ riêng tư
+网站不再提供这个画质，请重新选择	Trang web không còn cung cấp chất lượng này. Vui lòng chọn lại.
+网站只给了试听片段，完整的要在网站上付费	Trang web chỉ cung cấp đoạn nghe thử. Bản đầy đủ phải trả phí trên trang web.
+等待重试	Đang chờ thử lại
+只逛起始页所在的网站，遵守 robots.txt。网页里链接到别处的文件也会列出。项目设置会保存在本机。	Chỉ truy cập trang web của trang bắt đầu và tuân theo robots.txt. Các tệp ở trang khác mà những trang này liên kết tới cũng được liệt kê. Cài đặt dự án được lưu trên máy Mac này.

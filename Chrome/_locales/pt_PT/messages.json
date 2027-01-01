@@ -588,84 +588,87 @@
 "message": "Salvar"
 },
 "s183": {
-"message": "Restaurar"
+"message": "Ao vivo"
 },
 "s184": {
-"message": "Etiquetas"
+"message": "Restaurar"
 },
 "s185": {
-"message": "Formato"
+"message": "Etiquetas"
 },
 "s186": {
-"message": "Iniciar"
+"message": "Formato"
 },
 "s187": {
-"message": "Todos"
+"message": "Iniciar"
 },
 "s188": {
-"message": "Quem publicou este vídeo não permite salvá-lo, por isso o Download Manager não vai baixá-lo."
+"message": "Todos"
 },
 "s189": {
-"message": "Mantenha esta página aberta e não a recarregue até o download terminar."
+"message": "Quem publicou este vídeo não permite salvá-lo, por isso o Download Manager não vai baixá-lo."
 },
 "s190": {
-"message": "Salvar como PDF"
+"message": "Mantenha esta página aberta e não a recarregue até o download terminar."
 },
 "s191": {
-"message": "Salvar esta página"
+"message": "Salvar como PDF"
 },
 "s192": {
-"message": "Salvando a página…"
+"message": "Salvar esta página"
 },
 "s193": {
-"message": "Não foi possível salvar esta página. Recarregue-a e tente novamente."
+"message": "Salvando a página…"
 },
 "s194": {
-"message": "Salvar como texto"
+"message": "Não foi possível salvar esta página. Recarregue-a e tente novamente."
 },
 "s195": {
-"message": "Duração"
+"message": "Salvar como texto"
 },
 "s196": {
-"message": "Mais {}"
+"message": "Duração"
 },
 "s197": {
-"message": "Abas"
+"message": "Mais {}"
 },
 "s198": {
-"message": "Salvar várias abas"
+"message": "Abas"
 },
 "s199": {
-"message": "Salvar as abas selecionadas"
+"message": "Salvar várias abas"
 },
 "s200": {
-"message": "Salvar todas as abas desta janela"
+"message": "Salvar as abas selecionadas"
 },
 "s201": {
-"message": "Salvando. Prontas: {}"
+"message": "Salvar todas as abas desta janela"
 },
 "s202": {
-"message": "Abas salvas: {}"
+"message": "Salvando. Prontas: {}"
 },
 "s203": {
-"message": "Salvas: {}. Não salvas: {}. Abra ou recarregue essas abas antes."
+"message": "Abas salvas: {}"
 },
 "s204": {
-"message": "Não há abas que possam ser salvas"
+"message": "Salvas: {}. Não salvas: {}. Abra ou recarregue essas abas antes."
 },
 "s205": {
-"message": "Já está salvando. Tente em instantes."
+"message": "Não há abas que possam ser salvas"
 },
 "s206": {
-"message": "Obtendo o endereço na página do vídeo…"
+"message": "Já está salvando. Tente em instantes."
 },
 "s207": {
-"message": "Enviar para"
+"message": "Obtendo o endereço na página do vídeo…"
 },
 "s208": {
-"message": "Verificar"
+"message": "Enviar para"
 },
 "s209": {
+"message": "Verificar"
+},
+"s210": {
 "message": "Tentar novamente"
 }
 }

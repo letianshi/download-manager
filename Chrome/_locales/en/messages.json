@@ -588,84 +588,87 @@
 "message": "Save"
 },
 "s183": {
-"message": "Restore"
+"message": "Live"
 },
 "s184": {
-"message": "Tags"
+"message": "Restore"
 },
 "s185": {
-"message": "Format"
+"message": "Tags"
 },
 "s186": {
-"message": "Start"
+"message": "Format"
 },
 "s187": {
-"message": "All"
+"message": "Start"
 },
 "s188": {
-"message": "The publisher doesn’t allow saving this video, so Download Manager won’t download it."
+"message": "All"
 },
 "s189": {
-"message": "Keep this page open and don’t reload it until the download finishes."
+"message": "The publisher doesn’t allow saving this video, so Download Manager won’t download it."
 },
 "s190": {
-"message": "Save as PDF"
+"message": "Keep this page open and don’t reload it until the download finishes."
 },
 "s191": {
-"message": "Save this page"
+"message": "Save as PDF"
 },
 "s192": {
-"message": "Saving the page…"
+"message": "Save this page"
 },
 "s193": {
-"message": "This page can’t be saved. Reload it and try again."
+"message": "Saving the page…"
 },
 "s194": {
-"message": "Save as text"
+"message": "This page can’t be saved. Reload it and try again."
 },
 "s195": {
-"message": "Length"
+"message": "Save as text"
 },
 "s196": {
-"message": "{} more"
+"message": "Length"
 },
 "s197": {
-"message": "Tabs"
+"message": "{} more"
 },
 "s198": {
-"message": "Save several tabs"
+"message": "Tabs"
 },
 "s199": {
-"message": "Save selected tabs"
+"message": "Save several tabs"
 },
 "s200": {
-"message": "Save all tabs in this window"
+"message": "Save selected tabs"
 },
 "s201": {
-"message": "Saving. Done: {}"
+"message": "Save all tabs in this window"
 },
 "s202": {
-"message": "Tabs saved: {}"
+"message": "Saving. Done: {}"
 },
 "s203": {
-"message": "Saved: {}. Not saved: {}. Open or reload those tabs first."
+"message": "Tabs saved: {}"
 },
 "s204": {
-"message": "There are no tabs that can be saved"
+"message": "Saved: {}. Not saved: {}. Open or reload those tabs first."
 },
 "s205": {
-"message": "Already saving. Try again in a moment."
+"message": "There are no tabs that can be saved"
 },
 "s206": {
-"message": "Getting the download address from the video’s page…"
+"message": "Already saving. Try again in a moment."
 },
 "s207": {
-"message": "Send to"
+"message": "Getting the download address from the video’s page…"
 },
 "s208": {
-"message": "Check"
+"message": "Send to"
 },
 "s209": {
+"message": "Check"
+},
+"s210": {
 "message": "Retry"
 }
 }

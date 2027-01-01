@@ -588,84 +588,87 @@
 "message": "Simpan"
 },
 "s183": {
-"message": "Pulihkan"
+"message": "Langsung"
 },
 "s184": {
-"message": "Tag"
+"message": "Pulihkan"
 },
 "s185": {
-"message": "Format"
+"message": "Tag"
 },
 "s186": {
-"message": "Mula"
+"message": "Format"
 },
 "s187": {
-"message": "Semua"
+"message": "Mula"
 },
 "s188": {
-"message": "Penerbit tidak membenarkan video ini disimpan, jadi Download Manager tidak akan memuat turunnya."
+"message": "Semua"
 },
 "s189": {
-"message": "Biarkan halaman ini terbuka dan jangan muat semula sehingga muat turun selesai."
+"message": "Penerbit tidak membenarkan video ini disimpan, jadi Download Manager tidak akan memuat turunnya."
 },
 "s190": {
-"message": "Simpan sebagai PDF"
+"message": "Biarkan halaman ini terbuka dan jangan muat semula sehingga muat turun selesai."
 },
 "s191": {
-"message": "Simpan halaman ini"
+"message": "Simpan sebagai PDF"
 },
 "s192": {
-"message": "Menyimpan halaman…"
+"message": "Simpan halaman ini"
 },
 "s193": {
-"message": "Halaman ini tidak dapat disimpan. Muat semula dan cuba lagi."
+"message": "Menyimpan halaman…"
 },
 "s194": {
-"message": "Simpan sebagai teks"
+"message": "Halaman ini tidak dapat disimpan. Muat semula dan cuba lagi."
 },
 "s195": {
-"message": "Tempoh"
+"message": "Simpan sebagai teks"
 },
 "s196": {
-"message": "{} lagi"
+"message": "Tempoh"
 },
 "s197": {
-"message": "Tab"
+"message": "{} lagi"
 },
 "s198": {
-"message": "Simpan beberapa tab"
+"message": "Tab"
 },
 "s199": {
-"message": "Simpan tab yang dipilih"
+"message": "Simpan beberapa tab"
 },
 "s200": {
-"message": "Simpan semua tab dalam tetingkap ini"
+"message": "Simpan tab yang dipilih"
 },
 "s201": {
-"message": "Menyimpan. Siap: {}"
+"message": "Simpan semua tab dalam tetingkap ini"
 },
 "s202": {
-"message": "Tab disimpan: {}"
+"message": "Menyimpan. Siap: {}"
 },
 "s203": {
-"message": "Disimpan: {}. Tidak disimpan: {}. Buka atau muat semula tab itu dahulu."
+"message": "Tab disimpan: {}"
 },
 "s204": {
-"message": "Tiada tab yang boleh disimpan"
+"message": "Disimpan: {}. Tidak disimpan: {}. Buka atau muat semula tab itu dahulu."
 },
 "s205": {
-"message": "Sedang menyimpan. Cuba lagi sebentar lagi."
+"message": "Tiada tab yang boleh disimpan"
 },
 "s206": {
-"message": "Mendapatkan alamat daripada halaman video…"
+"message": "Sedang menyimpan. Cuba lagi sebentar lagi."
 },
 "s207": {
-"message": "Hantar ke"
+"message": "Mendapatkan alamat daripada halaman video…"
 },
 "s208": {
-"message": "Semak"
+"message": "Hantar ke"
 },
 "s209": {
+"message": "Semak"
+},
+"s210": {
 "message": "Cuba lagi"
 }
 }

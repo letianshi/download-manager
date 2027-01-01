@@ -154,7 +154,101 @@ def load_tracks(path):
     with open(os.open(info,os.O_WRONLY|os.O_CREAT|os.O_TRUNC,0o600),'w') as f:json.dump(dict(id='media',title='media',extractor='flux',extractor_key='Download Manager',formats=formats),f)
     both=len(formats)>1
     return ['-f','video+audio' if both else 'video','--fixup','never',*(['--postprocessor-args',('Merger' if both else 'VideoRemuxer')+':-tag:v hvc1'] if job.get('hevc') else []),'--load-info-json',info]
+# 网站给的信⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠息补全：有的只在类型名里说是直播；有的把预览图也列成一档画质
+plain_result=yt_dlp.YoutubeDL.process_video_result
+def process_video_result(self,info,download=True):
+    f=info.get('formats') or []
+    if info.get('is_live') is None and not info.get('live_status') and not info.get('duration') and f and re.search(r':(live|stream)$',info.get('extractor') or ''):info['is_live']=True
+    real=[x for x in f if (x.get('ext') or '').lower() not in('jpg','jpeg','png','webp','gif')]
+    if real and len(real)<len(f):info['formats']=real
+    # 网易云的收⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠费歌曲只给几十秒试听，时长却写整首：按整首算出来的码率低得不可能是完整文件
+    if (info.get('extractor') or '').startswith('netease:song') and f and (info.get('duration') or 0)>60 and all(0<(x.get('filesize') or 0)*8/info['duration']<48000 for x in f):raise yt_dlp.utils.DownloadError('FLUXPREVIEW')
+    return plain_result(self,info,download)
+yt_dlp.YoutubeDL.process_video_result=process_video_result
+# 正在播出的⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠交给应用录制，那边能暂停、分段和收尾。标题已经先写好了
+plain_dl=yt_dlp.YoutubeDL.dl
+def dl(self,name,info,*a,**k):
+    if os.environ.get('FLUX_LIVE') and info.get('is_live') and not self.params.get('live_from_start'):
+        print('FLUXLIVE',file=sys.stderr,flush=True);sys.exit(3)
+    # Coub ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠是几秒的画面配整首歌，合并时按画面的长度收尾
+    if (info.get('extractor') or '')=='Coub':self.params.setdefault('postprocessor_args',{}).setdefault('merger',[]).append('-shortest')
+    return plain_dl(self,name,info,*a,**k)
+yt_dlp.YoutubeDL.dl=dl
+# 有的网站把⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠每种字幕切成几十小段，挨个取十几种语言要好几分钟
+plain_subs=yt_dlp.YoutubeDL._write_subtitles
+def write_subs(self,info,name):
+    l=info.get('requested_subtitles') or {}
+    if len(l)<2 or not all(x.get('protocol') in('m3u8','m3u8_native') for x in l.values()):return plain_subs(self,info,name)
+    from concurrent.futures import ThreadPoolExecutor
+    was=self.params.get('concurrent_fragment_downloads');self.params['concurrent_fragment_downloads']=max(6,was or 1)
+    try:
+        with ThreadPoolExecutor(4) as pool:done=list(pool.map(lambda k:plain_subs(self,{**info,'requested_subtitles':{k:l[k]}},name),l))
+    finally:self.params['concurrent_fragment_downloads']=was
+    return None if None in done else [x for d in done for x in d]
+yt_dlp.YoutubeDL._write_subtitles=write_subs
+# 苹果播客的⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠网页改版后读不出来，改用苹果公开的目录接口，里面有节目自己公布的音频地址
+def podcast(ie,url):
+    show=re.search(r'/id(\d+)',url);at=re.search(r'[?&]i=(\d+)',url)
+    if not show or not at:return None
+    found=ie._download_json('https://itunes.apple.com/lookup',at[1],query=dict(id=show[1],entity='podcastEpisode',limit=200),fatal=False) or {}
+    for x in found.get('results') or []:
+        if str(x.get('trackId'))==at[1] and x.get('episodeUrl'):
+            return dict(id=at[1],title=x.get('trackName') or at[1],url=x['episodeUrl'],ext=x.get('episodeFileExtension') or 'mp3',vcodec='none',duration=(x.get('trackTimeMillis') or 0)/1000 or None,series=x.get('collectionName'))
+def patch_podcasts():
+    from yt_dlp.extractor.applepodcasts import ApplePodcastsIE as P
+    plain=P._real_extract
+    def extract(self,url):return podcast(self,url) or plain(self,url)
+    P._real_extract=extract
+import json
+# Twitc⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠h 录像的聊天记录：引擎不再提供，改用网页播放器拖动进度时的那个公开查询，按时间一段一段取
+def twitch_chat(ie,vid,length,most=160):
+    from concurrent.futures import ThreadPoolExecutor
+    end=time.time()+most;found={};cut=[]
+    def part(a,b):
+        at=a
+        while at<b:
+            if time.time()>end:cut.append(1);return
+            d=ie._download_base_gql(vid,[dict(operationName='VideoCommentsByOffsetOrCursor',variables=dict(videoID=vid,contentOffsetSeconds=int(at)),extensions=dict(persistedQuery=dict(version=1,sha256Hash='b70a3591ff0f4e0313d126c6a1502d79a1c02baebb288227c582044aa76adf6a')))],'Downloading chat',fatal=False)
+            try:c=d[0]['data']['video']['comments']
+            except (TypeError,KeyError,IndexError):return
+            es=[e['node'] for e in (c or {}).get('edges') or [] if e.get('node')]
+            for x in es:found[x['id']]=x
+            last=max((x['contentOffsetSeconds'] for x in es),default=b)
+            if not es or not c['pageInfo']['hasNextPage']:return
+            at=last if last>at else at+1
+    n=8;step=max(1,(length or 0)/n)
+    with ThreadPoolExecutor(n) as pool:list(pool.map(lambda i:part(int(i*step),int((i+1)*step)+1 if length else 1<<30),range(n if length else 1)))
+    out=[dict(contentOffsetSeconds=x['contentOffsetSeconds'],commenter=dict(displayName=(x.get('commenter') or {}).get('displayName') or ''),message=dict(fragments=[dict(text=f.get('text') or '') for f in (x.get('message') or {}).get('fragments') or []])) for x in sorted(found.values(),key=lambda x:x['contentOffsetSeconds'])]
+    if cut and out:out.append(dict(contentOffsetSeconds=out[-1]['contentOffsetSeconds'],commenter=dict(displayName='Download Manager'),message=dict(fragments=[dict(text='…')])))
+    return out
+def patch_twitch():
+    from yt_dlp.extractor.twitch import TwitchVodIE as T
+    plain=T._real_extract
+    def extract(self,url):
+        info=plain(self,url)
+        if 'rechat' in (self.get_param('subtitleslangs') or []) and not info.get('is_live'):
+            l=twitch_chat(self,re.sub(r'\D','',str(info['id'])),info.get('duration'))
+            if l:info['subtitles']={**(info.get('subtitles') or {}),'rechat':[dict(ext='json',data=json.dumps(l,ensure_ascii=False))]}
+        return info
+    T._real_extract=extract
+# 应用意外退⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠出后自己停下，不留在后台继续下载
+def leash():
+    import signal,subprocess
+    boss=os.getppid();kids=[];make=subprocess.Popen.__init__
+    def note(self,*a,**k):make(self,*a,**k);kids.append(self)
+    subprocess.Popen.__init__=note
+    def look():
+        while os.getppid()==boss:time.sleep(2)
+        for k in kids:
+            try:
+                if k.poll() is None:k.send_signal(signal.SIGKILL)
+            except OSError:pass
+        os._exit(1)
+    if boss>1:threading.Thread(target=look,daemon=True).start()
 if __name__=='__main__':
+    leash()
+    if any('podcasts.apple.com' in a for a in sys.argv):patch_podcasts()
+    if any('twitch.tv/' in a for a in sys.argv):patch_twitch()
     if '--flux-tracks' in sys.argv:
         i=sys.argv.index('--flux-tracks')
         try:sys.argv[i:i+2]=load_tracks(sys.argv[i+1])

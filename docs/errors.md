@@ -15,6 +15,7 @@ What has already arrived is kept in almost every case, so try **Resume** before 
 | “Your sign-in expired. Sign in again in Chrome, then continue from the Download Manager extension.” | The file came through your browser session, and that session has ended | Sign in on the site, then click Download Manager in the browser toolbar and continue |
 | **429**, “The site is limiting requests. Resume later.” | Too many requests in a short time | Wait a few minutes, then resume with fewer connections. You can set a limit for one site under Options |
 | “The site asks for sign-in or verification. No downloadable quality was found.” | The site wants to know whether you are a person, or shows the video only to members | Play the video in your browser and use the button on the player. Download Manager doesn't get around such checks |
+| “The site asks for a sign-in or verification. Play the video in your browser, then download it with the extension.” | The site doesn't give the video to a program that isn't signed in | Play it in the browser, then click the download button on the video |
 
 ## The link no longer works
 
@@ -23,6 +24,8 @@ What has already arrived is kept in almost every case, so try **Resume** before 
 | **404** or **410**, “This link no longer works. Get a new one from the original page.” | The file was moved or deleted, or the link was only valid for a short time | Open the page again. If you had already downloaded a part, right-click the download, choose Properties and paste the new address. It continues from the same point if the file is the same |
 | “The server returned a web page instead of the file. The link may have expired or need sign-in.” | Instead of the file, a sign-in or error page arrived | Open the link in your browser to see that page, and download from there |
 | “The video link expired or was refused by the site. Go back to the page and click download again.” | Video addresses are often valid for only a few hours | Reload the page, play the video and choose the quality again |
+| “This video has been deleted or is private” | It is gone from the site, or its author made it private | Check in the browser whether you can still watch it |
+| “The site no longer offers this quality. Please choose again.” | The quality you chose has been taken down | Go back to the page and choose another |
 | “The file at this address does not match what was already downloaded. Your progress was kept.” | The new address leads to a different file or version | Find the address of the same file, or start again with the new one |
 | “The new address does not support resuming. Your progress was kept.” | This server can only send the whole file | Use another address, or start again |
 
@@ -60,6 +63,10 @@ What has already arrived is kept in almost every case, so try **Resume** before 
 | --- | --- | --- |
 | “This media is protected and cannot be downloaded.” | The video uses copy protection (DRM), like Netflix or Spotify | There is no way to do this with Download Manager |
 | “Could not merge the video. Check the link, your access or the media format.” | Picture or sound couldn't be fetched or joined | Reload the page and try another quality. If all of them fail, update the video engine under Help → Updates |
+| “No video was found on this page” | The page has no video, or its layout isn't recognized | Play it in the browser and download it with the extension |
+| “This video isn't available in your region” | The site only shows it in some countries or regions | There is no way to do this in Download Manager |
+| “The site only provides a preview clip. The full version has to be paid for on the site.” | For a paid song, the site only gives out some seconds | Buy it on the site and listen in the site's own app |
+| “The stream hasn't started yet. Use “Record a future live stream…” to record it automatically once it starts.” | Nothing is being broadcast right now | Use “Record a future live stream…” |
 | “The publisher doesn’t allow saving this video, so Download Manager won’t download it.” | On Telegram, a channel, group or person can turn off saving and forwarding | Ask the person who posted it |
 | “The page was closed or reloaded. Go back to it and download again.” | Some pages, such as Telegram in the browser, put the video together themselves. Download Manager can only read it while that page is open | Open the page again, play the video, and keep the page open until the download finishes |
 | “Start this download again from the original web page” | The file came through the browser, and the page or its address is no longer valid | Open the page again and use the button on the player. For Douyin see [Common questions](faq.md#videos-on-douyins-recommended-page) |

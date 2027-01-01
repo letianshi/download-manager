@@ -1176,3 +1176,12 @@ BT 下载不和这些地址连接。每行一个，可以写成 1.2.3.4、1.2.3.
 改动从下一次开始的 BT 下载生效。	Zmiany dotyczą torrentów uruchomionych od tej chwili.
 有 {} 行没有看懂，请检查	Nierozpoznane wiersze: {}. Sprawdź je.
 没查到直播状态，正在重试	Nie udało się sprawdzić, czy transmisja się zaczęła. Ponawianie próby.
+主播还没开播。可以用“预约直播…”，开播后自动录制	Transmisja jeszcze się nie zaczęła. Użyj „Nagraj przyszłą transmisję…”, aby nagrać ją automatycznie, gdy się zacznie.
+这个视频有版权加密，不能下载	Ten film jest chroniony przed kopiowaniem i nie można go pobrać
+这个视频在你所在的地区看不了	Ten film nie jest dostępny w Twoim regionie
+网站要求登录或验证。请在浏览器里播放，再用扩展下载	Strona wymaga logowania lub weryfikacji. Odtwórz film w przeglądarce, a potem pobierz go rozszerzeniem.
+这个视频已删除或不公开	Ten film został usunięty lub jest prywatny
+网站不再提供这个画质，请重新选择	Strona nie oferuje już tej jakości. Wybierz ponownie.
+网站只给了试听片段，完整的要在网站上付费	Strona udostępnia tylko fragment. Pełna wersja jest tam płatna.
+等待重试	Oczekiwanie na ponowną próbę
+只逛起始页所在的网站，遵守 robots.txt。网页里链接到别处的文件也会列出。项目设置会保存在本机。	Odwiedza tylko witrynę strony początkowej i przestrzega robots.txt. Pokazuje też pliki z innych witryn, do których prowadzą linki na jej stronach. Ustawienia projektu są zapisywane na tym Macu.

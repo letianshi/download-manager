@@ -588,84 +588,87 @@
 "message": "Mentés"
 },
 "s183": {
-"message": "Visszaállítás"
+"message": "Élő"
 },
 "s184": {
-"message": "Címkék"
+"message": "Visszaállítás"
 },
 "s185": {
-"message": "Formátum"
+"message": "Címkék"
 },
 "s186": {
-"message": "Indítás"
+"message": "Formátum"
 },
 "s187": {
-"message": "Összes"
+"message": "Indítás"
 },
 "s188": {
-"message": "A közzétevő nem engedélyezi a videó mentését, ezért a Download Manager nem tölti le."
+"message": "Összes"
 },
 "s189": {
-"message": "Hagyja nyitva ezt az oldalt, és ne töltse be újra, amíg a letöltés be nem fejeződik."
+"message": "A közzétevő nem engedélyezi a videó mentését, ezért a Download Manager nem tölti le."
 },
 "s190": {
-"message": "Mentés PDF-ként"
+"message": "Hagyja nyitva ezt az oldalt, és ne töltse be újra, amíg a letöltés be nem fejeződik."
 },
 "s191": {
-"message": "Oldal mentése"
+"message": "Mentés PDF-ként"
 },
 "s192": {
-"message": "Az oldal mentése folyamatban…"
+"message": "Oldal mentése"
 },
 "s193": {
-"message": "Ez az oldal nem menthető. Töltse be újra, és próbálkozzon ismét."
+"message": "Az oldal mentése folyamatban…"
 },
 "s194": {
-"message": "Mentés szövegként"
+"message": "Ez az oldal nem menthető. Töltse be újra, és próbálkozzon ismét."
 },
 "s195": {
-"message": "Hossz"
+"message": "Mentés szövegként"
 },
 "s196": {
-"message": "Még {}"
+"message": "Hossz"
 },
 "s197": {
-"message": "Lapok"
+"message": "Még {}"
 },
 "s198": {
-"message": "Több lap mentése"
+"message": "Lapok"
 },
 "s199": {
-"message": "Kijelölt lapok mentése"
+"message": "Több lap mentése"
 },
 "s200": {
-"message": "Az ablak összes lapjának mentése"
+"message": "Kijelölt lapok mentése"
 },
 "s201": {
-"message": "Mentés. Kész: {}"
+"message": "Az ablak összes lapjának mentése"
 },
 "s202": {
-"message": "Mentett lapok: {}"
+"message": "Mentés. Kész: {}"
 },
 "s203": {
-"message": "Mentve: {}. Nincs mentve: {}. Előbb nyissa meg vagy töltse újra ezeket a lapokat."
+"message": "Mentett lapok: {}"
 },
 "s204": {
-"message": "Nincs menthető lap"
+"message": "Mentve: {}. Nincs mentve: {}. Előbb nyissa meg vagy töltse újra ezeket a lapokat."
 },
 "s205": {
-"message": "A mentés már folyik. Próbálja meg kicsit később."
+"message": "Nincs menthető lap"
 },
 "s206": {
-"message": "Cím lekérése a videó oldaláról…"
+"message": "A mentés már folyik. Próbálja meg kicsit később."
 },
 "s207": {
-"message": "Küldés ide"
+"message": "Cím lekérése a videó oldaláról…"
 },
 "s208": {
-"message": "Ellenőrzés"
+"message": "Küldés ide"
 },
 "s209": {
+"message": "Ellenőrzés"
+},
+"s210": {
 "message": "Újra"
 }
 }

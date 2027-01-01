@@ -55,8 +55,8 @@ extension FileTools{
  private static func made(_ f:URL)->Bool{((try? FileManager.default.attributesOfItem(atPath:f.path)[.size] as? Int) ?? 0)>1000}
  // 封面作为⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠附图写入，失败时保留原视频
  static func cover(_ video:URL,_ image:URL,_ ffmpeg:URL){
-  let tmp=video.deletingLastPathComponent().appendingPathComponent("cover.mp4")
-  let r=run(ffmpeg,["-nostdin","-v","error","-y","-i",video.path,"-i",image.path,"-map","0","-map","1","-c","copy","-disposition:v:1","attached_pic","-movflags","+faststart",tmp.path])
+  let ext=video.pathExtension.lowercased(),tmp=video.deletingLastPathComponent().appendingPathComponent("cover."+ext),song=["mp3","m4a","flac"].contains(ext)
+  let r=run(ffmpeg,["-nostdin","-v","error","-y","-i",video.path,"-i",image.path,"-map","0","-map","1","-c","copy"]+(song ? ["-disposition:v:0","attached_pic"]:["-disposition:v:1","attached_pic"])+(ext=="mp3" ? ["-id3v2_version","3"]:ext=="flac" ? []:["-movflags","+faststart"])+[tmp.path])
   if r.code==0,made(tmp){try? FileManager.default.removeItem(at:video);try? FileManager.default.moveItem(at:tmp,to:video)}else{try? FileManager.default.removeItem(at:tmp)}
  }
  static func length(_ f:URL,_ ffmpeg:URL)->Double?{
@@ -113,6 +113,11 @@ extension FileTools{
 extension FileTools{
  private static func about(_ f:URL,_ ffmpeg:URL)->String{String(decoding:run(URL(fileURLWithPath:"/bin/sh"),["-c","exec \"$0\" -nostdin -hide_banner -i \"$1\" 2>&1",ffmpeg.path,f.path]).out,as:UTF8.self)}
  private static func filled(_ f:URL)->Bool{((try? FileManager.default.attributesOfItem(atPath:f.path)[.size] as? Int) ?? 0)>500}
+ // 下到的只⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠有声音（音乐、播客网站）时该用的格式；有画面就返回 nil
+ static func voice(_ f:URL,_ ffmpeg:URL)->String?{
+  let t=about(f,ffmpeg);guard !t.contains(": Video: "),let r=t.range(of:": Audio: [a-z0-9]+",options:.regularExpression) else{return nil}
+  let c=String(t[r].dropFirst(9));return ["mp3","flac","opus"].contains(c) ? c:"m4a"
+ }
  static func sound(_ kind:String,_ f:URL,_ ffmpeg:URL)throws->URL{
   switch kind{case "mp3":return try mp3(f,ffmpeg);case "flac","opus":return try other(kind,f,ffmpeg);default:return try audio(f,ffmpeg)}
  }

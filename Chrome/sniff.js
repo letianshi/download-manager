@@ -127,12 +127,40 @@
   try{const v=e.composedPath()[0],x=v?.tagName==='VIDEO'&&postOf(v);if(x)found=packPost(x)}catch{}
   post({post:found})
  },true)
+ const douyu=/(^|\.)douyu\.com$/.test(location.hostname),rooms=/(^|\.)douyin\.com$/.test(location.hostname)
+ let roomPlay
+ const keepRoom=j=>{const d=j?.data;if(typeof d?.rtmp_url==='string'&&typeof d.rtmp_live==='string'&&d.rtmp_live&&/^https?:/.test(d.rtmp_url))roomPlay={room:String(d.room_id||''),url:d.rtmp_url.replace(/\/$/,'')+'/'+d.rtmp_live}}
+ const roomURL=u=>{try{return /\/getH5Play(?:V\d+)?\/\d+$/.test(new URL(u).pathname)}catch{return false}}
+ function roomOf(){
+  const v=[...document.querySelectorAll('video')].sort((a,b)=>b.clientWidth*b.clientHeight-a.clientWidth*a.clientHeight)[0]
+  let el=v,key
+  for(let i=0;el&&i<12&&!key;i++){key=Object.keys(el).find(k=>k.startsWith('__reactFiber$'));if(!key)el=el.parentElement}
+  let f=key&&el[key]
+  for(let i=0;f&&i<120;i++,f=f.return){
+   const r=f.memoizedProps?.value?.store?.roomStore?.roomInfo
+   if(r?.room?.stream_url||r?.web_stream_url)return r
+  }
+ }
+ if(douyu||rooms)window.addEventListener('message',e=>{
+  if(e.source!==window||e.data?.fluxRoom!==1)return
+  let rows=[],title=''
+  try{
+   if(douyu&&roomPlay)rows=[{name:'',url:roomPlay.url}]
+   else if(rooms){
+    const r=roomOf(),m=[r?.room?.stream_url,r?.web_stream_url].map(x=>x?.hls_pull_url_map).find(x=>x&&Object.keys(x).length)||{}
+    title=String(r?.room?.title||'').slice(0,200)
+    rows=[['FULL_HD1','FULL HD'],['HD1','HD'],['SD1','SD'],['SD2','LD']].filter(([k])=>typeof m[k]==='string').map(([k,name])=>({name,url:m[k]}))
+   }
+  }catch{}
+  post({room:{title,rows}})
+ })
  const nativeFetch=window.fetch
  if(nativeFetch)window.fetch=function(...args){
   const promise=Reflect.apply(nativeFetch,this,args)
   try{
    const method=String(args[1]?.method||args[0]?.method||'GET').toUpperCase(),url=absolute(args[0])
    touch(url)
+   if(douyu&&roomURL(url))promise.then(r=>r.ok&&r.clone().json().then(keepRoom)).catch(()=>{})
    if(method==='GET'&&url)promise.then(r=>{
     if(bili&&r.ok&&playURL(url))return r.clone().json().then(keepPlay)
     if(!r.ok||!r.body||r.bodyUsed||r.type==='opaque'||skip.test(r.headers.get('content-type')||''))return
@@ -151,6 +179,7 @@
   X.send=function(...args){
    const x=info.get(this)
    touch(x?.url)
+   if(douyu&&roomURL(x?.url))this.addEventListener('load',()=>{try{if(this.status===200)keepRoom(this.responseType==='json'?this.response:JSON.parse(this.responseText))}catch{}},{once:true})
    if(x?.method==='GET')this.addEventListener('load',()=>{
     try{
      if(bili&&playURL(x.url)){

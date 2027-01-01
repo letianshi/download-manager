@@ -57,6 +57,14 @@ svg{width:16px;height:16px;flex:none}
 `
 const icon='<svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="7.3" fill="#2f8f3a"/><path d="M8 3.2v6.2M5 7l3 3 3-3" stroke="#fff" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.4 12h7.2" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg>'
 function mb(n){return !(n>0)?'':n<1048576?Math.max(1,Math.round(n/1024))+' KB':n>=1073741824?(n/1073741824).toFixed(1)+' GB':(n/1048576).toFixed(n<10485760?1:0)+' MB'}
+function postName(v){
+ if(!/^(?:\(\d+\+?\)\s*)?(?:微博正文(?: - 微博)?|微博|Instagram|X|Home ?\/ ?X|Facebook|Threads)$/i.test(document.title.trim()))return
+ for(let el=v,i=0;el&&i<25;el=el.parentElement,i++){
+  const box=[...el.querySelectorAll('[class*=wbtext],[data-testid=tweetText],h1')].find(x=>x.innerText?.trim().length>1)
+  if(box)return box.innerText.replace(/\s+/g,' ').trim().slice(0,80)
+  if(el.localName==='article')return
+ }
+}
 function describe(x,v){
  const tail=(()=>{try{return decodeURIComponent(new URL(x.url).pathname.split('/').pop()||'')}catch{return ''}})()
  if(x.player)return [x.label+' · MP4','播放器视频流']
@@ -84,10 +92,10 @@ function mergeSources(list,sources,current){
 }
 function includedVideo(x,options){
  const types=options.formats||[]
- const stream=x.kind==='HLS'||x.kind==='DASH'
+ const stream=x.kind==='HLS'||x.kind==='DASH'||x.kind==='FLV'
  if(!stream&&x.size>0&&x.size<1024*(options.min||0))return false
  if(!types.length)return true
- if(stream)return types.includes(x.kind.toLowerCase())||types.includes(x.kind==='HLS'?'m3u8':'mpd')
+ if(stream)return types.includes(x.kind.toLowerCase())||types.includes(x.kind==='HLS'?'m3u8':x.kind==='FLV'?'flv':'mpd')
  const ext=/\.([a-z0-9]+)$/i.exec(new URL(x.url).pathname)?.[1]?.toLowerCase()
  const mime=x.mime?.split('/')[1]?.toLowerCase()
  return types.includes(ext)||types.includes(mime)||types.includes(({quicktime:'mov','x-matroska':'mkv','x-msvideo':'avi',ogg:'ogv'})[mime])
@@ -198,7 +206,7 @@ function makePanel(v){
  }
  function note(text){const n=document.createElement('div');n.className='note';n.textContent=say(text);menu.append(n)}
  async function send(x){
-  const ok=await chrome.runtime.sendMessage(x.kind==='TRACKS'?{trackDownload:true,id:x.id,height:x.height,codec:x.codec,video:x.video,audio:x.audio,title:document.title.replace(/_哔哩哔哩_bilibili$/,'')}:x.kind==='PAGE'?{pageDownload:true,pageURL:x.url,height:x.height,title:x.title}:{video:true,url:x.url,kind:x.kind,mime:x.mime,height:x.height,title:x.title}).catch(()=>false)
+  const ok=await chrome.runtime.sendMessage(x.kind==='TRACKS'?{trackDownload:true,id:x.id,height:x.height,codec:x.codec,video:x.video,audio:x.audio,title:document.title.replace(/_哔哩哔哩_bilibili$/,'')}:x.kind==='PAGE'?{pageDownload:true,pageURL:x.url,height:x.height,title:x.title}:{video:true,url:x.url,kind:x.kind,mime:x.mime,height:x.height,title:x.title||postName(v),live:x.live===true}).catch(()=>false)
   flash(ok?'已发送到 Download Manager':'发送失败，请检查 Download Manager')
  }
  let generation=0
@@ -242,8 +250,18 @@ function makePanel(v){
   status.className='note';status.textContent=say('正在检查播放器来源…');menu.append(status)
   openMenu()
   if(page&&!first)note('独立下载 · 无需保持播放')
+  // 直播没有⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠总时长。先看播放器自己拿到的地址，再看浏览器收到的直播流；交给应用边播边录
+  if(!page&&!v.mediaKeys&&!Number.isFinite(v.duration)&&/(^|\.)(?:douyin|douyu)\.com$/.test(location.hostname)&&typeof playerRoom==='function'){
+   const room=await playerRoom()
+   if(stale())return
+   if(room.rows.length){
+    menu.replaceChildren();const title=room.title||document.title
+    room.rows.forEach((x,i)=>entry(i?x.name+' · MP4':'自动选择最高画质','直播',()=>send({...x,live:true,title})))
+    openMenu();return
+   }
+  }
   const player=page?playerSources(document,location.href):[]
-  // 播放器已⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠列出各档地址时不必再让引擎匿名查询页面，部分视频对匿名请求只返回跳转
+  // 播放器已列出各档地址时不必再让引擎匿名查询页面，部分视频对匿名请求只返回跳转
   const probe=page&&!player.length?pageOptions(page):null
   const detected=await chrome.runtime.sendMessage({videoList:true,url:current,exclude}).catch(()=>[])||[]
   if(stale())return
@@ -275,13 +293,19 @@ function makePanel(v){
   const merged=mergeLists(candidates,typeof fluxLists==='undefined'?[]:fluxLists.values(),current)
   candidates.splice(0,candidates.length,...ownVideo(merged.list,v))
   const list=candidates.filter(x=>includedVideo(x,panelOptions)&&(!page||x.kind==='HLS'||x.kind==='DASH'||(x.declared||x.url===current)&&!/[?&]range=/i.test(x.url)&&(x.publicMedia||!/(^|\.)googlevideo\.com$/i.test(new URL(x.url).hostname))))
-  // 正在播放的就是完整文件时，不再列出嗅探到的、说不清是什么的零散媒体
+  // 正在播放⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠的就是完整文件时，不再列出嗅探到的、说不清是什么的零散媒体
   if(v.videoHeight&&list.some(x=>x.url===current))for(let i=list.length-1;i>=0;i--){
    const x=list[i]
    if(x.kind==='视频'&&x.url!==current&&directQuality(x,v)==='清晰度未知')list.splice(i,1)
   }
+  // Coub 网页放的是无声文件，声音另放；央视网页流的画面是打乱的，存下来会花屏。两者都由网页解析
+  const mute=/(^|\.)(?:coub|cctv|cntv)\.(?:com|cn)$/.test(location.hostname)
+  if(mute)list.splice(0,list.length)
   const viaPage=!page&&engineFirst.test(location.hostname)
   if(viaPage)for(let i=list.length-1;i>=0;i--)if(list[i].kind==='HLS'||list[i].kind==='DASH')list.splice(i,1)
+  // FLV ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠直播：网页会换地址重连，只列最新的一条
+  const airing=list.filter(x=>x.kind==='FLV')
+  for(let i=list.length-1;i>=0;i--)if(list[i].kind==='FLV')list.splice(i,1)
   const streams=list.filter(x=>!x.player&&(x.kind==='HLS'||x.kind==='DASH')).slice(0,4)
   const tasks=streams.map(x=>fluxChoices(x))
   status.textContent=say('正在检查可选画质…')
@@ -291,6 +315,7 @@ function makePanel(v){
    else flash('视频已切换，请重新选择')
   }
   let found=0,sharp=false,reason=''
+  if(airing.length){found++;sharp=true;entry((v.videoHeight?height()+'p':'自动选择最高画质')+' · MP4','直播',()=>pick({...airing[0],live:true,title:document.title}))}
   const loose=[]
   function showStream(x,levels){
    if(stale())return
@@ -300,7 +325,7 @@ function makePanel(v){
     entry('自动选择最高画质',x.kind==='PAGE'?'完整视频':x.kind,()=>pick(x))
    }else{
     const [a,b]=describe(x,v)
-    // 播放器用⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ blob 时，嗅探到的单个文件多半只是画面或声音的一部分
+    // 播放器用 blob 时，嗅探到的单个文件多半只是画面或声音的一部分
     const partial=/^blob:/.test(current)&&x.kind==='视频'&&!x.declared&&!x.player
     if(partial&&x.size>0&&x.size<262144)return
     const row=entry(a,partial?'可能只有画面或声音':b,()=>pick(x))
@@ -310,12 +335,12 @@ function makePanel(v){
    found++
    openMenu()
   }
-  // B 站：直接用播放器已取得的各档地址，包含登录后才有的 4K、8K
+  // B 站：⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠直接用播放器已取得的各档地址，包含登录后才有的 4K、8K
   let tracks={rows:[]}
   if(/(^|\.)bilibili\.com$/.test(location.hostname)&&typeof playerTracks==='function'&&!v.mediaKeys)tracks=trackRows(await playerTracks(),v.duration)
   if(stale())return
   if(tracks.rows.length){
-   // 未登录时⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠播放器只有低画质，仍请引擎查询有没有更高的
+   // 未登录时播放器只有低画质，仍请引擎查询有没有更高的
    sharp=parseInt(tracks.rows[0].label)>=1080;found++
    list.splice(0,list.length)
    for(const q of tracks.rows)entry(q.label+' · MP4',mb(q.size)?'约 '+mb(q.size):'完整视频',()=>pick(q))
@@ -349,7 +374,7 @@ function makePanel(v){
   if(stale())return
   for(const x of late)showStream(x,[])
   const locked=merged.locked||tracks.locked||!!v.mediaKeys
-  // 没有读到清晰度：请引擎匿名解析这个网页，结果排在最前
+  // 没有读到⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠清晰度：请引擎匿名解析这个网页，结果排在最前
   const ask=!page&&!locked&&(!sharp||more===true)?enginePageFor(v,location.href):null
   if(ask){
    status.textContent=say('正在向网站查询清晰度…')
@@ -360,7 +385,7 @@ function makePanel(v){
    else if(!same)reason='网页上的主视频和正在播放的不是同一段，可能在播广告。'
    else if(tracks.rows.length&&!item.levels.some(q=>parseInt(q.label)>parseInt(tracks.rows[0].label)))reason=''
    else{
-    const x={kind:'PAGE',url:item.url,title:item.title},top=status
+    const x={kind:'PAGE',url:item.url,title:/^\S+ video #/.test(item.title)?document.title:item.title},top=status
     for(const q of item.levels)if(!tracks.rows.length||parseInt(q.label)>parseInt(tracks.rows[0].label))entry(q.label+' · MP4','完整视频',()=>pick({...x,height:q.height}),top)
     entry('自动选择最高画质','完整视频',()=>pick(x),top)
     found++
@@ -375,9 +400,9 @@ function makePanel(v){
    if(!found)note('Download Manager 检测不到完整文件或可用画质清单。')
    entry('重新查询画质','',()=>choose())
   }else if(!found)note(locked?'此视频受版权保护，Download Manager 不会下载。':candidates.length?'当前格式或大小设置已过滤所有来源。':'没有检测到可下载的视频地址。请先播放视频，或刷新页面后重试。')
-  if((!found||more===true)&&reason&&!locked)note(reason)
+  if((!found||loose.length===found||more===true)&&reason&&!locked)note(reason)
   if(!page&&!ask&&!locked&&list.some(x=>x.url===current)&&enginePageFor(v,location.href))entry('查询更多清晰度','向网站查询',()=>choose(true))
-  if(!first&&!locked&&capturable())capture()
+  if(!first&&!locked&&!airing.length&&capturable())capture()
   Object.assign(diagnosis,{found,sharp,locked,candidates:candidates.map(x=>x.kind+'@'+hostOf(x.url)),filtered:candidates.length-list.length,problem})
   if(!found||!sharp&&diagnosis.engine!=='ready')entry('复制诊断信息','不含 Cookie 和链接',()=>copyReport(v).then(ok=>flash(ok?'已复制':'复制失败')))
   openMenu();pickNow(more)
@@ -388,7 +413,7 @@ function makePanel(v){
   note('网速够时，开得越多通常越快，但更占内存和网速。如果画质下降、反复重取，请调少。短视频会自动少开。')
   openMenu()
  }
- // 边播边存⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠进行中：面板显示进度，菜单只提供停止
+ // 边播边存进行中：面板显示进度，菜单只提供停止
  function captureMenu(){
   menu.replaceChildren()
   note('已保存 '+fluxCapture.percent+'%'+(mb(fluxCapture.bytes)?' · '+mb(fluxCapture.bytes):''))
@@ -415,7 +440,7 @@ function makePanel(v){
   })
   openMenu()
  })
- // 按下后移动超过 4 像素视为拖动，否则视为点击
+ // 按下后移⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠动超过 4 像素视为拖动，否则视为点击
  let start=null,moved=false
  bar.addEventListener('pointerdown',e=>{
   if(!e.isTrusted||e.button!==0||e.composedPath().includes(close))return
@@ -452,12 +477,12 @@ addEventListener('keydown',e=>{
  if(!open.length)leaveTheater()
 },true)
 addEventListener('pagehide',leaveTheater)
-// 点击面板⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠以外的地方收起菜单
+// 点击面板以外的地方收起菜单
 addEventListener('pointerdown',e=>{
  for(const p of panels.values())if(!e.composedPath().includes(p.holder))p.menu.hidden=true
 },true)
-// 有的播放器（如 archive.org、Reddit）把视频放在影子结构里，普通查询和页面级事件都看不到。
-// 逐个元素⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠检查较慢，因此限制频率：两次扫描至少间隔 800 毫秒，且扫描耗时不超过总时间约 2%
+// 有的播放⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠器（如 archive.org、Reddit）把视频放在影子结构里，普通查询和页面级事件都看不到。
+// 逐个元素检查较慢，因此限制频率：两次扫描至少间隔 800 毫秒，且扫描耗时不超过总时间约 2%
 const shadows=new Set()
 let shadowTimer=0,shadowPause=800
 const inShadow=v=>typeof ShadowRoot!=='undefined'&&v.getRootNode?.() instanceof ShadowRoot
@@ -496,7 +521,7 @@ function sync(){
   const show=!off&&((playing&&!!(v.currentSrc||v.srcObject))||!!mediaPage(location.href))&&r.width>=220&&r.height>=120&&r.bottom>30&&r.top<innerHeight&&r.right>60&&r.left<innerWidth&&getComputedStyle(v).visibility!=='hidden'
   if(!show){if(p)p.holder.style.display='none';continue}
   if(!p){p=makePanel(v);panels.set(v,p);panelResize.observe(v);p.capture()}
-  // Fullscreen video cannot render child controls. A manual popover joins the top layer after the video.
+  // Full⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠screen video cannot render child controls. A manual popover joins the top layer after the video.
   const fs=document.fullscreenElement
   const top=fs===v||theater?.video===v||!!fs&&inShadow(v)&&holds(fs,v)
   const parent=fs&&!top&&fs.contains(v)?fs:document.documentElement
@@ -529,13 +554,13 @@ const pageChanges=new MutationObserver(()=>{schedule();lookDeeper()})
 pageChanges.observe(document.documentElement,{childList:true,subtree:true})
 lookDeeper()
 document.addEventListener('visibilitychange',lookDeeper)
-// 创建影子⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠结构不产生页面变化通知：载入后补查几次，用户点击（例如点播放）后也查一次
+// 创建影子结构不产生页面变化通知：载入后补查几次，用户点击（例如点播放）后也查一次
 for(const s of [2,5,10,20,40])setTimeout(lookDeeper,s*1000)
 addEventListener('pointerup',lookDeeper,{passive:true,capture:true})
 for(const name of ['scroll','resize','loadedmetadata','play','playing','pause','emptied','visibilitychange','fullscreenchange'])addEventListener(name,schedule,{passive:true,capture:true})
 
-// Leave script-driven actions, POSTs and redirects in their original tab.
-// Matc⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠h modifier intent to the tab that receives the attachment.
+// Leav⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠e script-driven actions, POSTs and redirects in their original tab.
+// Match modifier intent to the tab that receives the attachment.
 let forceUntil=0
 chrome.runtime.onMessage.addListener((m,sender)=>{
  if(sender.id===chrome.runtime.id&&m.armFlux)forceUntil=m.armFlux==='force'?m.until:0
@@ -571,8 +596,8 @@ window.addEventListener('click',event=>{
  }).catch(()=>console.warn('Download Manager 连接已断开，请检查下载列表后重试'))
 })
 
-// Only the extension worker can ask this isolated content script for a
-// same⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠-origin object URL that was already submitted as a Chrome download.
+// Only⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ the extension worker can ask this isolated content script for a
+// same-origin object URL that was already submitted as a Chrome download.
 const fluxObjects=new Map()
 const pageTypes={'video/mp4':'mp4','video/webm':'webm','video/quicktime':'mov','video/x-matroska':'mkv','video/x-m4v':'m4v'}
 chrome.runtime.onMessage.addListener((m,sender,reply)=>{
@@ -599,7 +624,7 @@ chrome.runtime.onMessage.addListener((m,sender,reply)=>{
  if(m.fluxRead){
   const file=fluxObjects.get(m.fluxRead)
   if(!file||!Number.isSafeInteger(m.pos)||m.pos<0)return
-  // Firefox 的内容脚本读不了 arrayBuffer() 的结果，改由浏览器直接给出 base64
+  // Fire⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠fox 的内容脚本读不了 arrayBuffer() 的结果，改由浏览器直接给出 base64
   if(file.read){
    file.read(m.pos,262144).then(part=>{
     const read=new FileReader
@@ -617,11 +642,11 @@ chrome.runtime.onMessage.addListener((m,sender,reply)=>{
  }
 })
 
-// 仅响应用⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠户真实的鼠标或键盘选择
+// 仅响应用户真实的鼠标或键盘选择
 let selectEnabled=true
 chrome.storage.local.get('selectPanel').then(v=>selectEnabled=v.selectPanel!==false)
 chrome.storage.onChanged.addListener((d,a)=>{if(a==='local'&&d.selectPanel)selectEnabled=d.selectPanel.newValue!==false})
-// 本页的图片、视频和声音：图片取最大的一档，缩略图链接到原图时取原图，忽略小图标
+// 本页的图⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠片、视频和声音：图片取最大的一档，缩略图链接到原图时取原图，忽略小图标
 function mediaList(root=document){
  const out=new Set(),add=u=>{try{u=new URL(u,location.href);if(/^https?:$/.test(u.protocol))out.add(u.href)}catch{}}
  for(const i of root.querySelectorAll('img')){
@@ -684,7 +709,7 @@ chrome.runtime.onMessage.addListener((m,sender,reply)=>{
 })
 
 let lastOffered=[]
-// Only⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ report playback metadata to the extension. Never forward media URLs here.
+// Only report playback metadata to the extension. Never forward media URLs here.
 chrome.runtime.onMessage.addListener((m,sender,reply)=>{
  if(sender.id!==chrome.runtime.id||!sender.url?.startsWith(chrome.runtime.getURL(''))||!m.playbackInfo)return
  const videos=allVideos().filter(v=>v.currentSrc)

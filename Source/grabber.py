@@ -22,7 +22,7 @@ def origin(u):
     return p.scheme,p.hostname,p.port or (443 if p.scheme=='https' else 80)
 from pathlib import Path
 from html import escape
-import re,hashlib,tempfile,subprocess
+import re,hashlib,tempfile,subprocess,ipaddress
 
 class StaticPage(HTMLParser):
     allowed=set('a p div span img picture header footer article section nav blockquote ul ol li b i em strong main pre code br hr h1 h2 h3 h4 h5 h6 table thead tbody tr td th title link style details summary figure figcaption dl dt dd small time aside sup sub'.split())
@@ -92,9 +92,10 @@ def mirror(opts,docs,assets,read,rules,agent,site):
     while assets and saved+failed<500 and volume<100000000:
         url=assets.popleft()
         try:
-            if url in names or origin(url)!=site or not rules.can_fetch(agent,url):continue
+            near=origin(url)==site
+            if url in names or not (rules.can_fetch(agent,url) if near else outside(url,opts['start'])):continue
             if opts['exclude'] and opts['exclude'].lower() in url.lower():continue
-            time.sleep(max(.2,rules.crawl_delay(agent) or 0))
+            time.sleep(max(.2,rules.crawl_delay(agent) or 0) if near else .05)
             was=last.get(url);raw=None
             if was and ASSET.fullmatch(was['name']):raw=(keep if was['name'].endswith('.css') else dest)/was['name']
             if raw is None or not raw.is_file() or not (dest/was['name']).is_file():was=None
@@ -126,6 +127,14 @@ def mirror(opts,docs,assets,read,rules,agent,site):
     put(keep/'index.json',json.dumps(dict(start=opts['start'],files=index)).encode())
     return dict(kept=kept,index=str(dest/'index.html'),resources=saved,skipped=failed+len(assets))
 
+def outside(u,site):
+    # 别的网站上⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠的公开地址。网页不能借此让应用去访问本机或内网
+    p=parse.urlsplit(u)
+    if p.scheme not in('http','https') or not p.hostname or p.username or p.password or len(u)>4000:return False
+    def inner(h):
+        try:return not ipaddress.ip_address(h.strip('[]')).is_global
+        except ValueError:return '.' not in h or bool(re.fullmatch(r'0x[0-9a-f]*|\d+',h.rstrip('.').rpartition('.')[2],re.I)) or h.endswith(('.local','.localhost','.internal','.lan','.home.arpa'))
+    return not inner(p.hostname) or inner(parse.urlsplit(site).hostname or '')
 PAGE=re.compile(r'(index|page-\d+)\.html');ASSET=re.compile(r'asset-[0-9a-f]{24}\.[a-z0-9]{2,5}')
 def stamp(r):return {k:r.headers[h] for k,h in(('etag','ETag'),('date','Last-Modified')) if r.headers.get(h)}
 def earlier(opts):
@@ -148,12 +157,17 @@ def scan(opts):
             if origin(url)!=site or not rules.can_fetch(agent,url):raise ValueError('已跳过跨站或受限跳转')
             return super().redirect_request(req,fp,code,msg,hdrs,url)
     op=request.build_opener(Redirect)
+    class Away(request.HTTPRedirectHandler):
+        def redirect_request(self,req,fp,code,msg,hdrs,url):
+            if not outside(url,root):raise ValueError('已跳过跨站或受限跳转')
+            return super().redirect_request(req,fp,code,msg,hdrs,url)
+    away=request.build_opener(Away)
     def read(u,was=None):
         # 内容没变时返回空
         head={'User-Agent':agent}
         if was and was.get('etag'):head['If-None-Match']=was['etag']
         if was and was.get('date'):head['If-Modified-Since']=was['date']
-        try:return op.open(request.Request(u,headers=head),timeout=12)
+        try:return (op if origin(u)==site else away).open(request.Request(u,headers=head),timeout=12)
         except HTTPError as e:
             if was and e.code==304:return None
             raise
@@ -195,16 +209,17 @@ def scan(opts):
                 if len(found)>=2000:break
                 try:
                     link=parse.urldefrag(parse.urljoin(page.base,href))[0]
-                    if origin(link)!=site or not rules.can_fetch(agent,link):continue
+                    near=origin(link)==site
+                    if not (rules.can_fetch(agent,link) if near else outside(link,root)):continue
                     p=parse.urlsplit(link)
                     name=parse.unquote(p.path.split('/')[-1])
                     ext=name.lower().rpartition('.')[2] if '.' in name else ''
                     if opts['exclude'] and opts['exclude'].lower() in link.lower():continue
-                    if opts.get('offline') and tag in ('img','link','source','video') and len(assets)<2000 and ext not in ('webm','mov','mp4','m3u8','mpd'):assets.append(link)
-                    if ext and (ext in types or '*' in types):
+                    if opts.get('offline') and tag in ('img','link','source','video') and len(assets)<2000 and ext not in ('webm','mov','mp4','m3u8','mpd') and (near or tag=='img' or ext in('css','ico','png','jpg','jpeg','webp')):assets.append(link)
+                    if ext and (ext in types or near and '*' in types):
                         if opts['exclude'] and opts['exclude'].lower() in link.lower():continue
                         found[link]=name
-                    if tag in ('a','iframe') and ext in ('','html','htm','php','aspx','asp','jsp') and depth<opts['depth'] and link not in visited and len(visited)<500:
+                    if near and tag in ('a','iframe') and ext in ('','html','htm','php','aspx','asp','jsp') and depth<opts['depth'] and link not in visited and len(visited)<500:
                         visited.add(link);queue.append((link,depth+1))
                 except ValueError:continue
         except Exception:

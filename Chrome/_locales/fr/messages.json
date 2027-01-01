@@ -588,84 +588,87 @@
 "message": "Enregistrer"
 },
 "s183": {
-"message": "Restaurer"
+"message": "Direct"
 },
 "s184": {
-"message": "Tags"
+"message": "Restaurer"
 },
 "s185": {
-"message": "Format"
+"message": "Tags"
 },
 "s186": {
-"message": "Démarrer"
+"message": "Format"
 },
 "s187": {
-"message": "Tous"
+"message": "Démarrer"
 },
 "s188": {
-"message": "La personne qui a publié cette vidéo n’autorise pas son enregistrement, Download Manager ne la téléchargera donc pas."
+"message": "Tous"
 },
 "s189": {
-"message": "Gardez cette page ouverte et ne la rechargez pas avant la fin du téléchargement."
+"message": "La personne qui a publié cette vidéo n’autorise pas son enregistrement, Download Manager ne la téléchargera donc pas."
 },
 "s190": {
-"message": "Enregistrer en PDF"
+"message": "Gardez cette page ouverte et ne la rechargez pas avant la fin du téléchargement."
 },
 "s191": {
-"message": "Enregistrer cette page"
+"message": "Enregistrer en PDF"
 },
 "s192": {
-"message": "Enregistrement de la page…"
+"message": "Enregistrer cette page"
 },
 "s193": {
-"message": "Impossible d’enregistrer cette page. Actualisez-la et réessayez."
+"message": "Enregistrement de la page…"
 },
 "s194": {
-"message": "Enregistrer en texte"
+"message": "Impossible d’enregistrer cette page. Actualisez-la et réessayez."
 },
 "s195": {
-"message": "Durée"
+"message": "Enregistrer en texte"
 },
 "s196": {
-"message": "{} de plus"
+"message": "Durée"
 },
 "s197": {
-"message": "Onglets"
+"message": "{} de plus"
 },
 "s198": {
-"message": "Enregistrer plusieurs onglets"
+"message": "Onglets"
 },
 "s199": {
-"message": "Enregistrer les onglets sélectionnés"
+"message": "Enregistrer plusieurs onglets"
 },
 "s200": {
-"message": "Enregistrer tous les onglets de cette fenêtre"
+"message": "Enregistrer les onglets sélectionnés"
 },
 "s201": {
-"message": "Enregistrement. Terminés : {}"
+"message": "Enregistrer tous les onglets de cette fenêtre"
 },
 "s202": {
-"message": "Onglets enregistrés : {}"
+"message": "Enregistrement. Terminés : {}"
 },
 "s203": {
-"message": "Enregistrés : {}. Non enregistrés : {}. Ouvrez ou rechargez d’abord ces onglets."
+"message": "Onglets enregistrés : {}"
 },
 "s204": {
-"message": "Aucun onglet ne peut être enregistré"
+"message": "Enregistrés : {}. Non enregistrés : {}. Ouvrez ou rechargez d’abord ces onglets."
 },
 "s205": {
-"message": "Enregistrement déjà en cours. Réessayez dans un instant."
+"message": "Aucun onglet ne peut être enregistré"
 },
 "s206": {
-"message": "Récupération de l’adresse sur la page de la vidéo…"
+"message": "Enregistrement déjà en cours. Réessayez dans un instant."
 },
 "s207": {
-"message": "Envoyer vers"
+"message": "Récupération de l’adresse sur la page de la vidéo…"
 },
 "s208": {
-"message": "Vérifier"
+"message": "Envoyer vers"
 },
 "s209": {
+"message": "Vérifier"
+},
+"s210": {
 "message": "Réessayer"
 }
 }

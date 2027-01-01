@@ -1176,3 +1176,12 @@ BT 下载不和这些地址连接。每行一个，可以写成 1.2.3.4、1.2.3.
 改动从下一次开始的 BT 下载生效。	A módosítások az ezután indított torrentekre érvényesek.
 有 {} 行没有看懂，请检查	Nem értelmezhető sorok: {}. Ellenőrizze őket.
 没查到直播状态，正在重试	Nem sikerült megnézni, elkezdődött-e az élő adás. Újrapróbálás.
+主播还没开播。可以用“预约直播…”，开播后自动录制	Az élő adás még nem kezdődött el. A „Jövőbeli élő adás felvétele…” paranccsal automatikusan felveheted, amikor elindul.
+这个视频有版权加密，不能下载	Ez a videó másolásvédett, ezért nem tölthető le
+这个视频在你所在的地区看不了	Ez a videó nem érhető el a régiódban
+网站要求登录或验证。请在浏览器里播放，再用扩展下载	A webhely bejelentkezést vagy ellenőrzést kér. Játszd le a videót a böngészőben, majd töltsd le a bővítménnyel.
+这个视频已删除或不公开	Ezt a videót törölték, vagy privát
+网站不再提供这个画质，请重新选择	A webhely már nem kínálja ezt a minőséget. Válassz újra.
+网站只给了试听片段，完整的要在网站上付费	A webhely csak részletet ad. A teljes változat a webhelyen fizetős.
+等待重试	Várakozás az újrapróbálásra
+只逛起始页所在的网站，遵守 robots.txt。网页里链接到别处的文件也会列出。项目设置会保存在本机。	Csak a kezdőlap webhelyét járja be, és betartja a robots.txt szabályait. Az oldalakról más webhelyekre hivatkozott fájlok is megjelennek. A projekt beállításai ezen a Macen maradnak.

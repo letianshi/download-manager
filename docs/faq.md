@@ -28,7 +28,7 @@ Scripts, videos and embedded pages from other sites aren't included, so menus an
 
 ### A new address starts from zero
 
-The download can only continue when the server supports resuming. It also starts over when you use a proxy or a site login.
+The download can only continue when the server supports resuming. It also starts over when you use a site login.
 
 ### Several addresses
 

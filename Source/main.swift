@@ -290,12 +290,13 @@ struct MapState:Decodable{
  }
 }
 extension Worker{
- func adaptive(_ x:Item,_ total:Int64,_ tag:String,_ validator:String,_ follow:Bool,_ report:@escaping(Int64,Int64,Int)->Void)throws->URL?{
+ func adaptive(_ x:Item,_ total:Int64,_ tag:String?,_ validator:String,_ follow:Bool,_ report:@escaping(Int64,Int64,Int)->Void)throws->URL?{
   let d=x.dir
   let p=Process(),pipe=Pipe()
   p.currentDirectoryURL=d;p.executableURL=python;p.arguments=["-I","-B",helper("transfer")];p.environment=Gate.env
   p.standardInput=pipe;p.standardError=FileHandle.nullDevice
-  let cfg:[String:Any]=["ua":x.browser != true ? (prefs.userAgent ?? ""):"","url":x.url.absoluteString,"size":total,"count":connections,"tag":tag,"validator":validator,"timeout":prefs.timeout,"retries":prefs.retries,"rate":x.speedLimit ?? 0,"referer":x.referer ?? "","follow":follow,"mirrors":(x.mirrors ?? []).map(\.absoluteString),"nets":Nets.extra(prefs)]
+  let via=Dictionary(([x.url]+(x.mirrors ?? [])).map{($0.absoluteString,prefs.route($0))},uniquingKeysWith:{a,_ in a}).filter{!$0.value.isEmpty}
+  let cfg:[String:Any]=["ua":x.browser != true ? (prefs.userAgent ?? ""):"","url":x.url.absoluteString,"size":total,"count":connections,"tag":tag ?? "","fresh":tag==nil,"proxies":via,"memory":root.appendingPathComponent("hosts.json").path,"validator":validator,"timeout":prefs.timeout,"retries":prefs.retries,"rate":x.speedLimit ?? 0,"referer":x.referer ?? "","follow":follow,"mirrors":(x.mirrors ?? []).map(\.absoluteString),"nets":via.isEmpty ? Nets.extra(prefs):[]]
   let input=try JSONSerialization.data(withJSONObject:cfg)
   lock.lock()
   if stopped{lock.unlock();throw CancellationError()}
@@ -783,7 +784,7 @@ class Worker: @unchecked Sendable {
   // 换过地址、有多个地址或已有动态进度时一律走动态传输
   let held=kept(item),wide=held.ranges || held.moved || item.mirrors?.isEmpty==false
   if held.moved,!ranged || tag==nil{throw Failure("新地址不支持续传，原来的进度已保留")}
-  if basic==nil,ranged,total>0,wide || (prefs.adaptive && n>1 && total>=4194304 && !fm.fileExists(atPath:path("stamp").path)),let tag,prefs.route(item.url).isEmpty{
+  if basic==nil,ranged,total>0,wide || (prefs.adaptive && n>1 && total>=4194304 && !fm.fileExists(atPath:path("stamp").path)),([item.url]+(item.mirrors ?? [])).map(prefs.route).allSatisfy({$0.isEmpty || $0.hasPrefix("http://") || $0.hasPrefix("socks5h://")}){
    let validator=h["etag"]==tag ? "ETag":"Last-Modified"
    if let f=try adaptive(item,total,tag,validator,wide,report){return f}
   }

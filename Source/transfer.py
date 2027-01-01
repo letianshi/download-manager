@@ -1,4 +1,5 @@
 # Copyright ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠(c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
+# Copyright (c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
 """Adaptive HTTP range transport. Intervals are half-open."""
 import concurrent.futures as futures
 import email.utils,errno,os,random,re,sys,json,http.client,time,threading,signal,hashlib,urllib.parse
@@ -19,7 +20,7 @@ def bound(name):
             return connect
         setattr(socket.socket,how,make(getattr(socket.socket,how)))
 if os.environ.get('FLUX_IF'):bound(os.environ['FLUX_IF'])
-# 指定从哪个⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠网络接口连出去，用来同时使用 Wi-Fi、网线和手机热点
+# 指定从哪个网络接口连出去，用来同时使用 Wi-Fi、网线和手机热点
 def through(name,address,timeout):
     import socket
     last=OSError('没有地址')
@@ -31,10 +32,33 @@ def through(name,address,timeout):
             s.connect(at);s.setsockopt(socket.IPPROTO_TCP,socket.TCP_NODELAY,1);return s
         except OSError as e:last=e;s.close()
     raise last
+# 经过代理：⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠http 代理对 https 用隧道，对 http 直接转发；socks5h 由代理去查网址
+def socks(address,host,port,timeout):
+    import socket
+    s=socket.create_connection(address,timeout)
+    try:
+        def need(n):
+            d=b''
+            while len(d)<n:
+                x=s.recv(n-len(d))
+                if not x:raise OSError('代理断开')
+                d+=x
+            return d
+        s.setsockopt(socket.IPPROTO_TCP,socket.TCP_NODELAY,1)
+        s.sendall(b'\x05\x01\x00')
+        if need(2)!=b'\x05\x00':raise OSError('代理不接受连接')
+        try:name=host.encode('ascii')
+        except UnicodeError:name=host.encode('idna')
+        if not 0<len(name)<256:raise OSError('网址')
+        s.sendall(b'\x05\x01\x00\x03'+bytes([len(name)])+name+port.to_bytes(2,'big'))
+        r=need(4)
+        if r[1]:raise OSError('代理连不上网站')
+        need({1:4,4:16}.get(r[3]) or need(1)[0]);need(2);return s
+    except BaseException:s.close();raise
 class DiskFull(Exception):pass
 FULL=(errno.ENOSPC,getattr(errno,'EDQUOT',errno.ENOSPC))
 def flush(fd):
-    # macOS⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ 的 fsync 不清空硬盘缓存，F_FULLFSYNC 才保证断电后数据已落盘
+    # macOS 的 fsync 不清空硬盘缓存，F_FULLFSYNC 才保证断电后数据已落盘
     try:
         import fcntl
         if hasattr(fcntl,'F_FULLFSYNC'):
@@ -51,6 +75,9 @@ class Source:
     def __init__(self,url,cfg,tag='',validator='ETag',net=''):
         self.net=net;self.url=url;self.cfg=cfg;self.tag=tag;self.validator=validator;self.total=cfg['size']
         self.load=0;self.bytes=0;self.strikes=0;self.cooldown=0.0;self.state='checking';self.follow=False;self.lock=threading.Lock();self.version=0;self.renewed=0
+        # 网站一次最⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠多接受几条连接。None 是还没碰到上限；calm 到了就试着加一条，被拒绝就隔更久再试
+        self.cap=None;self.calm=0.0;self.step=10.0;self.raised=False
+        p=urllib.parse.urlsplit((cfg.get('proxies') or {}).get(url) or '');self.proxy=p if p.hostname and not net else None
         self.aim(url)
     def aim(self,url):
         u=urllib.parse.urlsplit(url)
@@ -60,15 +87,22 @@ class Source:
     def alive(self):return self.state=='used'
     def connect(self):
         cls=http.client.HTTPSConnection if self.at.scheme=='https' else http.client.HTTPConnection
+        p=self.proxy
+        if p and p.scheme=='http':
+            c=cls(p.hostname,p.port or 80,timeout=self.cfg['timeout'])
+            if self.at.scheme=='https':c.set_tunnel(self.at.hostname,self.at.port or 443)
+            return c
         c=cls(self.at.hostname,self.at.port,timeout=self.cfg['timeout'])
+        if p:c._create_connection=lambda a,t=None,s=None:socks((p.hostname,p.port or 1080),a[0],a[1],t)
         if self.net:c._create_connection=lambda a,t=None,s=None:through(self.net,a,t)
         return c
     def ask(self,conn,start,end):
         headers={'Range':f'bytes={start}-{end-1}','Accept-Encoding':'identity','User-Agent':self.cfg.get('ua') or 'DownloadManager/0.12'}
         if self.cfg.get('referer'):headers['Referer']=self.cfg['referer']
-        # 空标识表示⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠用户选择续传时忽略修改时间：只按长度和区间校验
+        # 空标识表示用户选择续传时忽略修改时间：只按长度和区间校验
         if self.tag:headers['If-Range']=self.tag
-        conn.request('GET',self.endpoint,headers=headers)
+        whole=self.proxy and self.proxy.scheme=='http' and self.at.scheme=='http'
+        conn.request('GET',urllib.parse.urlunsplit(('http',self.at.netloc,self.at.path or '/',self.at.query,'')) if whole else self.endpoint,headers=headers)
         return conn.getresponse()
     def good(self,r,start,end):
         return r.status==206 and r.getheader('Content-Range')==f'bytes {start}-{end-1}/{self.total}' and (not self.tag or r.getheader(self.validator)==self.tag)
@@ -122,6 +156,20 @@ def patient(cfg,act):
         except (OSError,http.client.HTTPException,EOFError) as e:
             if isinstance(e,PermissionError) or n>=cfg['retries']:raise
             time.sleep(min(5,n+1))
+# 记住每个网⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠站能接受几条连接，下次直接从这个数开始。只存网址的摘要，七天后忘掉
+def recall(cfg,key,value=-1):
+    try:f=Path(cfg['memory'])
+    except KeyError:return
+    now=time.time()
+    try:old={k:v for k,v in json.loads(f.read_text()).items() if isinstance(v,list) and len(v)==2 and type(v[0]) is int and 0<v[0]<=64 and 0<=now-v[1]<604800}
+    except (OSError,ValueError,TypeError,AttributeError):old={}
+    if value==-1:return old[key][0] if key in old else None
+    if value is None:
+        if old.pop(key,None) is None:return
+    else:old[key]=[value,now]
+    try:
+        t=f.with_name(f.name+f'.{os.getpid()}');t.write_text(json.dumps(old));t.replace(f)
+    except OSError:pass
 def fingerprint(url):return hashlib.sha256(url.encode()).hexdigest()
 def convert(cfg):
     """把固定分片的进度换成动态区间，才能更换地址或同时使用多个地址"""
@@ -150,6 +198,9 @@ def transfer(cfg):
     primary=Source(cfg['url'],cfg,cfg['tag'],cfg['validator'])
     if cfg.get('follow'):patient(cfg,primary.resolve);convert(cfg)
     primary.state='used';sources=[primary]
+    place=hashlib.sha256((urllib.parse.urlsplit(cfg['url']).netloc+(' '+primary.proxy.netloc if primary.proxy else '')).lower().encode()).hexdigest()[:24]
+    known=recall(cfg,place)
+    if known and known<cfg['count']:primary.cap=known;primary.calm=time.monotonic()+primary.step
     total=cfg['size']
     tag=cfg['tag']
     count=cfg['count']
@@ -157,6 +208,8 @@ def transfer(cfg):
     out=Path('payload')
     index=Path('ranges.json')
     ident=hashlib.sha256(json.dumps([cfg['url'],tag,total]).encode()).hexdigest()
+    # 服务器没给版本标识，没法确认还是同一个文件：不接着上次的进度
+    if cfg.get('fresh'):index.unlink(missing_ok=True)
     try:
         state=json.loads(index.read_text())
         if not isinstance(state,dict):state={}
@@ -188,7 +241,7 @@ def transfer(cfg):
         except (TypeError,ValueError):return False
         return last==total
     held=state.get('ranges',[])
-    # 地址换了：⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠内容与已下载的部分一致才接着用，否则保留原进度并报错
+    # 地址换了：内容与已下载的部分一致才接着用，否则保留原进度并报错
     if state.get('id')!=ident and state.get('src')!=src and out.exists() and valid(held,out.stat().st_size) and any(b>a for a,b,c in held):
         have=[(a,b) for a,b,c in sorted(held) if b>a];pieces=[]
         for a,b in {have[0],have[-1],*random.sample(have,min(3,len(have)))}:
@@ -230,9 +283,9 @@ def transfer(cfg):
         with lock:
             if ok:m.state='used';waiting.remove(m);sources.append(m)
             else:m.state='dropped'
-    def lightest():return min((x for x in sources if x.alive),key=lambda x:x.load,default=None)
+    def lightest():return min((x for x in sources if x.alive and (x.cap is None or x.load<x.cap)),key=lambda x:x.load,default=None)
     def drop(x):
-        # 还有别的可⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠用来源时才停用这一个
+        # 还有别的可用来源时才停用这一个
         with lock:
             if not any(y.alive for y in sources if y is not x):return False
             x.state='dropped';return True
@@ -249,7 +302,7 @@ def transfer(cfg):
         temp=Path('ranges.next')
         temp.write_text(json.dumps(dict(id=ident,src=src,ranges=durable,live=sum(b-a for a,b,c in snap),stamp=time.time(),**meta)))
         temp.replace(index)
-    # 边下边看：⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠播放器停在哪里，就先下那里往后的一段。位置由应用写在任务目录的 want 里
+    # 边下边看：播放器停在哪里，就先下那里往后的一段。位置由应用写在任务目录的 want 里
     block,ahead=4<<20,32<<20
     focus=[0,None]
     def wanted():
@@ -266,7 +319,7 @@ def transfer(cfg):
         for i,(a,b,c) in sorted(enumerate(ranges),key=lambda x:x[1][0]):
             if c<=at or b>=c:continue
             if a>=at+ahead:return
-            # 有连接正在⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠下的，只管它马上就要下到的一小段
+            # 有连接正在下的，只管它马上就要下到的一小段
             here=max(b,at) if i not in live else b+block if b+minimum>=at else max(b+minimum,min(at,c-minimum)) # 离结尾太近就往前一点，MP4 的目录常在最末尾
             if here>=min(c,at+ahead) or c-here<(minimum if i in live else 1):continue
             if here>b:
@@ -294,37 +347,108 @@ def transfer(cfg):
                 splits.append((j,i))
             live.add(i)
             return i
+    # 每条连接正在做什么。at 是上次收到数据（或发出请求）的时间，用来找出卡住的连接
+    class Line:
+        def __init__(self):self.use=self.home=self.i=self.sock=None;self.phase='idle';self.born=self.at=self.since=self.mark=time.monotonic();self.got=self.seen=0;self.rate=None;self.kicked=False;self.patience=5.0;self.again=0.0;self.gap=30.0
+    lines=[]
+    def others(me,doing=('ask','read','pace')):return [x for x in lines if x is not me and x.use is me.use and x.phase in doing]
+    def healthy(me):
+        # 别的连接还⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠在收数据，说明网络和网站都没问题
+        now=time.monotonic();return any(x is not me and (x.phase=='pace' or x.phase=='read' and x.got and now-x.at<3) for x in lines)
+    def kick(x,now):
+        # 只断开，不关闭：正在读的线程自己收尾。用最底层的 shutdown，避免加密连接被当成明文继续读
+        import socket
+        if x.sock is None:return
+        x.kicked=True;x.at=now
+        try:socket.socket.shutdown(x.sock,socket.SHUT_RDWR)
+        except OSError:pass
+    def watch():
+        now=time.monotonic()
+        with lock:
+            for x in sources:
+                if x.alive and x.cap is not None and now>=x.calm and any(y.use is x and y.phase in('read','pace') for y in lines):
+                    x.cap+=1;x.raised=True;x.calm=now+x.step
+                    if x.cap>=count:x.cap=None
+            for x in lines:
+                if x.phase=='read' and now-x.mark>=5:x.rate=(x.got-x.seen)/(now-x.mark);x.mark=now;x.seen=x.got
+                if x.phase not in('ask','read') or x.kicked:continue
+                # 别的连接都⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠能收到数据，这一条却一直没动静：换一条，再卡就等久一点
+                if now-x.at>=x.patience and any(y is not x and y.got for y in lines):kick(x,now);x.patience=min(x.patience*2,cfg['timeout']);continue
+                # 比别的连接慢得多，而且还要下很久：换一条
+                if x.phase=='read' and x.rate is not None and now-x.since>=6 and now>=x.again and not pace():
+                    peers=sorted(y.got/max(.5,y.at-y.born) for y in lines if y is not x and y.home is x.use and y.got)
+                    left=ranges[x.i][2]-ranges[x.i][1]
+                    if peers and x.rate*8<peers[len(peers)//2] and left>10*max(1,x.rate):kick(x,now);x.again=now+x.gap;x.gap*=2
     def worker():
         nonlocal next_slot,retries,net_bytes
-        conn=None;use=None;jump=None
-        def move(to):
-            nonlocal conn,use
+        me=Line();conn=None;use=None;jump=None;refused=0
+        with lock:lines.append(me)
+        def shut():
+            nonlocal conn
+            me.sock=None
             if conn:conn.close();conn=None
+        def move(to):
+            nonlocal use
+            shut()
             if use:use.load-=1
-            use=to;to.load+=1
+            use=me.use=to
+            if to:to.load+=1;me.home=to
+        def full(i):
+            """网站不肯再多接一条连接。第一次稍等再试（可能是上一条还没来得及断开），再被拒绝就少用一条，把这一段让出来"""
+            nonlocal refused
+            refused+=1
+            with lock:
+                me.phase='wait';mates=len(others(me))
+                if refused>1 and mates:
+                    use.cap=min(use.cap or count,mates);use.step=min(use.step*2,120) if use.raised else use.step;use.raised=False;use.calm=time.monotonic()+use.step
+                    live.discard(i);move(None);refused=0;return True
+            stop.wait(.4);return False
         try:
             while not stop.is_set():
+                with lock:
+                    if use is None or not use.alive:move(lightest())
+                    if use is None and all(b==c for a,b,c in ranges):return
+                if use is None:
+                    # 名额用完，⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠等别的连接空出来
+                    if jump is not None:
+                        with lock:live.discard(jump)
+                        jump=None
+                    stop.wait(.15);continue
                 i,jump=(take(),None) if jump is None else (jump,None)
                 if i is None:return
-                attempt=0
+                attempt=0;kicks=0
                 while True:
                     if stop.is_set():return
                     with lock:
-                        if use is None or not use.alive:move(lightest())
+                        if not use.alive:move(lightest())
+                        if use is None:live.discard(i);i=None;break
                     while use.cooldown>time.monotonic():
-                        if stop.wait(max(0,use.cooldown-time.monotonic())):return
+                        left=use.cooldown-time.monotonic()
+                        with lock:me.phase='wait';alone=not others(me)
+                        if left>120 and alone:raise ValueError('服务器要求较长等待，请稍后再试')
+                        if stop.wait(min(1,max(0,left))):return
                     with lock:_,start,end=ranges[i]
                     if start==end:break
+                    taken=me.got
                     try:
+                        me.phase='open';me.kicked=False;me.i=i
                         if conn is None:conn=use.connect()
+                        if conn.sock is None:conn.connect()
+                        with lock:me.sock=conn.sock;me.phase='ask';me.at=me.since=me.mark=time.monotonic();me.seen=me.got;me.rate=None
                         version=use.version;response=use.ask(conn,start,end)
                         if response.status in BUSY:
-                            seconds=delay(response.getheader('Retry-After'),attempt)
-                            with lock:use.cooldown=max(use.cooldown,time.monotonic()+seconds)
+                            hint=response.getheader('Retry-After');seconds=delay(hint,attempt)
+                            with lock:
+                                mates=others(me)
+                                if hint or not mates:use.cooldown=max(use.cooldown,time.monotonic()+seconds)
+                            if mates:
+                                shut()
+                                if full(i):i=None;break
+                                continue
                             if seconds>120:raise ValueError('服务器要求较长等待，请稍后再试')
                             raise OSError('服务器暂时不可用')
                         if use.follow and response.status in (401,403,404,410,*MOVED):
-                            conn.close();conn=None
+                            shut()
                             if use.again(version):continue
                         if response.status in (401,403):raise PermissionError('需要登录')
                         if response.status in MOVED:raise LookupError('跳转')
@@ -333,10 +457,12 @@ def transfer(cfg):
                         began=time.monotonic()
                         recent=0
                         moved=False
+                        refused=0
+                        with lock:me.phase='read';me.at=began
                         while not stop.is_set():
                             with lock:
                                 _,pos,limit=ranges[i]
-                                # 播放器在等⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠别处的数据，而手上这段暂时用不到
+                                # 播放器在等别处的数据，而手上这段暂时用不到
                                 at=wanted()
                                 if at is not None and pos<limit and not at-minimum<=pos<at+ahead:
                                     jump=urgent()
@@ -346,13 +472,14 @@ def transfer(cfg):
                                     to=lightest()
                                     if to is not None and (not use.alive or use.load>to.load+1):move(to);moved=True;break
                             if pos==limit:break
-                            chunk=response.read(min(65536,limit-pos))
+                            # read1 有多少取多少，慢的连接也能及时看出来还活着
+                            chunk=response.read1(min(65536,limit-pos))
                             if not chunk:raise EOFError('连接提前关闭')
                             limited=pace()
                             if limited:
                                 with lock:
                                     next_slot=max(next_slot,time.monotonic())+len(chunk)/limited
-                                    wait=next_slot-time.monotonic()
+                                    wait=next_slot-time.monotonic();me.phase='pace'
                                 if stop.wait(max(0,wait)):return
                             with lock:
                                 limit=ranges[i][2]
@@ -360,41 +487,55 @@ def transfer(cfg):
                                 if os.pwrite(fd,data,pos)!=len(data):raise OSError('写入失败')
                                 ranges[i][1]+=len(data)
                                 net_bytes+=len(data);use.bytes+=len(data);use.strikes=0;use.renewed=0
-                                recent+=len(data)
-                                dt=time.monotonic()-began
+                                recent+=len(data);me.got+=len(data);me.at=time.monotonic();me.phase='read'
+                                dt=me.at-began
                                 if dt>=.12 or ranges[i][1]==limit:
                                     instant=recent/max(.001,dt)
                                     speeds[i]=int(.65*speeds.get(i,instant)+.35*instant)
                                     began=time.monotonic()
                                     recent=0
+                        with lock:me.phase='idle'
                         if moved:continue
-                        if jump is not None or ranges[i][1]!=end:
-                            response.close();conn.close();conn=None
+                        if jump is not None or ranges[i][1]!=end:shut()
+                        else:response.read()
                         break
-                    except (PermissionError,LookupError,ValueError):
-                        if conn:conn.close();conn=None
+                    except (PermissionError,LookupError,ValueError) as e:
+                        with lock:mates=others(me);me.phase='idle'
+                        shut()
+                        # 别的连接下⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠得好好的，只有多出来的这条被拒绝：也是连接数到了上限
+                        if isinstance(e,PermissionError) and mates and not (len(sources)>1 and drop(use)):
+                            if full(i):i=None;break
+                            continue
                         if not drop(use):raise
                     except (OSError,http.client.HTTPException,EOFError) as e:
-                        if conn:conn.close();conn=None
+                        fine=me.got>taken;kicked=me.kicked
+                        with lock:good=healthy(me);mates=others(me,('read','pace'));me.phase='wait'
+                        shut()
                         if getattr(e,'errno',None) in FULL:raise DiskFull() from e
-                        with lock:use.strikes+=1;tired=use.strikes>=3
-                        if (tired or attempt>=cfg['retries']) and drop(use):attempt=0;continue
+                        with lock:use.strikes+=1;tired=use.strikes>=3;retries+=1
+                        if fine:attempt=kicks=0;me.patience=5.0
+                        # 我们主动换掉的、这次有进展的、别的连接都正常的，不算失败
+                        if kicked and kicks<3:kicks+=1;free=True
+                        else:free=good or fine
+                        if (tired or attempt>=cfg['retries'] and not free) and drop(use):attempt=0;continue
+                        if not fine and mates and full(i):i=None;break
+                        if free:stop.wait(.2);continue
                         if attempt>=cfg['retries']:raise
                         attempt+=1
-                        with lock:retries+=1
                         if use.cooldown<=time.monotonic():stop.wait(min(5,attempt))
+                # i 为空表⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠示已经让出去，可能正由别的连接在下
                 with lock:live.discard(i)
         except Exception:
             stop.set()
             raise
         finally:
-            if conn:conn.close()
+            with lock:me.phase='idle';move(None)
     for u in dict.fromkeys(cfg.get('mirrors') or []):
         if u==cfg['url']:continue
         try:m=Source(u,cfg)
         except ValueError:continue
         waiting.append(m)
-    # 同一地址再⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠从其他网络连一遍，同样要核对内容
+    # 同一地址再从其他网络连一遍，同样要核对内容
     for n in dict.fromkeys(cfg.get('nets') or []):waiting.append(Source(cfg['url'],cfg,net=n))
     for m in list(waiting):threading.Thread(target=join,args=(m,),daemon=True).start()
     try:
@@ -402,7 +543,7 @@ def transfer(cfg):
         with futures.ThreadPoolExecutor(count) as pool:
             tasks=[pool.submit(worker) for _ in range(count)]
             while not all(t.done() for t in tasks):
-                save()
+                save();watch()
                 time.sleep(.2)
             for t in tasks:t.result()
         last=0
@@ -412,6 +553,7 @@ def transfer(cfg):
         if last!=total:raise ValueError('长度异常')
     finally:
         save(True)
+        if primary.cap is not None or known:recall(cfg,place,primary.cap if primary.cap is not None and primary.cap<count else None)
         os.close(fd)
 if __name__=='__main__':
     try:transfer(json.load(sys.stdin))

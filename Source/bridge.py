@@ -542,7 +542,7 @@ def outcome(path,obj):
    items=json.loads((root/'items.json').read_text())
    task=next((x for x in items if x['id']==ident),None)
    if task and task.get('file'):return 'complete'
-   if task and not obj.get('_saved') and not task['state'].startswith(('连接中','下载中','已暂停','等待中')):return 'handled' if used else 'failed'
+   if task and not obj.get('_saved') and not task['state'].startswith(('连接中','下载中','已暂停','等待','网络中断','正在使用','没有连接 VPN','已达到下载限额','磁盘空间不够','没有找到硬盘','先让急着用的')):return 'handled' if used else 'failed'
    if not task and _>15:return 'failed'
   except (OSError,ValueError):pass
   if _%25==20 and subprocess.run(['/usr/bin/pgrep','-x','DownloadManager'],stdout=subprocess.DEVNULL).returncode:return 'failed'

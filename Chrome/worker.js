@@ -151,8 +151,9 @@ async function* receiveFile(payload,signal,blob,resume){
    tag=resume.tag;size=resume.size
    if(pos<0||pos>size||!Number.isSafeInteger(pos))throw Error('bad offset')
   }else{
-   r=await request(payload.single?{}:{Range:'bytes=0-0'})
-   if(!payload.single&&r.status===200&&r.headers.get('content-length')==='0'){
+   let whole=false
+   r=await request(payload.single?{}:{Range:'bytes=0-0'}).catch(e=>{if(e.status!==416)throw e;whole=true;return request({})})
+   if(!whole&&!payload.single&&r.status===200&&r.headers.get('content-length')==='0'){
     await r.body?.cancel()
     r=await request({Range:'bytes=0-1'})
    }

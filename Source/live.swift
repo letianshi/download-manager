@@ -61,10 +61,10 @@ final class Lives{
   // 直播间网⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠址不用用户勾选，也按直播来录
   var wait=x.options?.wait
   if wait==nil,x.stream==true,FileTools.room(x.url),let i=model.items.firstIndex(where:{$0.id==x.id}){var o=x.options ?? VideoOptions();o.wait=true;model.items[i].options=o;wait=true}
-  guard wait==true,x.stream==true,!ready.contains(x.id) else{return false}
+  // 看过一次⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠只管这一次开始，以后再开始要重新看
+  guard wait==true,x.stream==true,ready.remove(x.id)==nil else{return false}
   next[x.id] = .distantPast;misses[x.id]=nil;return true
  }
- func forget(_ id:UUID){ready.remove(id);next[id]=nil;misses[id]=nil}
  func tick(){
   let now=Date();guard now.timeIntervalSince(look)>=2 else{return};look=now
   guard Link.shared.online,Gate.shared.reason==nil else{return}
@@ -79,6 +79,8 @@ final class Lives{
  private func seen(_ id:UUID,_ s:LiveState){
   guard let i=model.items.firstIndex(where:{$0.id==id}),model.items[i].state.hasPrefix(liveNote) else{return}
   let old=model.items[i].state;if s != .lost{misses[id]=nil}
+  // 录过一部⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠分后主播下播了：过一会儿还没回来，就把录好的存下来
+  var s=s;if s == .off,Worker.settled(model.items[i].dir){s = .over}
   switch s{
   // 已经播完⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠的，按普通视频下载回放
   case .on,.over:ready.insert(id);model.items[i].state="等待中";model.items[i].queued=true;model.save();model.pump();return

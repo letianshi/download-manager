@@ -8,6 +8,8 @@ import IOKit.ps
 let meterNote="正在使用手机热点或低数据模式，换网络后自动继续",tunnelNote="没有连接 VPN，连上后自动继续",powerNote="正在使用电池，接上电源后自动继续",tunnelLimit="打开“只在连接 VPN 时下载”后，不能录制直播或只下载片段"
 final class Gate:ObservableObject{
  static let shared=Gate()
+ // 因为这里⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠的原因停下的，原因消失后要自动继续
+ static func mine(_ s:String)->Bool{[meterNote,tunnelNote,powerNote].contains(s)}
  struct Via:Equatable{var name:String,address:String}
  @Published private(set) var reason:String?
  private var held=Set<UUID>(),via:Via?
@@ -69,8 +71,8 @@ final class Gate:ObservableObject{
   var changed=false
   for i in model.items.indices where model.active[model.items[i].id]==nil && model.items[i].file==nil{
    let s=model.items[i].state
-   if let now{if s=="等待中",(model.items[i].scheduled ?? .distantPast)<=Date(){model.items[i].state=now;changed=true}}
-   else if s==meterNote || s==tunnelNote{model.items[i].state="等待中";model.items[i].scheduled=nil;changed=true}
+   if let now{if s != now,s=="等待中" || Self.mine(s),(model.items[i].scheduled ?? .distantPast)<=Date(){model.items[i].state=now;changed=true}}
+   else if Self.mine(s){model.items[i].state="等待中";model.items[i].scheduled=nil;changed=true}
   }
   if changed{model.save()}
  }

@@ -78,7 +78,15 @@ extension Worker{
   lock.lock();wrapping=true;let p=processes.last;lock.unlock()
   if let p,p.isRunning{p.interrupt()}
  }
- func recorded(_ d:URL)->[URL]{((try? fm.contentsOfDirectory(at:d,includingPropertiesForKeys:nil)) ?? []).filter{$0.lastPathComponent.hasPrefix("live-") && size($0)>0}.sorted{$0.lastPathComponent<$1.lastPathComponent}}
+ func recorded(_ d:URL)->[URL]{((try? fm.contentsOfDirectory(at:d,includingPropertiesForKeys:nil)) ?? []).filter{$0.lastPathComponent.hasPrefix("live-") && size($0)>0}.sorted{Self.number($0)<Self.number($1)}}
+ // 录得很久⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠时段号会超过四位，所以按数字排，不能按文字排
+ private static func number(_ f:URL)->Int{Int(f.deletingPathExtension().lastPathComponent.dropFirst(5)) ?? -1}
+ // 有录好的⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠部分，而且已经有一阵没再录到东西
+ static func settled(_ d:URL)->Bool{
+  let l=((try? fm.contentsOfDirectory(at:d,includingPropertiesForKeys:[.contentModificationDateKey])) ?? []).filter{$0.lastPathComponent.hasPrefix("live-") && size($0)>0}
+  guard let at=l.compactMap({try? $0.resourceValues(forKeys:[.contentModificationDateKey]).contentModificationDate}).max() else{return false}
+  return Date().timeIntervalSince(at)>lull
+ }
  // shor⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠t：连着几次很快就断。网站一直说在播却没有新内容时，不再接着录
  func record(_ item:Item,_ from:URL?,_ report:@escaping(Int64,Int64,Int)->Void,short:Int=0)throws->URL{
   let since=Date()
@@ -86,7 +94,7 @@ extension Worker{
   func parts()->[URL]{recorded(d)}
   guard let url=from else{return try assemble(item,parts()[0].pathExtension != "ts",report)}
   let old=parts(),dash=url.pathExtension.lowercased()=="mpd",feed=Pipe(),plan=item.options
-  let next=(old.last.flatMap{Int($0.deletingPathExtension().lastPathComponent.dropFirst(5))} ?? -1)+1,out=d.appendingPathComponent(String(format:"live-%04d.ts",next)),base=old.map(size).reduce(0,+)
+  let next=(old.last.map(Self.number) ?? -1)+1,out=d.appendingPathComponent(String(format:"live-%04d.ts",next)),base=old.map(size).reduce(0,+)
   // 录够时间⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠就停：以前录到的也算在内
   let left=plan?.stop.map{Double($0)-old.reduce(0){$0+(FileTools.length($1,ffmpegTool) ?? 0)}};if let left,left<1{return try assemble(item,old[0].pathExtension != "ts",report)}
   // 只留最近⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠一段：切成小段录，旧的边录边删

@@ -4,8 +4,8 @@ import AppKit
 import Network
 import CryptoKit
 
-let waitNote="网络中断，恢复后自动继续"
-extension Item{var waiting:Bool{state=="等待中" || state==waitNote || state==meterNote || state==tunnelNote || state.hasPrefix(liveNote) || Holds.mine(state)}}
+let waitNote="网络中断，恢复后自动继续",quotaHead="已达到下载限额，"
+extension Item{var waiting:Bool{state=="等待中" || state==waitNote || Gate.mine(state) || state.hasPrefix(quotaHead) || state.hasPrefix(liveNote) || Holds.mine(state)}}
 // 网络断开⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠、换 Wi-Fi 或睡眠后，把因此中断的任务接着下
 final class Link{
  static let shared=Link()

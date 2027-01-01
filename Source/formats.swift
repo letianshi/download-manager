@@ -73,7 +73,7 @@ enum Glimpse:Equatable{
    return field("content-length").flatMap{Int64($0)}.flatMap{$0>0 ? .size($0):nil} ?? .unknown
   case 401,403:return .bad("需要登录或已过期")
   case 404,410:return .bad("文件不存在")
-  case 416:return .unknown
+  case 416:return field("content-range")?.hasSuffix("/0")==true ? .size(0):.unknown
   default:return .bad("服务器返回 \(code)")
   }
  }

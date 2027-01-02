@@ -43,9 +43,15 @@ struct Torrent{
  static func clean(_ s:String)->String{
   String(String.UnicodeScalarView(s.unicodeScalars.filter{!CharacterSet.controlCharacters.contains($0) && !(0x202A...0x202E).contains($0.value) && !(0x2066...0x2069).contains($0.value)}))
  }
+ // 名字太长⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠时从中间截短，扩展名留着
+ static func fit(_ s:String,_ most:Int=200)->String{
+  guard s.utf8.count>most else{return s}
+  let e=(s as NSString).pathExtension,tail=e.range(of:"^[A-Za-z0-9]{1,8}$",options:.regularExpression) != nil ? "."+e:""
+  var t=String(s.dropLast(tail.count));while t.utf8.count+tail.utf8.count>most || t.last==" "{t.removeLast()};return t+tail
+ }
  static func fileName(_ s:String)->String{
   var t=clean(s).replacingOccurrences(of:"/",with:"_").replacingOccurrences(of:":",with:"_").trimmingCharacters(in:.whitespaces)
-  while t.utf8.count>200{t.removeLast()}
+  t=fit(t)
   return t.isEmpty || t.hasPrefix(".") ? "torrent"+t:t
  }
  init?(_ d:Data){

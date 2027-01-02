@@ -42,7 +42,7 @@ def data(url):
     except ValueError:raise Stop('network') from None
 def clean(path):
     "去掉绝对路径、.. 和系统不接受的字符"
-    out=[re.sub(r'[\x00-\x1f:]','_',p)[:200] for p in str(path).replace('\\','/').split('/') if p not in('','.','..')]
+    out=[re.sub(r'[\x00-\x1f:]','_',p)[:200] for p in str(path).encode('utf-8','ignore').decode().replace('\\','/').split('/') if p not in('','.','..')]
     return '/'.join(out)
 def row(path,url,size=0,sum=None):
     r=dict(path=clean(path),url=url,size=int(size or 0))

@@ -188,7 +188,7 @@ extension Model{
  // 恢复默认⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠会一起清掉代理、网站规则等，先问一声。带密码的（站点登录、自动上传）留着
  func resetPrefs(){
   let a=NSAlert();a.messageText=tr("把所有选项恢复成默认？");a.informativeText=tr("网站规则、代理、自动命名等设置也会清掉。站点登录、下载列表和文件不受影响。");a.addButton(withTitle:tr("恢复默认设置"));a.addButton(withTitle:tr("取消"));a.alertStyle = .warning
-  guard a.runModal() == .alertFirstButtonReturn else{return};let logins=prefs.siteLogins,depot=prefs.depot;prefs=Preferences();prefs.siteLogins=logins;prefs.depot=depot;limit=3;connections=8;rate=0;showTree=true;askBrowser=true
+  guard a.runModal() == .alertFirstButtonReturn else{return};let logins=prefs.siteLogins,depot=prefs.depot;prefs=Preferences();prefs.siteLogins=logins;prefs.depot=depot;limit=3;connections=8;rate=0;showTree=true;askBrowser=true;dockShown()
  }
 }
 // 列表是空⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠的时候，告诉用户怎么开始

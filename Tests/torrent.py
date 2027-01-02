@@ -25,6 +25,7 @@ for l in String(decoding:FileHandle.standardInput.readDataToEndOfFile(),as:UTF8.
  case "t":if let t=Torrent(Data(base64Encoded:p[1])!){print(t.hash,t.name,t.files.map{"\\($0.path)=\\($0.size)\\($0.pad ? "p":"")"}.joined(separator:","),t.secret,t.trackers.count,t.link)}else{print("nil")}
  case "m":print(Magnet(p[1]).map{$0.url.absoluteString+" "+($0.name ?? "-")} ?? "nil")
  case "r":print(Aria.ranges(p[1].split(separator:",").map{Int($0)!}))
+ case "n":let n=Torrent.fit(Torrent.fileName(p[1]),230);print(n.utf8.count,n.suffix(5))
  default:print(Aria.progress(p[1]).map{"\\($0)"} ?? "nil")}}
 '''
 with tempfile.TemporaryDirectory(prefix='flux-bt-') as d:
@@ -78,7 +79,7 @@ with tempfile.TemporaryDirectory(prefix='flux-bt-') as d:
         for _ in range(3):q[rnd.randrange(len(q))]=rnd.randrange(256)
         bad.append(bytes(q))
     b32=base64.b32encode(bytes.fromhex(HASH)).decode()
-    tests=[('t',base64.b64encode(x).decode()) for x in(T,ok,enc({'info':pad}),enc({'info':one}),*bad)]+[('m',x) for x in(f'magnet:?xt=urn:btih:{HASH.upper()}&dn=A%2FB+c&tr=udp%3A%2F%2Fa.example%3A1%2Fx&tr=file%3A%2F%2F%2Fetc&xs=http%3A%2F%2Fevil%2F',f'magnet:?xt=urn:btih:{b32}','magnet:?xt=urn:btih:123','magnet:?dn=x','http://x/')]+[('r','3,1,2,7,9,10'),('r','5'),('p','[#2089b0 400000B/34000000B(1%) CN:12 SD:1 DL:115700B]'),('p','[#2089b0 SEED(0.0) CN:0 SD:0]'),('p','x')]
+    tests=[('t',base64.b64encode(x).decode()) for x in(T,ok,enc({'info':pad}),enc({'info':one}),*bad)]+[('m',x) for x in(f'magnet:?xt=urn:btih:{HASH.upper()}&dn=A%2FB+c&tr=udp%3A%2F%2Fa.example%3A1%2Fx&tr=file%3A%2F%2F%2Fetc&xs=http%3A%2F%2Fevil%2F',f'magnet:?xt=urn:btih:{b32}','magnet:?xt=urn:btih:123','magnet:?dn=x','http://x/')]+[('r','3,1,2,7,9,10'),('r','5'),('p','[#2089b0 400000B/34000000B(1%) CN:12 SD:1 DL:115700B]'),('p','[#2089b0 SEED(0.0) CN:0 SD:0]'),('p','x'),('n','长'*90+'.html'),('n','a.zip')]
     r=subprocess.run([d/'parse'],input='\n'.join(a+' '+b for a,b in tests),capture_output=True,text=True);assert r.returncode==0,r.stderr[-500:];o=r.stdout.split('\n')
     assert o[0]==f'{HASH} Pack 包 a.bin=3145728,子目录/b.bin=12582912,c.txt=5000 true 1 magnet:?xt=urn:btih:{HASH}&dn=Pack%20%E5%8C%85',o[0]
     assert ' false 2 ' in o[1] and 'tr=udp' in o[1] and '.pad/6=6p' in o[2] and ' .._evil_1 ' in o[3].replace('torrent','') and '\u202e' not in o[3],o[1:4]
@@ -86,4 +87,6 @@ with tempfile.TemporaryDirectory(prefix='flux-bt-') as d:
     e=o[4+len(bad):]
     assert e[0]==f'magnet:?xt=urn:btih:{HASH}&dn=A_B%20c&tr=udp%3A%2F%2Fa.example%3A1%2Fx A_B c' and e[1].startswith(f'magnet:?xt=urn:btih:{HASH} ') and e[2:5]==['nil']*3,e[:5]
     assert e[5:7]==['1-3,7,9-10','5'] and e[7].startswith('(done: 400000, total: 34000000, peers: 12') and e[8:10]==['nil','nil'],e[5:]
+    # 太长的名字截短，扩展名还在
+    assert e[10]=='200 .html' and e[11]=='5 a.zip',e[10:]
 print('PASS BT 下载：解析、选文件、断点续传和收尾')

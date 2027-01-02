@@ -69,8 +69,7 @@ extension Model{
   let e=u.pathExtension.lowercased();if FileTools.youtube(u) != nil{return true}
   if !e.isEmpty,!["html","htm","php","asp","aspx","jsp"].contains(e),e.count<6{return false}
   if u.scheme?.lowercased()=="ftp" || Gate.shared.shut{return false}
-  var q=URLRequest(url:u,timeoutInterval:8);q.httpMethod="HEAD";let done=DispatchSemaphore(value:0);var web=false
-  let s=URLSession(configuration:.ephemeral);s.dataTask(with:q){_,r,_ in web=(r as? HTTPURLResponse)?.mimeType?.contains("html")==true;done.signal()}.resume();done.wait();s.finishTasksAndInvalidate();return web
+  return Peek.page(u)
  }
 }
 struct HotKeyPage:View{

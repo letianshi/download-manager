@@ -115,7 +115,7 @@ final class Feeds:ObservableObject{
    let new=r.problem==nil ? self.list[i].take(r.list,first:nil):[];self.save();self.send(new,self.list[i])
   }}
  }
- func tick(){guard Link.shared.online,Gate.shared.reason==nil else{return};for f in list where f.on && Date().timeIntervalSince(f.checked ?? .distantPast)>3600{check(f)}}
+ func tick(){guard Link.shared.online,Gate.shared.reason==nil else{return};for f in list where f.on && Date().timeIntervalSince(f.checked ?? .distantPast)>(f.problem=="连接失败，请稍后再试" ? 600:3600){check(f)}}
  func change(_ id:UUID,_ f:(inout Feed)->Void){if let i=list.firstIndex(where:{$0.id==id}){f(&list[i]);save()}}
  func replace(_ l:[Feed]){list=l;save()}
  func remove(_ id:UUID){list.removeAll{$0.id==id};save()}

@@ -190,3 +190,17 @@ extension Cue{
   return out
  }
 }
+// 看一个地⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠址是网页还是文件，只读响应头。有的服务器不接受 HEAD，会回一个错误网页，这时改用 GET 再看一次
+final class Peek:NSObject,URLSessionDataDelegate{
+ private var got:HTTPURLResponse?;private let done=DispatchSemaphore(value:0)
+ func urlSession(_ s:URLSession,dataTask:URLSessionDataTask,didReceive r:URLResponse,completionHandler:@escaping(URLSession.ResponseDisposition)->Void){got=r as? HTTPURLResponse;completionHandler(.cancel)}
+ func urlSession(_ s:URLSession,task:URLSessionTask,didCompleteWithError e:Error?){done.signal()}
+ private static func ask(_ u:URL,_ method:String)->HTTPURLResponse?{
+  var q=URLRequest(url:u,timeoutInterval:8);q.httpMethod=method;if method=="GET"{q.setValue("bytes=0-0",forHTTPHeaderField:"Range")}
+  let p=Peek(),s=URLSession(configuration:.ephemeral,delegate:p,delegateQueue:nil);s.dataTask(with:q).resume();p.done.wait();s.finishTasksAndInvalidate();return p.got
+ }
+ static func page(_ u:URL)->Bool{
+  var r=ask(u,"HEAD");if let c=r?.statusCode,!(200..<300).contains(c){r=ask(u,"GET") ?? r}
+  return r?.mimeType?.contains("html")==true
+ }
+}

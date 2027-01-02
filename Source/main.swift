@@ -1428,7 +1428,7 @@ if entry.folder==nil{entry.folder=home(entry.kind,entry.url)};entry.added=Date()
    guard let id=UUID(uuidString:f.deletingPathExtension().lastPathComponent),let data=try? Data(contentsOf:f),let obj=try? JSONSerialization.jsonObject(with:data) as? [String:Any],let str=obj["url"] as? String,let u=URL(string:str),["http","https"].contains(u.scheme),u.host != nil,u.user==nil,u.password==nil,let name=obj["name"] as? String,!name.isEmpty,!name.hasPrefix("."),!name.contains("/"),!name.contains(":") else {try? fm.removeItem(at:f);continue}
    guard (try? fm.removeItem(at:f)) != nil else {continue}
    if items.contains(where:{$0.id==id}) {continue}
-   var x=Item(id:id,url:u,name:name,count:conn(u),speedLimit:rate,sessionSource:obj["session"] as? Bool,browser:true,expected:obj["size"] as? Int64)
+   var x=Item(id:id,url:u,name:Torrent.fit(name,230),count:conn(u),speedLimit:rate,sessionSource:obj["session"] as? Bool,browser:true,expected:obj["size"] as? Int64)
    if obj["video"] as? Bool == true && obj["stream"] as? Bool == true{x.stream=true;x.sessionSource=false;if let q=obj["quality"] as? Int,(1...16384).contains(q){x.quality=q}
     // 只接受 https 站点来源，不含路径和参数
     if let r=obj["referer"] as? String,r.range(of:#"^https://[a-z0-9.-]+/$"#,options:.regularExpression) != nil{x.referer=r}

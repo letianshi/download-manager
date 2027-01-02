@@ -4,8 +4,8 @@
   dm list [--json]           show downloads
   dm pause ID|all            pause
   dm resume ID|all           continue
-  flux first ID                download this one now, the others wait
-  flux slow [MINUTES|off]      slow mode: one download at a time, 1 MiB/s
+  dm first ID                download this one now, the others wait
+  dm slow [MINUTES|off]      slow mode: one download at a time, 1 MiB/s
   dm wait ID...              wait until these downloads finish
   dm mcp                     MCP server for AI assistants (stdio)"""
 import hashlib,hmac,http.client,json,os,secrets,sys,time

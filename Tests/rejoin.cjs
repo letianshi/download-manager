@@ -33,7 +33,7 @@ const chrome={
  commands:{onCommand:event()},contextMenus:{onClicked:event()},
  downloads:{onCreated:event(),onChanged:event()},
  storage:{local:{get:async()=>({profile}),set:async()=>{}},session:{get:async()=>({}),set:async()=>{},remove:async()=>{}}},
- tabs:{onRemoved:event()},webNavigation:{onBeforeNavigate:event()},webRequest:{onHeadersReceived:event(),onBeforeRedirect:event()},action:{setBadgeText:async()=>{}}
+ tabs:{onRemoved:event()},webNavigation:{onCommitted:event()},webRequest:{onHeadersReceived:event(),onBeforeRedirect:event()},action:{setBadgeText:async()=>{}}
 }
 const ctx=vm.createContext({chrome,URL,AbortController,console,crypto,fetch,btoa,setTimeout,Response,clearTimeout})
 vm.runInContext(fs.readFileSync(path.join(__dirname,'../Chrome/worker.js'),'utf8'),ctx)

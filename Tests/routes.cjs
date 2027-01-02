@@ -8,7 +8,7 @@ const chrome={
  commands:{onCommand:event()},contextMenus:{onClicked:event()},
  downloads:{onCreated:event(),onChanged:event(),search:async()=>[d],pause:async()=>calls.push('pause'),resume:async()=>calls.push('resume'),cancel:async()=>calls.push('cancel')},
  storage:{local:{get:async()=>({}),set:async()=>{}},session:{get:async()=>db,set:async x=>Object.assign(db,x),remove:async k=>delete db[k]}},
- tabs:{onRemoved:event()},webNavigation:{onBeforeNavigate:event()},webRequest:{onHeadersReceived:event(),onBeforeRedirect:event()},action:{setBadgeText:async()=>{}}
+ tabs:{onRemoved:event()},webNavigation:{onCommitted:event()},webRequest:{onHeadersReceived:event(),onBeforeRedirect:event()},action:{setBadgeText:async()=>{}}
 }
 const ctx=vm.createContext({chrome,URL,AbortController,console,crypto,setTimeout:()=>{}})
 vm.runInContext(fs.readFileSync(path.join(__dirname,'../Chrome/worker.js'),'utf8'),ctx)

@@ -34,7 +34,8 @@ chrome.contextMenus.onClicked.addListener((info,tab)=>{
  if(tab.incognito||!info.linkUrl)return
  const u=new URL(info.linkUrl)
  if(!/^https?:$/.test(u.protocol)||u.username||u.password)return
- const name=decodeURIComponent(u.pathname.split('/').pop()||'download.bin')
+ let name=u.pathname.split('/').pop()||'download.bin'
+ try{name=decodeURIComponent(name)}catch{}
  if(!eligible(name.includes('.')?name:name+'.bin'))return
  bridge({url:u.href,name:name.includes('.')?name:name+'.bin',single:true,direct:true,force:true,size:-1}).catch(()=>{})
 })
@@ -499,9 +500,14 @@ chrome.downloads.onCreated.addListener(d=>take(d.id))
 chrome.downloads.onChanged.addListener(d=>{if(d.filename||d.finalUrl||d.danger?.current==='safe')take(d.id)})
 let chain=Promise.resolve()
 function enqueue(fn){chain=chain.then(fn).catch(console.warn)}
-function clearTab(id){enqueue(async()=>{await chrome.storage.session.remove('v'+id);await chrome.action.setBadgeText({tabId:id,text:''}).catch(()=>{})})}
+// 换了网页才清空。点下载链接不会离开网页，所以要等真的换过去；直接打开的视频留着
+function clearTab(id,keep){enqueue(async()=>{
+ const key='v'+id,left=keep?((await chrome.storage.session.get(key))[key]||[]).filter(x=>x.url===keep&&x.frameId===0):[]
+ if(left.length)await chrome.storage.session.set({[key]:left});else await chrome.storage.session.remove(key)
+ await chrome.action.setBadgeText({tabId:id,text:left.length?String(left.length):''}).catch(()=>{})
+})}
 chrome.tabs.onRemoved.addListener(id=>{clearTab(id);chrome.storage.session.remove('ump:'+id).catch(()=>{})})
-chrome.webNavigation.onBeforeNavigate.addListener(d=>{if(d.frameId===0)clearTab(d.tabId)})
+chrome.webNavigation.onCommitted.addListener(d=>{if(d.frameId===0)clearTab(d.tabId,d.url)})
 function recordVideo(d,kind,mime,size){
  if(d.url.startsWith('https://web.telegram.org/'))return // 只在那个网页里有效
  const key='v'+d.tabId
@@ -509,7 +515,7 @@ function recordVideo(d,kind,mime,size){
   const list=(await chrome.storage.session.get(key))[key]||[]
   if(list.some(x=>x.url===d.url&&x.frameId===d.frameId))return
   list.unshift({frameId:d.frameId,url:d.url,kind,mime,size})
-  // Preserve recent playlists even when the player has requested many chunks.
+  // Pres⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠erve recent playlists even when the player has requested many chunks.
   if(list.length>40){
    const keep=new Set(list.filter(x=>x.kind==='HLS'||x.kind==='DASH').slice(0,12))
    let slots=40-keep.size
@@ -522,7 +528,7 @@ function recordVideo(d,kind,mime,size){
 }
 const disguisedList=path=>/\/hls\/(?:[^/]+\/)*(?:index|master|playlist)\.(?:png|jpe?g|gif|webp)$/i.test(path)
 const disguisedHops=new Set()
-// 固定地址⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ /hls/<编号> 跳转到图片形式的清单：登记跳转前的地址，跳转后的地址带时效令牌
+// 固定地址 /hls/<编号> 跳转到图片形式的清单：登记跳转前的地址，跳转后的地址带时效令牌
 function trackDisguised(d){
  if(d.type!=='xmlhttprequest'||d.url.length>16000)return
  const from=new URL(d.url)
@@ -546,7 +552,7 @@ chrome.webRequest.onHeadersReceived.addListener(d=>{
  if(!kind)return
  recordVideo(d,kind,mime,Number(header('content-range').split('/')[1]||header('content-length')))
 },{urls:['http://*/*','https://*/*']},['responseHeaders'])
-// 视频面板：只有一个候选时直接发送，多个时由面板列出供选择
+// 视频面板⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠：只有一个候选时直接发送，多个时由面板列出供选择
 function videoChoices(list,current){
  const cur=typeof current==='string'&&/^https?:\/\//i.test(current)?current:null
  const out=list.filter(x=>/^https?:\/\//i.test(x.url))
@@ -560,7 +566,7 @@ chrome.runtime.onMessage.addListener((msg,sender,reply)=>{
  chrome.storage.session.get('v'+sender.tab.id).then(v=>reply(videoChoices((v['v'+sender.tab.id]||[]).filter(x=>x.frameId===sender.frameId&&!exclude.has(x.url)),msg.url)),()=>reply([]))
  return true
 })
-// 网址里的⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠文件名是随机编号或通用名时，改用网页标题
+// 网址里的文件名是随机编号或通用名时，改用网页标题
 function titleName(name,title){
  const dot=name.lastIndexOf('.'),stem=dot>0?name.slice(0,dot):name,ext=dot>0?name.slice(dot):''
  const odd=/^(?:index|master|playlist|manifest|chunklist|prog_index|video|media|stream|play|live|movie|file|main|hls|output|source|default)$/i.test(stem)||/^[a-z]+[_-](?:master[_-])?(?:playlist|manifest|chunklist)$/i.test(stem)||/^[\d_-]+$/.test(stem)||/\d{10,}/.test(stem)||/\d{7,}\D+\d{7,}/.test(stem)||/^(?=.*\d)[\da-f]{6,}$/i.test(stem)||/[\da-f]{8}-[\da-f]{4}-/i.test(stem)||(stem.match(/[a-z\d]{12,}/gi)||[]).some(x=>/\d/.test(x)&&/[a-z]/i.test(x))
@@ -604,8 +610,8 @@ function pagePayload(url,height,title){
  payload.name=name?name+(payload.quality?'-'+payload.quality+'p':'')+'.mp4':'video-'+url.split('=').pop()+(payload.quality?'-'+payload.quality+'p':'')+'.mp4'
  return payload
 }
-// phncdn 的视频流有防盗链，没有 Referer 会被拒绝。使用浏览器播放时已取得的地址并附上来源，
-// 不改交视⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠频页：部分视频对不带浏览器状态的请求只返回跳转
+// phnc⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠dn 的视频流有防盗链，没有 Referer 会被拒绝。使用浏览器播放时已取得的地址并附上来源，
+// 不改交视频页：部分视频对不带浏览器状态的请求只返回跳转
 function pageStream(payload,pageURL){
  const page=mediaPage(pageURL),u=new URL(payload.url)
  if(!payload.stream||!page?.startsWith('https://www.pornhub.com/')||u.protocol!=='https:'||!/\.phncdn\.com$/.test(u.hostname))return payload
@@ -638,7 +644,7 @@ chrome.runtime.onMessage.addListener((msg,sender,reply)=>{
  })().then(reply,()=>reply(false))
  return true
 })
-// 边播边存：一次点击只对应一个标签、一个框架和刷新后的一个文档
+// 边播边存⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠：一次点击只对应一个标签、一个框架和刷新后的一个文档
 chrome.runtime.onMessage.addListener((m,sender,reply)=>{
  if(!m.capArm&&!m.capStart&&!m.capExport)return
  if(!sender.tab||sender.tab.incognito||!sender.documentId)return
@@ -720,7 +726,7 @@ chrome.runtime.onMessage.addListener((m,sender,reply)=>{
    return r.ok&&/^(?:video|audio)\/|octet-stream/i.test(r.headers.get('content-type')||'')
   }
   if(typeof m.asset==='string'){
-   // 保存网页⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠时，网页自己读不到的图片、字体和样式由这里取，不带登录信息
+   // 保存网页时，网页自己读不到的图片、字体和样式由这里取，不带登录信息
    const u=new URL(m.asset);if(!/^https?:$/.test(u.protocol))return null
    const r=await fetch(u.href,{credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(20000)}),type=(r.headers.get('content-type')||'').split(';')[0].trim().toLowerCase()
    if(!r.ok||!/^(?:image|font)\/|^text\/css$|^application\/(?:x-)?font|^application\/octet-stream$/.test(type)||Number(r.headers.get('content-length'))>8388608)return null
@@ -817,7 +823,7 @@ chrome.runtime.onMessage.addListener((m,sender,reply)=>{
  return true
 })
 
-// B 站：画面和声音地址由网页里的播放器取得，Download Manager 不需要登录信息。只接受 B 站页面和它的媒体服务器
+// B 站：⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠画面和声音地址由网页里的播放器取得，Download Manager 不需要登录信息。只接受 B 站页面和它的媒体服务器
 function trackPayload(m,page){
  const base=new URL(page),good=raw=>{
   const u=new URL(raw)

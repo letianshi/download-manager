@@ -507,7 +507,7 @@ def main():
   u=urllib.parse.urlsplit(obj['url'])
   obj['url']=u.scheme+'://'+u.netloc+'/#flux-once-'+ident
   obj['session']=True
- tmp.write_text(json.dumps(obj))
+ tmp.write_bytes(json.dumps(obj,ensure_ascii=False).encode('utf-8','ignore'))
  watch=path.with_suffix('.watch');watch.touch()
  lock=claim(ident)
  tmp.rename(path)

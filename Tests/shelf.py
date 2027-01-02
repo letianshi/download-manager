@@ -81,13 +81,19 @@ def shelf():
     done=lambda f,**k:dict(dict(url=B+U.quote(f)+'?x',name=Path(f).name,state='已完成',queued=False,file=(o/f).as_uri()),**k)
     r=Run('shelf',[done('电影 #1.mp4'),done('b/电影 #1.mp4'),done('密.pdf'),done('歌.mp3'),done('集',category='视频'),done('藏.mp4',hush=True)],dict(shelf=True),dict(FLUX_TEST_SHELF=str(port)))
     def ask(m,p,auth=True,**h):
-        c=http.client.HTTPConnection('127.0.0.1',port,timeout=8);word=json.loads((r.D/'shelf.json').read_text())['password'] if auth is True else auth
+        c=http.client.HTTPConnection('127.0.0.1',port,timeout=2 if auth is None else 8);word=json.loads((r.D/'shelf.json').read_text())['password'] if auth is True else auth
         if auth:h['Authorization']='Basic '+base64.b64encode(f'dm:{word}'.encode()).decode()
         c.request(m,p,b'<x/>' if m=='PROPFIND' else None,{k.replace('_','-'):v for k,v in h.items()});a=c.getresponse();return a.status,a.read(),a.headers
     def ls(p):
         s,b,_=ask('PROPFIND',p,Depth='1');assert s==207,(p,s);D='{DAV:}';return [(U.unquote(e.findtext(D+'href')),e.find(f'.//{D}collection') is not None,e.findtext(f'.//{D}getcontentlength')) for e in X.fromstring(b).iter(D+'response')]
+    # 打开时端口正被别的程序占着：放开以后要自己恢复
+    hog=socket.socket();hog.bind(('',port));hog.listen(1);threading.Timer(4,hog.close).start()
     with r:
-        wait(lambda:not socket.socket().connect_ex(('127.0.0.1',port)),'开始服务',100);assert (r.D/'shelf.json').stat().st_mode&0o77==0
+        def up():
+            try:return ask('GET','/',auth=None)[0]==401
+            except (OSError,ValueError,http.client.HTTPException):return False
+        while hog.fileno()>=0:time.sleep(.1)
+        wait(up,'开始服务',100);assert (r.D/'shelf.json').stat().st_mode&0o77==0
         s,b,h=ask('PROPFIND','/',auth=None);assert s==401 and h['WWW-Authenticate'].startswith('Basic');assert ask('GET','/',auth='wrong')[0]==401
         s,b,h=ask('OPTIONS','/');assert s==200 and h['DAV']=='1' and 'PUT' not in h['Allow']
         for m in('PUT','DELETE','MOVE','MKCOL','PROPPATCH','LOCK','POST'):assert ask(m,'/%E8%A7%86%E9%A2%91/x')[0]==405,m
@@ -96,6 +102,8 @@ def shelf():
         assert ls(U.quote('/视频/集/'))==[('/视频/集/',True,None),('/视频/集/01.mp4',False,'3')],ls(U.quote('/视频/集/'))
         f=U.quote('/视频/电影 #1.mp4');s,b,h=ask('GET',f);assert s==200 and b==DATA[:3<<20] and h['Content-Type']=='video/mp4';s,b,h=ask('GET',f,Range='bytes=1000000-1000009');assert s==206 and b==DATA[1000000:1000010];s,b,h=ask('HEAD',f);assert s==200 and b==b'' and h['Content-Length']==str(3<<20)
         assert ask('GET',U.quote('/视频/集/01.mp4'))[1]==b'one' and ask('GET',U.quote('/音乐/歌.mp3'))[1]==b'song' and ask('GET',f,Range='bytes=99999999-')[0]==416
+        # 范围写到最大值时要照常回答，应用不能退出
+        s,b,h=ask('GET',f,Range='bytes=3145000-9223372036854775807');assert s==206 and b==DATA[3145000:3<<20],s
         for p in('/视频/密.pdf','/视频/藏.mp4','/常规','/视频/集/备注.txt','/视频/集/out.mp4','/视频/../../etc/passwd','/视频/集/..%2f..%2f密.pdf','/视频/集/%2e%2e/密.pdf'):assert ask('GET',U.quote(p,safe='/%'))[0]==404,p
         assert '集'.encode() in ask('GET',U.quote('/视频/'))[1]
         one=subprocess.run([A/'Resources/python/bin/python3','-c','pass']);assert one.returncode==0

@@ -10,10 +10,10 @@ extension Cue{
   guard let d=try? Data(contentsOf:f),d.count<20<<20 else{return nil};if let s=String(data:d,encoding:.utf8){return s}
   var o:NSString?;return NSString.stringEncoding(for:d,encodingOptions:nil,convertedString:&o,usedLossyConversion:nil) != 0 ? o as String?:nil
  }
- private static func seconds(_ s:Substring)->Double?{let p=s.trimmingCharacters(in:.whitespaces).replacingOccurrences(of:",",with:".").split(separator:":").map{Double($0)};return (2...3).contains(p.count) && !p.contains{$0==nil} ? p.reduce(0){$0*60+$1!}:nil}
+ private static func seconds(_ s:Substring)->Double?{let p=s.trimmingCharacters(in:.whitespaces).replacingOccurrences(of:",",with:".").split(separator:":").map{Double($0)};return (2...3).contains(p.count) && !p.contains{$0?.isFinite != true} ? p.reduce(0){$0*60+$1!}:nil}
  private static func clock(_ t:Double,_ mark:String,_ cents:Bool=false)->String{
-  if cents{let c=Int((max(0,t)*100).rounded());return String(format:"%d:%02d:%02d.%02d",c/360000,c/6000%60,c/100%60,c%100)}
-  let n=Int((max(0,t)*1000).rounded());return String(format:"%02d:%02d:%02d",n/3600000,n/60000%60,n/1000%60)+mark+String(format:"%03d",n%1000)
+  if cents{let c=(max(0,t)*100).whole;return String(format:"%d:%02d:%02d.%02d",c/360000,c/6000%60,c/100%60,c%100)}
+  let n=(max(0,t)*1000).whole;return String(format:"%02d:%02d:%02d",n/3600000,n/60000%60,n/1000%60)+mark+String(format:"%03d",n%1000)
  }
  static func readASS(_ s:String)->[Cue]{
   var out=[Cue]()
@@ -183,7 +183,7 @@ enum Chat{
   }
   return out.sorted{$0.at<$1.at}
  }
- static func plain(_ l:[Line])->String{l.map{x in let s=Int(x.at);return String(format:"[%d:%02d:%02d] ",s/3600,s/60%60,s%60)+x.by+": "+x.text.components(separatedBy:.newlines).joined(separator:" ")}.joined(separator:"\n")+"\n"}
+ static func plain(_ l:[Line])->String{l.map{x in let s=x.at.rounded(.down).whole;return String(format:"[%d:%02d:%02d] ",s/3600,s/60%60,s%60)+x.by+": "+x.text.components(separatedBy:.newlines).joined(separator:" ")}.joined(separator:"\n")+"\n"}
 }
 extension FileTools{
  static func chat(_ page:URL,_ video:URL,_ e:Engine)throws->[URL]{

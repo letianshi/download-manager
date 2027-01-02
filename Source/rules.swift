@@ -1,5 +1,7 @@
 // Copyright ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠(c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
 import Foundation
+// 文件里写⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠的时间可能大得离谱，直接转成整数会让应用退出
+extension Double{var whole:Int{isFinite ? Int(Swift.max(-9e15,Swift.min(9e15,self)).rounded()):0}}
 
 // 自动命名⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠、订阅、重试、统计和字幕分行的规则。不依赖界面，便于单独测试
 
@@ -112,7 +114,7 @@ struct Cue:Equatable{
   return out.filter{$0.to>$0.from}
  }
  static func srt(_ l:[Cue])->String{
-  func t(_ s:Double)->String{let n=Int((s*1000).rounded());return String(format:"%02d:%02d:%02d,%03d",n/3600000,n/60000%60,n/1000%60,n%1000)}
+  func t(_ s:Double)->String{let n=(s*1000).whole;return String(format:"%02d:%02d:%02d,%03d",n/3600000,n/60000%60,n/1000%60,n%1000)}
   return l.enumerated().map{"\($0.offset+1)\n\(t($0.element.from)) --> \(t($0.element.to))\n\($0.element.text)\n"}.joined(separator:"\n")
  }
 }
@@ -176,7 +178,7 @@ extension Cue{
  static func read(_ s:String)->[Cue]{
   func time(_ t:Substring)->Double?{
    let p=(t.trimmingCharacters(in:.whitespaces).split(separator:" ").first ?? "").replacingOccurrences(of:",",with:".").split(separator:":").map{Double($0)}
-   return (2...3).contains(p.count) && !p.contains{$0==nil} ? p.reduce(0){$0*60+$1!}:nil
+   return (2...3).contains(p.count) && !p.contains{$0?.isFinite != true} ? p.reduce(0){$0*60+$1!}:nil
   }
   let lines=s.replacingOccurrences(of:"\r\n",with:"\n").replacingOccurrences(of:"\r",with:"\n").components(separatedBy:"\n");var out=[Cue](),i=0
   while i<lines.count{

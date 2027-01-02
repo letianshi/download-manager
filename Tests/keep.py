@@ -31,7 +31,8 @@ if a[1]=="pure"{
  let back=Cue.load(g);check(back.count==2 && back[0].from==1.5 && back[0].text=="你好\nA & B","\(back)");let v=Cue.convert(g,"vtt",-0.5)!;check(v.hasPrefix("WEBVTT\n\n00:00:01.000 --> 00:00:02.500\n") && v.contains("A &amp; B"),v);let w=dir.appendingPathComponent("s.vtt");try! v.write(to:w,atomically:true,encoding:.utf8);check(Cue.load(w).count==2 && Cue.load(w)[0].text=="你好\nA & B","读回 VTT \(Cue.load(w))")
  let moved=Cue.convert(f,"srt",-1.5)!;check(moved.contains("00:00:00,000 --> 00:00:01,000 X1:0") && moved.contains("<i>你好</i>") && moved.contains("00:00:58,500 --> 00:00:59,500"),moved)
  let own=ass+"Dialogue: 0,0:00:09.00,0:00:10.00,Mine,,0,0,0,,{\\pos(1,2)}a, b\n";try! own.write(to:g,atomically:true,encoding:.utf8);check(Cue.convert(g,"ass",1)!.contains("Dialogue: 0,0:00:10.00,0:00:11.00,Mine,,0,0,0,,{\\pos(1,2)}a, b"),"保留样式");check(Cue.convert(g,"srt",0)!.contains("a, b"),"逗号")
- check(Cue.convert(f,"vtt",-3600)==nil && Cue.convert(dir.appendingPathComponent("none.srt"),"ass",0)==nil,"没有可用的")
+ let odd=dir.appendingPathComponent("odd.srt");for t in ["99999999999999999999:00:00,000","nan:00:01","inf:00:01"]{try! ("1\n00:00:01,000 --> "+t+"\nx\n").write(to:odd,atomically:true,encoding:.utf8);for e in ["srt","vtt","ass"]{_=Cue.convert(odd,e,1)}}
+check(Cue.convert(f,"vtt",-3600)==nil && Cue.convert(dir.appendingPathComponent("none.srt"),"ass",0)==nil,"没有可用的")
  let sc=Cue.scenes([Cue(from:1,to:4,text:"a"),Cue(from:2,to:3,text:"b"),Cue(from:4,to:5,text:"a")]);check(sc.map(\.text)==["","a","a\nb","a"] && sc.last!.to==5 && sc[2].from==2,"\(sc)")
  // 剪辑
  let log="[silencedetect @ 0x1] silence_start: -0.01\n[x] silence_end: 1.5 | silence_duration: 1.51\n[x] silence_start: 4\n[x] silence_end: 6 | silence_duration: 2\n[x] silence_start: 9\n";let q=Edit.silences(log,10);check(q.count==3 && q[0]==(0,1.5) && q[2]==(9,10),"\(q)")

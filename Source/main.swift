@@ -168,7 +168,7 @@ enum StreamSize{
   let sum=sizes.reduce(0,+)
   if n==parts.count{return sum}
   let some=picked.map(\.0).reduce(0,+),all=parts.map(\.0).reduce(0,+)
-  return some>0 ? Int64(Double(sum)*all/some):0
+  return some>0 ? Int64((Double(sum)*all/some).whole):0
  }
 }
 final class EngineProgress{
@@ -772,18 +772,19 @@ class Worker: @unchecked Sendable {
    throw Failure("服务器返回了网页而不是文件，链接可能已过期或需要登录")
   }
   let ranged=h[":status"]=="206" && range.hasPrefix("bytes 0-0/") && Int64(range.dropFirst(10)) != nil
-  let total=Int64(ranged ? String(range.dropFirst(10)) : h["content-length"] ?? "") ?? 0
+  let total=Int64(ranged ? String(range.dropFirst(10)) : h[":status"]=="206" ? "":h["content-length"] ?? "") ?? 0
   let strong=h["etag"].flatMap{$0.hasPrefix("\"") ? $0:nil}
   // 勾选后只有修改时间可用时不以它校验版本（空标识 = 仅按长度续传）
   let tag:String?=strong ?? (prefs.ignoreMtime==true && h["last-modified"] != nil ? "":h["last-modified"])
   let host=item.url.host?.lowercased() ?? ""
   let single=prefs.exceptions.lowercased().split(separator:" ").contains{host==String($0) || host.hasSuffix("."+String($0))}
   let n=ranged && !single ? min(item.count,max(1,Int(total/524288))) : 1
-  try (ranged && tag != nil ? "是":"否").write(to:path("resume"),atomically:true,encoding:.utf8)
+  let lost=(try? String(contentsOf:path("resume"),encoding:.utf8))=="否"
   connections=n
   // 换过地址、有多个地址或已有动态进度时一律走动态传输
   let held=kept(item),wide=held.ranges || held.moved || item.mirrors?.isEmpty==false
-  if held.moved,!ranged || tag==nil{throw Failure("新地址不支持续传，原来的进度已保留")}
+  if held.moved,!ranged || tag==nil,!lost{throw Failure("新地址不支持续传，原来的进度已保留")}
+  try (ranged && tag != nil ? "是":"否").write(to:path("resume"),atomically:true,encoding:.utf8)
   if basic==nil,ranged,total>0,wide || (prefs.adaptive && n>1 && total>=4194304 && !fm.fileExists(atPath:path("stamp").path)),([item.url]+(item.mirrors ?? [])).map(prefs.route).allSatisfy({$0.isEmpty || $0.hasPrefix("http://") || $0.hasPrefix("socks5h://")}){
    let validator=h["etag"]==tag ? "ETag":"Last-Modified"
    if let f=try adaptive(item,total,tag,validator,wide,report){return f}
@@ -1513,7 +1514,8 @@ if entry.folder==nil{entry.folder=home(entry.kind,entry.url)};entry.added=Date()
  func completed(_ item:Item,_ result:Result<URL,Error>){
     let id=item.id
     active[id]=nil
-    guard let j=items.firstIndex(where:{$0.id==id}) else{return}
+    // 下载途中被移出列表的，停下以后把分段也清掉
+    guard let j=items.firstIndex(where:{$0.id==id}) else{try? fm.removeItem(at:item.dir);return}
     items[j].speed=0
     switch result{
     case .success(let file):authorization[id]=nil;items[j].file=file;items[j].finished=Date();if item.torrent==true || item.gallery==true || file.hasDirectoryPath{items[j].name=file.lastPathComponent;items[j].done=items[j].total}else{items[j].done=size(file);items[j].total=size(file)};items[j].state=Gallery.partial.remove(id)==nil ? "已完成":"已完成 · 有的图片没有下载成功";items[j].mark=Marks.take(id) ?? items[j].mark;if prefs.sound,!Quiet.shared.on{playSound(prefs.doneSound ?? "Glass")}
@@ -1549,7 +1551,7 @@ func chooseDir(_ current:URL)->URL? {
  return panel.runModal() == .OK ? panel.url:nil
 }
 extension Model {
- // auto：开始下载时自动弹出，遵循「下载进度窗口」选项；用户主动打开时总是显示
+ // auto⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠：开始下载时自动弹出，遵循「下载进度窗口」选项；用户主动打开时总是显示
  func progress(_ id:UUID,auto:Bool=false){
   guard let x=items.first(where:{$0.id==id}) else{return}
   if x.file != nil && !prefs.completed{return}
@@ -1602,7 +1604,7 @@ extension Model {
   if item==nil{arrangeDraft()}
   if item==nil && incoming==nil && !auth && u.scheme?.lowercased() != "sftp"{
    probeSize(u)
-   // 是网页的⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠话，多半是想要里面的视频
+   // 是网页的话，多半是想要里面的视频
    if !media{let p=prefs;DispatchQueue.global(qos:.userInitiated).async{if Self.webPage(u,p){DispatchQueue.main.async{if self.page=="下载文件信息",self.editing==nil,self.incoming==nil,self.url==u,!self.auth{self.media=true}}}}}
   }
  }
@@ -1955,7 +1957,7 @@ struct Panel:View{
  @Environment(\.openWindow) var openWindow
  let headings=["文件名","Q","大小","状态","描述","传输速度","最后尝试日期","添加日期","剩余时间","保存到"]
  var columns:[Int]{headings.indices.filter{$0==0 || !m.hiddenColumns.contains($0)}}
- // 开关与每个任务的速度上限
+ // 开关与每⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠个任务的速度上限
  var limiterMenu:some View{
   Menu("限速器"){
    Toggle("开启限速器",isOn:Binding(get:{m.prefs.limiterOn ?? false},set:{m.prefs.limiterOn=$0;m.applyLimiter()}))
@@ -2148,7 +2150,7 @@ struct Panel:View{
     ScrollView{LazyVStack(spacing:0){ForEach(m.visible){x in row(x)}}}.modifier(ListKeys(m:m,pane:pane))
    }.id("columns")
   }.background(Color.paper)
-   // 从右往左⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠时系统不会自动停在文件名一侧，宽度变化后滚回去
+   // 从右往左时系统不会自动停在文件名一侧，宽度变化后滚回去
    .background(GeometryReader{g in Color.clear.onChange(of:g.size.width,initial:true){if rightToLeft{DispatchQueue.main.async{pane.scrollTo("columns",anchor:.leading)}}}})
   }
  }
@@ -2232,7 +2234,7 @@ final class AppDelegate:NSObject,NSApplicationDelegate{
   applyAppearance();whenAgreed{[self] in begin()}
  }
  func begin(){
-  registerBridge();installExtension();model.clearBusy()
+  registerBridge();installExtension();model.clearBusy();model.clearLeftovers()
   Seeds.shared.clean();Notices.shared.setup();Control.shared.apply();Link.shared.start();EngineStore.tidy();FileTools.more={Gate.extra};if model.prefs.nearby==true{Nearby.shared.start()};Keys.shared.start();HotKeys.shared.start();Holds.shared.start();Cast.shared.apply();Shelf.shared.apply();FileTools.python=python;FileTools.unlocker=URL(fileURLWithPath:helper("unlock"));if DropSpot.on{DropSpot.show(true)};if Mini.on{Mini.shared.show(true)};dockShown()
   let t=Timer(timeInterval:0.6,repeats:true){_ in model.receive();model.showIncoming();model.dailyTick();Trackers.refresh();offerExtension();model.watchClipboard();Gate.shared.tick();Weeks.shared.tick();Lives.shared.tick();Spot.shared.tick();Nas.shared.tick();Holds.shared.tick();Yield.shared.tick();Quiet.shared.tick();Lost.shared.tick();Fresh.shared.tick();Sender.shared.tick();model.tick34();Speeds.shared.tick();Upgrade.shared.tick();model.pump();let part=DockProgress.fraction(model.items.filter{model.active[$0.id] != nil});DockProgress.shared.update(part);Bar.shared.update(part)}
   RunLoop.main.add(t,forMode:.common);timer=t
@@ -2256,7 +2258,7 @@ struct Flux:App {
   CommandGroup(replacing:.sidebar){}
   CommandGroup(replacing:.help){Button(tr("使用说明")){NSWorkspace.shared.open(homepage)}}
  }}
- // 屏幕最上方的菜单：先把主窗口带到前面。还没同意协议，或已经开着别的页面时不打断
+ // 屏幕最上⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠方的菜单：先把主窗口带到前面。还没同意协议，或已经开着别的页面时不打断
  @discardableResult private func front(_ p:String?=nil)->Bool{guard agreed else{return false};model.showMain();guard model.page.isEmpty else{return false};if let p{model.page=p};return true}
 }
 if CommandLine.arguments.count==3,CommandLine.arguments[1]=="--resolve"{runPlugin(CommandLine.arguments[2])}

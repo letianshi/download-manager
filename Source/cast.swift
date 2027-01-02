@@ -33,7 +33,7 @@ final class Cast:ObservableObject{
  static func range(_ h:String?,_ n:Int64)->(Int64,Int64)?{
   guard let h,h.hasPrefix("bytes="),!h.contains(",") else{return (0,n)};let p=h.dropFirst(6).split(separator:"-",omittingEmptySubsequences:false).map(String.init);guard p.count==2 else{return (0,n)}
   if p[0].isEmpty{guard let k=Int64(p[1]),k>0,n>0 else{return nil};return (max(0,n-k),n)}
-  guard let a=Int64(p[0]),a>=0,a<n else{return nil};if p[1].isEmpty{return (a,n)};guard let b=Int64(p[1]),b>=a else{return nil};return (a,min(n,b+1))
+  guard let a=Int64(p[0]),a>=0,a<n else{return nil};if p[1].isEmpty{return (a,n)};guard let b=Int64(p[1]),b>=a else{return nil};return (a,b>=n ? n:b+1)
  }
  private func serve(_ c:NWConnection){
   guard open<24 else{c.cancel();return};open+=1;var over=false

@@ -400,7 +400,7 @@ def transfer(cfg):
             with lock:
                 me.phase='wait';mates=len(others(me))
                 if refused>1 and mates:
-                    use.cap=min(use.cap or count,mates);use.step=min(use.step*2,120) if use.raised else use.step;use.raised=False;use.calm=time.monotonic()+use.step
+                    use.cap=min(use.cap or count,mates);use.step=min(use.step*2,120) if use.raised else use.step;use.raised=False;use.calm=max(use.calm,time.monotonic()+use.step)
                     live.discard(i);move(None);refused=0;return True
             stop.wait(.4);return False
         try:
@@ -440,7 +440,9 @@ def transfer(cfg):
                             hint=response.getheader('Retry-After');seconds=delay(hint,attempt)
                             with lock:
                                 mates=others(me)
-                                if hint or not mates:use.cooldown=max(use.cooldown,time.monotonic()+seconds)
+                                # 还有别的连接在请求或收数据：可能只是多了这一条，不让大家都停下来等
+                                if not mates:use.cooldown=max(use.cooldown,time.monotonic()+seconds)
+                                elif hint:use.calm=max(use.calm,time.monotonic()+min(seconds,600))
                             if mates:
                                 shut()
                                 if full(i):i=None;break
@@ -462,17 +464,17 @@ def transfer(cfg):
                         while not stop.is_set():
                             with lock:
                                 _,pos,limit=ranges[i]
-                                # 播放器在等别处的数据，而手上这段暂时用不到
+                                # 播放器在等⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠别处的数据，而手上这段暂时用不到
                                 at=wanted()
                                 if at is not None and pos<limit and not at-minimum<=pos<at+ahead:
                                     jump=urgent()
                                     if jump is not None:break
-                                # 新来源加入⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠或有来源停用后，把连接重新分匀
+                                # 新来源加入或有来源停用后，把连接重新分匀
                                 if pos<limit and len(sources)>1:
                                     to=lightest()
                                     if to is not None and (not use.alive or use.load>to.load+1):move(to);moved=True;break
                             if pos==limit:break
-                            # read1 有多少取多少，慢的连接也能及时看出来还活着
+                            # read1⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ 有多少取多少，慢的连接也能及时看出来还活着
                             chunk=response.read1(min(65536,limit-pos))
                             if not chunk:raise EOFError('连接提前关闭')
                             limited=pace()
@@ -502,7 +504,7 @@ def transfer(cfg):
                     except (PermissionError,LookupError,ValueError) as e:
                         with lock:mates=others(me);me.phase='idle'
                         shut()
-                        # 别的连接下⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠得好好的，只有多出来的这条被拒绝：也是连接数到了上限
+                        # 别的连接下得好好的，只有多出来的这条被拒绝：也是连接数到了上限
                         if isinstance(e,PermissionError) and mates and not (len(sources)>1 and drop(use)):
                             if full(i):i=None;break
                             continue
@@ -514,7 +516,7 @@ def transfer(cfg):
                         if getattr(e,'errno',None) in FULL:raise DiskFull() from e
                         with lock:use.strikes+=1;tired=use.strikes>=3;retries+=1
                         if fine:attempt=kicks=0;me.patience=5.0
-                        # 我们主动换掉的、这次有进展的、别的连接都正常的，不算失败
+                        # 我们主动换⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠掉的、这次有进展的、别的连接都正常的，不算失败
                         if kicked and kicks<3:kicks+=1;free=True
                         else:free=good or fine
                         if (tired or attempt>=cfg['retries'] and not free) and drop(use):attempt=0;continue
@@ -523,7 +525,7 @@ def transfer(cfg):
                         if attempt>=cfg['retries']:raise
                         attempt+=1
                         if use.cooldown<=time.monotonic():stop.wait(min(5,attempt))
-                # i 为空表⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠示已经让出去，可能正由别的连接在下
+                # i 为空表示已经让出去，可能正由别的连接在下
                 with lock:live.discard(i)
         except Exception:
             stop.set()
@@ -535,7 +537,7 @@ def transfer(cfg):
         try:m=Source(u,cfg)
         except ValueError:continue
         waiting.append(m)
-    # 同一地址再从其他网络连一遍，同样要核对内容
+    # 同一地址再⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠从其他网络连一遍，同样要核对内容
     for n in dict.fromkeys(cfg.get('nets') or []):waiting.append(Source(cfg['url'],cfg,net=n))
     for m in list(waiting):threading.Thread(target=join,args=(m,),daemon=True).start()
     try:
@@ -553,7 +555,8 @@ def transfer(cfg):
         if last!=total:raise ValueError('长度异常')
     finally:
         save(True)
-        if primary.cap is not None or known:recall(cfg,place,primary.cap if primary.cap is not None and primary.cap<count else None)
+        if primary.cap is not None:recall(cfg,place,primary.cap)
+        elif known and known<cfg['count']:recall(cfg,place,None)
         os.close(fd)
 if __name__=='__main__':
     try:transfer(json.load(sys.stdin))

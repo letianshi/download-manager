@@ -21,7 +21,7 @@ enum Danmaku{
   let p=XMLParser(data:d),r=Reader();p.delegate=r;p.parse();return r.out.sorted{$0.at<$1.at}
  }
  private static func wide(_ s:String,_ size:Double)->Double{s.unicodeScalars.reduce(0){$0+($1.value<0x2E80 ? 0.55:1)}*size}
- private static func time(_ t:Double)->String{let c=Int((t*100).rounded());return String(format:"%d:%02d:%02d.%02d",c/360000,c/6000%60,c/100%60,c%100)}
+ private static func time(_ t:Double)->String{let c=(t*100).whole;return String(format:"%d:%02d:%02d.%02d",c/360000,c/6000%60,c/100%60,c%100)}
  // 画面高按⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ 1080 算，宽按视频比例
  static func ass(_ list:[Line],width:Int=1920)->String{
   let W=Double(width),high=54.0,lanes=15,roll=10.0,stay=4.0

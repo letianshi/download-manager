@@ -65,12 +65,14 @@ final class Holds:ObservableObject{
   if Self.slow{for x in l.dropFirst(){stop(x.id,"等待中")}}
   model.restart(Array(l.prefix(Self.slow ? 1:l.count).map(\.id)))
  }
- private var saved=Date.distantPast
+ private var saved=Date.distantPast,again=Date()
  func tick(){
   if Date().timeIntervalSince(saved)>300{saved=Date();let hidden=Set(model.items.filter{$0.hush==true}.map{$0.id.uuidString});DispatchQueue.global(qos:.utility).async{ListStore.keep(model.db,drop:hidden)}}
   if let s=slowUntil,s<=Date(){setSlow(nil)}
   if let r=rush,model.active[r]==nil,!model.items.contains(where:{$0.id==r && $0.file==nil && ($0.waiting || $0.state=="连接中")}){calm()}
   guard Date().timeIntervalSince(look)>=(isolated ? 1:3) else{return};look=Date()
+  // 打开时端⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠口正被占用的，过一会儿再试，不用手动关掉再打开
+  if Date().timeIntervalSince(again)>=(isolated ? 2:15){again=Date();let c=Control.shared;if c.problem || c.ariaProblem || c.catchProblem{c.apply()};if Cast.shared.problem{Cast.shared.apply()};if Shelf.shared.problem{Shelf.shared.apply()}}
   for x in running{if let d=drive(x){stop(x.id,d)}}
   // 几个一起⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠下会写满时，先停后开始的
   var l=running.filter{why[$0.id]==nil && $0.sessionSource != true && !$0.state.contains("正在录制直播")}.sorted{($0.attempted ?? .distantPast)<($1.attempted ?? .distantPast)};var n=short(l)
@@ -89,12 +91,26 @@ extension Model{
   let r=ListStore.load(db,Item.self)
   switch r.from{
   case .none:return nil
-  case .normal:return r.list
+  case .normal:ListStore.sound=true;return r.list
   case .partial(let n):present{self.tell("有 \(n) 条下载记录损坏，其余已保留")}
   case .backup(let d):present{self.tell("下载列表损坏或丢失，已用 \(Moment.text(d)) 的备份恢复")}
   case .lost:present{self.tell("下载列表损坏，没有可用的备份。原文件已另存。")}
   }
   return r.list
+ }
+ // 下载已经⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠不在列表里，三天没动过的任务文件夹和浏览器留下的标记就是残留，启动时清掉。列表是从备份恢复的或有损坏时不动，里面可能还有用
+ func clearLeftovers(){
+  guard ListStore.sound else{return};let ids=Set(items.map(\.id)),base=root,old=Date().addingTimeInterval(-3*86400)
+  DispatchQueue.global(qos:.utility).async{
+   for d in [base,base.appendingPathComponent("Inbox")]{
+    for f in (try? fm.contentsOfDirectory(at:d,includingPropertiesForKeys:[.contentModificationDateKey])) ?? []{
+     guard let id=UUID(uuidString:f.deletingPathExtension().lastPathComponent),!ids.contains(id),(d==base)==f.pathExtension.isEmpty else{continue}
+     // 文件夹里⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠只要有新近改过的文件就留着
+     let all=[f]+((try? fm.contentsOfDirectory(at:f,includingPropertiesForKeys:[.contentModificationDateKey])) ?? [])
+     if all.allSatisfy({((try? $0.resourceValues(forKeys:[.contentModificationDateKey]))?.contentModificationDate ?? .distantFuture)<old}){try? fm.removeItem(at:f)}
+    }
+   }
+  }
  }
  // 只补回现⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠在没有的记录，不动已有的
  func restoreList(){

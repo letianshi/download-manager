@@ -3,6 +3,7 @@ import Foundation
 
 // 下载列表⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠的备份和修复。不依赖界面，便于单独测试
 enum ListStore{
+ static var sound=false
  enum Origin:Equatable{case normal,none,partial(Int),backup(Date),lost}
  static func folder(_ db:URL)->URL{db.deletingLastPathComponent().appendingPathComponent("Backups")}
  private static let form={()->DateFormatter in let f=DateFormatter();f.locale=Locale(identifier:"en_US_POSIX");f.timeZone=TimeZone(identifier:"UTC");f.dateFormat="yyyyMMdd-HHmmss";return f}()

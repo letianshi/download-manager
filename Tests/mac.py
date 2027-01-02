@@ -60,6 +60,7 @@ def tools(d):
     assert not any('secret' in p or 'Cookie' in h for p,h in seen)
     w=d/'w';w.mkdir();(w/'a.txt').write_text('1');(w/'b.txt').write_text('2');(d/'to').mkdir();(d/'to/A.txt').write_text('3')
     assert go('rename',w/'a.txt','../x/y')==str(w/'_x_y.txt') and go('rename',w/'_x_y.txt','b.txt')==str(w/'1-b.txt') and go('rename',w/'1-b.txt','  ...').startswith('ERR') and go('rename',w/'b.txt','B.txt')==str(w/'B.txt')
+    m=w/'m.mp4';m.write_text('5');assert go('rename',m,'第 2 季 Vol.2')==str(w/'第 2 季 Vol.2.mp4') and go('rename',w/'第 2 季 Vol.2.mp4','a.m4v')==str(w/'a.m4v') and go('rename',w/'a.m4v','Mr.Robot')==str(w/'Mr.Robot.m4v');(w/'Mr.Robot.m4v').unlink()
     assert sorted(p.name for p in w.iterdir())==['1-b.txt','B.txt'] and (w/'B.txt').read_text()=='2'
     (w/'A.txt').write_text('4');assert go('move',w/'A.txt',d/'to')==str(d/'to/1-A.txt') and (d/'to/A.txt').read_text()=='3' and (d/'to/1-A.txt').read_text()=='4' and go('move',d/'to/A.txt',d/'to')==str(d/'to/A.txt')
     go('tag',w/'B.txt');t=plistlib.loads(bytes.fromhex(re.sub(r'\s','',subprocess.run(['xattr','-px','com.apple.metadata:_kMDItemUserTags',w/'B.txt'],capture_output=True,text=True).stdout)));assert [x.split('\n')[0] for x in t]==['甲','乙'],t

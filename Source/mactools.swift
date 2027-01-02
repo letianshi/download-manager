@@ -1,6 +1,7 @@
 // Copyright ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠(c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
 // Copyright (c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
 import Foundation
+import UniformTypeIdentifiers
 
 // 网站公布⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠的校验值、开发者签名、访达信息和按网站选代理。不依赖界面，便于单独测试
 enum SiteSums{
@@ -116,7 +117,9 @@ extension FileTools{
  static func rename(_ f:URL,_ to:String)throws->URL{
   var n=to.components(separatedBy:CharacterSet(charactersIn:"/:").union(.controlCharacters)).joined(separator:"_").trimmingCharacters(in:.whitespaces)
   while n.hasPrefix("."){n.removeFirst()}
-  let ext=f.pathExtension;if !n.isEmpty,!ext.isEmpty,(n as NSString).pathExtension.isEmpty{n+="."+ext}
+  // “Vol⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠.2”里的 .2 不是扩展名：新写的系统不认识，原来的认识，就补上原来的
+  let ext=f.pathExtension,now=(n as NSString).pathExtension,known={(e:String) in UTType(filenameExtension:e)?.isDeclared==true}
+  if !n.isEmpty,!ext.isEmpty,now.isEmpty || now.lowercased() != ext.lowercased() && !known(now) && known(ext){n+="."+ext}
   guard !n.isEmpty,n.utf8.count<=250 else{throw CocoaError(.fileWriteInvalidFileName)}
   if n==f.lastPathComponent{return f}
   let want=f.deletingLastPathComponent().appendingPathComponent(n)

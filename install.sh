@@ -31,7 +31,7 @@ main(){
  trap finish EXIT
  say "正在下载 Download Manager…" "Downloading Download Manager…"
  # 不用 --retry：macOS 自带的 curl 加上它，下载失败也会返回成功
- get(){ local o=$1 n;shift;for n in 1 2 3;do if curl -fL --connect-timeout 20 -o "$o" "$@" && [ -s "$o" ];then return 0;fi;[ $n = 3 ] || sleep 2;done;return 1;}
+ get(){ local o=$1 n;shift;for n in 1 2 3;do if curl -fL --connect-timeout 20 --speed-limit 1 --speed-time ${DM_STALL:-60} -o "$o" "$@" && [ -s "$o" ];then return 0;fi;[ $n = 3 ] || sleep 2;done;return 1;}
  get "$T/sums" -sS "$base/SHA256SUMS.txt" || fail "下载失败，请检查网络" "download failed, check your connection"
  local line;line=$(grep -E "^[0-9a-f]{64}  DownloadManager-[0-9.]+$cpu\.dmg\$" "$T/sums" | head -1) || fail "校验文件不正确" "the checksum file is not valid"
  local file=${line#*  }

@@ -128,7 +128,7 @@ extension Model{
  func addEntry(_ e:Feed.Entry,_ feed:UUID){
   if let g=Magnet(e.url){addMagnet(g);return}
   guard let u=URL(string:e.url),["http","https"].contains(u.scheme?.lowercased() ?? ""),u.host != nil,u.user==nil,!items.contains(where:{$0.url==u}) else{return}
-  let ext=e.video ? "mp4":u.pathExtension,title=Torrent.fileName(e.title),stem=e.title.isEmpty || title.utf8.count>200 ? (u.lastPathComponent as NSString).deletingPathExtension:title
+  let ext=e.video ? "mp4":u.pathExtension,title=Torrent.fileName(e.title),stem=e.title.isEmpty ? (u.lastPathComponent as NSString).deletingPathExtension:Torrent.fit(title)
   var x=Item(url:u,name:Torrent.fileName(ext.isEmpty ? stem:stem+"."+ext),count:conn(u),speedLimit:rate,stream:e.video)
   if e.video,prefs.cap != nil || prefs.saveAs != nil{var v=VideoOptions();v.cap=prefs.cap;v.sound=prefs.saveAs;x.options=v}
   x.feed=feed;x.queued=true;x.queueName=selectedQueue;arrange(&x);enqueue(x)

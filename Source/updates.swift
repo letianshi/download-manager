@@ -45,9 +45,13 @@ final class Fetch:NSObject,URLSessionDownloadDelegate{
  func urlSession(_ s:URLSession,task:URLSessionTask,willPerformHTTPRedirection r:HTTPURLResponse,newRequest q:URLRequest,completionHandler:@escaping(URLRequest?)->Void){completionHandler(Upgrade.safe(q.url) ? q:nil)}
  static func file(_ u:URL,_ step:@escaping(Double)->Void={_ in})throws->URL{
   guard Upgrade.safe(u) else{throw FileTools.Problem("连接失败，请稍后再试")}
+  for n in 1...3{if let f=once(u,step){return f};if n<3{Thread.sleep(forTimeInterval:Double(n)*2)}}
+  throw FileTools.Problem("连接失败，请稍后再试")
+ }
+ private static func once(_ u:URL,_ step:@escaping(Double)->Void)->URL?{
   let d=Fetch(step),c=URLSessionConfiguration.ephemeral;c.timeoutIntervalForRequest=30
   let s=URLSession(configuration:c,delegate:d,delegateQueue:nil);s.downloadTask(with:u).resume();d.done.wait();s.finishTasksAndInvalidate()
-  guard d.ok,let f=d.file else{throw FileTools.Problem("连接失败，请稍后再试")};return f
+  if !d.ok,let f=d.file{try? fm.removeItem(at:f);return nil};return d.file
  }
  static func json(_ u:URL)throws->[String:Any]{
   let f=try file(u);defer{try? fm.removeItem(at:f)}
@@ -74,7 +78,7 @@ final class Upgrade:ObservableObject{
  private func show(_ v:Double){DispatchQueue.main.async{if self.busy{self.part=v}}}
  private func work(_ note:ReferenceWritableKeyPath<Upgrade,String>,_ f:@escaping()throws->String){
   guard !busy else{return};busy=true;part=nil;self[keyPath:note]="正在处理…"
-  DispatchQueue.global().async{let r=Result{try f()};DispatchQueue.main.async{self.busy=false;self.part=nil;switch r{case .success(let s):self[keyPath:note]=s;case .failure(let e):self[keyPath:note]=e.localizedDescription}}}
+  DispatchQueue.global().async{let r=Result{try f()};DispatchQueue.main.async{self.busy=false;self.part=nil;switch r{case .success(let s):self[keyPath:note]=s;case .failure(let e):self[keyPath:note]=e.localizedDescription;if note==\.engineNote{self.next=Date().addingTimeInterval(3600)}}}}
  }
  func engine(){
   let had=EngineStore.version

@@ -169,13 +169,14 @@ async function* receiveFile(payload,signal,blob,resume){
    const limit=typeof chrome==='undefined'?4:((await chrome.storage.local.get('sessionSingle')).sessionSingle?1:4)
    const ceiling=size>=536870912?8388608:size>=134217728?4194304:1048576
    // Scale the next range to the measured throughput. Keep the write order stable.
-   let span=Math.min(ceiling,2097152),parallel=limit,successes=0
+   let span=Math.min(ceiling,2097152),parallel=limit,successes=0,most=limit,active=0,refused=0,lively=false
    function throttle(){
     parallel=Math.max(1,Math.floor(parallel/2));successes=0
     span=Math.max(1048576,span/2)
    }
    const byDate=!tag.startsWith('"'),raw=tag.startsWith('"flux-raw:')
    async function piece(a,b=Math.min(size,a+span)-1){
+    let denied=0
     for(let attempt=0;attempt<5;attempt++){
      // 每次请求⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠单独可中止：连续 pulse.idle 毫秒收不到字节就视为网络停滞，按可重试错误处理
      const ctl=new AbortController(),stop=()=>ctl.abort()
@@ -190,6 +191,7 @@ async function* receiveFile(payload,signal,blob,resume){
        await part.body?.cancel()
        throw Error('range changed')
       }
+      lively=true
       const bytes=new Uint8Array(b-a+1),reader=part.body.getReader()
       let got=0
       for(;;){
@@ -203,6 +205,14 @@ async function* receiveFile(payload,signal,blob,resume){
      }
      catch(e){
       const err=stalled&&!signal?.aborted?new TypeError('stalled'):e
+      // 别的段都正常，只有这一段被拒：网站可能限制了连接数。少开一条，等一会儿再试；只剩自己还一直被拒，才算登录失效
+      if(err.status===403&&!signal?.aborted&&!stopped&&denied<3&&(lively||active>1)){
+       most=Math.max(1,Math.min(most,active-refused-1));parallel=Math.min(parallel,most);refused++
+       await new Promise(resolve=>setTimeout(resolve,1000*2**denied)).finally(()=>{refused--})
+       if(stopped||signal?.aborted||!lively)throw err
+       if(active-refused<2)denied++
+       attempt--;continue
+      }
       if(signal?.aborted||attempt===4||(!err.retry&&!(err instanceof TypeError)))throw err
       if(stalled||err.status===429||err.status===503)throttle()
       await new Promise(resolve=>setTimeout(resolve,Math.max(1000*2**attempt,err.wait||0)))
@@ -212,7 +222,7 @@ async function* receiveFile(payload,signal,blob,resume){
     }
    }
    // 滑动窗口：任意一段完成就补发下一段，最多 4 个请求在途；
-   // 已完成但还没按顺序写出的数据最多 8 段，大文件最多 4 段，按顺序交付
+   // 已完成但⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠还没按顺序写出的数据最多 8 段，大文件最多 4 段，按顺序交付
    let stopped=false
    if(resume&&byDate&&pos>0){
     const from=Math.max(0,pos-65536)
@@ -220,7 +230,7 @@ async function* receiveFile(payload,signal,blob,resume){
     yield {boundary:base64(boundary)}
    }
    const inflight=[]
-   let next=pos,active=0,peak=0
+   let next=pos,peak=0
    const fill=()=>{
     while(!stopped&&active<parallel&&inflight.length<(ceiling>1048576?4:8)&&next<size){
      active++;peak=Math.max(peak,active)
@@ -231,7 +241,7 @@ async function* receiveFile(payload,signal,blob,resume){
       const elapsed=Date.now()-since
       if(elapsed>3500)span=Math.max(1048576,span/2)
       else if(elapsed<850&&bytes.length>=span)span=Math.min(ceiling,2*span)
-      if(++successes>=8&&parallel<limit){parallel++;successes=0}
+      if(++successes>=8&&parallel<most){parallel++;successes=0}
       return bytes
      },e=>{stopped=true;throw e}).finally(()=>{active--;fill()})
      p.catch(()=>{})
@@ -241,7 +251,7 @@ async function* receiveFile(payload,signal,blob,resume){
    try{
     fill()
     while(inflight.length){
-     // 按序的下⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠一段还没完成时，每 pulse.beat 毫秒发一次保活帧；桥接的 60 秒无消息超时只用于发现扩展已失联
+     // 按序的下一段还没完成时，每 pulse.beat 毫秒发一次保活帧；桥接的 60 秒无消息超时只用于发现扩展已失联
      let timer
      const beat=new Promise(resolve=>{timer=setTimeout(()=>resolve(null),pulse.beat)})
      const bytes=await Promise.race([inflight[0],beat]).finally(()=>clearTimeout(timer))
@@ -289,7 +299,7 @@ async function bridge(payload,blob){
  if(!blob&&!payload.single&&!payload.profile)payload={...payload,profile:await profileId()}
  return connect(payload,blob)
 }
-// 浏览器或 Download Manager 重启后，把本资料保存过断点的会话任务重新接上
+// 浏览器或⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ Download Manager 重启后，把本资料保存过断点的会话任务重新接上
 chrome.runtime.onMessage.addListener((m,sender,reply)=>{
  if(!m.authTasks||sender.url!==chrome.runtime.getURL('popup.html'))return
  ;(async()=>{
@@ -303,7 +313,7 @@ chrome.runtime.onMessage.addListener((m,sender,reply)=>{
  return true
 })
 let links=0
-// 应用更新⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠后，扩展文件夹会换成新版本；没有传输时重新载入自己，每个版本只试一次
+// 应用更新后，扩展文件夹会换成新版本；没有传输时重新载入自己，每个版本只试一次
 async function refreshSelf(latest){
  const manifest=chrome.runtime.getManifest?.(),mine=manifest?.version
  // Firefox 不从文件夹更新扩展，重新载入没有用
@@ -331,7 +341,7 @@ function connect(payload,blob){
   const port=chrome.runtime.connectNative(host),controller=new AbortController()
   let over=false;links++;const done=()=>{if(!over){over=true;links--}}
   let stream,endpoint
-  // 网页离开后可能被浏览器冻结保留，读取请求既不返回也不报错，所以要自己看着
+  // 网页离开⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠后可能被浏览器冻结保留，读取请求既不返回也不报错，所以要自己看着
   if(blob?.close){
    const lost=()=>{controller.abort();stop();try{port.postMessage({error:true,auth:false,status:0})}catch{}}
    const moved=d=>{if(d.tabId===blob.tab&&(d.frameId===0||d.frameId===blob.frame))lost()},shut=id=>{if(id===blob.tab)lost()}
@@ -344,7 +354,7 @@ function connect(payload,blob){
    if(['read','next','restart','reopen'].includes(m.status)){
     try{
      if(m.status==='restart'||m.status==='reopen'){
-      // reop⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠en：桥接程序从保存的断点重新打开；restart：Download Manager 暂停后继续
+      // reopen：桥接程序从保存的断点重新打开；restart：Download Manager 暂停后继续
       if(m.status==='reopen'){endpoint=m.url;payload={...payload,anon:m.anon!==false,page:originOf(m.page)}}
       await stream?.return()
       stream=receiveFile({...payload,url:endpoint},controller.signal,blob,m)
@@ -364,7 +374,7 @@ function connect(payload,blob){
   port.onDisconnect.addListener(()=>{
    done();controller.abort()
    if(blob&&(payload.ump||payload.capture||blob.close))chrome.tabs.sendMessage(blob.tab,{fluxClose:blob.key},{frameId:blob.frame||0}).catch(()=>{})
-   reject(chrome.runtime.lastError)
+   reject(Object.assign(Error(chrome.runtime.lastError?.message||'disconnected'),{asked:!!stream}))
   })
   port.postMessage(payload)
  })
@@ -434,8 +444,8 @@ chrome.runtime.onMessage.addListener((msg,sender)=>{
  }
 })
 
-// A trusted, ordinary same-origin file click can be handled before Chrome
-// crea⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠tes a download. Browser fallback is extension-owned, so take skips it.
+// A tr⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠usted, ordinary same-origin file click can be handled before Chrome
+// creates a download. Browser fallback is extension-owned, so take skips it.
 chrome.runtime.onMessage.addListener((msg,sender,reply)=>{
  if(!msg.direct||!sender.tab||sender.tab.incognito)return
  ;(async()=>{
@@ -451,15 +461,15 @@ chrome.runtime.onMessage.addListener((msg,sender,reply)=>{
    if(cross&&!force&&!single)throw Error('let browser navigate')
    // 网页可以在任意跨站链接上加 token 参数；只有用户强制接管时才带目标站点的登录状态
    const anon=cross&&!force
-   try{status=await bridge({url:u.href,name:msg.name,size:-1,direct:true,force,single,anon,session:force||cross||single,page:originOf(sender.url),from:sender.tab?.incognito?'':cleanPage(sender.tab?.url),hosts:[new URL(sender.url).hostname]})}catch{if(single)status='handled'}
+   try{status=await bridge({url:u.href,name:msg.name,size:-1,direct:true,force,single,anon,session:force||cross||single,page:originOf(sender.url),from:sender.tab?.incognito?'':cleanPage(sender.tab?.url),hosts:[new URL(sender.url).hostname]})}catch(e){if(single&&e?.asked)status='handled'} // 已经请求过的一次性链接不能再请求一次
   }
   if(!['complete','handled'].includes(status))await chrome.downloads.download({url:u.href})
   reply(true)
  })().catch(()=>reply(false))
  return true
 })
-// Chrome can announce filename and safety changes after a routing decision.
-// Neve⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠r consume a second shortcut, replay a POST or reopen a bypassed download.
+// Chro⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠me can announce filename and safety changes after a routing decision.
+// Never consume a second shortcut, replay a POST or reopen a bypassed download.
 const busy=new Set(),pending=new Set(),decided=new Set()
 async function take(id){
  if(decided.has(id))return
@@ -500,7 +510,7 @@ chrome.downloads.onCreated.addListener(d=>take(d.id))
 chrome.downloads.onChanged.addListener(d=>{if(d.filename||d.finalUrl||d.danger?.current==='safe')take(d.id)})
 let chain=Promise.resolve()
 function enqueue(fn){chain=chain.then(fn).catch(console.warn)}
-// 换了网页才清空。点下载链接不会离开网页，所以要等真的换过去；直接打开的视频留着
+// 换了网页⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠才清空。点下载链接不会离开网页，所以要等真的换过去；直接打开的视频留着
 function clearTab(id,keep){enqueue(async()=>{
  const key='v'+id,left=keep?((await chrome.storage.session.get(key))[key]||[]).filter(x=>x.url===keep&&x.frameId===0):[]
  if(left.length)await chrome.storage.session.set({[key]:left});else await chrome.storage.session.remove(key)
@@ -515,7 +525,7 @@ function recordVideo(d,kind,mime,size){
   const list=(await chrome.storage.session.get(key))[key]||[]
   if(list.some(x=>x.url===d.url&&x.frameId===d.frameId))return
   list.unshift({frameId:d.frameId,url:d.url,kind,mime,size})
-  // Pres⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠erve recent playlists even when the player has requested many chunks.
+  // Preserve recent playlists even when the player has requested many chunks.
   if(list.length>40){
    const keep=new Set(list.filter(x=>x.kind==='HLS'||x.kind==='DASH').slice(0,12))
    let slots=40-keep.size
@@ -546,13 +556,13 @@ chrome.webRequest.onHeadersReceived.addListener(d=>{
  const mime=header('content-type').split(';')[0].toLowerCase()
  const path=new URL(d.url).pathname
  if(/\.(m4s|ts|cmfv|cmfa)$/i.test(path)||/mp2t/.test(mime))return
- // 部分网站把播放清单套在图片里返回。经跳转取得的已在跳转时登记，这里只处理直接返回的
+ // 部分网站⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠把播放清单套在图片里返回。经跳转取得的已在跳转时登记，这里只处理直接返回的
  const disguised=d.type==='xmlhttprequest'&&mime.startsWith('image/')&&!disguisedHops.has(d.requestId)&&(/\/hls\/[\w-]+$/i.test(path)&&!new URL(d.url).search||disguisedList(path))
  const kind=disguised||/mpegurl/.test(mime)||/\.m3u8$/i.test(path)?'HLS':/dash\+xml/.test(mime)||/\.mpd$/i.test(path)?'DASH':(mime==='video/x-flv'||/\.flv$/i.test(path))&&!header('content-length')&&!header('content-range')?'FLV':mime.startsWith('video/')||/\.(mp4|webm|mov|mkv|m4v|avi|flv)$/i.test(path)?'视频':null
  if(!kind)return
  recordVideo(d,kind,mime,Number(header('content-range').split('/')[1]||header('content-length')))
 },{urls:['http://*/*','https://*/*']},['responseHeaders'])
-// 视频面板⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠：只有一个候选时直接发送，多个时由面板列出供选择
+// 视频面板：只有一个候选时直接发送，多个时由面板列出供选择
 function videoChoices(list,current){
  const cur=typeof current==='string'&&/^https?:\/\//i.test(current)?current:null
  const out=list.filter(x=>/^https?:\/\//i.test(x.url))
@@ -595,7 +605,7 @@ function videoPayload(v,origin,height,title){
  return {url:u.href,name,quality,video:true,stream,force:true,direct:true,session:!stream,anon:origin!==u.origin&&!samePlayer(u,origin),size:-1}
 }
 // 视频页交给引擎：每次下载或续传都重新解析页面，带上站点要求的请求头和新的时效令牌
-// 其他网站的视频页：只接受与当前页面同一主机的 https 地址，不含账号信息和一次性签名
+// 其他网站⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠的视频页：只接受与当前页面同一主机的 https 地址，不含账号信息和一次性签名
 function enginePage(raw,base){
  try{
   const u=new URL(raw)
@@ -610,7 +620,7 @@ function pagePayload(url,height,title){
  payload.name=name?name+(payload.quality?'-'+payload.quality+'p':'')+'.mp4':'video-'+url.split('=').pop()+(payload.quality?'-'+payload.quality+'p':'')+'.mp4'
  return payload
 }
-// phnc⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠dn 的视频流有防盗链，没有 Referer 会被拒绝。使用浏览器播放时已取得的地址并附上来源，
+// phncdn 的视频流有防盗链，没有 Referer 会被拒绝。使用浏览器播放时已取得的地址并附上来源，
 // 不改交视频页：部分视频对不带浏览器状态的请求只返回跳转
 function pageStream(payload,pageURL){
  const page=mediaPage(pageURL),u=new URL(payload.url)
@@ -634,7 +644,7 @@ chrome.runtime.onMessage.addListener((msg,sender,reply)=>{
   const pageURL=(popup||sender.frameId===0)?page.url:sender.url
   const direct=mediaPage(v?.url||msg.url)
   const payload=direct?pagePayload(direct,msg.height):pageStream(videoPayload({...(v||{url:msg.url,kind:msg.kind,mime:msg.mime}),live:msg.live===true},new URL(popup?page.url:sender.url).origin,msg.height,!popup&&typeof msg.title==='string'&&msg.title.trim()?msg.title.slice(0,200):page.title),pageURL)
-  // 与浏览器默认行为一致：跨站请求只带来源站点，不带路径；很多视频服务器没有来源会拒绝
+  // 与浏览器⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠默认行为一致：跨站请求只带来源站点，不带路径；很多视频服务器没有来源会拒绝
   if(payload.stream&&!direct&&!payload.referer){
    const origin=new URL(pageURL).origin
    if(/^https:\/\/[a-z0-9.-]+$/.test(origin))payload.referer=origin+'/'
@@ -644,7 +654,7 @@ chrome.runtime.onMessage.addListener((msg,sender,reply)=>{
  })().then(reply,()=>reply(false))
  return true
 })
-// 边播边存⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠：一次点击只对应一个标签、一个框架和刷新后的一个文档
+// 边播边存：一次点击只对应一个标签、一个框架和刷新后的一个文档
 chrome.runtime.onMessage.addListener((m,sender,reply)=>{
  if(!m.capArm&&!m.capStart&&!m.capExport)return
  if(!sender.tab||sender.tab.incognito||!sender.documentId)return
@@ -739,7 +749,7 @@ chrome.runtime.onMessage.addListener((m,sender,reply)=>{
  })().then(reply,()=>reply(false))
  return true
 })
-// Stop the original only after the renderer has pinned the generated file.
+// Stop⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ the original only after the renderer has pinned the generated file.
 chrome.downloads.onDeterminingFilename?.addListener((d,suggest)=>{
  if(d.incognito||d.byExtensionId||d.danger!=='safe'||!d.url.startsWith('blob:'))return
  const name=d.filename.split('/').pop()
@@ -823,7 +833,7 @@ chrome.runtime.onMessage.addListener((m,sender,reply)=>{
  return true
 })
 
-// B 站：⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠画面和声音地址由网页里的播放器取得，Download Manager 不需要登录信息。只接受 B 站页面和它的媒体服务器
+// B 站：画面和声音地址由网页里的播放器取得，Download Manager 不需要登录信息。只接受 B 站页面和它的媒体服务器
 function trackPayload(m,page){
  const base=new URL(page),good=raw=>{
   const u=new URL(raw)

@@ -31,7 +31,9 @@ class H(http.server.BaseHTTPRequestHandler):
     def log_message(*a):pass
     do_HEAD=lambda s:s.do_GET()
     def do_GET(s):
-        p=urllib.parse.unquote(s.path.split('?')[0]);H.hits.append((s.client_address[0],p));b=EXTRA[p]() if p in EXTRA else (W/p.lstrip('/')).read_bytes() if (W/p.lstrip('/')).is_file() else None
+        p=urllib.parse.unquote(s.path.split('?')[0]);H.hits.append((s.client_address[0],p))
+        if p in DROP:DROP.discard(p);s.close_connection=True;return
+        b=EXTRA[p]() if p in EXTRA else (W/p.lstrip('/')).read_bytes() if (W/p.lstrip('/')).is_file() else None
         if b is None:s.send_response(404);s.send_header('Content-Length','0');s.end_headers();return
         m=re.match(r'bytes=(\d+)-(\d*)',s.headers.get('Range') or '');a=int(m[1]) if m else 0;e=min(len(b),int(m[2])+1 if m and m[2] else len(b))
         s.send_response(206 if m else 200);s.send_header('ETag','"1"');s.send_header('Content-Type',{'.jpg':'image/jpeg','.mpd':'application/dash+xml'}.get(p[-4:],'application/octet-stream'));s.send_header('Content-Length',str(e-a))
@@ -41,7 +43,7 @@ class H(http.server.BaseHTTPRequestHandler):
             try:
                 for i in range(a,e,65536):s.wfile.write(b[i:min(e,i+65536)]);time.sleep(SLOW.get(p,0))
             except OSError:pass
-EXTRA={};SLOW={}
+EXTRA={};SLOW={};DROP=set()  # DROP：第一次来就断开
 def lan():
     s=socket.socket(socket.AF_INET,socket.SOCK_DGRAM)
     try:s.connect(('1.1.1.1',53));ip=s.getsockname()[0]
@@ -65,9 +67,10 @@ def engine(t):
     try:
         until(lambda:any(p.endswith('.whl') for _,p in H.hits),'没有下载引擎');time.sleep(6);assert not (a.d/'Engine/current').exists(),'坏的引擎被启用了'
     finally:a.end()
-    feed('2099.01.02');a=App(t/'e1',[dict(url=B+'v/a.m3u8',name='v.mp4',stream=True,options={'from':'','to':'','lang':'','cover':False,'sound':'flac'})],dict(engineAuto=True),FLUX_TEST_UPDATES=B)
+    # 网络断一下会自己再试
+    feed('2099.01.02');DROP.update(('/engine.json','/yt_dlp-2099.01.02-py3-none-any.whl'));a=App(t/'e1',[dict(url=B+'v/a.m3u8',name='v.mp4',stream=True,options={'from':'','to':'','lang':'','cover':False,'sound':'flac'})],dict(engineAuto=True),FLUX_TEST_UPDATES=B)
     try:
-        until(lambda:(a.d/'Engine/current').exists() and (a.d/'Engine/current').read_text()=='2099.01.02','引擎没有更新');f=until(lambda:a.file(0),a.state);assert f.name=='v.flac'
+        until(lambda:(a.d/'Engine/current').exists() and (a.d/'Engine/current').read_text()=='2099.01.02','引擎没有更新');assert not DROP;f=until(lambda:a.file(0),a.state);assert f.name=='v.flac'
     finally:a.end()
     # 重新启动后用新的；旧的临时文件清掉
     (a.d/'Engine/new-x').mkdir();a=App(t/'e1',[dict(url=B+'v/a.m3u8',name='w.mp4',stream=True,options={'from':'','to':'','lang':'','cover':False,'sound':'opus'})])

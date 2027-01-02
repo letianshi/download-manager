@@ -6,9 +6,9 @@ from pathlib import Path
 G=Path(__file__).resolve().parents[1];A=G/'DownloadManager.app/Contents';CODE=G/'Source/transfer.py';M=1<<20
 DATA=b''.join(hashlib.shake_256(bytes([i])).digest(M) for i in range(64))
 class Site:
-    """mode 写在网址第一段：cap 每秒 2 MB、最多 4 条；deny 多出来的给 403；later 带 Retry-After；stall 第三条卡住；crawl 第三条极慢；drop 常断线；bare 没有版本标识、最多 4 条"""
+    """mode 写在网址第一段：cap 每秒 2 MB、最多 4 条；deny 多出来的给 403；later 带 Retry-After；stall 第三条卡住；crawl 第三条极慢；drop 常断线；bare 没有版本标识、最多 4 条；slow 和 gone 断开 1.2 秒后才算空出来，期间给 403，gone 发够 5 MB 后一直 403"""
     def __init__(s,tls=None):
-        s.tls=tls;s.now={};s.count={};s.no={};s.top={};s.lock=threading.Lock();s.k=socket.socket();s.k.bind(('127.0.0.1',0));s.k.listen(256);s.port=s.k.getsockname()[1];s.url=('https' if tls else 'http')+f'://localhost:{s.port}/'
+        s.tls=tls;s.now={};s.sent={};s.count={};s.no={};s.top={};s.lock=threading.Lock();s.k=socket.socket();s.k.bind(('127.0.0.1',0));s.k.listen(256);s.port=s.k.getsockname()[1];s.url=('https' if tls else 'http')+f'://localhost:{s.port}/'
         threading.Thread(target=s.run,daemon=True).start()
     def run(s):
         while True:threading.Thread(target=s.serve,args=(s.k.accept()[0],),daemon=True).start()
@@ -25,25 +25,26 @@ class Site:
                 a,e=(int(r[1]),min(size,int(r[2])+1 if r[2] else size)) if r else (0,size);big=e-a>1
                 with s.lock:
                     if big:s.count[path]=n=s.count.get(path,0)+1
-                    over=big and mode in('cap','deny','later','bare','long') and s.now.get(path,0)>=4
+                    over=big and (mode in('cap','deny','later','bare','long') and s.now.get(path,0)>=4 or mode in('slow','gone') and held is None and s.now.get(path,0)>=4 or mode=='gone' and s.sent.get(path,0)>=5*M)
                     if over:s.no[path]=s.no.get(path,0)+1
-                    elif big:held=path;s.now[path]=s.now.get(path,0)+1;s.top[path]=max(s.top.get(path,0),s.now[path])
-                if over:c.sendall((f'HTTP/1.1 {403 if mode=="deny" else 503} No\r\n'+('Retry-After: 1\r\n' if mode=='later' else 'Retry-After: 60\r\n' if mode=='long' else '')+'Content-Length: 0\r\nConnection: close\r\n\r\n').encode());return
+                    elif big and held is None:held=path;s.now[path]=s.now.get(path,0)+1;s.top[path]=max(s.top.get(path,0),s.now[path])
+                if over:c.sendall((f'HTTP/1.1 {403 if mode in("deny","slow","gone") else 503} No\r\n'+('Retry-After: 1\r\n' if mode=='later' else 'Retry-After: 60\r\n' if mode=='long' else '')+'Content-Length: 0\r\nConnection: close\r\n\r\n').encode());return
                 c.sendall((f'HTTP/1.1 {206 if r else 200} OK\r\nContent-Type: application/octet-stream\r\nContent-Length: {e-a}\r\n'+('' if mode in('bare','vague') else 'ETag: "v"\r\n')+(f'Content-Range: bytes {a}-{e-1}/{'*' if mode=='vague' else size}\r\n' if r else '')+'\r\n').encode())
-                speed=2*M if mode in('cap','deny','later','bare','long','vague') else 20000 if mode=='crawl' and big and n==3 else 8*M if mode=='crawl' else 0;t=time.time();pos=a
+                speed=2*M if mode in('slow','gone','cap','deny','later','bare','long','vague') else 20000 if mode=='crawl' and big and n==3 else 8*M if mode=='crawl' else 0;t=time.time();pos=a
                 while pos<e:
                     d=DATA[pos:min(e,pos+(4096 if speed==20000 else 65536))]
                     if mode=='drop' and big and pos>a and hash((pos,n))%40==0:return
                     if mode=='stall' and big and n==3 and pos-a>200000:time.sleep(60);return
-                    c.sendall(d);pos+=len(d)
+                    c.sendall(d);pos+=len(d);s.sent[path]=s.sent.get(path,0)+len(d)
                     if speed and (w:=t+(pos-a)/speed-time.time())>0:time.sleep(w)
-                if held:
+                if held and mode not in('slow','gone'):
                     with s.lock:s.now[held]-=1;held=None
         except (OSError,ValueError):pass
         finally:
-            if held:
-                with s.lock:s.now[held]-=1
             c.close()
+            if held:
+                if mode in('slow','gone'):time.sleep(1.2)
+                with s.lock:s.now[held]-=1
 class Proxy:
     def __init__(s,socks):
         s.socks=socks;s.n=0;s.tunnels=0;s.k=socket.socket();s.k.bind(('127.0.0.1',0));s.k.listen(128);s.url=('socks5h' if socks else 'http')+f'://127.0.0.1:{s.k.getsockname()[1]}';threading.Thread(target=s.run,daemon=True).start()
@@ -93,6 +94,10 @@ def caps():
     mem.write_text(json.dumps({k:[4,time.time()]}));get('few',S.url+'cap/8/f',2,memory=str(mem));assert json.loads(mem.read_text())[k][0]==4,'只用 2 条连接的下载把记住的上限删掉了'
     get('long',S.url+'long/24/g',8,limit=8)
     get('deny',S.url+'deny/24/d',12,limit=8);get('later',S.url+'later/16/e',8,limit=12)
+def tail():
+    "快下完时只剩一条连接也被拒绝：等网站空出来再试，不当成要登录，也不连着问；链接真失效时照样报错"
+    get('slow',S.url+'slow/12/a',12,limit=15);assert S.no['/slow/12/a']<80,S.no
+    t=get('gone',S.url+'gone/12/a',12,code=11);assert t<20 and S.no['/gone/12/a']<80,(t,S.no)
 def stuck():
     "一条连接卡住或特别慢：几秒内换掉，不等超时；加密连接也一样"
     def one(f,*a,**k):
@@ -167,5 +172,5 @@ with tempfile.TemporaryDirectory(prefix='flux-limits-') as t:
     def run(f):
         try:t=time.time();f();print('PASS',f.__doc__,round(time.time()-t,1),flush=True)
         except BaseException as e:bad.append((f.__name__,repr(e)[:1500]))
-    T=[threading.Thread(target=run,args=(f,)) for f in(caps,stuck,drops,proxies,fresh,app) if not want or f.__name__ in want];[x.start() for x in T];[x.join() for x in T]
+    T=[threading.Thread(target=run,args=(f,)) for f in(caps,tail,stuck,drops,proxies,fresh,app) if not want or f.__name__ in want];[x.start() for x in T];[x.join() for x in T]
     if bad:sys.exit('\n'.join(map(str,bad)))

@@ -42,7 +42,7 @@ TOOLS=[dict(name='add_download',description='Add http, https, ftp or magnet link
  dict(name='pause_download',description='Pause one download or all of them.',inputSchema=ID),dict(name='resume_download',description='Continue one paused or failed download or all of them.',inputSchema=ID)]
 def tool(n,a):
     if n=='add_download':return {'added':add([str(x) for x in a['urls']],bool(a.get('video')))}
-    if n=='list_downloads':return call('GET','/api/list')
+    if n=='list_downloads':return {'items':call('GET','/api/list')['items'][:200]}
     if n in('pause_download','resume_download'):return call('POST','/api/'+n.split('_')[0],{'id':find(str(a['id']))})
     raise Off('Unknown tool.')
 def mcp():
@@ -77,10 +77,12 @@ def main(a):
     if c=='first' and len(a)==1 and a[0]!='all':return print(call('POST','/api/first',{'id':find(a[0])})['count'])
     if c=='slow' and len(a)<2 and (not a or a[0]=='off' or a[0].isdigit()):return print('on' if call('POST','/api/slow',{} if a==['off'] else {'minutes':int(a[0]) if a else 0})['slow'] else 'off')
     if c=='wait' and a:
-        ids=[find(x) for x in a];idle=0
+        ids=[find(x) for x in a];idle=0;last={}
         while True:
             r={x['id']:x for x in call('GET','/api/list')['items']}
-            left=[i for i in ids if i in r and not r[i]['finished']]
+            # 没下完就被⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠移出列表的，不能当作下完
+            if any(i not in r and i in last and not(0<last[i]['total']<=last[i]['done']) for i in ids):raise Off('Stopped: removed from the list.')
+            left=[i for i in ids if i in r and not r[i]['finished']];last={i:r[i] for i in left}
             if not left:return 0
             idle=0 if any(r[i]['active'] or r[i]['waiting'] for i in left) else idle+1
             if idle>5:raise Off('Stopped: '+r[left[0]]['state'])

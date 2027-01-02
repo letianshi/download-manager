@@ -231,7 +231,7 @@ extension FileTools{
  }
  // 手动粘贴⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠的视频网页没有名字，只能先用网址的最后一段（例如 watch）。引擎读到标题后换成标题；用户自己改过的不动
  static func stub(_ u:URL)->String{
-  let raw=u.lastPathComponent.replacingOccurrences(of:"/",with:"_").replacingOccurrences(of:":",with:"_");return raw.isEmpty || raw.hasPrefix(".") || raw.utf8.count>200 ? "download":(String(raw.prefix(100)) as NSString).deletingPathExtension
+  let raw=u.lastPathComponent.replacingOccurrences(of:"/",with:"_").replacingOccurrences(of:":",with:"_");return raw.isEmpty || raw.hasPrefix(".") || raw.utf8.count>200 ? "download":(raw as NSString).deletingPathExtension
  }
  static func titled(_ name:String,_ u:URL,_ d:URL,_ rule:Bool)->String{
   guard !["m3u8","mpd","mp4","m4v","mov","webm","mkv","ts","flv"].contains(u.pathExtension.lowercased()),let raw=try? String(contentsOf:d.appendingPathComponent("title.txt"),encoding:.utf8),let line=raw.split(separator:"\n").last else{return name}

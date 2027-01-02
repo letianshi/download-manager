@@ -70,7 +70,7 @@ final class AriaServer{
   guard let g=(v as? String)?.lowercased(),g.count>=4 else{throw Refusal("Invalid GID")}
   let l=model.items.filter{gid($0).hasPrefix(g)};guard l.count==1 else{throw Refusal("GID \(g) is not found")};return l[0]
  }
- private static func state(_ x:Item)->String{x.file != nil ? "complete":model.active[x.id] != nil ? "active":x.waiting ? "waiting":x.state=="已暂停" ? "paused":"error"}
+ private static func state(_ x:Item)->String{x.file != nil ? "complete":model.active[x.id] != nil ? "active":x.waiting ? "waiting":x.state.hasPrefix("已暂停") ? "paused":"error"}
  private static func status(_ x:Item,_ keys:Any?)->[String:Any]{
   let s=state(x),total="\(x.total)",done="\(x.file != nil ? x.total:x.done)",path=(x.file ?? (x.folder ?? downloads).appendingPathComponent(x.name))
   var r:[String:Any]=["gid":gid(x),"status":s,"totalLength":total,"completedLength":done,"uploadLength":"0","downloadSpeed":"\(x.speed)","uploadSpeed":"0","connections":s=="active" ? "\(x.count)":"0","dir":path.deletingLastPathComponent().path,"numPieces":"0","pieceLength":"0",

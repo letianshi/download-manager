@@ -374,8 +374,7 @@ extension Model{
   var list=[Item]()
   for str in results where checked.contains(str){
    guard let u=URL(string:str),let host=u.host else{continue}
-   let name=u.lastPathComponent
-   guard !name.isEmpty,!name.hasPrefix("."),!name.contains("/"),!name.contains(":"),name.utf8.count<241 else{continue}
+   let name=Torrent.name(u);guard !u.lastPathComponent.isEmpty,u.lastPathComponent != "/",!u.lastPathComponent.hasPrefix(".") else{continue}
    var dir=URL(fileURLWithPath:project.folder)
    if project.tree{
     for c in [host]+Array(u.pathComponents.dropFirst().dropLast()) where !c.isEmpty && !c.hasPrefix(".") && !c.contains("/") && !c.contains(":"){
@@ -1457,9 +1456,9 @@ if entry.folder==nil{entry.folder=home(entry.kind,entry.url)};entry.added=Date()
   let read=Links.read(link);link=read.url
   if let g=Magnet(link){addMagnet(g);link="";return}
   guard let url else{return}
-  let s=url.lastPathComponent.replacingOccurrences(of:"/",with:"_").replacingOccurrences(of:":",with:"_")
+  let s=Torrent.name(url)
   let stream=media || ["mpd","m3u8"].contains(url.pathExtension.lowercased()) || FileTools.tube(url)
-  var base=s.isEmpty || s.hasPrefix(".") ? "download":String(s.prefix(100))
+  var base=stream && url.lastPathComponent.utf8.count>200 ? "download":s
   // 图片地址⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠常把格式写在参数里
   if url.pathExtension.isEmpty,let f=URLComponents(url:url,resolvingAgainstBaseURL:false)?.queryItems?.first(where:{$0.name=="format"})?.value?.lowercased(),["jpg","jpeg","png","webp","gif"].contains(f){base+="."+f}
   let name=stream ? (base as NSString).deletingPathExtension+".mp4":base
@@ -1594,8 +1593,8 @@ extension Model {
   if auth{authURL=u}
   media=media || ["m3u8","mpd"].contains(u.pathExtension.lowercased()) || item==nil && incoming==nil && !auth && FileTools.tube(u)
   let raw=u.lastPathComponent.replacingOccurrences(of:"/",with:"_").replacingOccurrences(of:":",with:"_")
-  let base=raw.isEmpty || raw.hasPrefix(".") || raw.utf8.count>220 ? "download":raw
-  filename=item?.name ?? named.map{media ? ($0 as NSString).deletingPathExtension+".mp4":$0} ?? (media ? (base as NSString).deletingPathExtension+".mp4":base)
+  let base=media && raw.utf8.count>200 ? "download":Torrent.name(u)
+  filename=item?.name ?? named.map{media ? Torrent.stem($0)+".mp4":$0} ?? (media ? (base as NSString).deletingPathExtension+".mp4":base)
   kind=item?.kind ?? group(filename,u);note=item?.note ?? ""
   folder=item?.file?.deletingLastPathComponent() ?? item?.folder ?? home(kind,u)
   page=item==nil ? "下载文件信息":"文件属性"

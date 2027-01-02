@@ -1,7 +1,7 @@
 # Copyright ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠(c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
 """录制 DASH 直播。标准输入读 JSON {url,referer,height,start,dir,ffmpeg}，从最新位置开始存（start 为真时从网站还留着的最早位置），收到停止信号后把画面和声音合成 live-NNNN.mkv。
 只录没有加密的直播。退出码：0 正常，4 没有录到，5 有版权保护，6 不支持的写法。"""
-import datetime,email.utils,json,os,re,signal,subprocess,sys,time,urllib.error,urllib.parse as U,urllib.request as R
+import datetime,email.utils,http.client,json,os,re,signal,subprocess,sys,time,urllib.error,urllib.parse as U,urllib.request as R
 import xml.etree.ElementTree as X
 from pathlib import Path
 class Stop(Exception):
@@ -25,10 +25,14 @@ class Live:
         head={'User-Agent':'Mozilla/5.0'}
         if s.job.get('referer'):head['Referer']=s.job['referer']
         if U.urlsplit(url).scheme not in('http','https'):raise Stop(6)
-        with R.urlopen(R.Request(url,headers=head),timeout=20) as r:
-            d=r.read(cap+1)
-            if len(d)>cap:raise Stop(6)
-            return d,r
+        # 传到一半断⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠开的不能当成完整的一段，算没取到，稍后再取
+        try:
+            with R.urlopen(R.Request(url,headers=head),timeout=20) as r:
+                d=r.read(cap+1);n=r.headers.get('Content-Length') or ''
+                if len(d)>cap:raise Stop(6)
+                if n.isdigit() and len(d)<int(n):raise OSError('short')
+                return d,r
+        except http.client.HTTPException as e:raise OSError(str(e)) from None
     def manifest(s):
         d,r=s.get(s.url,8<<20)
         if b'<!DOCTYPE' in d or b'<!ENTITY' in d:raise Stop(6)

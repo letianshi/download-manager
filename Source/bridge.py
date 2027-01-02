@@ -530,6 +530,7 @@ def outcome(path,obj):
  if obj.get('video'):send('accepted')
  used=False
  for _ in range(432000):
+  if os.getppid()==1 and not path.with_suffix('.ready').exists():return 'failed'
   if not used and path.with_suffix('.need').exists():
    used=True;relay(path,obj)
    if path.with_suffix('.error').exists():return 'handled'

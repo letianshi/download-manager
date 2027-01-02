@@ -51,7 +51,9 @@ with tempfile.TemporaryDirectory(prefix='flux-control-') as t:
     (D/'items.json').write_text(json.dumps([
         item(1,url=U+'live/live.m3u8',stream=True),item(2,url=U+'live/vod.m3u8',stream=True,options=dict(**{'from':'0:02','to':'5','lang':'','cover':False})),
         item(3,url=U+'ok.bin',name='good.bin',sum=hashlib.sha256(DATA).hexdigest()),item(4,url=U+'ok.bin?2',name='bad.bin',sum='0'*64),
-        item(5,url=U+'hot.jpg',name='hot.jpg',referer='https://gallery.example/')]))
+        item(5,url=U+'hot.jpg',name='hot.jpg',referer='https://gallery.example/'),
+        # 列表很长时，命令行也要能找到最后一个
+        *[item(n,url=U+f'gone{n}.bin',name=f'{n}.bin',state='已暂停',queued=False) for n in range(1000,1230)]]))
     env=dict(HOME=str(H),CFFIXED_USER_HOME=str(H),PATH='/usr/bin:/bin');app=subprocess.Popen([A/'MacOS/DownloadManager'],env=env,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
     cli=lambda *a,**k:subprocess.run([A/'Resources/dm',*a],env=env,capture_output=True,text=True,timeout=60,**k)
     def wait(f,why,n=300):
@@ -91,6 +93,10 @@ with tempfile.TemporaryDirectory(prefix='flux-control-') as t:
         assert 2<length(out/'2.mp4')[0]<4.5,length(out/'2.mp4')
         wait(lambda:I(1)['finished'],'直播没有存下');d,e=length(out/'1.mp4');assert 7<d<9 and 'h264' in e and 'aac' in e,(d,e)
         wait(lambda:not awake(),'下载完仍阻止睡眠',50)
+        # 第 200 个以后的也能找到；给 AI 工具的清单只列最近 200 个；太长的文件名截短后扩展名还在
+        far=item(1229)['id'];assert far in items() and len(items())>230 and cli('pause',far).stdout.strip()=='1'
+        m=json.loads(cli('mcp',input=json.dumps(dict(jsonrpc='2.0',id=1,method='tools/call',params=dict(name='list_downloads',arguments={})))+'\n').stdout);assert len(json.loads(m['result']['content'][0]['text'])['items'])==200
+        i=cli('add',U+'%E9%95%BF'*100+'.tar.gz').stdout.strip();x=items()[i]['name'];assert x.endswith('长.tar.gz') and len(x.encode())<=200,x
     finally:
         app.terminate();app.wait(10)
     assert 'not running' in cli('list').stderr

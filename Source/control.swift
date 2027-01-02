@@ -103,7 +103,8 @@ final class Control:ObservableObject{
   }
   switch what{
   case "GET /api/list":
-   return (200,["items":model.items.prefix(200).map{x in
+   // 手机只看⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠最近的；命令行要能找到每一个
+   return (200,["items":model.items.prefix(phone ? 200:model.items.count).map{x in
     var r:[String:Any]=["id":x.id.uuidString,"name":x.name,"state":trBrowser(x.status),"done":x.done,"total":x.total,"speed":x.speed,"active":model.active[x.id] != nil,"waiting":x.waiting,"finished":x.file != nil]
     if !phone{r["path"]=x.file?.path;r["url"]=x.url.absoluteString;r["tags"]=x.tags ?? []};return r
    }])
@@ -141,8 +142,8 @@ extension Model{
   if let old=items.first(where:{$0.url==u && $0.file==nil}){return old.id.uuidString}
   let raw=u.lastPathComponent.replacingOccurrences(of:"/",with:"_").replacingOccurrences(of:":",with:"_"),stream=video || ["m3u8","mpd"].contains(u.pathExtension.lowercased()) || FileTools.tube(u)
   let given=name.map{Torrent.fileName(($0 as NSString).lastPathComponent)}
-  let base=given ?? (raw.isEmpty || raw.hasPrefix(".") || raw.utf8.count>200 ? "download":raw)
-  var x=Item(url:u,name:stream ? (base as NSString).deletingPathExtension+".mp4":base,count:conn(u),speedLimit:rate,stream:stream)
+  let base=given ?? (stream && raw.utf8.count>200 ? "download":Torrent.name(u))
+  var x=Item(url:u,name:stream ? (given.map(Torrent.stem) ?? (base as NSString).deletingPathExtension)+".mp4":base,count:conn(u),speedLimit:rate,stream:stream)
   if stream,prefs.cap != nil || prefs.saveAs != nil || sound != nil{var v=VideoOptions();v.cap=prefs.cap;v.sound=sound ?? prefs.saveAs;x.options=v}
   if let r=referer,r.count<2000,let f=URL(string:r),["http","https"].contains(f.scheme?.lowercased() ?? ""),f.host != nil,f.user==nil{x.referer=r}
   let more=mirrors.compactMap(URL.init(string:)).filter{["http","https"].contains($0.scheme?.lowercased() ?? "") && $0.host != nil && $0.user==nil && $0 != u};if !stream,!more.isEmpty{x.mirrors=more}

@@ -1,7 +1,7 @@
 # Copyright ⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠(c) 2026 lts. PolyForm-Noncommercial-1.0.0, see LICENSE.
 """把一个链接展开成文件列表。标准输入读 JSON {url,user,password,hosts}，标准输出写 {title,files:[{path,url,size,sum}]} 或 {error}。
 支持 GitHub 项目和发布页、Hugging Face、Internet Archive、WebDAV 和 SFTP 文件夹，以及 Dropbox、Google Drive、pixeldrain 的公开链接。"""
-import base64,ftplib,html.parser,json,os,re,signal,struct,subprocess,sys,time,zlib,urllib.error,urllib.parse as U,urllib.request as R
+import base64,ftplib,html.parser,http.client,json,os,re,signal,struct,subprocess,sys,time,zlib,urllib.error,urllib.parse as U,urllib.request as R
 import xml.etree.ElementTree as X
 from pathlib import Path
 LIMIT=5000
@@ -34,15 +34,21 @@ def get(url,method='GET',headers={},cap=24<<20):
         with R.build_opener(Same).open(R.Request(url,method=method,headers={'User-Agent':'DownloadManager',**headers}),timeout=25) as r:
             d=r.read(cap+1)
             if len(d)>cap:raise Stop('big')
+            n=r.headers.get('Content-Length') or ''
+            if method!='HEAD' and n.isdigit() and len(d)<int(n):raise OSError
             return d,r.headers
     except urllib.error.HTTPError as e:raise Stop({401:'login',403:'login',404:'missing',429:'busy'}.get(e.code,'network')) from None
-    except (OSError,ValueError):raise Stop('network') from None
+    except (OSError,ValueError,http.client.HTTPException):raise Stop('network') from None
 def data(url):
     try:return json.loads(get(url)[0])
     except ValueError:raise Stop('network') from None
+def fit(n,most=200):
+    "太长的名字从后面截短，扩展名留着。系统按字节算，一个汉字占三个"
+    if len(n.encode())<=most:return n
+    e=re.search(r'(\.tar)?\.[A-Za-z0-9]{1,8}$',n,re.I);e=e[0] if e else '';return n[:len(n)-len(e)].encode()[:most-len(e)].decode('utf-8','ignore').rstrip()+e
 def clean(path):
     "去掉绝对路径、.. 和系统不接受的字符"
-    out=[re.sub(r'[\x00-\x1f:]','_',p)[:200] for p in str(path).encode('utf-8','ignore').decode().replace('\\','/').split('/') if p not in('','.','..')]
+    out=[fit(re.sub(r'[\x00-\x1f:]','_',p)) for p in str(path).encode('utf-8','ignore').decode().replace('\\','/').split('/') if p not in('','.','..')]
     return '/'.join(out)
 def row(path,url,size=0,sum=None):
     r=dict(path=clean(path),url=url,size=int(size or 0))
@@ -54,9 +60,19 @@ def github(u,p):
     if p[2:3]==['releases']:
         d=data(api+('/releases/tags/'+Q('/'.join(p[4:])) if p[3:4]==['tag'] else '/releases/latest'))
         return r+' '+str(d.get('tag_name','')),[row(a['name'],a['browser_download_url'],a['size'],(a.get('digest') or '').removeprefix('sha256:')) for a in d.get('assets',[])]
-    ref=p[3] if p[2:3]==['tree'] and len(p)>3 else 'HEAD';under='/'.join(p[4:]) if ref!='HEAD' else ''
-    d=data(f'{api}/git/trees/{Q(ref)}?recursive=1')
-    return r,[row(t['path'],f'https://github.com/{Q(o)}/{Q(r)}/raw/{Q(ref)}/{Q(t["path"])}',t.get('size')) for t in d.get('tree',[]) if t['type']=='blob' and t['path'].startswith(under+'/' if under else '')]
+    ref,under=(p[3],'/'.join(p[4:])) if p[2:3]==['tree'] and len(p)>3 else ('HEAD','')
+    # 只问这个文⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠件夹。整个大项目的列表会被服务器截断，也慢得多
+    tree=lambda:data(f'{api}/git/trees/{U.quote(ref,safe="")}'+(':'+Q(under) if under else '')+'?recursive=1')
+    try:d=tree()
+    except Stop as e:
+        if str(e)!='missing' or not under:raise
+        # 分支名里可⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠以有斜杠，网址里看不出到哪里为止，找出能对上的最长的那个
+        at='/'.join(p[3:])+'/';names=[x['ref'].split('/',2)[2] for k in('heads','tags') for x in data(f'{api}/git/matching-refs/{k}/{Q(p[3])}/')]
+        ref=max((n for n in names if at.startswith(n+'/')),key=len,default='')
+        if not ref:raise
+        under=at[len(ref)+1:].strip('/');d=tree()
+    top=under+'/' if under else ''
+    return r,[row(top+t['path'],f'https://github.com/{Q(o)}/{Q(r)}/raw/{Q(ref)}/{Q(top+t["path"])}',t.get('size')) for t in d.get('tree',[]) if t['type']=='blob']
 def hugging(u,p):
     kind='models'
     if p[0] in('datasets','spaces'):kind,p=p[0],p[1:]
@@ -260,15 +276,26 @@ def ranged(url,a,b=None):
     "取 a 到 b（不含 b）之间的内容，返回响应、总长度和版本标识；b 为空时取到末尾"
     try:r=R.build_opener(Same).open(R.Request(url,headers={'User-Agent':'Mozilla/5.0','Accept-Encoding':'identity','Range':f'bytes={a}-{"" if b is None else b-1}'}),timeout=25)
     except urllib.error.HTTPError as e:raise Stop({401:'login',403:'login',404:'missing',429:'busy',416:'range'}.get(e.code,'network')) from None
-    except (OSError,ValueError):raise Stop('network') from None
+    except (OSError,ValueError,http.client.HTTPException):raise Stop('network') from None
     m=re.fullmatch(r'bytes (\d+)-(\d+)/(\d+)',r.headers.get('Content-Range') or '')
     if r.status!=206 or not m or int(m[1])!=a:r.close();raise Stop('range')
     return r,int(m[3]),r.headers.get('ETag') or r.headers.get('Last-Modified') or ''
 def piece(url,a,b):
     r,_,_=ranged(url,a,b)
-    with r:d=r.read(b-a)
+    try:
+        with r:d=r.read(b-a)
+    except (OSError,http.client.HTTPException):raise Stop('network') from None
     if len(d)!=b-a:raise Stop('network')
     return d
+def apart(rows):
+    "截短或换掉字符后重名的，在前面加编号，不能丢掉"
+    seen={};out=[]
+    for x in rows:
+        if not x['path'] or seen.get(x['path'])==(x['url'],x.get('zip')):continue
+        d,_,n=x['path'].rpartition('/');p=x['path'];k=1
+        while p in seen:p=(d+'/' if d else '')+fit(f'{k}-{n}');k+=1
+        x['path']=p;seen[p]=(x['url'],x.get('zip'));out.append(x)
+    return out
 def zipped(url):
     "读 ZIP 末尾的目录，列出里面的文件，不下载其他内容"
     r,total,_=ranged(url,0,1);r.close();at=max(0,total-65557-20);tail=piece(url,at,total);i=tail.rfind(b'PK\5\6')
@@ -281,7 +308,7 @@ def zipped(url):
         if e[:4]!=b'PK\6\6':raise Stop('missing')
         n,size,start=struct.unpack('<3Q',e[32:56])
     if size>24<<20 or start+size>total:raise Stop('big')
-    d=tail[start-at:start-at+size] if start>=at else piece(url,start,start+size) if size else b'';out=[];p=0
+    d=tail[start-at:start-at+size] if start>=at else piece(url,start,start+size) if size else b'';out={};p=0
     while p+46<=len(d) and d[p:p+4]==b'PK\1\2':
         flag,how=struct.unpack('<2H',d[p+8:p+12]);crc,small,full=struct.unpack('<3I',d[p+16:p+28]);a,b,c=struct.unpack('<3H',d[p+28:p+34]);off=struct.unpack('<I',d[p+42:p+46])[0]
         raw,extra=d[p+46:p+46+a],d[p+46+a:p+46+a+b];p+=46+a+b+c
@@ -297,13 +324,15 @@ def zipped(url):
         for code in(['utf-8'] if flag&0x800 else ['utf-8','gb18030','cp437']):
             try:name=raw.decode(code);break
             except UnicodeDecodeError:name=raw.decode('cp437')
-        f=row(name,url,full);f['zip']=[off,small,how,crc,full];out.append(f)
-    return U.unquote(url.split('?')[0].rsplit('/',1)[-1])[:-4],out
+        f=row(name,url,full);f['zip']=[off,small,how,crc,full];out[raw]=f # 更新过的压缩包里有同名的旧文件，以后面的为准
+    return U.unquote(url.split('?')[0].rsplit('/',1)[-1])[:-4],list(out.values())
 def unzip(job):
     "取出 ZIP 里的一个文件：断点续传，解开后核对大小和 CRC"
     url,part=job['url'],Path(job['part']);off,small,how,crc,full=job['zip'];raw=part.with_name(part.name+'.z');tag=part.with_name(part.name+'.z.tag')
     r,total,mark=ranged(url,off,off+30)
-    with r:h=r.read(30)
+    try:
+        with r:h=r.read(30)
+    except (OSError,http.client.HTTPException):raise Stop('network') from None
     if len(h)!=30 or h[:4]!=b'PK\3\4' or struct.unpack('<H',h[8:10])[0]!=how:raise Stop('other')
     begin=off+30+sum(struct.unpack('<2H',h[26:30]));mark=f'{total} {off} {mark}'
     if begin+small>total:raise Stop('other')
@@ -319,9 +348,9 @@ def unzip(job):
                     f.write(d);f.flush();got+=len(d);fails=0
                     if rate:time.sleep(max(0,got/rate-(time.monotonic()-t)))
             if not got:raise OSError
-        except (Stop,OSError) as e:
+        except (Stop,OSError,http.client.HTTPException) as e:
             fails+=1
-            if fails>5 or isinstance(e,Stop) and str(e) not in('network','busy'):raise Stop(str(e) or 'network') from None
+            if fails>5 or isinstance(e,Stop) and str(e) not in('network','busy'):raise Stop(str(e) if isinstance(e,Stop) else 'network') from None
             time.sleep(min(8,2**fails))
     z=zlib.decompressobj(-15);sum_=size=0
     with open(raw,'rb') as i,open(part,'wb') as o:
@@ -432,7 +461,7 @@ if __name__=='__main__':
         elif job.get('zip'):unzip(job)
         elif job.get('part'):fetch(job)
         else:
-            t,f=main(job);seen={};f=[seen.setdefault(x['path'],x) for x in f if x['path'] and x['path'] not in seen]
+            t,f=main(job);f=apart(f)
             print(json.dumps(dict(title=clean(t).replace('/','_') or 'files',files=f[:LIMIT],more=len(f)>LIMIT)))
     except Stop as e:print(json.dumps(dict(error=str(e))));sys.exit(3)
     except (KeyError,TypeError,IndexError,AttributeError,ValueError):print(json.dumps(dict(error='missing')));sys.exit(3)

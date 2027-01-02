@@ -46,9 +46,15 @@ struct Torrent{
  // 名字太长⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠时从中间截短，扩展名留着
  static func fit(_ s:String,_ most:Int=200)->String{
   guard s.utf8.count>most else{return s}
-  let e=(s as NSString).pathExtension,tail=e.range(of:"^[A-Za-z0-9]{1,8}$",options:.regularExpression) != nil ? "."+e:""
+  let tail=s.range(of:"(\\.tar)?\\.[A-Za-z0-9]{1,8}$",options:[.regularExpression,.caseInsensitive]).map{String(s[$0])} ?? ""
   var t=String(s.dropLast(tail.count));while t.utf8.count+tail.utf8.count>most || t.last==" "{t.removeLast()};return t+tail
  }
+ // 网址最后⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠一段做文件名，太长时截短，扩展名留着
+ static func name(_ u:URL)->String{
+  let s=clean(u.lastPathComponent).replacingOccurrences(of:"/",with:"_").replacingOccurrences(of:":",with:"_");return s.isEmpty || s=="_" || s.hasPrefix(".") ? "download":fit(s)
+ }
+ // 只去掉真⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠正的扩展名，名字里本来就有的点（第1.5集）留着
+ static func stem(_ s:String)->String{["mp4","m4v","mov","mkv","webm","flv","ts","avi","mp3","m4a","m3u8","mpd"].contains((s as NSString).pathExtension.lowercased()) ? (s as NSString).deletingPathExtension:s}
  static func fileName(_ s:String)->String{
   var t=clean(s).replacingOccurrences(of:"/",with:"_").replacingOccurrences(of:":",with:"_").trimmingCharacters(in:.whitespaces)
   t=fit(t)

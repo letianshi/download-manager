@@ -74,7 +74,7 @@ class Source:
     """文件的一个来源。follow 时先跟随跳转，之后直接向最终地址请求。"""
     def __init__(self,url,cfg,tag='',validator='ETag',net=''):
         self.net=net;self.url=url;self.cfg=cfg;self.tag=tag;self.validator=validator;self.total=cfg['size']
-        self.load=0;self.bytes=0;self.strikes=0;self.cooldown=0.0;self.state='checking';self.follow=False;self.lock=threading.Lock();self.version=0;self.renewed=0
+        self.load=0;self.bytes=0;self.strikes=0;self.cooldown=0.0;self.state='checking';self.follow=False;self.lock=threading.Lock();self.version=0;self.renewed=0;self.jumped=False
         # 网站一次最⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠多接受几条连接。None 是还没碰到上限；calm 到了就试着加一条，被拒绝就隔更久再试
         self.cap=None;self.calm=0.0;self.step=10.0;self.raised=False
         p=urllib.parse.urlsplit((cfg.get('proxies') or {}).get(url) or '');self.proxy=p if p.hostname and not net else None
@@ -134,7 +134,7 @@ class Source:
                     e=r.getheader('ETag') or ''
                     self.tag,self.validator=(e,'ETag') if e.startswith('"') else (r.getheader('Last-Modified') or '','Last-Modified')
                 if not self.good(r,0,1):raise ValueError('服务器文件或分段响应发生变化')
-                self.version+=1;self.follow=True;return
+                self.version+=1;self.follow=True;self.jumped=here!=self.url;return
             finally:conn.close()
         raise ValueError('跳转次数过多')
     def again(self,version):
@@ -381,7 +381,7 @@ def transfer(cfg):
                     if peers and x.rate*8<peers[len(peers)//2] and left>10*max(1,x.rate):kick(x,now);x.again=now+x.gap;x.gap*=2
     def worker():
         nonlocal next_slot,retries,net_bytes
-        me=Line();conn=None;use=None;jump=None;refused=0
+        me=Line();conn=None;use=None;jump=None;refused=0;renewed=False;denied=0
         with lock:lines.append(me)
         def shut():
             nonlocal conn
@@ -449,8 +449,9 @@ def transfer(cfg):
                                 continue
                             if seconds>120:raise ValueError('服务器要求较长等待，请稍后再试')
                             raise OSError('服务器暂时不可用')
-                        if use.follow and response.status in (401,403,404,410,*MOVED):
-                            shut()
+                        # 跳转得到的⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠地址才可能过期。重新取过一次还是不行，就先等等或少用一条，不连着问
+                        if use.follow and not renewed and (response.status in MOVED or use.jumped and response.status in (401,403,404,410)):
+                            shut();renewed=True
                             if use.again(version):continue
                         if response.status in (401,403):raise PermissionError('需要登录')
                         if response.status in MOVED:raise LookupError('跳转')
@@ -459,22 +460,22 @@ def transfer(cfg):
                         began=time.monotonic()
                         recent=0
                         moved=False
-                        refused=0
+                        refused=denied=0;renewed=False
                         with lock:me.phase='read';me.at=began
                         while not stop.is_set():
                             with lock:
                                 _,pos,limit=ranges[i]
-                                # 播放器在等⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠别处的数据，而手上这段暂时用不到
+                                # 播放器在等别处的数据，而手上这段暂时用不到
                                 at=wanted()
                                 if at is not None and pos<limit and not at-minimum<=pos<at+ahead:
                                     jump=urgent()
                                     if jump is not None:break
-                                # 新来源加入或有来源停用后，把连接重新分匀
+                                # 新来源加入⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠或有来源停用后，把连接重新分匀
                                 if pos<limit and len(sources)>1:
                                     to=lightest()
                                     if to is not None and (not use.alive or use.load>to.load+1):move(to);moved=True;break
                             if pos==limit:break
-                            # read1⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠ 有多少取多少，慢的连接也能及时看出来还活着
+                            # read1 有多少取多少，慢的连接也能及时看出来还活着
                             chunk=response.read1(min(65536,limit-pos))
                             if not chunk:raise EOFError('连接提前关闭')
                             limited=pace()
@@ -504,11 +505,17 @@ def transfer(cfg):
                     except (PermissionError,LookupError,ValueError) as e:
                         with lock:mates=others(me);me.phase='idle'
                         shut()
-                        # 别的连接下得好好的，只有多出来的这条被拒绝：也是连接数到了上限
+                        # 别的连接下⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠得好好的，只有多出来的这条被拒绝：也是连接数到了上限
                         if isinstance(e,PermissionError) and mates and not (len(sources)>1 and drop(use)):
+                            renewed=False
                             if full(i):i=None;break
                             continue
-                        if not drop(use):raise
+                        if not drop(use):
+                            # 前面都下得好好的，只剩这一条时才被拒绝：网站可能还没算上刚断开的那几条，等等再试
+                            if not isinstance(e,PermissionError) or not net_bytes or denied>=3:raise
+                            denied+=1;renewed=False
+                            with lock:me.phase='wait'
+                            stop.wait(denied)
                     except (OSError,http.client.HTTPException,EOFError) as e:
                         fine=me.got>taken;kicked=me.kicked
                         with lock:good=healthy(me);mates=others(me,('read','pace'));me.phase='wait'

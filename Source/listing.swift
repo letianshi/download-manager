@@ -71,7 +71,7 @@ final class Picking:ObservableObject{
   guard let u=URL(string:link.trimmingCharacters(in:.whitespacesAndNewlines)),["http","https","sftp","ftp"].contains(u.scheme?.lowercased() ?? ""),u.host != nil,u.password==nil,u.scheme?.lowercased()=="sftp" || u.user==nil else{return nil};return u
  }
  // 相对路径⁠​‌‌​‌‌​​​‌‌‌​‌​​​‌‌‌​​‌‌‌‌‌‌‌​‌‌​​​​​​​​‌​‌​‌‌‌‌‌‌‌‌​‌‌​​‌‌‌​‌​​​​​‌‌‌‌‌‌​​​‌‌​​⁠只留正常的文件夹名
- static func safe(_ s:String)->[String]{s.split(separator:"/").map{String($0).replacingOccurrences(of:":",with:"_").trimmingCharacters(in:.controlCharacters)}.filter{!$0.isEmpty && $0 != "." && $0 != ".." && $0.utf8.count<240}}
+ static func safe(_ s:String)->[String]{s.split(separator:"/").map{String($0).replacingOccurrences(of:":",with:"_").trimmingCharacters(in:.controlCharacters)}.filter{!$0.isEmpty && $0 != "." && $0 != ".."}.map{Torrent.fit($0,220)}}
  func load(){
   guard let u=url else{return}
   if Gate.shared.shut{note=tunnelNote;return}
